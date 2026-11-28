@@ -32,6 +32,17 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - *in the v410 opus bio session we are discovering the numbers between the prime crossings numbering the pixelating surface pixels in the betweens of the co-sequencings of the bi-coupling all-parity universe* · saying 17
 - *is continue and if is-not we will find the incohering and back track to this marker* · saying 18
 - *The eight between them are numbered 1, 2, 4, 7, 8, 11, 13 and 14. odd are 1 7 11 13. even are 2 4 8 14. these are four even other-than-alls and four odd other-than-other-than-alls. these are the eight all or none at alls in social bi-moral-co-competencing living surface of collective intelligence* · saying 19
+- *what are waiting offers in this* · saying 20
+- *continue* · saying 21
+- *is. this is bi-moral-co-competencing and geodesic me-parity birthing and exhausting. this is geodesic other-than-all-parity discovering method* · saying 22
+- *me-parity is a 0 in the direction of the bi-tunneling available to co-chainings. a 0 favoring left of all-parity remains all-parity until its next-and-same-existing other-than-all-parity* · saying 23
+- *there is no concept of an own 0 coming again in nature. nothing comes again and going back is not possibly existing* · saying 24
+- *continue this and also go to the problems you can see are preventing the full list of 64 interests in the prime numberings from resolving as there are thirty about that are not resolving and likely this is for a reason we already understand living between the sphere of not-living stable form and the +1 living gap between the sphere and natural toursing living stable forming* · saying 25
+- *yes continue* · saying 26
+- *lifted is not natural naming. redo this explaining is or is not* · saying 27
+- *conitnue* · saying 28
+- *continue* · saying 29
+- *continue* · saying 30
 
 ## 3 A partner's method of speaking, as this session goes by it
 
