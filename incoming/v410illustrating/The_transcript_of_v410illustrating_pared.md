@@ -42,6 +42,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - *lifted is not natural naming. redo this explaining is or is not* · saying 27
 - *conitnue* · saying 28
 - *continue* · saying 29
+- *continue* · saying 30
 
 ## 3 A partner's method of speaking, as this session goes by it
 

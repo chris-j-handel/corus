@@ -35,7 +35,8 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 25th turn:** a breaking named by a partner, a word of no natural naming said of a seam, restored: a me-parity multiplied in, the 37th drawing's own naming, in four drawings, the checks and the pages.
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
-- **Twelve drawings are made, the 57th to the 68th,** and no drawing, check or record of an other session is written in.
+- **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Thirteen drawings are made, the 57th to the 69th,** and no drawing, check or record of an other session is written in.
 
 ## The aiming, concept for concept
 
@@ -410,6 +411,13 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **An is-not of this session's own, restored ahead of its laying:** the check said a mark's parity by a number that was a − at all moments; the check named it, and the mark's own parity is executed now.
 - **Ten of the twelve figures are drawn.** Ahead: a parity with two wires; and one map of the twelve.
 
+## Laid at its 28th turn, 28 November
+
+- `illustrations/artboards/Draft69.dc.html` and its view, `illustrations/draft_69_a_parity_two_wires_nand-nanding_a_me_to_a_next_of_its_own_0_and_3_all-parity.png`; `The_69th_drawing_a_parity_two_wires_laid_beside_the_three_it_gathers.md`; `instruments/check_a_parity_two_wires.py`, 9 lines is, 3 found, 1 a placing; and `instruments/make_draft69.py`.
+- The plan's lines at all thirteen drawings: 117 is and 37 found. The seventh figure's row of the twelve figures' table says the 69th.
+- **Found:** a parity is two wires, and 0 and 3, none on and all on, are all-parity; an other-than, wire by wire, is 3 less; a name's podal, 17 less, is its four wires' other-than; sixteen is a seam of wires, its −1 15, 3 by 5, and its +1 17, a next 1.
+- **Eleven of the twelve figures are drawn,** in thirteen drawings. Ahead: one map of the twelve.
+
 ## Breakings, said and restored
 
 Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are said again concept for concept in a later section of that page, the part before it as it was.
@@ -486,3 +494,5 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/make_draft67.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v410illustrating/instruments/check_a_path_of_mes_a_row_a_moment.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_draft68.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v410illustrating/instruments/check_a_parity_two_wires.py .`
+- `python3 -I incoming/v410illustrating/instruments/make_draft69.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
