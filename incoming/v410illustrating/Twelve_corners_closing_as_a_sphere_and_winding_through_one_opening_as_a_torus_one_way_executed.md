@@ -36,7 +36,7 @@ Incoming · v410illustrating · 27 November 2026 · nothing waits for a partner;
 1. Through the opening, ten triangles go from rim to rim, a corner to two corners it was not beside.
 2. Ten corners, 30 sides and 20 triangles, a side with two triangles, all of one piece and with one hand. 10 less 30 and 20 is nought: a torus.
 3. Six triangles to a corner, at all ten. Six of 60 are a whole round, nought short: a torus at nought.
-4. 10 by 6, 20 by 3 and 30 by 2 are sixty, again.
+4. 10 by 6, 20 by 3 and 30 by 2 are sixty, three ways.
 5. Ten triangles are outward, of the sphere, and ten inward, through the opening. A corner is with three of the outward and three of the inward.
 
 ## 5 Beside the 57th and the 58th

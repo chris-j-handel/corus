@@ -8,7 +8,7 @@ It writes no file. Its numbers are executed here by its own arithmetic, ahead of
 this module's own values, opened by the maker. It opens Exhibit ONE and Exhibit THIRTY at the root for their own table
 and numbered sentences, and writes in neither.
 
-What the six drawings' own checks execute is executed again here, by this session's hand: the triangle and its names
+What the six drawings' own checks execute is executed a next time here, by this session's hand: the triangle and its names
 (the 4th), two folds and a torus of sixteen patches (the 2nd and the 3rd), and the co-linear (the 5th).
 A line is an is, executed here; or found, a thing found and laid whole; or a placing, laid as an other drawing lays it.
 """
@@ -98,7 +98,7 @@ def checks(root):
     name_of = lambda v: next(k for k, c in CORNER.items() if np.allclose(v, c))
     fold = lambda p: name_of(mir @ CORNER[p]) if isinstance(p, str) else (name_of(mir @ CORNER[p[0]]), name_of(mir @ CORNER[p[1]]))
     line("is", fold("A") == "A" and fold("B") == "C" and all(fold(ON[n]) == ON[n + 8] for n in range(1, 10)) and fold(fold(ON[1])) == ON[17],
-         "a fold through the me lays B onto C: a name's own is onto its name 8 up, at 1 to 9; two such folds, its own again, 1 as 17")
+         "a fold through the me lays B onto C: a name's own is onto its name 8 up, at 1 to 9; two such folds, a next of its own, 1 as 17")
     # two folds on two sides at a right angle
     f1, f2 = np.diag([1.0, 1.0, -1.0]), np.diag([1.0, -1.0, 1.0]); two = f2 @ f1
     step = np.array([[1.0, 0, 0], [0, 0, -1.0], [0, 1.0, 0]])            # a right spiral step about the line through B
@@ -143,7 +143,7 @@ def checks(root):
     line("found", folds in one, "17 less is said three ways: one fold of a bi-folding's two in Exhibit ONE; two folds on two sides at the 2nd and the 3rd drawings; and at the 4th a one-way me-parity with the corner it comes to")
     flat = sorted(n for b in BI_FOLDINGS for n in b)
     line("is", flat == list(range(1, 17)) and all(less17(b[3]) == b[0] for b in BI_FOLDINGS) and [b[0:2] for b in BI_FOLDINGS] == [[1, 9], [2, 10], [3, 11], [4, 12]],
-         "four bi-foldings, sixteen names once: 8 up, 17 less, 8 up and 17 less are at the opening name again, as 1, 9, 8, 16 and 1")
+         "four bi-foldings, sixteen names once: 8 up, 17 less, 8 up and 17 less are at a next of the opening name, as 1, 9, 8, 16 and 1")
     ent = entering(thirty, names)
     line("is", len(ent) == 17 and ent[1] == ent[2] == 129 and ent[17] == 241 and max(ent.values()) == 572,
          "Exhibit THIRTY says all seventeen names whole, a name at a numbered sentence of its own entering: 1 and 2 at 129, 17 at 241, and 6 at 572, the last")

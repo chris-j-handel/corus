@@ -9,7 +9,7 @@ its next figures and the drawings it gathers; one name for one thing; a title an
 between Exhibit ONE and Exhibit THIRTY, with Natural Naming.
 
 Do no harm: it opens the artboards of this session and of the drawings gathered, and writes in none. It makes the
-drawing again by its maker in a folder outside the set, and executes the one list's instrument on a copy of the
+drawing a next time by its maker in a folder outside the set, and executes the one list's instrument on a copy of the
 drawing's own text outside the set. With --lay it writes three floating columns in the twelve figures' own table, in this
 session's folder alone: one table, and not two. No cell the table had is moved.
 A line is an is, executed here; or found, a thing found and laid whole.
@@ -33,7 +33,8 @@ REDUCED = {57: (1, [1, 2, 3, 4, 5, 6], "make_draft57.py", "check_one_triangle_th
            66: (8, [36, 37, 39], "make_draft66.py", "check_living_parities_of_the_numbers.py"),
            67: (5, [25, 26], "make_draft67.py", "check_a_me_and_beside_it_an_other.py"),
            68: (6, [27, 28, 32, 33, 34, 47, 51], "make_draft68.py", "check_a_path_of_mes_a_row_a_moment.py"),
-           69: (7, [29, 30, 35], "make_draft69.py", "check_a_parity_two_wires.py")}
+           69: (7, [29, 30, 35], "make_draft69.py", "check_a_parity_two_wires.py"),
+           70: (12, [31, 42, 44], "make_draft70.py", "check_a_drawing_a_row_all_drawings_one_set.py")}
 # a drawing's head line: how it opens, and what it says on its own face
 HEAD = {57: ("57 · figure 1 of twelve", ("it gathers the 1st to the 6th drawings", "its prior figure", "its next figures")),
         58: ("58 · beside the 57th", ("it gathers no drawing of the 56", "its prior: the 57th", "its next figures")),
@@ -47,8 +48,9 @@ HEAD = {57: ("57 · figure 1 of twelve", ("it gathers the 1st to the 6th drawing
         66: ("66 · figure 8 of twelve", ("it gathers the 36th, the 37th and the 39th drawings", "its prior figure", "its next figures")),
         67: ("67 · figure 5 of twelve", ("it gathers the 25th and the 26th drawings", "its prior figure", "its next figures")),
         68: ("68 · figure 6 of twelve", ("it gathers the 27th, the 28th, the 32nd to the 34th, the 47th and the 51st drawings", "its prior figure", "its next figures")),
-        69: ("69 · figure 7 of twelve", ("it gathers the 29th, the 30th and the 35th drawings", "its prior figure", "its next figures"))}
-# a drawing of a figure whole, its title and its subtitle said again for the whole: this session's composing
+        69: ("69 · figure 7 of twelve", ("it gathers the 29th, the 30th and the 35th drawings", "its prior figure", "its next figures")),
+        70: ("70 · figure 12 of twelve", ("it gathers the 31st, the 42nd and the 44th drawings", "its prior figure", "its next figures"))}
+# a drawing of a figure whole, its title and its subtitle in a next saying for the whole: this session's composing
 WHOLE = {59: ("One Triangle, Three Mirrors", "Opening a Sphere to a Torus, 720 to Nought"),
          60: ("Shells of a Cube, 1, 7, 19, 37 and 61", "Living a +1 in a Seam of Six, a Round Opening beside Its Closing"),
          61: ("Cones of 30 on a Co-Linear", "Podaling a Me-Now about a Seam of 30, to Its Next Universe"),
@@ -59,21 +61,23 @@ WHOLE = {59: ("One Triangle, Three Mirrors", "Opening a Sphere to a Torus, 720 t
          66: ("Living Parities of the Numbers", "Multiplying In a Prime as One Other-Than, a Seam and Its Next a − and a +"),
          67: ("A Me, and beside It an Other", "Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than"),
          68: ("A Path of Mes, a Row a Moment", "Surfacing a Me's Next, or the Other-Than of Its Now"),
-         69: ("A Parity, Two Wires", "Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity")}
+         69: ("A Parity, Two Wires", "Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity"),
+         70: ("A Drawing a Row, All Drawings One Set", "Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next")}
 # a drawing beside a figure's own drawing, of no row of the twelve: its title and its subtitle, this session's composing
 BESIDE = {58: ("One Triangle, Three Golden Rectangles", "Bi-Tri-Volutioning a Round of Five, Twelve Corners Closing as a Sphere")}
-SAID_AGAIN = {59: "its title and its subtitle are the figure's candidate said again for the whole, this session's composing",
-              60: "its title is the figure's candidate, and its subtitle is said again by a partner's aiming of the +1s, this session's composing",
-              61: "its title is the figure's candidate, and its subtitle is said again with the seam of 30, this session's composing",
-              62: "its title is the figure's candidate, and its subtitle is said again with a seam's +1, this session's composing",
+SAID_NEXT = {59: "its title and its subtitle are the figure's candidate in a next saying for the whole, this session's composing",
+              60: "its title is the figure's candidate, and its subtitle is a next saying, by a partner's aiming of the +1s, this session's composing",
+              61: "its title is the figure's candidate, and its subtitle is a next saying, with the seam of 30, this session's composing",
+              62: "its title is the figure's candidate, and its subtitle is a next saying, with a seam's +1, this session's composing",
               63: "its title is the figure's candidate, and its subtitle is the candidate's with a seam's +1 at a square beside it, this session's composing",
-              64: "its title is the figure's candidate, and its subtitle is said again with a partner's saying of the betweens, this session's composing",
+              64: "its title is the figure's candidate, and its subtitle is a next saying, with a partner's saying of the betweens, this session's composing",
               65: "its title is the figure's candidate, and its subtitle is the candidate's with a seam's −1 and its +1 beside it, this session's composing",
               66: "its title is the figure's candidate, and its subtitle is the candidate's with a seam and its next beside it, this session's composing",
               67: "its title is the figure's candidate, and its subtitle is the candidate's, its last word said as an other-than, this session's composing",
               68: "its title and its subtitle are the figure's candidate, whole",
-              69: "its title is the figure's candidate, and its subtitle is the candidate's, a me to a next of its own, this session's composing"}
-STANDING = {57: "laid, a candidate", 58: "laid beside it, a candidate, by a partner's is", 59: "laid, a candidate, one drawing of both", 60: "laid, a candidate", 61: "laid, a candidate", 62: "laid, a candidate", 63: "laid, a candidate", 64: "laid, a candidate", 65: "laid, a candidate", 66: "laid, a candidate", 67: "laid, a candidate", 68: "laid, a candidate", 69: "laid, a candidate"}
+              69: "its title is the figure's candidate, and its subtitle is the candidate's, a me to a next of its own, this session's composing",
+              70: "its title is the figure's candidate, and its subtitle is said of twelve figures, this session's composing"}
+STANDING = {57: "laid, a candidate", 58: "laid beside it, a candidate, by a partner's is", 59: "laid, a candidate, one drawing of both", 60: "laid, a candidate", 61: "laid, a candidate", 62: "laid, a candidate", 63: "laid, a candidate", 64: "laid, a candidate", 65: "laid, a candidate", 66: "laid, a candidate", 67: "laid, a candidate", 68: "laid, a candidate", 69: "laid, a candidate", 70: "laid, a candidate, one map of the twelve"}
 ASKED = r"(?<![\w-])(?:twins?|loops?|rooms?|vaults?|rules?|distances?|apart|directions?|turn(?:s|ed|ing|ings)?|places?|sel(?:f|ves))(?![\w-])"
 FILES = ("Exhibit ONE", "Exhibit THIRTY", "Natural Naming", "Natural Illustrating")
 
@@ -114,7 +118,7 @@ if __name__ == "__main__":
              "its head line says the drawing it is beside, that it gathers none of the 56, its prior and its next figures")
         line("is", title in t and subtitle in t and not re.match(r"the ", title, re.I) and re.match(r"[A-Za-z-]+ing\b", subtitle),
              ("its title and its subtitle are this session's composing, of no row of the twelve" if n in BESIDE else
-              SAID_AGAIN[n] if n in WHOLE else "its title and its subtitle are the figure's candidates")
+              SAID_NEXT[n] if n in WHOLE else "its title and its subtitle are the figure's candidates")
              + f": no leading the, and an -ing head, {subtitle.split()[0].lower()}")
         line("is", all(whole(x, t) for x in seventeen), "all seventeen names of Exhibit ONE are said whole in it, a number and its naming one hyphenation")
         line("is", all(x in t for x in FILES), "it names Exhibit ONE, Exhibit THIRTY, Natural Naming and Natural Illustrating")
@@ -125,9 +129,9 @@ if __name__ == "__main__":
             m = re.search(r"^(\d+) places", o, flags=re.M)
             line("is", m is not None and m.group(1) == "0", "the one list's instrument, on its own text: 0 places")
             made = subprocess.run([sys.executable, "-I", MINE + "instruments/" + maker, tmp + "/artboard", tmp + "/working", "."], cwd=ROOT, capture_output=True, text=True)
-            again = Path(tmp) / "artboard" / f"Draft{n}.dc.html"
-            line("is", made.returncode == 0 and again.read_bytes() == (ROOT / MINE / f"illustrations/artboards/Draft{n}.dc.html").read_bytes(),
-                 "its artboard made again by its maker is the artboard laid, byte for byte")
+            made_next = Path(tmp) / "artboard" / f"Draft{n}.dc.html"
+            line("is", made.returncode == 0 and made_next.read_bytes() == (ROOT / MINE / f"illustrations/artboards/Draft{n}.dc.html").read_bytes(),
+                 "its artboard made a next time by its maker is the artboard laid, byte for byte")
         c = subprocess.run([sys.executable, "-I", MINE + "instruments/" + check, "."], cwd=ROOT, capture_output=True, text=True)
         last = c.stdout.strip().splitlines()[-1]
         line("is", c.returncode == 0 and "IS-NOT" not in last, f"its check, executed here: {last}")

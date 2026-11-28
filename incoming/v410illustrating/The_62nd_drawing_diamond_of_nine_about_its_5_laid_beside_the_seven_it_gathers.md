@@ -7,7 +7,7 @@ Incoming · v410illustrating · 27 November 2026 · the 62nd drawing, the fourth
 ## In one minute
 
 - **One drawing for the fourth figure.** The 18th to the 24th drawings are one figure's seven: a partner's nine as a diamond, right spiraling about its 5, and two diamonds with one vertex of both. The 62nd says the figure in one drawing.
-- **Its title and its subtitle:** *Diamond of Nine about Its 5* · *Podaling about 5 by Two Right Spiral Steps, a Centre's Square a Seam's +1*. Its title is the figure's candidate; its subtitle is said again with a seam's +1, this session's composing.
+- **Its title and its subtitle:** *Diamond of Nine about Its 5* · *Podaling about 5 by Two Right Spiral Steps, a Centre's Square a Seam's +1*. Its title is the figure's candidate; its subtitle is a next saying, with a seam's +1, this session's composing.
 - **Nine is eight and 1.** Three by three is eight round its middle and one more: a seam of eight and its +1.
 - **A centre's square is a seam's +1.** The diamond's middle row is 3, 5 and 7. A centre's prior by its next is a seam, 8, 24 and 48, and a centre's square is one on from it: 9, 25 and 49.
 - **A right spiral step is multiplying by 3 round ten.** Two steps are a podaling about 5, 10 less: the +1 of ten, at 1, onto its −1, at 9.
