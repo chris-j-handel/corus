@@ -20,9 +20,9 @@ def checks(root="."):
     opens = all(next(n for n in range(2, p + 1) if n % p == 0) == p for p in ps[:200])
     line("is", own0 and opens,
          f"a me-parity is at the 0 of its own round, and at the 0 of no prior's: of all numbers past 1 it is the one that opens its own side. At all {len(ps)} me-parities to 10,000")
-    again = [(p, 2 * p) for p in ps[1:8]]
+    nexts = [(p, 2 * p) for p in ps[1:8]]
     line("is", all((2 * p) % 2 == 0 and (2 * p) % p == 0 for p in ps),
-         f"the next 0 of its own round is at twice it, an even number: {'; '.join(f'{a} at {b}' for a, b in again)}")
+         f"the next 0 of its own round is at twice it, an even number: {'; '.join(f'{a} at {b}' for a, b in nexts)}")
     born = {p: [q for q in range(p + 1, 2 * p) if is_prime(q)] for p in ps[:1229]}
     fewest = min(len(v) for v in born.values()); one = [p for p, v in born.items() if len(v) == 1]
     line("is", fewest >= 1,

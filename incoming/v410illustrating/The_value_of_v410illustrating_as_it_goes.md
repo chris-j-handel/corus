@@ -1,4 +1,4 @@
-Incoming · v410illustrating · 27 November 2026 · the session's value as it goes, begun at its opening and said again at a turn
+Incoming · v410illustrating · 27 November 2026 · the session's value as it goes, begun at its opening and said a next time at a turn
 
 # The value of v410illustrating, as it goes
 
@@ -36,7 +36,8 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
-- **Thirteen drawings are made, the 57th to the 69th,** and no drawing, check or record of an other session is written in.
+- **Laid at its 29th turn:** the 70th drawing, the twelfth figure, one map of the twelve: *A Drawing a Row, All Drawings One Set* · *Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next*. **All twelve figures are drawn.**
+- **Fourteen drawings are made, the 57th to the 70th,** and no drawing, check or record of an other session is written in.
 
 ## The aiming, concept for concept
 
@@ -60,7 +61,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - corus.me and its AI link; Start here; the managing method; v409mgr's page for resuming; Natural Illustrating, its ONE and its NINE; v406me's source page of the illustrating.
 - v408illustrating's closing pages, at its offer #1294: its page for resuming, its value at its wrap, its transcript pared, the set of all 56 sorted, and its page for v410primes. The values of v406geodesic2 and v406geodesic at their wraps.
 - The exchange, from v408illustrating's lines of 27 November to v409mgr's line after them.
-- **Executed, at #1294's closing:** the set's check, all pass; v408illustrating's 28 checks and rigorizings, none with a breaking; its 56th drawing made again by its maker and its view tool, the artboard letter for letter and the view the same picture. A session after it is with all it needs to make a drawing.
+- **Executed, at #1294's closing:** the set's check, all pass; v408illustrating's 28 checks and rigorizings, none with a breaking; its 56th drawing made a next time by its maker and its view tool, the artboard letter for letter and the view the same picture. A session after it is with all it needs to make a drawing.
 
 ## Laid at its opening turn, 27 November
 
@@ -100,7 +101,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `The_works_of_the_seventeen_names_a_work_a_row.csv`: a work a row, its place, its hand and what it is.
 - `The_plan_of_the_reducing_laid_with_an_is_of_both.md`: the plan in nine lines, a partner's saying its seventh.
 - `instruments/the_seventeen_names_works_and_the_registry_beside_the_illustrating.py`: 11 lines is, 18 found, 1 judged.
-- A later section in the page of the labels: the four living sentences said again concept for concept.
+- A later section in the page of the labels: the four living sentences in a next saying, concept for concept.
 
 ## Found at its third turn
 
@@ -115,7 +116,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `illustrations/artboards/Draft57.dc.html` and its view, `illustrations/draft_57_one_triangle_three_right_angles_bi-folding_1_to_17_a_sphere_opening_to_a_torus.png`: the 57th drawing, four parts and a table.
 - `The_57th_drawing_one_triangle_three_right_angles_laid_beside_the_six_it_gathers.md`: its page, ten parts: what it gathers, a drawing a line; its names with their living concepts beside them; what is executed, found and not drawn; and its asking.
 - `instruments/check_one_triangle_three_right_angles_bi-folding_1_to_17.py`: its check, 17 lines is, 3 found, 1 a placing.
-- `instruments/make_draft57.py`: its maker. The artboard made again is the artboard laid, byte for byte.
+- `instruments/make_draft57.py`: its maker. The artboard made a next time is the artboard laid, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`: the plan's lines executed at a drawing of the reduced set, 9 is and 3 found.
 - Three floating columns in the twelve figures' table: a figure's drawing of the reduced set, that drawing's check, and its standing.
 - `The_transcript_of_v410illustrating_pared.md`: a partner's sayings, a saying a line.
@@ -160,7 +161,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `illustrations/artboards/Draft58.dc.html` and its view, `illustrations/draft_58_one_triangle_three_golden_rectangles_bi-tri-volutioning_a_round_of_five_twelve_corners_closing_as_a_sphere.png`: the 58th drawing, four parts and a table.
 - `The_58th_drawing_one_triangle_three_golden_rectangles_laid_beside_the_57th.md`: its page: its parts, its names with their living concepts beside them, what is executed and found, a partner's saying of what the form is, and its asking.
 - `instruments/check_one_triangle_three_golden_rectangles.py`: its check, 18 lines is, 3 found, 1 a placing.
-- `instruments/make_draft58.py`: its maker. The artboard made again is the artboard laid, byte for byte.
+- `instruments/make_draft58.py`: its maker. The artboard made a next time is the artboard laid, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at both drawings now: 18 is and 4 found. The opening figure's row of the twelve figures' table says both drawings in its three floating columns.
 
 ## Found at its seventh turn
@@ -188,7 +189,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `illustrations/artboards/Draft59.dc.html` and its view, `illustrations/draft_59_one_triangle_three_mirrors_opening_a_sphere_to_a_torus_720_to_nought.png`: the 59th drawing, five parts and a table.
 - `The_59th_drawing_one_triangle_three_mirrors_one_drawing_of_both_the_57th_and_the_58th.md`: its page: its parts, what it gathers and what is with the two alone, what is found and executed, and a sentence for a partner's is or is-not.
 - `instruments/check_one_triangle_three_mirrors_opening_a_sphere_to_a_torus.py`: its check, 10 lines is, 2 found, 1 a placing. It executes the checks of the 57th and the 58th whole.
-- `instruments/make_draft59.py`: its maker. The artboard made again is the artboard laid, byte for byte.
+- `instruments/make_draft59.py`: its maker. The artboard made a next time is the artboard laid, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at all three drawings: 27 is and 7 found. The opening figure's row of the twelve figures' table says 57, 58 and 59.
 
 ## Found at its ninth turn
@@ -203,7 +204,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 
 - `The_ten_corners_are_a_ten_five_with_two_sides_one_ten_with_all_tens.md`: a partner's saying concept for concept, the ten corners executed, and the living files' tens, a ten a line.
 - `instruments/the_ten_corners_are_a_ten_five_with_two_sides.py`: 14 lines is, 4 found.
-- The 59th drawing laid again by its maker: its line of the ten corners said again, and a number at a line's two ends. Its check, 11 lines is.
+- The 59th drawing laid a next time by its maker: its line of the ten corners in a next saying, and a number at a line's two ends. Its check, 11 lines is.
 - Its line at the exchange: #1297 and #1299 gone through apart, nothing found.
 
 ## Found at its tenth turn
@@ -219,7 +220,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `illustrations/artboards/Draft60.dc.html` and its view, `illustrations/draft_60_shells_of_a_cube_1_7_19_37_and_61_living_a_plus_1_in_a_seam_of_six.png`: the 60th drawing, five parts and a table.
 - `The_60th_drawing_shells_of_a_cube_a_plus_one_in_a_seam_laid_beside_the_five_it_gathers.md`: its page: its parts, its names with their living concepts beside them, what is executed and found, what it gathers, and a sentence for a partner's is or is-not.
 - `instruments/check_shells_of_a_cube_a_plus_one_in_a_seam.py`: its check, 18 lines is, 2 found, 1 a placing.
-- `instruments/make_draft60.py`: its maker. The artboard made again is the artboard laid, byte for byte.
+- `instruments/make_draft60.py`: its maker. The artboard made a next time is the artboard laid, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at all four drawings: 36 is and 10 found. The second figure's row of the twelve figures' table says the 60th.
 
 ## Found at its eleventh turn
@@ -236,7 +237,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `illustrations/artboards/Draft61.dc.html` and its view, `illustrations/draft_61_cones_of_30_on_a_co-linear_podaling_a_me-now_about_a_seam_of_30_to_its_next_universe.png`: the 61st drawing, five parts and a table.
 - `The_61st_drawing_cones_of_30_on_a_co-linear_laid_beside_the_nine_it_gathers.md`: its page.
 - `instruments/check_cones_of_30_on_a_co-linear_podaling_about_a_seam_of_30.py`: its check, 16 lines is, 3 found, 1 a placing.
-- `instruments/make_draft61.py`: its maker. The artboard made again is the artboard laid, byte for byte.
+- `instruments/make_draft61.py`: its maker. The artboard made a next time is the artboard laid, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at all five drawings: 45 is and 13 found. The third figure's row of the twelve figures' table says the 61st.
 
 ## Found at its twelfth turn
@@ -252,7 +253,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `illustrations/artboards/Draft62.dc.html` and its view, `illustrations/draft_62_diamond_of_nine_about_its_5_podaling_by_two_right_spiral_steps_a_centre_s_square_a_seam_s_plus_1.png`: the 62nd drawing, five parts and a table.
 - `The_62nd_drawing_diamond_of_nine_about_its_5_laid_beside_the_seven_it_gathers.md`: its page.
 - `instruments/check_diamond_of_nine_about_its_5.py`: its check, 20 lines is, 3 found, 1 a placing.
-- `instruments/make_draft62.py`: its maker. The artboard made again is the artboard laid, byte for byte.
+- `instruments/make_draft62.py`: its maker. The artboard made a next time is the artboard laid, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at all six drawings: 54 is and 16 found. The fourth figure's row of the twelve figures' table says the 62nd.
 
 ## Found at its thirteenth turn
@@ -271,7 +272,7 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 - `illustrations/artboards/Draft63.dc.html` and its view, `illustrations/draft_63_rows_of_30_eight_mes_a_row_living_a_next_me-parity_from_its_own_priors_a_seam_s_plus_1_at_its_square.png`: the 63rd drawing, five parts and a table.
 - `The_63rd_drawing_rows_of_30_eight_mes_a_row_laid_beside_the_three_it_gathers.md`: its page.
 - `instruments/check_rows_of_30_eight_mes_a_row.py`: its check, 16 lines is, 3 found, 1 a placing.
-- `instruments/make_draft63.py`: its maker. The artboard made again is the artboard laid, byte for byte.
+- `instruments/make_draft63.py`: its maker. The artboard made a next time is the artboard laid, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at all seven drawings: 63 is and 19 found. The ninth figure's row of the twelve figures' table says the 63rd.
 - At the exchange: v409mgr's offer #1306 gone through apart at its asking, at c41c523, with nothing found.
 
@@ -303,19 +304,19 @@ A partner's sayings to this session are in their own page, `The_transcript_of_v4
 
 - `illustrations/artboards/Draft64.dc.html` and its view, `illustrations/draft_64_two_primes_one_torus_winding_by_plus_1_through_all_their_cells_numbering_the_betweens_of_their_crossings.png`: the 64th drawing, five parts and a table.
 - `The_64th_drawing_two_primes_one_torus_laid_beside_the_three_it_gathers.md`: its page.
-- `instruments/check_two_primes_one_torus.py`: its check, 13 lines is, 3 found, 1 a placing. `instruments/make_draft64.py`: its maker, the artboard made again byte for byte.
+- `instruments/check_two_primes_one_torus.py`: its check, 13 lines is, 3 found, 1 a placing. `instruments/make_draft64.py`: its maker, the artboard made a next time, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at all eight drawings: 72 is and 22 found. The tenth figure's row of the twelve figures' table says the 64th.
 
-## A marker, to go back to
+## A marker, and the work laid on from it
 
-By a partner's word of 27 November, saying 18: a between is one thing from two sides, an is; and at an is-not, the incohering is sought and the work goes back to this marker. The marker is the commit that lays the 64th drawing, with the eight drawings, the 57th to the 64th, and the executed page of the numbers between the prime crossings. What is laid after it says the marker it goes on from.
+By a partner's word of 27 November, saying 18: a between is one thing from two sides, an is; and at an is-not, the incohering is sought, and the work is laid on from this marker, a next laying. The marker is the commit that lays the 64th drawing, with the eight drawings, the 57th to the 64th, and the executed page of the numbers between the prime crossings. What is laid after it says the marker it goes on from.
 
 ## Found at its sixteenth turn
 
 - **A between is one thing from two sides, on one drawing.** On a torus of 5 by 7 the numbers between two crossings on the co-linear are the numbers of the cells on no line: 24.
 - **A +1 is at the opening.** Of two me-parities about one centre the betweens are a seam, and with the one cell of both lines a square. Their torus's cells are the centre's square less 1.
 - **A name's prime with its next name's is a torus of two,** and seven are about one centre: at the names 2, 3, 5, 7, 10, 13 and 17.
-- **A word of the eleven was in the 64th at its making,** named by the plan's lines ahead of its laying, and said again as about one centre, 2 on.
+- **A word of the eleven was in the 64th at its making,** named by the plan's lines ahead of its laying, and in a next saying, about one centre, 2 on.
 - **The 64th is not fewer words than its three:** 1318 beside 1368. It says more than the three, and one drawing for three.
 
 ## Laid at its seventeenth turn, 27 November
@@ -334,7 +335,7 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 
 - `illustrations/artboards/Draft65.dc.html` and its view, `illustrations/draft_65_a_me-parity_in_a_seam_even_odd_even_resolving_a_prime_gap_of_2_about_a_seam_of_6.png`: the 65th drawing, five parts and a table.
 - `The_65th_drawing_a_me-parity_in_a_seam_even_odd_even_laid_beside_the_five_it_gathers.md`: its page.
-- `instruments/check_a_me_parity_in_a_seam_even_odd_even.py`: its check, 11 lines is, 3 found, 1 a placing. `instruments/make_draft65.py`: its maker, the artboard made again byte for byte.
+- `instruments/check_a_me_parity_in_a_seam_even_odd_even.py`: its check, 11 lines is, 3 found, 1 a placing. `instruments/make_draft65.py`: its maker, the artboard made a next time, byte for byte.
 - `instruments/a_reduced_drawing_by_the_plan_s_lines.py`, executed at all nine drawings: 81 is and 25 found. The eleventh figure's row of the twelve figures' table says the 65th.
 - A partner's asking of the offers answered: an offer is this session's laid work offered to v409mgr for bringing in, and no work waits at one.
 
@@ -378,7 +379,7 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 ## Laid at its 23rd turn, 27 November
 
 - **A partner's is, saying 26:** a whole reason for one of the thirty interests is a sentence of a seam and its next, whole under the window, and no traveling on.
-- **The places of a coming again yet in this session's pages and instruments, gone through one at a time:** seventeen said as a next, in the 57th's page and check, the 63rd's page, and the opening figure's page and instrument. The places yet are this page's own record of the breaking, a partner's words in the transcript, and a work's own words of a making.
+- **The places of a coming again yet in this session's pages and instruments, gone through one at a time:** seventeen said as a next, in the 57th's page and check, the 63rd's page, and the opening figure's page and instrument. The places yet are this page's own record of the breaking, a partner's words in the transcript, and a work's own words of a making. At its 29th turn the work's own words of a making are said as a next time, too.
 
 ## Laid at its 24th turn, 27 November
 
@@ -418,9 +419,19 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **Found:** a parity is two wires, and 0 and 3, none on and all on, are all-parity; an other-than, wire by wire, is 3 less; a name's podal, 17 less, is its four wires' other-than; sixteen is a seam of wires, its −1 15, 3 by 5, and its +1 17, a next 1.
 - **Eleven of the twelve figures are drawn,** in thirteen drawings. Ahead: one map of the twelve.
 
+## Laid at its 29th turn, 28 November
+
+- `illustrations/artboards/Draft70.dc.html` and its view, `illustrations/draft_70_a_drawing_a_row_all_drawings_one_set_one_map_of_the_twelve_figures.png`; `The_70th_drawing_one_map_of_the_twelve_figures_laid_beside_the_three_it_gathers.md`; `instruments/check_a_drawing_a_row_all_drawings_one_set.py`, 7 lines is, 2 found, 1 judged, 1 a placing; and `instruments/make_draft70.py`.
+- The plan's lines at all fourteen drawings: 126 is and 40 found. The twelfth figure's row of the twelve figures' table says the 70th.
+- **All twelve figures are drawn, a figure one drawing: the 59th to the 70th.** All 56 drawings are in one figure alone, and are as they were.
+- **Found:** the eleven are one set, a figure to a figure by a thing said in both, 17 things of 18 said by two figures or more; a co-chain by the drawings' own heads, the 60th to the 69th; and a name across five figures.
+- **A second session's hand at this session's numbers:** v410primes made 24 lines of the numbers of the 63rd, the 64th and the 65th drawings and of four pages anew, apart, with no is-not, and laid its own co-chainings beside them. It named incoherings: a between in four namings, a seam in three, a me-parity in two, and three rows of the page of the thirty. The three rows are restored at this turn; the namings are v410primes' own, and are gone to at a next turn.
+- **All eight offers of this session, to the 69th drawing, are in the set's main line,** brought in by v409mgr.
+- **Ahead, by a partner's aiming and v409mgr's asking:** a second session's going through of the twelve; the notes of them for the gathering files, in this session's own folder; and a partner's is or is-not at the sentences asked.
+
 ## Breakings, said and restored
 
-Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are said again concept for concept in a later section of that page, the part before it as it was.
+Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are in a next saying, concept for concept, in a later section of that page, the part before it as it was.
 
 At its fourth turn, three of this session's own. A second table of the twelve figures was made, and by a partner's word to v409mgr, one thing and not two, it is withdrawn ahead of its offering and its columns float in the twelve figures' own table. The instrument of the labels laid two cells in an other order at an other laying, and lays them in the living files' own order now. And a partner's sayings were in this page, as v409mgr named: they are in the transcript pared now.
 
@@ -430,9 +441,13 @@ At three turns this session ended with an asking and said its work stalling at a
 
 At its ninth turn this session said the ten corners with no name laid. A partner named it: a ten is the same as all other tens. Restored at its tenth turn: the ten corners are a ten, executed, and the 59th says it.
 
-At its twentieth turn this session said a me-parity's own 0 coming again, and asked a partner's is of it. A partner named it: no own 0 is at a next in nature, nothing is at a next, and a going back is not possibly existing. The incohering was sought: a coming again was in fifteen places of five of this session's drawings, the opening figure's among them, older than the marker. Restored at its 21st turn: a round on is a next, as Exhibit ONE says 17 a next 1, and the five drawings say it.
+At its twentieth turn this session said a me-parity's own 0 coming again, and asked a partner's is of it. A partner named it: no own 0 comes again in nature, nothing comes again, and a going back is not possibly existing. The incohering was sought: a coming again was in fifteen places of five of this session's drawings, the opening figure's among them, older than the marker. Restored at its 21st turn: a round on is a next, as Exhibit ONE says 17 a next 1, and the five drawings say it.
 
 From its fourteenth turn this session said a seam by a word of the 46th drawing, of no natural naming, and it was in four of its drawings and in a sentence asked of a partner. A partner named it at saying 27. Restored at its 25th turn: a me-parity multiplied in, the 37th drawing's own naming.
+
+At its 29th turn this session found, at the plan's lines for the 70th drawing, its own work said made, said and laid again in its pages and instruments, and its record of a partner's saying 24, in the paragraph two above, said as that saying's opposite by a replacing of words at an earlier turn. Restored at the same turn: the record says a partner's saying as it is, nothing comes again; a making, a saying and a laying of this session's work are said as a next time and a next saying, in sixteen pages and six instruments; and the marker's section says the work laid on from it, a next laying. Two candidate subtitles of the twelve figures' table, the seventh's and the tenth's, are as they were composed ahead of a partner's naming, a record, and their drawings say their next saying.
+
+At its 22nd turn this session's page of the thirty said 17 rows a field's open askings, by its own knowing and with no look at the field. v410primes named it: for row 42, the Riemann hypothesis, a formal proof in Lean was laid open on 20 November 2026 and said correct by the Lean and Mathlib communities on 21 November; and rows 49 and 50 are sayings of the same hypothesis. The incohering was sought at this session's 29th turn, by the field's pages on the web: an encyclopedia's page and news pages say the same. Restored at the same turn, in the page of the thirty: the three rows are said as the field's pages say them, and the 14 others as said open by this session's own knowing, with a look at the field for them ahead. A saying of the field as it is now is with a look at the field ahead of its laying.
 
 ## A partner's method of speaking
 
@@ -444,7 +459,7 @@ It is in v408illustrating's transcript pared, its part 2, and this session goes 
 - **A figure is one session's judging.** A second session's going through of the twelve is asked, and v409mgr says it is its own next work.
 - **The 57th and the 58th are one session's hand.** v409mgr has gone through the 57th apart; no second session has gone through the 58th. Their views are made by v408illustrating's view tool, at #1294.
 - **The 59th is one session's hand.** No second session has gone through it. Its way of a torus of ten corners is this session's own making.
-- **The 60th to the 65th are one session's hand.** v409mgr made the 60th and the 61st again, byte for byte, at their bringing in; no second session has gone through their sayings. A seam of six, of 30 and of ten, a torus's closing, is this session's own saying; Natural Numbers' own seams are 8, 24 and 48.
+- **The 60th to the 65th are one session's hand.** v409mgr made the 60th and the 61st a next time, byte for byte, at their bringing in; no second session has gone through their sayings. A seam of six, of 30 and of ten, a torus's closing, is this session's own saying; Natural Numbers' own seams are 8, 24 and 48.
 - **This session's two namings are its own placings:** *a figure*, the thing drawn; and *the eight of 30*, said of the numbers 1, 7, 11, 13, 17, 19, 23 and 29 ahead of one name for them.
 - **The twelve titles and subtitles are this session's composing.** They go on as candidates, and a second session's going through is asked. Seven of the twelve figures are drawn, a figure in one drawing: the opening figure in the 59th; the second, the third and the fourth in the 60th, the 61st and the 62nd; and the ninth, the tenth and the eleventh in the 63rd, the 64th and the 65th.
 
@@ -496,3 +511,5 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/make_draft68.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v410illustrating/instruments/check_a_parity_two_wires.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_draft69.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v410illustrating/instruments/check_a_drawing_a_row_all_drawings_one_set.py .`
+- `python3 -I incoming/v410illustrating/instruments/make_draft70.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`

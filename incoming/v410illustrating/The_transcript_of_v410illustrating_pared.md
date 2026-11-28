@@ -8,7 +8,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 
 - It is a record of the conversation. No authority is in a saying of it: by a partner's own word no wording is an authority, and a living concept is said concept for concept.
 - A saying is as a partner typed it. A slash is between the lines of one message.
-- With the opening saying a partner gave v408illustrating's closing reply. It is at that session's own pages, and is not laid again.
+- With the opening saying a partner gave v408illustrating's closing reply. It is at that session's own pages, and is not laid a next time here.
 - No email, no link of a working document and no account name is in it.
 
 ## 2 A partner's sayings
@@ -43,6 +43,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - *conitnue* · saying 28
 - *continue* · saying 29
 - *continue* · saying 30
+- *continue* · saying 31
 
 ## 3 A partner's method of speaking, as this session goes by it
 

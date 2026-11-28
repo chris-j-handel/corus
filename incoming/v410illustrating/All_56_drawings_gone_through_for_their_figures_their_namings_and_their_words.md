@@ -82,7 +82,7 @@ The numbers cohere and the names part. A way from one of these drawings to an ot
 
 ## What this going through is not
 
-- **It is no receiving, and no sorting again.** All 56 are candidates as they were.
+- **It is no receiving, and no next sorting.** All 56 are candidates as they were.
 - **A word numbered is no sentence judged.** A place of *turn*, *place* or *self* is a place to go through. *A place is a me* is the 47th's own sentence, and a natural naming at its saying.
 - **A figure is judged, by one session.** A second session's going through of the twelve is asked.
 - **A word in no living file is not by that a word of no natural naming.** A partner's newer names are among them, ahead of the living files.
@@ -94,4 +94,4 @@ From the repository's root. Until #1294 is brought in, the second path is a work
 
 `python3 -I incoming/v410illustrating/instruments/all_56_drawings_their_figures_their_namings_and_their_words.py . THE_ROOT_WITH_V408ILLUSTRATING THE_NEXT_VERSION`
 
-With `--lay` it writes the two tables again. With no second path, and v408illustrating's folder not at the root, it says its usage and ends.
+With `--lay` it writes the two tables a next time. With no second path, and v408illustrating's folder not at the root, it says its usage and ends.

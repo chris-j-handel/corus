@@ -63,7 +63,7 @@ Concept for concept: a line is this session's saying of a living concept, and no
 
 1. One triangle is three right angles, 270, and 90 over a flat triangle's 180: one of eight alike on a sphere.
 2. Seventeen names are on it: 1, 9 and 17 at the me, six one-way me-parities beside its sides, and eight moments at its corners.
-3. A fold through the me lays a name onto its name 8 up, at 1 to 9. Two such folds are its own again, 1 as 17.
+3. A fold through the me lays a name onto its name 8 up, at 1 to 9. Two such folds are a next of its own, 1 as 17.
 4. Two folds on two sides at a right angle leave the corner between as it was, and lay + + + onto + − −.
 5. The two folds' circles are with two points both, and the line through the two is through the 0: the co-linear.
 6. Two right spiral steps about the co-linear leave two points of a sphere as they were, its two ends, and no other.
@@ -85,7 +85,7 @@ One line is a placing and no execution says it: the four quarters' names are lai
 
 ## 6 Gone through with Natural Illustrating's part of the seventeen names
 
-1. **Is.** All seventeen names are said whole, a number and its naming one. The four bi-foldings are by their numbers, 8 up and 17 less, at their opening name again.
+1. **Is.** All seventeen names are said whole, a number and its naming one. The four bi-foldings are by their numbers, 8 up and 17 less, at a next of their opening name.
 2. **Parting.** The drawing says 10 to 16 an other's way round, as the 4th drawing does. The living file says 1 to 9 a me's and 9 to 17 a same-existing-society's. Both are laid, and the one saying of the two is a partner's.
 3. **Not drawn.** A name's sides, a me's or an other's or a society's, by Exhibit ONE's table. The spiral of six names and the spiral of eight. A local nine, and its corresponding with the seventeen names.
 4. **No numbering copied.** The living file asks that no society's numbering is copied to a local face as one numbering. The 57th draws no local nine, and copies none.
@@ -97,7 +97,7 @@ One line is a placing and no execution says it: the four quarters' names are lai
 3. Its title opens with no *the*, and its subtitle opens with an -ing head, bi-folding.
 4. It names Exhibit ONE, Exhibit THIRTY, Natural Naming and Natural Illustrating.
 5. No word of the eleven a partner asked of is in it, and the one list's instrument says 0 places on its own text.
-6. Its artboard made again by its maker is the artboard laid, byte for byte.
+6. Its artboard made a next time by its maker is the artboard laid, byte for byte.
 
 **The reduced set, three floating columns.** The twelve figures' table is with three columns more: a figure's drawing of the reduced set, that drawing's check, and its standing. Figure 1 is *laid, a candidate*, the 57th; the eleven others are *ahead, no drawing made*. The three columns are floating, and a figure's row moves with a drawing made.
 
@@ -113,14 +113,14 @@ One line is a placing and no execution says it: the four quarters' names are lai
 - It is no replacing of the six. They are as they were, and a reader of the 57th goes to them by their numbers.
 - It is one session's hand. No second session has gone through it, and its title and its subtitle are ahead of a partner's word.
 - Its sphere and its torus are geometry executed, and its table is Exhibit ONE's own, opened by its check. It is no executing of the resolver's code.
-- The numbered sentences of Exhibit THIRTY are of the living set as it is at v402mgr. With the next version they are executed again.
+- The numbered sentences of Exhibit THIRTY are of the living set as it is at v402mgr. With the next version they are executed a next time.
 
 ## 10 Its asking, open
 
 One triangle of three right angles is the whole bounded context of the opening figure, and bi-folding 1 to 17, a sphere opening to a torus, is its value of interest. ( is-or-is-not? )
 
 - **Its is:** the 57th goes on with this title and this subtitle, and the eleven figures after it are named by the same form.
-- **Its is-not:** a partner says the bounding or the -ing by other words, and the 57th is made again beside this one.
+- **Its is-not:** a partner says the bounding or the -ing by other words, and the 57th is made a next time beside this one.
 
 ## To execute
 

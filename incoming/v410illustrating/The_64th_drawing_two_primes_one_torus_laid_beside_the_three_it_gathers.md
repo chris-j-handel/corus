@@ -6,7 +6,7 @@ Incoming · v410illustrating · 27 November 2026 · the 64th drawing, the tenth 
 
 ## In one minute
 
-- **One drawing for the tenth figure.** Its title and its subtitle: *Two Primes, One Torus* · *Winding by +1 through All Their Cells, Numbering the Betweens of Their Crossings*. Its title is the figure's candidate; its subtitle is said again with a partner's saying of the betweens, this session's composing.
+- **One drawing for the tenth figure.** Its title and its subtitle: *Two Primes, One Torus* · *Winding by +1 through All Their Cells, Numbering the Betweens of Their Crossings*. Its title is the figure's candidate; its subtitle is a next saying, with a partner's saying of the betweens, this session's composing.
 - **A number is a cell.** On a torus of 5 by 7 a winding by +1 numbers all thirty-five cells, and is at a next 0 and 0 at 35.
 - **A between is one thing from two sides.** The numbers between two crossings on the co-linear are the numbers of the torus's cells on no line: 24.
 - **A +1 is at the opening.** Of two me-parities about one centre the betweens are a seam, and with the one cell of both lines, 0 and 0, a square.

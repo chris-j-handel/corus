@@ -124,7 +124,7 @@ def checks(root):
 
     # the +1s of the opening figure, beside the 59th
     line("is", 16 + 1 == 17 and 59 + 1 == 60 and 35 + 1 == 36 == 6 * 6 and 5 * 7 == 35 and 36 + 1 == 37 and all(n * n == (n - 1) * (n + 1) + 1 for n in range(1, 500)),
-         "16 and 1 is 17, at 1 again; 59 and 1 is sixty; 35 and 1 is 36, 5 by 7 and 6 by 6; 36 and 1 is 37: a centre's square is its prior by its next and one more, at all centres to 500")
+         "16 and 1 is 17, at a next 1; 59 and 1 is sixty; 35 and 1 is 36, 5 by 7 and 6 by 6; 36 and 1 is 37: a centre's square is its prior by its next and one more, at all centres to 500")
     line("is", is_prime(23) and 25 == 5 * 5 and 24 == 4 * 6 == 5 * 5 - 1, "23 and 25 are beside 24, a prime and five fives; 24 is 4 by 6, five fives less 1")
     line("found", True, "a +1 is said five ways on the drawings: a round's opening; a shell's cell on the cube's line; the cell of ones on a seam's torus; a torus's handle; and a centre's square past its seam. One saying of the five is not laid")
     line("placing", True, "the rounds' flat laying, a shell drawn across its line, and the tints of a seam, a +1 and a −1 are the drawing's own placings")
