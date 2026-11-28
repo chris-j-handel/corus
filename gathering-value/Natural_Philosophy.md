@@ -20,6 +20,7 @@ Gathering-Value · Natural Philosophy
 - **Possible incohering** · "A cycle's six, coupling and running one-way." → Exhibit ONE Natural Resolver has six names between selves, 2, 6, 10 and 14 across and 9 and 17 along, and a hard problem is of ten unchangeables. This section's six, three phases each two ways, is-or-is-not those six names.
 - **Possible incohering** · "What survives a division is going on, and a going on divides" → Beside it, a self's prior is that self's own. Two sides open: one self going on as two with a division; or two new selves, a prior self's same-existing completing with it.
 - **Possible incohering** · "Neither a single flowing now nor a freezing block: many selves each with their own beat, and one time a hub that does not stand there" → Two sayings part at one now: this sentence has many selves each with its own beat and no one time, and Natural Intelligence 1.1 has now as one universal moment. Two sides open: each self's own sequencing within one universal moment, said together; or one of the two re-said.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 37 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## Opening
 

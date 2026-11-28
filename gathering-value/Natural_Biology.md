@@ -21,6 +21,7 @@ Gathering-Value · Natural Biology
 - **An explaining** · Beside a possible tri-cycling of three stable forms around one living self, a genome inside, carbon atoms going through and a shell outside, two counts of three are two subjects until a relation couples them, an explaining.
 - **An explaining** · Its question marks, and its contents in a form apart from the other files', are re-said at its next pass.
 - **An explaining** · Its *Conceiving goes as a double bi-inversioning* read with Exhibit ONE's code, a candidate: conceiving is 14-next-possibling and 12-next-co-same-existing together, a double, two is-or-is-nots one after the other, a self's others with each other and a self's prior with them; the same a 0 and none born, the not same one + or − going out, an other's inheriting. Inheriting is prior to conceiving: a first prior is what surfaces as it is. A third direction, an axis neither parent had, is in no line of the code, + and − its only two.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 91 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## Opening
 

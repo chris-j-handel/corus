@@ -17,6 +17,7 @@ Gathering-Value · Natural Explaining
 - **An explaining** · Forms made to look structured leave: an opening sentence required in each file, a front announcing itself with numbers of its own, a note addressed to the writer, a file ending on work to come.
 - **An explaining** · Floating neutralling come as dead structure: language narrowed until a sentence explains worse than ordinary speaking, noun chains among it, is re-said in plain natural explaining.
 - **An explaining** · An observing sentence has same-existing: *A cell dividing is one prior-existing self and two now-existing selves* has no same-existing, and is re-said with the self same-existing through its dividing.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 12 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## ONE · OBSERVING A FILE
 
