@@ -108,7 +108,7 @@ if __name__ == "__main__":
     line("is", (len(tc), len(ts), len(torus)) == (10, 30, 20) and tnum == 0 and set(ts.values()) == {2} and one_piece(torus) and with_a_hand(torus) and len(set(torus)) == 20,
          "through the opening, ten triangles from rim to rim, a corner to two corners it was not beside: ten corners, 30 sides and 20 triangles, a side with two triangles: 10 less 30 and 20 is nought, a torus")
     line("is", set(tat.values()) == {6} and 10 * short(6) == 0 and 10 * 6 == 20 * 3 == 30 * 2 == 60,
-         "six triangles to a corner, at all ten: six of 60 are a whole round, nought short: a torus at nought; and sixty three ways again")
+         "six triangles to a corner, at all ten: six of 60 are a whole round, nought short: a torus at nought; and sixty, three ways")
     line("is", len(band) == 10 and len(tube) == 10 and all(sum(1 for t in band if i in t) == 3 and sum(1 for t in tube if i in t) == 3 for i in tc),
          "ten triangles are outward, of the sphere, and ten inward, through the opening; a corner is with three of the outward and three of the inward")
 

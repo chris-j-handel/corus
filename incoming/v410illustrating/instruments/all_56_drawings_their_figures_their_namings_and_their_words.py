@@ -4,7 +4,7 @@ Usage, from the repository's root:
   python3 -I incoming/v410illustrating/instruments/all_56_drawings_their_figures_their_namings_and_their_words.py . THE_ROOT_WITH_V408ILLUSTRATING [THE_NEXT_VERSION] [--lay]
 
 The 40th to the 56th drawings are v408illustrating's, in its offer #1294. Until that offer is brought in, the second
-path is a worktree of its head, and with it brought in the second path is the root again:
+path is a worktree of its head, and with it brought in the second path is the root, as with one path:
   git fetch --depth=60 origin refs/pull/1294/head:refs/remotes/pull/1294
   git worktree add ../v408illustrating_at_its_wrap refs/remotes/pull/1294
 The third path is a worktree of the next version, for its files' words; with none, that column is not said.

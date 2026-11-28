@@ -7,7 +7,7 @@ Incoming · v410illustrating · 27 November 2026 · the 60th drawing, the second
 ## In one minute
 
 - **One drawing for the second figure.** The 7th, the 8th, the 40th, the 41st and the 50th drawings are one figure's five: rounds of six about a 0, and a cube's shells. The 60th says the figure in one drawing, by a partner's aiming of the +1s.
-- **Its title and its subtitle:** *Shells of a Cube, 1, 7, 19, 37 and 61* · *Living a +1 in a Seam of Six, a Round Opening beside Its Closing*. Its title is the figure's candidate; its subtitle is said again by a partner's aiming, this session's composing.
+- **Its title and its subtitle:** *Shells of a Cube, 1, 7, 19, 37 and 61* · *Living a +1 in a Seam of Six, a Round Opening beside Its Closing*. Its title is the figure's candidate; its subtitle is a next saying, by a partner's aiming, this session's composing.
 - **A seam, and its +1.** A round of six closes on the me's line, a seam: 6, 18, 36 and 60. Its next round opens one on, a +1: 1, 7, 19, 37 and 61.
 - **A cube's shells are a seam and one more,** the one on the cube's line. Five shells are a cube of 5: five on its line, and 120 about it.
 - **On a torus of a seam's primes the +1 is crossed by none of them.** A seam of six is a torus of 2 by 3, and a prime past 3 is at its +1 or at its −1.

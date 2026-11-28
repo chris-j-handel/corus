@@ -87,7 +87,7 @@ Said by a partner on 27 November as the drawing was made, and laid here concept 
 3. Its title opens with no *the*, and its subtitle opens with an -ing head, bi-tri-volutioning.
 4. All seventeen names are said whole on it, and it names Exhibit ONE, Exhibit THIRTY, Natural Naming and Natural Illustrating.
 5. No word of the eleven a partner asked of is in it, and the one list's instrument says 0 places on its own text.
-6. Its artboard made again by its maker is the artboard laid, byte for byte.
+6. Its artboard made a next time by its maker is the artboard laid, byte for byte.
 
 **Touched of the plan.** The plan's opening line says one drawing a figure. The opening figure is with two drawings now, the 57th and the 58th. The twelve figures' table says both in the opening figure's row, in its three floating columns. By the aiming, fewer drawings carrying more value, one drawing of both is made beside the two.
 
@@ -97,7 +97,7 @@ Said by a partner on 27 November as the drawing was made, and laid here concept 
 - It is no method of a prime's existing. The round of five is given to its form.
 - How all seventeen names lie on the three rectangles is not drawn. Across, along and both are laid for eight names, as the living files say them; for nine names neither word is laid on it.
 - A partner's saying of an atom's surface is not executed, and no drawing of an atom is on it.
-- Its numbered sentences of Exhibit THIRTY are of the living set at v402mgr. With the next version they are executed again.
+- Its numbered sentences of Exhibit THIRTY are of the living set at v402mgr. With the next version they are executed a next time.
 - Its title and its subtitle are this session's composing, candidates.
 
 ## Its asking, and nothing waiting at it

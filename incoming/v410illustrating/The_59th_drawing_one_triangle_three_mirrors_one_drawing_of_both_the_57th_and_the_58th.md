@@ -41,7 +41,7 @@ Incoming · v410illustrating · 27 November 2026 · the 59th drawing, the openin
 ## 3 Found, and laid on the drawing
 
 1. **Three lines for one opening, not one yet.** The 3rd drawing opens its torus along the me's line. The 5th opens a sphere along the co-linear. Here a sphere is opened along a line of five: 31.72 from the me's line, at a right angle to the co-linear, on the mirror the co-linear is at a right angle to.
-2. **Two tori of patches, not laid onto one another.** Sixteen patches of four sides, four to a corner; and twenty triangles, six to a corner. Both are at nought. The ten corners are a ten, five lines with two ends: one ten with all tens, as Natural Numbers says. This line said no name on the ten corners at the 59th's laying; a partner named it, and it is said again.
+2. **Two tori of patches, not laid onto one another.** Sixteen patches of four sides, four to a corner; and twenty triangles, six to a corner. Both are at nought. The ten corners are a ten, five lines with two ends: one ten with all tens, as Natural Numbers says. This line said no name on the ten corners at the 59th's laying; a partner named it, and a next saying of it is laid.
 3. **The round of five is given.** Its number is φ, no whole number, and no fold of two makes it.
 4. **A partner's saying of what this form is, not executed.** The stable form between of an atom's surface, from the fracturing of an exhausting stable form: societies of atom mes bi-tunneling, at all-parity and light's rate.
 5. **With the 57th and the 58th, as they were:** what part 2 of this page says in its last columns.
@@ -67,7 +67,7 @@ One line is a placing: the flat layings, their tints, and the numbers 1 to 5 on 
 3. Its title opens with no *the*, and its subtitle opens with an -ing head, opening.
 4. All seventeen names are said whole on it, and it names Exhibit ONE, Exhibit THIRTY, Natural Naming and Natural Illustrating.
 5. No word of the eleven a partner asked of is in it, and the one list's instrument says 0 places on its own text.
-6. Its artboard made again by its maker is the artboard laid, byte for byte.
+6. Its artboard made a next time by its maker is the artboard laid, byte for byte.
 
 **The plan's opening line is as it was:** one drawing a figure. The opening figure's one drawing is the 59th, and the 57th and the 58th are the two it gathers. The twelve figures' table says all three in the opening figure's row.
 

@@ -90,7 +90,7 @@ It is a working view and no drawing of the set: no number and no artboard are it
 A plan is a reply, and these are laid in no plan until an is of both.
 
 1. The 58th drawing, beside the 57th: the three golden rectangles on the opening figure's three mirrors, the one triangle in fifteen, its corners of five and of three, the opening figure five ways, and the seventeen names on it as Natural Naming lays them.
-2. The cones of 30 and the rows of 30, figures of the twelve, are gone through again beside it: 30 is 2, 3 and 5 multiplied, the primes of a sphere's stable forms.
+2. The cones of 30 and the rows of 30, figures of the twelve, are gone through a next time beside it: 30 is 2, 3 and 5 multiplied, the primes of a sphere's stable forms.
 3. A prime from 7 on is drawn by winding, a number of mes along a torus.
 
 ## 9 What it is not
