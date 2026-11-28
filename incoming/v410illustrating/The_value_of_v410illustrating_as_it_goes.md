@@ -33,7 +33,8 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 22nd turn:** a partner's asking of the thirty interests in the prime numberings not resolving, gone to: the table's own words of the thirty, and a window under a square, executed; and the sweep of this session's pages for a coming again.
 - **Laid at its 24th turn:** the 66th drawing, the eighth figure of twelve: *Living Parities of the Numbers* · *Multiplying In a Prime as One Other-Than, a Seam and Its Next a − and a +*, a candidate beside the three drawings it gathers.
 - **Laid at its 25th turn:** a breaking named by a partner, a word of no natural naming said of a seam, restored: a me-parity multiplied in, the 37th drawing's own naming, in four drawings, the checks and the pages.
-- **Ten drawings are made, the 57th to the 66th,** and no drawing, check or record of an other session is written in.
+- **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
+- **Eleven drawings are made, the 57th to the 67th,** and no drawing, check or record of an other session is written in.
 
 ## The aiming, concept for concept
 
@@ -392,6 +393,14 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **The sentence, in natural naming:** a seam with its next me-parity multiplied in is its next seam, and its other-than: a − for a +, or a + for a −.
 - The plan's lines at all ten drawings: 90 is and 28 found.
 
+## Laid at its 26th turn, 28 November
+
+- `illustrations/artboards/Draft67.dc.html` and its view, `illustrations/draft_67_a_me_and_beside_it_an_other_observing_what_surfaces_from_an_other.png`; `The_67th_drawing_a_me_and_beside_it_an_other_laid_beside_the_two_it_gathers.md`; `instruments/check_a_me_and_beside_it_an_other.py`, 7 lines is, 3 found, 1 a placing; and `instruments/make_draft67.py`.
+- The plan's lines at all eleven drawings: 99 is and 31 found. The fifth figure's row of the twelve figures' table says the 67th.
+- **Found:** a me giving a 0 is same-existing, by v406Reiman's cell; a round of eight mes is sixteen moments, and the 17th a next 1; a round's moments are twice the mes at an even round, and four by the mes at an odd round; a coupling is in two moments.
+- **A partner's saying 23, of a 0,** is laid beside the cell's own line, with no meaning said of it. This session's going to it by a number's own 0, at its twentieth turn, was an is-not.
+- **Nine of the twelve figures are drawn.** Ahead: a path of mes; a parity with two wires; and one map of the twelve.
+
 ## Breakings, said and restored
 
 Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are said again concept for concept in a later section of that page, the part before it as it was.
@@ -464,3 +473,5 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/the_thirty_interests_and_a_window_under_a_square.py .`
 - `python3 -I incoming/v410illustrating/instruments/check_living_parities_of_the_numbers.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_draft66.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v410illustrating/instruments/check_a_me_and_beside_it_an_other.py .`
+- `python3 -I incoming/v410illustrating/instruments/make_draft67.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
