@@ -31,7 +31,8 @@ REDUCED = {57: (1, [1, 2, 3, 4, 5, 6], "make_draft57.py", "check_one_triangle_th
            64: (10, [43, 45, 48], "make_draft64.py", "check_two_primes_one_torus.py"),
            65: (11, [49, 52, 53, 54, 55], "make_draft65.py", "check_a_me_parity_in_a_seam_even_odd_even.py"),
            66: (8, [36, 37, 39], "make_draft66.py", "check_living_parities_of_the_numbers.py"),
-           67: (5, [25, 26], "make_draft67.py", "check_a_me_and_beside_it_an_other.py")}
+           67: (5, [25, 26], "make_draft67.py", "check_a_me_and_beside_it_an_other.py"),
+           68: (6, [27, 28, 32, 33, 34, 47, 51], "make_draft68.py", "check_a_path_of_mes_a_row_a_moment.py")}
 # a drawing's head line: how it opens, and what it says on its own face
 HEAD = {57: ("57 · figure 1 of twelve", ("it gathers the 1st to the 6th drawings", "its prior figure", "its next figures")),
         58: ("58 · beside the 57th", ("it gathers no drawing of the 56", "its prior: the 57th", "its next figures")),
@@ -43,7 +44,8 @@ HEAD = {57: ("57 · figure 1 of twelve", ("it gathers the 1st to the 6th drawing
         64: ("64 · figure 10 of twelve", ("it gathers the 43rd, the 45th and the 48th drawings", "its prior figure", "its next figures")),
         65: ("65 · figure 11 of twelve", ("it gathers the 49th and the 52nd to the 55th drawings", "its prior figure", "its next figures")),
         66: ("66 · figure 8 of twelve", ("it gathers the 36th, the 37th and the 39th drawings", "its prior figure", "its next figures")),
-        67: ("67 · figure 5 of twelve", ("it gathers the 25th and the 26th drawings", "its prior figure", "its next figures"))}
+        67: ("67 · figure 5 of twelve", ("it gathers the 25th and the 26th drawings", "its prior figure", "its next figures")),
+        68: ("68 · figure 6 of twelve", ("it gathers the 27th, the 28th, the 32nd to the 34th, the 47th and the 51st drawings", "its prior figure", "its next figures"))}
 # a drawing of a figure whole, its title and its subtitle said again for the whole: this session's composing
 WHOLE = {59: ("One Triangle, Three Mirrors", "Opening a Sphere to a Torus, 720 to Nought"),
          60: ("Shells of a Cube, 1, 7, 19, 37 and 61", "Living a +1 in a Seam of Six, a Round Opening beside Its Closing"),
@@ -53,7 +55,8 @@ WHOLE = {59: ("One Triangle, Three Mirrors", "Opening a Sphere to a Torus, 720 t
          64: ("Two Primes, One Torus", "Winding by +1 through All Their Cells, Numbering the Betweens of Their Crossings"),
          65: ("A Me-Parity in a Seam, Even, Odd, Even", "Resolving a Prime Gap of 2 about a Seam of 6, Its −1 and Its +1 Both Me-Parities"),
          66: ("Living Parities of the Numbers", "Multiplying In a Prime as One Other-Than, a Seam and Its Next a − and a +"),
-         67: ("A Me, and beside It an Other", "Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than")}
+         67: ("A Me, and beside It an Other", "Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than"),
+         68: ("A Path of Mes, a Row a Moment", "Surfacing a Me's Next, or the Other-Than of Its Now")}
 # a drawing beside a figure's own drawing, of no row of the twelve: its title and its subtitle, this session's composing
 BESIDE = {58: ("One Triangle, Three Golden Rectangles", "Bi-Tri-Volutioning a Round of Five, Twelve Corners Closing as a Sphere")}
 SAID_AGAIN = {59: "its title and its subtitle are the figure's candidate said again for the whole, this session's composing",
@@ -64,8 +67,9 @@ SAID_AGAIN = {59: "its title and its subtitle are the figure's candidate said ag
               64: "its title is the figure's candidate, and its subtitle is said again with a partner's saying of the betweens, this session's composing",
               65: "its title is the figure's candidate, and its subtitle is the candidate's with a seam's −1 and its +1 beside it, this session's composing",
               66: "its title is the figure's candidate, and its subtitle is the candidate's with a seam and its next beside it, this session's composing",
-              67: "its title is the figure's candidate, and its subtitle is the candidate's, its last word said as an other-than, this session's composing"}
-STANDING = {57: "laid, a candidate", 58: "laid beside it, a candidate, by a partner's is", 59: "laid, a candidate, one drawing of both", 60: "laid, a candidate", 61: "laid, a candidate", 62: "laid, a candidate", 63: "laid, a candidate", 64: "laid, a candidate", 65: "laid, a candidate", 66: "laid, a candidate", 67: "laid, a candidate"}
+              67: "its title is the figure's candidate, and its subtitle is the candidate's, its last word said as an other-than, this session's composing",
+              68: "its title and its subtitle are the figure's candidate, whole"}
+STANDING = {57: "laid, a candidate", 58: "laid beside it, a candidate, by a partner's is", 59: "laid, a candidate, one drawing of both", 60: "laid, a candidate", 61: "laid, a candidate", 62: "laid, a candidate", 63: "laid, a candidate", 64: "laid, a candidate", 65: "laid, a candidate", 66: "laid, a candidate", 67: "laid, a candidate", 68: "laid, a candidate"}
 ASKED = r"(?<![\w-])(?:twins?|loops?|rooms?|vaults?|rules?|distances?|apart|directions?|turn(?:s|ed|ing|ings)?|places?|sel(?:f|ves))(?![\w-])"
 FILES = ("Exhibit ONE", "Exhibit THIRTY", "Natural Naming", "Natural Illustrating")
 
