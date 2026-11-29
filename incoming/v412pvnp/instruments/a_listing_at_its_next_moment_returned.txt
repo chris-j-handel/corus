@@ -1,0 +1,22 @@
+Listings found, the given at (0, 0) and (0, 1), is laid + and is-not -: 16
+  is, is, is, is               the self listed (0, 3), moment 2: its four parities again at moments [4, 6, 8, 10]; at its next moment other
+  is, is, is, is-not           the self listed (0, 1), moment 5: its four parities again at moments [7, 9, 11, 13]; at its next moment other
+  is, is, is-not, is           the self listed (0, 1), moment 3: its four parities again at moments [5, 7, 9, 11]; at its next moment other
+  is, is, is-not, is-not       the self listed (0, 0), moment 2: its four parities again at moments [4, 6, 8, 10]; at its next moment other
+  is, is-not, is, is           the self listed (0, 1), moment 2: its four parities again at moments [4, 6, 8, 10]; at its next moment other
+  is, is-not, is, is-not       the self listed (1, 1), moment 3: its four parities again at moments [5, 7, 9, 11]; at its next moment other
+  is, is-not, is-not, is       the self listed (0, 1), moment 5: its four parities again at moments [7, 9, 13]; at its next moment other
+  is, is-not, is-not, is-not   the self listed (0, 0), moment 5: its four parities again at moments [9, 13]; at its next moment other
+  is-not, is, is, is           the self listed (0, 0), moment 4: its four parities again at moments [8, 12]; at its next moment other
+  is-not, is, is, is-not       the self listed (0, 1), moment 5: its four parities again at moments [7, 9, 13]; at its next moment other
+  is-not, is, is-not, is       the self listed (1, 1), moment 2: its four parities again at moments [4, 6, 8, 10]; at its next moment other
+  is-not, is, is-not, is-not   the self listed (0, 1), moment 3: its four parities again at moments [5, 7, 9, 11]; at its next moment other
+  is-not, is-not, is, is       the self listed (1, 0), moment 2: its four parities again at moments [4, 6, 8, 10]; at its next moment other
+  is-not, is-not, is, is-not   the self listed (0, 1), moment 2: its four parities again at moments [4, 6, 8, 10]; at its next moment other
+  is-not, is-not, is-not, is   the self listed (0, 0), moment 4: its four parities again at moments [6, 8, 12]; at its next moment other
+  is-not, is-not, is-not, is-not the self listed (0, 0), moment 2: its four parities again at moments [4, 6, 8, 10]; at its next moment other
+
+The self listed the same at all four openings at its next moment: 0 of 16 listings.
+The self listed other-than its listing at one moment or more between two listings: 64 of 64 openings.
+
+          A listing's four places: the openings (is, is), (is, is-not), (is-not, is), (is-not, is-not).
