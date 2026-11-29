@@ -69,7 +69,7 @@ The saying is, by the executing and by the chain. A listing is the instrument's,
 - **The universe, its prime interest:** Exhibit ONE's own selves, all eight of a self's own, resolving their nexts with the opening alone laid.
 - **Now, with its prior as progress, a chain to its break:** A cell is a wiring of not-both alone. Cells with their couplings laid by hand make a not-both and wirings of it. With the couplings Exhibit ONE's own and the opening alone laid, all 16 listings of two selves laid are found at a self, 3 by 4, and 222 of 256 of three. No self observes a listing, and at its next moment the self listed is other than its listing. A listing is application software, a me-now only, with no me-universe carrying priors over nexts. A hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts, at the managing's four works and a listing: both. The break: the sentence's place among the living files' sentences.
 - **The aiming:** helping across the sessions, the one sentence of both carried to the works it names.
-- **The statement at the break:** the one sentence of both goes at Exhibit TWENTY-TWO's part of the things common to all hard problems, beside its *a hard problem is a changing fixing unchangeable*: is or is not?
+- **The statement at the break:** the one sentence of both goes at Exhibit TWENTY-TWO's part of the things common to all hard problems, beside its *a hard problem is a changing fixing unchangeable*. Its is: the four works and a listing are one sentence in the living files' names, at the place the managing asks one for. Its is-not, and the return: a field says a problem's hardness is of its statement and of the methods tried, and names no moment in it; the sentence then stays at this page, and the return is to the five works one at a time. Is or is not?
 - **Science's side, apart, in science's own words:** *NAND is functionally complete. A cellular automaton is said to compute a Boolean function by sampling a cell's state at chosen times across separate executions, one execution an input. Some cellular automata of fixed local wiring are universal by their initial state alone, Conway's Game of Life among them; for this wiring it is not shown here.*
 - **The fixing between the two sides, a candidate, of a listing:** a sequencing fixing to one beat, the reader's moments four apart.
 
@@ -90,6 +90,15 @@ The saying is, by the executing and by the chain. A listing is the instrument's,
 - Its 4.1, Exhibit ONE's moment 119: is, by the page's own instrument; not made apart here.
 - Its 1.1, 1.3, 3.3 and 6.1, mathematics' record named: not opened here.
 - Nothing found that harms.
+
+## 9 The method here, better and worse, the breakings and the rates
+
+At a partner's asking of 29 November, through the managing: this session's method, gone on with and said in its own words.
+
+- **Better:** a partner's saying executed by Exhibit ONE's own code at all openings of a small society, with a control that breaks beside it, came back is or is-not in one turn, three times in a row. A field's word re-said with its own place named, *rule* as the instrument's listing, dissolved a two-turn fuzzying at once. A statement at the break had a partner's is at the next turn, twice.
+- **Worse:** a field's word carried into the living made two turns of work look like the making of *rules*. Long replies with a standing at all lines asked more of a partner than a statement at the break. A drawn search of openings at 4 by 4 selves, four minutes, said almost nothing.
+- **The breakings, this session's own:** the word *rule*; the step of a listing carried along as a next given; a drawn find steady to moment 8 and other at moment 60.
+- **The rates:** a saying at all openings of 2 to 12 selves, a turn of minutes; three selves laid at 3 by 4, two minutes for 222 of 256 listings, the other 34 not reached; a partner's is at the board, two turns in a row.
 
 ## Asked
 
