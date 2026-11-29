@@ -22,7 +22,7 @@ Executed by v410euler with Exhibit ONE's \_1\_now\_existing, copied word for wor
 | A self receiving nothing, prior + | Priors +, −, +, −, … | e^(iπm) = (−1)^m: a half turn at every moment (T63) |
 | A spiral of one, its own parity reaching it along, with 9, prior − | Shares +, 0, −, 0, …; after the first, priors +, +, −, −, … | Im i^(m+1) = sin((m+1)π/2): a right spiral step at every moment (T57) |
 
-Why it holds at every moment, not only as far as it was run: the resolver is a fixed rule, and its state comes back after two moments for the self receiving nothing and after four for the spiral of one (a 0 received counts as nothing received). An executing alone proves nothing past what was run; the return of the state carries it.
+Why it holds at every moment, not only as far same-existing run: the resolver is a fixed rule, and its state comes back after two moments for the self receiving nothing and after four for the spiral of one (a 0 received counts as nothing received). An executing alone proves nothing past what was run; the return of the state carries it.
 
 Where they part: the resolver's 0 is a parting, of no size, while arithmetic's 0 cancels sizes. They agree for one + and one −. Received +, +, − resolves to 0 at the resolver, while 1 + 1 − 1 = 1.
 
@@ -67,7 +67,7 @@ The partner's three words, as the formula has them:
 Offered after the six above, one at a time:
 
 7. In e^(iπ) = −1, bi-inversioning-co-recursioning is found: two inversions whose axes stand a right spiral step apart, one and then the other, are the sign flip. ( is-or-is-not? )
-8. 17 less after 9 less is 8 up, and with the sixteen names round one circle, 8 up is e^(iπ): a name to its name eight apart is the sign flip. ( is-or-is-not? )
+8. 17 less after 9 less is 8 up, and with the sixteen names on one circle, 8 up is e^(iπ): a name to its name eight apart is the sign flip. ( is-or-is-not? )
 9. The order of two inversions is a hand for a right spiral step, i or −i, and no hand for the sign flip. ( is-or-is-not? )
 10. Binary co-sequential logical other-thans: an inversion is a parity or its other, one and then the next, and two of them on two axes a right spiral step apart are one sign flip. ( is-or-is-not? )
 

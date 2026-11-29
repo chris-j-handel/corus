@@ -89,7 +89,7 @@ Exhibit ONE already holds every move e^(iπ) + 1 = 0 makes. The formula adds two
 | The −1 a +1 to its own observing | “*With one sharing, resolving is alike for + and −*” (*+ and − alike*) | Is, with a partner's saying of 28 November |
 | One with its sign flip: e^(iπ) + 1 = 0 | + and − received together surface 0 (Parities to one sharing, surfacing) | Is, for one + and one − |
 | The sign flip moment by moment: e^(iπm) = (−1)^m | A prior with nothing surfacing shares its inverting, and that inverting is its next prior (One self, one moment) | Is |
-| Two inversions making the half turn | “*Each name of a self's span with 8 up, 9 less and 17 less*” (One move, 1 to 8) | Is: 17 less after 9 less is 8 up, and round a circle of sixteen, 8 up is e^(iπ) |
+| Two inversions making the half turn | “*Each name of a self's span with 8 up, 9 less and 17 less*” (One move, 1 to 8) | Is: 17 less after 9 less is 8 up, and on a circle of sixteen, 8 up is e^(iπ) |
 | The +1 gap's sides, named | “*co me-parity, bi other-parity, tri all-parity*” (Each name's three) | Candidate: the parities the gap's sides are named with |
 
 ## Suggestings, doing no harm, and one asking

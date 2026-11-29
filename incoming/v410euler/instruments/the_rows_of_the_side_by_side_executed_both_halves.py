@@ -9,7 +9,7 @@ A row coheres when its two halves name one form, the living side with its moment
 partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: an executing
 of both halves is the two forms matched, is or is-not, row by row and moment by moment. The rows and their
 names are the side by side page's; a row with a half that does not execute is explored in that page by its
-words alone. A line marked "between" executes the bridge from one half to the other, the sixteen names set round one
+words alone. A line marked "between" executes the bridge from one half to the other, the sixteen names set on one
 circle as the sixteen points of the math page's statement 71.
 """
 import cmath, glob, math, os, re, sys
@@ -83,7 +83,7 @@ def spiral_table(n, moments=12):
         seen += [v for k in state for _, v in state[k][0] + state[k][1]]
         state = _17_next_existing(state, route)
     return seen
-rnd = lambda n: (n - 1) % 16 + 1                      # the sixteen names round one circle, 17 a next 1
+rnd = lambda n: (n - 1) % 16 + 1                      # the sixteen names on one circle, 17 a next 1
 up8 = lambda n: rnd(n + 8)
 less = lambda a: (lambda n: rnd(a - n))
 NAMES = range(1, 17)
@@ -143,10 +143,10 @@ say(all(close(Rf(a)(Rf(a)(z)), z) for a in (0.0, 0.4, PI / 2) for z in ZS)
 print('Two inversions, and bi-inversioning-co-recursioning:')
 say(all(close(Rf(PI / 2)(Rf(0)(z)), -z) and close(Rf(0)(Rf(PI / 2)(z)), -z) for z in ZS)
     and all(17 - (9 - n) == n + 8 for n in range(1, 9)) and all(up8(up8(n)) == n for n in NAMES),
-    'the math side: R_(π/2) after R_0, either order, is −1; the living side: 17 less after 9 less is 8 up, and 8 up twice round sixteen names is the name again')
+    'the math side: R_(π/2) after R_0, either order, is −1; the living side: 17 less after 9 less is 8 up, and 8 up twice on sixteen names is the name again')
 w = lambda n: exp(1j * n * PI / 8)
 say(all(close(w(up8(n)), -w(n)) and close(w(less(17)(n)), Rf(17 * PI / 16)(w(n))) and close(w(less(9)(n)), Rf(9 * PI / 16)(w(n))) for n in NAMES),
-    'between: with the names round one circle at the points w^n, 8 up is −1, 17 less is R_(17π/16) and 9 less is R_(9π/16)')
+    'between: with the names on one circle at the points w^n, 8 up is −1, 17 less is R_(17π/16) and 9 less is R_(9π/16)')
 
 print('Four maps, and one move as three:')
 four = True
@@ -189,10 +189,10 @@ exchanging = all(shares(flip(p), [-r for r in rec]) == tuple(flip(v) for v in sh
 say(all(mul(MINUS_ONE, mul(MINUS_ONE, ipow(n))) == ipow(n) for n in range(8)) and exchanging,
     'the math side: −1 taken as 1 turns its moments as 1\'s; the living side: with + and − exchanged, a self\'s sharing and next prior are exchanged, at all 40 receivings and three priors')
 
-print('Coming round, and a same-named pair with a later moment:')
+print('Same-existing after changing, and a same-named pair with a later moment:')
 say(all(ipow(n + 4) == ipow(n) for n in range(8)) and all(close(exp(1j * (t + 2 * PI)), exp(1j * t)) for t in (-1.0, 0.0, 2.0))
     and st1[5] == st1[1] and all(st1[1 + k] != st1[1] for k in (1, 2, 3)),
-    'the math side: the form comes round again with no next; the living side: a spiral of one\'s state again after four moments, at its own later moment')
+    'the math side: the form is same-existing again with no next; the living side: a spiral of one\'s state again after four moments, at its own later moment')
 
 print('The whole, and the stable form:')
 say((mul(I_, I_)[0] + 1, mul(I_, I_)[1]) == NOUGHT and abs(exp(1j * PI) + 1) < 1e-15
