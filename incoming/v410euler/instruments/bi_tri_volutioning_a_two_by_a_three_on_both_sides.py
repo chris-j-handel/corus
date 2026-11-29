@@ -84,6 +84,12 @@ line apiece, its universe named in the line:
      of ten selves, all openings, and of fifteen, observed farther by fives: the fives' all-parities are a spiral of
      two and of three, ten moments their two.
 
+ 14  A partner's yes of 29 November at the statement of the eighteenth turn: the identity as a self of one parity
+     observed nearer, the me its +1, its other-than the me inverting, their all-parity 0, at all moments. And the
+     inside all-parity as the formula's i: at all openings of spirals of 3, 5 and 7 selves, the opening's state to
+     the inside's at p moments, the inside's to the opening's inverted at 2p, same-existing at 4p, a right spiral step
+     of all selves; routed the other way, the law -S^-1, and at p moments the mirror of the first at the mirrored
+     opening: its hand. The math side, T101: a square root of -1 is i on the plane of x and Ax; a mirror, -i.
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
 is a pattern matched, is or is-not, with its universe named in the line.
 """
@@ -556,5 +562,62 @@ for m_u, ops in ((2, list(itertools.product((1, -1), repeat=10))), (3, [tuple(_r
                                     for x in range(0, 52))
 say(farther5,
     '9 · observed farther by fives, at all 1024 openings of a spiral of ten selves and 300 of fifteen: the fives\' all-parities, priors and possiblings, are a spiral of two and of three, ten moments their two: two universes as a self and its other, three as other universes')
+
+# ---- 14 ------------------------------------------------------------------------------------------------------------
+print('14 · A partner\'s yes of 29 November at the statement of the eighteenth turn; the inside all-parity as the formula\'s i, and its hand:')
+ni = bare(living('Natural_Intelligence'))
+say('A 0 is a between of two changing directions.' in ni and 'Right is one, and not-right is its inverting as a form.' in ni
+    and 'a right spiral step, one parity each step, is i: i\'s square sign flip and i to the fourth a pair again' in cclr,
+    'the living files: Natural Intelligence, *A 0 is a between of two changing directions* and *Right is one, and not-right is its inverting as a form*; the Co-Chaining Logic Registry, *a right spiral step, one parity each step, is i*')
+identity = all(carried_nearer(o) for o in corners) and all(carried_nearer(o, 40) for n in (5, 7) for o in itertools.product((1, -1), repeat=n))
+say(identity,
+    'the identity as a self of one parity observed nearer, a partner\'s yes: the me, its +1; its other-than, the me inverting; their all-parity 0, at all moments and all openings of spirals of three, five and seven selves; two moments on, the pair its own inverting, its other-than ahead and its me next')
+
+
+def spiral_way(opening, n_m, back=False):
+    n = len(opening)
+    route = {(s, 9): ((s - 2) % n + 1 if back else s % n + 1) for s in range(1, n + 1)}
+    rows_n = moments({s: opening[s - 1] for s in range(1, n + 1)}, route, n_m)
+    return ([tuple(rows_n[m][s][0] for s in range(1, n + 1)) for m in range(n_m)],
+            [tuple(rows_n[m][s][1] for s in range(1, n + 1)) for m in range(n_m)])
+
+
+right_step = law_back = mirror = True
+never_inverse = equal_one_parity = True
+for n in (3, 5, 7):
+    for o in itertools.product((1, -1), repeat=n):
+        fp, fs = spiral_way(o, 4 * n + 6)
+        # the pair of a state and the state n moments on is, n moments later, the later state and the first inverted
+        right_step &= all(fp[m + 2 * n] == neg(fp[m]) and fs[m + 2 * n] == neg(fs[m]) for m in range(0, 2 * n + 4))
+        right_step &= all(fp[m + 4 * n] == fp[m] and fs[m + 4 * n] == fs[m] for m in range(0, 4))
+        bp, bs = spiral_way(o, 4 * n + 4, back=True)
+        back1 = lambda x: tuple(x[1:]) + (x[0],)
+        law_back &= all(bp[m + 2] == neg(back1(bp[m])) and bs[m + 2] == neg(back1(bs[m])) for m in range(1, 4 * n))
+        law_back &= bp[2 * n] == neg(o) and bp[4 * n] == o
+        mp, ms = spiral_way(tuple(reversed(o)), n + 2)
+        mirror &= bp[n] == tuple(reversed(mp[n])) and bs[n] == tuple(reversed(ms[n]))
+        never_inverse &= not (bp[n] == neg(fp[n]) and bs[n] == neg(fs[n]))
+        equal_one_parity &= ((bp[n] == fp[n] and bs[n] == fs[n]) == (len(set(o)) == 1))
+say(right_step,
+    'the inside all-parity as the formula\'s i: at all openings of spirals of three, five and seven selves, the opening\'s state to the inside\'s at p moments, the inside\'s to the opening\'s inverted at 2p, the outside, and same-existing after changing at 4p: all selves\' *right spiral step*, *one parity each step*')
+say(law_back and mirror and never_inverse and equal_one_parity,
+    'its hand: routed the other way, a self to its prior self, two moments are all priors inverting with a turn of one self back, the outside at 2p and same-existing at 4p; at p moments it is the mirror of the first at the mirrored opening, at all openings; its inside and the first\'s from one opening never one the other inverted, and one only at the openings of one parity: not-right, the right\'s inverting as a form')
+# the math side, T101: a square root of -1 on the plane of x and Ax is i there; a mirror makes a square root of -1 of an other hand
+t101 = True
+A = ((0.0, -1.0), (1.0, 0.0))
+mat = lambda P, Q: tuple(tuple(sum(P[i][k] * Q[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+for P in (((2.0, 1.0), (1.0, 1.0)), ((1.0, 3.0), (-1.0, 2.0))):
+    det = P[0][0] * P[1][1] - P[0][1] * P[1][0]
+    Pi = ((P[1][1] / det, -P[0][1] / det), (-P[1][0] / det, P[0][0] / det))
+    B = mat(mat(P, A), Pi)                                       # a square root of -1 of an other basis
+    BB = mat(B, B)
+    t101 &= all(abs(BB[i][j] - (-1.0 if i == j else 0.0)) < 1e-12 for i in range(2) for j in range(2))
+    x = (1.0, 0.5)
+    Bx = (B[0][0] * x[0] + B[0][1] * x[1], B[1][0] * x[0] + B[1][1] * x[1])
+    BBx = (B[0][0] * Bx[0] + B[0][1] * Bx[1], B[1][0] * Bx[0] + B[1][1] * Bx[1])
+    t101 &= abs(BBx[0] + x[0]) < 1e-12 and abs(BBx[1] + x[1]) < 1e-12      # B takes x to Bx and Bx to -x
+for z in (complex(2, 1), complex(-1, 3), complex(0.5, -2)):
+    t101 &= abs((1j * z.conjugate()).conjugate() - (-1j) * z) < 1e-12        # conj after i after conj is -i
+say(t101, 'the math side, T101: B = P·A·P⁻¹ squares to −1 and takes x to Bx and Bx to −x, i on the plane of x and Bx; conjugation after i after conjugation is −i')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
