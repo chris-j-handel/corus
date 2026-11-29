@@ -93,6 +93,6 @@ The method universes me-parities whole at the one three, its three all the odd p
 
 From the repository's root:
 
-- `python3 -I incoming/v412primes/instruments/the_one_three_and_the_doubling_s_nows.py`: 6 is and 2 found, a few seconds.
+- `python3 -I incoming/v412primes/instruments/the_one_three_and_the_doubling_s_nows.py`: 6 is and 2 found, under a second.
 - `python3 -I incoming/v412primes/instruments/exhibit_one_s_six_forms_two_selves_three_moments.py .`: 4 is.
-- `python3 -I incoming/v412primes/instruments/a_cell_s_own_universe_of_mes_its_rounds.py .`: 2 is and 1 found, about a minute.
+- `python3 -I incoming/v412primes/instruments/a_cell_s_own_universe_of_mes_its_rounds.py .`: 2 is and 1 found, under a second.
