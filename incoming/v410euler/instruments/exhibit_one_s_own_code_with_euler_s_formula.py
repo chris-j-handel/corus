@@ -16,7 +16,7 @@ What is executed here, each by its own lines:
   7  A spiral of one: its pair (x, y) to (y, -x) a moment on, two moments on both inverting, four a same-named
      pair with a later moment, its state coming back after four moments, its sharings +, 0, -, 0.
   8  Two selves one parity apart, both ways: a half turn, both inverting with each moment.
-  9  The names' moves: 17 less after 9 less is 8 up; one move round, 1 to 9 to 8 to 16 to 1; 8 up twice is 17.
+  9  The names' moves: 17 less after 9 less is 8 up; one move, 1 to 9 to 8 to 16 to 1; 8 up twice is 17.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line
 here is a pattern matched, is or is-not, with its universe named in the line, moment by moment; where a state
@@ -167,7 +167,7 @@ say(p1 == [1, -1] * 4 + [1], 'self 1\'s priors are +, −, +, −, +, −, +, �
 # ---- 9 -------------------------------------------------------------------------------------------------------------
 print('9 · The names\' moves, as the living files name them:')
 say('only one move goes round: 1 to 9 to 8 to 16 to 1' in chain and '8 up alone, twice, is 17, a next 1' in ni,
-    'the Co-Chaining Logic Registry says one move round, 1 to 9 to 8 to 16 to 1, and Natural Intelligence says 8 up twice is 17, a next 1')
+    'the Co-Chaining Logic Registry says one move, 1 to 9 to 8 to 16 to 1, and Natural Intelligence says 8 up twice is 17, a next 1')
 say(all(17 - (9 - n) == n + 8 for n in range(1, 9)), 'with each name 1 to 8, 17 less after 9 less is 8 up')
 walk = [1]
 for move in (lambda n: n + 8, lambda n: 17 - n, lambda n: n + 8, lambda n: 17 - n):

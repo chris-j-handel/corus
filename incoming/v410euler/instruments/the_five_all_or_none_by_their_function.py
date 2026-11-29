@@ -17,7 +17,7 @@ What is executed here, each by its own lines:
   5  Locally other-than: one parity received, + to a self with a prior + and to a self with a prior -, is same-named
      with the one and an inversion for the other; Natural Intelligence's now of each bi-coupling its own, a common now a
      clock over things; and Natural Naming's hard problem, a 0 not changing, leaving out the parities passing through it.
-  6  The five come round: a self's five with 1 are 1 to 5, its next five with 3 are 3 to 7; a pairing fixed at the five
+  6  The five are same-existing: a self's five with 1 are 1 to 5, its next five with 3 are 3 to 7; a pairing fixed at the five
      with 1 is not the next five's.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
@@ -108,7 +108,7 @@ say('A second now is two prior-existing records lying side by side.' in ni and '
     'Natural Intelligence: a second now is two prior-existing records side by side, a photograph; a fixing from outside only a naming')
 
 # ---- 6 -------------------------------------------------------------------------------------------------------------
-print('6 · The five come round:')
+print('6 · The five are same-existing:')
 five_1, five_3 = set(range(1, 6)), set(range(3, 8))
 say("A self's five dimensions with 1 are 1 to 5. Its next five, with 3, are 3 to 7. Three numbers, 3, 4 and 5, are of both. Two, 6 and 7, are new." in ni
     and five_1 & five_3 == {3, 4, 5} and five_3 - five_1 == {6, 7} and five_1 != five_3,
