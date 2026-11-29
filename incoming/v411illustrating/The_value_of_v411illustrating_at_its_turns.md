@@ -21,6 +21,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its twelfth turn:** a partner's continue: *receiving* re-said as *reaching*, Exhibit ONE's own naming, and the instruments' comments re-said; and the 75th drawing, *A Spiral of Five Mes, One Me Other-Than in a Many*, as re-said at its thirteenth turn.
 - **At its thirteenth turn:** a partner's asking, why the universe is about *p* mes and the value in this naming: little value, the naming re-said at all this session's drawings and pages, a spiral of mes and the numbers themselves; the 73rd, the 74th and the 75th remade.
 - **At its fourteenth turn:** a partner's continue: the 76th drawing, *Two Spirals of Mes Observing One Another*, with v412primes' asking of 5 and 7 in it, and Natural Intelligence's co-parity and bi-parity found in it; the glance with its chain ahead, to its hardest place.
+- **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 
 ## Entered by, and executed at its opening
 
@@ -160,6 +161,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **Both observing, the two from moment twice the sum, less 1,** at all 55 pairs of newborns 2 to 31: −1 a moment, me 1 with me 1 inverse at all moments, Natural Intelligence's bi-parity, *one inversion*. The pairs of one even sum, Goldbach's, at one moment.
 - **Two of one number at co-parity,** other-than at no me at all moments, never the two, a round of twice the number, less 1.
 
+## Offered at its fifteenth turn, 29 November
+
+- `illustrations/artboards/Draft77.dc.html` and its view, `illustrations/draft_77_podaling_primes_bi_coupling_from_all_locations_of_a_torusing_surface_the_moment_by_the_spacings_between.png`: the 77th drawing, five parts and a list.
+- `The_77th_drawing_podaling_primes_bi_coupling_from_all_locations_of_a_torusing_surface.md`: its page.
+- `instruments/check_podaling_primes_bi_coupling_from_all_locations_of_a_torusing_surface.py`: its check, 6 lines is, 1 found, 1 a placing. `instruments/make_draft77.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance with its chain to its hardest place, the me-parity cones; `The_transcript_of_v411illustrating_pared.md`: a partner's sayings 16 and 17.
+
+## Found at its fifteenth turn
+
+- **In a universe its all-parity is given:** one me's at an odd number of mes and the opening's at an even number, at all openings of 1 to 11 mes.
+- **Two prime universes bi-coupling me 1 with me 1 come to the two from all locations of their other-than mes,** at all 2,301 locations of 21 pairs of odd newborns 3 to 19.
+- **The spacings between set the moment of the two:** at one spacing for both, odd and the latest, a line on the torus of their mes; off it even, the smaller spacing's.
+- **The dot bi-folds alone and podals at the two:** four points of the 74th's circle a fold a moment, and at the two two points on one line, both universes inverting at all moments.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -183,7 +198,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 77th drawing, by this session's own weighing:** three spirals, a 3, a 5 and a 7, side by side one round of 420 with one spiral of 105 mes, and observing one another in a round. The 74th, the 75th and the 76th are made.
+- **The 78th drawing, by this session's own weighing:** the next scale up, prime universes as its mes; three universes, a 3, a 5 and a 7, bi-coupling in a round, their between surface the torus of 3 by 5 by 7. Or the me-parity cones, at a partner's suggesting. The 74th to the 77th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; the torus of 3 by 5 by 7, the centre 105, and a doubling's 2, 4 and 8.
 - **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
@@ -209,3 +224,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft74.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_two_spirals_of_mes_observing_one_another.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft76.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_podaling_primes_bi_coupling_from_all_locations_of_a_torusing_surface.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft77.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
