@@ -21,6 +21,9 @@ from geom import INK, ACC, DEFAULT_ACCENT, page
 spec = importlib.util.spec_from_file_location("the_check_73", os.path.join(HERE, "check_a_spiral_of_mes_a_moment_a_row.py"))
 c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
 
+if len(sys.argv) < 3:
+    print(__doc__)
+    sys.exit(0)
 OUT, WORK = sys.argv[1], sys.argv[2]; ROOT = sys.argv[3] if len(sys.argv) > 3 else "."
 lines, own = c.checks(ROOT)
 assert not [k for k, _ in lines if k == "is-not"], "the check is with an is-not: no drawing is made"
