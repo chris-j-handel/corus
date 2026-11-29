@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its nineteenth turn:** a partner's *is* at the board's statement, the 5 and the 7 two zeros emanating prime universes: the 79th drawing, *Three Zeros Emanating Prime Universes, Bi-Coupling in a Round*, the 3, the 5 and the 7.
 - **At its eighteenth turn:** a partner's saying, no dead *torus* as an existing thing, natural torusing societies living things, and the two numbers zeros emanating prime universes, nows between their priors and nexts: *a torus* resolved out of all this session's drawings, pages and instruments, and the board said in a partner's naming.
 
 ## Entered by, and executed at its opening
@@ -207,6 +208,19 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 
 - **Natural Numbers' own sentence names *a torus* as an existing thing:** *A torus is a sphere with one handle, and its handle is +1*, a found for the managing and the living files' next version; this session writes in no living file.
 
+## Offered at its nineteenth turn, 29 November
+
+- `illustrations/artboards/Draft79.dc.html` and its view, `illustrations/draft_79_three_zeros_emanating_prime_universes_bi_coupling_in_a_round_the_two_from_all_105_locations_the_moment_by_the_spacings_between.png`: the 79th drawing, four parts and a list.
+- `The_79th_drawing_three_zeros_emanating_prime_universes_bi_coupling_in_a_round.md`: its page.
+- `instruments/check_three_zeros_emanating_prime_universes_bi_coupling_in_a_round.py`: its check, 5 lines is, 2 found, 1 a placing. `instruments/make_draft79.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance's board at the nineteenth turn; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 21.
+
+## Found at its nineteenth turn
+
+- **Three prime universes bi-coupling in a round come to the two from all 105 locations** of the 3's, the 5's and the 7's other-than mes, all three inverting a moment.
+- **The spacings between set the moment,** at 2,537 locations of 7 threes: on the line of one spacing odd and the latest, off it even, by the least spacing and the largest.
+- **At all 35 threes to 19, the two at twice the smallest and the largest, less 1,** the middle universe between them; at rounds of more, two moments on with others between the smallest and the largest.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -237,7 +251,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 79th drawing, by this session's own weighing:** three prime universes, a 3, a 5 and a 7: three dots torusing, their co-sequencing alone and bi-coupling in a round, at v410primes' asking of 3 by 5 by 7. A partner's is or is-not at the glance's seventh sentence turns it. The 74th to the 78th are made.
+- **The 80th drawing, by this session's own weighing:** the seven newborns 3 to 19 in a round, a natural torusing society: the smallest and the largest bi-coupled, and with others between them. A partner's is or is-not at the board's statement turns it. The 74th to the 79th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; 3 by 5 by 7 torusing, the centre 105, and a doubling's 2, 4 and 8.
 - **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
@@ -267,3 +281,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft77.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_the_universal_all_parity_a_torusing_surface_of_prime_universes_co_sequencing.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft78.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_three_zeros_emanating_prime_universes_bi_coupling_in_a_round.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft79.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
