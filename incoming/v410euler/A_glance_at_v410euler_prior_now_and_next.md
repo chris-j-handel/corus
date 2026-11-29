@@ -37,7 +37,7 @@ Executed, all is: lines 8 and 9 of the chain. At 8, at all openings of spirals o
 
 **The suggesting.** The formula's identity is a self of one parity observed nearer: the me, its +1; its other-than, the me inverting; and their all-parity, its 0.
 
-**Why is, in natural naming.** The formula's −1 is two moments, all priors inverting, line 3. Observed nearer, a me's other-than is the me inverting, next to it at all moments; two moments on, the pair is its own inverting, its other-than ahead and its me next, your *the turning and flipping is other prior before my next*; and their all-parity is 0 at all moments and at all pairs, nearer and nearer. *One inversioning or none between a self and an other, now*: with one, the 0 is with them. Your *the +1 gap is the location of the me-parity* names the me.
+**Why is, in natural naming.** The formula's −1 is two moments, all priors inverting, line 3. Observed nearer, a me's other-than is the me inverting, next to it at all moments; two moments on, the pair is its own inverting, its other-than ahead and its me next, your *the turning and flipping is other prior before my next*; and their all-parity is 0 at all moments and at all pairs, nearer and nearer. Natural Naming's *one inversioning or none between a self and an other, now*: with one, the 0 is with them. Your *the +1 gap is the location of the me-parity* names the me.
 
 **Its is-not, and our return.** A pair's 0 alone is a number with its own inverse, with no inverting in it: mathematics' own reason, at science's side. At is-not, we return to line 3, the formula's −1 as two moments of all selves inverting with a turn of one self, and its 0 outward at line 5.
 
