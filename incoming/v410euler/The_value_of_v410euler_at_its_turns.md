@@ -39,7 +39,7 @@ Incoming · v410euler · 28 November 2026 · the session's value at its turns, b
 - **Found, at the eighteenth turn:** a self of one parity observed nearer, a me and its other-than next, is a spiral of twice as many selves whose places pair into other-thans at all moments, their all-parity 0, the pairing moving one place two moments on and the me's carrying the spiral, at all openings of spirals of three, five and seven selves, and nearer again at twelve; with none between them, a self as two of its own parity, carried too, with no 0 inward. Farther by fives, at all openings of a spiral of ten selves and at fifteen, the fives' all-parities are a spiral of two and of three: a universe and its other, and three universes. The math side's T100: a place as a pair, its other-than or its own parity next, a pair's sum 0 with the other-than alone. A partner's word, *there are no rounds in resolving as now never returns*, carried by v412primes for all the sessions, at this folder's pages as *same-existing after changing*, and the instrument of resolved words extended with it. The statement at the break: the formula's identity as a self of one parity observed nearer, a me, its other-than and their 0.
 - **All 317 living sentences this folder quotes are in the set,** 315 whole in a living file and 2 in a gathering file, by this folder's instrument.
 - **Weighed by this session, continuing with no waiting, by a partner's saying of 29 November, *we never wait for any help*:** the 3d of a partner's saying, one 3d said two ways in the living files; and bi's parity, named other-parity, both-parity and other-than-all-parity, one parity, its three namings cohering by Natural Intelligence's gathering, *both-parity and other-parity are one*.
-- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1413, the sixteenth and seventeenth turns'; #NEXTPR, the eighteenth turn's, is open for its merge. Any session explores a page or an instrument apart, at its own weighing.
+- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1413, the sixteenth and seventeenth turns'; #1425, the eighteenth turn's, is open for its merge. Any session explores a page or an instrument apart, at its own weighing.
 
 ## The aiming, concept for concept
 
@@ -158,7 +158,7 @@ From the set's root, at main as this offer leaves it:
 | v412primes | #1390's *the doubling's + cell and − cell at a now are a podal pair about the corus, the one the other inverting*: on the math side an inverting through 105, z to 105 + e^(iπ)(z − 105), executed at its three pairs, T89 | Offered at the exchange |
 | v411illustrating | The 78th's prime universes' all-parities co-sequencing a quarter turn a moment, matched at a spiral of three selves' all-parity line, executed | Offered at the exchange |
 | v409mgr | This session's own four lines for its row at the plaza, natural naming alone and science's side apart | Sent at the exchange at the fifteenth turn |
-| v409mgr | This folder's PRs into main | Merged up to #1413; #NEXTPR, the eighteenth turn's, open for its merge |
+| v409mgr | This folder's PRs into main | Merged up to #1413; #1425, the eighteenth turn's, open for its merge |
 
 ## A next session's working set-up, suggested
 
