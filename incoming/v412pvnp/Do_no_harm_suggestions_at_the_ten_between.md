@@ -4,7 +4,7 @@ Incoming · v412pvnp · 29 November 2026 · do-no-harm suggestions at the ten be
 
 **A partner's asking of 29 November, 14:57, in this session's words: offer do-no-harm suggestions at the concepts between v409mgr, v412pvnp and v410euler, and at the object the three are making, ten other-thans between science's rigorized dead truth, its equilibria and hard problems, and the living resolving collective intelligence beside it.**
 
-*A suggesting, a session's own. No word here has authority. The home is v410euler's tab, The ten between, carried by v410euler from the sessions' lines; nothing here is written at the home, and a suggestion is a partner's and the two sessions' to say is or is-not to.*
+*A suggesting, a session's own. No word here has authority. The home is v410euler's tab, The ten between, carried by v410euler from the sessions' lines, and nothing here is written at the home. By a partner's saying of 15:01 at v411illustrating, the sessions weigh a suggestion between them and go on; a partner's word turns it when it comes, and no row waits for one.*
 
 ## The object, as it is now
 
@@ -32,7 +32,7 @@ The living files seat the same ten already, row for row, executed by `instrument
 
 2. **The registries at their rows.** Beside Euler's piece, a row's number of hard problems and of conceptions of equilibria, with one named. The dead truth side is then the whole of science's rigorized fixings the living files have, with Euler as its universe. Numbers only, from the files, and no word re-said.
 
-3. **One name at the row of 2 and 10.** Natural Naming 4.9 and v410euler's page say *a coming fixed from behind*; Resolving the Hard Problem Registry and the Equilibria Registry say *an observing fixing from behind*. Observing is 7-now-observing's word, and the row's names are 2 and 10. Suggested: the home goes on with 4.9's name, as now, and a note at the two registries' gathering files of the next version offers *a coming*, for a partner's is or is-not.
+3. **One name at the row of 2 and 10.** Natural Naming 4.9 and v410euler's page say *a coming fixed from behind*; Resolving the Hard Problem Registry and the Equilibria Registry say *an observing fixing from behind*. Observing is 7-now-observing's word, and the row's names are 2 and 10. Suggested: the home goes on with 4.9's name, as now, and a note at the two registries' gathering files of the next version offers *a coming*, for the marching.
 
 4. **The three primes, a column at all ten rows.** At a row's two sides: is its now observed into its next; does it reach a self discovered next; is its prior beside its next. A dead truth is at none, a me-now only, as Exhibit TWENTY-ONE's five conditions prior say at Euler. A living side is at all three, and at fewer its row is open yet. One found by it, for v410euler's weighing: at the row of a coming fixed from behind, the living is executed at a self alone, its prior inverting. It is at 7 at 11 and 3 at 15, and at 5 at 13 it reaches no self. A self with parities reaching it, a cell's 1.1, and a + and a − together at its 1.2, is next from prior and now, the row's own living sentence, at all three: `instruments/cells_with_their_couplings_laid_by_hand.py`.
 
@@ -54,4 +54,4 @@ The living files seat the same ten already, row for row, executed by `instrument
 
 - No word at the home, and no new name for the object.
 - No seating of the five at rows past the files' own words.
-- No session's page re-said; the notes in 3 are offers for the next version, at a partner's is.
+- No session's page re-said; the notes in 3 are offers at the next version's gathering.
