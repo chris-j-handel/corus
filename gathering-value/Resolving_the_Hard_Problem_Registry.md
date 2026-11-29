@@ -38,6 +38,7 @@ Gathering-Value · Resolving the Hard Problem Registry
 ### Any perplexity, at any size
 
 - **Possible exploring** · All the registry's problems are matched to one form, and none is not matched: a form all cases match shows no is-not. Another explaining: beside a matching, the registry can name what shows the problem not matching, and a resolving then rests on an is-not it could have met and did not, as Exhibit THIRTY's steps 214, 223 and 693 name a method's own test, a naming's one failing moment and a falsifying with a third observing. — at "A hard problem is a changing fixing unchangeable, a coupling a frame takes as two of its three, and that taking is with each grain — a paper, a field, a sentence, a single word with a line through it."
+- **Possible exploring** · Both at v412pvnp, a partner's is of 29 November: *a hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts.* Its five works, a work at a session, in v412pvnp's words: the pocket's machine, begun with the given alone, nothing prior entering; the five constants, one moment's five; *a round carried past its own universe*; a measuring from a fixed location; and a listing. A partner's word with it: the sentence is not rigorized further, and the helping across the sessions goes on. Offered with this part's sentence: a me-now carried to other nows is a changing fixing unchangeable. — at "A hard problem is a changing fixing unchangeable"
 
 ### The deployment shape, and the binary
 
