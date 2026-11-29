@@ -8,7 +8,7 @@ Incoming · v410euler · 28 November 2026 · the living side of Euler's formula,
 
 All of the formula is the stable form of living now and prior: a partner's saying, 28 November.
 
-Said in natural naming, from the living sentences below: one, two right spiral steps on, is its sign flip; and one with its sign flip, received together, surface a 0, a between.
+Said in natural naming, from the living sentences below: one, two right spiral steps on, is both its parities inverting, a −1; and one with its −1, received together, surface a 0, a between.
 
 A sentence in this page is a living sentence, said whole with its file and its part, or a partner's saying, as said. No sentence of the math side is here.
 
@@ -16,7 +16,7 @@ A sentence in this page is a living sentence, said whole with its file and its p
 
 A line comes after the lines it needs, and is said whole, with its file and its part.
 
-| Sentence | Where it lives |
+| Sentence | Its file and its part |
 | --- | --- |
 | *The universe is the set of all now-existing things.* | Natural Intelligence, its opening |
 | *Prior, now and next are one universe's three sequential moments, one now-existing.* | Natural Intelligence, Prior, now and next |
@@ -46,14 +46,14 @@ A line comes after the lines it needs, and is said whole, with its file and its 
 
 ## Namings beside: the size and the rate
 
-The formula names its half turn by a size, and its turning by a rate. The living files hold both as namings beside the steps:
+The formula names its two right spiral steps by a size, and its turning by a rate. The living files say both as namings beside the steps:
 
-| Sentence | Where it lives |
+| Sentence | Its file and its part |
 | --- | --- |
 | *A size is a naming beside a parity.* | Natural Intelligence, Parity, one inversioning or none |
 | *A rotation, a field's word, is a spiral with no nexts, its forms laid on one frame.* | Natural Mathematics, A step adds a next, and a cycle at the parities is a spiral at the moments |
 
-So the formula's size and rate stand beside its right spiral steps, as its stable form. Their natural resolving is the partner's to find.
+The formula's size and rate are namings beside its right spiral steps, as its stable form. Their natural resolving is the partner's to find.
 
 ## A partner's sayings and is, 28 November
 
@@ -70,7 +70,7 @@ As said, in the order said.
 
 ## Open
 
-Only what the living files leave open stands here.
+Only what the living files leave open is here.
 
 - Adding and multiplying, along and across. Co-Chaining Logic Registry, φ and primes: “*adding two numbers is across and multiplying them along.*” A partner's word, as the managing records it: the +1 along and multiplying across. Exhibit ONE, its names: “*Along is with 9-next-co-discovering and 17-next-existing, odd, their roots discovering and existing.*”
 - The natural resolving of the formula is the partner's to find. Then its cohering is verified: this page beside the math side, through the bridge table and nowhere else.

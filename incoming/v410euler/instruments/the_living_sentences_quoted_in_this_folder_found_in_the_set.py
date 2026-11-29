@@ -5,7 +5,7 @@ ROOT with the gathering files beside them; writes no file; decides nothing. Each
 Use: python3 -I incoming/v410euler/instruments/the_living_sentences_quoted_in_this_folder_found_in_the_set.py <root>
 
 A quotation is a passage in italics within curly quotation marks, a sentence in italics heading a row of the
-natural naming page's two tables of living sentences, or a passage in italics in a note of the notes page. A partner's sayings are not quotations of the set and are not
+natural naming page's two tables of living sentences, or a passage in italics in a note of the notes page, a partner's saying named ahead of it passed over. A partner's sayings are not quotations of the set and are not
 looked for. A passage with an ellipsis is looked for piece by piece. Emphasis marks of the living files are set
 aside ahead of the looking, and a passage is found when it stands whole in one file.
 """
@@ -44,7 +44,9 @@ def quotations(page):
     if page.startswith('The_notes_of_v410euler'):
         for line in t.split('\n'):
             if line.startswith('- **'):
-                found += [q for q in re.findall(r'(?<!\*)\*(?!\*)([^*\n]{3,}?)(?<!\*)\*(?!\*)', line) if q != '(v410euler)']
+                for m in re.finditer(r'(?<!\*)\*(?!\*)([^*\n]{3,}?)(?<!\*)\*(?!\*)', line):
+                    if m.group(1) != '(v410euler)' and 'partner' not in line[max(0, m.start() - 40):m.start()]:
+                        found.append(m.group(1))
     return found
 
 bad = 0

@@ -20,7 +20,7 @@ This session's doing: the working document *Euler's formula math explaining*, it
 
 > *in this formula we will find bi-inversioning-co-recursioning. this is all binary co-sequential logical other-thans.*
 
-This session's doing: found, the half turn as two inversions on axes a right angle apart, one and then the other, and on the sixteen names 8 up as 17 less after 9 less; laid as the math side's Part 10 and in the living side.
+This session's doing: found, −1 as two inversions on axes a right angle apart, one and then the other, and on the sixteen names 8 up as 17 less after 9 less; laid as the math side's Part 10 and in the living side.
 
 ## 4
 
@@ -44,19 +44,19 @@ This session's doing: found, e^(iπ) + 1 = 0 as the +1 gap about the centre 0, (
 
 > *yes on the other-than-all side the -1 is a +1 to its own observing and the moments are half overlapping each other.*
 
-This session's doing: the partner's yes laid, the sign flip the other-than-all side; and found, a side 1 to its own observing, both sides alike, the two sides' rounds overlapping by half, the math side's statements 77 and 78.
+This session's doing: the partner's yes laid, −1 the other-than-all side; and found, a side 1 to its own observing, both sides alike, the two sides' rounds overlapping by two of their four moments, the math side's statements 77 and 78.
 
 ## 8
 
 > *review exhibit one in natural intelligence for us*
 
-This session's doing: a review in its own document, the part and its copies compared, six of its tables made again by its own code and found the same, and where it parts from other living files.
+This session's doing: a review in its own document, the part and its copies compared, six of its tables made again by its own code and found the same, and its partings from other living files.
 
 ## 9
 
 > *this may not be my intention as i have no idea what explains this exhibit as it is mixing all the concepts from two sides we are keeping isolated*
 
-This session's doing: the mixing owned; the two sides kept apart from here.
+This session's doing: the mixing owned; the two sides apart from here on.
 
 ## 10
 
@@ -68,7 +68,7 @@ This session's doing: the askings the living files answer withdrawn, in both doc
 
 > *can we make this item by item side by side with math explaining on the left half and natural intellignece explaining on the right side so we can find all the five dimensional two directional parities of living and discovering next possible and next-and-same-existing. we want to find the entire competency in this stable form as sequentially logical stable forming and then show the stable form in the math explaining is all of this without any of the competency of this.*
 
-This session's doing: the side by side, 27 items, the five dimensions with their two directions, and the competency; found, the math side stands on Natural Intelligence's five fixings, a second now apiece, and the living side on none.
+This session's doing: the side by side, 27 items, the five dimensions with their two directions, and the competency; found, the math side is on Natural Intelligence's five fixings, a second now apiece, and the living side on none.
 
 ## 12
 
