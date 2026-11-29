@@ -5,14 +5,14 @@ Usage, from the repository's root:
   python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_FOLDER_FOR_ITS_WORKING_PREVIEW/draft77_preview.html A_VIEW.png
 
 Two prime universes, a 5 and a 7, bi-coupling me 1 with me 1, resolved by Exhibit ONE's own code from all locations of
-their other-than mes: the torus of their mes in spacings, a cell the moment of the two; the dot, a universe's
+their other-than mes: the between surface of their mes in spacings, a cell the moment of the two; the dot, a universe's
 all-parity, bi-folding alone and podaling at the two; all locations of 21 pairs; and a universe's all-parity given
 in it. Its check, `check_podaling_primes_bi_coupling_from_all_locations_of_a_torusing_surface.py`, is opened here and
 executes Exhibit ONE's code from its living file; no drawing is made with an is-not, and its numbers are the check's own.
 
 Its placings, no execution says them: its five parts; a white cell a +, a grey cell a −; an accent cell the line of
 one spacing; a warm tint the 5's spacing setting a row, a cool tint the 7's setting a column; arrowheads on the
-torus' edges, its two folds; a tint the moments of the two.
+between surface's edges, its two folds; a tint the moments of the two.
 Do no harm: it writes its artboard in the folder named, in this session's folder, and its preview and its words in
 the working folder, outside the set.
 """
@@ -91,11 +91,11 @@ for i, t in enumerate(("a partner's saying · living spacing betweens of prime s
                        "Exhibit ONE · across with 10-next-co-possibling, the bi-coupling, me 1 with me 1",
                        "the 74th · one me, its four points of one circle",
                        "the 76th · two spirals both observing, the two, −1 a moment",
-                       f"v412primes' torus · the {P} and the {Q}, {P * Q} mes")):
+                       f"v412primes' {P * Q} mes · the {P} and the {Q}")):
     over.append(word(930, 82 + 16.6 * i, 580, t, size=11.8, h=16, color=GREY))
 
-# ================= 1 · the between surface: the torus of the 5's and the 7's mes =================
-over.append(word(60, 196, 470, f"1 · the between surface: the torus of the {P}'s and the {Q}'s mes", weight=600, size=15))
+# ================= 1 · the between surface of the 5's and the 7's mes =================
+over.append(word(60, 196, 470, f"1 · the between surface of the {P}'s and the {Q}'s mes", weight=600, size=15))
 over.append(word(60, 218, 470, f"a row the {P}'s spacing, a column the {Q}'s: moves along to me 1", size=12, color=GREY))
 over.append(word(60, 236, 470, "from its other-than me · a cell, the moment of the two from it", size=12, color=GREY))
 GX, GY, CW, CH = 126, 284, 54, 44
@@ -123,7 +123,7 @@ for (xa, ya, xb, yb, n) in ((x0, y0, x1, y0, 1), (x0, y1, x1, y1, 1), (x0, y0, x
             s.append(head(mx - 8 + 9 * j, my, mx + 1 + 9 * j, my, INK, 7))
         else:
             s.append(head(mx, my - 8 + 9 * j, mx, my + 1 + 9 * j, INK, 7))
-over.append(word(60, y1 + 16, 470, "its edges folded twice, top with bottom and side with side: a torus, no me its origin", size=11.5, h=16, color=GREY))
+over.append(word(60, y1 + 16, 470, "its edges folded twice, top with bottom and side with side, torusing: no me its origin", size=11.5, h=16, color=GREY))
 YN = y1 + 40
 row_ = [GRID[(r_, Q - 1)] for r_ in range(1, P)]
 for i, t in enumerate((f"● the line of one spacing for both: {', '.join(str(x) for x in line5)}, odd, the latest",
@@ -189,9 +189,9 @@ for i, t in enumerate((f"● from moment {DOT['from']} both all-parities invert 
                        "● two moves on, across its bi-folding, the podal: 9 less, 17 less")):
     over.append(word(MX, YD + 18 * i, 430, t, size=11.5, h=16, color=GREY))
 
-# ================= 5 · the 3 and the 5: the torus of 15 mes =================
+# ================= 5 · the 3 and the 5: the between surface of 15 mes =================
 Y5 = YD + 18 * 4 + 22
-over.append(word(MX, Y5, 430, "5 · the 3 and the 5: the torus of 15 mes in spacings", weight=600, size=15))
+over.append(word(MX, Y5, 430, "5 · the 3 and the 5: the between surface of 15 mes, in spacings", weight=600, size=15))
 G3X, G3Y, C3W, C3H = 622, Y5 + 34, 46, 36
 over.append(word(G3X, Y5 + 22, C3W * 5, "the 5's spacing →", "left", 600, 10.5, 13, GREY))
 over.append(word(MX, Y5 + 22, 56, "the 3's ↓", "left", 600, 10.5, 13, GREY))
@@ -258,7 +258,7 @@ subtitle = (f'<div style="position: absolute; left: 0px; top: 964px; width: {W}p
             f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code: the Two From All {P * Q} Locations, the Moment by the Spacings Between</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1004px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            f"Exhibit ONE's code, opened from its living file, resolves two prime universes, a {P} and a {Q}, bi-coupling me 1 with me 1 across by 10.<br>"
-           f"From all {P * Q} locations of their other-than mes on the torus of their mes they come to the two, at a moment the spacings between set.<br>"
+           f"From all {P * Q} locations of their other-than mes on the between surface of their mes they come to the two, at a moment the spacings between set.<br>"
            f"At one spacing for both the locations are a line, the latest, odd; off it the smaller spacing sets an even moment, at all {own['count']:,} of 21 pairs.<br>"
            "Alone, a universe's all-parity, its dot, bi-folds round the 74th's four points; at the two, both podal at all moments, on one line.</div>")
 ARIA = ("Five parts and a list. A grid of five by seven cells with a moment number in each, an accent diagonal, warm cells above it and cool below, "

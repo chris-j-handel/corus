@@ -1,0 +1,14 @@
+The cell, 363 cases: a prior of +, - or none, with none to four observed of +, - and 0.
+is      1.1 A self with a prior, observing one parity alone, is that parity next; it lays it if other-than its prior, and lays 0 if the same.
+is      1.2 A self with a prior, observing none or a + and a - together, is the other-than of its prior next, and lays it.
+is      1.3 A self with no prior, observing one parity alone, is it next and lays it; observing a + and a - together it lays 0 and has no prior; observing none it lays none.
+is      3.1 A self with no prior, observing one to four selves laid and a self + at even moments: with all laid none, it is - at even moments; with one or more laid -, it lays 0 and stays with no prior. All 30 openings.
+is      4.1 All 276 listings of the openings of one, two and three selves laid: for all of them a society of cells two deep has a self that is - at even moments or none as listed, at all openings.
+is      4.2 Drawn listings of 4 selves laid, 300 of them, the same, at all 16 openings of a listing.
+is      4.2 Drawn listings of 5 selves laid, 60 of them, the same, at all 32 openings of a listing.
+is      5.1 Drawn wirings of not-both, 3 to 6 deep, over 3 to 5 selves laid, 300 wirings, made of cells a self for a gate: the self listed is as the wiring is, at all openings, is and is-not both found: True.
+is      6.x Control, a + self reaching a gate a moment early: the 16 listings of two selves laid are other than listed at 32 of 64 openings, as a wiring off its moments is.
+is      6.x Control, gates opened with a prior of +: the 16 listings of two selves laid are other than listed at 32 of 64 openings, as a wiring off its moments is.
+is      7.1 A cell is a wiring of not-both alone: its laying and its next, at all 363 of its cases.
+
+11 lines is, 0 is-not.

@@ -1,0 +1,50 @@
+is      1.1 The quick stepping is Exhibit ONE's own _17_next_existing at its torus of selves: 240 drawn openings of four sizes, 16 moments apiece.
+is-not  2.23 2 by 3 selves, all openings: 14 of the 16 listings of two selves laid have an opening of the others and a self at the listed is or is-not, at all four openings, at one moment and at moments four apart to moment 100, by Exhibit ONE's own code. Not found: is, is-not, is-not, is; is-not, is, is, is-not
+          is, is, is, is               given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 2), from moment 2
+          is, is, is, is-not           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 4
+          is, is, is-not, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 3
+          is, is, is-not, is-not       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 2
+          is, is-not, is, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 2
+          is, is-not, is, is-not       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 2), from moment 3
+          is, is-not, is-not, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 4
+          is-not, is, is, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 3
+          is-not, is, is-not, is       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 2), from moment 2
+          is-not, is, is-not, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 3
+          is-not, is-not, is, is       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 2
+          is-not, is-not, is, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 2
+          is-not, is-not, is-not, is   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 3
+          is-not, is-not, is-not, is-not given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 2
+is-not  2.33 3 by 3 selves, all openings: 12 of the 16 listings of two selves laid have an opening of the others and a self at the listed is or is-not, at all four openings, at one moment and at moments four apart to moment 100, by Exhibit ONE's own code. Not found: is, is-not, is-not, is; is-not, is, is, is; is-not, is, is, is-not; is-not, is-not, is-not, is
+          is, is, is, is               given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 2), from moment 2
+          is, is, is, is-not           given at (0, 0) and (1, 1), is laid +, is-not none; the self listed (1, 1), from moment 4
+          is, is, is-not, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 3
+          is, is, is-not, is-not       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 2
+          is, is-not, is, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 2
+          is, is-not, is, is-not       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (1, 1), from moment 3
+          is, is-not, is-not, is-not   given at (0, 0) and (1, 1), is laid none, is-not +; the self listed (1, 1), from moment 4
+          is-not, is, is-not, is       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (1, 1), from moment 2
+          is-not, is, is-not, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 3
+          is-not, is-not, is, is       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 3
+          is-not, is-not, is, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 2
+          is-not, is-not, is-not, is-not given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (1, 2), from moment 2
+is      2.34 3 by 4 selves, all openings: 16 of the 16 listings of two selves laid have an opening of the others and a self at the listed is or is-not, at all four openings, at one moment and at moments four apart to moment 100, by Exhibit ONE's own code
+          is, is, is, is               given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 3), from moment 2
+          is, is, is, is-not           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 5
+          is, is, is-not, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 3
+          is, is, is-not, is-not       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 2
+          is, is-not, is, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 2
+          is, is-not, is, is-not       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (1, 1), from moment 3
+          is, is-not, is-not, is       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 5
+          is, is-not, is-not, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 5
+          is-not, is, is, is           given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 4
+          is-not, is, is, is-not       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 5
+          is-not, is, is-not, is       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (1, 1), from moment 2
+          is-not, is, is-not, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 3
+          is-not, is-not, is, is       given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (1, 0), from moment 2
+          is-not, is-not, is, is-not   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 1), from moment 2
+          is-not, is-not, is-not, is   given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 4
+          is-not, is-not, is-not, is-not given at (0, 0) and (0, 1), is laid +, is-not -; the self listed (0, 0), from moment 2
+
+          A listing's four places: the openings (is, is), (is, is-not), (is-not, is), (is-not, is-not).
+
+2 lines is, 2 is-not.

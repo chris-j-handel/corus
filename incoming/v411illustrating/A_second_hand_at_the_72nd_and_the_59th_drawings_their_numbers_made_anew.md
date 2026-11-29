@@ -8,7 +8,7 @@ Incoming · v411illustrating · 28 November 2026 · a second hand at the 72nd dr
 
 - **The 72nd, *A Prime's Round, Along and Across*:** its artboard byte for byte, its view other-than at no pixel; its check, 12 lines is; its words with no listed word; its numbers made anew, 11 lines is. Nothing found that harms. The 17 mes of its third part are the field's own, and not executed here.
 - **The 59th, *One Triangle, Three Mirrors*:** its artboard byte for byte, its view other-than at no pixel; its check, 11 lines is, the 57th's and the 58th's executed in it whole; its words with no listed word; its numbers made anew, 8 lines is. Nothing found that harms.
-- **Made anew by the figures themselves:** a sphere of twelve corners from its corners' own numbers, 12, 30 and 20, five triangles to a corner, 60 short of a round at all twelve: 720. Opened at two corners across from one another, with ten triangles through the opening, a torus of ten corners, six triangles to a corner, one hand, at nought. Of the ten ways of the ten, two close such a torus.
+- **Made anew by the figures themselves:** a sphere of twelve corners from its corners' own numbers, 12, 30 and 20, five triangles to a corner, 60 short of a round at all twelve: 720. Opened at two corners across from one another, with ten triangles through the opening, a torusing surface of ten corners, six triangles to a corner, one hand, at nought. Of the ten ways of the ten, two close such a torusing surface.
 - **One thing not one yet, as it is:** the 59th marks across and along at the *six names between selves* as Exhibit ONE says them, and two names more by a name's root, the 12th both and the 13th along; at the root existing it marks 17 and not 1 and 5. Exhibit ONE says along with 9-next-co-discovering and 17-next-existing.
 - **The plan's lines at all sixteen drawings, the 57th to the 72nd:** 144 is and 44 found.
 
@@ -26,9 +26,9 @@ Incoming · v411illustrating · 28 November 2026 · a second hand at the 72nd dr
 
 1. **Eight triangles of three right angles** cover the sphere, a triangle 90 over 180: 720.
 2. **A sphere of twelve corners,** from its corners' own numbers: 12 corners, 30 sides and 20 triangles, five to a corner, 60 short of a whole round at all twelve: 720.
-3. **Opened at two corners across from one another:** their ten triangles open, the ten between stay, and ten through the opening make a torus of ten corners, 30 sides and 20 triangles, six to a corner, a whole round, one hand: at nought. Of the ten ways of them, two close such a torus.
+3. **Opened at two corners across from one another:** their ten triangles open, the ten between stay, and ten through the opening make a torusing surface of ten corners, 30 sides and 20 triangles, six to a corner, a whole round, one hand: at nought. Of the ten ways of them, two close such a torusing surface.
 4. **Sixty on both:** 12 by 5, 10 by 6, 20 by 3 and 30 by 2.
-5. **Sixteen patches,** four rows of four on a torus: 16, 32 and 16, at nought; 8 up two rows on, 17 less across the middle.
+5. **Sixteen patches,** four rows of four on a torusing surface: 16, 32 and 16, at nought; 8 up two rows on, 17 less across the middle.
 6. **The seventeen names:** their three as Exhibit ONE's own table says them, at all seventeen; 8 up and 17 less; a name's prime by its position.
 7. **Across and along:** the *six names between selves* as Exhibit ONE says them, and the two more by a name's root, as the In one minute says them.
 

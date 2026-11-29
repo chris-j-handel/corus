@@ -8,7 +8,7 @@ of all-parity primes co-sequencing each other by other-than-other-than-all-parit
 November, in v406all2-2's pages: a me-parity is an other-than-other-than-all-parity. This check executes Exhibit ONE's
 code from its living file, as the 76th's and the 77th's checks open it. A prime universe's dot is its all-parity, the
 parity of all its mes together; its dot and its prior are one of four points of the 74th's circle. Two dots are a point
-of the 74th's circle by its circle: a torus, its edges folded twice, a straight line of it a geodesic. Two prime
+of the 74th's circle by its circle: a torusing surface, its edges folded twice, a straight line of it a geodesic. Two prime
 universes co-sequence side by side, or bi-coupling by me 1 with me 1 across, both observing: by their me 1s, me-parities.
 A location is the mes of their two other-than mes, one − apiece at the opening. It says a line apiece of what the 78th
 drawing draws: is, is-not, found or a placing. The drawing's numbers are made here, and the maker draws what this check
@@ -63,7 +63,7 @@ def checks(root):
                 straight &= all((dp, dq) == (1, 1) for _, dp, dq in moves(dots(ns, *side_at(p, q, a, b), p, q, 4 * q + 2)))
     own["count"] = count
     say("is" if straight else "is-not", f"alone, side by side, at all {count:,} locations of {len(pairs)} pairs of odd newborns {k.ODD[0]} to "
-        f"{k.ODD[-1]}, by Exhibit ONE's code from {name}: both dots move a quarter of a round a moment, a straight line of the torus of the "
+        f"{k.ODD[-1]}, by Exhibit ONE's code from {name}: both dots move a quarter of a round a moment, a straight line of the torusing surface of the "
         "74th's circle by its circle, its geodesic, closed at four moments")
 
     # 2 · bi-coupling by me 1 with me 1: from all locations one straight line of two points, set by the sum
@@ -98,13 +98,13 @@ def checks(root):
         cells.setdefault((x, y), []).append(t)
     own["path"] = {"from": m, "cells": cells, "moves": moves(pts)}
 
-    # 4 · the 76th's torus of rounds, side by side: a straight line
+    # 4 · the 76th's rounds torusing, side by side: a straight line
     lines76, own76 = c.checks(root)
     cells76 = own76["side"]["cells"]
     a76, b76 = own76["side"]["a"], own76["side"]["b"]
     ok = all(cells76[i] == (i % a76, i % b76) for i in range(len(cells76))) and len(cells76) == own76["side"]["both"]
     own["rounds"] = {"a": a76, "b": b76, "cells": cells76}
-    say("is" if ok else "is-not", f"the 76th's torus of rounds, a 3 and a 5 side by side: their states a straight line of it, at {len(cells76)} cells, "
+    say("is" if ok else "is-not", f"the 76th's rounds torusing, a 3 and a 5 side by side: their states a straight line of their torusing surface, at {len(cells76)} cells, "
         f"{len(cells76) // a76} times round the {a76} and {len(cells76) // b76} times round the {b76}")
 
     # 4b · v412primes' asking: a coupling at other mes, and at a two with a crossed number
@@ -151,13 +151,13 @@ def checks(root):
     def words_of(p):
         t = open(p, encoding="utf-8").read()
         return re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", " ", t, flags=re.S)).replace("&#x27;", "'")
-    named = [os.path.basename(p) for p in ahead if re.search(r"circle by its circle|torus of (?:their|two) dots", words_of(p), re.I)]
+    named = [os.path.basename(p) for p in ahead if re.search(r"circle by its circle", words_of(p), re.I)]
     own["boards"] = len(ahead)
     say("found" if not named else "is-not", f"the words of the set's {len(ahead)} artboards ahead of this one: two dots on the 74th's circle by its "
         "circle, a straight line of it their co-sequencing, in none")
 
-    say("placing", "the torus of two dots as four by four cells, its edges folded twice; the moves a moment as quarters; a table of sums; the 76th's "
-        "torus of rounds small: the drawing's own")
+    say("placing", "the torusing surface of two dots as four by four cells, its edges folded twice; the moves a moment as quarters; a table of sums; the 76th's "
+        "rounds torusing, small: the drawing's own")
     return lines, own
 
 

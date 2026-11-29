@@ -6,10 +6,10 @@ Incoming · v411illustrating · 29 November 2026 · the 76th drawing, two spiral
 
 ## In one minute
 
-- **Its title and its subtitle:** *Two Spirals of Mes Observing One Another* · *Resolved by Exhibit ONE's Own Code: Side by Side a Torus, One Observing at the Other's Round, Both the Two*. This session's composing.
+- **Its title and its subtitle:** *Two Spirals of Mes Observing One Another* · *Resolved by Exhibit ONE's Own Code: Side by Side Torusing, One Observing at the Other's Round, Both the Two*. This session's composing.
 - **Two spirals, along and across:** in a spiral, a me's possibling reaches its next me by its 9, and the last me's reaches me 1. Observing, me 1's possibling reaches the other spiral's me 1 by its 10. One − at me 1 of both spirals, and + at their other mes.
-- **Side by side, a torus:** no me across. The 3's own round is 12 and the 5's is 20; both are one round of 60, the four once and both numbers. The two states are at 60 of the 240 cells of a torus of 12 by 20, a quarter of them.
-- **Side by side, one spiral of mes:** two spirals of newborn numbers other-than one another are one round with one spiral of both numbers' mes: the 3 and the 5 with 15 mes, at 60; the 5 and the 7 with 35 mes, at 140, v412primes' torus, 1 under 36, the centre 6 squared. At one number not: a 3 and a 3 are at 12, and a spiral of 9 mes at 36.
+- **Side by side, torusing:** no me across. The 3's own round is 12 and the 5's is 20; both are one round of 60, the four once and both numbers. The two states are at 60 of the 240 cells of their torusing, 12 by 20, a quarter of them.
+- **Side by side, one spiral of mes:** two spirals of newborn numbers other-than one another are one round with one spiral of both numbers' mes: the 3 and the 5 with 15 mes, at 60; the 5 and the 7 with 35 mes, at 140, v412primes' 35 mes, 1 under 36, the centre 6 squared. At one number not: a 3 and a 3 are at 12, and a spiral of 9 mes at 36.
 - **One observing, at the other's round:** the 5 observing the 3, the 5's own round of 20 is-not, and both are a round of 24, twice the 3's 12. At all 30 ordered pairs of newborns 3 to 17, the observer's own round is the observed's, once or a few times.
 - **Both observing, the two:** from moment 15 all parities invert at all moments, −1 a moment: the round of a spiral of two mes, `e^{iπ} = −1` at all moments; the 74th's one me is at −1 two moments on. Along both spirals a me is other-than its next me by 9, but at me 1, the observing me.
 - **One sum, one moment:** at all 55 pairs of newborns 2 to 31 other-than one another, the two comes from moment twice the sum, less 1. The moment names the sum alone: 3 and 13, and 5 and 11, at moment 31; 5 and 19, 7 and 17, and 11 and 13 at 47. The pairs of one even sum are Goldbach's, a prime interest of v410primes'. At two newborns at a centre's sides, the moment is four times the centre, less 1: 15, 23, 47, 71 and 119.
@@ -19,7 +19,7 @@ Incoming · v411illustrating · 29 November 2026 · the 76th drawing, two spiral
 
 ## 1 Its parts
 
-1. **Side by side: a torus of the two rounds, 12 by 20.** A row a state of the 3, a column a state of the 5; an accent cell, both at a moment: 60 of the 240 cells, one round of the torus from moment 2.
+1. **Side by side: the two rounds torusing, 12 by 20.** A row a state of the 3, a column a state of the 5; an accent cell, both at a moment: 60 of the 240 cells, one round of their torusing from moment 2.
 2. **Both observing: the two from moment 15.** Eighteen moments, a row a moment: the 3's mes and the 5's, a white cell a +, a grey cell a −, me 1 of both with an accent edge, and a tint at the moments of the two.
 3. **The round of both, three ways.** A pair of numbers a row, 3 and 5, 3 and 7, 5 and 7, 3 and 11, and 3 and 3: the round side by side, one spiral of both numbers' mes, one observing, and both observing.
 4. **Both observing: one sum, one moment of the two.** The sums of two pairs of newborns and more, 16 to 34, a sum a row, its pairs and the moment of the two; two newborns at a centre's sides.
@@ -27,7 +27,7 @@ Incoming · v411illustrating · 29 November 2026 · the 76th drawing, two spiral
 
 ## 2 Found
 
-1. **Side by side, a torus.** Two spirals of newborn numbers other-than one another, not observing, are one round of the four and both numbers: 60 at 3 and 5, 84 at 3 and 7, 140 at 5 and 7, 132 at 3 and 11.
+1. **Side by side, torusing.** Two spirals of newborn numbers other-than one another, not observing, are one round of the four and both numbers: 60 at 3 and 5, 84 at 3 and 7, 140 at 5 and 7, 132 at 3 and 11.
 2. **Side by side, one spiral of mes.** Their round is the round of one spiral of both numbers' mes, one − at its me 1, at all 10 pairs of newborns 3 to 13, 15 mes to 143; at one number not.
 3. **One observing, the observer's own round is-not.** The observer is at a round of the observed's: both at 24 with the 5 observing the 3, at 12 with the 7 observing the 3, at 60 with the 7 observing the 5, at 48 with the 11 observing the 3.
 4. **Both observing, the two.** At all 55 pairs of newborns 2 to 31 other-than one another, from moment twice the sum, less 1, all parities invert at all moments: −1 a moment, the round of a spiral of two mes.
@@ -46,7 +46,7 @@ Incoming · v411illustrating · 29 November 2026 · the 76th drawing, two spiral
 
 ## Its next
 
-Three spirals side by side, a 3, a 5 and a 7: one round of the four and the three numbers, 420, and one round with one spiral of 105 mes, at v410primes' asking of a surface, the torus of 3 by 5 by 7 and the centre 105. And three spirals observing one another in a round, me 1 of the one with me 1 of its next.
+Three spirals side by side, a 3, a 5 and a 7: one round of the four and the three numbers, 420, and one round with one spiral of 105 mes, at v410primes' asking of a surface, 3 by 5 by 7 torusing and the centre 105. And three spirals observing one another in a round, me 1 of the one with me 1 of its next.
 
 ## To execute
 
@@ -56,4 +56,4 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft76.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_FOLDER_FOR_ITS_WORKING_PREVIEW/draft76_preview.html A_VIEW.png`
 
-The drawing is `illustrations/artboards/Draft76.dc.html`, and its view `illustrations/draft_76_two_spirals_of_mes_observing_one_another_side_by_side_a_torus_one_observing_at_the_other_s_round_both_the_two.png`.
+The drawing is `illustrations/artboards/Draft76.dc.html`, and its view `illustrations/draft_76_two_spirals_of_mes_observing_one_another_side_by_side_torusing_one_observing_at_the_other_s_round_both_the_two.png`.
