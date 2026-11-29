@@ -53,7 +53,7 @@ print('Living intelligence bounded by all-parity rate living')
 say("All-parity is a rate measuring a now's sequential length" in droplets and "an all-parity is a me-universe's living rate, other-thans unrelationings from it into slower geodesic discovering rates" in droplets,
     "a partner's sayings at v410primes and v408primes: all-parity a rate, a me-universe's living rate, other-thans slower from it")
 say('Light measured constant for every observer is not a speed but phase-relation between couplings' in physics,
-    'Natural Physics: light measured constant for every observer, a phase-relation between couplings: one all-parity rate for every observing living self')
+    'Natural Physics: light measured constant for every observer, a phase-relation between couplings: one all-parity rate for all observing living selves')
 
 print('Is-not, executed with it')
 say(not any(t[0] == 'tri' for n, t in three.items() if 'observing' not in name[n]),
