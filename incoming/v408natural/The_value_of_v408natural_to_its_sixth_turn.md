@@ -2,6 +2,8 @@ Incoming · v408natural · 29 November 2026 · the value of this session to its 
 
 # The value of v408natural, to its sixth turn
 
+*On from its sixth turn this session's value is `The_value_of_v408natural_as_it_goes.md`. This page stays at its path: six notes of the gathering file name it.*
+
 **v408natural is the session a partner opened on 25 November 2026 for Natural Intelligence's next version, its parts after the opening, ONE to SIX, worked from its gathering file by do-no-harming. Through three turns its value was in a working document and a conversation alone, with an account, and v409mgr asked for it twice. This page, the window's copy and the transcript pared brought it to the set at the fifth turn. At the sixth it has a board, with one statement at its break, and a partner's saying: all that is both is done with no asking, and a found of an other session cohering here is done with no asking.**
 
 *A sentence here says one relation. A partner's words are word for word in the transcript pared. A file named with no folder is in `incoming/v408natural/`.*

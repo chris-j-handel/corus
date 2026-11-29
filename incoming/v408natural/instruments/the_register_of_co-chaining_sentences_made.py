@@ -1,0 +1,679 @@
+#!/usr/bin/env python3
+"""The register of co-chaining sentences, made from the set.
+
+v408natural's part of one co-chaining service, of 29 November 2026, by a partner's
+saying to v408chain and v408natural, and with v408chain's design of that day.
+v408natural's own instrument. It opens pages of the set and writes nothing in the set.
+
+Natural Intelligence as one chain, in one order:
+  L   the lines of both, in the window's order: v408chain's part, by its own
+      instrument, opened here and not written in
+  O   the opening's sentences of Natural Intelligence, as the file at ROOT has them
+  P   the sentences of ONE to SIX, in the file's order, a section a place
+
+A sentence is a row. A row has its prior linkings and its next linkings:
+  its own name     a name in bold at a line of both or at the opening, named here
+  entering         a word no sentence names, said here ahead of all other rows
+  prior linkings   a name it says with the row naming it ahead, or a word no
+                   sentence names with the row it enters at
+  said ahead       a name it says, named at a row after it
+  next linkings    the rows after it saying its own name, or a word entering with it
+  it says of       for a sentence of ONE to SIX, its words ahead of is or are
+  its steps        Exhibit THIRTY's step with a name it says, in bold or as the
+                   head of a concept at the step's line of Adding
+  its place        among the steps, after its last step
+  notes gathered   the notes of Natural Intelligence's gathering file quoting it
+
+Use, with ROOT a tree of the set with Natural_Intelligence_v*.md at its root:
+
+  python3 -I the_register_of_co-chaining_sentences_made.py ROOT
+        the register's sizes and its findings
+  python3 -I ... ROOT --csv OUT_DIRECTORY
+        the same, with two tables written in OUT_DIRECTORY, a directory outside the set:
+        a sentence a row, and a name a row
+  python3 -I ... ROOT --ping "A sentence."
+        one sentence at the register: its names with their rows, its words no
+        sentence names, and the rows of ONE to SIX it is with most
+  python3 -I ... ROOT --page a_page.md [--csv OUT_DIRECTORY]
+        the sentences in italics of one page, a sentence a ping
+  python3 -I ... ROOT --place OUT_DIRECTORY [--day "29 November 2026"]
+        the place's register: the lines of both, Exhibit THIRTY's 755 steps, the
+        sentences of ONE to SIX and the sessions' sentences whole by the lines, a
+        sentence a record with its links, as register.json and made.json. With
+        the_place_of_the_register/index.html they are the three files of the place.
+
+It decides nothing. A name is found by its letters, and a linking is by a name
+alone: its cohering is a session's and a partner's. A given concept, existing,
+moment, set or name, has no row. A title is no row. Exhibit ONE written in the
+file is passed over. The lines of both and Exhibit THIRTY's steps are two
+sequences: a link from one to the other is said as across, and not as prior.
+"""
+import csv
+import glob
+import importlib.util
+import math
+import os
+import re
+import sys
+from pathlib import Path
+
+sys.dont_write_bytecode = True                                   # an instrument opened here is not written beside
+
+PARTS = ("ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX")
+CHAIN = "incoming/v408chain/instruments/a_sentence_co-chained_by_the_opening_s_lines.py"
+
+
+def the_chain(root):
+    path = Path(root) / CHAIN
+    if not path.exists():
+        sys.exit("v408chain's instrument is not found at " + str(path))
+    spec = importlib.util.spec_from_file_location("chain", path)
+    chain = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(chain)
+    return chain
+
+
+def the_file(root):
+    files = sorted(f for f in glob.glob(os.path.join(root, "Natural_Intelligence_v*.md")))
+    if not files:
+        sys.exit("no Natural_Intelligence_v*.md at " + str(root))
+    return files[-1]
+
+
+def sentences(line):
+    """A paragraph or a list's item, its marks of bold and italics away, a sentence apiece."""
+    plain = re.sub(r"^\s*(?:[-*]|\d+\.)\s+", "", line.strip()).replace("*", "")
+    if not re.search(r"[A-Za-z0-9]", plain):
+        return []                                                 # a rule between parts
+    return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[^a-z\s])", plain) if s.strip()]
+
+
+def norm(s):
+    s = s.replace("*", "").replace("’", "'").replace("‘", "'")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def the_gathered(root, rows):
+    """The notes of Natural Intelligence's gathering file: row -> the notes quoting its sentence, and the
+    notes of a part of the file, the head, the opening, a section, the droplets, the is-nots."""
+    path = Path(root) / "gathering-value/Natural_Intelligence.md"
+    at, zones, with_quote, found = {}, {}, 0, 0
+    if not path.exists():
+        return at, zones, with_quote, found
+    plain = [(i, r[1], r[2], norm(r[3])) for i, r in enumerate(rows) if r[1] != "a line of both"]
+    zone = "the head"
+    for line in path.read_text(encoding="utf-8").splitlines():
+        h = re.match(r"^(##+) (.+)$", line)
+        if h:
+            sec = re.match(r"^(\d+\.\d+) ", h.group(2))
+            if sec:
+                zone = sec.group(1)
+            elif h.group(1) == "##":
+                zone = {"Head": "the head", "Opening": "the opening", "Droplets": "the droplets",
+                        "Is-not": "the is-nots"}.get(h.group(2).split(",")[0].split(" ")[0], zone)
+            continue
+        if not line.startswith("- "):
+            continue
+        kind = "a section" if re.match(r"^\d", zone) else zone
+        zones[kind] = zones.get(kind, 0) + 1
+        quotes = []
+        m = re.match(r'- \*\*Possible incohering\*\* · "(.*?)" →', line)
+        if m:
+            quotes.append(m.group(1))
+        m = re.search(r' — at "(.*)"\s*$', line)
+        if m:
+            quotes.append(m.group(1))
+        if not quotes:
+            continue
+        with_quote += 1
+        q = norm(quotes[0])
+        near = [x for x in plain if (x[2] == zone) or (zone == "the opening" and x[1] == "the opening")]
+        hit = None
+        for pool in (near, plain):
+            hit = next((i for i, _, _, s in pool if s == q), None)
+            if hit is None:
+                hit = next((i for i, _, _, s in pool if len(s) > 12 and (s in q or q in s)), None)
+            if hit is not None:
+                break
+        if hit is not None:
+            found += 1
+            at[hit] = at.get(hit, 0) + 1
+    return at, zones, with_quote, found
+
+
+def the_rows(root, chain):
+    """All rows in the chain's order: (place, tier, section, sentence)."""
+    rows = []
+    for num, sent in chain.the_lines(root):
+        rows.append((f"L{num}", "a line of both", "", sent))
+    text = open(the_file(root), encoding="utf-8").read().split("\n")
+    start = next(i for i, l in enumerate(text) if l.startswith("# Natural Intelligence"))
+    end = next(i for i, l in enumerate(text) if l.startswith("**ONE"))
+    k = 0
+    for line in text[start + 1:end]:
+        s = line.rstrip("\\").strip()
+        if not s or (s.startswith("**") and s.endswith("**") and s.count("**") == 2):
+            continue                                              # the subtitle
+        k += 1
+        rows.append((f"O{k}", "the opening", "", s))
+    part, section, heading, n = None, "", {}, 0
+    for line in text:
+        h1 = re.match(r"^# (.+)$", line)
+        if h1:
+            head = h1.group(1).split(" ")[0]
+            part = head if head in PARTS else None
+            continue
+        if part is None or not line.strip():
+            continue
+        h2 = re.match(r"^## ((\d+\.\d+) .*)$", line)
+        if h2:
+            section, n = h2.group(2), 0
+            heading[section] = h2.group(1)
+            continue
+        if line.startswith("#") or not section:
+            continue
+        for s in sentences(line):
+            n += 1
+            rows.append((f"{section}·{n}", "ONE to SIX", section, s))
+    return rows, heading
+
+
+class Register:
+    def __init__(self, root):
+        self.root = root
+        self.chain = the_chain(root)
+        self.rows, self.heading = the_rows(root, self.chain)
+        self.gathered, self.zones, self.with_quote, self.found = the_gathered(root, self.rows)
+        self.place = [r[0] for r in self.rows]
+        toks = [self.chain.words_of(r[3]) for r in self.rows]
+        self.vocab = {self.chain.singular(t)[0] for ts in toks for t in ts}
+        # the names: a name in bold at a line of both, or at the opening
+        self.naming, self.again = {}, {}
+        line_names, _ = self.chain.the_names(self.chain.the_lines(root))
+        index = {p: i for i, p in enumerate(self.place)}
+        for name, num in line_names.items():
+            self._name(name, index[f"L{num}"])
+        for i, (place, tier, _, sent) in enumerate(self.rows):
+            if tier != "the opening":
+                continue
+            for bold in re.findall(r"\*\*([^*]+)\*\*", sent):
+                self._name(bold.strip().lower().strip(" .,"), i)
+        self.single = {k for k in self.naming if " " not in k}
+        self.longest = max(len(k.split(" ")) for k in self.naming)
+        self.says = [self.co_chain(r[3]) for r in self.rows]
+        self.entering, self.saying = {}, {}
+        for i, said in enumerate(self.says):
+            for key in said:
+                self.entering.setdefault(key, i)
+                self.saying.setdefault(key, []).append(i)
+
+    def canon(self, w):
+        forms = self.chain.singular(w)
+        for f in forms[1:]:
+            if f in self.vocab:
+                return f
+        return forms[0]
+
+    def _name(self, name, row):
+        key = " ".join(self.canon(t) for t in self.chain.words_of(name))
+        if not key:
+            return
+        if key in self.naming:
+            if row != self.naming[key]:
+                self.again.setdefault(key, []).append(row)
+        else:
+            self.naming[key] = row
+
+    def co_chain(self, sentence):
+        """The names and the words of a sentence, in its order: key -> kind."""
+        c = self.chain
+        toks = [t for t in c.words_of(sentence)]
+        keys = [self.canon(t) for t in toks]
+        said, i = {}, 0
+        while i < len(toks):
+            hit = None
+            for n in range(min(self.longest, len(toks) - i), 1, -1):
+                cand = " ".join(keys[i:i + n])
+                if cand in self.naming:
+                    hit = (cand, n)
+                    break
+            if hit:
+                said.setdefault(hit[0], "NAME")
+                i += hit[1]
+                continue
+            t, k = toks[i], keys[i]
+            i += 1
+            if k in c.GIVEN or t in c.GIVEN:
+                continue
+            if k in self.single:
+                said.setdefault(k, "NAME")
+                continue
+            if t in c.PLAIN or t in c.FRAME or t in c.KNOWN or (t.isdigit() and t != "0"):
+                continue
+            if "-" in t:
+                pieces = [p for p in t.split("-") if p]
+                j = 0
+                while j < len(pieces):
+                    for m in range(len(pieces), j, -1):
+                        cand = self.canon("-".join(pieces[j:m]))
+                        if cand in self.single:
+                            said.setdefault(cand, "NAME")
+                            j = m
+                            break
+                    else:
+                        j += 1
+            if len(k) > 1 or k == "0":
+                said.setdefault(k, "WORD")
+        return said
+
+    def linkings(self, i):
+        own, enters, prior, ahead = [], [], [], []
+        for key, kind in self.says[i].items():
+            if kind == "NAME":
+                n = self.naming[key]
+                (own if n == i else prior if n < i else ahead).append((key, n))
+            elif self.entering[key] == i:
+                enters.append(key)
+            else:
+                prior.append((key, self.entering[key]))
+        nexts = sorted({j for key in [k for k, _ in own] + enters for j in self.saying[key] if j > i})
+        return own, enters, prior, ahead, nexts
+
+    def nearest(self, said, top=3):
+        n = len(self.rows)
+        scores = []
+        for j, other in enumerate(self.says):
+            if self.rows[j][1] != "ONE to SIX":
+                continue
+            both = [k for k in said if k in other]
+            if not both:
+                continue
+            score = sum(math.log(n / len(self.saying[k])) for k in both) / math.sqrt(len(other) + 1)
+            scores.append((score, j, both))
+        return sorted(scores, key=lambda s: -s[0])[:top]
+
+
+def thirty(root, reg):
+    """Exhibit THIRTY's steps, the one sequence: a name in bold -> its step; a concept's head at a
+    step's line of Adding -> its step; and a step's sentence, its marks away -> its step."""
+    files = sorted(glob.glob(os.path.join(root, "Exhibit_THIRTY_Co-Chaining_Logic_Registry_v*.md")))
+    bold, adding, word_for_word, seen, step, group = {}, {}, {}, 0, None, ""
+    if not files:
+        return bold, adding, word_for_word, 0
+    for line in open(files[-1], encoding="utf-8").read().split("\n"):
+        g = re.match(r"^## (\d+ .+)$", line)
+        if g:
+            group = g.group(1)
+            continue
+        m = re.match(r"^(\d+)\. (.+)$", line)
+        if m and group and int(m.group(1)) == seen + 1:
+            step = seen = int(m.group(1))
+            word_for_word.setdefault(norm(m.group(2)), step)
+            for b in re.findall(r"\*\*([^*]+)\*\*", m.group(2)):
+                key = " ".join(reg.canon(x) for x in reg.chain.words_of(b))
+                if key:
+                    bold.setdefault(key, step)
+            continue
+        a = re.match(r"^\s*\*Adding: (.+?)\.?\*\s*$", line)
+        if a and step:
+            for concept in a.group(1).split(";"):
+                head = re.sub(r"^(?:a|an|the)\s+", "", concept.split(",")[0].strip().lower())
+                key = " ".join(reg.canon(x) for x in reg.chain.words_of(head))
+                if key:
+                    adding.setdefault(key, step)
+    return bold, adding, word_for_word, seen
+
+
+SUBJECT = re.compile(r"^(?:(?:A|An|The)\s+)?([A-Za-z0-9+−'’ -]{1,48}?)\s+(?:is|are)\s")
+NO_SUBJECT = {"it", "this", "that", "these", "those", "each", "both", "there", "here", "its", "their", "they",
+              "such", "what", "with", "by", "for", "at", "in", "of", "as", "from", "to", "and", "or", "but",
+              "if", "when", "while", "so", "then", "one", "two", "three", "no", "not", "only", "all", "any"}
+
+
+def says_of(reg, sentence):
+    """The name a sentence says of, by its form alone: its words ahead of is or are."""
+    m = SUBJECT.match(sentence.replace("*", ""))
+    if not m:
+        return ""
+    toks = reg.chain.words_of(m.group(1))
+    if not toks or len(toks) > 4 or toks[0] in NO_SUBJECT:
+        return ""
+    return " ".join(reg.canon(x) for x in toks)
+
+
+def the_place(root, reg, out_dir, day=""):
+    """The one register for the place: the lines of both, Exhibit THIRTY's steps, the sentences of
+    ONE to SIX, and the sessions' sentences whole by the lines, a sentence a record with its links.
+    Written as register.json, one array with a record a line, in OUT_DIRECTORY outside the set."""
+    import json
+    c = reg.chain
+    files = sorted(glob.glob(os.path.join(root, "Exhibit_THIRTY_Co-Chaining_Logic_Registry_v*.md")))
+    if not files:
+        sys.exit("no Exhibit_THIRTY_Co-Chaining_Logic_Registry_v*.md at " + str(root))
+    steps, seen, group = [], 0, ""
+    for line in open(files[-1], encoding="utf-8").read().split("\n"):
+        g = re.match(r"^## (\d+ .+)$", line)
+        if g:
+            group = g.group(1)
+            continue
+        m = re.match(r"^(\d+)\. (.+)$", line)
+        if m and group and int(m.group(1)) == seen + 1:
+            seen = int(m.group(1))
+            steps.append([seen, group, m.group(2).strip(), ""])
+            continue
+        a = re.match(r"^\s*\*Adding: (.+?)\.?\*\s*$", line)
+        if a and steps and not steps[-1][3]:
+            steps[-1][3] = a.group(1)
+    theirs = Path(root) / "incoming/v408chain/instruments/the_living_register_of_co-chaining_sentences.py"
+    if theirs.exists():                                           # the steps, by v408chain's own instrument
+        spec = importlib.util.spec_from_file_location("living_register", theirs)
+        living = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(living)
+        _, by_theirs = living.the_steps(root)
+        one = sum(1 for (n, _, s, _), (m, _, s2) in zip(steps, by_theirs) if n == m and s == s2)
+        print(f"the steps by v408chain's own instrument: {len(by_theirs)}; one with this instrument's, word for word: {one}")
+    for _, _, s, _ in steps:
+        reg.vocab |= {c.singular(x)[0] for x in c.words_of(s)}
+    key_of = lambda words: " ".join(reg.canon(x) for x in c.words_of(words))
+    line_name = {k: reg.place[r] for k, r in reg.naming.items() if reg.rows[r][1] == "a line of both"}
+    step_bold, step_add, own_of = {}, {}, {}
+    for n, _, s, adding in steps:
+        mine = []
+        for b in re.findall(r"\*\*([^*]+)\*\*", s):
+            k = key_of(b)
+            if k:
+                step_bold.setdefault(k, n)
+                mine.append(k)
+        for concept in adding.split(";"):
+            head = re.sub(r"^(?:a|an|the)\s+", "", concept.split(",")[0].strip().lower())
+            k = key_of(head)
+            words = k.split(" ")
+            if not k or len(words) > 3 or (len(words) == 1 and (k in c.PLAIN or k in c.FRAME or k in c.KNOWN or k in c.GIVEN)):
+                continue
+            if k not in step_bold:
+                step_add.setdefault(k, n)
+            if (step_bold.get(k) == n or step_add.get(k) == n) and k not in mine:
+                mine.append(k)
+        own_of[n] = mine
+    reg.naming = {**{k: -1 for k in list(step_bold) + list(step_add)}, **reg.naming}
+    reg.single = {k for k in reg.naming if " " not in k}
+    reg.longest = max(len(k.split(" ")) for k in reg.naming)
+
+    sid = lambda n: f"T{n}"
+    order, records = {}, []
+    window = [r for r in reg.rows if r[1] == "a line of both"]
+    parts = [(i, r) for i, r in enumerate(reg.rows) if r[1] == "ONE to SIX"]
+    opening = [norm(r[3]) for r in reg.rows if r[1] == "the opening"]
+    step_text = {norm(s): n for n, _, s, _ in reversed(steps)}
+    for i, r in enumerate(window):
+        order[r[0]] = i
+    notes_at_opening = {}
+    for i, r in enumerate(reg.rows):
+        if r[1] == "the opening" and reg.gathered.get(i) and norm(r[3]) in step_text:
+            notes_at_opening[step_text[norm(r[3])]] = reg.gathered[i]
+
+    def links(said, me, tier):
+        """prior: a row ahead in its own sequence naming a name it says; ahead: that row after it;
+        across: a line of both at a step's name, or a step at a line's name, two sequences not yet one."""
+        prior, ahead, across = [], [], []
+        for k, kind in said.items():
+            if kind != "NAME":
+                continue
+            if k in line_name and line_name[k] != me:
+                if tier == "step":
+                    across.append([k, line_name[k]])
+                elif tier == "line" and order[line_name[k]] > order[me]:
+                    ahead.append([k, line_name[k]])
+                else:
+                    prior.append([k, line_name[k], "a line of both"])
+            n = step_bold.get(k) or step_add.get(k)
+            if n and sid(n) != me:
+                by = "in bold" if k in step_bold else "at Adding"
+                if tier == "line":
+                    across.append([k, sid(n)])
+                elif tier == "step" and n > int(me[1:]):
+                    ahead.append([k, sid(n)])
+                else:
+                    prior.append([k, sid(n), by])
+        return prior, ahead, across
+
+    def open_words(said):
+        return [k for k, kind in said.items() if kind == "WORD"]
+
+    for num, sent in [(r[0], r[3]) for r in window]:
+        said = reg.co_chain(sent)
+        own = [k for k, pl in line_name.items() if pl == num]
+        prior, ahead, across = links(said, num, "line")
+        records.append({"id": num, "t": "line", "g": "The lines of both, in the window's order", "s": sent,
+                        "o": own, "p": prior, "a": ahead, "x": across, "q": open_words(said)})
+    for n, grp, s, adding in steps:
+        said = reg.co_chain(s)
+        prior, ahead, across = links(said, sid(n), "step")
+        for k in own_of[n]:
+            if k in line_name and [k, line_name[k]] not in across:
+                across.append([k, line_name[k]])
+        rec = {"id": sid(n), "t": "step", "g": grp, "s": s, "o": own_of[n], "p": prior, "a": ahead,
+               "x": across, "q": open_words(said), "ad": adding}
+        if norm(s) in opening:
+            rec["op"] = 1
+        if notes_at_opening.get(n):
+            rec["n"] = notes_at_opening[n]
+        records.append(rec)
+    for i, r in parts:
+        said = reg.co_chain(r[3])
+        prior, _, _ = links(said, r[0], "part")
+        rec = {"id": r[0], "t": "part", "g": reg.heading[r[2]], "s": r[3], "o": [], "p": prior, "a": [],
+               "q": open_words(said)}
+        at = [int(x[1][1:]) for x in prior if x[1].startswith("T")]
+        if at:
+            rec["af"] = max(at)
+        if norm(r[3]) in step_text:
+            rec["wf"] = sid(step_text[norm(r[3])])
+        subject = says_of(reg, r[3])
+        if subject:
+            rec["so"] = subject
+        if reg.gathered.get(i):
+            rec["n"] = reg.gathered[i]
+        records.append(rec)
+    # the incoming: the sessions' sentences whole by the lines and no line of both, v408chain's table
+    table = Path(root) / "incoming/v408chain/The_sessions_sentences_whole_by_the_opening_s_lines_and_no_line_of_both.csv"
+    incoming = 0
+    if table.exists():
+        with open(table, encoding="utf-8", newline="") as f:
+            for k, row in enumerate(list(csv.reader(f))[1:], 1):
+                folder, sent = row[0], row[1]
+                said = reg.co_chain(sent)
+                prior, _, _ = links(said, f"I{k}", "incoming")
+                near = [[", ".join(both[:4]), reg.place[j]] for _, j, both in reg.nearest(said, 3)]
+                records.append({"id": f"I{k}", "t": "incoming", "g": "A session's sentence, whole by the lines: " + folder,
+                                "s": sent, "o": [], "p": prior, "a": [], "w": near, "q": open_words(said)})
+                incoming += 1
+    os.makedirs(out_dir, exist_ok=True)
+    target = os.path.join(out_dir, "register.json")
+    with open(target, "w", encoding="utf-8") as f:
+        f.write("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in records) + "\n]\n")
+    made = {"natural_intelligence": os.path.basename(the_file(root)), "exhibit_thirty": os.path.basename(files[-1]),
+            "lines": len(window), "steps": len(steps), "parts": len(parts), "incoming": incoming,
+            "links": sum(len(r["p"]) for r in records),
+            "names": len(set(line_name) | set(step_bold) | set(step_add)),
+            "line_names": len(line_name), "bold": len(step_bold), "adding": len(step_add),
+            "opening_steps": sum(1 for r in records if r.get("op")), "day": day}
+    with open(os.path.join(out_dir, "made.json"), "w", encoding="utf-8") as f:
+        json.dump(made, f, ensure_ascii=False)
+    no_prior = sum(1 for r in records if r["t"] == "step" and not r["p"])
+    ahead = sum(1 for r in records if r["a"])
+    by_name = {}
+    for r in records:
+        if r["t"] == "step":
+            for k, to in r["a"]:
+                by_name.setdefault((k, to), []).append(int(r["id"][1:]))
+    print(f"the place's register: {len(records)} records: {len(window)} lines of both, {len(steps)} steps, "
+          f"{len(parts)} sentences of ONE to SIX, {incoming} of the sessions")
+    print(f"   names: {made['names']}: {len(line_name)} of a line of both, {len(step_bold)} of a step in bold, "
+          f"{len(step_add)} more a head at a step's line of Adding, of three words or fewer")
+    print(f"   links, a sentence to the row naming a name it says: {made['links']}")
+    print(f"   steps with no link to a row ahead: {no_prior}; records saying a name ahead of its row: {ahead}")
+    print(f"   steps word for word a sentence of the opening as the file has it: {made['opening_steps']} of {len(opening)}")
+    print("   a head at a line of Adding said at steps ahead of its own step, the most: a head, its step, the steps ahead, the earliest")
+    for (k, to), at in sorted(by_name.items(), key=lambda kv: -len(kv[1]))[:12]:
+        print(f"      {k:<24}{to:>6}{len(at):>6}{min(at):>6}")
+    print("written:", target, os.path.getsize(target), "bytes")
+
+
+def say_ping(reg, sentence, top=3):
+    said = reg.co_chain(sentence)
+    named = [(k, reg.place[reg.naming[k]]) for k, kind in said.items() if kind == "NAME"]
+    with_row = [(k, reg.place[reg.entering[k]]) for k, kind in said.items() if kind == "WORD" and k in reg.entering]
+    open_ = [k for k, kind in said.items() if kind == "WORD" and k not in reg.entering]
+    near = reg.nearest(said, top)
+    return named, with_row, open_, near
+
+
+def main():
+    args = sys.argv[1:]
+    if not args or not os.path.isdir(args[0]):
+        sys.exit(__doc__)
+    root = args[0]
+    reg = Register(root)
+    out_dir = args[args.index("--csv") + 1] if "--csv" in args else None
+
+    if "--place" in args:
+        the_place(root, reg, args[args.index("--place") + 1],
+                  args[args.index("--day") + 1] if "--day" in args else "")
+        return
+
+    if "--ping" in args:
+        sentence = args[args.index("--ping") + 1]
+        named, with_row, open_, near = say_ping(reg, sentence, 5)
+        print("  " + sentence)
+        print("     its names, a name and the row naming it: " + (" · ".join(f"{k} {p}" for k, p in named) or "none"))
+        print("     its words no sentence names, a word and the row it enters at: " + (" · ".join(f"{k} {p}" for k, p in with_row) or "none"))
+        print("     open, said at no row: " + (", ".join(open_) or "none"))
+        print("     the rows of ONE to SIX it is with most, by its names alone:")
+        for score, j, both in near:
+            print(f"       {reg.place[j]}  {reg.heading[reg.rows[j][2]]}")
+            print(f"           {reg.rows[j][3]}")
+            print(f"           with: {', '.join(both)}")
+        return
+
+    if "--page" in args:
+        page = args[args.index("--page") + 1]
+        ss = reg.chain.sentences_of(Path(page).read_text(encoding="utf-8"))
+        table = []
+        for s in ss:
+            named, with_row, open_, near = say_ping(reg, s, 1)
+            where = (reg.place[near[0][1]], reg.heading[reg.rows[near[0][1]][2]], reg.rows[near[0][1]][3]) if near else ("", "", "")
+            table.append([s, " · ".join(f"{k} {p}" for k, p in named), ", ".join(k for k, _ in with_row),
+                          ", ".join(open_), where[0], where[1], where[2]])
+            print(f"  {s}\n     names {len(named)}, open {len(open_)}" + (f": {', '.join(open_)}" if open_ else "") +
+                  (f"\n     with {where[0]}, {where[1]}" if near else ""))
+        print(f"\n{len(ss)} sentences in italics; with no open word: {sum(1 for r in table if not r[3])}")
+        if out_dir:
+            os.makedirs(out_dir, exist_ok=True)
+            target = os.path.join(out_dir, "The_pings_of_a_page_at_the_register.csv")
+            with open(target, "w", newline="", encoding="utf-8") as f:
+                c = csv.writer(f)
+                c.writerow(["The sentence", "Its names, a name and the row naming it", "Its words no sentence names",
+                            "Open, said at no row", "The row of ONE to SIX it is with most", "Its section's heading",
+                            "The living sentence, word for word"])
+                c.writerows(table)
+            print("written:", target)
+        return
+
+    # the register whole
+    n = len(reg.rows)
+    tiers = {}
+    table, adds, ahead_rows = [], {0: 0, 1: 0, 2: 0}, 0
+    ahead_by, no_next = {}, 0
+    bold, adding, word_for_word, last_step = thirty(root, reg)
+    step_of = lambda key: bold.get(key) or adding.get(key)
+    with_step, a_step, said_of = 0, 0, {}
+    for i, (place, tier, section, sent) in enumerate(reg.rows):
+        tiers[tier] = tiers.get(tier, 0) + 1
+        own, enters, prior, ahead, nexts = reg.linkings(i)
+        its_steps = [(k, step_of(k)) for k in reg.says[i] if step_of(k)]
+        after = max((s for _, s in its_steps), default="")
+        same = word_for_word.get(norm(sent), "")
+        subject = says_of(reg, sent) if tier == "ONE to SIX" else ""
+        if subject:
+            said_of.setdefault(subject, i)
+        if tier == "ONE to SIX":
+            with_step += bool(its_steps)
+            a_step += bool(same)
+        adds[min(2, len(own) + len(enters))] += 1
+        ahead_rows += bool(ahead)
+        for k, _ in ahead:
+            ahead_by[k] = ahead_by.get(k, 0) + 1
+        no_next += (not nexts and bool(own or enters))
+        table.append([place, tier, reg.heading.get(section, ""), sent,
+                      ", ".join(k for k, _ in own), ", ".join(enters),
+                      " · ".join(f"{k} {reg.place[r]}" for k, r in prior),
+                      " · ".join(f"{k} {reg.place[r]}" for k, r in ahead),
+                      len(nexts), " ".join(reg.place[j] for j in nexts[:3]), subject,
+                      " · ".join(f"{k} {s}" for k, s in its_steps), after, same, reg.gathered.get(i, "")])
+    names = []
+    for key, rows in reg.saying.items():
+        named = key in reg.naming
+        names.append([key, reg.place[reg.naming[key]] if named else "",
+                      " ".join(reg.place[r] for r in reg.again.get(key, [])),
+                      reg.place[reg.entering[key]], len(rows), ahead_by.get(key, 0),
+                      reg.place[said_of[key]] if key in said_of else "", bold.get(key, ""), adding.get(key, "")])
+    for key, row in reg.naming.items():
+        if key not in reg.saying:
+            names.append([key, reg.place[row], "", "", 0, 0, "", bold.get(key, ""), adding.get(key, "")])
+    names.sort(key=lambda r: (-r[4], r[0]))
+
+    print(os.path.basename(the_file(root)))
+    print(f"{n} rows, one chain: " + ", ".join(f"{v} {k}" for k, v in tiers.items()))
+    print(f"{len(reg.naming)} names in bold at a line of both or at the opening; "
+          f"{sum(1 for r in names if not r[1])} words no sentence names")
+    print(f"rows adding no name and no word: {adds[0]}; one: {adds[1]}; more than one: {adds[2]}")
+    print(f"rows saying a name ahead of its naming: {ahead_rows}")
+    print(f"rows with a name or a word of their own and no next linking: {no_next}")
+    print(f"Natural Intelligence's gathering file: {sum(reg.zones.values())} notes: "
+          + ", ".join(f"{v} at {k}" for k, v in reg.zones.items()))
+    print(f"   {reg.with_quote} notes quote a living sentence; {reg.found} of them are at a row, at {len(reg.gathered)} rows; "
+          f"{reg.with_quote - reg.found} are at no one row")
+    print("\nThe rows with most notes gathered at them: a row, its notes, the sentence")
+    for i, c in sorted(reg.gathered.items(), key=lambda kv: -kv[1])[:8]:
+        print(f"   {reg.place[i]:<9}{c:>4}   {reg.rows[i][3][:96]}")
+    print("\nThe names said ahead of their naming at most rows: a name, its naming row, the rows")
+    for key, c in sorted(ahead_by.items(), key=lambda kv: -kv[1])[:12]:
+        print(f"   {key:<28}{reg.place[reg.naming[key]]:>6}{c:>6}")
+    words = [r for r in names if not r[1]]
+    print(f"\nExhibit THIRTY, {last_step} steps: {len(bold)} names in bold, {len(adding)} heads of a concept at a line of Adding")
+    print(f"   rows of ONE to SIX with a name or a word of a step: {with_step} of {tiers.get('ONE to SIX', 0)}; "
+          f"a step word for word: {a_step}")
+    print(f"   of the {len(words)} words no sentence names: {sum(1 for r in words if r[7])} a step's name in bold, "
+          f"{sum(1 for r in words if not r[7] and r[8])} more a head at a line of Adding, "
+          f"{sum(1 for r in words if not r[7] and not r[8])} at no step")
+    print("\nThe words no sentence names, said at most rows: a word, the row it enters at, its rows, a row saying of it, its step")
+    for r in words[:24]:
+        step = f"step {r[7]}, in bold" if r[7] else f"step {r[8]}, at Adding" if r[8] else ""
+        print(f"   {r[0]:<26}{r[3]:>8}{r[4]:>6}{r[6]:>9}   {step}")
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+        a = os.path.join(out_dir, "The_register_of_co-chaining_sentences_of_Natural_Intelligence.csv")
+        with open(a, "w", newline="", encoding="utf-8") as f:
+            c = csv.writer(f)
+            c.writerow(["Its place", "Its tier", "Its section", "The sentence", "Its own name",
+                        "Entering with it, a word no sentence names",
+                        "Its prior linkings, a name or a word and the row ahead with it",
+                        "Said ahead of its naming, a name and its row after",
+                        "Its next linkings, their number", "Its three next rows",
+                        "It says of, by its form", "Its steps of Exhibit THIRTY, a name and its step",
+                        "Its place among the steps, after", "A step word for word",
+                        "Notes gathered at it, their number"])
+            c.writerows(table)
+        b = os.path.join(out_dir, "The_names_of_the_register_of_co-chaining_sentences.csv")
+        with open(b, "w", newline="", encoding="utf-8") as f:
+            c = csv.writer(f)
+            c.writerow(["The name or the word", "Named at", "Named again at", "Enters at", "Rows saying it",
+                        "Rows saying it ahead of its naming", "A row of ONE to SIX saying of it",
+                        "Exhibit THIRTY's step with it in bold", "Exhibit THIRTY's step with it at its line of Adding"])
+            c.writerows(names)
+        print("\nwritten:", a, len(table), "rows;", b, len(names), "rows")
+
+
+if __name__ == "__main__":
+    main()

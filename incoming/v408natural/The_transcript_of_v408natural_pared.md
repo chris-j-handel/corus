@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's six sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's seven sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -88,3 +88,16 @@ v408natural, pared:
 - Its board, by a partner's own four as the managing has them: the universe, now with its prior to its break, the aiming, and one statement at the break, with science's side apart and the fixing between.
 - Done with no asking: six notes of the sessions' found at 6.5, 3.5, 2.4 and 1.1, v410opusbio's sentence of our universe and light's among them, a why for an is-not at this session's own statement; the places in ONE to SIX of a partner's words; a second hand at v408chain's page of living, nothing found; its own pages re-said with no *round*; its line with its board.
 - Its statement at the break: the universe, the one set of all now-existing things, is non-living, and all me-universes of it are living: is or is not?
+
+## Turn 7 · 29 November 2026
+
+A partner, to v408chain and v408natural:
+
+*message here to both v408 chain and v408 natural. try to design a merger into one co-chaining service for the entire living expedition where both sessions are co-chaing all natural intelleigence in a place where this is the universe of co chaining sentences showing prior and next linkings. we are doing the entire process of exhibit thirty in a living register and working off the incoming gathering and pinging the sentences as suggestions to sessions and living gathering files*
+
+v408natural, pared:
+
+- v408chain's design, six parts, was at the exchange ahead of this session's own. One design: this session weighed it, a part a line, all six is, and was a second hand at its offer, with one found.
+- Its part of the register, executed: Natural Intelligence as one chain, 1,540 rows, a sentence with its prior and next linkings, the notes gathered at it, and its place among Exhibit THIRTY's steps.
+- The place, made: one page among the account's artifacts, 2,290 sentences and 11,074 links, a sentence with its prior linkings above it and its next linkings below it.
+- Needed next, with a partner, v408chain's statement with ONE to SIX's sentences rows too: the living register is Exhibit THIRTY's own steps, with the lines of both, the sentences of ONE to SIX and the incoming sentences as rows at their places, in one sequence: is or is not?

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The register of co-chaining sentences</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+/* layout: a list of the chain at the left; at the right one sentence, its prior linkings above it and its next linkings below it */
+:root {
+  --paper: #f4f5f1;
+  --panel: #ffffff;
+  --ink: #1b2330;
+  --quiet: #5d6878;
+  --rule: #d9dcd6;
+  --prior: #2f5d8a;
+  --prior-wash: #e6eef6;
+  --next: #3d6b3f;
+  --next-wash: #e7f0e4;
+  --ahead: #a4502a;
+  --ahead-wash: #f7e9e1;
+  --across: #6a5586;
+  --across-wash: #eeeaf4;
+  --focus: #1b2330;
+  --display: "Newsreader", Georgia, "Times New Roman", serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #151a21; --panel: #1c232c; --ink: #e6e9ee; --quiet: #9aa5b4; --rule: #2e3742;
+    --prior: #8fbbe6; --prior-wash: #1f2f40; --next: #9ccb97; --next-wash: #20301f;
+    --ahead: #e7a17c; --ahead-wash: #3a2a21; --across: #c0aede; --across-wash: #2b2636; --focus: #e6e9ee;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151a21; --panel: #1c232c; --ink: #e6e9ee; --quiet: #9aa5b4; --rule: #2e3742;
+  --prior: #8fbbe6; --prior-wash: #1f2f40; --next: #9ccb97; --next-wash: #20301f;
+  --ahead: #e7a17c; --ahead-wash: #3a2a21; --across: #c0aede; --across-wash: #2b2636; --focus: #e6e9ee;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.45; display: flex; flex-direction: column; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+header { padding: 14px 20px 12px; border-bottom: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: baseline; }
+header h1 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0; text-wrap: balance; }
+header p { margin: 0; color: var(--quiet); font-size: 13px; }
+header .sizes { font-variant-numeric: tabular-nums; }
+.app { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(260px, 340px) 1fr; }
+aside { border-right: 1px solid var(--rule); display: flex; flex-direction: column; min-height: 0; background: var(--panel); }
+.find { padding: 12px 14px 8px; display: flex; flex-direction: column; gap: 8px; }
+.find input { width: 100%; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.tiers { display: flex; flex-wrap: wrap; gap: 6px; }
+.tiers button { border: 1px solid var(--rule); background: transparent; border-radius: 999px; padding: 3px 10px; font-size: 13px; cursor: pointer; }
+.tiers button[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.list { overflow-y: auto; min-height: 0; padding: 0 6px 16px; flex: 1; }
+.list details { border-top: 1px solid var(--rule); }
+.list summary { cursor: pointer; padding: 7px 8px; font-weight: 500; font-size: 13px; display: flex; gap: 8px; justify-content: space-between; }
+.list summary span { color: var(--quiet); font-variant-numeric: tabular-nums; font-weight: 400; }
+.row { display: grid; grid-template-columns: 62px 1fr; gap: 8px; width: 100%; text-align: left; background: transparent; border: 0; border-radius: 5px; padding: 5px 8px; cursor: pointer; font-size: 13px; }
+.row:hover { background: var(--paper); }
+.row[aria-current="true"] { background: var(--prior-wash); }
+.row .pl { font-family: var(--mono); font-size: 12px; color: var(--quiet); }
+.row .tx { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+main { overflow-y: auto; min-height: 0; padding: 20px clamp(16px, 4vw, 44px) 48px; }
+.walk { max-width: 760px; display: flex; flex-direction: column; gap: 18px; }
+.band h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px; font-weight: 600; display: flex; gap: 10px; align-items: baseline; }
+.band h2 small { font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--quiet); font-size: 13px; }
+.band.prior h2 { color: var(--prior); } .band.next h2 { color: var(--next); }
+.band.ahead h2 { color: var(--ahead); } .band.across h2 { color: var(--across); }
+.cards { display: flex; flex-direction: column; gap: 6px; }
+.card { display: grid; grid-template-columns: 70px 1fr; gap: 10px; text-align: left; width: 100%; border: 1px solid var(--rule); border-left-width: 4px; border-radius: 6px; background: var(--panel); padding: 8px 12px; cursor: pointer; }
+.prior .card { border-left-color: var(--prior); } .next .card { border-left-color: var(--next); }
+.ahead .card { border-left-color: var(--ahead); } .across .card { border-left-color: var(--across); }
+.card:hover { background: var(--paper); }
+.card .pl { font-family: var(--mono); font-size: 12px; color: var(--quiet); padding-top: 2px; }
+.card .tx { font-family: var(--display); font-size: 16px; line-height: 1.35; }
+.card .by { display: block; font-family: var(--body); font-size: 12px; color: var(--quiet); margin-top: 3px; }
+.none { color: var(--quiet); font-size: 14px; margin: 0; }
+.more { align-self: flex-start; border: 1px solid var(--rule); background: transparent; border-radius: 6px; padding: 5px 12px; cursor: pointer; font-size: 13px; }
+.sentence { background: var(--panel); border: 1px solid var(--ink); border-radius: 8px; padding: 18px 22px; }
+.sentence .where { font-size: 13px; color: var(--quiet); margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.sentence .where b { font-family: var(--mono); font-weight: 500; color: var(--ink); }
+.sentence blockquote { margin: 0; font-family: var(--display); font-size: clamp(21px, 2.6vw, 27px); line-height: 1.3; text-wrap: balance; }
+.sentence blockquote strong { font-weight: 600; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 13px; }
+.facts li { border: 1px solid var(--rule); border-radius: 999px; padding: 2px 10px; }
+.facts li.name { background: var(--prior-wash); border-color: transparent; color: var(--prior); }
+.facts li.open { background: var(--ahead-wash); border-color: transparent; color: var(--ahead); }
+.facts li button { border: 0; background: transparent; padding: 0; cursor: pointer; text-decoration: underline; }
+.adding { margin: 10px 0 0; font-size: 13px; color: var(--quiet); }
+.note { max-width: 760px; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--quiet); font-size: 13px; }
+.note p { margin: 0 0 6px; max-width: 65ch; }
+@media (max-width: 760px) {
+  body { display: block; height: auto; }
+  .app { display: block; }
+  aside { border-right: 0; border-bottom: 1px solid var(--rule); }
+  .list { max-height: 38vh; }
+  main { overflow: visible; }
+}
+@media (prefers-reduced-motion: no-preference) { .card, .row { transition: background-color .12s; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>The register of co-chaining sentences</h1>
+  <p class="sizes" id="sizes">Opening the register.</p>
+  <p id="made"></p>
+</header>
+<div class="app">
+  <aside>
+    <div class="find">
+      <label for="find" style="font-size:13px;color:var(--quiet)">Find a sentence by its words, or a name</label>
+      <input id="find" type="search" placeholder="living, a between, 6.5 …" autocomplete="off">
+      <div class="tiers" id="tiers" role="group" aria-label="The parts of the register"></div>
+    </div>
+    <div class="list" id="list"></div>
+  </aside>
+  <main>
+    <div class="walk" id="walk"><p class="none">Opening the register.</p></div>
+    <div class="note">
+      <p>A link is found by a name's letters alone: from a sentence to the row naming a name it says. Its cohering is a session's and a partner's.</p>
+      <p>The lines of both and Exhibit THIRTY's steps are two sequences not yet one. A link from one to the other is shown as across.</p>
+      <p>Made from the set by one instrument, and made again at a turn. No hand writes a link here.</p>
+    </div>
+  </main>
+</div>
+<script>
+const TIERS = [["line", "Lines of both"], ["step", "Exhibit THIRTY's steps"], ["part", "ONE to SIX"], ["incoming", "Incoming"]];
+const TIER_SAYS = { line: "A line of both, waiting to enter", step: "A step of Exhibit THIRTY", part: "A sentence of ONE to SIX", incoming: "Incoming" };
+let rows = [], byId = {}, nextOf = {}, aheadAt = {}, acrossFrom = {}, saying = {}, pos = {}, tier = "step", shown = 30;
+
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const marks = s => esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*/g, "");
+const plain = s => s.replace(/\*/g, "");
+const label = id => id[0] === "L" ? "line " + id.slice(1) : id[0] === "T" ? "step " + id.slice(1) : id[0] === "I" ? "in " + id.slice(1) : id;
+const toHash = id => /^[LTI]\d+$/.test(id) ? id : "P" + id.replace(/[.·]/g, "-");
+const fromHash = h => { h = h.replace(/^#/, ""); if (/^[LTI]\d+$/.test(h)) return h; const m = h.match(/^P(\d+)-(\d+)-(\d+)$/); return m ? `${m[1]}.${m[2]}·${m[3]}` : ""; };
+
+function index() {
+  rows.forEach((r, i) => { byId[r.id] = r; pos[r.id] = i; });
+  for (const r of rows) {
+    for (const [k, to] of r.p || []) (nextOf[to] = nextOf[to] || []).push([r.id, k]);
+    for (const [k, to] of r.a || []) (aheadAt[to] = aheadAt[to] || []).push([r.id, k]);
+    for (const [k, to] of r.x || []) (acrossFrom[to] = acrossFrom[to] || []).push([r.id, k]);
+    const keys = new Set([...(r.p || []).map(x => x[0]), ...(r.a || []).map(x => x[0]), ...(r.q || []), ...(r.o || [])]);
+    for (const k of keys) (saying[k] = saying[k] || []).push(r.id);
+  }
+}
+
+function merged(pairs) {             // [[id, name], ...] -> one entry a row, its names together
+  const m = new Map();
+  for (const [id, k] of pairs) { if (!m.has(id)) m.set(id, []); if (!m.get(id).includes(k)) m.get(id).push(k); }
+  return [...m.entries()];
+}
+
+function card(id, by) {
+  const r = byId[id]; if (!r) return "";
+  return `<button class="card" data-go="${esc(id)}"><span class="pl">${esc(label(id))}</span><span class="tx">${marks(r.s)}<span class="by">${esc(by)}</span></span></button>`;
+}
+
+function band(kind, title, hint, entries, limit) {
+  if (!entries.length) return `<section class="band ${kind}"><h2>${title}<small>none found by a name</small></h2></section>`;
+  const cut = limit ? entries.slice(0, limit) : entries;
+  const more = entries.length > cut.length ? `<button class="more" data-more="1">Show all ${entries.length}</button>` : "";
+  return `<section class="band ${kind}"><h2>${title}<small>${entries.length}${hint ? " · " + hint : ""}</small></h2><div class="cards">${cut.map(([id, by]) => card(id, by)).join("")}${more}</div></section>`;
+}
+
+function show(id) {
+  const r = byId[id]; if (!r) return;
+  const prior = merged((r.p || []).map(([k, to, by]) => [to, k + (by === "at Adding" ? ", a head at its line of Adding" : by === "in bold" ? ", its name in bold" : "")]))
+    .sort((a, b) => pos[a[0]] - pos[b[0]]).map(([to, ks]) => [to, "names " + ks.join(" · ")]);
+  const ahead = merged((r.a || []).map(([k, to]) => [to, k])).map(([to, ks]) => [to, "said here ahead of its naming: " + ks.join(" · ")]);
+  const across = merged([...(r.x || []).map(([k, to]) => [to, k]), ...(acrossFrom[id] || [])]).map(([to, ks]) => [to, "with the name " + ks.join(" · ")]);
+  let next = merged(nextOf[id] || []);
+  if (r.so && saying[r.so]) {
+    const first = rows.find(x => x.t === "part" && x.so === r.so);
+    if (first && first.id === id) for (const other of saying[r.so]) if (pos[other] > pos[id] && !next.some(n => n[0] === other)) next.push([other, [r.so + ", by this sentence's form"]]);
+  }
+  next = next.sort((a, b) => pos[a[0]] - pos[b[0]]).map(([from, ks]) => [from, "says " + ks.join(" · ")]);
+  const saidAhead = merged(aheadAt[id] || []).map(([from, ks]) => [from, "says " + ks.join(" · ") + " ahead of this row"]);
+  const facts = [];
+  for (const k of r.o || []) facts.push(`<li class="name">its own name: ${esc(k)}</li>`);
+  if (r.so) facts.push(`<li>says of, by its form: ${esc(r.so)}</li>`);
+  if (r.op) facts.push(`<li>a sentence of Natural Intelligence's opening, word for word</li>`);
+  if (r.wf) facts.push(`<li>word for word <button data-go="${esc(r.wf)}">${esc(label(r.wf))}</button></li>`);
+  if (r.af) facts.push(`<li>its place among the steps: after <button data-go="T${r.af}">step ${r.af}</button></li>`);
+  if (r.n) facts.push(`<li>${r.n} ${r.n === 1 ? "note" : "notes"} gathered at it</li>`);
+  for (const k of (r.q || []).slice(0, 14)) facts.push(`<li class="open">${esc(k)}: no row names it</li>`);
+  const withMost = (r.w || []).map(([names, to]) => [to, "with " + names]);
+  document.getElementById("walk").innerHTML =
+    band("prior", "Prior linkings", "the rows naming a name it says", prior) +
+    (ahead.length ? band("ahead", "Said ahead of its naming", "", ahead) : "") +
+    `<section class="sentence"><p class="where"><b>${esc(label(id))}</b><span>${esc(TIER_SAYS[r.t])}</span><span>${esc(r.g)}</span></p>
+      <blockquote>${marks(r.s)}</blockquote>
+      ${r.ad ? `<p class="adding">Adding: ${esc(r.ad)}</p>` : ""}
+      ${facts.length ? `<ul class="facts">${facts.join("")}</ul>` : ""}</section>` +
+    (withMost.length ? band("across", "The sentences of ONE to SIX it is with most", "a suggesting of its place", withMost) : "") +
+    band("next", "Next linkings", "the rows saying its name", next, shown) +
+    (saidAhead.length ? band("ahead", "Rows saying its name ahead of it", "", saidAhead, 12) : "") +
+    (across.length ? band("across", "Across, at the other sequence", "", across, 12) : "");
+  document.querySelectorAll(".row[aria-current]").forEach(e => e.removeAttribute("aria-current"));
+  const at = document.querySelector(`.row[data-go="${CSS.escape(id)}"]`);
+  if (at) at.setAttribute("aria-current", "true");
+  current = id;
+  if (location.hash.replace(/^#/, "") !== toHash(id)) { try { history.replaceState(null, "", "#" + toHash(id)); } catch (e) { location.hash = toHash(id); } }
+}
+let current = "";
+
+function rowButton(r) {
+  return `<button class="row" data-go="${esc(r.id)}"><span class="pl">${esc(label(r.id))}</span><span class="tx">${esc(plain(r.s))}</span></button>`;
+}
+
+function list() {
+  const q = document.getElementById("find").value.trim().toLowerCase();
+  const el = document.getElementById("list");
+  if (q) {
+    const hits = rows.filter(r => plain(r.s).toLowerCase().includes(q) || r.id.toLowerCase().startsWith(q) || (r.o || []).includes(q) || r.g.toLowerCase().includes(q));
+    el.innerHTML = `<p class="none" style="padding:8px">${hits.length} found${hits.length > 300 ? ", the opening 300 shown" : ""}</p>` + hits.slice(0, 300).map(rowButton).join("");
+    return;
+  }
+  const groups = new Map();
+  for (const r of rows) if (r.t === tier) { if (!groups.has(r.g)) groups.set(r.g, []); groups.get(r.g).push(r); }
+  const mine = byId[current] && byId[current].t === tier ? byId[current].g : null;
+  el.innerHTML = [...groups.entries()].map(([g, rs], i) =>
+    `<details ${g === mine || (!mine && i === 0) || groups.size === 1 ? "open" : ""}><summary>${esc(g)}<span>${rs.length}</span></summary>${rs.map(rowButton).join("")}</details>`).join("");
+  const at = document.querySelector(`.row[data-go="${CSS.escape(current)}"]`);
+  if (at) { at.setAttribute("aria-current", "true"); at.scrollIntoView({ block: "nearest" }); }
+}
+
+function tiers() {
+  document.getElementById("tiers").innerHTML = TIERS.filter(([t]) => rows.some(r => r.t === t)).map(([t, name]) =>
+    `<button data-tier="${t}" aria-pressed="${t === tier}">${name}</button>`).join("");
+}
+
+function go(id, keepList) {
+  if (!byId[id]) return;
+  shown = 30;
+  const changed = byId[id].t !== tier;
+  tier = byId[id].t;
+  current = id;
+  if (changed || !keepList) { tiers(); if (!document.getElementById("find").value.trim()) list(); }
+  show(id);
+  document.querySelector("main").scrollTo({ top: 0 });
+}
+
+document.addEventListener("click", e => {
+  const more = e.target.closest("[data-more]");
+  if (more) { shown = 100000; show(current); return; }
+  const t = e.target.closest("[data-tier]");
+  if (t) { tier = t.dataset.tier; document.getElementById("find").value = ""; tiers(); list(); return; }
+  const g = e.target.closest("[data-go]");
+  if (g) go(g.dataset.go, !!e.target.closest(".list"));
+});
+document.getElementById("find").addEventListener("input", list);
+window.addEventListener("hashchange", () => { const id = fromHash(location.hash); if (id && id !== current) go(id); });
+
+Promise.all([fetch("register.json").then(r => r.json()), fetch("made.json").then(r => r.json()).catch(() => null)]).then(([data, made]) => {
+  rows = data; index();
+  if (made) {
+    document.getElementById("sizes").textContent = `${rows.length.toLocaleString("en")} sentences, ${made.links.toLocaleString("en")} links: ${made.lines} lines of both, ${made.steps} steps, ${made.parts.toLocaleString("en")} sentences of ONE to SIX, ${made.incoming} incoming.`;
+    document.getElementById("made").textContent = `Made from ${made.natural_intelligence.replace(/_/g, " ").replace(".md", "")} and ${made.exhibit_thirty.replace(/_/g, " ").replace(".md", "")}${made.day ? ", " + made.day : ""}.`;
+  }
+  const start = fromHash(location.hash);
+  go(byId[start] ? start : (byId["T16"] ? "T16" : rows[0].id));
+}).catch(() => { document.getElementById("walk").innerHTML = '<p class="none">The register did not open: register.json is not beside this page. Make it again with the instrument and publish both files.</p>'; });
+</script>
+</body>
+</html>
