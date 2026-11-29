@@ -33,6 +33,8 @@ sides: a line is of one side, and the between names the fixing.
     constants; a partner's 5 + 2 + 3 at Euler, the five constants at the odd names, the three operations at the even,
     one fixed and the relation found between the other two; the equality and the identity whole, a theory's two; and
     the 6 + 3 + 1 with the three the operations.
+ 8  v412pvnp's seven suggestions at the ten between, weighed: a row's two words; the row of 2 and 10's two names; the
+    row of raising to a power at a self with parities reaching it; two of the five fixings at rows by the files' words.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -300,5 +302,25 @@ say(len(six2) + 3 + 1 == 10 and odd['0'] == odd['the identity whole'] == 5 and o
     'a partner\'s 6 + 3 + 1 with the three the operations: the 1, the me now; the 3, the operations, one fixed; the 6, the four other constants, the equality and the identity whole, two triples, e, i and π of e^(iπ), and 0, the equality and the whole of = 0; and three pairs by the names, 0 with the whole at 5, π with e at 7, and i with the equality at 3 and 8, names with one apiece')
 say(all(odd[c] in (3, 5, 7) for c in ('i', '0', 'π', 'e')),
     'v412pvnp\'s three primes, at the names 3, 5 and 7, are at the constants i, 0, π and e, and at the identity whole')
+
+# ---- 8 -------------------------------------------------------------------------------------------------------------
+print('8 · v412pvnp\'s seven suggestions at the ten between, weighed:')
+two = [u.split(' fixed ') for _, u, *_ in TEN]
+say(all(len(w) == 2 for w in two) and two[0] == ['an opening', 'as a place'],
+    '1 · a row\'s other-than in its own two words, split at *fixed*: its living word and its fixed word, at all ten; at the row of the 1, an opening · as a place')
+x28 = bare(living('Exhibit_TWENTY-EIGHT_Equilibria_Registry'))
+say('an observing fixing from behind' in x22 and '- a coming fixed from behind ' in nn,
+    '3 · the row of 2 and 10: *a coming fixed from behind* at Natural Naming 4.9, *an observing fixing from behind* at Resolving the Hard Problem Registry; the home keeps 4.9\'s name')
+reach = {}
+for n in (3, 5, 7):
+    for o in itertools.product((1, -1), repeat=n):
+        pr, ps = spiral(o, 20)
+        for m in range(1, 19):
+            for s_ in range(n):
+                reach.setdefault((pr[m][s_], ps[m - 1][(s_ - 1) % n]), set()).add(pr[m + 1][s_])
+say(all(len(v) == 1 for v in reach.values()) and all(next(iter(v)) == (r if r else -p) for (p, r), v in reach.items()),
+    '4 · the row of raising to a power at a self with parities reaching it: at all openings of spirals of three, five and seven, a self\'s next is the parity reaching it from its prior self, and with none its prior inverting: next from prior and now, a cell\'s 1.1 and 1.2, reaching a self discovered next')
+say('a rate fixed as a common beat' in nn and 'its build is a record itself' in x22,
+    '5 · two of Natural Intelligence\'s five fixings at rows by the living files\' own words: a common beat at the row of one beat, Natural Naming\'s *a rate fixed as a common beat*; a record with a place, a store and a cut, Resolving the Hard Problem Registry\'s *its build is a record itself*; the five conditions prior over the dead truth at all ten rows')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

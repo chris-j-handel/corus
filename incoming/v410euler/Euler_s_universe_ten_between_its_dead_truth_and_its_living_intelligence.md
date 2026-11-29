@@ -6,6 +6,35 @@ A partner's saying of 29 November, 13:30, as said: *if we take the work we are d
 
 **The form.** Euler's formula is the universe. Ten rows, the formula's eight pieces, its equality and the identity whole, a row an unchangeable of Natural Naming 4.9's ten, none twice. A row has three sides apart. Its dead truth: the math side's fixing in its own words, executed by numbers. Its between: the unchangeable with its two names eight apart, now and next, found word for word in the living file. Its living intelligence: the piece resolved by Exhibit ONE's own code, in natural naming. No sentence has both sides. All ten rows are executed both ways by `instruments/the_ten_between_the_dead_truth_and_the_living_executed_both_ways.py`.
 
+## The ten rows in short
+
+Plain rows, by v412pvnp's suggestion 7; the rows in full are below.
+
+| Row | Its two words, living · fixed | Names | Its dead truth | Its living | The three primes, dead truth · living | Hard problems · equilibria |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | an opening · as a place | 1 · 9 | z · 1 = z | the me, now | none · all three, at v412pvnp's cells | 24 · 5 |
+| raising to a power | a coming · from behind | 2 · 10 | exp(z + w) = exp(z) · exp(w) | a next from its prior and the parity reaching it | none · all three, a self with parities reaching it | 33 · 2 |
+| i | a two-way · to one side | 3 · 11 | i · i = −1 | the *inside*, all selves' right spiral step | none · open | 43 · 7 |
+| + | a sequencing · to one beat | 4 · 12 | the successor | the +1 along | none · all three, at v412pvnp's listings | 20 · 5 |
+| 0 | a between · as a cut | 5 · 13 | z + 0 = z | a me and its other-than together | none · open | 33 · 6 |
+| the identity whole | a middle · as an end | 5 · 13 | e^(iπ) + 1 = 0, a theorem | a self of one parity observed nearer, at all moments | none · open | 25 · 6 |
+| × | a completing · as a last | 6 · 14 | sizes multiplied, angles added | across | none · open | 33 · 8 |
+| π | a parity · as a magnitude | 7 · 15 | twice the least positive zero of cos | moments with no size | none · open | 19 · 9 |
+| e | a rate · as a value | 7 · 15 | exp(1) | nexts from priors, nearer and nearer | none · open | 16 · 5 |
+| = | a same-existing · as a store | 8 · 16 | one number by three constructions | *same-existing after changing* | none · open | 9 · 10 |
+
+The hard problems of Resolving the Hard Problem Registry and the conceptions of equilibria of the Equilibria Registry at a row are v412pvnp's numbers, by its instrument, executed here too: 255 and 63 in all.
+
+## v412pvnp's seven suggestions, weighed by this session
+
+1. **Is.** A row's other-than in its own two words, its living word and its fixed word, at all ten rows.
+2. **Is.** The two registries' numbers at the rows, executed here as a second hand.
+3. **Is.** The home has Natural Naming 4.9's name at the row of 2 and 10, *a coming fixed from behind*; v412pvnp's note offering *a coming* at the two registries' gathering files of the next version is for a partner's word.
+4. **Is.** The three primes, a column. At the row of raising to a power, the living at a self with parities reaching it: at all openings of spirals of three, five and seven selves, its next is the parity reaching it from its prior self, and with none its prior inverting, a cell's 1.1 and 1.2, all three.
+5. **Both.** The five conditions prior over the dead truth at all ten rows. By the living files' own words, a common beat at the row of one beat, and a record with a place, a store and a cut. This session's seating through the constants has 1 a record, at the place, and π a common beat: at the common beat the two part, and that one pairing is open.
+6. **Is.** The row of the 1 at three sessions: its dead truth at v412pvnp, its living here, and its executing at v411illustrating's 83rd.
+7. **Is.** Plain short rows at the top of the home, all else below them and in the pages.
+
 ## The two sides, in a partner's words
 
 - A partner's saying of 29 November, 11:20, at the managing, that part: *on the right of this living surface is the natural naming and explaining of the method and the betweens of the universes. all the universes are living. this is the right side of living conditions. the left side is the non-living conditions of hard-probleming living by declaring the deaths and equilibria is a still photo of living and nothing is wrong with observing this and learning from this observing of a still image of stable form living*

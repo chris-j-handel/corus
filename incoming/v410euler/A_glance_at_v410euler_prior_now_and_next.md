@@ -1,4 +1,4 @@
-Incoming · v410euler · 29 November 2026 · the session at a glance, a board in a partner's four: the universe, now with its prior, the aiming and the statement at the break; science's side apart
+Incoming · v410euler · 29 November 2026 · the session at a glance, in plain words: the universe, now with its prior, the aiming and one proposal with its is and its concern; science's side apart
 
 # v410euler at a glance
 
@@ -8,19 +8,19 @@ Incoming · v410euler · 29 November 2026 · the session at a glance, a board in
 
 **The aiming.** The formula resolved co-sequentially in natural naming, its dead truth apart in its own words, the two cohering through the ten, as a team with the managing and v412pvnp.
 
-**The statement at the break.** The ten at Euler are your five, two and three: the five constants at the odd names, the five ways a statement fixes; the three operations at the even names, *only three are left*, one fixed and the relation found between the other two; and the equality and the identity whole, the two a theory adds. Is or is not? At is, this is the ten's seating, with the managing's two fives as one five and v412pvnp's three primes at the constants. At is-not, your suggesting turns it, and the seating by the names stays a candidate. With no answer, the session continues as at is.
+**One proposal, its is and its concern.** The ten at Euler are your five, two and three: the five constants at the odd names, the five ways a statement fixes; the three operations at the even names, *only three are left*, one fixed and the relation found between the other two; and the equality and the identity whole, the two a theory adds. Is or is not? Its is: the constants at the odd names and the operations at the even, executed, the three the exponential's law, and v412pvnp's three primes at the constants. Its concern: the five fixings at the five constants part from the living files' own words at one place, a common beat at the row of one beat and not at π, v412pvnp's found; that one pairing is open. The session continues with the ten either way.
 
 Science's side, apart, in its own words: the exponential's law exp(a + b) = exp(a) · exp(b) fixes raising to a power and relates adding and multiplying (T43). At the statement's is-not, mathematics' own reason: e^(iπ) + 1 = 0 is one equation, its symbols as many as its writing makes them, and the equality and the proof are not symbols of the kind of the constants.
 
 The fixing between: at science's side, the five constants are fixed values and the operations fixed maps, a statement fixed five ways. At the natural side nothing is fixed, the me's at the odd names and the moves at the even, *odd me first even other-than next*.
 
-Now: 29 November, the session's turn of 15:03, your word of a team, the managing, this session and v412pvnp, at the ten as concept and existing object; one statement next.
+Now: 29 November, the session's turn of 15:03, your word of a team, the managing, this session and v412pvnp, at the ten as concept and existing object; v412pvnp's seven suggestions weighed; nothing waits for you.
 
 ---
 
 ## For the sessions and the managing
 
-The board above is a partner's four; below, its prior and its standing.
+Above, in plain words, by a partner's sayings of 29 November at the managing; below, its prior and its standing.
 
 ### The chain, its prior to its break
 
