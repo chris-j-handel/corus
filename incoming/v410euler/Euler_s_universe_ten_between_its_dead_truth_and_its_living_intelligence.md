@@ -68,6 +68,23 @@ The table between has its rows as they are, for the instruments at them; here, i
 | e | e; −S's turns and its block sums, and (1 + z/n)ⁿ |
 | = | the equality; *Same-existing after changing*; n and n + 16 one point |
 
+## At v412pvnp, its works at the ten: the one home
+
+By a partner's aiming of 29 November, 13:32, at the managing, *i am aiming the euler and pvnp sessions at each other to consider merging into the dead truth supernatural side of the ten other-thans betweening this from the living natural intelligences in bi-coupling universes*, and a partner's word of 13:50, *by merging sessions i am asking for a living between and both sessions are working on the do no harm improving the same one object*: the ten is the one object of v410euler and v412pvnp, and this page and its tab in the working document its one home, a row a fixing, with v412pvnp's works at their rows as v412pvnp says them at its lines.
+
+| Row of the ten | At v412pvnp, its work at the row, as its line of 29 November says it |
+| --- | --- |
+| 1, an opening fixed as a place | P versus NP, at Exhibit TWENTY-TWO's own 2.2; its sentence of both, *a hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts* |
+| i, at 3 and 11 | its method's prime at 3: *3-now-co-observing at 15-next-observing: is its prior beside its next, or the same at all executings?* |
+| +, a sequencing fixed to one beat | a listing, its candidate, *the reader's moments four apart* |
+| 0 and the identity whole, at 5 and 13 | its method's prime at 5: *5-now-co-existing at 13-next-discovering: does it reach a self discovered next, or stay in a pocket?* |
+| π and e, at 7 and 15 | its method's prime at 7: *7-now-observing at 11-next-co-observing: is a thing's now observed into its next, or fixed as a me-now?* |
+| raising to a power, ×, = | at v412pvnp, open |
+
+At the row of the 1, both sessions, the two sides apart. Its dead truth, at v412pvnp: P versus NP at an opening fixed as a place, *a hard problem is a me-now only*. Its living intelligence, here: the me, now, *One is now*, its next from prior and now.
+
+v412pvnp's suggesting, executed: the identity as a cell's case, a self alone, its prior +, observing none, its possibling −, and − next. At all moments its prior and its possibling are other-thans, their all-parity 0, and two nows on the self is *same-existing after changing*. Observed nearer, the identity is a self's two other-thans at two places; in time, it is a self alone at two nows: both.
+
 ## Open
 
 - **π's living side:** moments with no size, π a naming from outside; its own turn, after e's.

@@ -27,6 +27,8 @@ sides: a line is of one side, and the between names the fixing.
     changing at 4p moments.
  5  Exhibit TWENTY-ONE's side at Euler, the dead truth whole: the five conditions prior, the sixth over all angles,
     and the three terms, one fixed; its persistence, proved.
+ 6  At v412pvnp, the one home's other session: its suggesting, the identity as a cell's case 1.2, a self alone with
+    prior + observing none, its possibling - and - next; the identity in time at two nows, as observed nearer at two places.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -248,5 +250,12 @@ say(all(abs(exp(1j * t) - complex(math.cos(t), math.sin(t))) < 1e-12 for t in [k
     'the sixth, a relation over a range: exp(iθ) = cos θ + i·sin θ at one hundred and one angles, the identity its point at θ = π')
 say(abs(exp(1j * PI) + 1) < 1e-14,
     'the three terms, one fixed: the exponential fixed, and the relation found between a turn\'s size and its point; its persistence, proved (T64)')
+
+# ---- 6 -------------------------------------------------------------------------------------------------------------
+print('6 · At v412pvnp, the one home\'s other session, its suggesting of 29 November:')
+cell = moments({1: 1}, {}, 12) + moments({1: -1}, {}, 12)
+say(all(r[1][1] == -r[1][0] for r in cell) and all(cell[m + 1][1][0] == cell[m][1][1] for m in range(11))
+    and all(cell[m + 2][1] == cell[m][1] for m in range(10)),
+    'the identity as a cell\'s case 1.2, v412pvnp\'s: a self alone, its prior +, observing none, its possibling −, and − next; at all moments its prior and its possibling are other-thans, their all-parity 0; two nows on, same-existing after changing; the identity in time, two nows, as observed nearer it is two places: both')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

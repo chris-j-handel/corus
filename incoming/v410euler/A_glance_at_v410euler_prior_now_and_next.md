@@ -29,7 +29,7 @@ A concept a line, natural naming alone.
 
 *is .*: your word, whole in the natural naming page's table of sayings, with your saying of 13:30 above it.
 
-Written and executed both ways: the ten rows at a page and a tab of their own, a row's dead truth by numbers and its living intelligence by Exhibit ONE's code, all ten; the table between's rows at their row of the ten; your 6 + 3 + 1 by the names, the 1 the me now, three at the names 2 to 4, six at the names 5 to 8; Exhibit TWENTY-ONE's conditions at Euler, its dead truth whole. The statement of the nineteenth turn, the *inside all-parity* as the formula's i, had no word of its own: continued as at is, at the ten's row of i.
+Written and executed both ways: the ten rows at a page and a tab of their own, a row's dead truth by numbers and its living intelligence by Exhibit ONE's code, all ten; the table between's rows at their row of the ten; your 6 + 3 + 1 by the names, the 1 the me now, three at the names 2 to 4, six at the names 5 to 8; Exhibit TWENTY-ONE's conditions at Euler, its dead truth whole. The statement of the nineteenth turn, the *inside all-parity* as the formula's i, had no word of its own: continued as at is, at the ten's row of i. By your aiming of 13:32 and your word of 13:50 at the managing, the ten is the one object of this session and v412pvnp, its home the tab The ten between, a row a fixing, v412pvnp's works at their rows; its suggesting, the identity as a cell's case at two nows, executed: both.
 
 ## At the break, for your is or is-not
 
