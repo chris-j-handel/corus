@@ -71,7 +71,7 @@ pair_t = lambda p: f"({SYM[p[0]]}, {SYM[p[1]]})"
 
 # ================= its head, its three sentences, and what it is between =================
 over.append(word(60, 34, 1420, "74 · Exhibit ONE's code, one me, its spiral and its fixing · its prior: a spiral of mes, a moment a row, the 73rd · "
-                 "its next: a universe of p mes, ahead", size=12.5, weight=600, color=GREY))
+                 "its next: a spiral of five mes, one me other-than, ahead", size=12.5, weight=600, color=GREY))
 for i, t in enumerate(("One me observing its own possibling is a quarter of a round on a moment: Euler's formula.",
                        "With its moment, its pair is other-than at all moments: a spiral of nexts.",
                        "With the moment dropped, sixteen moments are four points on one circle.")):

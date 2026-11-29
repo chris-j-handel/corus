@@ -10,7 +10,7 @@ Incoming · v411illustrating · 28 November 2026 · the 73rd drawing, Exhibit ON
 - **One me, from inward:** its prior − at its opening, eight moments, five ways of a parity reaching it, row for row as Exhibit ONE's own table says them. With its own − reaching it, it possibles a 0 at all moments, its prior same-existing; with none reaching it, it inverts at all moments.
 - **Spirals of 3 and of 5 mes, from outward, a moment a row:** a me's possibling reaches its next me, and the last me's reaches me 1. The 3's 0 is at moments 2, 4, 6, 8, 10 and 12, at the mes 1, 2, 3, 1, 2 and 3: two moments on, the 0 is one me on, a spiral of nexts. At moment 13 a next of moment 1, and at 21 for the 5.
 - **The seventeen names at one moment, by the code's own frames:** me 1 of the 3 at moment 2, its prior + and a + reaching it, other-than, is-not: its 12 a 0, its 10 a 0, its possibling along to me 2, its next prior + as it was.
-- **The primes living:** a spiral of p mes at a next of its parities at 4 by p, the primes of the seventeen names from 3 to 59 at 12 to 236; two spirals side by side together at 4 by both.
+- **The newborns living:** a spiral of a newborn number of mes at a next of its parities at 4 by its number, the primes of the seventeen names from 3 to 59 at 12 to 236; two spirals side by side together at 4 by both.
 - **Two codes, one round:** at all openings of + and −, a spiral of 1 to 8 mes is whole at 4, 4, 12, 8, 20, 12, 28 and 16 moments by Exhibit ONE's code, and the 67th drawing says these numbers by the cell, other-than at none.
 - **Executed ahead of its offering:** its check, 8 lines is, 2 found, 1 judged and 1 a placing; the artboard made a next time by its maker, byte for byte, and its view pixel for pixel.
 
@@ -18,7 +18,7 @@ Incoming · v411illustrating · 28 November 2026 · the 73rd drawing, Exhibit ON
 
 1. **One me, from inward.** Five rows of eight moments: what reaches it, its possibling, its 10, and under it its next prior, its 11.
 2. **Spirals of 3 and of 5 mes, from outward.** Two grids, a column a me and a row a moment, an accent cell a me's possibling a 0, a dashed line through the 0s. Their last rows are outlined: a next of moment 1.
-3. **The primes living.** A strip of the seventeen names with their primes and the moments of a spiral of p mes; a strip of 1 to 8 mes at all openings, by the code and by the cell; two spirals side by side.
+3. **The newborns living.** A strip of the seventeen names with their primes and the moments of a spiral of that number of mes; a strip of 1 to 8 mes at all openings, by the code and by the cell; two spirals side by side.
 4. **A name a row.** The seventeen names with their values for me 1 of the 3 at moment 2, as the code's own frames are with them: 1, 9 and 17 its functions; 2 the + reaching it from me 3; 3 its prior +; 7 at + over 2, + over 3 and 0 over 10; 12 a 0; 10 a 0, its possibling along; 17 the spiral at moment 3, the 0 reaching me 2.
 
 ## 2 Found

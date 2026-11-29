@@ -38,7 +38,7 @@ Incoming · v411illustrating · 29 November 2026 · the 74th drawing, Euler's fo
 
 ## Its next
 
-A universe of p mes: one me other-than the mes at its two sides, one me on at two moments, in a many with the four, and −1 at 2p moments. Then two universes of mes observing one another.
+A spiral of five mes: one me other-than the mes at its two sides, one me on at two moments, in a many with the four, and −1 at 10 moments. Then two spirals of mes observing one another.
 
 ## To execute
 

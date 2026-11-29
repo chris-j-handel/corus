@@ -127,12 +127,12 @@ for i, t in enumerate((f"● the 3's 0 at moments {J([m for m, _ in z3])}, at th
                        "● no moment twice: a moment is one 17-next-existing")):
     over.append(word(MX, 730 + 18 * i, 440, t, size=11.5, h=16, color=GREY))
 
-# ================= 3 · the primes living =================
-over.append(word(60, 506, 470, "3 · the primes living: a spiral of p mes, a next at 4 by p", weight=600, size=15))
+# ================= 3 · the newborns living =================
+over.append(word(60, 506, 470, "3 · the newborns living: a newborn number of mes, a next at 4 by it", weight=600, size=15))
 over.append(word(60, 528, 470, "the seventeen names' primes, at Exhibit ONE's opening, by its code", size=12, color=GREY))
 PR = own["primes"]; P = sorted(PR)
 TX, TW = 112, 23
-for lab, y in (("name", 552), ("p mes", 574), ("moments", 596)):
+for lab, y in (("name", 552), ("mes", 574), ("moments", 596)):
     over.append(word(60, y, 50, lab, size=10.5, h=14, color=GREY, extra="font-weight: 600;"))
 for i, p in enumerate(P):
     x = TX + TW * i
@@ -156,7 +156,7 @@ BS = own["side_by_side"]
 for i, t in enumerate(("● odd mes at 4 by the mes, even mes at 2 by the mes: two codes, one round",
                        "● Exhibit ONE's table says 2 at an even spiral, of its one opening",
                        f"● two side by side: {'; '.join(f'{p} and {q} at {BS[(p, q)]}' for p, q in sorted(BS))}",
-                       "● the primes as numbers of mes, living, at 4 by p and 4 by both")):
+                       "● the newborns as numbers of mes, living, at 4 by the number and 4 by both")):
     over.append(word(60, 716 + 18 * i, 470, t, size=11.5, h=16, color=GREY))
 
 # ================= the table: a name a row, at one moment =================
@@ -222,7 +222,7 @@ subtitle = (f'<div style="position: absolute; left: 0px; top: 962px; width: {W}p
 caption = (f'<div style="position: absolute; left: 0px; top: 1002px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            "Exhibit ONE's code, opened from its living file, resolves a spiral of mes: a moment a row, a me's parity or a 0, and nothing in store but a me's own prior.<br>"
            "A me with the parity of its prior reaching it possibles a 0, its prior same-existing; two moments on, the 0 is one me on, a spiral of nexts through the moments.<br>"
-           "A spiral of p mes is at a next of its parities at 4 by p, the primes living as numbers of mes; at all openings odd mes are whole at 4 by them, even at 2 by them.<br>"
+           "A spiral of a newborn number of mes is at a next of its parities at 4 by its number, the newborns living as numbers of mes; odd mes are whole at 4 by them.<br>"
            "A candidate with the twelve figures, gathering no drawing and writing in none: the code draws, and the drawing shows its moments.</div>")
 ARIA = ("Three parts and a table. Five rows of eight moments for one me. Two grids, a spiral of three mes in thirteen rows and of five mes in twenty-one, "
         "a dashed line through their zeros. A strip of the seventeen names' primes with their moments. A table of seventeen names, a name a row.")
