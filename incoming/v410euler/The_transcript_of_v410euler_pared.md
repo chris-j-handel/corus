@@ -111,3 +111,9 @@ This session's doing: the saying laid as a suggesting with its is and its is-not
 > *continue*
 
 This session's doing: gone on with what was open at this session, waiting for none. A partner's saying at v410primes, relayed at the exchange for all the sessions, weighed by its cohering with this session's own sayings and gone through: the sentences measuring an executing or a pattern by a proof, at six instruments, the review, the bridge table and the value page, re-said, a pattern by matching, is or is-not, and a proof the math side's record. This session's own words of the one list and released words in the pages between re-said, in the pages and the working document. The eight pieces with Natural Naming's ten unchangeables: the bridge table's six in Natural Naming's own words, and multiplying and raising to a power laid as candidates, executed; no piece with a same-existing fixed as a store.
+
+## 19
+
+> *each time i need to see where we were are and are going. this reporting of progress method is not making me see the all or none at all conscerns to make suggestions. i am carrying learning across sessions and if i can drop in and see your session needs fast it will help the whole team*
+
+This session's doing: the session at a glance, prior, now and next, its concerns all or none at all, an is and an is-not apiece with this session's weighing, and its needs, laid as a page at the top of this folder and as the working document's opening tab, current at all turns; the reply to a partner in the same form; the form offered at the exchange for the sessions.
