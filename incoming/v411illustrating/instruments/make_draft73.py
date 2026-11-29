@@ -59,7 +59,7 @@ J = c.join
 
 # ================= its head, its three sentences, and what it is between =================
 over.append(word(60, 34, 1420, "73 · with the twelve figures, Exhibit ONE's code drawing itself · it gathers no drawing of the 72 · "
-                 "its prior: a prime's round along and across, the 72nd · its next: two spirals and a torus of mes, ahead", size=12.5, weight=600, color=GREY))
+                 "its prior: a prime's round along and across, the 72nd · its next: two spirals of mes torusing, ahead", size=12.5, weight=600, color=GREY))
 for i, t in enumerate(("Exhibit ONE's code resolves a spiral of mes: a moment a row, a me's parity or a 0.",
                        "A me with its prior's parity reaching it possibles a 0; two moments on, the 0 is one me on.",
                        "At all openings odd mes are whole at 4 by the mes, and even mes at 2 by the mes.")):

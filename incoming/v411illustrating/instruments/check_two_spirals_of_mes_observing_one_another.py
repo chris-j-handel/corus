@@ -91,7 +91,7 @@ def checks(root):
     name, src, ns = the_code(root)
     own["file"] = name
 
-    # 1 · side by side: their own rounds, and both together, a torus
+    # 1 · side by side: their own rounds, and both together, torusing
     ra, ma = the_round(ns, *spiral(A, "A"))
     rb, mb = the_round(ns, *spiral(B, "B"))
     rs, ms = the_round(ns, *two(A, B, "side by side"))
@@ -107,9 +107,9 @@ def checks(root):
     ok = (ra, rb) == (4 * A, 4 * B) and rs == 4 * A * B and len(set(cells)) == rs and len(states_a) == ra and len(states_b) == rb
     say("is" if ok else "is-not", f"side by side, not observing, a {A} and a {B}, one − at the opener apiece, by Exhibit ONE's code from {name}: "
         f"their own rounds {ra} and {rb}, and both a round of {rs}, the four once and both numbers; the two states at {len(set(cells))} of the "
-        f"{ra * rb} cells of a torus of {ra} by {rb}")
+        f"{ra * rb} cells of their torusing, {ra} by {rb}")
 
-    # 1b · side by side, one spiral of the product: v412primes' torus of mes, 15 at 3 and 5, 35 at 5 and 7
+    # 1b · side by side, one spiral of the product: v412primes' mes, 15 at 3 and 5, 35 at 5 and 7
     product = {}
     for p, q in itertools.combinations(NEWBORNS[1:6], 2):
         product[(p, q)] = (p * q, the_round(ns, *spiral(p * q, "A"))[0], the_round(ns, *two(p, q, "side by side"))[0])
@@ -219,7 +219,7 @@ def checks(root):
     say("found" if not named else "is-not", f"the words of the set's {len(ahead)} artboards ahead of this one: two spirals of mes observing one another "
         "drawn in none; the 75th names them as its next")
 
-    say("placing", "a torus of the two rounds with the moments of both, a grid of moments of both spirals observing one another, a table of rounds "
+    say("placing", "the two rounds torusing with the moments of both, a grid of moments of both spirals observing one another, a table of rounds "
         "three ways and of one spiral of the product's mes, a table of sums and moments, and the three ways as two circles of mes: the drawing's own")
     return lines, own
 

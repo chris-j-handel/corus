@@ -3,10 +3,10 @@
 Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/the_59th_drawing_s_numbers_made_anew_by_a_second_hand.py . A_WORKING_FOLDER_WITH_draft59_words.md
 
-v410illustrating drew the 59th drawing, the opening figure of twelve: One Triangle, Three Mirrors · Opening a Sphere to a
-Torus, 720 to Nought. A second hand at the thirteen drawings, a second session's, is asked. This instrument makes the
+v410illustrating drew the 59th drawing, the opening figure of twelve,
+*One Triangle, Three Mirrors · Opening a Sphere to a Torus, 720 to Nought*. A second hand at the thirteen drawings, a second session's, is asked. This instrument makes the
 59th's numbers anew from the figures themselves, opening no line of v410illustrating's check: a sphere of twelve
-corners from its corners' own numbers, its opening to a torus by its sides and triangles one by one, the
+corners from its corners' own numbers, its opening to a torusing surface by its sides and triangles one by one, the
 sixteen patches, and the seventeen names with Exhibit ONE's own table. It then looks for them in the drawing's
 words, as its maker draws them in a working folder:
   python3 -I incoming/v410illustrating/instruments/make_draft59.py A_FOLDER_FOR_THE_ARTBOARD A_WORKING_FOLDER .
@@ -117,7 +117,7 @@ def main(root, work):
         f"a sphere of twelve corners, made from its corners' own numbers: {V} corners, {E} sides and {F} triangles, five triangles to a corner, "
         f"{short} short of a whole round at all twelve: {12 * short}")
 
-    # 3 · opened at two corners across from one another: a torus of ten corners
+    # 3 · opened at two corners across from one another: a torusing surface of ten corners
     pole_a = 0
     pole_b = min(range(12), key=lambda j: sum(a * b for a, b in zip(pts[pole_a], pts[j])))
     kept = {t for t in tris if pole_a not in t and pole_b not in t}
@@ -150,12 +150,12 @@ def main(root, work):
     ok = len(kept) == 10 and good
     say("is" if ok and said("six triangles to a corner, a whole round") else "is-not",
         f"opened at two corners across from one another: their ten triangles open, the ten between stay, and ten triangles through the opening "
-        f"make a torus of ten corners, 30 sides and 20 triangles, six to a corner, a whole round, one hand: at nought, 10 less 30 and 20. "
-        f"Of the ten ways of the ten through the opening, {len(tori)} close a surface and {len(good)} are such a torus")
+        f"make a torusing surface of ten corners, 30 sides and 20 triangles, six to a corner, a whole round, one hand: at nought, 10 less 30 and 20. "
+        f"Of the ten ways of the ten through the opening, {len(tori)} close a surface and {len(good)} are such a torusing surface")
 
     # 4 · sixty on both
     ok = 12 * 5 == 10 * 6 == 20 * 3 == 30 * 2 == 60
-    say("is" if ok else "is-not", "sixty on both: 12 by 5 on the sphere, 10 by 6 on the torus, 20 by 3 and 30 by 2 on both")
+    say("is" if ok else "is-not", "sixty on both: 12 by 5 on the sphere, 10 by 6 on the torusing surface, 20 by 3 and 30 by 2 on both")
 
     # 5 · the sixteen patches
     cell = lambda r, c: 4 * (r % 4) + (c % 4) + 1
@@ -167,7 +167,7 @@ def main(root, work):
     less17 = all(17 - cell(r, c) == cell(3 - r, 3 - c) for r in range(4) for c in range(4))
     ok = len(pt) == 32 and 16 - 32 + 16 == 0 and up8 and less17
     say("is" if ok and said("8 up: two rows on · 17 less: across its middle") else "is-not",
-        "sixteen patches, four rows of four on a torus: 16 corners, 32 sides and 16 patches, at nought; 8 up is a patch two rows on, and 17 less the patch across the middle")
+        "sixteen patches, four rows of four on a torusing surface: 16 corners, 32 sides and 16 patches, at nought; 8 up is a patch two rows on, and 17 less the patch across the middle")
 
     # 6 · the seventeen names with Exhibit ONE's own table
     one = open(glob.glob(os.path.join(root, "Exhibit_ONE_Natural_Resolver_v*.md"))[0], encoding="utf-8").read()
@@ -190,7 +190,7 @@ def main(root, work):
         "Exhibit ONE says along with 9-next-co-discovering and 17-next-existing, their roots discovering and existing; the drawing's foot says along of the two roots, "
         "and marks 13 along by its root and not 1 and 5 at the root existing. One saying with an other, not one yet, for the drawing's own hand "
         "and a session at the seventeen names; nothing that harms")
-    say("found", "the drawing's numbers, made anew here by the figures alone, are as the drawing says them; its three lines for one opening and its two tori of patches "
+    say("found", "the drawing's numbers, made anew here by the figures alone, are as the drawing says them; its three lines for one opening and its two torusing surfaces of patches "
         "are its own found, as they are")
     say("placing", "a line a part of the drawing are this instrument's own placings")
     return lines

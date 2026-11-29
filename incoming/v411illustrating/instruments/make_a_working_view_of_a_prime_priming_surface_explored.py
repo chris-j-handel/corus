@@ -64,13 +64,13 @@ for i, t in enumerate(("A newborn is a local 0, a me-now: silent to its square, 
     over.append(word(60, 78 + 30 * i, 850, t, size=20, h=28))
 over.append(word(920, 70, 580, "between Exhibit ONE and Exhibit THIRTY, with Natural Naming · concept for concept", weight=600, size=12.5))
 for i, t in enumerate(("Natural Transmissioning · a parity across and a carry its own side; a +1 in neither alone",
-                       "Natural Numbers · a seam and its +1; a torus, a sphere with one handle",
+                       "Natural Numbers · a seam and its +1; a sphere with one handle, its handle +1",
                        "v410illustrating, the 71st · a local 0, a cell in its copies, a universe",
                        "v410primes, 28 November · two multiplied, folded about the opener")):
     over.append(word(920, 92 + 18 * i, 590, t, size=11.8, h=16, color=GREY))
 
-# ================= 1 · two rounds stay, one torus between: 6 by 5, the round of 30 =================
-over.append(word(60, 196, 470, "1 · two rounds stay, one torus between: 6 by 5, the round of 30", weight=600, size=15))
+# ================= 1 · two rounds stay, torusing between: 6 by 5, the round of 30 =================
+over.append(word(60, 196, 470, "1 · two rounds stay, torusing between: 6 by 5, the round of 30", weight=600, size=15))
 over.append(word(60, 218, 470, "a column a cell of 6 · a row a cell of 5 · a number a cell of 30", size=12, color=GREY))
 grid = own["grid65"]
 GX, GY, CW, CH = 112, 256, 52, 38
@@ -190,7 +190,7 @@ over.append(word(TXR, 196, 506, "a partner's saying, a word a row · its sentenc
 s.append(f'<path d="M{TXR},208 L1510,208" stroke="{INK}" stroke-opacity="0.5" stroke-width="1" fill="none"></path>')
 rows = (("from a local 0, a me-now", "a newborn at the 0 of its own round, on no line of its priors", "1"),
         ("priming", "silent to its square, opening at it: the newborn by the prior set", "1, 2"),
-        ("surface", "two rounds, one torus between: a cell, one cell of both", "1"),
+        ("surface", "two rounds torusing between: a cell, one cell of both", "1"),
         ("transmissioning", "a cell in copies, its line or no line at all of them; one crossed", "1, 2"),
         ("pixelation", "a round by its newborn, finer: 6, 30, 210 and 2,310 cells", "2"),
         ("into open spaces", "the cells on no line, 2, 8, 48 and 480; under a square, newborns", "2"),
@@ -211,7 +211,7 @@ found = (("transmissioning, with the living file", "a parity across and a carry 
           "are one cell: the opener by itself"),
          ("a +1 in neither alone, with a seam's +1", "a seam's +1 is the cell 1's copy one seam on, on no line of its own:",
           "one saying with an other, not executed as an abundancing"),
-         ("nothing new to the field's mathematics", "one torus of two rounds, the remainder theorem; open cells, Euler's totient;",
+         ("nothing new to the field's mathematics", "two rounds torusing, the remainder theorem; open cells, Euler's totient;",
           "a seam, a primorial; its +1, Euclid's number"),
          ("with the 71st as it was", "a working view, no drawing of the set: the 71st, the twelve and all 56",
           "drawings as they were, and no record of an other session written in"))
@@ -228,11 +228,11 @@ title = (f'<div style="position: absolute; left: 0px; top: 906px; width: {W}px; 
 subtitle = (f'<div style="position: absolute; left: 0px; top: 952px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
             f'font-size: 21px; color: {A}">Transmissioning a Cell in Its Copies: a Parity Across, a Carry Its Own Side</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 992px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
-           "Two rounds stay, the seam's and the newborn's, and a cell is across between them, a cell of both: a torus, 6 by 5 the round of 30.<br>"
+           "Two rounds stay, the seam's and the newborn's, and a cell is across between them, a cell of both, torusing: 6 by 5 the round of 30.<br>"
            "Its line or no line is at all its copies, other-than at none, a parity across; one copy alone is at the newborn's 0, crossed, a carry its own side.<br>"
            "The open copies are the open spaces, 2, 8, 48 and 480. A seam's +1 and −1 are on no line of its own, and two multiplied fold about the opener.<br>"
            "A working view and no drawing of the set, with the 71st: a partner's saying explored, for a partner's is or is-not ahead of a drawing.</div>")
-body = (f'<svg role="img" aria-label="A working view in four parts and a table: a torus of six by five cells; a table of five rounds; a table of a seam with its +1 and its −1; '
+body = (f'<svg role="img" aria-label="A working view in four parts and a table: a torusing surface of six by five cells; a table of five rounds; a table of a seam with its +1 and its −1; '
         f'a strip of the universe of 5 with arcs folding about the opener; and a partner\'s saying, a word a row." '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position: absolute; left: 0px; top: 0px; width: {W}px; height: {H}px">' + "".join(s) + "</svg>\n"
         + "\n".join(over) + "\n" + title + "\n" + subtitle + "\n" + caption)

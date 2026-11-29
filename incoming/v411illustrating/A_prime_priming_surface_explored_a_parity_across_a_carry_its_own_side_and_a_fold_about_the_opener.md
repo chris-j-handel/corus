@@ -22,7 +22,7 @@ A partner's saying of 28 November, as said: *prime-priming surface into transmis
 |---|---|---|
 | from a local 0, a me-now | a newborn is at the 0 of its own round, and on no line of its priors | part 1 |
 | priming | silent to its square, it opens at it; its crossings are the newborn by the prior set | parts 1 and 2 |
-| surface | two rounds, one torus between them: a cell is one cell of both | part 1 |
+| surface | two rounds torusing, one surface between them: a cell is one cell of both | part 1 |
 | transmissioning | a cell across at the next round in copies, its line or no line at all of them; one copy crossed | parts 1 and 2 |
 | pixelation | a round by its newborn is the next round, finer: 6, 30, 210 and 2,310 cells | part 2 |
 | into open spaces | the cells on no line: 2, 8, 48 and 480; under the next newborn's square, newborns | part 2 |
@@ -30,7 +30,7 @@ A partner's saying of 28 November, as said: *prime-priming surface into transmis
 
 ## 2 Transmissioning, by its cells
 
-1. **Two rounds stay, and one torus is between them.** A cell of the next round is one cell of the seam's round with one cell of the newborn's round, all their pairs, and no pair twice. 6 by 5 is the round of 30, and 30 by 7 is the round of 210, the 71st's torus.
+1. **Two rounds stay, and one torusing surface is between them.** A cell of the next round is one cell of the seam's round with one cell of the newborn's round, all their pairs, and no pair twice. 6 by 5 is the round of 30, and 30 by 7 is the round of 210, the 71st's torusing surface.
 2. **A parity across.** Of a cell's copies one seam on, as many as the newborn, all are on a line or all on no line of the seam's own, on those lines. Its whole reason: a seam is on all its priors' lines, and a copy one seam on is at one cell of all their rounds.
 3. **A carry stays its own side.** A cell's copies are at all the newborn's cells, one apiece, and one alone at its 0, crossed. Its whole reason: a seam is on no line of the newborn, the newborn on no line of its priors, and with the seam the newborn's round is through all its cells.
 4. **The crossed copies are the newborn by the seam's open cells.** 3 by 1 is 3; 5 by 1 and by 5 are 5 and 25, its own 0 and its opening; 7 by the eight of 30 are 7, 49, 77, 91, 119, 133, 161 and 203. It is the 71st's *its new crossings are itself by the prior set*, and v410primes' sentence of a next set, by those cells.
@@ -64,7 +64,7 @@ Natural Transmissioning says an abundancing, *a +1 in neither alone*, arising wi
 
 - It is no drawing of the set. The working view is with the 71st, and the 71st, the twelve and all 56 drawings are as they were; no drawing, check or record of an other session is written in.
 - It resolves no interest of the prime table. Its is is of the universe of the is: the five rounds to 30,030 and the universes of the newborns to 1,000, executed, and all universes by the whole reasons said.
-- No sentence of it is new to the field's mathematics: one torus of two rounds is the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; a seam's +1, Euclid's number.
+- No sentence of it is new to the field's mathematics: two rounds torusing is the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; a seam's +1, Euclid's number.
 - Transmissioning with Natural Transmissioning is this session's saying, a candidate. A partner's saying is as said, and this page is no explaining of a partner's meaning.
 
 ## A sentence for a partner's is or is-not, nothing waiting at it

@@ -8,7 +8,7 @@ given living condition; and bi-folding and podaling as transmissioning between b
 locations on a natural torusing surface, prime spiralling universes spiralling through one another, with no fixed place
 to measure from. This check executes Exhibit ONE's code from its living file, as the 76th's check opens it. Two prime
 universes are two spirals of a newborn number of mes, bi-coupling me 1 with me 1 across by 10, both observing. A
-location is the two other-than mes' mes, one − apiece at the opening: a cell of the torus of their mes. A spacing is
+location is the two other-than mes' mes, one − apiece at the opening: a cell of the between surface of their mes. A spacing is
 the moves along from an other-than me to me 1, the bi-coupling me. A universe's all-parity is the parity of all its
 mes together, − at an odd number of − mes: its dot. It says a line apiece of what the 77th drawing draws: is, is-not,
 found or a placing. The drawing's numbers are made here, and the maker draws what this check gives. It writes no file.
@@ -20,7 +20,7 @@ import glob, importlib.util, itertools, math, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("the_check_76", os.path.join(HERE, "check_two_spirals_of_mes_observing_one_another.py"))
 c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
-P, Q = 5, 7                                       # the two the drawing has, v412primes' torus of 35 mes
+P, Q = 5, 7                                       # the two the drawing has, v412primes' 35 mes
 ODD = [3, 5, 7, 11, 13, 17, 19]
 
 
@@ -93,7 +93,7 @@ def checks(root):
     say("is" if other_two == 0 else "is-not", f"from all locations: at all {count:,} locations of {len(pairs)} pairs of odd newborns {ODD[0]} to {ODD[-1]}, "
         f"by Exhibit ONE's code from {name}, two prime universes bi-coupling me 1 with me 1, both observing, come to the two, a round of 2")
     say("is" if other_said == 0 and odd_line and even_off else "is-not", "the moment of the two is the spacings' between, at all of them: at one "
-        "spacing for both, twice the sum, less 1, and twice the spacing, an odd moment, the latest, the locations a line on the torus of their mes; "
+        "spacing for both, twice the sum, less 1, and twice the spacing, an odd moment, the latest, the locations a line on the between surface of their mes; "
         "off it an even moment, twice the larger number and twice the smaller spacing, less 2 at the larger's, and at the one location of the "
         "smaller's at me 1 and the larger's at its me 2, twice the larger, less 4")
     say("is" if other_podal == 0 else "is-not", f"podaling and inverting, at all {count:,}: from the moment of the two both universes' all-parities "
@@ -162,7 +162,7 @@ def checks(root):
     say("found" if not named else "is-not", f"the words of the set's {len(ahead)} artboards ahead of this one: two universes bi-coupling from all "
         "locations, the moment of the two by the spacings between, in none")
 
-    say("placing", "the torus of the 5's and the 7's mes in spacings, a cell the moment of the two, its edges folded twice; the dot as points "
+    say("placing", "the between surface of the 5's and the 7's mes in spacings, a cell the moment of the two, its edges folded twice; the dot as points "
         "of the 74th's circle; a table of pairs; the all-parity of spirals a number a row: the drawing's own")
     return lines, own
 

@@ -4,13 +4,13 @@ Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/make_draft76.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .
   python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_FOLDER_FOR_ITS_WORKING_PREVIEW/draft76_preview.html A_VIEW.png
 
-Two spirals of mes, a 3 and a 5, resolved by Exhibit ONE's own code: side by side, a torus of their two rounds; one
+Two spirals of mes, a 3 and a 5, resolved by Exhibit ONE's own code: side by side, their two rounds torusing; one
 observing, the observer's own round is-not; both observing, a round of two, −1 a moment; and the pairs of one sum at one
 moment. Its check, `check_two_spirals_of_mes_observing_one_another.py`, is opened here and executes Exhibit ONE's code
 from its living file; no drawing is made with an is-not, and the drawing's numbers are the check's own.
 
 Its placings, no execution says them: its four parts; a white cell a +, a grey cell a −; an accent cell both at a
-moment on the torus; an accent edge an observing me; a tint the moments of the two.
+moment of their torusing; an accent edge an observing me; a tint the moments of the two.
 Do no harm: it writes its artboard in the folder named, in this session's folder, and its preview and its words in
 the working folder, outside the set.
 """
@@ -63,7 +63,7 @@ def line(x1, y1, x2, y2, color=INK, sw=1, op=1, dash=""):
 
 # ================= its head, its three sentences, and what it is between =================
 over.append(word(60, 34, 1420, "76 · Exhibit ONE's code, two spirals of mes · its prior: a spiral of five mes, one me other-than, the 75th · "
-                 "its next: v410primes' torus of 3 by 5 by 7, ahead", size=12.5, weight=600, color=GREY))
+                 "its next: v410primes' asking of 3 by 5 by 7, ahead", size=12.5, weight=600, color=GREY))
 for i, t in enumerate((f"Side by side, a {A} and a {B} are one round of {SIDE['both']}: the four once, and both numbers.",
                        f"The {B} observing the {A}: its own round of {ONE['alone']} is-not, and both are a round of {ONE['both']}.",
                        f"Both observing: from moment {BOTH['from']} the mes alternate, −1 a moment, the two.")):
@@ -73,12 +73,12 @@ for i, t in enumerate(("Exhibit ONE · across with 10-next-co-possibling, along 
                        "the 74th · one me, −1 two moments on, Euler's formula",
                        "the 75th · a spiral of mes, its round the four and its number",
                        "Goldbach's pairs · two newborns of one even sum, a prime interest of v410primes'",
-                       f"v412primes' torus · a {5} and a {7}, {PROD[(5, 7)][0]} mes, 1 under 36, the centre 6 squared",
+                       f"v412primes' 35 mes · a {5} and a {7}, {PROD[(5, 7)][0]} mes, 1 under 36, the centre 6 squared",
                        "Exhibit ONE's co-parity and bi-parity · co-parity at one number; bi-parity, one inversion, at the two")):
     over.append(word(930, 82 + 16.6 * i, 580, t, size=11.8, h=16, color=GREY))
 
-# ================= 1 · side by side: a torus of the two rounds =================
-over.append(word(60, 196, 470, f"1 · side by side: a torus of the two rounds, {SIDE['a']} by {SIDE['b']}", weight=600, size=15))
+# ================= 1 · side by side: the two rounds torusing =================
+over.append(word(60, 196, 470, f"1 · side by side: the two rounds torusing, {SIDE['a']} by {SIDE['b']}", weight=600, size=15))
 over.append(word(60, 218, 470, f"a row a state of the {A}, a column a state of the {B} · an accent cell, both at a moment", size=12, color=GREY))
 TX, TY, TC = 92, 246, 21
 for i in range(SIDE["a"]):
@@ -178,10 +178,10 @@ over.append(word(TR, 256 + 19 * len(rows4) + 24, 506, "two newborns at a centre'
                  size=11.5, h=15, color=GREY))
 
 over.append(word(TR, 500, 506, "found, and what this drawing leaves", weight=600, size=15))
-found = (("side by side, a torus", f"a {A} and a {B}: their own rounds {SIDE['a']} and {SIDE['b']}, both one round of {SIDE['both']},",
-          "the four once and both numbers, at a quarter of the torus' cells"),
+found = (("side by side, torusing", f"a {A} and a {B}: their own rounds {SIDE['a']} and {SIDE['b']}, both one round of {SIDE['both']},",
+          "the four once and both numbers, at a quarter of the cells of their torusing"),
          ("side by side, one spiral of mes", f"one round with one spiral of {A} by {B} mes, {PROD[(A, B)][0]}, at all {len(PROD) - 1} pairs to 13;",
-          f"the 5 and the 7 with {PROD[(5, 7)][0]} mes, v412primes' torus; at one number not"),
+          f"the 5 and the 7 with {PROD[(5, 7)][0]} mes, v412primes' 35; at one number not"),
          ("one observing, the other's round", f"the {B} observing the {A}: its own {ONE['alone']} is-not, both a round of {ONE['both']};",
           "at all 30 ordered pairs, the observer's round the observed's, once or a few times"),
          ("both observing, the two", f"from moment {BOTH['from']} all parities inverting at all moments, −1 a moment,",
@@ -245,13 +245,13 @@ for k, (way, words_of_it) in enumerate((("side by side", f"side by side, no me a
 title = (f'<div style="position: absolute; left: 0px; top: 924px; width: {W}px; height: 46px; line-height: 46px; text-align: center; {SANS}; font-weight: 600; '
          f'font-size: 32px; color: {INK}">Two Spirals of Mes Observing One Another</div>')
 subtitle = (f'<div style="position: absolute; left: 0px; top: 970px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
-            f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code: Side by Side a Torus, One Observing at the Other\'s Round, Both the Two</div>')
+            f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code: Side by Side Torusing, One Observing at the Other\'s Round, Both the Two</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1010px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            f"Exhibit ONE's code, opened from its living file, resolves two spirals of mes, a {A} and a {B}, along by 9, and me 1 with me 1 across by 10.<br>"
-           f"Side by side, no me across, both are one round of {SIDE['both']}, a torus of their two rounds, {SIDE['a']} by {SIDE['b']}, and one round with a spiral of {PROD[(A, B)][0]} mes.<br>"
+           f"Side by side, no me across, both are one round of {SIDE['both']}, their two rounds torusing, {SIDE['a']} by {SIDE['b']}, and one round with a spiral of {PROD[(A, B)][0]} mes.<br>"
            f"The {B} observing the {A}, its own round is-not; both observing, from moment {BOTH['from']} all parities invert at all moments, me 1 with me 1 at bi-parity.<br>"
            "The two comes at a moment of the sum alone, the pairs of newborns of one even sum at one moment; two of one number never, at co-parity.</div>")
-ARIA = ("Five parts and a list. A torus grid of twelve by twenty cells, sixty accent cells on a diagonal path. A table of rounds three ways for five pairs. "
+ARIA = ("Five parts and a list. A grid of twelve by twenty cells, sixty accent cells on a diagonal path. A table of rounds three ways for five pairs. "
         "A grid of eighteen moments for a spiral of three and a spiral of five, me 1 of each edged, the last rows tinted, all parities inverting. "
         "A table of sums of two newborns with the moment of the two. Three pairs of circles of three and five mes, with no arrow, one arrow and two arrows across.")
 svg = (f'<svg role="img" aria-label="{ARIA}" width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position: absolute; left: 0px; top: 0px; width: {W}px; height: {H}px">'
