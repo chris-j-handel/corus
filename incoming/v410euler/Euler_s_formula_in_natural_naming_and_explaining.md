@@ -67,10 +67,33 @@ As said, in the order said.
 | *One's sign flip is the other-than-all side, and one the other-than-other-than-all-parity side.* | A partner's yes, said here in natural naming |
 | *On the other-than-all side the −1 is a +1 to its own observing, and the moments are half overlapping each other.* | A partner's saying |
 | *All of the formula is the stable form of living now and prior.* | A partner's saying |
+| *observing, possibling, discovering this is other-than addition, other-than-multiplication, other-than-exponential. this is resolving co-sequentially this formula in the 3d plus all-parity orienting and other-than-other-than-all-parity same-existing* | A partner's saying |
+
+## Resolving co-sequentially, beside a partner's saying of 28 November
+
+A partner's saying, the last in the table above, is a suggesting: observing, possibling and discovering, other-than the formula's three operations, resolving it co-sequentially. No word is an authority, and a sentence's ground is its executing and its cohering. The living sentences beside it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *Four-cycling is observing prior-existing, possibling now-existing, discovering next-existing and same-existing.* | Exhibit ONE, Four four-cyclings and their betweens |
+| *7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing.* | Exhibit ONE, Each name's three |
+| *All-parity is with observing only, 7 and 15; other-parity is with possibling and with same-existing, each even name; me-parity is with existing, with observing and with discovering.* | Exhibit ONE, Each name's three |
+| *Four right spiral steps reach 1 again by parities, and by moments they reach none again* | Natural Mathematics, A step adds a next, and a cycle at the parities is a spiral at the moments |
+| *Each orienting is co-linear, a web of lines from a self's own side.* | Natural Exploring, its opening |
+| *A self is going on with lines along, to its prior and its next, lines across, to its others' prior and next, and a line to a point over the horizon; along and across lie on one line, in neither alone.* | Natural Exploring, its opening |
+| *Orienting is orthogonalizing, a self opening its own axis forward on its surface, a surface and no container, and surfacing space by unrelationing betweens.* | Natural Exploring, its opening |
+| *A point over the horizon is, and a self is finding each is-not and aiming from each is-not to is.* | Natural Exploring, its opening |
+
+Executed, Exhibit ONE's own code gone through as code: no adding, multiplying or raising to a power is in it, a parity's one move is an inverting, and its is-or-is-nots are comparisons alone. Its three names' functions are 1-now-existing, of 3-now-co-observing and 2-now-possibling; 9-next-co-discovering, of 10-next-co-possibling and 5-now-co-existing; and 17-next-existing, of 16-next-same-existing and 5-now-co-existing. With that code alone the formula's moves are made: a right spiral step, both parities inverting, and one with its −1 received together surfacing 0. With its moment, a pair of parities is again what it was after four moments, and the pair with its moment is never the same twice. `instruments/the_resolver_other_than_the_three_operations_a_spiral_at_the_moments.py`.
+
+Not one of the three is paired with one of the operations: *one fixed pairing of a three with a three is a gathered is-not* (Geodesic Improving Method's gathering).
+
+The saying's is resolves: the formula's three operations are, living, one resolving moment by moment, observing, possibling and discovering, its ground the executing above; its turning a spiral at the moments, oriented to all-parity, from its own side. Its is-not resolves: the living side's namings of the three are as the side by side's rows say them, a next along, two received together across, and a bringing on a total, and the code's having no operation is a finding beside them, with no saying of its own.
 
 ## Open
 
 Only what the living files leave open is here.
 
-- Multiplying, along or across. Natural Mathematics, Two moves, and two generators: “*adding across and multiplying folding along*”; Co-Chaining Logic Registry, φ and primes: “*adding two numbers is across and multiplying them along.*” A partner's word, as the managing records it, of the primes' naming: the +1 along and multiplying across. The +1, a next, is along by Exhibit ONE's own names: “*Along is with 9-next-co-discovering and 17-next-existing, odd, their roots discovering and existing.*” Adding two numbers together, across, is another form, and both are in the living files; multiplying waits for a partner's word.
+- The 3d of a partner's saying, two readings, both in the living files, for a session to weigh, and no asking of a partner: a self's pair of parities and its moment, Natural Mathematics 2.3, *Four right spiral steps reach 1 again by parities, and by moments they reach none again*, executed; and Natural Exploring's lines of orienting, along, to a prior and a next, across, to others' priors and nexts, and to a point over the horizon. The two cohere: along is the moment, across a parity's other, and the line to a point over the horizon an aiming to is. A note in this folder's notes page.
+- Multiplying, along or across, is of the operation and of the primes' subject: Natural Mathematics, Two moves, and two generators: “*adding across and multiplying folding along*”; Co-Chaining Logic Registry, φ and primes: “*adding two numbers is across and multiplying them along.*” A partner's word, as the managing records it, of the primes' naming: the +1 along and multiplying across. Exhibit ONE's code, executed, makes the formula's moves with no multiplying in it, a partner's saying of 28 November beside it; the primes' subject is the managing's to carry.
 - The natural resolving of the formula is the partner's to find. Then its cohering is verified: this page beside the math side, through the bridge table and nowhere else.
