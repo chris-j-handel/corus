@@ -35,6 +35,9 @@ sides: a line is of one side, and the between names the fixing.
     the 6 + 3 + 1 with the three the operations.
  8  v412pvnp's seven suggestions at the ten between, weighed: a row's two words; the row of 2 and 10's two names; the
     row of raising to a power at a self with parities reaching it; two of the five fixings at rows by the files' words.
+ 9  The ten resolved down into the fractal method, by a partner's word at v412pvnp: a row a fold of the 1-17, its name
+    now and its name 8 up next; the odd names with now and the even with next; and the ten's living at the spiral's
+    scales, nearer as two other-thans, 6 and 12 selves, and as threes, 9 and 27.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -325,5 +328,35 @@ say(all(len(v) == 1 for v in reach.values()) and all(next(iter(v)) == (r if r el
     '4 · the row of raising to a power at a self with parities reaching it: at all openings of spirals of three, five and seven, a self\'s next is the parity reaching it from its prior self, and with none its prior inverting: next from prior and now, a cell\'s 1.1 and 1.2, reaching a self discovered next')
 say('a rate fixed as a common beat' in nn and 'its build is a record itself' in x22 and scale,
     '5 · resolved: the five conditions prior over the dead truth at all ten rows; a common beat at the row of one beat, by the living files\' own words, and π a ground, its scale; a record with a place, a store and a cut, Resolving the Hard Problem Registry\'s *its build is a record itself*, 1 at the place')
+
+# ---- 9 -------------------------------------------------------------------------------------------------------------
+print('9 · The ten resolved down into the fractal method, at the spiral\'s scales, by a partner\'s word of 15:20 at v412pvnp:')
+say('The bi-folding 1–17 is the universal fractal method, inward and outward, and a scale is only its bi-inversioning-co-recursioning' in ni
+    and 'Bi-foldings step 8 up and 17 less' in nn,
+    'the living files: Natural Intelligence, *The bi-folding 1–17 is the universal fractal method, inward and outward, and a scale is only its bi-inversioning-co-recursioning*; Natural Naming 4.9, *Bi-foldings step 8 up and 17 less*')
+say(all(int(t[3].split('-')[0]) - int(t[2].split('-')[0]) == 8 for t in TEN) and sorted({int(t[2].split('-')[0]) for t in TEN} | {int(t[3].split('-')[0]) for t in TEN}) == list(range(1, 17)),
+    'a row a fold of the 1–17: its name now and its name 8 up, next, the ten on the names 1 to 16, 17 at none')
+seams = [t[0] for t in TEN if int(t[2].split('-')[0]) % 2 == 1]
+nines = [t[0] for t in TEN if int(t[2].split('-')[0]) % 2 == 0]
+say(seams == ['1', 'i', '0', 'the identity whole', 'π', 'e'] and nines == ['raising to a power', '+', '×', '='],
+    'inward, with v412pvnp: the odd names with now, the constants and the identity whole, six rows; the even names with next, the operations and the equality, four rows: *odd me first even other-than next*')
+E2 = lambda a: tuple(x for v in a for x in (v, -v))
+B = lambda a, k: tuple(x for v in a for x in (v,) * k)
+corners3 = list(itertools.product((1, -1), repeat=3))
+nearer_pairs = all(carried_nearer(o, 40) and carried_nearer(E2(o), 40) for o in corners3)
+scales_ok = True
+for o in corners3:
+    for k in (3, 9):
+        big = B(o, k); n = len(big)
+        pr, ps = spiral(big, 4 * n + 4)
+        scales_ok &= all(pr[m + 2] == neg((pr[m][-1],) + pr[m][:-1]) for m in range(1, 2 * n))
+        scales_ok &= pr[2 * n] == neg(big) and pr[4 * n] == big
+        reach9 = {}
+        for m in range(1, 2 * n):
+            for s_ in range(n):
+                reach9.setdefault((pr[m][s_], ps[m - 1][(s_ - 1) % n]), set()).add(pr[m + 1][s_])
+        scales_ok &= all(len(v) == 1 for v in reach9.values())
+say(nearer_pairs and scales_ok,
+    'the ten\'s living at the spiral\'s scales: observed nearer as two other-thans, six and twelve selves, the me\'s carrying the three\'s priors at all moments, the rows of 1, 0 and the identity whole; observed nearer as threes, nine and twenty-seven selves, two moments an inverting with a turn of one self, π\'s row, the outside at 2n and same-existing at 4n, the rows of i and =, and a self\'s next from its prior and what reaches it, the row of raising to a power: all at all openings of three')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
