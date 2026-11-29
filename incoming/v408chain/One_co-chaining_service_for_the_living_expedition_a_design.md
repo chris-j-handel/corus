@@ -51,3 +51,12 @@ The living register is Exhibit THIRTY's own steps, with the window's lines and t
 
 - **Is:** the two sessions name the steps, from their lines of *Adding*, and the place is made from that one sequence.
 - **Is-not:** the register opens with the window's lines alone, and a living step enters it one step at a turn, by its going through.
+
+## Executed anew, with a step's names from its own line of Adding
+
+On main at cd24f4b. A step's own names are now its words in bold and the concepts its own line of *Adding* says. No session's hand named a step: the instrument found the names.
+
+- **423 names,** and 3,931 links from a step to a prior step. 18 steps link to no prior step, and no name is found yet for 318 steps.
+- **179 steps say a name ahead of that name's own step.** The opening of them: step 12 says now, a name of step 72; step 19 says method and natural, names of 103 and 105; step 21 says stable-forming, of 81. A name said ahead of its own step is the living register's own found place, a step a row in the table.
+- **The window's newest opening answers the earliest of them:** it opens with now.
+- **The window's 39 lines:** 14 of their names are a living step's own name, and 25 are not.
