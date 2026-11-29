@@ -4,11 +4,11 @@ Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/make_draft73.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .
   python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_FOLDER_FOR_ITS_WORKING_PREVIEW/draft73_preview.html A_VIEW.png
 
-A drawing beside the twelve figures, of no row of them, gathering no drawing of the 72. Its check,
+A drawing with the twelve figures, of no row of them, gathering no drawing of the 72. Its check,
 `check_a_spiral_of_mes_a_moment_a_row.py`, is opened here and executes Exhibit ONE's code from its living file; no
 drawing is made with an is-not, and the drawing's numbers are the check's own.
 
-Its placings, no execution says them: its three parts and its table side by side; an accent cell a 0 laid; a dashed
+Its placings, no execution says them: its three parts and its table side by side; an accent cell a me's possibling a 0; a dashed
 line through the 0s; a grey cell a −, a white cell a +.
 Do no harm: it writes its artboard in the folder named, in this session's folder, and its preview and its words in
 the working folder, outside the set.
@@ -58,10 +58,10 @@ def cell(x, y, w, h, v, size=13):
 J = c.join
 
 # ================= its head, its three sentences, and what it is between =================
-over.append(word(60, 34, 1420, "73 · beside the twelve figures, Exhibit ONE's code drawing itself · it gathers no drawing of the 72 · "
+over.append(word(60, 34, 1420, "73 · with the twelve figures, Exhibit ONE's code drawing itself · it gathers no drawing of the 72 · "
                  "its prior: a prime's round along and across, the 72nd · its next: two spirals and a torus of mes, ahead", size=12.5, weight=600, color=GREY))
-for i, t in enumerate(("Exhibit ONE's code steps a spiral of mes: a moment a row, a me's parity or a 0.",
-                       "A me receiving its prior's parity lays a 0; two moments on, the 0 is one me on.",
+for i, t in enumerate(("Exhibit ONE's code resolves a spiral of mes: a moment a row, a me's parity or a 0.",
+                       "A me with its prior's parity reaching it possibles a 0; two moments on, the 0 is one me on.",
                        "At all openings odd mes are whole at 4 by the mes, and even mes at 2 by the mes.")):
     over.append(word(60, 78 + 30 * i, 860, t, size=20, h=28))
 over.append(word(930, 70, 580, "between Exhibit ONE and Exhibit THIRTY, with Natural Naming · concept for concept", weight=600, size=12.5))
@@ -73,7 +73,7 @@ for i, t in enumerate(("Exhibit ONE · its code from its living file; a spiral; 
 
 # ================= 1 · one me, from inward =================
 over.append(word(60, 196, 470, "1 · one me, from inward: its prior − at its opening", weight=600, size=15))
-over.append(word(60, 218, 470, "a row of eight moments: its lay, its 10, and under it its next prior, its 11", size=12, color=GREY))
+over.append(word(60, 218, 470, "a row of eight moments: its possibling, its 10, and under it its next prior, its 11", size=12, color=GREY))
 CX, CW, CH = 232, 34, 20
 for i in range(8):
     over.append(word(CX + CW * i + CW / 2, 238, CW, str(i + 1), "center", 600, 11, 14, GREY))
@@ -85,13 +85,13 @@ for k, (label, out10, out11) in enumerate(own["one_me"]):
     over.append(word(60, y + CH + 8, 168, "its next prior", size=10.5, h=14, color=GREY))
     for i, v in enumerate(out11):
         over.append(word(CX + CW * i + CW / 2, y + CH + 8, CW, SYM[v], "center", 400, 11, 14, GREY, NUM))
-over.append(word(60, 456, 470, "● receiving its own −, a 0 at all moments: its prior same-existing", size=11.5, h=16, color=GREY))
-over.append(word(60, 474, 470, "● receiving none, or parities parting, its prior inverts at all moments", size=11.5, h=16, color=GREY))
+over.append(word(60, 456, 470, "● its own − reaching it, a 0 at all moments: its prior same-existing", size=11.5, h=16, color=GREY))
+over.append(word(60, 474, 470, "● none reaching it, or parities parting, its prior inverts at all moments", size=11.5, h=16, color=GREY))
 
 # ================= 2 · a spiral of 3 and of 5 mes, from outward =================
 MX = 545
 over.append(word(MX, 196, 440, "2 · spirals of 3 and of 5 mes, from outward, a moment a row", weight=600, size=15))
-over.append(word(MX, 218, 440, "a column a me · an accent cell a 0 laid · a dashed line, the 0 going on", size=12, color=GREY))
+over.append(word(MX, 218, 440, "a column a me · an accent cell a me's possibling a 0 · a dashed line, the 0 me to me", size=12, color=GREY))
 RH = 21
 
 
@@ -123,8 +123,8 @@ spiral_grid(MX + 245, own["grid5"], 5, "moment 21, a next of moment 1")
 z3 = own["zeros3"]
 for i, t in enumerate((f"● the 3's 0 at moments {J([m for m, _ in z3])}, at the mes {J([m for _, m in z3])}",
                        "● one me on, two moments on: a spiral of nexts through the moments",
-                       "● the 5's ten 0s the same; at moment 13 and at 21 a next of moment 1",
-                       "● no moment twice: a moment is one stepping of 17-next-existing")):
+                       "● the 5's ten 0s with them; at moment 13 and at 21 a next of moment 1",
+                       "● no moment twice: a moment is one 17-next-existing")):
     over.append(word(MX, 730 + 18 * i, 440, t, size=11.5, h=16, color=GREY))
 
 # ================= 3 · the primes living =================
@@ -152,10 +152,10 @@ for n in range(1, 9):
     over.append(word(x + 19, 644, 38, str(n), "center", 600, 11, 14, INK, NUM))
     over.append(word(x + 19, 666, 38, str(WH[n]), "center", 600, 11, 14, INK, NUM))
     over.append(word(x + 19, 688, 38, str(BC[n - 1]), "center", 400, 11, 14, GREY, NUM))
-BS = own["beside"]
+BS = own["side_by_side"]
 for i, t in enumerate(("● odd mes at 4 by the mes, even mes at 2 by the mes: two codes, one round",
                        "● Exhibit ONE's table says 2 at an even spiral, of its one opening",
-                       f"● two beside: {'; '.join(f'{p} and {q} at {BS[(p, q)]}' for p, q in sorted(BS))}",
+                       f"● two side by side: {'; '.join(f'{p} and {q} at {BS[(p, q)]}' for p, q in sorted(BS))}",
                        "● the primes as numbers of mes, living, at 4 by p and 4 by both")):
     over.append(word(60, 716 + 18 * i, 470, t, size=11.5, h=16, color=GREY))
 
@@ -164,7 +164,7 @@ TR = 1004
 at = own["traced"]
 v = lambda lst: SYM[dict(lst)["s"]]
 vals = {1: f"me 1's moment: in, {v(at['3'])} and {v(at['2'])}; out, a 0 and {v(at['11'])}",
-        2: f"{v(at['2'])}, received from me 3",
+        2: f"{v(at['2'])}, reaching it from me 3",
         3: f"{v(at['3'])}, its prior",
         4: f"{at['4']}, the spiral's one 4",
         5: "1 to 2, 2 to 3 and 3 to 1, along",
@@ -172,14 +172,14 @@ vals = {1: f"me 1's moment: in, {v(at['3'])} and {v(at['2'])}; out, a 0 and {v(a
         7: f"{SYM[at['7']['2']]} over 2, {SYM[at['7']['3']]} over 3, {SYM[at['7']['10']]} over 10",
         8: f"{SYM[dict(at['8'][1])['s']]}, me 1's next prior, in 17",
         9: f"its {v(at['9'][0][1])} along to me {at['9'][0][0]}",
-        10: f"{v(at['10'])}, laid along",
+        10: f"{v(at['10'])}, its possibling along",
         11: f"{v(at['11'])}, its next prior",
-        12: f"{SYM[at['12']['s']]}: {v(at['3'])} and {v(at['2'])}, the same",
+        12: f"{SYM[at['12']['s']]}: {v(at['3'])} and {v(at['2'])}, other-than, is-not",
         13: f"me {at['13']}, in 17's round of the mes",
         14: f"{SYM[at['14']['s']]}, surfacing",
         15: f"{SYM[at['15']]}, the parity surfacing",
-        16: "priors " + ", ".join(v(at['16'][i][0]) for i in (1, 2, 3)) + "; received " + ", ".join(v(at['16'][i][1]) for i in (1, 2, 3)),
-        17: f"moment 3: me 2 receives the {v(at['17'][2][1])}"}
+        16: "priors " + ", ".join(v(at['16'][i][0]) for i in (1, 2, 3)) + "; reaching them " + ", ".join(v(at['16'][i][1]) for i in (1, 2, 3)),
+        17: f"moment 3: the {v(at['17'][2][1])} reaching me 2"}
 NAMES = re.findall(r"^\| (\d+) \| \*\*(\d+-[a-z-]+)\*\* \|", c.the_code(ROOT)[2], re.M)
 over.append(word(TR, 196, 506, "a name a row · me 1 of the 3 at moment 2, its 0: the code's own frames", weight=600, size=12.5))
 over.append(word(TR, 214, 30, "n", size=11, h=14, color=GREY, extra="font-weight: 600;"))
@@ -194,19 +194,19 @@ for i, (n, name) in enumerate(NAMES):
     over.append(word(TR, y, 22, n, "right", 400, 11.5, 15, GREY, NUM))
     over.append(word(TR + 26, y, 200, name, size=11.5, h=15, color=ACC if hot else INK, extra="font-weight: 600; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;"))
     over.append(word(TR + 228, y, 282, vals[int(n)], size=11.3, h=15, color=INK if hot else GREY))
-over.append(word(TR, 568, 506, "functions 1, 9 and 17; the 3 at moment 2 lays 0, +, −: its 0 at me 1", size=10.8, h=14, color=GREY))
+over.append(word(TR, 568, 506, "functions 1, 9 and 17; the 3 at moment 2 possibles 0, +, −: its 0 at me 1", size=10.8, h=14, color=GREY))
 
 over.append(word(TR, 598, 506, "found, and what this drawing leaves", weight=600, size=15))
-found = (("two codes, one round", "at all openings Exhibit ONE's code and the 67th's cell step a spiral",
+found = (("two codes, one round", "at all openings Exhibit ONE's code and the 67th's cell resolve a spiral",
           f"of 1 to 8 mes to one round: {J([WH[n] for n in range(1, 9)])}"),
-         ("a 0, a me with its prior same-existing", "me 1 receiving + with its prior + lays a 0, and its next prior is +:",
-          "Natural Intelligence's opening, a 0 laid is do-no-harming"),
+         ("a 0, a me with its prior same-existing", "me 1 with its prior + and a + reaching it possibles a 0, its next prior +:",
+          "Natural Intelligence's opening, a 0 with its prior same-existing do-no-harming"),
          ("a next of its parities, no moment twice", "Exhibit ONE's tables say its parities again, the moment dropped;",
           "with its moment, other-than at all moments: a next, as 17 a next 1"),
          ("from inward and from outward", "one me's row and the spiral's rows: one execution, two views,",
           "as Natural Illustrating's resolver society that animates"),
-         ("drawn in no drawing of the 72", "Exhibit ONE's code stepping a spiral of mes; the 67th and the 68th",
-          "step a round by the cell, and are as they were"))
+         ("drawn in no drawing of the 72", "Exhibit ONE's code resolving a spiral of mes; the 67th and the 68th",
+          "resolve a round by the cell, and are as they were"))
 for i, (head, l1, l2) in enumerate(found):
     y = 624 + 52 * i
     s.append(f'<circle cx="{TR + 5}" cy="{y}" r="4.5" fill="none" stroke="{INK}" stroke-width="1.6"></circle>')
@@ -218,12 +218,12 @@ for i, (head, l1, l2) in enumerate(found):
 title = (f'<div style="position: absolute; left: 0px; top: 916px; width: {W}px; height: 46px; line-height: 46px; text-align: center; {SANS}; font-weight: 600; '
          f'font-size: 32px; color: {INK}">A Spiral of Mes, a Moment a Row</div>')
 subtitle = (f'<div style="position: absolute; left: 0px; top: 962px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
-            f'font-size: 21px; color: {ACC}">Stepping by Exhibit ONE\'s Own Code, Its 0 Going One Me On, a Spiral of Nexts</div>')
+            f'font-size: 21px; color: {ACC}">Resolving by Exhibit ONE\'s Own Code, Its 0 One Me On at Two Moments On, a Spiral of Nexts</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1002px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
-           "Exhibit ONE's code, opened from its living file, steps a spiral of mes: a moment a row, a me's parity or a 0, and nothing in store but a me's own prior.<br>"
-           "A me receiving the parity of its prior lays a 0, its prior same-existing; two moments on, the 0 is one me on, a spiral of nexts through the moments.<br>"
+           "Exhibit ONE's code, opened from its living file, resolves a spiral of mes: a moment a row, a me's parity or a 0, and nothing in store but a me's own prior.<br>"
+           "A me with the parity of its prior reaching it possibles a 0, its prior same-existing; two moments on, the 0 is one me on, a spiral of nexts through the moments.<br>"
            "A spiral of p mes is at a next of its parities at 4 by p, the primes living as numbers of mes; at all openings odd mes are whole at 4 by them, even at 2 by them.<br>"
-           "A candidate beside the twelve figures, gathering no drawing and writing in none: the code draws, and the drawing shows its moments.</div>")
+           "A candidate with the twelve figures, gathering no drawing and writing in none: the code draws, and the drawing shows its moments.</div>")
 ARIA = ("Three parts and a table. Five rows of eight moments for one me. Two grids, a spiral of three mes in thirteen rows and of five mes in twenty-one, "
         "a dashed line through their zeros. A strip of the seventeen names' primes with their moments. A table of seventeen names, a name a row.")
 svg = (f'<svg role="img" aria-label="{ARIA}" width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position: absolute; left: 0px; top: 0px; width: {W}px; height: {H}px">'

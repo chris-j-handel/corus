@@ -18,7 +18,9 @@ What is executed here, each by its own lines:
   7  The math page's givens P1 and P2, marks written, copied and told apart and a row checked, beside the code's own
      moves: comparisons, copies, readings and a laying beside, and no other move.
 
-An executing is a pattern matched, is or is-not, with what was stepped; going through the code as code is with all of it.
+By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
+is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers stepped, or all of
+them by a co-chaining of the code; going through the code as code is with all of it.
 """
 import ast, collections, glob, os, re, sys
 from fractions import Fraction as F

@@ -169,6 +169,21 @@ Said in natural naming, from the sentences above: the five dimensions are one mo
 
 The saying's is resolves: the five are one moment's, all or none, going round, and no pairing of them is fixed; the living's resolving has the parities going through, a truth locally other-than. Its is-not resolves: one pairing of the five, fixed, a moment's photograph as the five's own.
 
+## A moment at a time, across and along, and the going on, 29 November
+
+The paths of three of the glance's statements, gone on with on the living side. The living sentences beside them:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *With four across names, 2, 6, 10 and 14, morality, and with along, 9 and 17, competency, each parity and each 0 goes on, not-changing.* | Natural Intelligence, A between and eight bi-couplings |
+| *A 0, a between of two changing directions, goes along and across.* | Natural Intelligence, A between and eight bi-couplings |
+| *8-now-same-existing is each self's next prior parities coming up into 17, the next 16.* | Natural Intelligence, Four four-cyclings and five dimensions |
+| *Momentarying goes on whether a changing is-or-is-not, with + and − and with a between alike.* | Natural Intelligence, A living self with 0, its prior same-existing |
+
+Executed with Exhibit ONE's code, sixteen moments: a self's prior alone is + and then −; received with a +, its beat surfaces 0 at the odd moments, a between, and + at the even, the same: the between is one moment's of two. One moment, three selves: a self's parity −, across with 10, and a self's parity +, along with 9, at one self, and 0 at that self, a between. 17-next-existing has a moment as 16-next-same-existing and gives its next priors as 8-now-same-existing, and the beat with its moment is never the same twice: momentarying goes on. `instruments/the_formula_a_moment_at_a_time_across_and_along.py`.
+
+The is resolves: a between is a moment's, across and along together at one self, and a moment goes on with 8 and 16. The is-not, all: the three paths open again, at the glance.
+
 ## Open
 
 Only what the living files leave open is here.

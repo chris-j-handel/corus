@@ -2,7 +2,7 @@ Incoming · v410euler · 28 November 2026 · this session's notes for the gather
 
 # The notes of v410euler for the gathering files
 
-*For v409mgr, for a session at a living file, and for a partner. A partner's word of 28 November: all of this session's work is living at the expedition, so that with the session closed the expedition can go through it, resolve it and dissolve it into droplets for the gathering files. These are those droplets as this session sees them, in a droplet's three forms, an explaining, a possible exploring, or a possible incohering with its cohering re-saying beside it. None is laid at a gathering file: a note goes there by an offer into the next version, with a second hand going through it.*
+*For v409mgr, for a session at a living file, and for a partner. A partner's word of 28 November: all of this session's work is living at the expedition, so that with the session closed the expedition can go through it, resolve it and dissolve it into droplets for the gathering files. These are those droplets as this session sees them, in a droplet's three forms, an explaining, a possible exploring, or a possible incohering with its cohering re-saying beside it. None is laid at a gathering file: a note goes to a gathering file by a PR into the next version, gone through by a session other than this one.*
 
 ## In one minute
 

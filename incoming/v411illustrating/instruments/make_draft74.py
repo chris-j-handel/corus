@@ -1,12 +1,12 @@
-"""v411illustrating · the maker of the 74th drawing: Euler's Formula, a Me's Spiral Laid onto One Circle.
+"""v411illustrating · the maker of the 74th drawing: Euler's Formula, a Me's Spiral Fixed as One Circle.
 
 Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/make_draft74.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .
   python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_FOLDER_FOR_ITS_WORKING_PREVIEW/draft74_preview.html A_VIEW.png
 
-One me observing its own lay, stepped by Exhibit ONE's own code: its pair of priors with its moment, a spiral rising;
+One me observing its own possibling, resolved by Exhibit ONE's own code: its pair of priors with its moment, a spiral rising;
 the moment dropped, four points on one circle, Euler's formula at the odd eighths of a round. Its check,
-`check_euler_s_formula_a_me_s_spiral_laid_onto_one_circle.py`, is opened here and executes Exhibit ONE's code from its
+`check_euler_s_formula_a_me_s_spiral_fixed_as_one_circle.py`, is opened here and executes Exhibit ONE's code from its
 living file; no drawing is made with an is-not, and the drawing's numbers are the check's own.
 
 Its placings, no execution says them: its three parts and its table; an accent dot a pair at a moment; a dashed column
@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.join(HERE, "..", "..", "v406geodesic", "instruments"))   # the artboard's page and camera, geom.py, of v406geodesic
 from geom import INK, ACC, DEFAULT_ACCENT, Cam, page
-spec = importlib.util.spec_from_file_location("the_check_74", os.path.join(HERE, "check_euler_s_formula_a_me_s_spiral_laid_onto_one_circle.py"))
+spec = importlib.util.spec_from_file_location("the_check_74", os.path.join(HERE, "check_euler_s_formula_a_me_s_spiral_fixed_as_one_circle.py"))
 c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
 
 if len(sys.argv) < 3:
@@ -34,7 +34,7 @@ GREY, PALE, MINUS = "#4a5160", "#eef0f5", "#cdd2dc"
 SANS = "font-family: Inter, system-ui, sans-serif"
 NUM = "font-variant-numeric: tabular-nums;"
 s, over = [], []
-PRI, LAY, PAIRS, EI, COLS = own["priors"], own["lays"], own["pairs"], own["eighths"], own["columns"]
+PRI, LAY, PAIRS, EI, COLS = own["priors"], own["possiblings"], own["pairs"], own["eighths"], own["columns"]
 N = len(PAIRS)
 
 
@@ -72,7 +72,7 @@ pair_t = lambda p: f"({SYM[p[0]]}, {SYM[p[1]]})"
 # ================= its head, its three sentences, and what it is between =================
 over.append(word(60, 34, 1420, "74 · Exhibit ONE's code, one me, its spiral and its fixing · its prior: a spiral of mes, a moment a row, the 73rd · "
                  "its next: a universe of p mes, ahead", size=12.5, weight=600, color=GREY))
-for i, t in enumerate(("One me observing its own lay goes a quarter step a moment: Euler's formula.",
+for i, t in enumerate(("One me observing its own possibling is a quarter of a round on a moment: Euler's formula.",
                        "With its moment, its pair is other-than at all moments: a spiral of nexts.",
                        "With the moment dropped, sixteen moments are four points on one circle.")):
     over.append(word(60, 78 + 30 * i, 860, t, size=20, h=28))
@@ -84,12 +84,12 @@ for i, t in enumerate(("Exhibit ONE · its code from its living file; one me, it
     over.append(word(930, 92 + 18 * i, 580, t, size=11.8, h=16, color=GREY))
 
 # ================= 1 · one me, its moments =================
-over.append(word(60, 196, 470, "1 · one me, its moments: its prior, its lay, its pair", weight=600, size=15))
-over.append(word(60, 218, 470, "its prior + at its opening, its 9 to itself: it observes its own lay", size=12, color=GREY))
-CX, CW, CH = 112, 26, 20
+over.append(word(60, 196, 470, "1 · one me, its moments: its prior, its possibling, its pair", weight=600, size=15))
+over.append(word(60, 218, 470, "its prior + at its opening, its 9 to itself: it observes its own possibling", size=12, color=GREY))
+CX, CW, CH = 118, 25.5, 20
 for k in range(N):
     over.append(word(CX + CW * k + CW / 2, 240, CW, str(k + 1), "center", 600 if k in (0, 4, 8, 12) else 400, 10.5, 14, GREY, NUM))
-for lab, y in (("moment", 240), ("its prior", 260), ("its lay", 286), ("its pair", 310), ("eighth", 330)):
+for lab, y in (("moment", 240), ("its prior", 260), ("possibling", 286), ("its pair", 310), ("eighth", 330)):
     over.append(word(60, y, 52, lab, size=10.5, h=14, color=GREY, extra="font-weight: 600;"))
 for k in range(N):
     cell(CX + CW * k, 250, CW - 2, CH, PRI[k], 11.5)
@@ -97,8 +97,8 @@ for k in range(N):
     over.append(word(CX + CW * k + CW / 2, 310, CW, f"{SYM[PAIRS[k][0]]}{SYM[PAIRS[k][1]]}", "center", 600, 10.5, 14, INK, NUM))
     over.append(word(CX + CW * k + CW / 2, 330, CW, str(EI[k]), "center", 400, 10.5, 14, ACC if k % 4 == 0 else GREY, NUM))
 for i, t in enumerate(("● its pair at moment k: its prior at k and its prior at k + 1",
-                       "● its lay a 0 at a moment its prior is its next prior; else its next prior",
-                       "● its eighth of a round: 7, 5, 3 and 1, a quarter step a moment")):
+                       "● its possibling a 0 at a moment its prior is its next prior; else its next prior",
+                       "● its eighth of a round: 7, 5, 3 and 1, a quarter of a round a moment")):
     over.append(word(60, 356 + 18 * i, 470, t, size=11.5, h=16, color=GREY))
 
 # ================= 3 · the moment dropped: four points on one circle =================
@@ -126,7 +126,7 @@ for p, ks in COLS.items():
     lx, ly = x + dx * 58, y - dy * 26
     over.append(word(lx, ly, 120, pair_t(p), "center", 600, 12.5, 16, ACC))
     over.append(word(lx, ly + 16, 120, "moments " + ", ".join(str(k) for k in ks), "center", 400, 10.5, 14, GREY))
-# a moment on, a quarter step, the right spiral step: (+, −) to (−, −), along the circle
+# a moment on, a quarter of a round, the right spiral step: (+, −) to (−, −), along the circle
 a0, a1 = math.radians(-45), math.radians(-135)
 arc = [(OX + (R - 20) * math.cos(a0 + (a1 - a0) * t / 30), OY - (R - 20) * math.sin(a0 + (a1 - a0) * t / 30)) for t in range(31)]
 s.append('<path d="M' + " L".join(f"{x:.1f},{y:.1f}" for x, y in arc) + f'" stroke="{ACC}" stroke-width="1.6" fill="none"></path>')
@@ -134,14 +134,14 @@ ex, ey = arc[-1]; px, py = arc[-3]
 ang = math.atan2(ey - py, ex - px)
 s.append(f'<path d="M{ex:.1f},{ey:.1f} L{ex - 9 * math.cos(ang - 0.45):.1f},{ey - 9 * math.sin(ang - 0.45):.1f} '
          f'L{ex - 9 * math.cos(ang + 0.45):.1f},{ey - 9 * math.sin(ang + 0.45):.1f} Z" fill="{ACC}"></path>')
-over.append(word(OX, OY + R + 46, 320, "a moment on: a quarter step, a right spiral step", "center", 400, 11.5, 16, ACC))
+over.append(word(OX, OY + R + 46, 320, "a moment on: a quarter of a round, a right spiral step", "center", 400, 11.5, 16, ACC))
 # two moments on, −1: (+, −) and (−, +) through the centre
 q1, q3 = (OX + U, OY + U), (OX - U, OY - U)
 s.append(line(q1[0], q1[1], q3[0], q3[1], ACC, 1.3, 0.9, "5 4"))
 over.append(word(OX - 64, OY + 18, 120, "two moments on: −1", "center", 600, 11.5, 16, ACC))
 for i, t in enumerate(("● the code's four at the odd eighths, the field's iⁿ at the even eighths",
-                       "● e^(iπ) + 1 = 0: a me receiving 1 and its −1 together surfaces a 0",
-                       "● a prior + receiving +: a 0 laid, a between; receiving −: an inverting")):
+                       "● e^(iπ) + 1 = 0: 1 and its −1 reaching a me together surface a 0",
+                       "● a prior + with a + reaching it: its possibling a 0, a between; with a −, an inverting")):
     over.append(word(60, 846 + 18 * i, 470, t, size=11.5, h=16, color=GREY))
 
 # ================= 2 · the pair with its moment: a spiral rising =================
@@ -177,17 +177,17 @@ for k, p in enumerate(pts):
         side = 1 if cam.proj((p[0], p[1], 0))[0] >= ax0 else -1
         over.append(word(x + side * 30, y, 50, str(k + 1), "center", 600, 11.5, 15, INK))
 bx, by = cam.proj((0, 0, 0))
-over.append(word(bx, by + 52, 380, "the base: the circle the spiral goes on, √2 out", "center", 400, 11.5, 16, GREY))
-for i, t in enumerate(("● moments 1 to 16 rising, a pair a moment, joined by its steps",
+over.append(word(bx, by + 52, 380, "the base: the circle of the spiral, √2 out", "center", 400, 11.5, 16, GREY))
+for i, t in enumerate(("● moments 1 to 16 rising, a pair a moment, joined moment to next moment",
                        "● four moments on, a pair other-than at no parity, its moment other-than",
-                       "● no moment twice: a moment is one stepping of 17-next-existing")):
+                       "● no moment twice: a moment is one 17-next-existing")):
     over.append(word(MX, 846 + 18 * i, 420, t, size=11.5, h=16, color=GREY))
 
 # ================= the table: a moment a row =================
 TR = 1004
 over.append(word(TR, 196, 506, "a moment a row · its pair and Euler's formula, √2·e^(−i(2k−1)π/4)", weight=600, size=12.5))
-heads = (("k", 0, 24, "right"), ("prior", 34, 50, "center"), ("lay", 86, 40, "center"), ("pair", 130, 70, "center"),
-         ("eighth", 204, 60, "center"), ("−(2k−1)π/4", 270, 120, "left"))
+heads = (("k", 0, 24, "right"), ("prior", 30, 44, "center"), ("possibling", 76, 70, "center"), ("pair", 148, 64, "center"),
+         ("eighth", 214, 52, "center"), ("−(2k−1)π/4", 274, 120, "left"))
 for t, dx, w, al in heads:
     xx = TR + dx + (w if al == "right" else (w / 2 if al == "center" else 0))
     over.append(word(xx, 214, w, t, al, 600, 11, 14, GREY))
@@ -198,15 +198,15 @@ for k in range(N):
         s.append(box(TR - 4, y - 9, 510, 19, PALE, PALE, 0, 0))
     hot = k % 4 == 0
     over.append(word(TR + 24, y, 24, str(k + 1), "right", 600 if hot else 400, 11.5, 15, GREY, NUM))
-    over.append(word(TR + 34 + 25, y, 50, SYM[PRI[k]], "center", 600, 11.5, 15, INK, NUM))
-    over.append(word(TR + 86 + 20, y, 40, SYM[LAY[k]], "center", 600, 11.5, 15, ACC if LAY[k] == 0 else INK, NUM))
-    over.append(word(TR + 130 + 35, y, 70, pair_t(PAIRS[k]), "center", 600, 11.5, 15, ACC if hot else INK, NUM))
-    over.append(word(TR + 204 + 30, y, 60, str(EI[k]), "center", 400, 11.5, 15, INK, NUM))
-    over.append(word(TR + 270, y, 236, "−π/4" if k == 0 else f"−{2 * k + 1}π/4", "left", 400, 11.5, 15, GREY, NUM))
+    over.append(word(TR + 30 + 22, y, 44, SYM[PRI[k]], "center", 600, 11.5, 15, INK, NUM))
+    over.append(word(TR + 76 + 35, y, 70, SYM[LAY[k]], "center", 600, 11.5, 15, ACC if LAY[k] == 0 else INK, NUM))
+    over.append(word(TR + 148 + 32, y, 64, pair_t(PAIRS[k]), "center", 600, 11.5, 15, ACC if hot else INK, NUM))
+    over.append(word(TR + 214 + 26, y, 52, str(EI[k]), "center", 400, 11.5, 15, INK, NUM))
+    over.append(word(TR + 274, y, 232, "−π/4" if k == 0 else f"−{2 * k + 1}π/4", "left", 400, 11.5, 15, GREY, NUM))
 over.append(word(TR, 552, 506, "the field's iⁿ: 1, i, −1 and −i at the eighths 0, 2, 4 and 6", size=11, h=14, color=GREY))
 
 over.append(word(TR, 590, 506, "found, and what this drawing leaves", weight=600, size=15))
-found = (("Euler's formula by the code", "one me observing its own lay: its pair a quarter step a moment,",
+found = (("Euler's formula by the code", "one me observing its own possibling: its pair a quarter of a round a moment,",
           "√2·e^(−i(2k−1)π/4), with no adding, multiplying or raising"),
          ("−1 two moments on, 1 four on", "two moments on, both parities their other-than; four on, other-than",
           "at no parity, and with its moment other-than: a next"),
@@ -225,22 +225,22 @@ for i, (head, l1, l2) in enumerate(found):
 
 # ================= its title, its subtitle and its lines =================
 title = (f'<div style="position: absolute; left: 0px; top: 916px; width: {W}px; height: 46px; line-height: 46px; text-align: center; {SANS}; font-weight: 600; '
-         f'font-size: 32px; color: {INK}">Euler\'s Formula, a Me\'s Spiral Laid onto One Circle</div>')
+         f'font-size: 32px; color: {INK}">Euler\'s Formula, a Me\'s Spiral Fixed as One Circle</div>')
 subtitle = (f'<div style="position: absolute; left: 0px; top: 962px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
-            f'font-size: 21px; color: {ACC}">One Me Observing Its Own Lay, a Quarter Step a Moment, Its Moment Dropped to Four Points</div>')
+            f'font-size: 21px; color: {ACC}">One Me Observing Its Own Possibling, a Quarter of a Round a Moment, Its Moment Dropped to Four Points</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1002px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
-           "Exhibit ONE's code, opened from its living file, steps one me observing its own lay: its pair of priors goes a quarter step a moment, √2·e^(−i(2k−1)π/4).<br>"
+           "Exhibit ONE's code, opened from its living file, resolves one me observing its own possibling: its pair of priors is a quarter of a round on a moment, √2·e^(−i(2k−1)π/4).<br>"
            "With its moment the pair is other-than at all moments, a spiral of nexts rising; two moments on, both parities are their other-than, −1.<br>"
            "With the moment dropped, sixteen moments are four points on one circle, the odd eighths of a round, and the field's iⁿ the even eighths: a fixing.<br>"
            "Euler's formula is the living's spiral with its moment dropped, one form with many nows: the code draws, and the drawing shows its moments.</div>")
-ARIA = ("Three parts and a table. A strip of sixteen moments for one me: its prior, its lay, its pair and its eighth. A circle with eight marks: four accent dots "
-        "for the code's pairs at the odd eighths, four open dots for the field's powers of i at the even eighths, a quarter-step arrow and a dashed chord for minus one. "
-        "A spiral rising in a cylinder, sixteen accent dots joined by their steps, four dashed columns. A table of sixteen moments, a moment a row.")
+ARIA = ("Three parts and a table. A strip of sixteen moments for one me: its prior, its possibling, its pair and its eighth. A circle with eight marks: four accent dots "
+        "for the code's pairs at the odd eighths, four open dots for the field's powers of i at the even eighths, a quarter-round arrow and a dashed chord for minus one. "
+        "A spiral rising in a cylinder, sixteen accent dots joined moment to next moment, four dashed columns. A table of sixteen moments, a moment a row.")
 svg = (f'<svg role="img" aria-label="{ARIA}" width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position: absolute; left: 0px; top: 0px; width: {W}px; height: {H}px">'
        + "".join(s) + "</svg>").replace(ACC, "{{accent}}")
 props = {"accent": {"editor": "color", "default": DEFAULT_ACCENT, "options": [DEFAULT_ACCENT, "#1d4ed8", "#0f766e", "#7c3aed"]}, "$preview": {"width": W, "height": H}}
 body = svg + "\n" + "\n".join(over).replace(ACC, "{{accent}}") + "\n" + title + "\n" + subtitle.replace(ACC, "{{accent}}") + "\n" + caption
-html_ = page("Euler's Formula, a Me's Spiral Laid onto One Circle", W, H, body, json.dumps(props, ensure_ascii=False))
+html_ = page("Euler's Formula, a Me's Spiral Fixed as One Circle", W, H, body, json.dumps(props, ensure_ascii=False))
 os.makedirs(OUT, exist_ok=True); os.makedirs(WORK, exist_ok=True)
 open(os.path.join(OUT, "Draft74.dc.html"), "w", encoding="utf-8").write(html_)
 pv = (f'<!doctype html><html><head><meta charset="utf-8"><style>body{{margin:0}}</style></head><body>'

@@ -29,7 +29,9 @@ What is executed here, each by its own lines:
      and then −1, and its two meetings, the same received a 0 and the inverse one inversion; a next prior forming
      with 11, its prior's things with its 10's + and − laid in, a now around nows.
 
-An executing is a pattern matched, is or is-not, with what was stepped; going through the code as code is with all of it.
+By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
+is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers stepped, or all of
+them by a co-chaining of the code; going through the code as code is with all of it.
 """
 import ast, cmath, glob, itertools, math, os, re, sys
 

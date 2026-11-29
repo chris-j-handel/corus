@@ -5,7 +5,7 @@ Usage, from the repository's root:
 
 A partner's saying of 28 November, as said: prime-priming surface into transmissioning pixelation into open spaces in
 a prime universing from a local 0 me now. The 71st drawing of v410illustrating draws its local 0, its silence to its
-square, a cell in its copies with one crossed, and a universe. Its page says transmissioning beside Natural
+square, a cell in its copies with one crossed, and a universe. Its page says transmissioning with Natural
 Transmissioning not executed, and v410primes' fold about the opener ahead. This check executes both by their
 numbers, with the parts of the 71st it rests on made anew by a second hand, and says a line apiece:
 is, is-not, found, judged or a placing. It opens no file of the set and writes no file.
@@ -90,16 +90,16 @@ def checks(root="."):
     say("is" if ok else "is-not", f"two rounds stay, and one torus is between them: at the seams {join([P for P, _ in rounds])} with the newborns {join([p for _, p in rounds])}, "
         "a cell of the next round is one cell of the seam's round with one cell of the newborn's round, all their pairs, and no pair twice")
 
-    # 4 · a parity goes across
+    # 4 · a parity across
     ok = all(all((gcd(c + k * P, P) == 1) == (gcd(c, P) == 1) and gcd(c + k * P, P) == gcd(c, P) for k in range(p)) for P, p in rounds for c in range(P))
-    say("is" if ok else "is-not", "a parity goes across: of a cell's copies one seam on, as many as the newborn, all are on a line or all on no line of the seam's own, on the same lines; "
-        "at all cells of the five rounds. Its whole reason: a seam is on all its priors' lines, and a copy one seam on is at the same cell of all their rounds")
+    say("is" if ok else "is-not", "a parity across: of a cell's copies one seam on, as many as the newborn, all are on a line or all on no line of the seam's own, on those lines; "
+        "at all cells of the five rounds. Its whole reason: a seam is on all its priors' lines, and a copy one seam on is at one cell of all their rounds")
 
     # 5 · a carry stays its own side
     ok = all(sorted((c + k * P) % p for k in range(p)) == list(range(p)) for P, p in rounds for c in range(P))
     say("is" if ok else "is-not", "a carry stays its own side: a cell's copies are at all the newborn's cells, one apiece, and one alone at its 0, crossed; "
         "at all cells of the five rounds, a cell on a line or on no line. Its whole reason: a seam is on no line of the newborn, the newborn on no line of its priors, "
-        "and the seam steps the newborn's round through all its cells")
+        "and with the seam the newborn's round is through all its cells")
 
     # 6 · the crossed copies are the newborn by the seam's open cells
     ok, eg = True, {}
@@ -190,13 +190,13 @@ def checks(root="."):
     say("is" if ok else "is-not", "a universe is a pixel of the surface: its numbers are the two newborns' between by the two added, 7 to 11 is 4 by 18, 72; at all newborns to 1,000")
 
     # found, judged and placings
-    say("found", "transmissioning, this session's saying beside Natural Transmissioning, a candidate: two rounds stay, the seam's and the newborn's, and a cell goes across "
-        "between them, one cell of both. On a line or on no line of the seam's own goes across to all its copies, sizeless; a copy's number stays its own, "
+    say("found", "transmissioning, this session's saying with Natural Transmissioning, a candidate: two rounds stay, the seam's and the newborn's, and a cell is across "
+        "between them, one cell of both. On a line or on no line of the seam's own is at all its copies, sizeless; a copy's number stays its own, "
         "one copy apiece at the newborn's cells, and one at its 0, crossed. Executed: its cells on the surface. Not executed: a parity and a carry as the living file's own")
     say("found", "the fold's middle is the opening: the 71st's silence to its square, opening at it, and v410primes' two multiplied folded about the opener are one cell, the opener by itself")
-    say("found", "Natural Transmissioning says an abundancing, a +1 in neither alone, arising with a coupling. Beside it on the surface: a seam's +1 is on no line of the seam's own, "
-        "and is the cell 1's copy one seam on. One saying beside an other, not executed as an abundancing")
-    say("found", "the field's own names, beside: one torus of two rounds, the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; "
+    say("found", "Natural Transmissioning says an abundancing, a +1 in neither alone, arising with a coupling. With it on the surface: a seam's +1 is on no line of the seam's own, "
+        "and is the cell 1's copy one seam on. One saying with an other, not executed as an abundancing")
+    say("found", "the field's own names, with them: one torus of two rounds, the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; "
         "a seam's +1, Euclid's number; a newborn's square, the sieve's opening for it. No sentence here is new to the field's mathematics")
     say("judged", "the partner's seven words in the co-chain's order from the origin: a local 0 me-now, lines 1 and 2; priming, lines 2 and 6; a surface, lines 3 and 7; "
         "transmissioning, lines 4 to 6; pixelation, line 8; open spaces, lines 8 and 11; a prime universing, lines 10 to 13")

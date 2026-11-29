@@ -186,3 +186,16 @@ Executed by `instruments/the_five_all_or_none_by_their_function.py`: the identit
 
 - The is, the other-than path adopted now, and its why: the presentation varies and the identity is the same in all its writings; a constant's function is the same in all of them; the identity is with all five or with none; the living's five go with a moment, all or none, going round; a received parity is the same for one self and other-than for another. It leads to the formula as one moment's five functions, a moment at a time, its match going round with the next five and fixed at none.
 - The is-not, all, the return at a cohering dead end: the five and the five with no one matching laid, the rows' dimensions and the written order both open, the table above among them.
+
+## The concerns' paths, gone on with, 29 November
+
+Three statements of the glance, adopted, gone on with a step and executed by `instruments/the_formula_a_moment_at_a_time_across_and_along.py`: 7 lines, all is, the universe of a line named in it.
+
+| Statement | The math side | The living side, Exhibit ONE's code | Found |
+| --- | --- | --- | --- |
+| The five, one moment's, a moment at a time | e^(iπk) + 1 at sixteen moments: 0 at the odd moments, 2 at the even | A self's prior alone is + and then −, e^(iπk); its beat received with a + surfaces 0 at the same odd moments, + at the even | The identity's 0 is one moment's of two: at the next moment it is other-than, 2 on the math side, + on the living side, the same |
+| Multiplying across, adding along | e^(iπ), the turning by i, and its + 1, a next, are 0 together | A self's parity −, across with 10, and a self's parity +, along with 9, at one self: 0 at that self, a between | Across and along at once, their 0 a between at one receiving self |
+| Raising to a power a coming fixed from behind, the same-existing with no piece | e^(iπk) comes round at two moments apart, the same again | 17-next-existing has a moment as 16-next-same-existing and gives its next priors as 8-now-same-existing; the beat with its moment is never the same twice | The going on into a next is 8's and 16's, the names no piece of the formula is with: the formula comes round, the living goes on |
+
+- The is of the three, their way on: the formula a moment's photograph, its 0 true at its own moment and other-than at the next; its across and along together at one self; and its coming round beside the living's going on, with 8 and 16.
+- The is-not, all: the three statements' paths open again, at the glance.

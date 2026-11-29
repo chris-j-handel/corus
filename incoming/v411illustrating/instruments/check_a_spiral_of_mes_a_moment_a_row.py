@@ -1,4 +1,4 @@
-"""v411illustrating · the check of the 73rd drawing: a spiral of mes, a moment a row, stepped by Exhibit ONE's own code.
+"""v411illustrating · the check of the 73rd drawing: a spiral of mes, a moment a row, resolved by Exhibit ONE's own code.
 
 Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_mes_a_moment_a_row.py .
@@ -6,12 +6,12 @@ Usage, from the repository's root:
 Natural Illustrating names a reverse no drawing of the set makes yet: the code executes, and a drawing shows each me with
 its parity or a 0, once a moment, nothing in store between moments but a me's own prior. This check opens Exhibit ONE's
 living file, executes its code as the file has it, and says a line apiece of what the 73rd drawing draws: is, is-not,
-found, judged or a placing. A number of the drawing is made here, and the maker lays what this check gives.
+found, judged or a placing. A number of the drawing is made here, and the maker draws what this check gives.
 It writes no file.
 
 Its names, as the newer drawings say them: a me, a self of Exhibit ONE's tables; a spiral of mes, its spiral of
-selves, a me laying its parity along to the next, the last to the first; a moment, one stepping of 17-next-existing;
-a me's lay, its 10-next-co-possibling; its prior, its 3-now-co-observing.
+selves, a me's possibling along to the next me, the last to the first; a moment, one 17-next-existing;
+a me's possibling, its 10-next-co-possibling; its prior, its 3-now-co-observing.
 """
 import glob, itertools, os, re, subprocess, sys
 from math import lcm
@@ -117,8 +117,8 @@ def checks(root="."):
 
     # 1 · one me, from inward: Exhibit ONE's own table of one self, moment by moment
     R1 = ns["_1_now_existing"]
-    cases = (("receiving none", lambda m: []), ("receiving −, its own", lambda m: [("s", -1)]), ("receiving +", lambda m: [("s", 1)]),
-             ("receiving +, −, +, − inverting", lambda m: [("s", 1 if m % 2 == 0 else -1)]), ("receiving + and − together", lambda m: [("s", 1), ("s", -1)]))
+    cases = (("none reaching it", lambda m: []), ("its own − reaching it", lambda m: [("s", -1)]), ("+ reaching it", lambda m: [("s", 1)]),
+             ("+, −, +, − reaching it", lambda m: [("s", 1 if m % 2 == 0 else -1)]), ("+ and − together", lambda m: [("s", 1), ("s", -1)]))
     rows = []
     for label, recv in cases:
         prior, out10, out11 = [("s", -1)], [], []
@@ -130,8 +130,8 @@ def checks(root="."):
     table = re.search(r"\*\*One self, moment by moment: three ways\.\*\*(.*?)\n\n\*\*", src, re.S).group(1)
     said = re.findall(r"\*Sharing, 10-next-co-possibling\*: ([^·]+?) · \*A next prior, 11-next-co-observing\*: (.+)", table)
     ok = len(said) == 5 and all(", ".join(SYM[x] for x in r[1]) == a.strip() and ", ".join(SYM[x] for x in r[2]) == b.strip() for r, (a, b) in zip(rows, said))
-    say("is" if ok else "is-not", "one me, from inward, its prior − at its opening: receiving none it lays +, −, +, − and inverts; receiving its own − it lays a 0 at all moments, "
-        "its prior same-existing; receiving + it lays + once and then 0s; receiving +, −, +, − or + and − together it lays +, −, +, −: as Exhibit ONE's own table says them, row for row")
+    say("is" if ok else "is-not", "one me, from inward, its prior − at its opening: with none reaching it, it possibles +, −, +, − and inverts; with its own − reaching it, a 0 at all moments, "
+        "its prior same-existing; with + reaching it, + once and then 0s; with +, −, +, − or + and − together reaching it, +, −, +, −: as Exhibit ONE's own table says them, row for row")
 
     # 2 · a spiral of 3 and of 5 from outward, a moment a row
     g3, g5 = grid(ns, 3, 13), grid(ns, 5, 21)
@@ -144,14 +144,14 @@ def checks(root="."):
     say("is" if ok else "is-not", f"a spiral of 3 mes from outward, a moment a row: its 0 at moments {join([m for m, _ in z3])}, at the mes {join([s for _, s in z3])}, "
         f"one me on, two moments on; at moment 13 a next of its parities at moment 1. A spiral of 5: its 0 one me on, two moments on, ten 0s, and at moment 21 a next of moment 1")
 
-    # 3 · a me laying the parity it receives lays a 0: the 0 in the spiral, by the code's own frames
+    # 3 · a me with its own parity reaching it possibles a 0: the 0 in the spiral, by the code's own frames
     at = one_moment_traced(ns, 3, 1, 2)
     own["traced"] = at
     p3, r2 = dict(at["3"])["s"], dict(at["2"])["s"]
     ok = p3 == r2 == 1 and dict(at["10"])["s"] == 0 and dict(at["11"])["s"] == 1 and dict(at["12"])["s"] == 0
     ok &= at["7"] == {"2": 1, "3": 1, "10": 0} and at["9"] == [(2, [("s", 0)])] and dict(at["17"][2][1])["s"] == 0
-    say("is" if ok else "is-not", "me 1 of the spiral of 3 at moment 2, by the code's own frames: its prior +, and + received from me 3, the same; "
-        "its 12 a 0, its 10 a 0 laid along to me 2, and its next prior + as it was: a me laying the parity it receives lays a 0")
+    say("is" if ok else "is-not", "me 1 of the spiral of 3 at moment 2, by the code's own frames: its prior +, and a + reaching it from me 3, other-than, is-not; "
+        "its 12 a 0, its 10 a 0, its possibling along to me 2, and its next prior + as it was: a me with its own parity reaching it possibles a 0")
 
     # 4 · the primes living: a spiral of p mes, at Exhibit ONE's opening and at all openings
     P = [p for p in range(2, 60) if all(p % q for q in range(2, p))]
@@ -182,7 +182,7 @@ def checks(root="."):
         # from moment 1, the opening's moment past, a next of both together
         first = next(m for m in range(2, 4 * p * q + 2) if sa[m] == sa[1] and sb[m] == sb[1])
         beside[(p, q)] = first - 1
-    own["beside"] = beside
+    own["side_by_side"] = beside
     table2 = {(int(a_), int(b_)): int(v.replace(",", "")) for a_, b_, v in re.findall(r"- \*\*(\d+) · (\d+)\*\*\n  - \*a\*: ([\d,]+)", src)}
     ok = all(beside[(p, q)] == 4 * p * q == table2.get((p, q)) for p, q in pairs)
     say("is" if ok else "is-not", f"two spirals side by side, of the primes of two names in sequence, are together at a next of their parities at 4 by both: "
@@ -206,9 +206,9 @@ def checks(root="."):
     say("is" if ok else "is-not", "a spiral of 3, its parities with their moment: other-than at all moments, 1 to 13; with the moment dropped, moment 13's parities "
         "other-than moment 1's at no me, and at 2 to 12 other-than: Exhibit ONE's tables say its parities again, the moment dropped, "
         "and this drawing says a next of its parities, as a next 1 is said of 17")
-    say("found", "from inward and from outward, as Natural Illustrating says them: one me's row, its prior, what it receives and what it lays; and the spiral's rows whole, "
-        "its 0 going through: one execution, two views, and no moment twice")
-    say("judged", "by a look at the words of all 72 drawings: none draws Exhibit ONE's code stepping a spiral of mes, a moment a row; the 67th and the 68th step a round by the cell")
+    say("found", "from inward and from outward, as Natural Illustrating says them: one me's row, its prior, what reaches it and its possibling; and the spiral's rows whole, "
+        "its 0 through them: one execution, two views, and no moment twice")
+    say("judged", "by a look at the words of all 72 drawings: none draws Exhibit ONE's code resolving a spiral of mes, a moment a row; the 67th and the 68th resolve a round by the cell")
     say("placing", "a strip of eight moments a row for one me, two grids of a moment a row for a spiral of 3 and of 5 with a line through their 0s, "
         "a strip of the seventeen names' primes, and a name a row are the drawing's own")
     return lines, own
