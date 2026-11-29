@@ -36,11 +36,13 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Laid at its 34th turn:** the 71st drawing, one drawing of the ninth, the tenth and the eleventh figures: *A Newborn Priming a Surface* · *Opening at Its Square, a Cell in Its Copies, One Crossed and the Others Open*. **Twelve figures are ten drawings with it,** and the three it gathers are as they were.
 - **Laid at its 33rd turn:** a partner's asking of the 89 in 100, answered: a rate, a universe's newborns over its numbers by its round's own rate, and no prime of a universe. The working view and the page of 89 say it by its numbers.
 - **Laid at its 32nd turn:** a partner's asking of 89 in natural naming, executed by the living files' own two sayings: a name of three prefixes by sixteen up and by the placing of a name on 8 by its number less 7; a middle of a three; a bi-folding with 5; and prior two added. With a partner's loose suggesting of seven podalings beside five, laid as said.
 - **Laid at its 31st turn:** a partner's saying of a prime-priming surface, executed by its numbers with v410primes' learning beside it, and a working view, a beginning of its illustrating: *A Newborn Priming a Surface*. And this session's sixteen notes offered into the next version's gathering files, by v409mgr's word that a session's notes are its own offer.
 - **Laid at its 30th turn:** a partner's asking of the working with the managing session, answered by its doing: this session's sixteen notes for the gathering files, a note a droplet, in its own folder; and a second hand's going through of v409mgr's two offers, #1333 and #1319, said at the exchange.
 - **Laid at its 29th turn:** the 70th drawing, the twelfth figure, one map of the twelve: *A Drawing a Row, All Drawings One Set* · *Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next*. **All twelve figures are drawn.**
+- **Fifteen drawings are made at its 34th turn, the 57th to the 71st.**
 - **Fourteen drawings are made, the 57th to the 70th,** and no drawing, check or record of an other session is written in.
 
 ## The aiming, concept for concept
@@ -466,6 +468,14 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **Laid:** a part of the page of 89, its instrument at 16 lines is and 6 found; the working view's fourth part saying the rate by its numbers, a rate and no number of the names; and the view's picture made anew.
 - **A learning:** a rate said in 100 with no word of what it is of is seen as a number of the names. A rate is said with its two numbers.
 
+## Laid at its 34th turn, 28 November
+
+- `illustrations/artboards/Draft71.dc.html` and its view, `illustrations/draft_71_a_newborn_priming_a_surface_opening_at_its_square_a_cell_in_its_copies_one_crossed_and_the_others_open.png`; `The_71st_drawing_a_newborn_priming_a_surface_one_drawing_of_three_figures_laid_beside_the_three_it_gathers.md`; its check, `instruments/check_a_newborn_priming_a_surface.py`, 20 lines is, 4 found and 1 a placing, with the checks of the 63rd, the 64th and the 65th executed in it whole; and `instruments/make_draft71.py`.
+- The plan's lines at all fifteen drawings: 135 is and 43 found. The 71st is one drawing of three figures, and of no one row of the twelve: the twelve figures' table is as it was.
+- **Found:** rows of 30, a torus of two, and a me-parity in a seam are one drawing. The rows of 30 and a torus of 30 by 7 are the same cells from two sides; an open cell is a seam of six's +1 or its −1, four and four; and a seam's +1 is crossed by none of the seam's own.
+- **The three are with 4294 words of their own together; the 71st is with 1436.**
+- **Ahead:** a second session's going through of the thirteen drawings, the 59th to the 71st; v410primes' fold about the opener; and a look at the field for the 14 rows of the thirty.
+
 ## Breakings, said and restored
 
 Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are in a next saying, concept for concept, in a later section of that page, the part before it as it was.
@@ -554,3 +564,4 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/make_a_working_view_of_a_newborn_priming_a_surface.py A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v410illustrating/instruments/the_notes_laid_at_the_gathering_files_of_the_next_version.py THE_NEXT_VERSION`
 - `python3 -I incoming/v410illustrating/instruments/the_number_89_in_natural_naming.py .`
+- `python3 -I incoming/v410illustrating/instruments/make_draft71.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
