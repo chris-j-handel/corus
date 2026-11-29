@@ -25,11 +25,12 @@ Incoming · v408natural · 29 November 2026 · the value of this session as it c
 
 8. A partner's saying of 15:09 done, at its ninth turn: all 755 steps named, a word of the step's own sentence, from their threads back and forward, with 105 findings of the naming. Its page is `All_the_steps_named_from_their_threads_and_the_naming_s_findings.md`, with two tables.
 9. By a partner's saying of 15:04 at the managing, this session's replies to a partner are in plain words, with no board and no statement to answer: one proposal at most, its is and its concern explained.
+10. A partner's yes of 15:24 done, at its tenth turn, an opening draw: Exhibit THIRTY's next version with a name in bold at 135 steps, the step its name enters at, no word altered, offered into the next version. 550 steps wait, a step with its reason.
 
 ## Not yet both
 
 1. v408chain's statement at the break, with ONE to SIX's sentences rows too: the living register is Exhibit THIRTY's own steps, with the lines of both, the sentences of ONE to SIX and the incoming sentences as rows at their places, in one sequence.
-2. The 755 names in bold in Exhibit THIRTY's next version, the managing's hand.
+2. The next draws into Exhibit THIRTY's next version: 275 same-named sentences; 153 for a look; 62 numbers; 51 for a re-saying; 9 by the ten.
 3. The service's own place in the set, one folder for both sessions.
 4. This session's statement of the universe and its me-universes, and the four candidates more of its sixth turn.
 

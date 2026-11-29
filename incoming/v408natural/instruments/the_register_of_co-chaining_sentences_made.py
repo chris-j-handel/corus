@@ -46,6 +46,13 @@ Use, with ROOT a tree of the set with Natural_Intelligence_v*.md at its root:
         chosen from its threads back and forward, and what the naming finds; with
         OUT_DIRECTORY, two tables written in it, a directory outside the set
 
+  python3 -I ... ROOT --bold OUT_DIRECTORY [--same-named]
+        Exhibit THIRTY's file with its steps' names in bold, and the names waiting with
+        no bold, written in OUT_DIRECTORY outside the set: for an offer into the next
+        version, no word altered, two marks of bold set at a name and nothing more.
+        A name is set at the step it enters at; with --same-named, at a same-named
+        sentence too
+
         A step's name is its word in bold in its own sentence, by a partner's word
         of 29 November. A step with no bold, whose line of Adding says a concept that
         is a word of the sentence itself, has that word as not yet in bold: a
@@ -424,7 +431,7 @@ def the_steps_and_their_words(root, reg):
 RESOLVED_29 = [                                                   # a partner's words of 29 November, at the exchange
     ("lay", r"^(?:lay|lays|laid|laying)$"), ("stepped", r"^(?:stepped|stepping)$"),
     ("goes", r"^(?:go|goes|going|gone|went)$"), ("alike", r"^alike$"), ("beside", r"^beside$"),
-    ("receive", r"^receiv(?:e|es|ed|ing)$"), ("round", r"^rounds?$"), ("loop", r"^loops?$"),
+    ("receive", r"^receiv(?:e|es|ed|ing)$"), ("round", r"^rounds?$"), ("loop", r"^loop(?:s|ing)?$"),
     ("a torus, as an existing thing", r"^(?:torus|tori)$"),
 ]
 
@@ -446,6 +453,8 @@ def the_words_resolved_out(root):
         out.append(("a word of no natural naming", lambda k, pats=pats: any(x.fullmatch(k) for x in pats)))
     mine = [re.compile(pat, re.I) for _, pat in RESOLVED_29]
     out.append(("a partner's word of 29 November", lambda k, mine=mine: any(x.match(k) for x in mine)))
+    cycling = re.compile(r"^(?:[\w-]+-)?cycl(?:e|es|ing|ings)$", re.I)
+    out.append(("a cycling, open at the gathering as a round or not", lambda k: bool(cycling.match(k))))
     return out
 
 
@@ -535,7 +544,9 @@ def the_naming(root, reg, steps, step_bold, step_add):
                 name = min(ends or keys, key=particular)
             how = "by its threads"
         back, forward = thread(name, n) if name else (None, None)
-        named[n] = {"name": name, "how": how, "back": back, "forward": forward,
+        opening_words = [reg.canon(x) for x in c.words_of(re.sub(r"^(?:a|an|the|each)\s+", "", adding.strip().lower()))]
+        opens = bool(name) and opening_words[:len(name.split(" "))] == name.split(" ")
+        named[n] = {"name": name, "how": how, "back": back, "forward": forward, "opens": opens,
                     "enters": at[name][0] if name else None, "steps": len(at[name]) if name else 0,
                     "bold": bold, "adding_first": said_at_adding[0] if said_at_adding else None,
                     "in_bold_at": step_bold.get(name) if name else None,
@@ -653,6 +664,125 @@ def the_naming_said(root, reg, out_dir=None):
             w.writerows(found)
         print("written:", a, len(steps), "rows;", b, len(found), "rows")
     return steps, named, found
+
+
+NUMBER_WORDS = set("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                   "seventeen eighteen nineteen twenty thirty forty fifty sixty hundred nought".split())
+
+
+def a_number_alone(name):
+    one = "|".join(NUMBER_WORDS)
+    return name != "0" and all(re.fullmatch(rf"\d+|(?:{one})(?:-(?:{one}))*", w) for w in name.split(" "))
+
+
+def the_ten(root):
+    """Natural Naming 4.9's ten unchangeables, a name split at fixed: the fixing's word -> the unchangeable."""
+    files = sorted(glob.glob(os.path.join(root, "Exhibit_TWENTY_Natural_Naming_v*.md")))
+    ten = {}
+    if not files:
+        return ten
+    text = open(files[-1], encoding="utf-8").read()
+    at = text.rfind("## 4.9 Ten unchangeables")
+    block = text[at:text.find("## 4.10", at)] if at >= 0 else ""
+    for m in re.finditer(r"^- \*\*(an? [\w-]+ fixed (?:as|from|to) .+?)\*\*", block, re.M):
+        ten[re.findall(r"[\w-]+", m.group(1).lower())[-1]] = m.group(1)
+    for m in re.finditer(r"([\w-]+)-(?:regressing|seeking|enumerating|choosing|demanding|reaching|pinning)", block):
+        ten.setdefault(m.group(1).lower(), "a similar fixing, " + m.group(0))
+    thirty = sorted(glob.glob(os.path.join(root, "Exhibit_THIRTY_Co-Chaining_Logic_Registry_v*.md")))
+    if thirty:                                                    # Exhibit THIRTY's own step of the ten's kinds
+        for line in open(thirty[-1], encoding="utf-8").read().split("\n"):
+            if "Ten unchangeables are of four kinds" in line:
+                for m in re.finditer(r"(an? [\w-]+ fixing (?:as|to|from) (?:an? |one )?([\w-]+))", line):
+                    ten.setdefault(m.group(2).lower(), m.group(1))
+    return ten
+
+
+def the_names_in_bold(root, reg, out_dir, same_named=False):
+    """Exhibit THIRTY's file with its steps' names in bold, written in OUT_DIRECTORY outside the set, for an
+    offer into the next version. No word is altered: two marks of bold are set at a name, and nothing more.
+    A name is set in bold at a step with no bold whose own line of Adding opens with that name, a word of
+    the step's sentence. Waiting, with no bold set: the opening's steps 1 to 70, one sentence at two living
+    files; a name that is a word resolved out; a name that is a fixing's word of the ten, Natural Naming
+    4.9 with Exhibit THIRTY's own steps of the ten; a number alone; a name chosen by its threads alone; a
+    name its line of Adding says after its opening word; and a name in a quotation in italics. A same-named
+    sentence, its name said at a step ahead of it, waits too, with no --same-named: a word in bold is then
+    at the one step its name enters at, as the living file has its words in bold now."""
+    files, steps, line_name, step_bold, step_add, own_of, sizes = the_steps_and_their_words(root, reg)
+    named, _ = the_naming(root, reg, steps, step_bold, step_add)
+    lists, ten = the_words_resolved_out(root), the_ten(root)
+    opening = sum(1 for r in reg.rows if r[1] == "the opening")
+    text = open(files[-1], encoding="utf-8").read().split("\n")
+    out, held, set_bold, seen, group = [], [], 0, 0, ""
+    for line in text:
+        g = re.match(r"^## (\d+ .+)$", line)
+        if g:
+            group = g.group(1)
+        m = re.match(r"^(\d+)\. (.+)$", line)
+        if not (m and group and int(m.group(1)) == seen + 1):
+            out.append(line)
+            continue
+        n = seen = int(m.group(1))
+        s, name = m.group(2), named[n]["name"]
+        why = ""
+        if n <= opening:
+            why = "the opening's, one sentence at two living files"
+        elif "**" in s:
+            why = "a word in bold already"
+        elif not name:
+            why = "no name"
+        else:
+            for label, test in lists:
+                if any(test(w) for w in name.split(" ")):
+                    why = "its name is " + label
+                    break
+            fix = [ten[w] for w in name.split(" ") if w in ten]
+            if not why and fix:
+                why = "its name is a fixing's word of the ten: " + fix[0]
+            if not why and a_number_alone(name):
+                why = "its name is a number alone"
+            if not why and named[n]["how"] == "by its threads":
+                why = "its name is chosen by its threads alone, its line of Adding with no word of the sentence"
+            if not why and not named[n]["opens"]:
+                why = "its line of Adding says its name after its opening word"
+            if not why and not same_named and named[n]["enters"] != n:
+                why = "a same-named sentence, its name said at a step ahead of it"
+        new = s if why else in_bold(s.strip(), name, reg)
+        if not why:
+            a = new.find("**")
+            if a < 0:
+                why = "its name is a part of a joined word"
+            elif any(i.start() < a < i.end() for i in re.finditer(r"(?<!\*)\*(?!\*)[^*\n]+?(?<!\*)\*(?!\*)", s)):
+                why = "its name is in a quotation in italics"
+        if why:
+            out.append(line)
+            if n > opening and why != "a word in bold already":
+                held.append([n, group, name or "", why, s])
+            continue
+        lead = len(s) - len(s.lstrip())
+        new_line = line[:m.start(2)] + s[:lead] + new + s[lead + len(s.strip()):]
+        assert new_line.replace("*", "") == line.replace("*", "") and new_line.count("**") == line.count("**") + 2
+        out.append(new_line)
+        set_bold += 1
+    assert len(out) == len(text) and [x.replace("*", "") for x in out] == [x.replace("*", "") for x in text]
+    kinds = {}
+    for h in held:
+        k = h[3].split(":")[0]
+        kinds[k] = kinds.get(k, 0) + 1
+    print(os.path.basename(files[-1]))
+    print(f"{len(steps)} steps: a name set in bold at {set_bold}; the opening's {opening} as they are; waiting, with no bold set: {len(held)}")
+    for k, v in sorted(kinds.items(), key=lambda kv: -kv[1]):
+        print(f"   {v:>4}  {k}")
+    print(f"no word altered: {len(text)} lines, all one with the file's own with their marks away; {set_bold} lines with two marks more")
+    os.makedirs(out_dir, exist_ok=True)
+    a = os.path.join(out_dir, os.path.basename(files[-1]))
+    with open(a, "w", encoding="utf-8") as f:
+        f.write("\n".join(out))
+    b = os.path.join(out_dir, "The_names_waiting_with_no_bold_at_Exhibit_THIRTY_s_next_version.csv")
+    with open(b, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["Step", "Its part", "Its name", "Waiting, by", "The step's sentence"])
+        w.writerows(held)
+    print("written:", a, "and", b, len(held), "rows")
 
 
 def the_place(root, reg, out_dir, day=""):
@@ -818,6 +948,10 @@ def main():
     root = args[0]
     reg = Register(root)
     out_dir = args[args.index("--csv") + 1] if "--csv" in args else None
+
+    if "--bold" in args:
+        the_names_in_bold(root, reg, args[args.index("--bold") + 1], "--same-named" in args)
+        return
 
     if "--naming" in args:
         rest = args[args.index("--naming") + 1:]

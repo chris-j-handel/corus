@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's nine sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's ten sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -125,3 +125,15 @@ v408natural, pared:
 - All 755 steps named, a word of the step's own sentence: 44 by their word in bold, 691 by the word of the sentence their own line of Adding says ahead of its others, 20 by their threads alone. 544 are same-named sentences.
 - The naming finds 105: 35 words said at steps ahead of the step adding them, 20 names that are words resolved out, 36 names said at one step alone, 10 names no later step says, and 4 steps with a word in bold apart from their line of Adding's opening word.
 - Learned: a thread says if a word continues, and the file's own line of Adding says the sentence's concept.
+
+## Turn 10 · 29 November 2026
+
+A partner:
+
+*yes we can do this by drawing everything directly toward and into next version do no harm improving exhibit thirty as our vacuuming method into our living files as co chaining logic for pattern mathcing cohering of other files . we have all the skill and naming and method of explaining in the sentences we need and the ten other-than method of assuring them not fuzzying our intelligence*
+
+v408natural, pared:
+
+- Drawn into the next version, offered: Exhibit THIRTY with a name in bold at 135 steps, the step its name enters at. No word is altered.
+- Waiting, a step with its reason: 275 same-named sentences, for the next draw with v408chain's instrument; 153 for a look; 62 numbers; 51 names for a re-saying; and 9 names that are a fixing's word of the ten.
+- The ten as an assuring: the word of *a changing* is a name, and a fixing's word waits for a look.
