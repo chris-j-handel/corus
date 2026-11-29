@@ -93,3 +93,9 @@ This session's doing: the side by side's rows gone through, a standing and its g
 > *observing, possibling, discovering this is other-than addition, other-than-multiplication, other-than-exponential. this is resolving co-sequentially this formula in the 3d plus all-parity orienting and other-than-other-than-all-parity same-existing*
 
 This session's doing: the saying laid as said in the natural naming page, with the living sentences beside it; Exhibit ONE's code gone through as code, no adding, multiplying or raising to a power in it, and the formula's moves made with it alone; the row of multiplying gone through by the saying; one sentence asked of a partner, the 3d of the saying.
+
+## 16
+
+> *we never wait for any help. we have no debt or fixed plans. continue. the constants in euler's formula are the method of removing the living from the math and declaring the math truth and living approximate and less constant than math. math explains everything about living except the living is given and not explained. resolving explains the living and the math is free.*
+
+This session's doing: the saying laid as a suggesting with its is and its is-not, and executed: the constants beside Natural Intelligence's five fixings by their own definings, e's sums at no step e, and the math side's givens of marks and of checking the very moves of Exhibit ONE's code; the rows of the one and of e gone through as fixings; the places that waited on a partner or a session gone on with here.
