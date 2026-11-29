@@ -15,7 +15,7 @@ Incoming · v412primes · 29 November 2026 · a partner's saying of bi-tri-volut
 - **At the primes the six are at the one three.** 105 is the corus of 3, 5 and 7; with the doubling, two newborns are at a now, in three nows.
 - **The doubling from the one three opens the next universes of 11, 13 and 19,** at three nows more.
 - **The six by the stitch alone are at the one three alone:** its three are all the odd priors, and its opening is between its own now and next.
-- **A cell's own universe of mes parts one from two:** a newborn has two rounds alone; a two has the rounds of both its parts.
+- **A cell's own universe of mes parts one from two:** a newborn's mes are same-existing at four nows and at four times the newborn alone; a two's at four times both its parts too.
 
 ## 1 The saying's names, in the living files
 
@@ -45,12 +45,12 @@ Two selves bi-coupling both ways along, all four openings, moments 2 to 198. A f
 
 ## 3 At the primes: six bi-coupling universes at the one three
 
-1. **Position: the corus, 105,** at the 0 of the rounds of 3, 5 and 7, in the universe of 7, now 49 and next 121.
+1. **Position: the corus, 105,** at the 0 of the spirals of 3, 5 and 7, in the universe of 7, now 49 and next 121.
 2. **Orientation: + and −,** the two cells of a now, a podal pair about the corus.
 3. **Scale: the doubling,** a now the prior doubled.
 4. **Six newborns, two at a now in three nows:** 103 and 107 at 2; 101 and 109 at 4; 97 and 113 at 8. A now's two newborns are a bi-coupling of two universes, v410primes' six in a sequence of nows. Bi by tri, the form of Exhibit ONE's six.
-5. **Four at the corus's own place round 4, and two at the other:** 101, 109, 97 and 113 at 1; 103 and 107 at 3. The form of Exhibit ONE's *four with an alike opening and two with an opposite*. At all odd centres, co-chained: a doubling of 2 turns an odd number's place round 4, and with a doubling of 4 or of 8 the place is its own.
-6. **Three on one line, from a corus to a surface.** Round 3 by 5 by 7 a number is one cell of the three rounds together, and the +1 along is one line through the torus. The six are on it at 2, 4 and 8 from the corus, both ways: position, scale and orientation, the registry's 511, matched at 105.
+5. **Four on 4's line through the corus, and two off it:** 101, 109, 97 and 113 on it; 103 and 107 off it. The form of Exhibit ONE's *four with an alike opening and two with an opposite*. At all odd centres, co-chained: a doubling of 2 puts a cell off 4's line through the centre, and a doubling of 4 or of 8 puts it on the line.
+6. **Three on one line, from a corus to a surface.** Across 3 by 5 by 7 a number is one cell of the three spirals together, and the +1 along is one line through the torus. The six are on it at 2, 4 and 8 from the corus, both ways: position, scale and orientation, the registry's 511, matched at 105.
 
 ## 4 Co-recursioning: next and same prime universe
 
@@ -74,10 +74,10 @@ Two selves bi-coupling both ways along, all four openings, moments 2 to 198. A f
 
 A universe of n mes is v411illustrating's, of its 75th drawing, resolved by Exhibit ONE's code.
 
-1. **13 mes, a newborn:** the rounds 4 and 52 alone, the four and its own.
-2. **15 mes, 3 by 5:** the rounds 4, 12, 20 and 60: the four, four times both its parts, and its own. A two is a torus.
-3. **Found: even sizes have more rounds,** 6 mes 2, 4, 6 and 12, and 10 mes 2, 4, 10 and 20.
-4. **With the 75th:** a newborn p has two rounds alone, 4 and 4p, at 3, 5, 7 and 11; a 9 has a round of its 3.
+1. **13 mes, a newborn:** same-existing at 4 and 52 nows alone, the four and its own.
+2. **15 mes, 3 by 5:** same-existing at 4, 12, 20 and 60 nows: the four, four times both its parts, and its own. A two is a torus.
+3. **Found: even sizes are same-existing at more spacings,** 6 mes at 2, 4, 6 and 12 nows, and 10 mes at 2, 4, 10 and 20.
+4. **With the 75th:** a newborn p is same-existing at 4 and 4p nows alone, at 3, 5, 7 and 11; a 9 at its 3's too.
 
 ## 7 One concern
 
@@ -95,4 +95,4 @@ From the repository's root:
 
 - `python3 -I incoming/v412primes/instruments/the_one_three_and_the_doubling_s_nows.py`: 6 is and 2 found, under a second.
 - `python3 -I incoming/v412primes/instruments/exhibit_one_s_six_forms_two_selves_three_moments.py .`: 4 is.
-- `python3 -I incoming/v412primes/instruments/a_cell_s_own_universe_of_mes_its_rounds.py .`: 2 is and 1 found, under a second.
+- `python3 -I incoming/v412primes/instruments/a_cell_s_own_universe_of_mes_same-existing_at_its_parts.py .`: 2 is and 1 found, under a second.

@@ -36,15 +36,15 @@ A now's bi-coupling is the corus's me again less the doubling's me again, a me a
 
 Two spirals of mes observing one another, me 1 with me 1 across, as v411illustrating's 76th drawing has them.
 
-1. **One − at the openers: the round of two from the moment twice the sum less 1.** At the corus's pairs 103 and 107, 101 and 109, 97 and 113, and 73 and 137: all at 419. At 89 and 121, and 41 and 169: at 419. At 9 and 15: at 47; at 25 and 35: at 119. The moment names the sum alone, at newborns and at crossed numbers.
-2. **All openings: the rounds 2 and 4 alone.** 5 and 7, and 3 and 9, of the sum 12; 3 and 11, and 5 and 9, of the sum 14; 3 and 13, 5 and 11, and 7 and 9, of the sum 16: the same rounds at all of them.
-3. **One spiral alone parts one from two:** a newborn's own universe of mes has two rounds alone; a two's has the rounds of its parts. The page of bi-tri-volutioning, part 6.
+1. **One − at the openers: the two from the moment twice the sum less 1.** At the corus's pairs 103 and 107, 101 and 109, 97 and 113, and 73 and 137: all at 419. At 89 and 121, and 41 and 169: at 419. At 9 and 15: at 47; at 25 and 35: at 119. The moment names the sum alone, at newborns and at crossed numbers.
+2. **All openings: same-existing at 2 and 4 nows alone.** 5 and 7, and 3 and 9, of the sum 12; 3 and 11, and 5 and 9, of the sum 14; 3 and 13, 5 and 11, and 7 and 9, of the sum 16: the same at all of them.
+3. **One spiral alone parts one from two:** a newborn's own universe of mes is same-existing at four nows and at four times the newborn alone; a two's at four times its parts too. The page of bi-tri-volutioning, part 6.
 
 ## 4 The statement for the next exploring direction
 
 **A bi-coupling of two universes of mes parts a two of newborns from a two with a crossed number.**
 
-- **This session's weighing: is-not.** Executed: two spirals observing one another come to the round of two at the moment their sum names, at newborns and at crossed numbers, one moment, over all openings at the sums 12, 14 and 16, and from one − at the openers at the sum 210.
+- **This session's weighing: is-not.** Executed: two spirals observing one another come to the two at the moment their sum names, at newborns and at crossed numbers, one moment, over all openings at the sums 12, 14 and 16, and from one − at the openers at the sum 210.
 - **Its is, the other-than:** the living primes part their interests with one another in their bi-couplings, and the path is forward through bi-couplings alone.
 - **Its is-not, the return to a given cohering:** one or two is parted at a cell, by the cell's own universe of mes, and in a universe, now to next, by the stitch; a bi-coupling names its corus, the moment of its two.
 - **The next direction from the return:** a two is two cells, the two parted at their own universes, about the corus their bi-coupling names. An interest of a two is a corus, and its asking is a corus in all universes with its two cells both one.

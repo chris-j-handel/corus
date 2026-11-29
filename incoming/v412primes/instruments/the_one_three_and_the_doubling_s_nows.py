@@ -112,9 +112,9 @@ say("is" if [o for o, al, n in rows if al] == [105] else "is-not",
 say("found", "two newborns at all the nows in the universe: " + " and ".join(str(o) for o, al, n in rows if n and all(n))
     + "; at the other openings a prior other-than the three crosses a cell at a now")
 
-# 6 · four alike and two other-than, round 4
+# 6 · four on 4's line through the centre and two off it
 ok = all(((c - 2) % 4 != c % 4) and ((c + 2) % 4 != c % 4) and all((c + s * d) % 4 == c % 4 for d in (4, 8) for s in (1, -1)) for c in range(3, 10000, 2))
-say("is" if ok else "is-not", "odd centres 3 to 9,999: of the six cells of the three nows, two are at the other place round 4 and four at the "
-    "centre's own, Exhibit ONE's four with an alike opening and two with an opposite, by the numbers: 103 and 107 at 3, the other four at 1")
+say("is" if ok else "is-not", "odd centres 3 to 9,999: of the six cells of the three nows, two are off 4's line through the centre and four on it, "
+    "Exhibit ONE's four with an alike opening and two with an opposite, by the numbers: 103 and 107 off it, the other four on it")
 
 print(f"\n{said.count('is')} are is; {said.count('is-not')} are is-not; {said.count('found')} are found")

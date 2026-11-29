@@ -40,9 +40,9 @@ At a now the two zeros' spirals are at a cell and at the cell's mirror about the
 
 ## 3 The cone of 0 to 60, living from both zeros
 
-1. **Round 30, an even between:** the cells on no line of 2, 3 and 5 from both zeros are 3, 4, 6 or 8 of 30, never none.
+1. **The priors 2, 3 and 5, their multiple 30, an even between:** the cells on no line of 2, 3 and 5 from both zeros are 3, 4, 6 or 8 of 30, never none.
 2. **A prior's line through both zeros:** its crossings from the one zero are its crossings from the other, and more cells live. A between of 30: 8 cells. A between of 2: 3 cells.
-3. **At the round of all the priors:** the living cells from both zeros are the newborns less 1 at a prior through both, and less 2 at a prior through one, multiplied. Never none: v410primes' universal two, its sentence of the round's societies.
+3. **In the multiple of all the priors:** the living cells from both zeros are the newborns less 1 at a prior through both, and less 2 at a prior through one, multiplied. Never none: v410primes' universal two, its sentence of the societies of the priors.
 
 ## 4 The interests of a two, on the surface
 
@@ -72,7 +72,7 @@ The six bi-couplings of the zeros 0 and 60, as two spirals of mes observing one 
 
 ## 8 One concern
 
-All the interests of a two are one surface of two zeros. Its living cells are never none at the round, and its moment names the other zero. A cell newborn from both, at all even betweens, is the one step with no co-chaining: in the between, the fold; past both zeros at the between 2, two newborns 2 apart.
+All the interests of a two are one surface of two zeros. Its living cells are never none in the priors' multiple, and its moment names the other zero. A cell newborn from both, at all even betweens, is the one step with no co-chaining: in the between, the fold; past both zeros at the between 2, two newborns 2 apart.
 
 ## What the page is not
 
