@@ -60,7 +60,7 @@ LIVING = [
      "Its opening line. A second going through of its co-chains, asked by it.", 'a session, working', '3 pages, 2 tables, 14 instruments', "Five notes at Natural Intelligence's gathering file of the next version, #1301",
      'v410primes', 'incoming/v410primes; the workbook of the interests in the primes', 'its offers of 27 November'),
  row('v410illustrating', 'living',
-     "28 November: closing, by a partner's word of that day, handing on to the managing, with v411illustrating going on. All twelve figures drawn, a figure one drawing, and the 71st and the 72nd beside them, sixteen candidates from the 57th. The 63 interests in the primes, an interest a row, with its standing in the illustrating. Its sixteen notes at six gathering files of the next version, #1340. All its offers, to #1350, gone through apart with nothing found, the drawings made by their makers byte for byte, and brought in. Of its closing's three pages, its conversation pared is laid; its page for resuming and its value at its wrap are asked.",
+     "Its work: all twelve figures drawn, a figure one drawing, and the 71st and the 72nd beside them, sixteen candidates from the 57th; the 63 interests in the primes, an interest a row, 32 drawn by their numbers; a partner's sayings executed by their numbers, a page and a check apiece. All its offers gone through apart with nothing found, the drawings made by their makers byte for byte, and brought in.",
      "Word, number and illustrating, one thing three ways, its row of the log of the aims: the illustrating between Exhibit ONE and Exhibit THIRTY, with Natural Naming",
      "Its closing whole: its page for resuming and its value at its wrap, gone through apart and brought in; its whole conversation, a partner's to give. A second hand at its drawings: v411illustrating's. Its askings are sentences for a partner's is or is-not, and no work waits at one of them. Its commits after the bringing in ask a new offer.", 'a session, working', '', 'none',
      'v410illustrating', 'incoming/v410illustrating', 'its line at the exchange'),
@@ -69,9 +69,9 @@ LIVING = [
      "Natural Biology in its window; its aiming is not yet said at the exchange",
      'Its opening line', 'a session, working', '', 'none', 'v410opusbio', 'its window, a working document; no folder yet', 'its window, found 27 November'),
  row('v411illustrating', 'living',
-     "28 November: opened by a partner that day, going on with the illustrating from v410illustrating, its retiring session; its name its own placing. A second hand at the 71st drawing, nothing found. A prime-priming surface explored, a page, a check and a working view, #1351, gone through apart and brought in.",
+     "28 November: opened by a partner that day, going on with the illustrating from v410illustrating, its retiring session; its name its own placing. A second hand at the 71st drawing, nothing found. A prime-priming surface explored, a page, a check and a working view, #1351; a second hand at the 72nd and the 59th drawings, their numbers made by its own hand, #1354; both gone through apart and brought in.",
      "Illustrating the living files: the drawings as figures, for Natural Illustrating; and the prime interests in the illustrating",
-     "A second hand at v410illustrating's drawings, the 59th to the 72nd, a drawing at a time, by the managing's word. Going on from v410illustrating's page for resuming and the managing's page for it.", 'a session, working', '1 page, 2 instruments', 'none', 'v411illustrating', 'incoming/v411illustrating', 'its line at the exchange of 28 November'),
+     "A second hand at v410illustrating's drawings, a drawing at a time, by the managing's word: the 59th, the 71st and the 72nd gone through, the 60th its next. Going on from v410illustrating's page for resuming: a giving restored in four drawings, and the interests with a surface drawn.", 'a session, working', '1 page, 2 instruments', 'none', 'v411illustrating', 'incoming/v411illustrating', 'its line at the exchange of 28 November'),
  row('v410euler', 'living',
      "28 November: opened by a partner that day, on Euler's formula: its math explaining from no math, a table between, and the living side in natural naming, the three apart. Its folder, nine pages and three instruments, #1353, gone through apart and brought in; released words are in its math side by its own design. Found, with a partner's is: the formula is of the one method, its turn of a quarter the right spiral step.",
      "Euler's formula beside the one method; its aiming among the living files is not said yet",
@@ -125,6 +125,7 @@ CLOSED = [
  ('v406all2-2', "27 November: closed 25 November by a partner, whole for its closing. ", 'a session, closed', 'none', "Its six aimings are sorted to the future sessions. A session at the seventeen names is not risen."),
  ('v406geodesic2', "27 November: closed 25 November, wrapped by its own hand, whole for its closing, a note a drawing for its thirty-nine drawings. ", 'a session, closed', 'v410illustrating', "v408illustrating and then v410illustrating go on with the drawings."),
  ('v407nanding', "27 November: wrapped 25 November by its own hand, whole for its closing, its seven aimings sorted by itself. ", 'a session, wrapped', 'none', "A session at the nand logic is not risen. Its page for resuming is its entering."),
+ ('v410illustrating', "28 November: wrapped by its own hand at a partner's word, whole for its closing: its value at its wrap, its page for resuming, and its conversation pared at 41 sayings and whole as a partner gave it, #1355, gone through apart with nothing found and brought in; 40 of a partner's sayings found word for word in the whole conversation, the 41st the giving of it. Nothing of it lies outside the set. ", 'a session, wrapped', 'v411illustrating', "v411illustrating goes on from its page for resuming: a giving restored in four drawings; the interests with a surface drawn, their own sentence drawn; a second hand at its drawings. The turns after its wrap are in no conversation given yet."),
 ]
 moved = []
 for name, said, kind, hand, nxt in CLOSED:
@@ -141,7 +142,8 @@ GATHERED = {
  'v408mgr': "Two notes of the managing method from its conversation, at the method's gathering file of the next version, #1309",
  'v406me': "Fourteen notes of the managing method from its conversation, at two gathering files of the next version, #1309. Its pages about the work are not for gathering",
  'v406all2-2': "The one word gone through. Its notes at Seventeen names of Exhibit ONE's gathering file are not laid, with no session at the seventeen names",
- 'v406geodesic2': "A note a drawing for Natural Illustrating's gathering file of the next version, with v410illustrating",
+ 'v406geodesic2': "A note a drawing for Natural Illustrating's gathering file of the next version, with v411illustrating",
+ 'v410illustrating': "Twenty-five notes at seven gathering files of the next version, #1340 and #1356",
 }
 for name, gv in GATHERED.items():
     out_things[at(name)][11] = gv

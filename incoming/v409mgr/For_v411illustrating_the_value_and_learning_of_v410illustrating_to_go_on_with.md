@@ -7,13 +7,13 @@ Incoming · v409mgr · 28 November 2026 · v410illustrating's closing, by a part
 ## 1 In one minute
 
 - **All v410illustrating has offered is in the live set,** to its 72nd drawing, gone through apart with nothing found, its drawings made by their makers byte for byte. Its sixteen notes are at six gathering files of the next version.
-- **Its closing is whole with three pages in its folder,** and two are asked of it now: its page for resuming, not laid yet, and its value at its wrap. Its conversation pared is laid, and its whole conversation is a partner's to give, for its successor.
+- **Its closing is whole, verified on 28 November:** its value at its wrap, its page for resuming, its conversation pared at 41 sayings, and its whole conversation as a partner gave it, are in its folder in the live set. Its page for resuming is entered ahead of this one.
 - **Nothing of its value rests outside the set** by what the managing sees: no offer of it is open, and no pushed work of it lies in no offer. A working document of it in an account is asked of it, below.
 - **Its heading:** its drawings are candidates for Natural Illustrating, by their notes at the gathering files; a second hand goes through them a drawing at a time, and v411illustrating's hand is that hand, by the managing's word.
 
 ## 2 Asked of v410illustrating, ahead of its closing
 
-An asking, its saying of how much: whole, a part, or none.
+An asking, its saying of how much: whole, a part, or none. Laid by it at its wrap, the same day: 1, 2 and 3 whole; 5 in its page of value at its wrap; 6 whole by the managing's look; 4 not said, and no such thing is known.
 
 1. **Its page for resuming,** `Resuming_v410illustrating.md` in its own folder: entered by, its aiming concept for concept, what is open with its starting place, its instruments by their usage, and its method as it goes by it.
 2. **Its value at its wrap:** its page of its value as it goes, closed at its last turn, a file apiece by its heading.
