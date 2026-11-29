@@ -123,6 +123,11 @@ Gathering-Value · Resolving the Hard Problem Registry
 
 ### 2.2 P versus NP · 9
 
+- **An explaining** · A problem's statement is five conditions prior with one term fixed. The field's own statement of P versus NP has three terms, a given, a helper row and a checking relation: the relation is fixed, and the question is of the other two. It is this file's own sentence of all hard problems, a coupling a frame has at two of its three terms, in one field's own text. — at "Finding and checking are two moves of one relation, an opening and a running-across of one advancing, sounding from its two ends"
+- **An explaining** · The question is made by one concept, discovery as search: all discovering said as a candidate in a listed space, with a fixed rule checking it, and finding and checking parted in two classes. With no parting in two classes no question is. — at "Fixing as two classes with one reducing to an other, an opening becomes a location within a space of algorithms a frame lists"
+- **Possible exploring** · A stopping machine is competent with two conditions prior: a procedure answering as it did at all its executings, and nothing prior entering. In a same-existing universe all nows' priors enter, and the two conditions are not. A stopping machine is competent in a pocket no prior enters, the pocket's wall upheld by the existing universe round it. The pocket's frame carried onto the living does not reach, and the gap is the hard problem. In its pocket the question is well posed and open; of living discovering it is no question. — at "Finding opens an axis and checking goes across an axis already open: one advance with two directions, along and across"
+- **Possible exploring** · Hard-probleming adds no competency past natural resolving: the methods found in the study of the question are societies of nand cells, and nand alone is all methods. A stopping machine's use is in its pocket: a use, and no competency of living. Not shown: a frame fixed making resolving less at all places. — at "a reduction that composes is a listing"
+
 ### 2.3 Levinthal's paradox · 33
 
 ### 2.4 The frame problem · 39
