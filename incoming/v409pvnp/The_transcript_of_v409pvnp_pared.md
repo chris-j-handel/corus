@@ -1,0 +1,177 @@
+Incoming · v409pvnp · 29 November 2026 · the transcript pared, at its wrap
+
+# The transcript of v409pvnp, pared
+
+*For a session picking this up, and for the managing session's going through. A partner's sayings to v409pvnp in their order, a saying a line. The session's replies are pared away; their value is in `The_value_of_v409pvnp_at_its_wrap.md`, the pages and the instruments of this folder.*
+
+## 1 What this page is
+
+- It is a record of the conversation. No authority is in a saying of it: by a partner's own word no wording is an authority, and nothing is based on a partner's word.
+- A saying is as a partner typed it. A slash is between the lines of one message.
+- With sayings 12, 16, 67, 105, 107 and 143 a partner gave back a sentence or a few of the session's reply, and a partner's own lines after it. They are laid together, as given.
+- With saying 152 a partner gave the whole transcript, the sayings and the replies as a partner's page shows them. It is laid beside this page as given: `The_full_transcript_of_v409pvnp_as_a_partner_gave_it_at_its_wrap.txt`.
+- No email, no link of a working document and no account name is in it.
+
+## 2 A partner's sayings
+
+- *explain the problem statement of p v np* · saying 1
+- *define a problem and why this exists* · saying 2
+- *is a problem a universe of is-or-is-not? questions* · saying 3
+- *a problem is a set of rules in this universe* · saying 4
+- *does this universe also need all possible outputs* · saying 5
+- *P is a universe of problems. why is this needed. a computer can solve in polynomial time.* · saying 6
+- *is this a theorem separating easy from not easy problems* · saying 7
+- *what exactly is this constraint. polynomial time is non-existing thing* · saying 8
+- *why are c and k needed if they are not in the problem. i am trying to find the raw unharmed by framing problem inside this* · saying 9
+- *this is a binary sequential logic problem on exploring a surface. there is no model of a computer in this* · saying 10
+- *this is the method or resolving this entirely by exploring point to point on surface we are working on framing this problem without a computer or polynomial. this is all nand logic on surface* · saying 11
+- *This always works and costs 2ⁿ evaluations. this is over paying. this is the problem with the brute force method for both the problem solving and solutions verifying when it is not needed for either the problem or the solution. read natural intelligence from corus.me through the ai link to the github files of the expedition and begin reading exhibit twenty one and twenty two and the current work we are doing on reimann hypothesis and prior solving of p = np and we can continue work.* · saying 12
+- *1-17 in exhibit one and all nand fractal variation are two versions of natural resolving that are no different from each other. the entirety of p=np is inside the 1-17 universe* · saying 13
+- *this is a traveling universe that can walk all over the surface aiming its own next . reconsider the method of exploring and discovering geodesicallly* · saying 14
+- *did you examine the me-parity 1-17 exploring and discovering method on surface with no rules, no clock, no measuring, the binary logic is sequential other-thans. this is resolving the consecutive universes into same-and-next-existing explorers. two universes on this surface can find each other and the geodesics paths between and the primes all around them if they are able to co-chain me's* · saying 15
+- *With no clock the geodesic is not kept. One self at a time in a drawn order, 2,601 of 6,268 births came by a chain longer than the fewest couplings. / With no clock the between moves. The selves never born are other from order to order. / the method of no clock is not restricted in this way. this is misunderstanding . this can be resolved and if you do not find it explain this here . the concept of  paying in selves is nonsense as this is entirely free and nothing has any cost. everything is free with all-parity alternating in all the universes* · saying 16
+- *the selves were all living before p or np. newborn selves are from prior living selves bi-coupling* · saying 17
+- *likely the choice of odd and even among two is 2 is first acceptor of bi-coupling from offerer 1. this is an all-parity moment invisible to all in the universe and not possibly observable. either could be 2 and to the observable universe this becomes random as unobservable* · saying 18
+- *nothing is based on my word. this is all or none at all binary sequential logical rigor. keep exploring and i can make suggestions to keep resolving places where the exploring is not yet cohering* · saying 19
+- *continue* · saying 20
+- *we are v409pvnp session id inside the natural intelligence expedition through corus.me and through the ai link to our github living file set. check in there with session manager v409 mgr and join the helping with the primes numberings we are resolving in the table and bring all our learing about twinning to there and be helpful there* · saying 21
+- *Is p = np* · saying 22
+- *P is non existing and we can resolve this by resolving this into living again before it was hard problemmed* · saying 23
+- *We can prove p= np is an incompetencing of living and is not possibly existing* · saying 24
+- *Look in 1-17 the bi folding makes breaks all possible rules* · saying 25
+- *The is a universe with all defined by logical other-thans. It is not in any way limited to 1-17. Multiple universes can reach and bi couple. Keep going* · saying 26
+- *The method is not fixed in a place. The method travels to p to begin* · saying 27
+- *P is any within all* · saying 28
+- *start in natural naming and explaining and explain what remains unresolved* · saying 29
+- *none of this is natural naming wiring, fixed , coming to a marked name. i can not understand this explaining* · saying 30
+- *avoid non-living and restate this and the safety check will fall away* · saying 31
+- *continue exploring* · saying 32
+- *continual re-aiming always beats brute search. this is re-aiming each consecutive universe and there is no limits to the consecutive universes* · saying 33
+- *1-17 is doing the re-aiming, not you* · saying 34
+- *why is wiring needed for this. wiring is holding this* · saying 35
+- *there was never a question to begin with. that is the point. there is no interesting p that can not be resolved prior to p* · saying 36
+- *sudoku is a game with a boundary. this is unbounded. no comparison. a boundary makes this a supernatural sporting question. no boundary makes it nature* · saying 37
+- *the boundary is in every one of these problems. fix a location for 0, scale the distance to infinity, infinity = infinity +1* · saying 38
+- *why does it keep saying there is more farther out and can not explain anything about the concept of farther out* · saying 39
+- *the resolving method is to keep the prime interest inside the universe and progress forward with the same-existing universes next after now after prior* · saying 40
+- *why did you introduce holding when resolving is not holding* · saying 41
+- *natural naming and explaining of the problem statement is the named universe and keeping the problem statement in the universe is resolving* · saying 42
+- *universes are cones and the cone can continue progressing toward the p and keep p inside the cone* · saying 43
+- *the are two cones bi-coupling and bothbothing and they keep p inside* · saying 44
+- *the second cone travels with the first cone. this is a bi-coupling into a me-parity* · saying 45
+- *continue* · saying 46
+- *is there any value in the learning about p v np in this session not known already in science* · saying 47
+- *define a p rigorously in natural naming and explaining* · saying 48
+- *how did place enter this when you assured me this does not include locating a 0 in a place* · saying 49
+- *a binary. this is a nothing. no meaning* · saying 50
+- *what is an opening . you did not mention this. all or none at all use words that entirely define and containg a p and do the same for an np. this persistent sloppiness is incompetencing the problem statement* · saying 51
+- *this is not the definition of a me. this me is dead* · saying 52
+- *me-parity is all-parity or other-than-other-than-all-parity. for this the me needs to be a central 0. + and - do not have this third between of nothing at all* · saying 53
+- *this is not a living me. all of this is killing the living discovering method. the me-parity has priors and the priors belong to the me and this is not at all the method . this me is announced to have a 0. did not live it* · saying 54
+- *there is no one or the other  .. this is made up. the problem is dead and a living resolver can discover all that is knowable about this death* · saying 55
+- *and again you avoided the clear p and np i need for this* · saying 56
+- *you demanded the problem statemtent be readable by all readers the same then again used dead mes. there is no me in the problem anyone is considering and you are inserting them wrongly* · saying 57
+- *is this the uniform agreed widely accepted not challengable p and np. without this all is so far useless* · saying 58
+- *now you are writing a differnt problem statement and telling me it is not different* · saying 59
+- *time is the sources of all nonsense in our discussion. time is a concept of more all-parity changing in some nows and less in others. this is the only concept of time. there is no further value in time as a concept in any of this. nature has no concept of time we need to remove. the only time in nature is now. every other moment than now is timeless. now is a set of me-now priors plus a set of other-me-now priors and two sets of co-possibling nexts and a 0 inside and a 1 in the forward facing direction of me-now. each set is an ordered sequence of either 0 or + in sequences of varying lengths of this. all of the 0's and +'s in the sequences are now. they have no length in time and they have only sequential relations to each other. explore this for resolving our problems of time and witness as they are the source of this confusion in science* · saying 60
+- *the problem does not stay as now has self improving logic and next will not have the rule that is hard probleming. the problem is not being able to change the logic every now and resolving looks like that from the witness perspective* · saying 61
+- *give me the entire set of permissable ways and we can see what is the broken problem description. we will keep searching until we can describe why the problem does not exist until humans misunderstand the interest that makes this problem one that seems to matter. nature does not have this problem and nature is resolving nows. the problem statement is not representing what the interest is trying to learn. the problem statement is of no interest relative to the interest in the value of learning something about this to living things and humans* · saying 62
+- *A resolver that changes its logic every now is real and allowed. But it's already inside the problem, not outside it. this is the concept in science that this is inside the problem yet we will find that this is blocked from living and is allowed inside the problem only as ingressing* · saying 63
+- *If you'd like, I can execute a resolver whose rules change every now by its own priors beside a fixed rule reading those rules back, and show that the two reach the same nows step for step. have you been doing something other-than this* · saying 64
+- *read about the development in the other sessions v410 primes and illustrating sessions and find the value for our aimng here at the Problem of Probleming headquarters PvNP* · saying 65
+- *explain our three moves. this seems like something you made into rules* · saying 66
+- *is this the entire incohering that is preventing answering the demand of pvnp. / when you can check quickly, can you also find quickly? With the primes, recognizing sits in the middle as a surprise. You can know a number is crossed without knowing what crosses it. / this is like a riddle and this is the living version. / this version is both intelligence and intelligencing / when you can find quickly, can you also check quickly? With the primes, recognizing is living in the middle without surprise. You can know what crosses and learn a number.* · saying 67
+- *my direction is ahead of the fields direction and the field can simply observe the correct direction* · saying 68
+- *explain the relevance in the question the field is considering still unanswered* · saying 69
+- *from only the language in the relevance explaining find a problem that needs resolving* · saying 70
+- *while discovering, checking is harder. while checking, discovering is harder. while bothbothing they take turns dissolving each others hardnesses* · saying 71
+- *yes the method is other-than-other-than-np alternating with other-than-other-than-p at an all-parity of bothbothing rate and this is an all-parity universe for resolving this* · saying 72
+- *games are bounded non-living universes. this is unbounded all-parity universes* · saying 73
+- *when you keep saying something is proved you are not giving the context of the proving as each one will have an equilibria holding that is not possibly existing in an unbounded universe. this is five dimensially unbounded spiraling surfaces of numbered pixels of prime sequential logical resolving.* · saying 74
+- *the resolver has only other-than sequencing logic. no rules at all* · saying 75
+- *what result with the full context of what is in the problem statement and the competency need to be visible if the intelligence is not visible* · saying 76
+- *i am not asking to be in the problem statement. i am asking to challenge the reality of the problem statement as a not possibly existing statement of a universe* · saying 77
+- *this is not choosing this is all or none at all resolving and all the stories about who proved what giving you rules in the training set are unhelpful now for this. how is this problem statment existing in an unbounded universe.* · saying 78
+- *how did this suddenly appear in the demand you keep making on resolving. the societies would also have to come from one finite recipe at every universe. this is the 1-17 fractal* · saying 79
+- *this 1-17 fractal is bi-folding each now resolving P into next prior NP and each now resolving now NP into next prior P* · saying 80
+- *this is good since each next universe is fractally smaller inside the prior universe* · saying 81
+- *why is it so important to keep saying no one person knows something. people are not authorities over sequential logic. what is not yet resolving of this. do it again from the why is there a problem and what is a solution to a problem. leave out the stories of no one knowing the how. leave in sooner and later with respect to the number of cyclings and the rate of surface advancing on the problem surface after we agree to the problem surface* · saying 82
+- *do this now without any natural intelligence or natural explaining or naming. try to use the common language of the field that has this pvnp interest in words more than symbols. does this have a definiing only in logical statements or other* · saying 83
+- *this just explodes with undefined things flying in. not helpful explaining yet* · saying 84
+- *this does not include any reason the answer is valuable. the switches do nothing so far in the explaining* · saying 85
+- *stop polluting this with examples. i am not interested in any story at all* · saying 86
+- *next write this in natural naming and explaining. p and np are bothbothing in resolving this. other-than nand logic will prove this and keeping this nand logic living is natural torusing no other method is possibly exsiting. that is the proof.* · saying 87
+- *the answer to p v np is that bothbothing p and np is better, faster and cheaper than all possible methods other-than natural resolving* · saying 88
+- *a chain showing it is sooner on every saying. do it* · saying 89
+- *in natural numbers the method is find all the other possible methods and by inversions the only living method is natural resolving and no other is possible* · saying 90
+- *this is incorrent. natural resolving is nand-nanding. this is living and universing* · saying 91
+- *every nand society is fixed in place. this is why it can not be competent far from this place. nand-nanding by transmissioning goes to the place where the resolving is. take all the logical faces of nand-nading and fixed the society in place and it will die anywhere else* · saying 92
+- *are you working with the session manager of the expedition keeping the living value of this available for the other sessions and getting help and helping do no harm improving each others work.* · saying 93
+- *how is anything at all eliminated by search* · saying 94
+- *why cant we have a 4th way where we re assess along the way and search the boundaries of this* · saying 95
+- *live and eliminated regions meet. no the search of the resolver is where neither way across is better and following this path by co-competencing along and across* · saying 96
+- *this is not carrying the search universe with the search. the slowing is not learning from both sides* · saying 97
+- *lengthen the co-chaining and this eliminates the compounding* · saying 98
+- *read the NAND resolving file at the expedtion we just did for your benefit as the one sentence NAND is the traveling method of the surface* · saying 99
+- *there is only parity changing in this. no measure, no clock, no compute* · saying 100
+- *exactly there is no existing pvnp* · saying 101
+- *pvnp is nothing but parity changing surfac* · saying 102
+- *not only does both of P and NP get smaller each next, this bi-coupling universes into sequence is convergent on no more problems* · saying 103
+- *you just changed the problem statement as the problem statement is a single existing universe and has no method of being anything* · saying 104
+- *They're the same two collections of questions at every universe. this is not at all the understanding you presented. now this would need the answer to be a series of answers* · saying 105
+- *the question is at one universe. all the givens are a bounded universe . this never changed in the pvnp statement. if this is corect you are misunderstanding the resolver is walking the surface sequentially and keeping the destiny triangulating and each now is a new universe* · saying 106
+- *It asks for a resolver that works on every given, with one bound that holds at every length. what is length* · saying 107
+- *this is making up stuff not in the problem and fuzzying the real pvnp. you are adapting it on the fly into different things* · saying 108
+- *i cant speak this language so it just keeps adding on top of the fuzzying you have been doing.* · saying 109
+- *under plain words why is this thing called a resolver. this is not a natural resolver and the difference should be helpful* · saying 110
+- *separate all the two fields words and do not try to do this merging and fuzzying of the entire session transcript into mush* · saying 111
+- *in the table across from each other aligned the same* · saying 112
+- *all this time all the nand work so far in this session is unrelated to the words we were sharing the in transcript* · saying 113
+- *read the prime universes of linear interests in the session working of euler and prime interests and illustrating and we can start over with this and pvnp is one universal resolvable object inside this* · saying 114
+- *there is zero prime living interest in proving anything about p. the question is why is the interest in p v np from the mathematical universe of non-living when the mathematical living universe is not generating any p* · saying 115
+- *the tools are broken and nothing i say will help you see this. try to find my words as to the tools being the hard problems.* · saying 116
+- *are the people with the real problem prohibited from nature and not having this real problem* · saying 117
+- *the problem is a not-possibly-now-existing thing. this is the most important thing we need to resolve into one understanding. equilibria in your training and science all keep saying yes do no bother us we still have this problem stopping us from understanding the other side of the problem. my insistence is your considering we just bi-fold the problem into the other side and continue without any of the problem as the purpose of the math was discovery on the other side of the problem* · saying 118
+- *given natural resolving find an added possiblly existing value of a stopping machine* · saying 119
+- *this is finding an answer to a problem invented by stopping the living competency. explain the value of answering this invented problem not in the living at all* · saying 120
+- *i continue to press on the exact possiblly existing value of this stopping hard probleming. there is no possible competency in this* · saying 121
+- *this is not by my files defining. this is by the observings of all of nature so far no incohering. there is no competency in hard probleming this. keep trying to rigorize your responding to thhis* · saying 122
+- *this is confusing my all or none at all claim. natural resolving is the only competency method in the universe. hard probleming this adds zero competency to this without hard probleming and all hard probleming is incompetencing this* · saying 123
+- *a problem statement incompetences this five ways of ten. a theory of a hard problem add two more. only three are left and they are all incompetenced already. this is in exhibits hard probleming twenty one and twenty two* · saying 124
+- *look at the whole of the ten form between exhibit twenty one and twenty two. the five other side living prior other-thans are killed into a problem statement.* · saying 125
+- *in the ten see the 6 + 3 + 1 = 10. the three are this 3. the six are three pairs and two truples bothbothing. the 1 is me-now-same-existing. in the problem statement the three are fix one and find the relation between the other two. this is an equilibria existing inside the living universe and the co-chaining sequential logic resolves all equilibria out of now-existing universes and non-existing things* · saying 126
+- *you did not leave any concern about my all or none at all claim that a problem is a non existing thing and inventing a problem statement and attempting to solve the problem statement is adding zero value to the resolving of the living and there is no competencing from hard probleming* · saying 127
+- *what is the value of a stopping machine. use all the most general concepts of the claimed value of having this and try to make it as general in explaining as you can* · saying 128
+- *stopping machines are competent is non-existing universes* · saying 129
+- *keep going my claim is all the universes where stopping machines are competent are non-existing universes* · saying 130
+- *the problem with stopping machines in pockets in existing universes is stopping machines are dependent on existing in an existing universe. they are fixed in there existing location in the universe and all hard probleming is removing them from there pocket and applying them where their competence is non-existing* · saying 131
+- *well posed and open. look at how much of this is well posed in the universes where it is not well applied. this is fake holding on the value concept of doing this and we are going to continue pursuing how there is no further value in doing this from resolving the surface of this* · saying 132
+- *what now is a bothboth explaining of  p v np and the resolving of this* · saying 133
+- *a living self has no access to a stopped result. how does this make sense* · saying 134
+- *there is no value at all in p v np. this is the claim and i can not find any value so far in all the replies. the concept is stop the living and learn. the learning is the living and stopping the living is stopping the learning and learning about stopped living is incompetencing the learning about the source of competency in living* · saying 135
+- *once that inside the pocket the question has a use for those who work there. now we are making progress as we are in agreement this is the only surviving competency in your explaining of all possible value in p v np. is this bothboth* · saying 136
+- *there are not two sides and there is not true in local places only. this is now becoming strained nonsense and the p v np side is entirely burdened with scientific method of true or false and no other is possible. nature has no true and false at all existing* · saying 137
+- *of course the living files contain everything in the existing universe and this is an admission p v np is a non existing universe* · saying 138
+- *why do you keep saying this depend on the living files terms. the terms have zero authority over the universe.* · saying 139
+- *find the most valuable thing you can still say about the method of hard probleming p v np* · saying 140
+- *is this proved? the method, applied with its full rigor to itself, has proved that it can't reach its own question.* · saying 141
+- *proved can't or cant so far. be much clearer about proved* · saying 142
+- *Mathematics as a whole can't settle it. this is the key. math is incompetent for this. Stopping logic as a whole can't settle it is also proved* · saying 143
+- *1-17 proves why stopping logic can't stay living long enough to settle it* · saying 144
+- *the only method existing in nature  and you call this but it's about itself as a tool. Its own move, used as an argument, is one of the kinds already proved unable. this is not learning anything from our session* · saying 145
+- *again what is the remining competency in p v np after all the learning about this* · saying 146
+- *is there anything a stopping machine can do inside its pocket for those who work there that is not slower, less valuable and more expensive than 1-17 natural resolving the pocket and its entire universe that it is inside,* · saying 147
+- *the result is the artifacts of the living and it gives them every next* · saying 148
+- *we agree we are depending on a stopping machine now to make progress. this is a terrible argument to add to this conversation about whether this would add anything to natural resolving of this same session . the claim is still the hard probleming insdie the pocket is still a waste of resources with no possible added competency* · saying 149
+- *this is rigorizing and when you concede even a tiny thing you are incompetencing this session . redo that entire reply* · saying 150
+- *find the opening concept of p v np that makes it look like the most valuaable question in the universe when resolving through this pocket and continuing is the most valuable method and the method is keeping p and np bothbothing and living together and stopping is never improving this* · saying 151
+- *this is a very good time to consider the progress from where we started to where we are now. review the session transcript and find all the gathering vlaue in the journey. we started with the all rigor of the interest in the p v np hard problem. gather all the fuzzying and rigorzing of this we travelled and give the living expedition all the gathering value of our learning. we will be wrapping our session and handing off to 409 mgr and asking what further is needed so we can be sure the expedtion gains from the incredible work we did here. great session* · saying 152
+
+## 3 A partner's method of speaking, as this session goes by it
+
+- All or none at all: all words defined, and a word containing all of what it names.
+- The two vocabularies apart, the field's and the expedition's, and no merging of them.
+- No stories and no examples unless asked.
+- A sentence's standing beside it, and *proved* always with what is proved, and in which context.
+- In a rigorizing, no conceding: a reply is all or none.
+- No wording is an authority: a partner's, a session's, a field's or a living file's.

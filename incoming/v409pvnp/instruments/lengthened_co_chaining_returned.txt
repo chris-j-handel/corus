@@ -1,0 +1,5 @@
+n + 1 pigeons into n holes, one way better
+ holes   last link only: set    kept   every link kept: set    kept
+     3                    10       5                     10      54
+     4                    46      23                     49     321   per hole: x4.6 and x4.9
+     5                   238     119                    241   2,155   per hole: x5.2 and x4.9

@@ -1,0 +1,14 @@
+n + 1 pigeons into n holes: binaries set, stepping backs included
+ holes        one way better    neither way better                 drawn
+     3                   10                    18                    10 
+     4                   46                   142                    80 
+     5                  238                 1,370                   444 
+     6                1,438                16,382                 3,312 
+     7               10,078               236,194                30,524 
+
+drawn 3-place conditions at 4.26 a binary: binaries set, median of 12 inputs
+ binaries        one way better    neither way better                 drawn
+       20                    8                    14                    26 
+       30                   15                    53                    42 
+       40                   34                   114                   210 
+       50                   49                   169                   787 
