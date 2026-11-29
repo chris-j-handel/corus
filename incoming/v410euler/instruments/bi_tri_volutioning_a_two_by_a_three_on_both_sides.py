@@ -28,7 +28,9 @@ line apiece, its universe named in the line:
      (6k) squared, and at k = 0 the two sides are -1 and 1, the formula's.
   7  With v412primes, #1390, on the math side: the doubling's pairs about the corus 105 = 3 x 5 x 7, 103 and 107,
      101 and 109, 97 and 113, all primes, are the one the other by e^(i pi) about 105, z to 105 + e^(i pi)(z - 105),
-     a half turn about the corus; and (105 - d)(105 + d) + d squared is 105 squared, at d = 1 the +1 gap.
+     a half turn about the corus; and (105 - d)(105 + d) + d squared is 105 squared, at d = 1 the +1 gap. Round 3,
+     5 and 7 together, 105 is the corus (0, 0, 0), the +1 along adds (1, 1, 1), and the six are on that line
+     both ways: a line from a corus along (1, 1, 1), Natural Naming 5.48's line.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
 is a pattern matched, is or is-not, with its universe named in the line.
@@ -218,7 +220,7 @@ say(all((6 * k - 1) * (6 * k + 1) + 1 == (6 * k) ** 2 for k in range(-100, 101))
     'the two sides of a centre 6k are its +1 gap, (6k − 1)(6k + 1) + 1 = (6k)², k = −100 to 100; at k = 0 the sides are −1 and 1, the formula\'s, and the gap 0')
 
 # ---- 7 -------------------------------------------------------------------------------------------------------------
-print('7 · With v412primes, #1390, on the math side: the doubling\'s pairs about the corus 105:')
+print('7 · With v412primes, #1390, on the math side: the doubling\'s pairs about the corus 105, round 3, 5 and 7:')
 c = 105
 pairs = [(c - d, c + d) for d in (2, 4, 8)]
 half_turn = lambda z: c + exp(1j * PI) * (z - c)      # z to c + e^(iπ)(z − c), a half turn about c
@@ -227,5 +229,12 @@ say(3 * 5 * 7 == c and all(sieve[a] and sieve[b] for a, b in pairs)
     '105 = 3 · 5 · 7; 103 and 107, 101 and 109, 97 and 113 are primes, the one the other by e^(iπ) about 105: z to 105 + e^(iπ)(z − 105)')
 say(all((c - d) * (c + d) + d * d == c * c for d in range(0, 106)),
     'the two at d about 105 multiply to 105² less d², (105 − d)(105 + d) + d² = 105², d = 0 to 105; at d = 1 the +1 gap')
+tor = lambda n: (n % 3, n % 5, n % 7)
+plus_one = lambda p: tuple((x + 1) % m for x, m in zip(p, (3, 5, 7)))
+say(tor(c) == (0, 0, 0) and all(tor(n + 1) == plus_one(tor(n)) for n in range(-2 * c, 2 * c))
+    and all(tor(2 * c - n) == tuple((-x) % m for x, m in zip(tor(n), (3, 5, 7))) for n in range(-2 * c, 2 * c)),
+    'round 3, 5 and 7 together, 105 is the corus (0, 0, 0) and the +1 along adds (1, 1, 1); e^(iπ) about 105 is (x, y, z) to (−x, −y, −z): T90')
+say(all(tor(b) == tuple(d % m for m in (3, 5, 7)) and tor(a) == tuple((-d) % m for m in (3, 5, 7)) for (a, b), d in zip(pairs, (2, 4, 8))),
+    'the six are on that line both ways, 105 ± d at ±d(1, 1, 1), d = 2, 4 and 8: a line from a corus along (1, 1, 1), Natural Naming 5.48\'s line')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

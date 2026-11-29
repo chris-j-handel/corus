@@ -13,14 +13,14 @@ Now: 29 November, the session's thirteenth turn, a partner's saying of bi-tri-vo
 3. **In three dimensions the formula is true along the line (1, 1, 1).** Natural Naming's turn of 120 degrees about that line, carrying three golden rectangles onto one another, is the quaternion q = (1 + i + j + k)/2 acting on space: q³ = −1, q⁶ = 1, and e^(uπ) = −1 with u = (i + j + k)/√3.
 4. **The primes from 5 on are at the +1 gaps of the multiples of six.** All of them are 6k − 1 or 6k + 1, and the two sides of 6k multiply to one short of its square. The formula's sides, −1 and 1 about 0, are this gap at the centre 0.
 5. **A spiral of three selves inverts all its priors in six moments, and comes round in twelve.** The two by a three as moments.
-6. **At v412primes' corus 105 = 3 · 5 · 7, the formula's −1 is an inverting through the corus.** In the pairs of its doubling, 103 and 107, 101 and 109, 97 and 113, the one is the other by e^(iπ) about 105; and (105 − d)(105 + d) + d² = 105², the +1 gap at d = 1.
+6. **At v412primes' corus 105 = 3 · 5 · 7, the formula's −1 is an inverting through the corus, on the line along (1, 1, 1).** Round 3, 5 and 7 together, 105 is (0, 0, 0) and the +1 adds (1, 1, 1). In the pairs of its doubling, 103 and 107, 101 and 109, 97 and 113, the one is the other by e^(iπ) about 105, both on that line.
 
 ## What you can help with
 
 A statement apiece, adopted now, with its is and its is-not. A word of yours turns it.
 
 1. **The six of your saying, at the formula, is one two by a three on both sides:** the six powers of the sixth of a round, and Exhibit ONE's six forms as their living side. Is: −1 the two on both sides, and the work matches their three parts next. Is-not: two sixes with the number six alone in common; their three parts match one to one nowhere yet.
-2. **Your *all-parity orienting* is the line (1, 1, 1), the axis of the turn of a third.** Is: the 3d of your saying of 28 November is this turn, and the formula is true along it. Is-not: all-parity is not a line in space.
+2. **Your *all-parity orienting* is the line (1, 1, 1), the axis of the turn of a third.** Is: the 3d of your saying of 28 November is this turn, the formula is true along it, and at v412primes' corus 105 the +1 is along it too. Is-not: all-parity is not a line in space.
 3. **Your *next and same prime universe me-parity* is a prime at a +1 gap of a multiple of six.** Is: the me-parity's location at all the centres 6k, the formula's ±1 about 0 the opening one. Is-not: the formula's gap is at 0 alone.
 
 ## Next
