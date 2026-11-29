@@ -31,7 +31,11 @@ for _ in range(4):
     me = f(me[1], me[0]); steps.append(me)
 say(7, "one me observing its own, by the one line, is as it opened with four moments, and other-than its opening with two",
     steps[4] == steps[0] and steps[2] == (ns['other_than'](steps[0][0]), ns['other_than'](steps[0][1])))
+pairs = re.findall(r"^\| `([a-z_, `]+)` \| `([a-z_, `]+)` \|$", R, flags=re.M)
+names = lambda cell: [w.strip(' `') for w in cell.split(',')]
+say(8, f"the {len(pairs)} names side by side are the two codes' own, a name as given in the lines as given and its natural naming in the lines by their natural naming",
+    len(pairs) == 9 and all(all(re.search(r'\b' + g, blocks[1]) for g in names(a)) and all(re.search(r'\b' + n, blocks[2]) for n in names(b)) for a, b in pairs))
 paths = set(re.findall(r"`(incoming/[^`]+?\.(?:md|py))`", R))
 gone = [p for p in sorted(paths) if not os.path.exists(os.path.join(root, p))]
-say(8, f"the {len(paths)} pages the report names are in the set", not gone)
+say(9, f"the {len(paths)} pages the report names are in the set", not gone)
 for g in gone: print('   not in the set:', g)

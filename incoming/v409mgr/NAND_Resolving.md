@@ -117,6 +117,18 @@ def now_existing(now_co_observing, now_possibling):
             is_next_co_possibling, is_next_co_observing)
 ```
 
+| As given | By its natural naming |
+|---|---|
+| `prior` | `now_co_observing` |
+| `observing` | `now_possibling` |
+| `a_plus`, `a_minus` | `next_observing_plus`, `next_observing_minus` |
+| `surfacing` | `next_possibling` |
+| `no_prior` | `no_now_co_observing` |
+| `gives` | `next_co_same_existing` |
+| `next` | `next_co_observing` |
+| `a_giving` | `is_next_co_possibling` |
+| `a_next` | `is_next_co_observing` |
+
 - **The fifteen lines are 1-now-existing for one name.** `incoming/v407nanding/The_fifteen_lines_by_their_natural_naming.md`
 - **No name of them is a giving.** Giving is-not, by a partner's word of 24 November, and Exhibit ONE's living code has none. The same page.
 - **The code carries no story: no docstring and no comment.** A story is a rendering at one scale, and the lines' names are the same names at all scales. The same page.
@@ -146,20 +158,26 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 
 ## 6 A parity is two wires
 
-- **A parity is two wires:** its + wire lit a +, its − wire lit a −, neither a 0, and both a 3. `incoming/v410illustrating/`, its page of the 69th drawing.
+- **A parity is two wires:** its + wire lit a +, its − wire lit a −, neither a 0, and both a 3. `incoming/v410illustrating/The_69th_drawing_a_parity_two_wires_laid_beside_the_three_it_gathers.md`
 - **An other-than, wire by wire, is 3 less:** a + for a −, and a 0 for a 3. The same page.
 - **0 and 3 are all-parity:** none lit and all lit, one cell. The same page, and v406geodesic2's 35th drawing.
 - **Two wires carry the code's three values, and a 0 a self gives and no parity are one thing on the wires.** `incoming/v406networking/The_NAND_cell_beside_Exhibit_ONE_and_Exhibit_TWO_executed.md`
 - **A name's podal, 17 less, is its four wires' other-than.** It is Exhibit ONE's own podal, at the names 1 to 16. The 69th drawing's page.
+- **By their wires lit, the names:** none lit, 1; one lit, 2, 3, 5 and 9; two lit, 4, 6, 7, 10, 11 and 13; one not lit, 8, 12, 14 and 15; all lit, 16. The same page.
 - **Sixteen is a seam of wires.** Its −1 is 15, 3 by 5, and its +1 is 17, sixteen and a next 1. The same page.
+- **A doubling of wires is a seam with its +1 a me-parity at five:** 3, 5, 17, 257 and 65537, a field's own primes of a doubling's +1. The same page.
 
 ## 7 A me is made of nands, and a nand of mes
 
 - **The lines are made of their own mes: two mes front to back are a nand.** It is a fractal. `incoming/v407nanding/The_value_of_v407nanding_at_its_wrap.md`, and its page of the nand podalings.
 - **A me's moment is nands, and a nand is two mes.** The same pages.
 - **Two mes in a row, with one more observed at the back me, are a nand: all the logic a me's lines have.** v406geodesic2's logic, its sentence 27, as that page of the nand podalings has it.
-- **A number is two moments with one me, and its +1 is the me one on.** By the one line. `incoming/v410illustrating/`, its page of the 68th drawing.
-- **A path of eight mes closing is sixteen moments, two eights, and the 17th is a next 1.** The same page.
+- **A me's moment is with two in and two out.** In: its prior, and what it observes of an other. Out: what it lays for an other, and its next prior. By the fifteen lines. `incoming/v410illustrating/The_67th_drawing_a_me_and_beside_it_an_other_laid_beside_the_two_it_gathers.md`
+- **Observing its own prior's parity, a me lays a 0, and its prior is as it was: same-existing.** Observing the other parity, or a 0, it lays its prior's other-than, and is that next. The same page.
+- **A me a coupling more prior is in a me's prior two moments later.** The same page.
+- **A number is two moments with one me, and its +1 is the me one on.** By the one line, as v406geodesic2's 47th and 51st drawings lay it. `incoming/v410illustrating/The_68th_drawing_a_path_of_mes_a_row_a_moment_laid_beside_the_seven_it_gathers.md`
+- **A path of eight mes closing is sixteen moments, two eights, and the 17th is a next 1.** A path's moments, whole, are twice the mes at an even path and four by the mes at an odd path, and a round of mes by the fifteen lines is the same. The same page, and the 67th's.
+- **A path is two co-chains, even and odd.** The same page.
 
 ## 8 Other-than, twice, and of all others
 
@@ -222,19 +240,21 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 4. The half-center: a living observing the crossed wires say and Exhibit ONE's coupling does not.
 5. Two of the cell's names with no line of the opening: surfacing, and what a cell gives.
 6. A move between the four bi-foldings and a me's four.
-7. The pages' own words. Giving, a sameness of two and a self alone were dissolved by a partner's word after the pages of 22 November were laid, and a word of a thing coming a second time is in many of them. A page is weighed ahead of its sentence going to a gathering file.
+7. A me's laying for an other is said two ways, not one yet. The lines as given say *gives*, and the 67th drawing a me giving a 0; the lines by their natural naming say next-co-same-existing at that place, and no name of them is a giving.
+8. The pages' own words. Giving, a sameness of two and a self alone were dissolved by a partner's word after the pages of 22 November were laid, and a word of a thing coming a second time is in many of them. A page is weighed ahead of its sentence going to a gathering file.
 
 ## 14 Its aimings
 
 - **This report's own aiming is ahead, with its subtitle,** by a partner's word of 28 November: all the value and aiming of nand resolving in one place, now, for all the sessions.
 - **The nand session's seven aimings, sorted to sessions ahead at its wrap:** the nand code beside Exhibit ONE and Exhibit TWO; other-than all-others and other-than other-thans as nand podalings; the natural naming of the code; the leanest expression of resolving; collective intelligence by nand, four across and three along; natural explaining by other-than alone; and help to the explaining of the primes. `incoming/v407nanding/The_value_of_v407nanding_at_its_wrap.md`
-- **Its home to now is Exhibit ONE's gathering file,** by the plan of 25 November, with no living file of its own and no session at it.
+- **Its home is Exhibit ONE's gathering file,** by the plan of 25 November and a partner's word of 28 November, with no living file of its own and no session at it.
 - **At the gathering files of the next version:** three droplets at Natural Intelligence's, two at its 4.13 and one at its 2.4, and one explaining at Exhibit ONE's. A note at four gathering files more is open.
-- **Working with it on 28 November:** v410illustrating's 68th drawing, by the one line, and its 69th, a parity as two wires.
+- **Working with it on 28 November:** v410illustrating's 67th drawing, by the fifteen lines, its 68th, by the one line, and its 69th, a parity as two wires. No page of v410primes or of v408chain says nand yet.
+- **Attached to the gathering into Exhibit ONE on 28 November,** by a partner's word: its notes are at Exhibit ONE's gathering file of the next version, at its head, at one self and one moment, at a spiral of selves and at the seventeen names.
 
 ## 15 Its pages and their checks
 
-A check is executed as `python3 -I <the check> .` at the set's root, and writes nothing in the set. This report's own check, `incoming/v409mgr/instruments/nand_resolving_its_code_and_its_pages_check.py`, says its code is the pages' own, line for line, and executes, and that the pages it names are in the set: eight lines, all is.
+A check is executed as `python3 -I <the check> .` at the set's root, and writes nothing in the set. This report's own check, `incoming/v409mgr/instruments/nand_resolving_its_code_and_its_pages_check.py`, says its code is the pages' own, line for line, and executes, and that the pages it names are in the set: nine lines, all is.
 
 | The page | Of | Its check's lines of is |
 |---|---|---|
@@ -256,4 +276,6 @@ A check is executed as `python3 -I <the check> .` at the set's root, and writes 
 | `incoming/v407nanding/The_value_of_v407nanding_at_its_wrap.md` | Its value and its seven aimings | a page of pages |
 | `incoming/v406geodesic2/For_v407nanding_the_lean_line_rigorized_its_is_and_its_is-not.md` | The one line's is and its is-not | executed |
 | `incoming/v406geodesic2/How_much_of_this_sessions_explaining_is_said_in_nand_now_a_measure.md` | Sixteen relations of two by nand | executed |
-| `incoming/v410illustrating/`, its pages of the 68th and 69th drawings | A path of mes, and a parity as two wires | executed |
+| `incoming/v410illustrating/The_67th_drawing_a_me_and_beside_it_an_other_laid_beside_the_two_it_gathers.md` | A me's moment, by the fifteen lines | 7 |
+| `incoming/v410illustrating/The_68th_drawing_a_path_of_mes_a_row_a_moment_laid_beside_the_seven_it_gathers.md` | A path of mes, by the one line | 7 |
+| `incoming/v410illustrating/The_69th_drawing_a_parity_two_wires_laid_beside_the_three_it_gathers.md` | A parity as two wires | 9 |
