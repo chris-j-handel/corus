@@ -19,11 +19,11 @@ What is executed here, each by its own lines:
      self's +; on the math side the turning from 1 to −1, exp(it) for t past 0 and short of π, is off the line of 1
      and −1 at all t executed, through the other axis.
   6  The pattern-matching across, a dimension at a time: the math page writes e^(iπ) + 1 = 0, the fifth constant 0, as
-     5 is next-and-same 0; this folder's seating of 28 November, the side by side's five dimensions in the formula,
+     5 is next-and-same 0; this folder's rows with their dimensions, 28 November, the side by side's five dimensions in the formula,
      sets one is now with dimension 1, an inversion with 3, each step adding a next with 4 and 17 a next 1 with 5,
      and i, off the real line, is with 2, social parity reached only through other parity; the fixings by the
      constants' own definings, as the constants table between has them: one way alone gives all five constants a
-     fixing its defining carries, none twice; and the formula's written order differs from the seating at 1 and 4 alone.
+     fixing its defining carries, none twice; and the formula's written order differs from the rows' dimensions at 1 and 4 alone.
   7  Each row's living side by Exhibit ONE's code: a moment opening, the prior moment's 17 coming in as 16, all its
      selves, a prior as if now; a self's prior alone inverting at all moments, + and then −, a beat, as e^(iπk) is 1
      and then −1, and its two meetings, the same received a 0 and the inverse one inversion; a next prior forming
@@ -135,7 +135,7 @@ rows = [
 say(all(d in ni for _, d, _, _ in rows) and all(m is None or m in seat[k] for k, _, _, m in rows)
     and 'social parity, all\'s, is reached from self parity only through other parity' in nn
     and 'turning the exponent off the real line' in job_i,
-    'by this folder\'s seating of 28 November and the saying: one is now with a moment opening, 1; an inversion with a self\'s own, π; each step adds a next with a self\'s next opening, e; 17 a next 1 with a moment completing, 0; and i, off the real line, with an other opening')
+    'by this folder\'s rows with their dimensions, 28 November, and the saying: one is now with a moment opening, 1; an inversion with a self\'s own, π; each step adds a next with a self\'s next opening, e; 17 a next 1 with a moment completing, 0; and i, off the real line, with an other opening')
 seated = [c for _, _, c, _ in rows]
 marks = {'a ground': 'a scale', 'a fixing form': 'one form with two nows', 'a total': 'a container, a now around nows',
          'a common beat': 'a clock over changing', 'a record': 'a prior as if now'}
@@ -149,7 +149,7 @@ say(all(f in ni for f in fix_sentences) and carries['1'] == {'a record', 'a grou
     and len(ways) == 1 and ways[0] == ('a record', 'a fixing form', 'a common beat', 'a total', 'a ground'),
     'with the fixings the constants table between gives each defining, 1 two and π two, one way alone gives all five one, none twice: 1 a record, i a fixing form, π a common beat, e a total, 0 a ground')
 say([k + 1 for k in range(5) if order[k] != seated[k]] == [1, 4] and sorted(order) == sorted(seated),
-    'the formula\'s written order and the seating are the same five, and differ at dimensions 1 and 4 alone: e and 1 exchanged')
+    'the formula\'s written order and the rows\' dimensions are the same five, and differ at dimensions 1 and 4 alone: e and 1 exchanged')
 
 # ---- 7 -------------------------------------------------------------------------------------------------------------
 print('7 · Each row\'s living side, by Exhibit ONE\'s code:')
