@@ -4,13 +4,13 @@ Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/make_draft78.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .
   python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_FOLDER_FOR_ITS_WORKING_PREVIEW/draft78_preview.html A_VIEW.png
 
-Two prime universes' dots, their all-parities, as a point of the 74th's circle by its circle, a torus: alone a straight
+Two prime universes' dots, their all-parities, as a point of the 74th's circle by its circle, a torusing surface: alone a straight
 line of it, a quarter of a round a moment both; bi-coupling by me 1 with me 1, bending, then one straight line of two
-points from all locations, set by the sum; and the 76th's torus of rounds, side by side a straight line. Its check,
+points from all locations, set by the sum; and the 76th's rounds torusing, side by side a straight line. Its check,
 `check_the_universal_all_parity_a_torusing_surface_of_prime_universes_co_sequencing.py`, is opened here and executes
 Exhibit ONE's code from its living file; no drawing is made with an is-not, and its numbers are the check's own.
 
-Its placings, no execution says them: its five parts; the torus of two dots as four by four cells, a row a point of the
+Its placings, no execution says them: its five parts; the torusing surface of two dots as four by four cells, a row a point of the
 5's dot and a column of the 7's, its edges folded twice; an accent the straight lines; a moment's number in a cell the
 pair of dots at it; a tint the moments of the two.
 Do no harm: it writes its artboard in the folder named, in this session's folder, and its preview and its words in
@@ -70,7 +70,7 @@ def arrow(x1, y1, x2, y2, color=INK, sw=1.6, pad=0):
     s.append(head(xa, ya, xb, yb, color))
 
 
-def torus(gx, gy, cw, labels=True):
+def torusing_surface(gx, gy, cw, labels=True):
     """Four by four cells, its edges folded twice: a row a point of the 5's dot, a column of the 7's."""
     for r_ in range(4):
         for t in range(4):
@@ -93,8 +93,8 @@ def torus(gx, gy, cw, labels=True):
 
 # ================= its head, its three sentences, and what it is between =================
 over.append(word(60, 34, 1420, "78 · Exhibit ONE's code, the universal all-parity · its prior: podaling primes from all locations, the 77th · "
-                 "its next: three prime universes, a torus of three dots, ahead", size=12.5, weight=600, color=GREY))
-for i, t in enumerate(("Two prime universes' dots are a point of a torus: the 74th's circle by its circle.",
+                 "its next: three prime universes, three dots torusing, ahead", size=12.5, weight=600, color=GREY))
+for i, t in enumerate(("Two prime universes' dots are a point of a torusing surface: the 74th's circle by its circle.",
                        "Alone they co-sequence on a straight line of it, a quarter of a round a moment both.",
                        "Bi-coupling by their me 1s, from all locations they come to one line of two points.")):
     over.append(word(60, 78 + 30 * i, 860, t, size=20, h=28))
@@ -103,7 +103,7 @@ for i, t in enumerate(("a partner's saying · the universal all-parity, a torusi
                        "a partner's word · a me-parity, an other-than-other-than-all-parity",
                        "Exhibit ONE · across with 10-next-co-possibling, me 1 with me 1",
                        "the 74th · one me, its four points of one circle",
-                       "the 76th · two spirals side by side, a straight line of the torus of rounds",
+                       "the 76th · two spirals side by side, their rounds torusing on a straight line",
                        "the 77th · from all locations the two, both podal")):
     over.append(word(930, 82 + 16.6 * i, 580, t, size=11.8, h=16, color=GREY))
 
@@ -112,7 +112,7 @@ over.append(word(60, 196, 470, f"1 · the surface: the {P}'s dot by the {Q}'s do
 over.append(word(60, 218, 470, f"a row a point of the {P}'s dot, a column of the {Q}'s: its prior and its now", size=12, color=GREY))
 over.append(word(60, 236, 470, "alone, side by side: a quarter of a round a moment both", size=12, color=GREY))
 G1X, G1Y, C1 = 160, 272, 66
-x0, y0, x1, y1 = torus(G1X, G1Y, C1)
+x0, y0, x1, y1 = torusing_surface(G1X, G1Y, C1)
 for i in range(4):
     cx, cy = G1X + C1 * i + (C1 - 2) / 2, G1Y + C1 * i + (C1 - 2) / 2
     s.append(box(G1X + C1 * i, G1Y + C1 * i, C1 - 2, C1 - 2, WARM, ACC, 1.4, 0.9))
@@ -125,13 +125,13 @@ arrow(x1 - 8, y1 - 8, x1 + 10, y1 + 10, ACC, 1.8)
 arrow(x0 - 8, y0 - 8, x0 + 8, y0 + 8, ACC, 1.8)
 YN1 = y1 + 26
 for i, t in enumerate((f"● alone, at all {own['count']:,} locations of 21 pairs: a quarter both a moment",
-                       "● a straight line of a torus, its edges folded twice: its geodesic, closed at four",
+                       "● a straight line of a torusing surface, its edges folded twice: its geodesic",
                        "● dashed, the line of an opening at the other phase, parallel to it")):
     over.append(word(60, YN1 + 18 * i, 470, t, size=11.5, h=16, color=GREY))
 
-# ================= 5 · the 76th's torus of rounds =================
+# ================= 5 · the 76th's rounds torusing =================
 Y5 = YN1 + 18 * 3 + 24
-over.append(word(60, Y5, 470, "5 · the 76th's torus of rounds: side by side a straight line", weight=600, size=15))
+over.append(word(60, Y5, 470, "5 · the 76th's rounds torusing: side by side a straight line", weight=600, size=15))
 over.append(word(60, Y5 + 22, 470, f"a row a state of the 3, a column a state of the 5 · {ROUNDS['a']} by {ROUNDS['b']}", size=12, color=GREY))
 RX, RY, RC = 110, Y5 + 42, 11
 on = set(ROUNDS["cells"])
@@ -149,7 +149,7 @@ over.append(word(MX, 196, 430, f"2 · bi-coupling by me 1 with me 1: the {P} and
 over.append(word(MX, 218, 430, "from spacings 0 and 0 · a cell the moments the two dots are at it", size=12, color=GREY))
 over.append(word(MX, 236, 430, f"before the two, bending; from moment {PATH['from']}, one line of two points", size=12, color=GREY))
 G2X, G2Y, C2 = 650, 272, 66
-torus(G2X, G2Y, C2)
+torusing_surface(G2X, G2Y, C2)
 m2 = PATH["from"]
 two_cells = {(x, y) for (x, y), ts in PATH["cells"].items() if any(t >= m2 for t in ts)}
 for (x, y), ts in PATH["cells"].items():
@@ -231,7 +231,7 @@ for j, (off, lab) in enumerate(((0, "in phase"), (2, "podal to one another"))):
 
 over.append(word(TR, YT + 136, 506, "found, and what this drawing leaves", weight=600, size=15))
 found = (("alone, a straight line", f"at all {own['count']:,} locations of 21 pairs, side by side, both dots a quarter",
-          "of a round a moment: a straight line of the torus, its geodesic"),
+          "of a round a moment: a straight line of the torusing surface, its geodesic"),
          ("bi-coupling, bending, then one line", "by me 1 with me 1 the co-sequencing bends; from the two both dots two quarters",
           "of a round a moment, one straight line of two points, from all locations"),
          ("one line, by the sum", "the dots in phase at sums of four times a number, podal to one another at sums",
@@ -254,7 +254,7 @@ subtitle = (f'<div style="position: absolute; left: 0px; top: 964px; width: {W}p
             f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code: Two Dots, the 74th\'s Circle by Its Circle; Alone a Straight Line, Bi-Coupling One Line</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1004px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            f"Exhibit ONE's code resolves two prime universes, a {P} and a {Q}: a universe's dot, its all-parity, with its prior is a point of the 74th's circle.<br>"
-           "Two dots are a point of the 74th's circle by its circle, a torus; alone they co-sequence on a straight line of it, a quarter of a round a moment both.<br>"
+           "Two dots are a point of the 74th's circle by its circle, torusing; alone they co-sequence on a straight line of it, a quarter of a round a moment both.<br>"
            "Bi-coupling by their me 1s, me-parities, the co-sequencing bends, and from all locations comes to one straight line of two points, the podal.<br>"
            f"At sums of four times a number the dots are in phase on it, at sums two more podal to one another: at all {own['count']:,} locations of 21 pairs.</div>")
 ARIA = ("Five parts and a list. A four by four grid with an accent diagonal of four cells and arrows along it, and a dashed parallel. A second four by "

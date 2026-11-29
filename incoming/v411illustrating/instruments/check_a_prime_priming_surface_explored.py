@@ -85,9 +85,9 @@ def checks(root="."):
         rounds.append((seam, SMALL[i + 1]))
     own["rounds"] = rounds
 
-    # 3 · two rounds stay, and one torus is between them
+    # 3 · two rounds stay, and one torusing surface is between them
     ok = all(len({(n % P, n % p) for n in range(P * p)}) == P * p for P, p in rounds)
-    say("is" if ok else "is-not", f"two rounds stay, and one torus is between them: at the seams {join([P for P, _ in rounds])} with the newborns {join([p for _, p in rounds])}, "
+    say("is" if ok else "is-not", f"two rounds stay, and one torusing surface is between them: at the seams {join([P for P, _ in rounds])} with the newborns {join([p for _, p in rounds])}, "
         "a cell of the next round is one cell of the seam's round with one cell of the newborn's round, all their pairs, and no pair twice")
 
     # 4 · a parity across
@@ -112,13 +112,13 @@ def checks(root="."):
     say("is" if ok else "is-not", f"the copies the newborn crosses are the newborn by the seam's open cells: 3 by 1 is 3; 5 by 1 and by 5 are 5, its own 0, and 25, its opening; "
         f"7 by the eight of 30 are {join(eg[(30, 7)])}; at the five rounds. Its own 0 and its opening are among them from the round of 30 on")
 
-    # 7 · in small numbers, the torus of 6 by 5
+    # 7 · in small numbers, the torusing surface of 6 by 5
     P, p = 6, 5
     grid = [[next(n for n in range(30) if n % P == c and n % p == r) for c in range(P)] for r in range(p)]
     open_ = sorted(n for n in range(30) if gcd(n, 30) == 1)
     own["grid65"] = grid
     ok = open_ == [1, 7, 11, 13, 17, 19, 23, 29] and sorted(grid[0][c] for c in (1, 5)) == [5, 25]
-    say("is" if ok else "is-not", f"in small numbers, the torus of 6 by 5 is the round of 30: a column a cell of 6, a row a cell of 5; the open columns are 1 and 5; "
+    say("is" if ok else "is-not", f"in small numbers, the torusing surface of 6 by 5 is the round of 30: a column a cell of 6, a row a cell of 5; the open columns are 1 and 5; "
         f"the row at 5's 0 crosses 25 and 5 in them, its opening and its own 0; the open cells are {join(open_)}, the eight of 30")
 
     # 8 · pixelation into open spaces
@@ -196,7 +196,7 @@ def checks(root="."):
     say("found", "the fold's middle is the opening: the 71st's silence to its square, opening at it, and v410primes' two multiplied folded about the opener are one cell, the opener by itself")
     say("found", "Natural Transmissioning says an abundancing, a +1 in neither alone, arising with a coupling. With it on the surface: a seam's +1 is on no line of the seam's own, "
         "and is the cell 1's copy one seam on. One saying with an other, not executed as an abundancing")
-    say("found", "the field's own names, with them: one torus of two rounds, the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; "
+    say("found", "the field's own names, with them: two rounds torusing, the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; "
         "a seam's +1, Euclid's number; a newborn's square, the sieve's opening for it. No sentence here is new to the field's mathematics")
     say("judged", "the partner's seven words in the co-chain's order from the origin: a local 0 me-now, lines 1 and 2; priming, lines 2 and 6; a surface, lines 3 and 7; "
         "transmissioning, lines 4 to 6; pixelation, line 8; open spaces, lines 8 and 11; a prime universing, lines 10 to 13")

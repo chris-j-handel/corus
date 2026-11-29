@@ -39,7 +39,7 @@ Incoming · v411illustrating · 29 November 2026 · the 75th drawing, a spiral o
 
 ## Its next
 
-Two spirals of mes observing one another, me 1 of the one with me 1 of the other: side by side, one round of the four and both numbers, a torus; one observing, a round of the observed's; both observing, a round of two, −1 a moment.
+Two spirals of mes observing one another, me 1 of the one with me 1 of the other: side by side, one round of the four and both numbers, torusing; one observing, a round of the observed's; both observing, a round of two, −1 a moment.
 
 ## To execute
 

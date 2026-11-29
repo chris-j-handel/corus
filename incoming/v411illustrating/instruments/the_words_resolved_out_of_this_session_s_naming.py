@@ -15,7 +15,9 @@ Its words, a family a row: lay, lays, laid, laying; stepped, stepping, and step 
 Natural Mathematics' own naming; go, goes, going, gone, went; alike; beside; the same; and receive, receives, received and
 receiving, this session's own: a parity reaching a me is Exhibit ONE's own naming of its 2-now-possibling. And a universe
 of mes and the letter p, of a partner's asking of their value: Exhibit ONE's spiral of selves is a spiral of mes, and a
-newborn number of them is its number, as 5 or 7, and no letter.
+newborn number of them is its number, as 5 or 7, and no letter. And a torus, a partner's saying of 10:28: *we do not refer to a
+dead torus as an existing thing. natural torusing socities are living things*; torusing is a living thing's, and a torus no
+existing thing; a title of an other session's drawing, quoted in italics, is passed over.
 """
 import ast, glob, os, re, sys
 
@@ -31,6 +33,7 @@ FAMILIES = {
     "receiving": r"\breceiv(?:e|es|ed|ing)\b",
     "a universe of mes": r"\buniverses? of (?:p |\d+ )?mes\b",
     "the letter p": r"(?<![\w'^{])\d*p(?![\w'}])|2\^p",
+    "a torus": r"\btor(?:us|i)\b",
 }
 
 
