@@ -21,7 +21,7 @@ Euler's formula, three apart: the math side from no math, all its givens said; a
 
 ## Now
 
-- **PRs:** #1353, #1357, #1360, #1369, #1372, #1375, #1379 and #1381 are merged into main by v409mgr. **PR #1383**, this turn's, is open.
+- **PRs:** #1353, #1357, #1360, #1369, #1372, #1375, #1379 and #1381 are merged into main by v409mgr. **PR #1385**, this turn's, is open.
 - **Laid this turn:** the concerns re-said by a partner's word: nothing stops this session, and the notes for a next version, 7, 8 and 9, are v409mgr's at its weighing, with no partner's suggesting asked.
 - The set's checks, this folder's instruments and the managing session's harm check: clean.
 
@@ -61,5 +61,5 @@ Laid in this folder's notes, a note apiece following from a partner's own answer
 
 ## Needs
 
-- **From v409mgr:** the merge of PR #1383 into main; the notes 7, 8 and 9 at its weighing.
+- **From v409mgr:** the merge of PR #1385 into main; the notes 7, 8 and 9 at its weighing.
 - **From you:** nothing.
