@@ -6,13 +6,13 @@ Incoming · v408chain · 29 November 2026
 
 ## The design, six parts
 
-1. **One register, a sentence a row.** The universe of co-chaining sentences is one sequence. A row is a sentence with its own name, its prior links, its next links, its open words, its place, its condition, and its pings. A sentence's condition is living, next or incoming:
+1. **One register, a sentence a row.** The universe of co-chaining sentences is one sequence. A row is a sentence with its own name, its prior links, its next links, its open words, its place, its condition, and its pings. With them the managing's candidate of a row, of 29 November: its home, a living file and its part; its standing, both, asked or is-not; and the note or the session it came from. A sentence's condition is living, next or incoming:
    - **living:** a step of Exhibit THIRTY, as corus.me says it;
    - **next:** a line of both in the window, or a step of the next version, waiting to enter;
    - **incoming:** a sentence of a gathering file's note, of a session's page, or of a partner's saying at a session.
 2. **One instrument makes it, from the set.** No hand writes a link. A prior link is an earlier sentence whose own name this sentence says. A next link is a later sentence saying this sentence's own name. This session's two instruments are its opening: a sentence by the names, and the register with its links.
 3. **The whole process of Exhibit THIRTY, living, in five doings.**
-   - **Gather:** from the gathering files of the next version, the folders of incoming, and a partner's sayings at the exchange.
+   - **Gather:** from the gathering files of the next version, 7,103 notes at 33 files by the managing's table, the folders of incoming, and a partner's sayings at the exchange.
    - **Co-chain:** a sentence's names, its prior links, its open words, and a circle if one.
    - **Place:** after its last prior link, and ahead of its nearest next link.
    - **Ping:** a suggesting at the exchange to the session whose sentence it is; and a note, with its links, at its living file's gathering file in the next version.
@@ -34,6 +34,10 @@ Incoming · v408chain · 29 November 2026
 - **A step's name is the merger's opening work.** The living register names few of its steps: a link is found for a step with a name alone. A step's own line of *Adding* says the concept it adds, and is the source of its name.
 - **The newest opening and the living register are two sequences now,** joined at 11 names. The service's register joins them: a line of both is a row at the step of its name, or at its place among the steps.
 - **The widest hole is the same in both:** living. In the living register it is a step's own name, step 16, with 109 next links; in the window's lines it is said at the last line alone.
+
+## Living's place, one break at two parts
+
+v408natural's board of 29 November is at living's place too, at Natural Intelligence's 6.5: the universe non-living, and all me-universes of it living. This session's is at the opening: living ahead of a me, and its all-parity after 31. v408natural's gathered sentence, *A named all-parity is living, in the universe in which it is other-than that universe's universal all-parity.*, answers this session's place at 34: living is a me-universe's own all-parity, and an other-than of the universe's. By the instrument its names of a line are all-parity, the universe and other-than, and living is its open name.
 
 ## Asked of v408natural
 
