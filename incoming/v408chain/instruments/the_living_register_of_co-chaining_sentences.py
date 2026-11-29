@@ -8,6 +8,10 @@ Use, from the set's root:
   python3 -I incoming/v408chain/instruments/the_living_register_of_co-chaining_sentences.py .
   python3 -I ... . --csv OUT_DIRECTORY        the same, with two tables written in OUT_DIRECTORY, outside the set
   python3 -I ... . --step 76                  one step, with its prior links and its next links said whole
+  python3 -I ... . --bold                     a step's names from its words in bold alone
+
+A step's own names are its words in bold, and the concepts its own line of Adding says, an item's words
+ahead of its comma, of three words or fewer.
 
 A step is a numbered sentence of Exhibit THIRTY's living file. A step's own names are its words in bold.
 
@@ -48,7 +52,25 @@ def the_steps(root):
             if n == seen + 1:                                  # the one sequence of steps
                 seen = n
                 steps.append((n, part, m.group(2).strip()))
+            continue
+        m = re.match(r'^\s*\*Adding: (.+?)\*?\s*$', row)
+        if m and steps and steps[-1][0] not in adding:           # a step's own line of Adding
+            adding[steps[-1][0]] = m.group(1)
     return f.name, steps
+
+
+adding = {}
+
+
+def added_names(n):
+    """The concepts a step's line of Adding says: an item's words ahead of its comma."""
+    out = []
+    for item in adding.get(n, '').split(';'):
+        head = item.split(',')[0].strip().lower().strip(' .')
+        head = re.sub(r'^(a|an|the) ', '', head)
+        if 2 < len(head) and len(head.split()) <= 3:
+            out.append(head)
+    return out
 
 
 def forms(name):
@@ -81,6 +103,8 @@ def main():
     for n, part, s in steps:
         names = [re.sub(r'\s+', ' ', b.strip().lower().strip(' .,;:')) for b in re.findall(r'\*\*([^*]+)\*\*', s)]
         names = [b for b in names if len(b) > 1]
+        if '--bold' not in args:                                # with a step's line of Adding, its names
+            names += [b for b in added_names(n) if b not in names]
         own[n] = names
         for b in names:
             first.setdefault(b, n)
@@ -115,12 +139,14 @@ def main():
     no_next = [n for n, _, _ in steps if own[n] and not nxt[n]]
     with_ahead = [n for n, _, _ in steps if ahead[n]]
     no_prior = [n for n, _, _ in steps if not prior[n]]
-    print(f'{fname}: {len(steps)} steps in one sequence, {len(first)} names in bold')
+    print(f'{fname}: {len(steps)} steps in one sequence, {len(first)} names')
     print(f'   links, a step to a prior step: {sum(len(v) for v in prior.values())}')
     print(f'   a step with no prior link: {len(no_prior)}')
-    print(f'   a step with no word in bold: {len(no_name)}')
+    print(f'   a step with no name: {len(no_name)}')
     print(f'   a step whose own names no later step says: {len(no_next)}')
     print(f'   a step saying a name AHEAD of its step: {len(with_ahead)}')
+    for n in with_ahead[:12]:
+        print(f'      {n} says ' + ', '.join(f'{b}, of {k}' for b, k in ahead[n][:3]))
     most = sorted(first, key=lambda b: -len(nxt[first[b]]))[:14]
     print('   the names with most next links: ' + ', '.join(f'{b} {first[b]} ({len(nxt[first[b]])})' for b in most))
 
