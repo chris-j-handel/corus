@@ -50,7 +50,7 @@ def living(d, primes=(2, 3, 5)):
     return L
 rows = {d: sum(1 for r in range(30) if all(r % p and (d - r) % p for p in (2, 3, 5))) for d in range(2, 62, 2)}
 say("is" if all(rows[d] == living(d) >= 1 for d in rows) and rows[30] == 8 and rows[2] == 3 else "is-not",
-    "the cone living from both zeros, an even between: round 30, the cells on no line of 2, 3 and 5 from both are 3, 4, 6 or 8, never none: "
+    "the cone living from both zeros, an even between: the priors 2, 3 and 5, their multiple 30, the cells on no line of them from both are 3, 4, 6 or 8, never none: "
     "a prior's line through both zeros crossing the same cells from both, more cells living; 8 at a between of 30, 3 at a between of 2")
 
 # 4 · the interests of a two, matched on the surface

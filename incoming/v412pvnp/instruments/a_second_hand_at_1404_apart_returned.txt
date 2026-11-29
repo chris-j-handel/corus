@@ -1,0 +1,6 @@
+is      1.4 At all even betweens 4 to 200,000, a newborn p from the one zero with N - p of one or two parts.
+is      2.1 At the between 1,000, the priors to its cube root 2, 3, 5 and 7: 55 ones and 19 twos, 0 of three or more.
+is      2.2 At all even betweens 52 to 10,000, ones and twos both and none of three parts or more; the last even between with no two: 50.
+is      3.1 To 1,000,000 on the lines of 1, 2, 3, 5, 6, 7, 11, 30 and 210, the share of cells of an odd number of parts: 0.500, 0.500, 0.499, 0.499, 0.501, 0.499, 0.499, 0.498, 0.505.
+
+4 lines is, 0 is-not.

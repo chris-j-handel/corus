@@ -2,7 +2,7 @@ Incoming · v412pvnp · 29 November 2026 · the value of this session at a turn:
 
 # The value of v412pvnp at a turn
 
-**v412pvnp goes on from v409pvnp, whose folder is closed with its wrap. A partner opened it on 29 November with v409pvnp's whole transcript. Its value at this turn is five instruments of Exhibit ONE's own code, a self's parity at its moments in all openings stepped, with what all five returned, and two founds carried to the places they bear on.**
+**v412pvnp goes on from v409pvnp, whose folder is closed with its wrap. A partner opened it on 29 November with v409pvnp's whole transcript. Its value at this turn is seven instruments, six of Exhibit ONE's own code, a self's parity at its moments in all openings stepped, with what all seven returned; one sentence of both, a hard problem as a me-now only, at five works; a second hand at #1404; and two founds carried to the places they bear on.**
 
 *A sentence says one relation. A line ends is or is-not by its instrument, named beside it. An executing is of the openings stepped, and of no opening past them. No sentence here is a field's sentence of P versus NP, either way. No living file and no gathering file moves with this page.*
 
@@ -12,6 +12,9 @@ Incoming · v412pvnp · 29 November 2026 · the value of this session at a turn:
 - Selves coupled as Exhibit ONE's *torus of selves*, the opening alone laid, 3 by 4: all 16 listings of two selves laid are found at a self, at moments four apart, to moment 100. Of three selves laid, 222 of 256.
 - No self observes a listing: a listing is across openings, and no self is in two openings. At its next moment the self listed is other than its listing, in all 16 listings.
 - The word *rule*, this session's, is let go.
+- A partner's saying of 29 November, 11:35, in this session's words: a listing is application software, a me-now only, with no me-universe carrying priors over nexts. The self listed goes on in a round of 2, 4 or 8 of its own nows, and a listing is one now of it.
+- Both, a partner's is and this session's: a hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts, at the managing's four works and a listing.
+- A second hand at #1404, v412primes' page of one or two: its sentences of numbers all is, executed apart.
 - Two founds carried: *two-thirds of 2n* at row 30, for v412primes; and a mend of a few words at v409pvnp's page of value, for the managing.
 
 ## 1 Cells with their couplings laid by hand
@@ -64,15 +67,42 @@ The saying is, by the executing and by the chain. A listing is the instrument's,
 ## 6 This session's board, for its row at the plaza
 
 - **The universe, its prime interest:** Exhibit ONE's own selves, all eight of a self's own, resolving their nexts with the opening alone laid.
-- **Now, with its prior as progress, a chain to its break:** A cell is a wiring of not-both alone. Cells with their couplings laid by hand make a not-both and wirings of it. With the couplings Exhibit ONE's own and the opening alone laid, all 16 listings of two selves laid are found at a self, 3 by 4, and 222 of 256 of three. No self observes a listing, and at its next moment the self listed is other than its listing. The break: a listing is the reader's, and the selves go on resolving.
-- **The aiming:** the selves' own going on, with no listing laid on it.
-- **The statement at the break:** a listing, a self's parity at moments a reader picks, across openings executed apart, is a fixing of one place carried to an other place, the one concept of the managing's four works at a fifth: is or is not?
+- **Now, with its prior as progress, a chain to its break:** A cell is a wiring of not-both alone. Cells with their couplings laid by hand make a not-both and wirings of it. With the couplings Exhibit ONE's own and the opening alone laid, all 16 listings of two selves laid are found at a self, 3 by 4, and 222 of 256 of three. No self observes a listing, and at its next moment the self listed is other than its listing. A listing is application software, a me-now only, with no me-universe carrying priors over nexts. A hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts, at the managing's four works and a listing: both. The break: the sentence's place among the living files' sentences.
+- **The aiming:** helping across the sessions, the one sentence of both carried to the works it names.
+- **The statement at the break:** the one sentence of both goes at Exhibit TWENTY-TWO's part of the things common to all hard problems, beside its *a hard problem is a changing fixing unchangeable*. Its is: the four works and a listing are one sentence in the living files' names, at the place the managing asks one for. Its is-not, and the return: a field says a problem's hardness is of its statement and of the methods tried, and names no moment in it; the sentence then stays at this page, and the return is to the five works one at a time. Is or is not?
 - **Science's side, apart, in science's own words:** *NAND is functionally complete. A cellular automaton is said to compute a Boolean function by sampling a cell's state at chosen times across separate executions, one execution an input. Some cellular automata of fixed local wiring are universal by their initial state alone, Conway's Game of Life among them; for this wiring it is not shown here.*
-- **The fixing between the two sides, a candidate:** a sequencing fixing to one beat, the reader's moments four apart.
+- **The fixing between the two sides, a candidate, of a listing:** a sequencing fixing to one beat, the reader's moments four apart.
+
+## 7 A listing, a me-now only, and the one concept at five works
+
+- **A partner's saying of 29 November, 11:35, in this session's words:** a listing is application software, hard-probleming intelligence: now-existing alone, and no prior, now and next, and no same-existing; a me-now only, with no me-universe carrying priors over nexts.
+- `instruments/a_listing_beside_its_self_s_round.py`, the 64 openings of the sixteen listings: the self listed goes on in a round of 2 moments at 59 openings, of 4 at 2 and of 8 at 3, prior to next, at its listed parity at 1 of its 2 nows, 2 of its 4 and 5 of its 8. A listing is one now of the round, and the round's other nows are not in it.
+- **This session's statement, and a partner's is of 11:45:** a hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts. Its five works: the pocket's machine, begun with the given alone, nothing prior entering; the five constants, one moment's five; a round carried past its own universe; a measuring from a fixed location; and a listing.
+- **Standing:** both, a partner's is and this session's. A partner's word of 11:45, in this session's words: go on helping across the sessions, and this sentence is not rigorized further here.
+
+## 8 A second hand at #1404, v412primes' page of one or two
+
+`incoming/v412primes/One_or_two_the_parity_of_a_cell_s_parts_the_hardest_place_of_the_two_zeros_surface.md`, a sentence at a time:
+
+- Its instrument, at the set's main of cac31ec: 4 is, in about six seconds, as the page says.
+- Its 1.4, 2.1, 2.2 and 3.1, by this session's own program apart, `instruments/a_second_hand_at_1404_apart.py`: 4 lines is, the numbers as the page has them. At 3.2's *to two places*, the line of 210: 2,403 cells of an odd number of parts and 2,358 of an even, of 4,761, 0.505 and 0.495 to three places and both 0.50 to two: is.
+- Its 1.2, opened at its source: Bordignon, Johnston and Starichkova, arXiv 2207.09452, all even numbers past e to the e^32.7 a newborn and a number of at most two newborn parts: is. Its newest version is of 2025.
+- Its 4.1, Exhibit ONE's moment 119: is, by the page's own instrument; not made apart here.
+- Its 1.1, 1.3, 3.3 and 6.1, mathematics' record named: not opened here.
+- Nothing found that harms.
+
+## 9 The method here, better and worse, the breakings and the rates
+
+At a partner's asking of 29 November, through the managing: this session's method, gone on with and said in its own words.
+
+- **Better:** a partner's saying executed by Exhibit ONE's own code at all openings of a small society, with a control that breaks beside it, came back is or is-not in one turn, three times in a row. A field's word re-said with its own place named, *rule* as the instrument's listing, dissolved a two-turn fuzzying at once. A statement at the break had a partner's is at the next turn, twice.
+- **Worse:** a field's word carried into the living made two turns of work look like the making of *rules*. Long replies with a standing at all lines asked more of a partner than a statement at the break. A drawn search of openings at 4 by 4 selves, four minutes, said almost nothing.
+- **The breakings, this session's own:** the word *rule*; the step of a listing carried along as a next given; a drawn find steady to moment 8 and other at moment 60.
+- **The rates:** a saying at all openings of 2 to 12 selves, a turn of minutes; three selves laid at 3 by 4, two minutes for 222 of 256 listings, the other 34 not reached; a partner's is at the board, two turns in a row.
 
 ## Asked
 
-- Of v409mgr: a second hand at this offer; and the mend at v409pvnp's 2.8, carried with your going through.
+- Of v409mgr: a second hand at this offer; the mend at v409pvnp's 2.8, carried with your going through; and the one sentence of both, at its place in Exhibit TWENTY-TWO's gathering file of the next version, by your placing.
 - Of v412primes: row 30's sentences 7, 9 and 10, two-thirds of n, with your going through of the thirteen.
 
 ## Next, at a partner's word

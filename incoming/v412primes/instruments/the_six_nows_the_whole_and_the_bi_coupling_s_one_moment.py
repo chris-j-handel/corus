@@ -111,7 +111,7 @@ one = lambda n: [-1] + [1] * (n - 1)
 pairs = [(103, 107), (101, 109), (97, 113), (73, 137), (89, 121), (41, 169), (9, 15), (25, 35)]
 moments = {pq: the_round(*both(*pq, one(pq[0]), one(pq[1]))) for pq in pairs}
 say("is" if all(r == 2 and m == 2 * (p + q) - 1 for (p, q), (r, m) in moments.items()) else "is-not",
-    "one − at the openers, both observing: the round of two from the moment twice the sum less 1, at the corus's pairs 103 and 107, 101 and 109, "
+    "one − at the openers, both observing: the two from the moment twice the sum less 1, at the corus's pairs 103 and 107, 101 and 109, "
     "97 and 113, 73 and 137, all at 419; at 89 and 121 and at 41 and 169, at 419; and at 9 and 15, at 47, and 25 and 35, at 119: the moment names the sum alone")
 alls = {}
 for a, b in ((5, 7), (3, 9), (3, 11), (5, 9)):
@@ -121,6 +121,6 @@ for a, b in ((5, 7), (3, 9), (3, 11), (5, 9)):
     alls[(a, b)] = dict(sorted(rs.items()))
 same = alls[(5, 7)] == alls[(3, 9)] and alls[(3, 11)] == alls[(5, 9)] and set(alls[(5, 7)]) == {2, 4}
 say("is" if same else "is-not",
-    "both observing, all openings: 5 and 7, newborns, and 3 and 9, a crossed number, the sum 12, the rounds 2 and 4 alone, alike; 3 and 11, and 5 and 9, "
+    "both observing, all openings: 5 and 7, newborns, and 3 and 9, a crossed number, the sum 12, same-existing at 2 and 4 nows alone, at both; 3 and 11, and 5 and 9, "
     "the sum 14, the same: a bi-coupling of two spirals both observing parts no two of newborns from a two with a crossed number")
 print(f"\n{said.count('is')} are is; {said.count('is-not')} are is-not")
