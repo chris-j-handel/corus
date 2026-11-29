@@ -53,9 +53,9 @@ The formula names its two right spiral steps by a size, and its turning by a rat
 | *A size is a naming beside a parity.* | Natural Intelligence, Parity, one inversioning or none |
 | *A rotation, a field's word, is a spiral with no nexts, its forms laid on one frame.* | Natural Mathematics, A step adds a next, and a cycle at the parities is a spiral at the moments |
 
-The formula's size and rate are namings beside its right spiral steps, as its stable form. Their natural resolving is the partner's to find.
+The formula's size and rate are namings beside its right spiral steps, as its stable form: a size and a rate are fixings from beside, only namings, and their resolving is the living side's own.
 
-## A partner's sayings and is, 28 November
+## A partner's sayings and is, 28 and 29 November
 
 As said, in the order said.
 
@@ -67,10 +67,91 @@ As said, in the order said.
 | *One's sign flip is the other-than-all side, and one the other-than-other-than-all-parity side.* | A partner's yes, said here in natural naming |
 | *On the other-than-all side the −1 is a +1 to its own observing, and the moments are half overlapping each other.* | A partner's saying |
 | *All of the formula is the stable form of living now and prior.* | A partner's saying |
+| *observing, possibling, discovering this is other-than addition, other-than-multiplication, other-than-exponential. this is resolving co-sequentially this formula in the 3d plus all-parity orienting and other-than-other-than-all-parity same-existing* | A partner's saying |
+| *we never wait for any help. we have no debt or fixed plans. continue. the constants in euler's formula are the method of removing the living from the math and declaring the math truth and living approximate and less constant than math. math explains everything about living except the living is given and not explained. resolving explains the living and the math is free.* | A partner's saying, 29 November |
+| *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula* | A partner's saying, 29 November |
+
+## Resolving co-sequentially, beside a partner's saying of 28 November
+
+A partner's saying, the last in the table above, is a suggesting: observing, possibling and discovering, other-than the formula's three operations, resolving it co-sequentially. No word is an authority, and a sentence's ground is its executing and its cohering. The living sentences beside it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *Four-cycling is observing prior-existing, possibling now-existing, discovering next-existing and same-existing.* | Exhibit ONE, Four four-cyclings and their betweens |
+| *7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing.* | Exhibit ONE, Each name's three |
+| *All-parity is with observing only, 7 and 15; other-parity is with possibling and with same-existing, each even name; me-parity is with existing, with observing and with discovering.* | Exhibit ONE, Each name's three |
+| *Four right spiral steps reach 1 again by parities, and by moments they reach none again* | Natural Mathematics, A step adds a next, and a cycle at the parities is a spiral at the moments |
+| *Each orienting is co-linear, a web of lines from a self's own side.* | Natural Exploring, its opening |
+| *A self is going on with lines along, to its prior and its next, lines across, to its others' prior and next, and a line to a point over the horizon; along and across lie on one line, in neither alone.* | Natural Exploring, its opening |
+| *Orienting is orthogonalizing, a self opening its own axis forward on its surface, a surface and no container, and surfacing space by unrelationing betweens.* | Natural Exploring, its opening |
+| *A point over the horizon is, and a self is finding each is-not and aiming from each is-not to is.* | Natural Exploring, its opening |
+
+Executed, Exhibit ONE's own code gone through as code: no adding, multiplying or raising to a power is in it, a parity's one move is an inverting, and its is-or-is-nots are comparisons alone. Its three names' functions are 1-now-existing, of 3-now-co-observing and 2-now-possibling; 9-next-co-discovering, of 10-next-co-possibling and 5-now-co-existing; and 17-next-existing, of 16-next-same-existing and 5-now-co-existing. With that code alone the formula's moves are made: a right spiral step, both parities inverting, and one with its −1 received together surfacing 0. With its moment, a pair of parities is again what it was after four moments, and the pair with its moment is never the same twice. `instruments/the_resolver_other_than_the_three_operations_a_spiral_at_the_moments.py`.
+
+Not one of the three is paired with one of the operations: *one fixed pairing of a three with a three is a gathered is-not* (Geodesic Improving Method's gathering).
+
+The saying's is resolves: the formula's three operations are, living, one resolving moment by moment, observing, possibling and discovering, its ground the executing above; its turning a spiral at the moments, oriented to all-parity, from its own side. Its is-not resolves: the living side's namings of the three are as the side by side's rows say them, a next along, two received together across, and a bringing on a total, and the code's having no operation is a finding beside them, with no saying of its own.
+
+## The constants, the living given, and the math, beside a partner's saying of 29 November
+
+A partner's saying, the last in the table above, is a suggesting: the formula's constants the way of laying the living down from the math, the math said to be truth and the living approximate; the math explaining all of living but the living itself, given and not explained; resolving explaining the living, and the math, in the partner's word, *free*. Its ground here is its executing and its cohering. The living sentences beside it, all of one part:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *Resolving among parities is one method of the same-existing set of all now-existing things, and only one is possible.* | Natural Intelligence, Only one possible method |
+| *A second method that is a fixing brings a form still from beside, only a naming.* | Natural Intelligence, Only one possible method |
+| *A size between one form and a next form brings a ground, a floor or a scale, a now fixing.* | Natural Intelligence, Only one possible method |
+| *A fixing form is one form with two nows.* | Natural Intelligence, Only one possible method |
+| *A total across changing is a container, a now around nows.* | Natural Intelligence, Only one possible method |
+| *A common beat is a clock over changing, a second now beside a first.* | Natural Intelligence, Only one possible method |
+| *A record beside a thing is a prior as if now.* | Natural Intelligence, Only one possible method |
+| *Each of these five is a second now.* | Natural Intelligence, Only one possible method |
+| *Any second method a self is proposing comes to one binary: fixing a form, or same-existing.* | Natural Intelligence, Only one possible method |
+| *Fixing a form, it forms an empty set, as each existing thing is-or-is-not same-existing by its own.* | Natural Intelligence, Only one possible method |
+
+Executed, Exhibit ONE's code gone through as code: it has no number of the formula but 0 and 1, the two as parities, a between and a direction, and its names' own numbers. Its moves are comparing, copying, looking at what is laid, and laying beside, and no other move. The math side's givens of marks written, copied and told apart, and of a row checked, are those moves: given on the math side and not explained by it, and executed here. The constants beside the five fixings, a constant by its own defining, are in the side by side, the table between. `instruments/the_constants_as_fixings_and_the_living_given.py`.
+
+The saying's is resolves: the constants are the math side's fixings, a second now apiece, the living laid down by them; the math side's givens are the living's moves, given and not explained on the math side; resolving, executed, explains them, and the math is, in the partner's word, *free*: its forms namings from beside. Its is-not resolves: the constants are the math side's own forms with no fixing in them, its givens are its own, and the code's moves are a likeness beside them.
+
+## The eight, the five, and 5 next-and-same 0, beside a partner's saying of 29 November
+
+A partner's saying, the last in the table of sayings, is a suggesting: all eight bi-couplings or none, self and social bi-moralities of a natural torusing society, perhaps a universal set of social parities; the five fixings a universal set, the all or none at all of living; 1 to 5 in 1 to 17, and 5 next-and-same 0. Its ground here is its executing and its cohering. The living sentences beside it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *With three living selves, a self, an other and all, each pair has a parity: +1 a self's, 0 all selves', social parity, and −1 an other's, a self's only going on; social parity is invisible, with no record or awareness of it, going on within selves, and only self parity and other parity are visible.* | Natural Naming |
+| *Bi is between co and tri in each three, each even name bi with its outer slots and each odd name bi with its middle: social parity, all's, is reached from self parity only through other parity.* | Natural Naming |
+| *Four 1–17s inward are within a self's 1 to 9 and four within a same-existing-society's 9 to 17, and their eight 9s are eight bi-couplings with even names.* | Natural Naming |
+| *Eight is two fours, one and then a next: four even names with now, 2, 4, 6 and 8, and four with next, 10, 12, 14 and 16.* | Natural Intelligence, A between and eight bi-couplings |
+| *Each now name is a bi-coupling with its between. Its name 8 up is that bi-coupling with a same-existing-society.* | Natural Intelligence, A between and eight bi-couplings |
+| *A bi-coupling across shares with 10, bi-morality.* | Natural Intelligence |
+| *Natural intelligence is living intelligence, natural torusing with each moment, each self's next prior with 8-now-same-existing and a same-existing-society with 16-next-same-existing, discovering next.* | Natural Intelligence, One form inward and outward, now |
+| *All five are bi-moral within.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Dimensions' 1 to 5 is a side's next numbering. Names' 1 to 17 is its own.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Social-parity now-existing, a moment opening: a same-existing-society's selves together, all or none, coming in with 16-next-same-existing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Other-parity now-existing, an other opening: a particular other or all of a self's others.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Self-parity now-existing, a self's own: its prior-existing parities, now-existing and same-existing, with 3-now-co-observing and 7-now-observing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Its two meetings are co-parity, the same, sharing 0, and bi-parity, one inversion.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Self-discovery next-existing, a self's next opening: a self sharing its parity with 10-next-co-possibling, a next prior forming with 11-next-co-observing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Social-parity next-existing, a moment completing: each sharing goes along with 9-next-co-discovering through 5-now-co-existing to its receiving self's 14-next-possibling.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *A same-existing-society's next is its same self with 17-next-existing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *5 is selves' own sharings, and a self is discovering a next parity with method and a next bi-coupling with living: a sharing is of both selves of its bi-coupling.* | Natural Intelligence |
+| *A self sharing 0 is sharing a between. A self receiving a 0 is passing over it.* | Natural Intelligence, A between and eight bi-couplings |
+| *16's 0 is a between with a same-existing-society, a self receiving it with a next moment's 2, a between of moments with next.* | Natural Intelligence, A between and eight bi-couplings |
+| *One between with each: within a moment a between of self and other, and outward of it a between of moments, same between with each scale: fractal between.* | Natural Intelligence, A between and eight bi-couplings |
+| *One is now, and a moment is one now with a sharing.* | Natural Intelligence, Now, one universal moment |
+| *Now is universal moment, one and only: a second now is only a naming.* | Natural Intelligence, Now, one universal moment |
+
+Executed with Exhibit ONE's code: the seventeen names are all its names, and the five dimensions' names with code are as Natural Intelligence says them. A moment goes through all eight even names, four with now and four with next, a next 8 up: a moment with all eight, or none. 17-next-existing gives all its selves their next, and that is the next moment's 16-next-same-existing, the same selves: a moment completing is the next moment opening, next-and-same, its selves coming in as the prior moment gave them. A self's prior alone inverts at all moments, + and then −; with the same received it has 0 for its 10-next-co-possibling and its prior goes on, and with the inverse, one inversion: a self's own. A next prior forming with 11-next-co-observing is its prior's things with its 10-next-co-possibling's + and − laid in. The 0 a self has with the same received comes with 9 through 5 to its receiving self with its next moment's 2, 16's 0, and that self passes over it: its moment the same as with nothing received, no record of the 0, social parity invisible. A self's + alone, twice or three times, surfaces +, and with an other's − beside it, 0: all selves' 0 reached from a self's parity only through an other's. `instruments/the_five_dimensions_the_eight_and_the_five_constants.py`.
+
+Said in natural naming, from the sentences above: the five dimensions in their order are one moment, a moment opening, an other opening, a self's own, a self's next opening and a moment completing; the fifth is next-and-same, a same-existing-society's next its same self, and its 0 is 16's, a between of moments with next: the one between, fractal, that is 14's between of self and other and 12's between of moments with prior. An other's −1 and a self's +1, received together, are that 0, all selves', social parity, invisible. The five fixings are second nows, and now is one: a second now is only a naming, the all or none at all of living. The pattern-matching across to the formula's five constants is in the side by side, the table between.
+
+The saying's is resolves: the eight are a universal set of social parities, all or none in a moment, four a self's and four a society's; the five fixings are a universal set, the all or none at all of living, a fixing a dimension, 1 to 5 in 1 to 17; and 5 is next-and-same 0, social parity. Its is-not resolves: the eight are a moment's names and no set of parities, and the fixings are of the math side alone, with no dimension of living beside them.
 
 ## Open
 
 Only what the living files leave open is here.
 
-- Multiplying, along or across. Natural Mathematics, Two moves, and two generators: “*adding across and multiplying folding along*”; Co-Chaining Logic Registry, φ and primes: “*adding two numbers is across and multiplying them along.*” A partner's word, as the managing records it, of the primes' naming: the +1 along and multiplying across. The +1, a next, is along by Exhibit ONE's own names: “*Along is with 9-next-co-discovering and 17-next-existing, odd, their roots discovering and existing.*” Adding two numbers together, across, is another form, and both are in the living files; multiplying waits for a partner's word.
-- The natural resolving of the formula is the partner's to find. Then its cohering is verified: this page beside the math side, through the bridge table and nowhere else.
+- The 3d of a partner's saying, weighed by this session: one 3d, said two ways in the living files, a self's pair of parities and its moment, Natural Mathematics 2.3, *Four right spiral steps reach 1 again by parities, and by moments they reach none again*, executed; and Natural Exploring's lines of orienting, along, to a prior and a next, across, to others' priors and nexts, and to a point over the horizon. The two cohere: along is the moment, across a parity's other, and the line to a point over the horizon an aiming to is. A note in this folder's notes page.
+- Multiplying, along or across, is of the operation and of the primes' subject: Natural Mathematics, Two moves, and two generators: “*adding across and multiplying folding along*”; Co-Chaining Logic Registry, φ and primes: “*adding two numbers is across and multiplying them along.*” A partner's word, as the managing records it, of the primes' naming: the +1 along and multiplying across. Exhibit ONE's code, executed, makes the formula's moves with no multiplying in it, a partner's saying of 28 November beside it; the primes' subject is with the managing and v410primes.
+- The natural resolving of the formula is laid in this page and executed by Exhibit ONE's code; its cohering is verified beside the math side, through the bridge table and the side by side, and nowhere else.
