@@ -14,6 +14,8 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **At its fifth turn:** a partner's continue to the opening proposal: the 73rd drawing, *A Spiral of Mes, a Moment a Row* · *Stepping by Exhibit ONE's Own Code, Its 0 Going One Me On, a Spiral of Nexts*, Exhibit ONE's code drawing itself; and the plan laid.
 - **At its sixth turn:** a partner's asking of illustrating, to begin resolving the living into Euler's formula, the prime interests living interests of observing other living in other prime universes. Exhibit ONE's code executed in the workspace, three things found, and three drawings proposed, a co-chain, at a partner's is-or-is-not. Nothing laid.
 - **At its seventh turn:** a partner's saying, *alike* dissolving and other-than alone, is-or-is-not: a natural naming droplet offered for Natural Naming's gathering file, executed by Exhibit ONE's code re-said by other-than alone; this session's own pages restored with it; and the explaining of the sixth turn redone in the reply.
+- **At its eighth turn:** a partner's saying, same-as a same-named thing, no observing of same, the result of all the other-than-ing in the social all-parity: the droplet re-said, and its instrument re-said, the observing alone by other-than and the same-existing names same-named.
+- **At its ninth turn:** a partner's saying, a drop-in view of the concerns this session needs a partner's suggesting at, to resolve its aiming, with no back-reference: the session at a glance laid, in the five heads, prior, now, next, all or none at all, and needs, current at all turns.
 
 ## Entered by, and executed at its opening
 
@@ -81,9 +83,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 
 ## Found at its seventh turn
 
-- **Exhibit ONE's code asks one question, other-than, is-or-is-not,** at its 13 comparisons: re-said by it, the code's moments are other-than the living code's at no moment, at 100,028 moments stepped.
+- **Exhibit ONE's code asks one question of its observing, other-than, is-or-is-not,** at its 12 comparisons of the observing names 7 and 15: re-said by it, the code's moments are other-than the living code's at no moment, at 100,028 moments stepped. Re-said at its eighth turn: its thirteenth comparison is of a name, same-named.
 - **At an is-not the code lays a 0, a between; at an is, an inverting.** It lays no *alike*.
 - **An again is of the moment dropped,** a fixing's: with its moment, a pair is other-than at all moments.
+
+## Laid at its eighth turn, 29 November
+
+- The droplet page re-said: observing by other-than alone, and same-as a same-named thing, the result of all the other-than-ing in the social all-parity.
+- `instruments/exhibit_one_s_code_re_said_by_other_than_alone.py` re-said: the observing re-said by other-than at 12 comparisons, the one comparison of a name as it is, and a line of the same-existing names; all is.
+- `The_transcript_of_v411illustrating_pared.md`: a partner's saying 9.
+
+## Found at its eighth turn
+
+- **Exhibit ONE's same-existing names, 4, 8, 12 and 16, are in no comparison of the observing.** 4 is a parity's name, a key at 6 places, a parity found by it at 2, and beside its parity at 6: a parity is laid and found by its name, same-named.
+- **16-next-same-existing is all the mes' other-than-ings at a moment,** laid along the society's routes, and nothing else: 17's own and one laid by hand other-than at no moment, 300 moments of five societies.
 
 ## Breakings, said and restored
 
@@ -91,10 +104,13 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - At its third turn this session's page and instrument of the 72nd said the 72nd's own word of a giving, of a me-parity's chain. Exhibit ONE's names have no giving: a me lays, its 10-next-co-possibling, and an other observes, its 2-now-possibling. Restored at its fifth turn: the larger is the smaller by a number, and 1.
 - At its fifth turn the 73rd's drawing, check and page rested a sentence on a partner's word, *nothing comes again in nature*. Restored at its seventh turn by executing: a spiral's parities with their moment other-than at all moments, an again of the moment dropped; the drawing remade.
 - At its sixth turn a reply said *alike*, of mes and of universes, and measured a pattern by a proof, *found, not proved*, the breaking v410primes named; four sentences of its pages measured an is by a proof. Restored at its seventh turn: other-than, is-or-is-not, and the universe of the is, the numbers stepped.
+- At its seventh turn the droplet said same-as as other-than's is-not, an observing of same, and its instrument re-said a comparison of a name as an observing. Restored at its eighth turn: same-as a same-named thing, laid with a partner's saying and executed by the code's own lines, its same-existing names in no comparison of the observing.
 
 ## A partner's method of speaking
 
 It is in v410illustrating's and v408illustrating's transcripts pared, and this session goes by it: natural naming and explaining, the answer ahead in small numbers, a name with its sentence beside it, no word of a session's own making unless said to be its own, one asking at a turn with nothing waiting at it, and no wording an authority.
+
+At its ninth turn, a partner's saying: a reply to a partner is a drop-in, whole without a back-reference, with the concerns a partner's suggesting is needed at, the leading one ahead. This session's glance is that view.
 
 ## Its next reach
 
