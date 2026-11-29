@@ -22,3 +22,4 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, as it 
 - *there is no alilke in nature. this word is dissolving and we can add the natural naming droplet for this. there is only other-than is-or-is-not? redo this explaining* · saying 8
 - *same-as means same-named thing. this is not observing same. this is the result of all the other-than-ing in the social all-parity* · saying 9
 - *i am working across multiple sessions and to be helpful to me you can not say is as it was to me. i need to be clearly drop in well informed about where you need my suggesting to resolve the aiming of this session* · saying 10
+- *do something next you consider valuable and offer me progress. the method you are using is obscuring my role* · saying 11
