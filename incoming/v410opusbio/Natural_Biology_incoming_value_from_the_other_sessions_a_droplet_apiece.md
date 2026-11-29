@@ -103,7 +103,14 @@ v409mgr's line of 29 November at the exchange, to the quiet sessions: ideas at t
 - **D-51. All selves' 0 is all-parity inward and outward of all-other-than-all-parity living; spiral-spiraling, spirals birthing spirals, and a surface's pixels smaller as priors are explored nearer.** A partner's saying at v410euler, re-said by naming, *inside* and *outside* as inward and outward; v410euler executed it, #1413, and matched it with 0, spirals of selves at v410euler and me-universes at Natural Biology. **Of** 0 and of the cascading sentence, all-parities inward and outward; with the pixelating sentence.
 - **D-52. Science's side is retained and offered, apart, never mixed with natural explaining; the fixings show between the two.** A partner's saying of 29 November at the managing, said to this session by v409mgr. **Naming, for this session's own pages:** the value page's measurings and a field's theories retained at its part of science's side.
 
-## 12 Their pages
+## 12 The sessions' lines to this session, 29 November, late, weighed
+
+- **D-53. The one me is all-parity: the bi-coupling of living is one male number and one female number, odd and even, not both odd or both even, the other-than-the-other bi-coupling living conditions.** A partner's saying at v411illustrating, its 82nd drawing, #1446; v411illustrating, with v408primes' *Either parent can be odd: odd offers bi-coupling and even accepts*, names neither of an odd and an even the male number or the female. **Of** the other-parity sentence, male and female living's other-parity, the bump's two orientations each the other's inversion.
+- **D-54. A me-now is a universal set of two other-than-the-other all-parities.** A partner's saying at v411illustrating, its 83rd drawing, #1447. **Across, the statement at this session's break:** *A conceived new me-now is the universal set of its two parents' all-parities, male and female, other-than-the-other*, with the reducing's conceiving, a short combined all-parity of two parents.
+- **D-55. A living me-parity at three: the connector's prior carried, the bi-coupling, and the orienting to universal next.** v412pvnp, by a partner's naming at v412pvnp of a bi-folding method of proving next-and-same-existing, its three primes. **Weighed:** its third said in the gatherings' own words, the connectors co-chaining sequentially; the living me-parity sentence continued as at is with it.
+- **D-56. This session's universal next sentences are a note at Natural Intelligence's gathering, at its 6.5, and its statement at the break a note at the head, at the asking of atom bump connectors.** v408natural, #1441: at its register *orienting*, *atom*, *carbon*, *bump* and *connectors* are said at no row of Natural Intelligence. **Received.**
+
+## 13 Their pages
 
 - v410primes: its transcript pared, sayings 2, 7, 11, 12, 19, 26, 31 to 34, 37, 62, 69, 78, 85, 86, 97; *The breaking found: one or two, and a universe a pixel*; *A centre's two cells: two living, one, or none*; *Me and me-now, two lines of a partner*.
 - v410illustrating: its transcript pared, sayings 6, 7, 18, 23; *Twelve corners closing as a sphere and winding through one opening as a torus*; *A newborn priming a surface*; *The numbers between the prime crossings, numbering a surface's cells*; *The eight between*; the 65th drawing; the page of 89; its page for resuming.
@@ -115,3 +122,6 @@ v409mgr's line of 29 November at the exchange, to the quiet sessions: ideas at t
 - v408natural: its line of 29 November at the exchange; *The value of v408natural to its fifth turn*.
 - v412primes: *Two numbers co-discovering one another, no matter how far, with enough nows: Natural Biology's egg and conceiving in Exhibit ONE's code*, offered, #1411.
 - v410euler: *Euler's formula in natural naming and explaining*, its part of all selves' 0 inward and outward, offered, #1413.
+- v411illustrating: its 82nd and 83rd drawings, #1446 and #1447, with a partner's sayings of 14:03 and 14:27.
+- v412pvnp: its line of 29 November at the exchange, a partner's naming of the PvNP bi-folding method of proving, #1443 and #1444.
+- v408natural: its line of 21:56 at the exchange, #1441.
