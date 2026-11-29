@@ -41,6 +41,11 @@ Use, with ROOT a tree of the set with Natural_Intelligence_v*.md at its root:
         sentences of ONE to SIX and the sessions' sentences whole by the lines, a
         sentence a record with its links, as register.json and made.json. With
         the_place_of_the_register/index.html they are the three files of the place.
+  python3 -I ... ROOT --naming [OUT_DIRECTORY]
+        a name for all of Exhibit THIRTY's steps, a word of the step's own sentence,
+        chosen from its threads back and forward, and what the naming finds; with
+        OUT_DIRECTORY, two tables written in it, a directory outside the set
+
         A step's name is its word in bold in its own sentence, by a partner's word
         of 29 November. A step with no bold, whose line of Adding says a concept that
         is a word of the sentence itself, has that word as not yet in bold: a
@@ -345,11 +350,9 @@ def says_of(reg, sentence):
     return " ".join(reg.canon(x) for x in toks)
 
 
-def the_place(root, reg, out_dir, day=""):
-    """The one register for the place: the lines of both, Exhibit THIRTY's steps, the sentences of
-    ONE to SIX, and the sessions' sentences whole by the lines, a sentence a record with its links.
-    Written as register.json, one array with a record a line, in OUT_DIRECTORY outside the set."""
-    import json
+def the_steps_and_their_words(root, reg):
+    """Exhibit THIRTY's steps, with a step's words in bold, and its words not yet in bold: a concept of
+    its line of Adding that is a word of the step's own sentence, of three words or fewer."""
     c = reg.chain
     files = sorted(glob.glob(os.path.join(root, "Exhibit_THIRTY_Co-Chaining_Logic_Registry_v*.md")))
     if not files:
@@ -415,6 +418,252 @@ def the_place(root, reg, out_dir, day=""):
     reg.naming = {**{k: -1 for k in list(step_bold) + list(step_add)}, **reg.naming}
     reg.single = {k for k in reg.naming if " " not in k}
     reg.longest = max(len(k.split(" ")) for k in reg.naming)
+    return files, steps, line_name, step_bold, step_add, own_of, (with_bold, in_sentence, no_word)
+
+
+RESOLVED_29 = [                                                   # a partner's words of 29 November, at the exchange
+    ("lay", r"^(?:lay|lays|laid|laying)$"), ("stepped", r"^(?:stepped|stepping)$"),
+    ("goes", r"^(?:go|goes|going|gone|went)$"), ("alike", r"^alike$"), ("beside", r"^beside$"),
+    ("receive", r"^receiv(?:e|es|ed|ing)$"), ("round", r"^rounds?$"), ("loop", r"^loops?$"),
+    ("a torus, as an existing thing", r"^(?:torus|tori)$"),
+]
+
+
+def the_words_resolved_out(root):
+    """A word -> its list: a released word, a word of no natural naming, or a partner's word of 29 November."""
+    out = []
+    released = Path(root) / "kits/Living_File_Registry_TWENTY-SIX_Improving_Kit/released_words.txt"
+    if released.exists():
+        words = {w.strip().lower() for w in released.read_text(encoding="utf-8").split("\n")
+                 if w.strip() and not w.startswith("#")}
+        out.append(("a released word", lambda k, words=words: k in words))
+    theirs = Path(root) / "incoming/v404mgr/instruments/words_of_no_natural_naming_in_a_page.py"
+    if theirs.exists():
+        spec = importlib.util.spec_from_file_location("no_natural_naming", theirs)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        pats = [re.compile(pat, re.I) for _, pat in mod.WORDS]
+        out.append(("a word of no natural naming", lambda k, pats=pats: any(x.fullmatch(k) for x in pats)))
+    mine = [re.compile(pat, re.I) for _, pat in RESOLVED_29]
+    out.append(("a partner's word of 29 November", lambda k, mine=mine: any(x.match(k) for x in mine)))
+    return out
+
+
+def the_naming(root, reg, steps, step_bold, step_add):
+    """A name for all the steps, a word of the step's own sentence, by a partner's saying of 29 November:
+    a best name from the priors and nexts threaded back and forward, a sentence a between concept,
+    a same-named sentence or not.
+
+    How a name is chosen, in this order:
+      in bold           the step's word in bold
+      at Adding         of the sentence's words, the one its own line of Adding says ahead of the others,
+                        a word threaded forward ahead of a word that is not
+      by its threads    with no word of the sentence at its line of Adding: a word entering here and said
+                        after it, what the sentence says of ahead of the others; then what it says of,
+                        threaded back and forward; then its most particular word threaded both ways
+    A name's thread back is the newest step ahead saying it, and its thread forward the next step after."""
+    import bisect
+    c = reg.chain
+    says = {n: reg.co_chain(s) for n, _, s, _ in steps}
+    at = {}
+    for n in sorted(says):
+        for k in says[n]:
+            at.setdefault(k, []).append(n)
+
+    def thread(k, n):
+        rows = at[k]
+        i = bisect.bisect_left(rows, n)
+        return (rows[i - 1] if i > 0 else None, rows[i + 1] if i + 1 < len(rows) else None)
+
+    def in_order_of(words, keys):
+        toks = [reg.canon(x) for x in c.words_of(words)]
+        pos = {}
+        for k in keys:
+            kt = k.split(" ")
+            for j in range(len(toks) - len(kt) + 1):
+                if toks[j:j + len(kt)] == kt:
+                    pos[k] = (j, -len(kt))
+                    break
+        return sorted(pos, key=lambda k: pos[k])
+
+    def subject(n, s):
+        m = SUBJECT.match(s.replace("*", ""))
+        if not m:
+            return None
+        raw = c.words_of(m.group(1))
+        if not raw or len(raw) > 5 or raw[0] in NO_SUBJECT:
+            return None
+        toks, best = [reg.canon(x) for x in raw], None
+        for k in says[n]:
+            kt = k.split(" ")
+            for j in range(len(toks) - len(kt) + 1):
+                if toks[j:j + len(kt)] == kt and (best is None or (j + len(kt), len(kt)) > best[:2]):
+                    best = (j + len(kt), len(kt), k)
+        return best[2] if best else None
+
+    named = {}
+    for n, group, s, adding in steps:
+        keys = list(says[n])
+        bold = [k for k in (" ".join(reg.canon(x) for x in c.words_of(b)) for b in re.findall(r"\*\*([^*]+)\*\*", s)) if k]
+        said_at_adding = in_order_of(adding, keys)
+        name, how = None, "none"
+        if bold:
+            name, how = bold[0], "in bold"
+            if n not in at.get(name, []):                         # a given concept in bold has no row: by its letters
+                want = name.split(" ")
+                at[name] = sorted({m for m, _, s2, _ in steps
+                                   for toks in [[reg.canon(x) for x in c.words_of(s2)]]
+                                   if any(toks[j:j + len(want)] == want for j in range(len(toks)))} | {n})
+        elif said_at_adding:
+            forward = [k for k in said_at_adding if thread(k, n)[1] is not None]
+            back = [k for k in said_at_adding if thread(k, n)[0] is not None]
+            name, how = (forward or back or said_at_adding)[0], "at Adding"
+        elif keys:
+            info = {k: thread(k, n) for k in keys}
+            enters = [k for k in keys if info[k][0] is None and info[k][1] is not None]
+            between = [k for k in keys if info[k][0] is not None and info[k][1] is not None]
+            ends = [k for k in keys if info[k][0] is not None and info[k][1] is None]
+            of = subject(n, s)
+            particular = lambda k: (len(at[k]), keys.index(k))
+            if enters:
+                name = of if of in enters else enters[0]
+            elif of in between:
+                name = of
+            elif between:
+                name = min(between, key=particular)
+            else:
+                name = min(ends or keys, key=particular)
+            how = "by its threads"
+        back, forward = thread(name, n) if name else (None, None)
+        named[n] = {"name": name, "how": how, "back": back, "forward": forward,
+                    "enters": at[name][0] if name else None, "steps": len(at[name]) if name else 0,
+                    "bold": bold, "adding_first": said_at_adding[0] if said_at_adding else None,
+                    "in_bold_at": step_bold.get(name) if name else None,
+                    "added_at": step_add.get(name) if name else None}
+    return named, at
+
+
+def in_bold(sentence, name, reg):
+    """The sentence with its name in bold: a suggesting, its words as they are."""
+    if "**" in sentence or not name:
+        return sentence
+    c, want = reg.chain, name.split(" ")
+    spans = [(m.start(), m.end(), m.group(0)) for m in re.finditer(r"[A-Za-z0-9+−][A-Za-z0-9'’+−-]*", sentence)]
+    spans = [(a, b, w) for a, b, w in spans if w.lower().strip("-'’")]
+    toks = [reg.canon(w.lower().strip("-'’")) for _, _, w in spans]
+    for j in range(len(toks) - len(want) + 1):
+        if toks[j:j + len(want)] == want:
+            a, b = spans[j][0], spans[j + len(want) - 1][1]
+            word = sentence[a:b]
+            cut = re.search(r"(?:’|')s$|s(?:’|')$", word)
+            if cut and len(want) == 1:
+                b -= len(word) - cut.start() - (1 if word.endswith(("s'", "s’")) else 0)
+            return sentence[:a] + "**" + sentence[a:b] + "**" + sentence[b:]
+    return sentence
+
+
+def the_incoherings(root, reg, steps, named, at, step_add):
+    """What the naming finds, a row a finding: for resolving or dissolving, deciding nothing."""
+    by = {n: (g, s, a) for n, g, s, a in steps}
+    found = []
+    for n, g, s, adding in steps:                                 # a word a line of Adding adds, said ahead of its step
+        v = named[n]
+        k = v["name"]
+        if k and v["how"] == "at Adding" and step_add.get(k) == n and v["enters"] < n:
+            ahead = [m for m in at[k] if m < n]
+            found.append(["a word its line of Adding adds, said at steps ahead of it", k, n, ahead[0],
+                          f"said at {len(ahead)} steps ahead of step {n}, from step {ahead[0]} on", s])
+    for n, g, s, adding in steps:                                 # the word in bold, and the line of Adding's own
+        v = named[n]
+        if v["bold"] and v["adding_first"] and v["adding_first"] not in v["bold"]:
+            found.append(["its word in bold is not its line of Adding's opening word", v["bold"][0], n, "",
+                          f"its line of Adding opens with {v['adding_first']}", s])
+    lists = the_words_resolved_out(root)
+    seen = {}
+    for n, g, s, adding in steps:
+        k = named[n]["name"]
+        if k:
+            seen.setdefault(k, []).append(n)
+    for k, rows in sorted(seen.items(), key=lambda kv: -len(kv[1])):
+        for label, test in lists:
+            if any(test(w) for w in k.split(" ")):
+                found.append(["a name that is " + label, k, rows[0], "",
+                              f"the name of {len(rows)} steps", by[rows[0]][1]])
+                break
+    for n, g, s, adding in steps:
+        v = named[n]
+        if v["name"] and v["back"] is None and v["forward"] is None:
+            found.append(["a name no other step says", v["name"], n, "", "said at this step alone", s])
+        elif v["name"] and v["how"] != "in bold" and v["forward"] is None:
+            found.append(["a name no later step says", v["name"], n, v["back"], "its thread ends at this step", s])
+        if not v["name"]:
+            found.append(["no name found", "", n, "", "no word of its sentence is a name or a word of a row", s])
+    return found
+
+
+def the_findings_at_a_step(found):
+    at_step = {}
+    for kind, name, n, with_step, finding, _ in found:
+        at_step.setdefault(n, []).append(f"{kind}: {name}, {finding}" if name else kind)
+    return at_step
+
+
+def the_naming_said(root, reg, out_dir=None):
+    files, steps, line_name, step_bold, step_add, own_of, sizes = the_steps_and_their_words(root, reg)
+    named, at = the_naming(root, reg, steps, step_bold, step_add)
+    found = the_incoherings(root, reg, steps, named, at, step_add)
+    how = {}
+    for v in named.values():
+        how[v["how"]] = how.get(v["how"], 0) + 1
+    naming = sum(1 for n, v in named.items() if v["name"] and v["enters"] == n)
+    same = sum(1 for n, v in named.items() if v["name"] and v["enters"] != n)
+    both_ways = sum(1 for v in named.values() if v["back"] is not None and v["forward"] is not None)
+    names = {}
+    for n, v in named.items():
+        if v["name"]:
+            names.setdefault(v["name"], []).append(n)
+    print(os.path.basename(files[-1]))
+    print(f"{len(steps)} steps named: {how.get('in bold', 0)} by their word in bold, {how.get('at Adding', 0)} by the word of the "
+          f"sentence their line of Adding says, {how.get('by its threads', 0)} by their threads alone, {how.get('none', 0)} with none")
+    print(f"   {len(names)} names; a step its name enters at: {naming}; a same-named step, its name said ahead of it: {same}")
+    print(f"   a name threaded back and forward at its step: {both_ways}")
+    print("   the names of most steps: " + ", ".join(f"{k} {len(v)}" for k, v in sorted(names.items(), key=lambda kv: -len(kv[1]))[:16]))
+    kinds = {}
+    for f in found:
+        kinds[f[0]] = kinds.get(f[0], 0) + 1
+    print("what the naming finds, a kind and its number:")
+    for k, v in kinds.items():
+        print(f"   {v:>4}  {k}")
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+        a = os.path.join(out_dir, "The_naming_of_Exhibit_THIRTY_s_steps_from_their_threads.csv")
+        with open(a, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["Step", "Its part", "The sentence, its name in bold", "Its name", "How its name is chosen",
+                        "The step its name enters at", "Its thread back, a step", "Its thread forward, a step",
+                        "Steps saying its name", "Its line of Adding"])
+            for n, g, s, adding in steps:
+                v = named[n]
+                w.writerow([n, g, in_bold(s, v["name"], reg), v["name"] or "", v["how"], v["enters"] or "",
+                            v["back"] or "", v["forward"] or "", v["steps"], adding])
+        b = os.path.join(out_dir, "The_incoherings_the_naming_of_the_steps_finds.csv")
+        with open(b, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["The kind", "The name", "The step", "With, a step", "The finding", "The step's sentence"])
+            w.writerows(found)
+        print("written:", a, len(steps), "rows;", b, len(found), "rows")
+    return steps, named, found
+
+
+def the_place(root, reg, out_dir, day=""):
+    """The one register for the place: the lines of both, Exhibit THIRTY's steps, the sentences of
+    ONE to SIX, and the sessions' sentences whole by the lines, a sentence a record with its links.
+    Written as register.json, one array with a record a line, in OUT_DIRECTORY outside the set."""
+    import json
+    c = reg.chain
+    files, steps, line_name, step_bold, step_add, own_of, (with_bold, in_sentence, no_word) = the_steps_and_their_words(root, reg)
+    named, threads = the_naming(root, reg, steps, step_bold, step_add)
+    findings = the_findings_at_a_step(the_incoherings(root, reg, steps, named, threads, step_add))
 
     sid = lambda n: f"T{n}"
     order, records = {}, []
@@ -471,6 +720,17 @@ def the_place(root, reg, out_dir, day=""):
                 across.append([k, line_name[k]])
         rec = {"id": sid(n), "t": "step", "g": grp, "s": s, "o": own_of[n], "p": prior, "a": ahead,
                "x": across, "q": open_words(said), "ad": adding}
+        v = named[n]
+        if v["name"]:
+            rec["nm"], rec["nh"], rec["ne"] = v["name"], v["how"], sid(v["enters"])
+            if v["back"]:
+                rec["tb"] = sid(v["back"])
+            if v["forward"]:
+                rec["tf"] = sid(v["forward"])
+            rec["sb"] = in_bold(s, v["name"], reg)
+            rec["ns"] = v["steps"]
+        if findings.get(n):
+            rec["f"] = findings[n]
         if norm(s) in opening:
             rec["op"] = 1
         if notes_at_opening.get(n):
@@ -558,6 +818,11 @@ def main():
     root = args[0]
     reg = Register(root)
     out_dir = args[args.index("--csv") + 1] if "--csv" in args else None
+
+    if "--naming" in args:
+        rest = args[args.index("--naming") + 1:]
+        the_naming_said(root, reg, rest[0] if rest and not rest[0].startswith("--") else None)
+        return
 
     if "--place" in args:
         the_place(root, reg, args[args.index("--place") + 1],
