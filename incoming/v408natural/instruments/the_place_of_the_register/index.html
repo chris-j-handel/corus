@@ -124,6 +124,7 @@ main { overflow-y: auto; min-height: 0; padding: 20px clamp(16px, 4vw, 44px) 48p
     <div class="walk" id="walk"><p class="none">Opening the register.</p></div>
     <div class="note">
       <p>A link is found by a name's letters alone: from a sentence to the row naming a name it says. Its cohering is a session's and a partner's.</p>
+      <p>A step's name is its word in bold in its own sentence. A word of a step's sentence that its line of Adding says it adds is shown as not yet in bold: a suggesting.</p>
       <p>The lines of both and Exhibit THIRTY's steps are two sequences not yet one. A link from one to the other is shown as across.</p>
       <p>Made from the set by one instrument, and made again at a turn. No hand writes a link here.</p>
     </div>
@@ -172,7 +173,7 @@ function band(kind, title, hint, entries, limit) {
 
 function show(id) {
   const r = byId[id]; if (!r) return;
-  const prior = merged((r.p || []).map(([k, to, by]) => [to, k + (by === "at Adding" ? ", a head at its line of Adding" : by === "in bold" ? ", its name in bold" : "")]))
+  const prior = merged((r.p || []).map(([k, to, by]) => [to, k + (by === "not yet in bold" ? ", a word of its sentence, not yet in bold" : by === "in bold" ? ", its name in bold" : "")]))
     .sort((a, b) => pos[a[0]] - pos[b[0]]).map(([to, ks]) => [to, "names " + ks.join(" · ")]);
   const ahead = merged((r.a || []).map(([k, to]) => [to, k])).map(([to, ks]) => [to, "said here ahead of its naming: " + ks.join(" · ")]);
   const across = merged([...(r.x || []).map(([k, to]) => [to, k]), ...(acrossFrom[id] || [])]).map(([to, ks]) => [to, "with the name " + ks.join(" · ")]);
@@ -184,7 +185,8 @@ function show(id) {
   next = next.sort((a, b) => pos[a[0]] - pos[b[0]]).map(([from, ks]) => [from, "says " + ks.join(" · ")]);
   const saidAhead = merged(aheadAt[id] || []).map(([from, ks]) => [from, "says " + ks.join(" · ") + " ahead of this row"]);
   const facts = [];
-  for (const k of r.o || []) facts.push(`<li class="name">its own name: ${esc(k)}</li>`);
+  const inBold = new Set([...r.s.matchAll(/\*\*([^*]+)\*\*/g)].map(m => m[1].toLowerCase().replace(/[ .,]+$/, "")));
+  for (const k of r.o || []) facts.push(`<li class="name">its own name: ${esc(k)}${r.t === "step" && !inBold.size ? ", not yet in bold" : ""}</li>`);
   if (r.so) facts.push(`<li>says of, by its form: ${esc(r.so)}</li>`);
   if (r.op) facts.push(`<li>a sentence of Natural Intelligence's opening, word for word</li>`);
   if (r.wf) facts.push(`<li>word for word <button data-go="${esc(r.wf)}">${esc(label(r.wf))}</button></li>`);

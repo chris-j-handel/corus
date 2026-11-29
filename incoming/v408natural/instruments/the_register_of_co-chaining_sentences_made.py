@@ -41,6 +41,10 @@ Use, with ROOT a tree of the set with Natural_Intelligence_v*.md at its root:
         sentences of ONE to SIX and the sessions' sentences whole by the lines, a
         sentence a record with its links, as register.json and made.json. With
         the_place_of_the_register/index.html they are the three files of the place.
+        A step's name is its word in bold in its own sentence, by a partner's word
+        of 29 November. A step with no bold, whose line of Adding says a concept that
+        is a word of the sentence itself, has that word as not yet in bold: a
+        suggesting. A concept apart from the sentence's own words is no name of it.
 
 It decides nothing. A name is found by its letters, and a linking is by a name
 alone: its cohering is a session's and a partner's. A given concept, existing,
@@ -377,8 +381,12 @@ def the_place(root, reg, out_dir, day=""):
     key_of = lambda words: " ".join(reg.canon(x) for x in c.words_of(words))
     line_name = {k: reg.place[r] for k, r in reg.naming.items() if reg.rows[r][1] == "a line of both"}
     step_bold, step_add, own_of = {}, {}, {}
+    with_bold = in_sentence = no_word = 0
     for n, _, s, adding in steps:
         mine = []
+        said_here = [reg.canon(x) for x in c.words_of(s)]
+        inside = lambda k: any(said_here[j:j + len(k.split(" "))] == k.split(" ") for j in range(len(said_here)))
+        found_here = False
         for b in re.findall(r"\*\*([^*]+)\*\*", s):
             k = key_of(b)
             if k:
@@ -390,11 +398,20 @@ def the_place(root, reg, out_dir, day=""):
             words = k.split(" ")
             if not k or len(words) > 3 or (len(words) == 1 and (k in c.PLAIN or k in c.FRAME or k in c.KNOWN or k in c.GIVEN)):
                 continue
+            if not inside(k):                                     # a name apart from the sentence is no name of it
+                continue
+            found_here = True
             if k not in step_bold:
                 step_add.setdefault(k, n)
             if (step_bold.get(k) == n or step_add.get(k) == n) and k not in mine:
                 mine.append(k)
         own_of[n] = mine
+        if re.search(r"\*\*[^*]+\*\*", s):
+            with_bold += 1
+        elif found_here:
+            in_sentence += 1
+        else:
+            no_word += 1
     reg.naming = {**{k: -1 for k in list(step_bold) + list(step_add)}, **reg.naming}
     reg.single = {k for k in reg.naming if " " not in k}
     reg.longest = max(len(k.split(" ")) for k in reg.naming)
@@ -428,7 +445,7 @@ def the_place(root, reg, out_dir, day=""):
                     prior.append([k, line_name[k], "a line of both"])
             n = step_bold.get(k) or step_add.get(k)
             if n and sid(n) != me:
-                by = "in bold" if k in step_bold else "at Adding"
+                by = "in bold" if k in step_bold else "not yet in bold"
                 if tier == "line":
                     across.append([k, sid(n)])
                 elif tier == "step" and n > int(me[1:]):
@@ -496,6 +513,7 @@ def the_place(root, reg, out_dir, day=""):
             "lines": len(window), "steps": len(steps), "parts": len(parts), "incoming": incoming,
             "links": sum(len(r["p"]) for r in records),
             "names": len(set(line_name) | set(step_bold) | set(step_add)),
+            "with_bold": with_bold, "in_sentence": in_sentence, "no_word": no_word,
             "line_names": len(line_name), "bold": len(step_bold), "adding": len(step_add),
             "opening_steps": sum(1 for r in records if r.get("op")), "day": day}
     with open(os.path.join(out_dir, "made.json"), "w", encoding="utf-8") as f:
@@ -509,12 +527,16 @@ def the_place(root, reg, out_dir, day=""):
                 by_name.setdefault((k, to), []).append(int(r["id"][1:]))
     print(f"the place's register: {len(records)} records: {len(window)} lines of both, {len(steps)} steps, "
           f"{len(parts)} sentences of ONE to SIX, {incoming} of the sessions")
+    print(f"   steps with a word in bold: {with_bold}; with no bold, and the concept their line of Adding says a word "
+          f"of the sentence itself, of three words or fewer: {in_sentence}; with no such word: {no_word}")
     print(f"   names: {made['names']}: {len(line_name)} of a line of both, {len(step_bold)} of a step in bold, "
-          f"{len(step_add)} more a head at a step's line of Adding, of three words or fewer")
+          f"{len(step_add)} more a word of a step's own sentence, not yet in bold")
+    no_next = sum(1 for n, *_ in steps if not any(x[1] == sid(n) for r in records for x in r["p"]))
+    print(f"   steps no row after them links to: {no_next}")
     print(f"   links, a sentence to the row naming a name it says: {made['links']}")
     print(f"   steps with no link to a row ahead: {no_prior}; records saying a name ahead of its row: {ahead}")
     print(f"   steps word for word a sentence of the opening as the file has it: {made['opening_steps']} of {len(opening)}")
-    print("   a head at a line of Adding said at steps ahead of its own step, the most: a head, its step, the steps ahead, the earliest")
+    print("   a word not yet in bold said at steps ahead of its own step, the most: a word, its step, the steps ahead, the earliest")
     for (k, to), at in sorted(by_name.items(), key=lambda kv: -len(kv[1]))[:12]:
         print(f"      {k:<24}{to:>6}{len(at):>6}{min(at):>6}")
     print("written:", target, os.path.getsize(target), "bytes")

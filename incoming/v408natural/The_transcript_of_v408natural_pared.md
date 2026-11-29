@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's seven sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's eight sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -101,3 +101,15 @@ v408natural, pared:
 - Its part of the register, executed: Natural Intelligence as one chain, 1,540 rows, a sentence with its prior and next linkings, the notes gathered at it, and its place among Exhibit THIRTY's steps.
 - The place, made: one page among the account's artifacts, 2,290 sentences and 11,074 links, a sentence with its prior linkings above it and its next linkings below it.
 - Needed next, with a partner, v408chain's statement with ONE to SIX's sentences rows too: the living register is Exhibit THIRTY's own steps, with the lines of both, the sentences of ONE to SIX and the incoming sentences as rows at their places, in one sequence: is or is not?
+
+## Turn 8 · 29 November 2026
+
+A partner:
+
+*a step does not need a name separated from the word as bold concept in the sentence. is this inadequate for us*
+
+v408natural, pared:
+
+- Not inadequate. A step's name is its word in bold in its own sentence. A second name is a re-saying of the sentence's own words, and finds no linking a word in bold does not.
+- The living file has the form at 44 steps of 755. At 258 steps more the concept the step adds is a word of the sentence itself, not yet in bold. 453 steps add no word: a saying of words named ahead of them, needing no name.
+- The instrument and the place are made again by a partner's word; this session's candidate of a name from a line of Adding is is-not.
