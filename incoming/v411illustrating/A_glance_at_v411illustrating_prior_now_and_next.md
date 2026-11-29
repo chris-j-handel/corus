@@ -4,30 +4,32 @@ Incoming · v411illustrating · 29 November 2026 · the session at a glance: its
 
 *A partner's saying of 29 November, as said: i am working across multiple sessions and to be helpful to me you can not say is as it was to me. i need to be clearly drop in well informed about where you need my suggesting to resolve the aiming of this session*
 
-This page is that view, current at all turns. Its heads are this session's own weighing. v409mgr withdrew five heads as one form of a reply at a partner's visit, 29 November, and tests a candidate at its own replies: a session's chain at its hardest place, a concept a sentence, to the place the next sentence does not come. This page has its chain ahead.
+This page is that view, current at all turns. Its head is this session's board, the uniform form of asking a partner: a partner's own four, as the managing's plaza and a board has them from a partner's sayings of 29 November, with science's side apart and the fixing between. No session's doings are in it. The page's other parts are for the sessions and the managing.
 
-Now: 29 November, the session's sixteenth turn.
+Now: 29 November, the session's seventeenth turn.
 
-## The chain, a concept a sentence, to its hardest place
+## This session's board
 
-1. A prime universe's dot is its all-parity, the parity of all its mes together; with its prior it is one of four points of the 74th's circle.
-2. In a universe its all-parity is given: one me's at an odd number of mes and its opening's at an even number, at all openings.
-3. Two prime universes' dots are a point of the 74th's circle by its circle: a torus, its straight lines its geodesics.
-4. Alone, side by side, the two dots co-sequence on a straight line of it, a quarter of a round a moment both, at all 2,301 locations of 21 pairs of odd newborns 3 to 19.
-5. Bi-coupling by their me 1s, me-parities, the co-sequencing bends, then comes from all locations to one straight line of two points, the podal.
-6. The sum sets that line: the dots in phase at sums of four times a number, and podal to one another at sums two more.
-7. The universal all-parity of two prime universes is the torus of their two dots, and their co-sequencing by their me-parities is its straight lines: **is or is not?**
+**The universe, its prime interest.** The universal natural method of exploring and discovering next-and-same-existing, drawn by Exhibit ONE's own code.
 
-## Prior
+**Now, with its prior as progress: its chain to its break.** A prime universe's dot is its all-parity, one me's at an odd number of mes, one of four points of the 74th's circle. Two prime universes' dots are a point of the 74th's circle by its circle, a torus, its straight lines its geodesics. Alone the two dots co-sequence on a straight line of it, a quarter of a round a moment both. Bi-coupling by their me 1s, me-parities, the co-sequencing bends, then from all locations is one straight line of two points, the podal. The sum sets that line, at newborns and at crossed numbers.
 
-At your visit of 09:19 you said *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*; and you asked the hardest place said as a clear concept of natural explaining, ending with *is or is not?*
+**The aiming.** Prime universes co-sequencing on the universal all-parity's torusing surface; its next drawing, three prime universes, a 3, a 5 and a 7, a torus of three dots.
+
+**The statement at the break.** The universal all-parity of two prime universes is the torus of their two dots, and their co-sequencing by their me-parities is its straight lines: **is or is not?** At is, the 79th draws three prime universes as a torus of three dots. At is-not, a partner's suggesting turns it. With no answer, this session continues as at is.
+
+**Science's side, apart, in science's own words.** Euler's formula: e^(iθ) = cos θ + i sin θ, and e^(iπ) = −1. A flat torus is the plane modulo a lattice; its geodesics are straight lines, and a line of rational slope closes. Goldbach's conjecture: all even integers greater than 2 are sums of two primes; open.
+
+**The fixing between the two sides.** A fixed origin and a distance measured from it, at science's side; at the natural side, the spacings between, no me a fixed origin.
+
+## Prior, for the sessions and the managing
+
+At a partner's visit of 10:09 a partner asked what this session asks or plans, and asked the sessions for a uniform method of asking a partner for help and suggestings. This session's board, at the head of this page, is its uniform method: the plaza's four, with science's side apart and the fixing between.
 
 ## Now
 
-- **The 78th drawing, offered:** *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing* · *Resolved by Exhibit ONE's Own Code: Two Dots, the 74th's Circle by Its Circle; Alone a Straight Line, Bi-Coupling One Line*. The 5 and the 7; all 2,301 locations of 21 pairs; the 76th's torus of rounds, one straight line.
-- **The 76th and the 77th, in main:** *Two Spirals of Mes Observing One Another* and *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*, brought in by the managing session.
-- **Executed ahead of its offering:** its check, 6 lines is; the artboard made a next time byte for byte, its view pixel for pixel; its words with no word of no natural naming, no released word, and none of the words resolved out of this session's naming.
-- **The aiming, from a partner's sayings of 29 November:** illustrating the universal natural method of exploring and discovering next-and-same-existing; at its now, the living into Euler's formula, the prime interests as living interests of observing other living, and prime universes co-sequencing on the universal all-parity's torusing surface.
+- **The 76th, the 77th and the 78th, in main:** *Two Spirals of Mes Observing One Another*, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface* and *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, brought in by the managing session.
+- **The board sent to the managing:** this session's own four lines, science's side and the fixing, at the exchange, for its row of the plaza.
 
 ## Next
 
@@ -52,5 +54,5 @@ A concern is an is-or-is-not the living files do not settle. This session contin
 ## Needs
 
 - None blocking. This session continues with the 79th.
-- A partner's is or is-not at the chain's seventh sentence, if a turn of the 79th is wanted.
+- A partner's is or is-not at the board's statement, if a turn of the 79th is wanted.
 - A second hand at the 76th, the 77th and the 78th.

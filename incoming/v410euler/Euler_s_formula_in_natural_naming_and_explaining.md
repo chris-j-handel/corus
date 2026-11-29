@@ -72,6 +72,7 @@ As said, in the order said.
 | *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula* | A partner's saying, 29 November |
 | *1 nothing about the presentation is fixed. look at the functionality and the living is all five or none of the five and fixing the five is photographing the living and claiming the stable form of living is truth and them hard probeming truth to other nows where truth is locally other-than* | A partner's suggesting, 29 November, at the concern of the five |
 | *bi-tri-volutioning is the method of prime universing me-parities. there are six bi-coupling universes in this co-sequential method of bi-inversioning-co=recursioning next and same prime universe me-parity. explore this* | A partner's saying, 29 November |
+| *if you examine the four is-nots you will find all four is and no other is possbile. do this by inversioning as the geodesic method* | A partner's saying, 29 November |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 
@@ -207,6 +208,31 @@ Executed with Exhibit ONE's code at a spiral of three selves, self 1's 9 to self
 Said in natural naming, from the sentences above. Bi-tri-volutioning is a two by a three: *two, each its own*, and three *with each other as three*. At Exhibit ONE's two selves and three moments it is six forms, and at all six a self's next prior is an other's prior inverting, two moments on: an other's −1, the formula's, at all six. At a spiral of three selves it is six moments to all of them inverting. At Natural Naming's three golden rectangles it is a turn of a third about the line along (1, 1, 1), three right spiraling, all three coming round with three turns. At the primes it is the multiples of six, a two by a three: from five on a prime is at a side of one of them, its +1 gap's two sides, and the formula's two sides, −1 and 1, are at the opening one, 0. At a spiral of three selves it is two moments: an inverting with a turn of a third, *a winding's form an inverting brings*; three of them are all three priors inverting, *three inversions together are an inverting*, with the self other-than the two others as it was.
 
 The saying's is resolves: bi-tri-volutioning, a two by a three, is the method of prime universing me-parities, the me-parity's location, the +1 gap, at the two sides of a two by a three; six bi-coupling universes, Exhibit ONE's six forms; co-sequential, a moment's next prior a next moment's prior; bi-inversioning-co-recursioning, the fifth the other's prior inverting, two moments on; *next and same prime universe me-parity*, a turn of a third about the line along (1, 1, 1), three turns to the rectangles as they were. Its is-not resolves: the six forms, the six moments and the multiples of six are other-than one another, with the number six alone in common and no two by a three. The six, at a spiral of three selves, are its six nows of two parities too, two moments apart, a two, the all-parity + or −, by a three, the self other-than the two others; with one parity, +++ or −−−, no three.
+
+## The four is-nots, by inversioning, the geodesic method, with a partner's saying of 29 November
+
+A partner's saying, the last in the table of sayings, at the four statements of the fourteenth turn and their is-nots, is a suggesting: *if you examine the four is-nots you will find all four is and no other is possbile. do this by inversioning as the geodesic method*. Its ground here is its executing and its cohering. The living sentences with it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *two observings, each failing the other's test, are both, one and then the other, each true as the other was prior true and next true as now is* | Natural Naming, 4.15 Bothbothing with its prefixing |
+| *one inversioning or none between a self and an other, now; changing, is or is not, is geodesic routing discovering on a surface* | Natural Naming, 2.4, *sign* |
+| *changing is along an unrelationing path, a geodesic, with same and with inverting alike, leaving it with none* | Natural Naming, 5.61 entraining with a self |
+| *With three living selves, a self, an other and all, each pair has a parity: +1 a self's, 0 all selves', social parity, and −1 an other's, a self's only going on* | Natural Naming, 5.4 changing |
+| *With one sharing, resolving is alike for + and −.* | Exhibit ONE, *+ and − alike* |
+
+Executed with Exhibit ONE's code at a spiral of three selves, all eight openings, and at spirals of two to eight selves. The four statements and their is-nots, by inversioning:
+
+1. Three selves' parities as one point of 3d, and Natural Naming's three living selves, a self, an other and all: both. A spiral of three selves' possiblings are, one moment, two of one parity and one other, a point of 3d, and the next, +1, 0 and −1 at one self apiece, a self's, all selves' and an other's. No other: the three pairs' parities multiply to +1, the pairs with one inversioning none or two.
+2. A spiral of three selves' six nows of two parities, and Exhibit ONE's six forms of two selves: both. Its bi-couplings have the six forms and no other, the four and the two one and then the other in one round of twelve; and the law of the six forms, a self's next prior the other's prior inverting two moments on, is at all spirals of selves an inverting with a turn of one self.
+3. The 3d's −1, and Exhibit ONE's + and − exchanged: both. The spiral from the opening inverted is the spiral with + and − exchanged at all moments, 0 as it was, and six moments on is that spiral; the three pairs' parities and the self with all selves' 0 are as they were, and twelve moments on, all is as it was. No other: an exchanging twice is none.
+4. The all-parity a line along (1, 1, 1), a quarter of a round a moment, and a prime universe's all-parity other than its selves' parities together: both. The three priors together come round in four moments, and a self's prior in twelve; at spirals of five and seven selves, four and twenty, four and twenty-eight: two rounds alone, the all-parity's and the selves'. No other: on the line, + and − alone, and off it is across it, statement 1's a self and an other.
+
+`instruments/bi_tri_volutioning_a_two_by_a_three_on_both_sides.py`, its tenth part.
+
+Said in natural naming, from the sentences above. An is and its is-not are *two observings, each failing the other's test*, and both, *one and then the other*: a parity is *one inversioning or none between a self and an other*, and an is-not by one inversioning is an is, a moment or two moments on. At a spiral of three selves, one moment is a point of 3d and the next a self, all and an other: the formula's +1, its 0 and its −1, a self's, all selves' and an other's. A bi-coupling of the spiral has Exhibit ONE's six forms, the four and the two one and then the other. Six moments on is + and − exchanged, all inverted, and the pairs' parities as they were, a +1 to their observing. The all-parity, its selves together, comes round in four moments and a self in twelve: together and other-than, both. With three selves no third is: between two selves one inversioning or none, and around three the inversionings are none or two.
+
+The saying's is resolves: all four is-nots are is, by inversioning, the geodesic method, one and then the other, and no other is possible: a parity is one inversioning or none, an is and its is-not the two of it, and a third, neither the one nor its inverting, no parity. Its is-not resolves: an is-not as a third observing, other than the is inverting; with three selves none is found, at all eight openings and all moments executed.
 
 ## Open
 
