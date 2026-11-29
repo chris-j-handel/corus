@@ -1,14 +1,14 @@
 """v410illustrating · the prime interests in the illustrating: an interest a row, and its drawing.
 
 Usage, from the repository's root:
-  python3 -I incoming/v410illustrating/instruments/the_prime_interests_in_the_illustrating.py . [--lay]
+  python3 -I incoming/v410illustrating/instruments/the_prime_interests_in_the_illustrating.py . [--lay] [--tables]
 
 A partner's saying of 28 November: find all the possible cohering with the primes' interests, with nothing of the
 primes' interests not in the illustrating; and for what is not in the work, ask for ideas. This instrument opens
-v408primes' table of the 63 interests and the words of all 71 drawings, the 56 and this session's fifteen, and says
+v408primes' table of the 63 interests and the words of all 72 drawings, the 56 and this session's sixteen, and says
 of an interest its standing in the illustrating, one of five:
 
-  drawn, in a reduced drawing          a drawing of the 59th to the 71st says the interest's own thing, by its numbers
+  drawn, in a reduced drawing          a drawing of the 59th to the 72nd says the interest's own thing, by its numbers
   drawn, in a drawing of the 56        a drawing of the 56 says it by its numbers, and a reduced drawing gathers that drawing
   its surface drawn                    a drawing draws the form the interest is of, and not the interest's own sentence
   named in the 42nd's form alone       the 42nd drawing's table of the prime resolving form names it, and no drawing draws it
@@ -17,7 +17,8 @@ of an interest its standing in the illustrating, one of five:
 The standing of an interest is this session's judging, and said as judged. What is executed: the table is 63 rows; a
 drawing named for an interest says the words given for it, in its own text; and the five standings are all 63.
 
-With --lay it writes one table in this session's folder. Do no harm: it opens v408primes' table and the drawings,
+With --lay it writes one table in this session's folder. With --tables it says the five standings as five tables, for
+this session's page, and writes in no file. Do no harm: it opens v408primes' table and the drawings,
 and writes in none of them. It resolves no interest, and alters no standing of the prime table.
 """
 import csv, importlib.util, re, sys
@@ -34,17 +35,17 @@ MAP = {
  4: (B, [52, 65], "even, odd, even: all me-parities past 2 are odd, the 52nd", "", [(52, r"me-parities past 2")]),
  5: (C, [64, 71], "two primes, one torus; two newborns multiplied, 121, 143, 169, 187 and 209", "a crossing's two primes found from the crossing alone", [(64, r"Two Primes, One Torus"), (71, r"two newborns multiplied")]),
  6: (A, [63, 71], "silent to its square; under the next newborn's square an open cell is a newborn", "", [(71, r"[Ss]ilent to its square"), (71, r"under 121")]),
- 7: (D, [42], "", "a prime seen across by its own round, all its mes multiplied: an idea asked", [(42, r"Wilson")]),
+ 7: (A, [72], "a cell and its other across, multiplied a 1: all the cells multiplied are a prime's −1, and 0 at a crossed number past 4", "", [(72, r"all the cells multiplied are a prime's −1")]),
  8: (C, [64, 71], "a universe's numbers, the between by the two added; two about one centre, the centre's square less 1", "a prime seen by its one between alone", [(71, r"by the two added"), (64, r"less 1")]),
- 9: (E, [], "", "a prime seen by its tree of primes to 2: an idea asked", []),
- 10: (E, [], "", "a prime seen in few moments: an idea asked", []),
- 11: (D, [42], "", "a crossing passing as a prime: an idea asked", [(42, r"pseudoprimes")]),
- 12: (D, [42, 48], "", "a stepping round a prime, at a part of p less 1: an idea asked; the 48th draws a number by itself round a prime", [(42, r"Fermat's little"), (48, r"a number by itself, round a prime")]),
- 13: (D, [42], "", "a doubling passing all cells round a prime: an idea asked", [(42, r"Artin")]),
- 14: (C, [69], "a doubling of wires, its −1 all wires on: 3, 15 and 255", "a prime one less than a doubling: 3, 7, 31 and 127", [(69, r"its −1"), (42, r"Mersenne")]),
+ 9: (A, [72], "59's tree of primes to 2: 58 is 2 by 29, 28 is 2 by 2 by 7, 6 is 2 by 3", "", [(72, r"59's tree of primes to 2")]),
+ 10: (A, [72], "round a crossing of two odd primes four cells are their own other: 1, 4, 11 and 14 round 15; round a prime, two", "the halving that finds them", [(72, r"four cells are their own other")]),
+ 11: (A, [72], "341 is 11 by 31: a doubling's round at it is 10, a part of 340; its cells multiplied are 0", "", [(72, r"a crossing passing as a prime by doubling")]),
+ 12: (A, [72], "across, a doubling's round is a part of the prime's prior: 10 of 10 round 11, 3 of 6 round 7", "", [(72, r"a part of the prime's prior")]),
+ 13: (A, [72], "a doubling passes all the cells at 9 of the sixteen odd primes of the names, and a part at 7", "with no last is a field's open asking, and no drawing says it", [(72, r"all the cells, or a part")]),
+ 14: (A, [69, 72], "a prime one less than a doubling, 3, 7, 31 and 127: its round across its doublings; 11 doublings less 1 is 23 by 89", "with no last is a field's open asking", [(72, r"a prime one less than a doubling")]),
  15: (D, [42], "", "a number whose parts add to its double, 6 and 28: an idea asked", [(42, r"perfect")]),
- 16: (A, [69], "a doubling of wires and its +1: 3, 5, 17, 257 and 65537, and at 32 wires 641 by 6700417", "the 17-sided figure is named in the 42nd alone", [(69, r"641 by 6700417"), (69, r"five primes of a doubling's \+1")]),
- 17: (D, [42], "", "a doubling closing round a prime's own square: an idea asked", [(42, r"Wieferich")]),
+ 16: (A, [69, 72], "a doubling of wires and its +1: 3, 5, 17, 257 and 65537, and at 32 wires 641 by 6700417; its round across a doubling", "the 17-sided figure is named in the 42nd alone", [(69, r"641 by 6700417"), (69, r"five primes of a doubling's \+1"), (72, r"one more than a doubling's doubling")]),
+ 17: (A, [72], "round a prime's own square a doubling's round is the prime's by the prime; to 10,000 the prime's own round at 1,093 and 3,511 alone", "", [(72, r"a doubling round a prime's own square")]),
  18: (A, [61, 63, 71], "rows of 30, eight mes a row; cones of 30 to 120; a seam of 24 under a seam of 30", "", [(71, r"rows of 30, eight mes a row"), (63, r"seam of 24"), (61, r"120")]),
  19: (A, [65, 71], "a me-parity past 3 is a seam of six's +1 or its −1, four and four in a row of 30", "", [(65, r"seam of six's \+1 or its −1"), (71, r"seam of six's \+1 or its −1")]),
  20: (A, [63], "a me-parity's square on the co-linear, one on from a seam of 24", "", [(63, r"one on from a seam of 24")]),
@@ -79,18 +80,18 @@ MAP = {
  49: (A, [66], "a number's living parity, a + or a −; at 210, 16 a − and 5 a +", "close to alike at all numbers: the 66th resolves neither", [(66, r"rows 49 and 61 are of this living parity")]),
  50: (C, [37, 66], "the living parity, stepped to a number", "the hypothesis said by the living parities added", [(66, r"living parity is a \+ or a −")]),
  51: (D, [42], "", "the hypothesis in other fields of numbers: an idea asked", [(42, r"hypothesis for pieces")]),
- 52: (E, [], "", "a number's own cell on a prime's round of multiplying: an idea asked", []),
+ 52: (A, [72], "a number's own cell across is its step: round 11 by a doubling, 7 is at the 7th", "", [(72, r"a number's own cell across is its step")]),
  53: (C, [71], "on a torus of 30 by 7, the row at 1 of 7: newborns one past a crossing of 7", "one past a crossing of a prime, with no last", [(71, r"a row a cell of 7")]),
  54: (E, [], "", "curves round a prime: an idea asked", []),
  55: (E, [], "", "the largest known me-parity: an idea asked", []),
- 56: (C, [43, 64, 71], "a winding by +1 numbers all the cells of a torus, a number a cell", "a determined path passing a whole seam evenly, by multiplying", [(71, r"winding by \+1 numbers all 210 cells"), (43, r"thirty steps reach 0")]),
+ 56: (A, [72], "a path of 3 mes, a next me either but not both of two priors, passes all 7 cells of 3 binaries but the all-0", "", [(72, r"either but not both of two priors")]),
  57: (B, [46, 63], "n by n and n and 41: forty primes, and at 40 it is 41 by 41, the 46th", "", [(46, r"at 40 it is 41 by 41")]),
  58: (E, [], "", "a number as the code of a sequence, by its primes multiplied in: an idea asked", []),
  59: (D, [42], "", "the 13 and the 17 of a living thing's years: an idea asked", [(42, r"cicadas")]),
  60: (C, [41, 60], "a cube of 4, the 41st", "three of four in a cube, sixty-four, and their parities", [(41, r"a cube of 4")]),
  61: (A, [66, 71], "past the window a seam's torus says a cell between, and not its living parity", "the 66th resolves neither", [(66, r"Past the window a seam's torus says a cell between, and not its living parity"), (71, r"two newborns multiplied")]),
  62: (A, [56, 63, 71], "a newborn priming a surface: rows of 30, a cell in its copies, one crossed", "", [(71, r"one crossed"), (56, r"field's sieve, with a wheel")]),
- 63: (E, [], "", "a me-parity giving a larger one its own proving: an idea asked", []),
+ 63: (A, [72], "a me-parity transmitting across to a larger one: 2 to 3 to 7 to 29 to 59, its giver by a number and 1", "", [(72, r"a me-parity transmitting across to a larger one")]),
 }
 
 def text_of():
@@ -100,6 +101,21 @@ def nth(n): return f"{n}{'th' if 10 < n % 100 < 14 else {1: 'st', 2: 'nd', 3: 'r
 def join(xs, last="and"):
     xs = [str(x) for x in xs]
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + f" {last} " + xs[-1]
+
+def tables(rows, k):                                                          # the five standings as five tables, for this session's page
+    def ds(v): return ", ".join("the " + nth(x) for x in v) if v else "none"
+    out = []; by = Counter(v[0] for v in MAP.values())
+    for st, title, wide in ((A, "## 1 Drawn, in a reduced drawing", 4), (B, "## 2 Drawn, in a drawing of the 56, and gathered", 4), (C, "## 3 Its surface drawn, and its own sentence not", 5),
+                            (D, "## 4 Named in the 42nd's form alone", 3), (E, "## 5 In no drawing", 3)):
+        out += [f"{title}: {by[st]}", "", {4: "| Row | The field's words | Its drawings | What is drawn |", 5: "| Row | The field's words | Its drawings | What is drawn | What is not drawn |",
+                                             3: "| Row | The field's words | The idea asked |"}[wide], "|" + "---|" * wide]
+        for r in range(1, 64):
+            s_, dr, drawn, not_, _ = MAP[r]
+            if s_ != st: continue
+            f = rows[r][k[2]]
+            out.append(f"| {r} | {f} | {ds(dr)} | {drawn}{'; ' + not_ if not_ else ''} |" if wide == 4 else f"| {r} | {f} | {ds(dr)} | {drawn} | {not_} |" if wide == 5 else f"| {r} | {f} | {not_} |")
+        out.append("")
+    return "\n".join(out)
 
 def checks(root):
     root = Path(root).resolve(); lines = []
@@ -112,7 +128,7 @@ def checks(root):
     def words_of(n):
         if n not in T: T[n] = text(root, n)
         return T[n]
-    line("is", all(len(words_of(n).split()) > 20 for n in range(1, 72)), "the words of all 71 drawings are opened: the 56, and this session's fifteen, the 57th to the 71st")
+    line("is", all(len(words_of(n).split()) > 20 for n in range(1, 73)), "the words of all 72 drawings are opened: the 56, and this session's sixteen, the 57th to the 72nd")
     missing = [(r, n, pat) for r, (_, _, _, _, ev) in MAP.items() for n, pat in ev if not re.search(pat, words_of(n))]
     said = sum(len(ev) for _, _, _, _, ev in MAP.values())
     line("is", not missing, f"a drawing named for an interest says the words given for it, in its own text: {said} sayings in {len({n for v in MAP.values() for n, _ in v[4]})} drawings"
@@ -133,8 +149,9 @@ def checks(root):
     return lines, dict(rows=rows, keys=k, by=by, order=order)
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--lay"]; root = Path(args[0] if args else ".").resolve()
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]; root = Path(args[0] if args else ".").resolve()
     lines, own = checks(root)
+    if "--tables" in sys.argv: print(tables(own["rows"], own["keys"])); sys.exit(0)
     for kind, words_ in lines: print(f"{kind:<8}{words_}")
     if "--lay" in sys.argv and not [1 for a, _ in lines if a == "is-not"]:
         out = HERE.parent / "The_prime_interests_an_interest_a_row_its_standing_in_the_illustrating.csv"; k = own["keys"]
