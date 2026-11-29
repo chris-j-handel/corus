@@ -93,6 +93,13 @@ main { overflow-y: auto; min-height: 0; padding: 20px clamp(16px, 4vw, 44px) 48p
 .facts li.open { background: var(--ahead-wash); border-color: transparent; color: var(--ahead); }
 .facts li button { border: 0; background: transparent; padding: 0; cursor: pointer; text-decoration: underline; }
 .adding { margin: 10px 0 0; font-size: 13px; color: var(--quiet); }
+.naming { margin: 12px 0 0; font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+.naming b { color: var(--prior); font-weight: 600; }
+.naming button { border: 0; background: transparent; padding: 0; cursor: pointer; text-decoration: underline; }
+.naming .thread { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+.naming .thread button { text-decoration: none; border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; background: var(--paper); }
+.naming .thread i { color: var(--quiet); padding: 4px 0; }
+.found { margin: 10px 0 0; padding: 8px 12px 8px 28px; font-size: 13px; background: var(--ahead-wash); color: var(--ahead); border-radius: 6px; }
 .note { max-width: 760px; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--quiet); font-size: 13px; }
 .note p { margin: 0 0 6px; max-width: 65ch; }
 @media (max-width: 760px) {
@@ -124,7 +131,7 @@ main { overflow-y: auto; min-height: 0; padding: 20px clamp(16px, 4vw, 44px) 48p
     <div class="walk" id="walk"><p class="none">Opening the register.</p></div>
     <div class="note">
       <p>A link is found by a name's letters alone: from a sentence to the row naming a name it says. Its cohering is a session's and a partner's.</p>
-      <p>A step's name is its word in bold in its own sentence. A word of a step's sentence that its line of Adding says it adds is shown as not yet in bold: a suggesting.</p>
+      <p>A step's name is a word of its own sentence, chosen from its threads back and forward. A word not yet in bold is a suggesting. What the naming finds at a step is shown with it, for resolving or dissolving.</p>
       <p>The lines of both and Exhibit THIRTY's steps are two sequences not yet one. A link from one to the other is shown as across.</p>
       <p>Made from the set by one instrument, and made again at a turn. No hand writes a link here.</p>
     </div>
@@ -161,7 +168,7 @@ function merged(pairs) {             // [[id, name], ...] -> one entry a row, it
 
 function card(id, by) {
   const r = byId[id]; if (!r) return "";
-  return `<button class="card" data-go="${esc(id)}"><span class="pl">${esc(label(id))}</span><span class="tx">${marks(r.s)}<span class="by">${esc(by)}</span></span></button>`;
+  return `<button class="card" data-go="${esc(id)}"><span class="pl">${esc(label(id))}</span><span class="tx">${marks(r.sb || r.s)}<span class="by">${esc(by)}</span></span></button>`;
 }
 
 function band(kind, title, hint, entries, limit) {
@@ -193,12 +200,18 @@ function show(id) {
   if (r.af) facts.push(`<li>its place among the steps: after <button data-go="T${r.af}">step ${r.af}</button></li>`);
   if (r.n) facts.push(`<li>${r.n} ${r.n === 1 ? "note" : "notes"} gathered at it</li>`);
   for (const k of (r.q || []).slice(0, 14)) facts.push(`<li class="open">${esc(k)}: no row names it</li>`);
+  const HOW = { "in bold": "its word in bold", "at Adding": "the word of the sentence its line of Adding says", "by its threads": "chosen by its threads alone" };
+  const naming = r.nm ? `<p class="naming"><span>Its name: <b>${esc(r.nm)}</b>, ${HOW[r.nh] || ""}${r.nh !== "in bold" ? ", not yet in bold" : ""}.</span>
+      <span>${r.ne === id ? "Its name enters here." : `A same-named sentence: its name enters at <button data-go="${esc(r.ne)}">${esc(label(r.ne))}</button>.`} Said at ${r.ns} steps.</span>
+      <span class="thread">${r.tb ? `<button data-go="${esc(r.tb)}">← its thread back, ${esc(label(r.tb))}</button>` : "<i>no thread back</i>"}${r.tf ? `<button data-go="${esc(r.tf)}">its thread forward, ${esc(label(r.tf))} →</button>` : "<i>no thread forward</i>"}</span></p>` : "";
+  const foundHere = (r.f || []).length ? `<ul class="found">${r.f.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
   const withMost = (r.w || []).map(([names, to]) => [to, "with " + names]);
   document.getElementById("walk").innerHTML =
     band("prior", "Prior linkings", "the rows naming a name it says", prior) +
     (ahead.length ? band("ahead", "Said ahead of its naming", "", ahead) : "") +
     `<section class="sentence"><p class="where"><b>${esc(label(id))}</b><span>${esc(TIER_SAYS[r.t])}</span><span>${esc(r.g)}</span></p>
-      <blockquote>${marks(r.s)}</blockquote>
+      <blockquote>${marks(r.sb || r.s)}</blockquote>
+      ${naming}${foundHere}
       ${r.ad ? `<p class="adding">Adding: ${esc(r.ad)}</p>` : ""}
       ${facts.length ? `<ul class="facts">${facts.join("")}</ul>` : ""}</section>` +
     (withMost.length ? band("across", "The sentences of ONE to SIX it is with most", "a suggesting of its place", withMost) : "") +
@@ -247,7 +260,8 @@ function go(id, keepList) {
   current = id;
   if (changed || !keepList) { tiers(); if (!document.getElementById("find").value.trim()) list(); }
   show(id);
-  document.querySelector("main").scrollTo({ top: 0 });
+  const at = document.querySelector(".sentence");
+  if (at) at.scrollIntoView({ block: "center" });
 }
 
 document.addEventListener("click", e => {
