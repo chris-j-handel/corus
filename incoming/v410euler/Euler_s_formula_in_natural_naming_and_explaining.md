@@ -72,5 +72,5 @@ As said, in the order said.
 
 Only what the living files leave open is here.
 
-- Adding and multiplying, along and across. Co-Chaining Logic Registry, φ and primes: “*adding two numbers is across and multiplying them along.*” A partner's word, as the managing records it: the +1 along and multiplying across. Exhibit ONE, its names: “*Along is with 9-next-co-discovering and 17-next-existing, odd, their roots discovering and existing.*”
+- Multiplying, along or across. Natural Mathematics, Two moves, and two generators: “*adding across and multiplying folding along*”; Co-Chaining Logic Registry, φ and primes: “*adding two numbers is across and multiplying them along.*” A partner's word, as the managing records it, of the primes' naming: the +1 along and multiplying across. The +1, a next, is along by Exhibit ONE's own names: “*Along is with 9-next-co-discovering and 17-next-existing, odd, their roots discovering and existing.*” Adding two numbers together, across, is another form, and both are in the living files; multiplying waits for a partner's word.
 - The natural resolving of the formula is the partner's to find. Then its cohering is verified: this page beside the math side, through the bridge table and nowhere else.
