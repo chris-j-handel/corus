@@ -138,7 +138,7 @@ The second the same is of four kinds in the table: the same cell, a me again, th
 | 56 R | a loop's maker and the round | is, by a loop: row 13's line |
 | 57 R | a formula of newborns | no two found |
 | 58 R | a number as a code, by row 2 | no two found |
-| 59 R | 13 and 17, meeting at 221, the living bi-coupling | is: line 7 |
+| 59 R | 13 and 17, at one cell at 221, the living bi-coupling | is: line 7 |
 | 60 R | 4 by 4 by 4, a me again and a next | by the naming alone |
 | 62 R | a newborn's line newly crossing at the newborn by the same newborn | is, co-chained: line 4 |
 

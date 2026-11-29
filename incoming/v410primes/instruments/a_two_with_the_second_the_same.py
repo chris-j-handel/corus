@@ -83,14 +83,14 @@ six = all(newborn(n * n + n + 41) for n in range(40)) and 40 * 40 + 40 + 41 == 4
 line(6, six, "row 21: a cell by the cell, with the cell and 41 added, is a newborn at the cells 0 to 39; at 40 the number "
      "is 41 by 41, a me again; and 4 of the number is an odd me again with 163 added")
 
-# 7. Row 59: 13 and 17 meet at the living bi-coupling.
+# 7. Row 59: 13 and 17 at one cell, the living bi-coupling.
 def meet(a, b):
     return a * b // gcd(a, b)
 
 
 seven = meet(13, 17) == 13 * 17 == 221 and all(meet(13, c) == 13 * c and meet(17, c) == 17 * c for c in range(2, 13))
-line(7, seven, "row 59: 13 and 17 meet at 221, the living bi-coupling of the two; and with a round of 2 to 12, a meeting "
-     "is at the round by 13, and by 17")
+line(7, seven, "row 59: 13 and 17 are at one cell at 221, the living bi-coupling of the two; and with a round of 2 to "
+     "12, the one cell is at the round by 13, and by 17")
 
 # 8. Row 25: one fixed cell of a round; a joining line crosses one cell.
 eight = True
