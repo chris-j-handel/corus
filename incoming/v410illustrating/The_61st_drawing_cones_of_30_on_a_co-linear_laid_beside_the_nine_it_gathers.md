@@ -7,7 +7,7 @@ Incoming · v410illustrating · 27 November 2026 · the 61st drawing, the third 
 ## In one minute
 
 - **One drawing for the third figure.** The 9th to the 17th drawings are one figure's nine: four cones of 30 on one line, 0 to 120, a me-now podaling on them, and the sixteen names on a pair of cones. The 61st says the figure in one drawing.
-- **Its title and its subtitle:** *Cones of 30 on a Co-Linear* · *Podaling a Me-Now about a Seam of 30, to Its Next Universe*. Its title is the figure's candidate; its subtitle is said again with the seam of 30, this session's composing.
+- **Its title and its subtitle:** *Cones of 30 on a Co-Linear* · *Podaling a Me-Now about a Seam of 30, to Its Next Universe*. Its title is the figure's candidate; its subtitle is a next saying, with the seam of 30, this session's composing.
 - **30 is a seam.** It is 2 by 3 by 5, and eight of its thirty cells are crossed by none: a cone's eight.
 - **The names at the me are at the seam's +1.** 1, 9 and 17 are at 1, 31 and 61. Two names of same-existing, the 8th and the 16th, are at its −1: 29 and 59.
 - **The nine are with 3745 words of their own together, and the 61st with 1272.**

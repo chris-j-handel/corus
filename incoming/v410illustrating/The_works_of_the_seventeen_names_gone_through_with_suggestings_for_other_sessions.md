@@ -71,4 +71,4 @@ From the repository's root, the paths as this folder's other instruments say the
 
 `python3 -I incoming/v410illustrating/instruments/the_seventeen_names_works_and_the_registry_beside_the_illustrating.py . THE_ROOT_WITH_V408ILLUSTRATING THE_NEXT_VERSION`
 
-It executes two instruments of other sessions as their own usage says, and they write no file. With `--lay` it writes its one table again.
+It executes two instruments of other sessions as their own usage says, and they write no file. With `--lay` it writes its one table a next time.

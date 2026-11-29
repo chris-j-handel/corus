@@ -101,7 +101,7 @@ Composed by this session from the drawings' own sentences and the living files' 
 - **A word numbered is no sentence judged.**
 - **No drawing is made, and no drawing is written in.**
 
-## Said again on 27 November: concept for concept
+## A next saying on 27 November: concept for concept
 
 **A breaking of this session's own, and its restoring.** Part 1 of this page lays four living sentences word for word, a file beside a sentence. By a partner's word of the same day a word-for-word saying sets its wording as an authority, and with an authority a resolving is broken. No wording is an authority: a partner's, a session's, a field's, common speaking's or a living file's own. Part 1 is as it was laid. The four are said here concept for concept, in natural naming, their next open.
 
@@ -120,4 +120,4 @@ From the repository's root, the second path as this folder's other instrument sa
 
 `python3 -I incoming/v410illustrating/instruments/the_labels_of_all_56_drawings_by_exhibit_one_s_names_and_twelve_titles_and_subtitles.py . THE_ROOT_WITH_V408ILLUSTRATING`
 
-With `--lay` it writes the two tables again.
+With `--lay` it writes the two tables a next time.

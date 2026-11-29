@@ -90,7 +90,7 @@ A plan is a reply, and these are laid in no plan until an is of both.
 The opening figure is the known ground, all even, and the odd opens at a number of mes: the second drawing of the reduced set is the between from even to odd, with 37 a me among the seventeen primes 2 to 59. ( is-or-is-not? )
 
 - **Its is:** the 57th says on its own face that its ground is known and all even, and the second drawing is made as that between.
-- **Its is-not:** the odd is sought in the one triangle's own figure, and the 57th is made again for it.
+- **Its is-not:** the odd is sought in the one triangle's own figure, and the 57th is made a next time for it.
 
 ## To execute
 

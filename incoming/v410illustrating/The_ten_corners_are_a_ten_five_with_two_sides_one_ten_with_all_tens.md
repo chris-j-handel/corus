@@ -63,7 +63,7 @@ Concept for concept: a line is this session's saying of a living concept, and no
 
 - Its line of two tori of patches says the ten corners a ten, five lines with two ends, one ten with all tens.
 - Its flat laying of a torus is with a number, 1 to 5, at a line's two ends: on its upper row, and at the corner across the sphere on its middle row.
-- Its check executes it: 11 lines is now. Its artboard is laid again by its maker, and its view.
+- Its check executes it: 11 lines is now. Its artboard is laid a next time by its maker, and its view.
 - The 59th at its laying, with the line of no name, is in this session's offer at 343ee69.
 
 ## 7 What it is not
