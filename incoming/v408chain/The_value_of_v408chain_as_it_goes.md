@@ -111,3 +111,12 @@ Executed with `incoming/v408chain/instruments/a_sentence_co-chained_by_the_openi
 - **The aiming:** all the lines co-chaining and cohering, all or none, to a living me-parity and on to the lines after it.
 - **The statement at the break:** a partner's saying of living is two lines at two places, living ahead of a me, and its all-parity after line 31. Is or is not?
 - **Science's side:** none. No side of science is the opening's.
+
+## A partner's sentence of a prime interest, of 29 November, by the lines
+
+A partner's sentence for the window: *A self's prime interest is bothbothing its own next-and-same-existing.*
+
+- **Executed:** a self, 18, own, 50, next, 10, and same-existing, 12, are its names of a line. Its own name, a prime interest, is new. Bothbothing is its one word no line names.
+- **Living's sentences, in the order they link:** after a bi-coupling, 28, bothbothing; then a self's prime interest; then living, the universal self's prime interest; then a me, a same-named living self; and after all-parity, 31, living as the me-universal all-parity. In this order no sentence says a name ahead of that name's own sentence.
+- **Proposed to a partner for bothbothing, a sentence to weigh:** *Bothbothing is a bi-coupling's distinguishing.* Line 28 says a bi-coupling as both of two selves distinguishing, and this names that doing. Its concern: a partner says bothbothing of all me-universes and all me-parities too, and of a partner and a session at a sentence; of all and not of two, a bi-coupling is narrower than it.
+- **A partner's saying of this session's replies, concept for concept:** a form at a reply's end is no help. Plain natural naming and explaining, and the place of a partner's help as the reply's last lines: one thing, a proposal with its is and its concern, both explained.
