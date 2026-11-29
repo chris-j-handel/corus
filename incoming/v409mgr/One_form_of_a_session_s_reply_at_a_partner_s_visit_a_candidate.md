@@ -215,7 +215,7 @@ On that day v411illustrating laid its own page in the five heads, the leading co
 - **Prior is short.** It is the work's place at a partner's last visit. The whole way is in the session's pared page.
 - **Now says what is found, in the work's own names.** The conclusion leads. No file name, no number of things and no machinery word is in it: an offer and a check are for the line at the exchange.
 - **No sentence rests on a word.** A turn of the work is said by what was found.
-- **Needs says a thing only an other can open, plainly and apart.** Nothing waits, and the work goes on.
+- **A need names its who and its why.** It is a thing only an other can open: of whom it is, and the thing in the session's way. A thing the session can open itself is no need: the session does it. A need with no who is not said. A partner asked it of this session on 29 November, at a reply with two needs: the one was this session's own to do, and the other had no who. Nothing waits, and the work goes on.
 - **A view opens from the last one.** At a next visit, Prior is the last view's Next and its leading concern. Visit by visit the views co-chain, and a partner arriving at any session finds these five places.
 
 **A partner's learning comes to All or none at all.** The session lays it as a suggesting with its is and its is-not, and executes it.
