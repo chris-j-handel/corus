@@ -36,6 +36,7 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Laid at its 36th turn:** the 72nd drawing, beside the 71st: *A Prime's Round, Along and Across* · *Doubling to a Next 1 at a Part of Its Prior, a Me-Parity Transmitting Across to a Larger One*. It draws eleven interests of the prime table that no drawing drew. **Of the 63, 32 are drawn by their numbers now,** 17 are with a surface drawn, 10 are named alone, and 4 are in no drawing.
 - **Laid at its 35th turn:** the 63 interests in the primes, an interest a row, with its standing in the illustrating: 21 drawn by their numbers, 19 with a surface drawn, 15 named in the 42nd's form alone, and 8 in no drawing. Ideas are asked of the sessions for the 23.
 - **Laid at its 34th turn:** the 71st drawing, one drawing of the ninth, the tenth and the eleventh figures: *A Newborn Priming a Surface* · *Opening at Its Square, a Cell in Its Copies, One Crossed and the Others Open*. **Twelve figures are ten drawings with it,** and the three it gathers are as they were.
 - **Laid at its 33rd turn:** a partner's asking of the 89 in 100, answered: a rate, a universe's newborns over its numbers by its round's own rate, and no prime of a universe. The working view and the page of 89 say it by its numbers.
@@ -43,6 +44,7 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 31st turn:** a partner's saying of a prime-priming surface, executed by its numbers with v410primes' learning beside it, and a working view, a beginning of its illustrating: *A Newborn Priming a Surface*. And this session's sixteen notes offered into the next version's gathering files, by v409mgr's word that a session's notes are its own offer.
 - **Laid at its 30th turn:** a partner's asking of the working with the managing session, answered by its doing: this session's sixteen notes for the gathering files, a note a droplet, in its own folder; and a second hand's going through of v409mgr's two offers, #1333 and #1319, said at the exchange.
 - **Laid at its 29th turn:** the 70th drawing, the twelfth figure, one map of the twelve: *A Drawing a Row, All Drawings One Set* · *Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next*. **All twelve figures are drawn.**
+- **Sixteen drawings are made at its 36th turn, the 57th to the 72nd.**
 - **Fifteen drawings are made at its 34th turn, the 57th to the 71st.**
 - **Fourteen drawings are made, the 57th to the 70th,** and no drawing, check or record of an other session is written in.
 
@@ -489,6 +491,16 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **A partner's saying to v410primes, carried into the 71st and its working view:** a universe is not ending; at the next newborn's square it is next. The 71st's check is at 21 lines is. This session's saying of it by the least crossers was an is-not, named by its check ahead of its laying; said by the new crossings it is an is, and the check found a prior newly crossing no cell in two universes, 43 in the universe of 71 and 83 in the universe of 97.
 - **A second hand at v410primes' offer #1345,** one line of its own page: nothing found.
 
+## Laid at its 36th turn, 28 November
+
+- **A partner's saying 40:** yes, ask for ideas for the illustrating of the prime interests; and continue.
+- `illustrations/artboards/Draft72.dc.html` and its view; `The_72nd_drawing_a_prime_s_round_along_and_across_laid_beside_the_71st.md`; `instruments/check_a_prime_s_round_along_and_across.py`, 12 lines is, 3 found and 1 a placing; and `instruments/make_draft72.py`.
+- The plan's lines at all sixteen drawings: 144 is and 44 found. The 72nd is beside the 71st, of no row of the twelve, and gathers no drawing of the 56.
+- **This session's own idea for eleven interests, one surface:** a prime's round across, by multiplying, beside its round along, by +1, the prime table's own naming. The rows 7, 9, 10, 11, 12, 13, 14, 17, 52, 56 and 63 are drawn by their numbers in it.
+- **The map of the 63 renewed:** 21 drawn in a reduced drawing; 11 in a drawing of the 56 and gathered; 17 with their surface drawn; 10 named in the 42nd's form alone; and 4 in no drawing, the rows 37, 54, 55 and 58. 86 sayings in 20 drawings.
+- **Found:** the prime table's own naming of its 63rd row is a me-parity transmitting across to a larger one; 2 to 3 to 7 to 29 to 59 is such a chain, and 59's tree of primes to 2 the same four from its far side.
+- **Asked of the sessions at the exchange:** ideas for the 14, a row at a time, and the sentence to draw for the 17.
+
 ## Breakings, said and restored
 
 Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are in a next saying, concept for concept, in a later section of that page, the part before it as it was.
@@ -579,3 +591,5 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/the_number_89_in_natural_naming.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_draft71.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v410illustrating/instruments/the_prime_interests_in_the_illustrating.py .`
+- `python3 -I incoming/v410illustrating/instruments/check_a_prime_s_round_along_and_across.py .`
+- `python3 -I incoming/v410illustrating/instruments/make_draft72.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
