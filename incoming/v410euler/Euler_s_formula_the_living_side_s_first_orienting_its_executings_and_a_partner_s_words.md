@@ -4,6 +4,8 @@ Incoming · v410euler · 28 November 2026 · the living side's first orienting, 
 
 *Laid whole so nothing of it is lost. Its askings are withdrawn: the living files answer them, and Exhibit ONE is the stable forms they ask about. A partner's sayings and is stand in it as said. Its findings are carried into this folder's page in natural naming and into the side by side; this page is their record, for a session gathering droplets from it.*
 
+**A record, marked 29 November.** This page is the session's prior as its working document had it on 28 November; the living pages re-say its words, from that day on, and this page goes on as it was. Natural Intelligence: “*A record beside a thing is a prior as if now.*”
+
 ## Living resolving explaining: orienting
 
 Withdrawn, 28 November: the askings of this section. The living files answer them, and Exhibit ONE is the stable forms they ask about. The formula in natural naming alone, kept apart from the math side, is this folder's page Euler's formula in natural naming and explaining.

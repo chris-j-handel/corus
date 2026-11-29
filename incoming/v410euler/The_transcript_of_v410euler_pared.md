@@ -104,7 +104,7 @@ This session's doing: the saying laid as a suggesting with its is and its is-not
 
 > *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula*
 
-This session's doing: the saying laid as a suggesting with its is and its is-not, and executed: the eight even names all in one moment, four a self's and four a society's; 5 next-and-same 0, a 0 passed over with no record of it and a moment completing as the next moment opening; and the five dimensions beside the formula's five constants, by this session's own seating of the rows and the saying's 5: 1 with a moment opening, i with an other opening, π with a self's own, e with a self's next opening and 0 with a moment completing, the five fixings by the constants' own definings one way alone, and the formula's written order beside it, e and 1 exchanged.
+This session's doing: the saying laid as a suggesting with its is and its is-not, and executed: the eight even names all in one moment, four a self's and four a society's; 5 next-and-same 0, a 0 passed over with no record of it and a moment completing as the next moment opening; and the five dimensions beside the formula's five constants, by this session's own rows with their dimensions and the saying's 5: 1 with a moment opening, i with an other opening, π with a self's own, e with a self's next opening and 0 with a moment completing, the five fixings by the constants' own definings one way alone, and the formula's written order beside it, e and 1 exchanged.
 
 ## 18
 
@@ -117,3 +117,10 @@ This session's doing: gone on with what was open at this session, waiting for no
 > *each time i need to see where we were are and are going. this reporting of progress method is not making me see the all or none at all conscerns to make suggestions. i am carrying learning across sessions and if i can drop in and see your session needs fast it will help the whole team*
 
 This session's doing: the session at a glance, prior, now and next, its concerns all or none at all, an is and an is-not apiece with this session's weighing, and its needs, laid as a page at the top of this folder and as the working document's opening tab, current at all turns; the reply to a partner in the same form; the form offered at the exchange for the sessions.
+
+## 20
+
+> *make the concerns each a statement that you propose will be co-chaining and cohering later and is the one you suggest we adopt now and take this next path. the why of is and the possible of is not . we are at a binary other-than rather than all. the other than is and we want to know where this leads and the is-not-other-than is all and this is where we would return if we run into a cohering dead end*
+> *1  nothing about the presentation is fixed. look at the functionality and the living is all five or none of the five and fixing the five is photographing the living and claiming the stable form of living is truth and them hard probeming truth to other nows where truth is locally other-than*
+
+This session's doing: the concerns a statement apiece, adopted now: the is an other-than, its why and the way it leads; the is-not all, the return at a cohering dead end; in the glance page and the working document's opening tab. The partner's suggesting at the concern of the five laid on both sides and executed: nothing of a presentation fixed, the five all or none by their function, no pairing fixed. *Seat* re-said as *with* in this session's pages, and the records marked as records, the paths of two statements gone on.
