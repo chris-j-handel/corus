@@ -32,3 +32,4 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, at its
 - *continue. 7 try to find a clear concept of natural explaining with an is or is not? ending for me when i can be helfpul this way. Is a universe's cone its spiral rising with its moments, as in the 74th, with its 0 at the apex? the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity* · saying 18
 - *anything to ask me or plan to do . i am dropping by to help and moving on in our method of keeping many sessions living and i need each to find a uniform method of asking me for help and suggestings* · saying 19
 - *we do not refer to a dead torus as an existing thing. natural torusing socities are living things . the two numbers are both natural torusing living things as zeros emanating prime universes as nows inside nexts and priors both* · saying 20
+- *is* · saying 21
