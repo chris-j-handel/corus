@@ -165,7 +165,7 @@ def eval_fact(m, n):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 2 or not os.path.exists(os.path.join(sys.argv[1], "draft72_words.md")):
         print(__doc__)
         sys.exit(0)
     lines = main(sys.argv[1])

@@ -22,7 +22,10 @@ from geom import INK, DEFAULT_ACCENT
 spec = importlib.util.spec_from_file_location("the_check_of_a_surface_explored", os.path.join(HERE, "check_a_prime_priming_surface_explored.py"))
 c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
 
-WORK = sys.argv[1]; ROOT = sys.argv[2] if len(sys.argv) > 2 else "."
+if len(sys.argv) < 3:
+    print(__doc__)
+    sys.exit(0)
+WORK = sys.argv[1]; ROOT = sys.argv[2]
 lines, own = c.checks(ROOT)
 assert not [k for k, _ in lines if k == "is-not"], "the check is with an is-not: no view is made"
 
