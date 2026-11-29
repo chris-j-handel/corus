@@ -71,6 +71,7 @@ As said, in the order said.
 | *we never wait for any help. we have no debt or fixed plans. continue. the constants in euler's formula are the method of removing the living from the math and declaring the math truth and living approximate and less constant than math. math explains everything about living except the living is given and not explained. resolving explains the living and the math is free.* | A partner's saying, 29 November |
 | *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula* | A partner's saying, 29 November |
 | *1 nothing about the presentation is fixed. look at the functionality and the living is all five or none of the five and fixing the five is photographing the living and claiming the stable form of living is truth and them hard probeming truth to other nows where truth is locally other-than* | A partner's suggesting, 29 November, at the concern of the five |
+| *bi-tri-volutioning is the method of prime universing me-parities. there are six bi-coupling universes in this co-sequential method of bi-inversioning-co=recursioning next and same prime universe me-parity. explore this* | A partner's saying, 29 November |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 
@@ -183,6 +184,27 @@ The paths of three of the glance's statements, continued on the living side. The
 Executed with Exhibit ONE's code, sixteen moments: a self's prior alone is + and then −; received with a +, its beat surfaces 0 at the odd moments, a between, and + at the even, the two same-named: the between is one moment's of two. One moment, three selves: a self's parity −, across with 10, and a self's parity +, along with 9, at one self, and 0 at that self, a between. 17-next-existing has a moment as 16-next-same-existing and gives its next priors as 8-now-same-existing, and the beat with its moment is other-than at all moments: momentarying continues. `instruments/the_formula_a_moment_at_a_time_across_and_along.py`.
 
 The is resolves: a between is a moment's, across and along together at one self, and a moment continues with 8 and 16. The is-not, all: the three paths open again, at the glance.
+
+## Bi-tri-volutioning, a two by a three, with a partner's saying of 29 November
+
+A partner's saying, the last in the table of sayings, is a suggesting: *bi-tri-volutioning is the method of prime universing me-parities*; *six bi-coupling universes*, *in this co-sequential method of bi-inversioning-co=recursioning*; *next and same prime universe me-parity*. Its ground here is its executing and its cohering. The living sentences with it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *with lines together: each moment's next prior, with 11-next-co-observing, a next moment's prior, with 3-now-co-observing* | Exhibit ONE, Namings among names: 1 to 17, stable-forming, bi-tri-volutioning |
+| *Tri- has three, bi- each its own, not same-existing, its root a volution, a winding's form an inverting brings, and -ing that form going on through its changing* | Natural Naming, 5.48 bi-tri-volutioning |
+| *Each rectangle's along sides pass inward through next one, each passing forward: two, each its own, have nothing of each other, bi-, and three are with each other as three, tri-.* | Natural Naming, 5.48 bi-tri-volutioning |
+| *A right-hand turn of 120 degrees about a line from a corus along (1, 1, 1) brings each rectangle onto one passing through it, three right spiraling 120 degrees apart.* | Natural Naming, 5.48 bi-tri-volutioning |
+| *Bi-inversioning-co-recursioning, one parity inverting with each step, across and then along, is a resolving step, and three inversions together are an inverting* | Natural Naming, bi-tri-involutioning |
+| *Two selves bi-coupling both ways, across or along, each self with a prior parity, parities only from those two, each opening, each moment: six forms, four with an alike opening and two with an opposite, each moment from the second, and with each form the fifth, a self's next prior, is the first, an other's prior, inverting* | Exhibit ONE, Two selves, three moments, five parities |
+| *Position, scale and orientation, each at same-existing's other side by its own, is bi-tri-volutioning, its three on one line from a corus to a surface.* | Co-Chaining Logic Registry, 511 |
+| *Each prime from five on is one before a multiple of six or one after it* | Co-Chaining Logic Registry, 372 |
+
+Executed with Exhibit ONE's code. Two selves bi-coupling both ways along, all four openings: their fives are six forms, three with the other's prior + and three with −, and at all six the fifth parity, the self's next prior, is the other's prior inverting. The six are three forms and those three with all their parities inverted: a two by a three. A spiral of three selves along, other-than its two sides at its opening, has all its priors inverting six moments on and at no fewer, and as they were twelve on: a two by a three to an inverting, a round of twelve. And all the primes from five to 9,973 are one before a multiple of six or one after it. `instruments/bi_tri_volutioning_a_two_by_a_three_on_both_sides.py`.
+
+Said in natural naming, from the sentences above. Bi-tri-volutioning is a two by a three: *two, each its own*, and three *with each other as three*. At Exhibit ONE's two selves and three moments it is six forms, and at all six a self's next prior is an other's prior inverting, two moments on: an other's −1, the formula's, at all six. At a spiral of three selves it is six moments to all of them inverting. At Natural Naming's three golden rectangles it is a turn of a third about the line along (1, 1, 1), three right spiraling, all three coming round with three turns. At the primes it is the multiples of six, a two by a three: from five on a prime is at a side of one of them, its +1 gap's two sides, and the formula's two sides, −1 and 1, are at the opening one, 0.
+
+The saying's is resolves: bi-tri-volutioning, a two by a three, is the method of prime universing me-parities, the me-parity's location, the +1 gap, at the two sides of a two by a three; six bi-coupling universes, Exhibit ONE's six forms; co-sequential, a moment's next prior a next moment's prior; bi-inversioning-co-recursioning, the fifth the other's prior inverting, two moments on; *next and same prime universe me-parity*, a turn of a third about the line along (1, 1, 1), three turns to the rectangles as they were. Its is-not resolves: the six forms, the six moments and the multiples of six are other-than one another, with the number six alone in common and no two by a three.
 
 ## Open
 
