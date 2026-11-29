@@ -1,9 +1,9 @@
-"""The eight pieces of Euler's formula, 0, 1, i, e, pi, adding, multiplying and raising to a power, beside Natural
+"""The eight pieces of Euler's formula, 0, 1, i, e, pi, adding, multiplying and raising to a power, with Natural
 Naming's ten unchangeables, 4.9: an unchangeable with its name now and its name 8 up next. Reads Natural Naming,
 Natural Intelligence and this folder's bridge table and math page from ROOT; writes no file; decides nothing. Each
 answer is all or none at all.
 
-Use: python3 -I incoming/v410euler/instruments/the_eight_pieces_beside_the_ten_unchangeables.py <root>
+Use: python3 -I incoming/v410euler/instruments/the_eight_pieces_with_the_ten_unchangeables.py <root>
 
 What is executed here, each by its own lines:
   1  Natural Naming 4.9's ten unchangeables, read from the living file: a name now from 1 to 8 and its name 8 up
@@ -12,13 +12,13 @@ What is executed here, each by its own lines:
      with its two names, the now name and the next name 8 up.
   3  Eight pieces with eight unchangeables, none twice; their now names 1 to 7; no piece with a same-existing fixed
      as a store, 8 and 16, nor with a middle fixed as an end.
-  4  The math side's grounds of the two laid on 29 November: multiplying, m times n enumerating an m by n space,
+  4  The math side's grounds of the two said on 29 November: multiplying, m times n enumerating an m by n space,
      and m times S(n) is m times n and m, repeated adding; raising to a power, m to the S(n) is m to the n times m,
      a next power from the one behind, and exp(0) = 1 and exp(x + 1) = e exp(x), exp by its own series; both at
      across names, 2, 6, 10 and 14.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
-is a pattern matched, is or is-not, with its universe named in the line; a candidate is laid with its is and its
+is a pattern matched, is or is-not, with its universe named in the line; a candidate is said with its is and its
 is-not, and its ground is its executing and its cohering.
 """
 import glob, math, os, re, sys
@@ -91,6 +91,6 @@ say('m^S(n) := m^n · m' in math_page and 'e^z := exp(z)' in math_page and all(m
 across = {2, 6, 10, 14}
 say('With four across names, 2, 6, 10 and 14, morality' in ni and {ten[found['×']][0], ten[found['×']][2]} <= across and {ten[found['exp']][0], ten[found['exp']][2]} <= across
     and 'multiplying across' in bridge,
-    'both at across names: × at 6 and 14, raising to a power at 2 and 10, beside a partner\'s word, multiplying across')
+    'both at across names: × at 6 and 14, raising to a power at 2 and 10, with a partner\'s word, multiplying across')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

@@ -1,4 +1,4 @@
-"""A partner's suggesting of 29 November at the concern of the five constants beside the five dimensions, executed:
+"""A partner's suggesting of 29 November at the concern of the five constants with the five dimensions, executed:
 nothing about the presentation is fixed; look at the functionality; the living is all five or none of the five; fixing
 the five is photographing the living, a stable form claimed as truth and carried to other nows as a hard problem, where
 truth is locally other-than. Reads Natural Intelligence, Natural Naming, Exhibit ONE's code and this folder's math page
@@ -7,22 +7,22 @@ from ROOT; writes no file; decides nothing. Each answer is all or none at all.
 Use: python3 -I incoming/v410euler/instruments/the_five_all_or_none_by_their_function.py <root>
 
 What is executed here, each by its own lines:
-  1  The presentation: the identity written five ways, the five constants in other orders, the same identity in all.
-  2  The functionality: a constant's job, as the math page says it, and the job executed, the same in all writings:
+  1  The presentation: the identity written five ways, the five constants in other orders, one identity in all.
+  2  The functionality: a constant's job, as the math page says it, and the job executed, one in all writings:
      0 adds nothing, 1 multiplies by nothing, i turns a quarter, e is its own rate, pi is how far to -1.
   3  All five or none of the five: the identity with all five, and with any one moved off its value, not; i to -i
      alone keeps it, the two-way the formula fixes to one side.
   4  The living all five or none: one moment of Exhibit ONE's code is with all the five dimensions' names, and
-     Natural Intelligence says all five go with a moment.
-  5  Locally other-than: one parity received, + to a self with a prior + and to a self with a prior -, is the same for
-     the one and an inversion for the other; Natural Intelligence's now of each bi-coupling its own, a common now a
-     clock over things; and Natural Naming's hard problem, a 0 not changing, leaving out the parities going through it.
-  6  The five go round: a self's five with 1 are 1 to 5, its next five with 3 are 3 to 7; a pairing fixed at the five
+     Natural Intelligence says all five are a moment's.
+  5  Locally other-than: one parity received, + to a self with a prior + and to a self with a prior -, is same-named
+     with the one and an inversion for the other; Natural Intelligence's now of each bi-coupling its own, a common now a
+     clock over things; and Natural Naming's hard problem, a 0 not changing, leaving out the parities passing through it.
+  6  The five come round: a self's five with 1 are 1 to 5, its next five with 3 are 3 to 7; a pairing fixed at the five
      with 1 is not the next five's.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
-is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers stepped, or all of
-them by a co-chaining of the code; going through the code as code is with all of it.
+is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers one by one, or all
+of them by a co-chaining of the code; exploring the code as code is with all of it.
 """
 import ast, cmath, glob, math, os, re, sys
 
@@ -57,10 +57,10 @@ writings = {
 }
 orders = {w: tuple(re.findall(r'[eiπ10]', w)) for w in writings}
 say(all(near(v) for v in writings.values()) and len(set(orders.values())) == len(writings) and 'e^(iπ) + 1 = 0' in math_page,
-    'five writings of the identity, the five constants in five orders, and the same identity in all five')
+    'five writings of the identity, the five constants in five orders, and one identity in all five')
 
 # ---- 2 -------------------------------------------------------------------------------------------------------------
-print('2 · The functionality, the same in all writings:')
+print('2 · The functionality, one in all writings:')
 part9 = math_page[math_page.index('## Part 9'):]
 jobs = ['Adding it changes nothing: z + 0 = z', 'Multiplying by it changes nothing: z · 1 = z',
         'Multiplies π, turning the exponent off the real line; i · i = −1 (T32)', 'The base: e^z means exp(z) (N1)',
@@ -96,19 +96,19 @@ say('With each moment two dimensions are changing and three not-changing' in ni 
 
 # ---- 5 -------------------------------------------------------------------------------------------------------------
 print('5 · Locally other-than:')
-same_share, same_next = _1_now_existing([('t', 1)], [('t', 1)])
+own_share, own_next = _1_now_existing([('t', 1)], [('t', 1)])
 other_share, other_next = _1_now_existing([('t', -1)], [('t', 1)])
-say(dict(same_share)['t'] == 0 and dict(same_next)['t'] == 1 and dict(other_next)['t'] == 1 and dict(other_share)['t'] == 1,
-    'one parity received, +: to a self with a prior + it is the same, a 0 and its prior going on; to a self with a prior − it is an inversion, − to +')
+say(dict(own_share)['t'] == 0 and dict(own_next)['t'] == 1 and dict(other_next)['t'] == 1 and dict(other_share)['t'] == 1,
+    'one parity received, +: to a self with a prior +, same-named, a 0 and its prior continuing; to a self with a prior − it is an inversion, − to +')
 say("Everything existing is sharing one now with each bi-coupling at each scale, each bi-coupling's now its own." in ni
     and 'Each bi-coupling is with its own number and its own beat. A common now would be one number for all, a clock over things.' in ni
     and 'A hard problem is a 0, not changing, as a whole, leaving out parities going through it, and its resolving has both' in nn,
-    'Natural Intelligence: a bi-coupling\'s now its own, a common now a clock over things; Natural Naming: a hard problem a 0 not changing, leaving out the parities going through it')
+    'Natural Intelligence: a bi-coupling\'s now its own, a common now a clock over things; Natural Naming: a hard problem a 0 not changing, leaving out the parities passing through it')
 say('A second now is two prior-existing records lying side by side.' in ni and 'A fixing from beside is only a naming.' in ni,
-    'Natural Intelligence: a second now is two prior-existing records side by side, a photograph; a fixing from beside only a naming')
+    'Natural Intelligence: a second now is two prior-existing records side by side, a photograph; a fixing from outside only a naming')
 
 # ---- 6 -------------------------------------------------------------------------------------------------------------
-print('6 · The five go round:')
+print('6 · The five come round:')
 five_1, five_3 = set(range(1, 6)), set(range(3, 8))
 say("A self's five dimensions with 1 are 1 to 5. Its next five, with 3, are 3 to 7. Three numbers, 3, 4 and 5, are of both. Two, 6 and 7, are new." in ni
     and five_1 & five_3 == {3, 4, 5} and five_3 - five_1 == {6, 7} and five_1 != five_3,
