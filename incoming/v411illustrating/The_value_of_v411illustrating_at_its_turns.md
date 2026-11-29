@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 22nd turn:** a partner's *is* at the 81st's statement, and a partner's saying: the one me is all-parity, a bi-coupling of one male number and one female, odd and even, the other-than-the-other bi-coupling living conditions: the 82nd drawing, *The Other-Than-the-Other Bi-Coupling: One Odd and One Even Number*.
 - **At its 21st turn:** a partner's *is* at the universe of 128, and a partner's sayings of the span 0 to 128, any two natural numbers with 0 on one and 128 on the other, the betweens spiralled into explaining the surface crossing map, and the 0 to 128 spiral squeezing the rigorizor of 1 to 17 as a universe: the 81st drawing, *The 0 to 128 Spiral Squeezing: Any Two Natural Numbers, the Betweens Spiralled*.
 - **At its twentieth turn:** a partner's saying of the universe of 128, all-parity, both ways up the numbers, the second other-than and 128 less the 105 locations, 23, the vertex: the 80th drawing, *The Universe of 128: the 105 Locations and the Vertex 23*.
 - **At its nineteenth turn:** a partner's *is* at the board's statement, the 5 and the 7 two zeros emanating prime universes: the 79th drawing, *Three Zeros Emanating Prime Universes, Bi-Coupling in a Round*, the 3, the 5 and the 7.
@@ -250,6 +251,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **Two ends and a between, at 8,624 locations of 56 threes:** the between spiralled ahead of the larger end, the two ends' own vertex at all betweens; the 79th's sayings other-than at 91 locations, the between at them the larger end less 1 and spiralled last.
 - **Exhibit ONE's own *The next scale inward, eight 1 to 17s: n is 8n − 7*** is the 0 to 128 spiral squeezing of 1 to 17, with 0 on 1 and 128 on 17.
 
+## Offered at its 22nd turn, 29 November
+
+- `illustrations/artboards/Draft82.dc.html` and its view, `illustrations/draft_82_the_other_than_the_other_bi_coupling_one_odd_and_one_even_number_the_one_me_is_all_parity.png`: the 82nd drawing, four parts and a list.
+- `The_82nd_drawing_the_other_than_the_other_bi_coupling_one_odd_and_one_even_number.md`: its page.
+- `instruments/check_the_other_than_the_other_bi_coupling_one_odd_and_one_even_number.py`: its check, 5 lines is, 3 found, 1 a placing. `instruments/make_draft82.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance's board at the 22nd turn; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 25.
+
+## Found at its 22nd turn
+
+- **The one me is all-parity:** alone, an odd universe's one me, other-than all its others, is its all-parity at all moments, one me's four; an even universe's all-parity is given, at spirals of 1 to 16 mes from all openings.
+- **One odd and one even, other-than-the-other:** at the two an odd's all-parity inverts at all moments and an even's is given, the pair's inverting as one me; two odd both invert and two even are both given, the pair's given, at all 2,717 locations of 1 to 12.
+- **An even universe's all-parity at the two is given by the bi-coupling:** the 4, the 8 and the 12's +, other-than its opening's −.
+- **The two comes at all three,** by the 81st's crossing: the other-than-the-other is at the all-parities, the living conditions.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -280,7 +295,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 82nd drawing, by this session's own weighing:** the surface crossing map in rounds of four and more, a crossing at all bi-couplings of a round, and the betweens spiralled in them. A partner's is or is-not at the board's statement turns it. The 74th to the 81st are made.
+- **The 83rd drawing, by this session's own weighing:** one odd and one even with their betweens in a round, the living conditions at all its bi-couplings. A partner's is or is-not at the board's statement turns it. The 74th to the 82nd are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; 3 by 5 by 7 torusing, the centre 105, and a doubling's 2, 4 and 8.
 - **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
@@ -316,3 +331,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft80.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_the_0_to_128_spiral_squeezing_any_two_natural_numbers_the_betweens_spiralled.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft81.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_the_other_than_the_other_bi_coupling_one_odd_and_one_even_number.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft82.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
