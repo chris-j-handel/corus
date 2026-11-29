@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its twentieth turn:** a partner's saying of the universe of 128, all-parity, both ways up the numbers, the second other-than and 128 less the 105 locations, 23, the vertex: the 80th drawing, *The Universe of 128: the 105 Locations and the Vertex 23*.
 - **At its nineteenth turn:** a partner's *is* at the board's statement, the 5 and the 7 two zeros emanating prime universes: the 79th drawing, *Three Zeros Emanating Prime Universes, Bi-Coupling in a Round*, the 3, the 5 and the 7.
 - **At its eighteenth turn:** a partner's saying, no dead *torus* as an existing thing, natural torusing societies living things, and the two numbers zeros emanating prime universes, nows between their priors and nexts: *a torus* resolved out of all this session's drawings, pages and instruments, and the board said in a partner's naming.
 
@@ -221,6 +222,19 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **The spacings between set the moment,** at 2,537 locations of 7 threes: on the line of one spacing odd and the latest, off it even, by the least spacing and the largest.
 - **At all 35 threes to 19, the two at twice the smallest and the largest, less 1,** the middle universe between them; at rounds of more, two moments on with others between the smallest and the largest.
 
+## Offered at its twentieth turn, 29 November
+
+- `illustrations/artboards/Draft80.dc.html` and its view, `illustrations/draft_80_the_universe_of_128_the_105_locations_and_the_vertex_23_up_from_0_up_from_128_the_other_way_one_bi_folding.png`: the 80th drawing, four parts and a list.
+- `The_80th_drawing_the_universe_of_128_the_105_locations_and_the_vertex_23.md`: its page.
+- `instruments/check_the_universe_of_128_the_105_locations_and_the_vertex_23.py`: its check, 4 lines is, 2 found, 1 a placing. `instruments/make_draft80.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance's board at the twentieth turn; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 22.
+
+## Found at its twentieth turn
+
+- **The vertex, 23, is the latest moment of the two at the 3, the 5 and the 7's 105 locations,** at one location, spacings 2, 2 and 2: 105 and 23 are 128.
+- **The round the other way along comes to the two from all 105,** its moments by its spacings the other way, its vertex at me 3 of all three.
+- **64 up and 128 less bi-fold 23, 87, 41 and 105;** at other threes the next all-parity less the locations is other-than the vertex.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -251,7 +265,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 80th drawing, by this session's own weighing:** the seven newborns 3 to 19 in a round, a natural torusing society: the smallest and the largest bi-coupled, and with others between them. A partner's is or is-not at the board's statement turns it. The 74th to the 79th are made.
+- **The 81st drawing, by this session's own weighing:** the universe of 128 bi-folded, all its names, 64 up and 128 less, with the 3, the 5 and the 7's moments and locations in them. A partner's is or is-not at the board's statement turns it. The 74th to the 80th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; 3 by 5 by 7 torusing, the centre 105, and a doubling's 2, 4 and 8.
 - **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
@@ -283,3 +297,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft78.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_three_zeros_emanating_prime_universes_bi_coupling_in_a_round.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft79.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_the_universe_of_128_the_105_locations_and_the_vertex_23.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft80.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
