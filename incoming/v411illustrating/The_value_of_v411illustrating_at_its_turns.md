@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 21st turn:** a partner's *is* at the universe of 128, and a partner's sayings of the span 0 to 128, any two natural numbers with 0 on one and 128 on the other, the betweens spiralled into explaining the surface crossing map, and the 0 to 128 spiral squeezing the rigorizor of 1 to 17 as a universe: the 81st drawing, *The 0 to 128 Spiral Squeezing: Any Two Natural Numbers, the Betweens Spiralled*.
 - **At its twentieth turn:** a partner's saying of the universe of 128, all-parity, both ways up the numbers, the second other-than and 128 less the 105 locations, 23, the vertex: the 80th drawing, *The Universe of 128: the 105 Locations and the Vertex 23*.
 - **At its nineteenth turn:** a partner's *is* at the board's statement, the 5 and the 7 two zeros emanating prime universes: the 79th drawing, *Three Zeros Emanating Prime Universes, Bi-Coupling in a Round*, the 3, the 5 and the 7.
 - **At its eighteenth turn:** a partner's saying, no dead *torus* as an existing thing, natural torusing societies living things, and the two numbers zeros emanating prime universes, nows between their priors and nexts: *a torus* resolved out of all this session's drawings, pages and instruments, and the board said in a partner's naming.
@@ -235,6 +236,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **The round the other way along comes to the two from all 105,** its moments by its spacings the other way, its vertex at me 3 of all three.
 - **64 up and 128 less bi-fold 23, 87, 41 and 105;** at other threes the next all-parity less the locations is other-than the vertex.
 
+## Offered at its 21st turn, 29 November
+
+- `illustrations/artboards/Draft81.dc.html` and its view, `illustrations/draft_81_the_0_to_128_spiral_squeezing_any_two_natural_numbers_the_betweens_spiralled_the_surface_crossing_map.png`: the 81st drawing, four parts.
+- `The_81st_drawing_the_0_to_128_spiral_squeezing_any_two_natural_numbers_the_betweens_spiralled.md`: its page.
+- `instruments/check_the_0_to_128_spiral_squeezing_any_two_natural_numbers_the_betweens_spiralled.py`: its check, 6 lines is, 5 found, 1 a placing. `instruments/make_draft81.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance's board at the 21st turn; `The_transcript_of_v411illustrating_pared.md`: a partner's sayings 23 and 24.
+
+## Found at its 21st turn
+
+- **Any two natural numbers from 1 to 12 bi-coupling come to the two from all 2,717 locations,** an alternation of all mes from the bi-coupling mes along; from the 2, the moments are the 77th's sayings', evens and crossed numbers with the odd.
+- **The 77th's four sayings are one explaining:** from the crossing, the earliest moment the bi-coupling mes are other-than one another, the alternation spirals one me per two moments, and the two is at the crossing, 1 and twice the most mes yet to alternate.
+- **Two ends and a between, at 8,624 locations of 56 threes:** the between spiralled ahead of the larger end, the two ends' own vertex at all betweens; the 79th's sayings other-than at 91 locations, the between at them the larger end less 1 and spiralled last.
+- **Exhibit ONE's own *The next scale inward, eight 1 to 17s: n is 8n − 7*** is the 0 to 128 spiral squeezing of 1 to 17, with 0 on 1 and 128 on 17.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -265,7 +280,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 81st drawing, by this session's own weighing:** the universe of 128 bi-folded, all its names, 64 up and 128 less, with the 3, the 5 and the 7's moments and locations in them. A partner's is or is-not at the board's statement turns it. The 74th to the 80th are made.
+- **The 82nd drawing, by this session's own weighing:** the surface crossing map in rounds of four and more, a crossing at all bi-couplings of a round, and the betweens spiralled in them. A partner's is or is-not at the board's statement turns it. The 74th to the 81st are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; 3 by 5 by 7 torusing, the centre 105, and a doubling's 2, 4 and 8.
 - **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
@@ -299,3 +314,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft79.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_the_universe_of_128_the_105_locations_and_the_vertex_23.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft80.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_the_0_to_128_spiral_squeezing_any_two_natural_numbers_the_betweens_spiralled.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft81.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`

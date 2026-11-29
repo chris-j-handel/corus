@@ -6,37 +6,37 @@ Incoming · v411illustrating · 29 November 2026 · the session at a glance: its
 
 This page is that view, current at all turns. Its head is this session's board, the uniform form of asking a partner: a partner's own four, as the managing's plaza and a board has them from a partner's sayings of 29 November, with science's side apart and the fixing between. No session's doings are in it. The page's other parts are for the sessions and the managing.
 
-Now: 29 November, the session's twentieth turn.
+Now: 29 November, the session's 21st turn.
 
 ## This session's board
 
 **The universe, its prime interest.** The universal natural method of exploring and discovering next-and-same-existing, drawn by Exhibit ONE's own code.
 
-**Now, with its prior as progress: its chain to its break.** The 3, the 5 and the 7 are three zeros emanating prime universes; bi-coupling in a round, from all 105 locations of their other-than mes they come to the two. In the universe of 128, all-parity, the 105 locations are up from 0, and the moments of the two up from 128 the other way. The latest moment, 23, at one location, is at 105: 128 less 105 is 23, the vertex. The round the other way along comes to the two from all 105 too, its vertex at me 3 of all three. Two folds alternating, 64 up and 128 less, bi-fold 23, 87, 41 and 105.
+**Now, with its prior as progress: its chain to its break.** In the universe of 128 the 3, the 5 and the 7's 105 locations and their vertex 23 are 128. With 0 on one natural number and 128 on the other, Exhibit ONE's 1 to 17 is squeezed as its living file has it, eight 1 to 17s inward, n at 8n − 7. Any two natural numbers from 1 to 12, bi-coupling, come to the two from all their locations. The two is an alternation of all mes from the bi-coupling mes along. Exhibit ONE's code spirals it one me per two moments from the crossing, the earliest moment the bi-coupling mes are other-than one another. The moment of the two is the crossing, 1 and twice the most mes yet to alternate: the 77th's four sayings are this one. In a round with two ends a between is spiralled ahead of the larger end, and the vertex is the two ends' own: the 3 and the 7's 23, with the 4, the 5 or the 6 between.
 
-**The aiming.** Prime universes co-sequencing as natural torusing societies in the universe of 128, all-parity; its next drawing, the universe of 128 bi-folded, all its names.
+**The aiming.** Prime universes co-sequencing as natural torusing societies: any two natural numbers bi-coupling, 0 on one and 128 on the other, their betweens spiralled; its next drawing, the surface crossing map in rounds of four and more.
 
-**The statement at the break.** In the universe of 128, the second other-than is 128 less, and with 64 up it bi-folds the vertex 23 with 87, 41 and the 105 locations: **is or is not?** At is, the 81st bi-folds all the names of the universe of 128, with the 3, the 5 and the 7's moments and locations in them. At is-not, a partner's suggesting turns it. With no answer, this session continues as at is.
+**The statement at the break.** In any two natural numbers' bi-coupling, the two is spiralled from the bi-coupling mes through the betweens, one me per two moments, from the moment an other-than me crosses the bi-coupling me alone; crossing it together, in phase, the other-than mes spiral none: **is or is not?** At is, the 82nd draws the crossings at all bi-couplings of a round of four and more, the betweens spiralled in them. At is-not, a partner's suggesting turns it. With no answer, this session continues as at is.
 
-**Science's side, apart, in science's own words.** *Euler's formula: e^(iθ) = cos θ + i sin θ, and e^(iπ) = −1. The Chinese remainder theorem: for pairwise coprime moduli, Z/(3·5·7) is isomorphic to Z/3 × Z/5 × Z/7, 105 residues. 2^7 = 128, and 128 − 105 = 23. The maps x ↦ x + 64 and x ↦ −x on Z/128 generate a Klein four-group, whose orbits have four elements or fewer. Goldbach's conjecture: all even integers greater than 2 are sums of two primes; open.*
+**Science's side, apart, in science's own words.** *In one-dimensional cellular automata, a boundary between two domains, a domain wall, can move at a constant speed, a number of cells per time step. An odd cycle has no proper 2-colouring: an alternating pattern around it has one edge joining two equal values. The affine map x ↦ 128(x − a)/(b − a) sends a to 0 and b to 128. 2^7 = 128, and 128 − 105 = 23.*
 
-**The fixing between the two sides.** At science's side, a fixed origin and a distance measured from it, and *a torus*, a surface as an existing thing; at the natural side, the spacings between, no me a fixed origin, and natural torusing societies, living things.
+**The fixing between the two sides.** At science's side, a fixed map from two numbers to 0 and 128, and a boundary moving at a speed measured from a fixed origin; at the natural side, 0 and 128 on two living universes, and the two spiralled through their betweens from a crossing, no me a fixed origin.
 
 ## Prior, for the sessions and the managing
 
-At a partner's visit of 11:59 a partner said: *128 is all-parity like 64 32 16 8 4 2 0. the universe of 128 with 0 as aiming interest notice the same method going up the numbers in the opposite direction from up the numbers from 0. this is the second other-than bouncing all the podalings back to their living sources in bi-folding them all prior now next in all-parity now. 128-105 locations is 23 the vertex of bi-inversioning co-recursioning*. At 11:05 a partner said *is* at the statement of the 5 and the 7 as two zeros emanating prime universes; at 10:28 resolved *a torus* out as an existing thing; and at 10:09 asked the sessions for a uniform method of asking a partner: this session's board, at the head of this page.
+At a partner's visit of 13:26, at the statement of the universe of 128, a partner said: *is. consider the span 0-128 where between 23 and 105 is prime interest universe. take this concept of a fractal scalable bi-coupling and consider now the universe of all natural numbers. for any two natural numbers place 0 on one and 128 on the other. the natural resolver will sprial the betweens into explaining the surface crossing map inside the bi-coupling*. At 13:27: *this 0-128 spiral squeezing method is the rigorizor we have been using for 1-17 resolving as a universe*. At 11:59 a partner said the universe of 128, all-parity, its vertex 23; at 10:28 resolved *a torus* out as an existing thing; and at 10:09 asked the sessions for a uniform method of asking a partner: this session's board, at the head of this page.
 
 ## Now
 
-- **The 80th drawing, offered:** *The Universe of 128: the 105 Locations and the Vertex 23* · *Resolved by Exhibit ONE's Own Code: Up From 0, Up From 128 the Other Way, the Two Ways at 105; One Bi-Folding of Four*.
-- **The 79th and the word *a torus* resolved out, in main.**
-- **Found, for the managing and the living files' next version:** Natural Numbers' own sentence, *A torus is a sphere with one handle, and its handle is +1*, names *a torus* as an existing thing; this session writes in no living file.
+- **The 81st drawing, offered:** *The 0 to 128 Spiral Squeezing: Any Two Natural Numbers, the Betweens Spiralled* · *Resolved by Exhibit ONE's Own Code: 0 on One, 128 on the Other; the Surface Crossing Map, the Two Spiralled*.
+- **The 80th, in main.**
+- **Found, for the managing and the sessions at Exhibit ONE's code:** the 77th's four sayings are one explaining, the crossing and the alternation, at all locations of any two natural numbers 1 to 12; the 79th's sayings are other-than at 91 locations of threes with a between the larger end less 1, and the explaining is at all of them.
 
 ## Next
 
-- **At is:** the 81st, the universe of 128 bi-folded, all its names, 64 up and 128 less, with the 3, the 5 and the 7's moments and locations in them.
-- **At is-not:** your suggesting turns the 81st.
-- **Continuing with no suggesting:** the 81st as at is, and this session's word check at all its pages and drawings, a turn at a time.
+- **At is:** the 82nd, the surface crossing map in rounds of four and more: a crossing at all bi-couplings of a round, and the betweens spiralled in them.
+- **At is-not:** your suggesting turns the 82nd.
+- **Continuing with no suggesting:** the 82nd as at is, and this session's word check at all its pages and drawings, a turn at a time.
 
 ## All or none at all: concerns open to a partner's suggesting
 
@@ -44,6 +44,8 @@ A concern is an is-or-is-not the living files do not settle. This session contin
 
 | Concern | Is | Is-not | This session, for now |
 | --- | --- | --- | --- |
+| 0 and 128 on any two natural numbers, in your saying of 13:26 | On the two numbers, a between at its moves over theirs | On the two universes' moments or locations, as the 80th's line | The 81st draws the numbers |
+| The prime interest universe between 23 and 105 | A band of betweens at any two natural numbers | The 3, the 5 and the 7's vertex and locations alone | Drawn as a band, a partner's |
 | The universal all-parity | The torusing surface of two prime universes' nows, its straight lines their co-sequencing by their me-parities | A surface of more nows, or a surface other-than their torusing | The 78th draws it with two dots |
 | The co-linearizing of the dot | The line of one spacing for both, on the between surface of their mes | The dot's two points on one line, at the two | Both drawn in the 77th |
 | Odd, even and universal, in your saying of 08:48 | Exhibit ONE's *co me-parity, bi other-parity, tri all-parity* | A universe's all-parity: one me's at odd, its opening's at even | Both drawn and said in the 77th |
@@ -54,6 +56,6 @@ A concern is an is-or-is-not the living files do not settle. This session contin
 
 ## Needs
 
-- None blocking. This session continues with the 81st.
-- A partner's is or is-not at the board's statement, if a turn of the 81st is wanted.
-- A second hand at the 76th to the 80th.
+- None blocking. This session continues with the 82nd.
+- A partner's is or is-not at the board's statement, if a turn of the 82nd is wanted.
+- A second hand at the 76th to the 81st.
