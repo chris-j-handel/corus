@@ -21,7 +21,8 @@ A two is two cells in one relation on a surface, with the asking: the two living
 - **Cohering: 41 of the 63 rows are a two by the pattern,** and of the 15 rows with no public proof, 12 are a two and 1 more is a two at the row's even asking.
 - **Co-chained, three sentences of the universal two by adding,** at all relations stepped: a joining line crosses two cells of the newborn's round, and one at a newborn crossing the between; a society with a line crossing a place at all cells is one society, at the opener; with no line crossing all, the round's societies are never none.
 - **Not co-chained: the two living in the stretch asked.** One thing at the rows 31, 32, 33 and 36, and beside at 38 and 40.
-- **Incohering: 22 rows are no two.** Rows 28 and 29 are a one at a named place. A two by adding and a two by a loop are two snappings, and not one sentence yet.
+- **Incohering: 22 rows are no two of two cells apart.** By a partner's second suggesting the 22 are gone through for a two with the second the same: is at 12, mathematics' own at 2, by a naming alone at 5, and no two found at 3. A two by adding and a two by a loop are two snappings, and not one sentence yet.
+- **A me again is the two with the second the same, the table's own name.** Rows 31 and 28 are one form: the two beside a centre along are 1 before the centre's me again, and the two across a right spiral step are 1 past.
 - **Mathematics has the universal two by name:** Dickson's, of 1904, Hardy and Littlewood's, of 1923, and Schinzel's, of 1958, with squares. No public proof.
 - **Found:** a two 2 apart, a two 4 apart and a two 6 apart are between now and next in all the 1,227 universes stepped.
 
@@ -110,14 +111,49 @@ R is a row resolved in the table; m is a row of more competency possible. A row 
 
 By the rows: a two at 41, and no two at 22. Of the 15 open rows: a two at 13, 14, 16, 17, 26, 31, 32, 33, 36, 38, 40 and 47, and at 15's even asking; no two at 28 and 29.
 
-## 4 Incohering
+## 4 The 22 rows of no two: a two with the second the same
 
-1. **Rows 28 and 29 are a one, at a named place and in a stretch.** Mathematics has row 28 with the twos, in Schinzel's. Row 29 is of a stretch, and in a universe of two newborns 2 apart is a newborn on both sides of the living bi-coupling.
+A partner's suggesting of 29 November, as said: *no two is at 22. this is likely the second two is the same fixed point on surface*.
+
+The second the same is of four kinds in the table: the same cell, a me again, the table's own name; a cell's own undoing; a point's own mirror; and the cell 1, on no line at all rounds.
+
+| Row | The two with the second the same | Found |
+|---|---|---|
+| 1 R | the cell 1 and the cell 1's copy, 1 past the seam | is, co-chained |
+| 2 R | two numbers on no one line, and the cell 1 between copies of the two | is, co-chained: line 3 |
+| 3 R | the cell 1, on no line and no newborn: the fixed cell's own row | is |
+| 6 R | a number's two dividers folded about the root; at a me again the two are the same | is: line 4 |
+| 7 R | a cell and the cell's undoing; the same at 1 and at the podal of 1 alone | is, co-chained: line 1 |
+| 18 R | round 24: all open cells a cell's own undoing | is: line 2 |
+| 21 R | a point and the point's mirror on a plane; the row breaks at 41 by 41, a me again | is, in small numbers: line 6 |
+| 25 m | a newborn and the round's fixed cell | is, at a joining line: line 8 |
+| 28 m, open | the two beside a centre across a right spiral step, a point and the point's mirror | is, co-chained: line 5 |
+| 29 m, open | between a me again and the next me again | by the table's naming alone |
+| 42 m | a 0 and the 0's mirror about the line; the hypothesis: the two are the same point | mathematics' own, not tested here |
+| 45 m | the newborns along, and the 1 of the adding | by the suggesting alone |
+| 46 m | the newborns' parts of one, and the 1 of the adding | by the suggesting alone |
+| 48 m | the spread of a number's crossings | no two found |
+| 50 m | as row 42 | mathematics' own, not tested here |
+| 55 R | the largest known, by row 14's two | by the naming alone |
+| 56 R | a loop's maker and the round | is, by a loop: row 13's line |
+| 57 R | a formula of newborns | no two found |
+| 58 R | a number as a code, by row 2 | no two found |
+| 59 R | 13 and 17, meeting at 221, the living bi-coupling | is: line 7 |
+| 60 R | 4 by 4 by 4, a me again and a next | by the naming alone |
+| 62 R | a newborn's line newly crossing at the newborn by the same newborn | is, co-chained: line 4 |
+
+Of the 22: is at 12; mathematics' own and not tested here at 2; by a naming alone at 5; no two found at 3. The lines are of the test of a two with the second the same.
+
+**Rows 31 and 28 are one form.** The two beside a centre along, 1 before and 1 past, multiplied, are 1 before the centre's me again. The two beside a centre across a right spiral step, a point and the point's mirror, multiplied, are 1 past the centre's me again. Line 5.
+
+## 5 Incohering
+
+1. **Row 29 is a two by the table's naming alone.** A newborn between a me again and the next me again: no sentence here has the between of two me agains as a two. In a universe of two newborns 2 apart, row 29 is a newborn on both sides of the living bi-coupling.
 2. **A two by adding and a two by a loop are snapped two ways:** by a line crossing two cells of the newborn's round, and by a prior crossing the number below. One pattern by the suggesting; no one sentence of both here.
 3. **The rows of a rate or a remainder, 42, 45, 46, 48 and 50, are no two.**
 4. **The saying's two living 0s and a 1.** At the primes, by the suggesting: the two cells beside a centre, 1 before and 1 past, and the +1 along the centres. A newborn opens a line and a universe: the saying's cone. No sentence here has a newborn as a 0.
 
-## 5 What the page is not
+## 6 What the page is not
 
 - The page resolves no interest, and no standing of the table is altered. A pattern at a row is a suggesting, and no proof.
 - The page is one session's hand. No second session has proved a sentence of the page.
@@ -128,5 +164,6 @@ By the rows: a two at 41, and no two at 22. Of the 15 open rows: a two at 13, 14
 From the repository's root, with no path given, about two seconds.
 
 - `python3 -I incoming/v410primes/instruments/the_universal_two.py`
+- `python3 -I incoming/v410primes/instruments/a_two_with_the_second_the_same.py`
 
-Five lines, all *is*, and one found.
+Five lines and one found; eight lines. All *is*.
