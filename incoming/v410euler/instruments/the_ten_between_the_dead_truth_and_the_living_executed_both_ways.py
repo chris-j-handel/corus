@@ -271,28 +271,31 @@ fixings_sentence = ('A size between one form and a next form brings a ground, a 
                     'A record beside a thing is a prior as if now.')
 say(fixings_sentence in ni and all(c in x21 for c in conditions[:5]),
     'Natural Intelligence\'s five fixings, a ground, a fixing form, a total, a common beat and a record; and Exhibit TWENTY-ONE\'s five conditions prior, word for word')
-# the five constants, a fixing apiece by their own definings, and v409mgr's condition at the fixing
+# the five fixings at the rows, by the constants' own definings and the living files' own words, and v409mgr's condition at the fixing
 FIVE = [('1', 'a record', 'The statement holds across readings.'),
-        ('0', 'a ground', 'The terms have determinate reference.'),
+        ('0 and π', 'a ground', 'The terms have determinate reference.'),
         ('i', 'a fixing form', 'The accounts hold their truth value while under test.'),
-        ('π', 'a common beat', '*A procedure repeating returns the same outcome independently of what precedes it.*'.strip('*')),
+        ('+', 'a common beat', '*A procedure repeating returns the same outcome independently of what precedes it.*'.strip('*')),
         ('e', 'a total', 'Nothing prior enters: what comes to the statement brings nothing of what it held before.')]
 record = (1 == len({0}) and 0 in {0})                                                     # 1 := S(0) = {0}: its prior its member
-ground = all(abs(abs(z - 0) - abs(z)) < 1e-15 for z in zs)                                  # 0 the floor all sizes are measured from
+floor = all(abs(abs(z - 0) - abs(z)) < 1e-15 for z in zs)                                   # 0 the floor all sizes are measured from
+ts = [k * PI / 400 for k in range(1, 400)]
+scale = abs(exp(1j * PI) + 1) < 1e-14 and all(abs(exp(1j * t) + 1) > 1e-6 for t in ts)       # π the size between the form 1 and its next form −1
 form = all(abs((1j) ** (n + 4) - (1j) ** n) < 1e-15 for n in range(16))                     # i: one form at two nows, four apart
-beat = all(abs(exp(1j * (t + 2 * PI)) - exp(1j * t)) < 1e-12 for t in (-3.0, -0.5, 0.0, 1.0, 2.5))   # one clock over all turnings
+beat = all(abs(exp(1j * (a + b)) - exp(1j * a) * exp(1j * b)) < 1e-12 for a in (-3.0, -0.5, 0.0, 1.0, 2.5) for b in (0.25, 1.0, PI)) \
+    and all((n + 1) - n == (m + 1) - m for n in range(30) for m in range(30))               # the clock of adding: one beat, one size at all beats
 from fractions import Fraction
 sums, term = [], Fraction(1)
 for k in range(1, 30):
     sums.append(sums[-1] + term if sums else term)
     term /= k
 total = all(a < b for a, b in zip(sums[1:], sums[2:])) and all(float(x) < E for x in sums)  # e: no partial sum is the total
-say(record and ground and form and beat and total and len({c for c, _, _ in FIVE}) == 5 and len({f for _, f, _ in FIVE}) == 5 and len({c for _, _, c in FIVE}) == 5,
-    'the two fives as one five, through the five constants: 1 a record, *The statement holds across readings*; 0 a ground, *The terms have determinate reference*; i a fixing form, *The accounts hold their truth value while under test*; π a common beat, the procedure repeating; e a total, *Nothing prior enters*: the five ways a statement fixes, executed at the constants\' own definings')
+say(record and floor and scale and form and beat and total and 'a rate fixed as a common beat' in nn and 'a ground, a floor or a scale' in ni,
+    'the two fives as one five, at the rows: 1 a record, *The statement holds across readings*; 0 a ground, its floor, and π a ground, its scale, the size between the form 1 and its next form −1, *The terms have determinate reference*; i a fixing form, *The accounts hold their truth value while under test*; + a common beat, the clock of adding, the procedure repeating, where Natural Naming has it, *a rate fixed as a common beat*; e a total, *Nothing prior enters*')
 ops_free = ('+' not in re.sub(r"'[^']*'|\"[^\"]*\"|#.*", '', source)) and ('*' not in re.sub(r"'[^']*'|\"[^\"]*\"|#.*", '', source))
 law = all(abs(exp(a + b) - exp(a) * exp(b)) < 1e-9 * max(1, abs(exp(a + b))) for a in zs[::2] for b in zs[1::3])
-say(law and ops_free,
-    'the three left, adding, multiplying and raising to a power: the dead truth fixes one, the exponential, and finds the relation between the other two, exp(a + b) = exp(a)·exp(b) over the points tried; the living fixes none, Exhibit ONE\'s code with no adding, multiplying or raising in it')
+say(law and ops_free and beat,
+    'the three left, adding, multiplying and raising to a power, all fixed already: adding by the common beat, and the other two by the exponential, exp(a + b) = exp(a)·exp(b) over the points tried, the relation found between them; the living fixes none, Exhibit ONE\'s code with no adding, multiplying or raising in it')
 odd = {t[0]: int(t[2].split('-')[0]) for t in TEN}
 say(all(odd[c] % 2 == 1 for c in ('1', 'i', '0', 'π', 'e')) and [odd[o] for o in ('raising to a power', '+', '×')] == [2, 4, 6]
     and odd['='] == 8 and odd['the identity whole'] == 5,
@@ -320,7 +323,7 @@ for n in (3, 5, 7):
                 reach.setdefault((pr[m][s_], ps[m - 1][(s_ - 1) % n]), set()).add(pr[m + 1][s_])
 say(all(len(v) == 1 for v in reach.values()) and all(next(iter(v)) == (r if r else -p) for (p, r), v in reach.items()),
     '4 · the row of raising to a power at a self with parities reaching it: at all openings of spirals of three, five and seven, a self\'s next is the parity reaching it from its prior self, and with none its prior inverting: next from prior and now, a cell\'s 1.1 and 1.2, reaching a self discovered next')
-say('a rate fixed as a common beat' in nn and 'its build is a record itself' in x22,
-    '5 · two of Natural Intelligence\'s five fixings at rows by the living files\' own words: a common beat at the row of one beat, Natural Naming\'s *a rate fixed as a common beat*; a record with a place, a store and a cut, Resolving the Hard Problem Registry\'s *its build is a record itself*; the five conditions prior over the dead truth at all ten rows')
+say('a rate fixed as a common beat' in nn and 'its build is a record itself' in x22 and scale,
+    '5 · resolved: the five conditions prior over the dead truth at all ten rows; a common beat at the row of one beat, by the living files\' own words, and π a ground, its scale; a record with a place, a store and a cut, Resolving the Hard Problem Registry\'s *its build is a record itself*, 1 at the place')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

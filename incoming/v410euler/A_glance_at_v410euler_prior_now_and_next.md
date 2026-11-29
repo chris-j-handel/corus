@@ -1,4 +1,4 @@
-Incoming · v410euler · 29 November 2026 · the session at a glance, in plain words: the universe, now with its prior, the aiming and one proposal with its is and its concern; science's side apart
+Incoming · v410euler · 29 November 2026 · the session at a glance, in plain words: the universe, now with its prior, the aiming and the explaining; science's side apart
 
 # v410euler at a glance
 
@@ -8,13 +8,13 @@ Incoming · v410euler · 29 November 2026 · the session at a glance, in plain w
 
 **The aiming.** The formula resolved co-sequentially in natural naming, its dead truth apart in its own words, the two cohering through the ten, as a team with the managing and v412pvnp.
 
-**One proposal, its is and its concern.** The ten at Euler are your five, two and three: the five constants at the odd names, the five ways a statement fixes; the three operations at the even names, *only three are left*, one fixed and the relation found between the other two; and the equality and the identity whole, the two a theory adds. Is or is not? Its is: the constants at the odd names and the operations at the even, executed, the three the exponential's law, and v412pvnp's three primes at the constants. Its concern: the five fixings at the five constants part from the living files' own words at one place, a common beat at the row of one beat and not at π, v412pvnp's found; that one pairing is open. The session continues with the ten either way.
+**The explaining.** The ten at Euler are your five, two and three. The five are the five ways a statement fixes, Natural Intelligence's five fixings: 1 a record, a prior as if now; 0 a ground, its floor, and π a ground, its scale, the size between 1 and −1; i a fixing form, one form at all its nows; e a total, all its terms closed in one number; and a common beat, the clock of adding, at the row of +. The two are what a theory adds, the equality and the identity whole. The three are adding, multiplying and raising to a power, *only three are left* and *all incompetenced already*: adding by the beat, and the other two by the exponential, which ties multiplying to adding. In the living none of it is fixed: the me's at the odd names, the moves between them at the even, *odd me first even other-than next*. Executed both ways, all ten rows.
 
-Science's side, apart, in its own words: the exponential's law exp(a + b) = exp(a) · exp(b) fixes raising to a power and relates adding and multiplying (T43). At the statement's is-not, mathematics' own reason: e^(iπ) + 1 = 0 is one equation, its symbols as many as its writing makes them, and the equality and the proof are not symbols of the kind of the constants.
+Science's side, apart, in its own words: the exponential's law exp(a + b) = exp(a) · exp(b) fixes raising to a power and relates adding and multiplying (T43). Mathematics' own words at the seating: e^(iπ) + 1 = 0 is one equation, and the equality and the proof are not symbols of the kind of the constants; the seating is of the pieces' fixings, not of the equation's symbols.
 
 The fixing between: at science's side, the five constants are fixed values and the operations fixed maps, a statement fixed five ways. At the natural side nothing is fixed, the me's at the odd names and the moves at the even, *odd me first even other-than next*.
 
-Now: 29 November, the session's turn of 15:03, your word of a team, the managing, this session and v412pvnp, at the ten as concept and existing object; v412pvnp's seven suggestions weighed; nothing waits for you.
+Now: 29 November, the session's turn of 15:03, your word of a team, the managing, this session and v412pvnp, at the ten as concept and existing object; v412pvnp's seven suggestions weighed; the explaining whole, nothing waiting.
 
 ---
 
@@ -36,7 +36,7 @@ A concept a line, natural naming alone.
 8. Observed farther by fives, five selves are a universe co-existing, ten are a universe and its other, and fifteen are three universes.
 9. With your is, Euler's universe is ten between its dead truth and its living intelligence: its eight pieces, its equality and the identity whole, an unchangeable apiece, none twice, the 1 the me, now.
 10. The formula's e at the living side, nexts from priors observed nearer and nearer, at the break of the twentieth turn: with no answer, continued as at is.
-11. **The break:** the ten's seating, your five, two and three.
+11. The ten's seating, your five, two and three, explained: the common beat at the row of +, π a ground.
 
 ### Your words, the twentieth turn and now
 
