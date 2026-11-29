@@ -11,7 +11,7 @@ Incoming · v410illustrating · 28 November 2026 · the 71st drawing, one drawin
 - **One drawing, three parts and a table.** A local 0 and a silence to its square; rows of 30 with a cell in 7 copies, one crossed, and the same cells on a torus of 30 by 7; the open cells of a universe, 49 to 120; and a name a row, with its prime, its seam of six, its opening and its universe.
 - **A +1 living in a seam, three ways in one drawing:** a seam's +1 is crossed by none of the seam's own; an open cell is a seam of six's +1 or its −1, four and four; and two newborns about one centre are a seam of six with a newborn at both its sides.
 - **Executed ahead of its laying:** its check, 21 lines is, 4 found and 1 a placing, the three gathered drawings' own checks executed in it whole; and the plan's lines at it, 9 is and 3 found.
-- **The three are with 4294 words of their own together; the 71st is with 1436.**
+- **The three are with 4294 words of their own together; the 71st is with 1445,** 1436 at its laying and nine more with a universe not ending carried in, as v411illustrating's going through found.
 
 ## 1 Its parts
 

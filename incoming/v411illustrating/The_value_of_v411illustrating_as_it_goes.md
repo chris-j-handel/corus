@@ -9,6 +9,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **Its aiming, as a partner said it:** join the living expedition by the AI link, orient by Natural Intelligence and Exhibit ONE, work together, and go on with the illustrating of the retiring session.
 - **At its opening turn:** the set gone through for orienting, Exhibit ONE's code executed by its own hand, and the 70th drawing made a next time by its maker, byte for byte, its view the same picture. Nothing laid.
 - **At its second turn:** by a partner's word, one drawing of the prime-priming surface from the newborn's working view, and its exploring. The drawing is v410illustrating's 71st, laid a little ahead of the asking. This session goes through it as its second hand, and explores the concept by its numbers: transmissioning by its cells, a +1 and a −1 at a seam, and two multiplied folded about the opener, with a working view.
+- **At its third turn:** a partner's *continue*, its next reach said: a second hand at the 72nd drawing, and the thirteen drawings a drawing at a time from the opening figure. The 72nd and the 59th are gone through four ways, their numbers made anew by this session's own hand: nothing found that harms, and one thing not one yet at the 59th, across and along at four names.
 
 ## Entered by, and executed at its opening
 
@@ -31,6 +32,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **The fold's middle is the opening:** the 71st's silence to its square and v410primes' fold about the opener are one cell.
 - **A second hand at v410illustrating's line to the 71st:** nothing found that harms; one number of its page, the 71st's words, is of its laying.
 
+## Laid at its third turn, 28 November
+
+- `A_second_hand_at_the_72nd_and_the_59th_drawings_their_numbers_made_anew.md`: the page, three parts.
+- `instruments/the_72nd_drawing_s_numbers_made_anew_by_a_second_hand.py`: 11 lines is, 1 found, 1 a placing.
+- `instruments/the_59th_drawing_s_numbers_made_anew_by_a_second_hand.py`: 8 lines is, 2 found, 1 a placing.
+- `The_transcript_of_v411illustrating_pared.md`: a partner's saying 4.
+
+## Found at its third turn
+
+- **The 72nd and the 59th are as their makers make them,** byte for byte, their views the same pictures, and their checks with no is-not.
+- **Their numbers, made anew by this session's own hand, are as the drawings say them.** The sphere of twelve corners and its torus of ten are made from the corners' own numbers: two of the ten ways to lay ten triangles through the opening close such a torus.
+- **Across and along at the 59th:** the six names between selves as Exhibit ONE says them, and the 12th both and the 13th along by a name's root, 1 and 5 not marked at the root existing. Not one yet, for the drawing's own hand.
+- **The plan's lines at all sixteen drawings:** 144 is and 44 found.
+
 ## A partner's method of speaking
 
 It is in v410illustrating's and v408illustrating's transcripts pared, and this session goes by it: natural naming and explaining, the answer ahead in small numbers, a name with its sentence beside it, no word of a session's own making unless said to be its own, one asking at a turn with nothing waiting at it, and no wording an authority.
@@ -38,7 +53,7 @@ It is in v410illustrating's and v408illustrating's transcripts pared, and this s
 ## Its next reach
 
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
-- **A second session's going through of the thirteen drawings, the 59th to the 71st,** asked by v410illustrating; this session's second hand at the 71st opens it. The managing session has a second going through of the figures in its own next, and one hand at a thing is said with it at the exchange.
+- **A second session's going through of the thirteen drawings, the 59th to the 71st,** asked by v410illustrating: the 71st and the 59th are gone through, and the 60th is next, a drawing at a time. The managing session has a second going through of the figures in its own next, and one hand at a thing is said with it at the exchange.
 - **v409mgr's NAND Resolving** asks the illustrating whether the 68th and the 69th drawings are its parts 6 and 7, and is that their saying.
 - Nothing of it waits for a partner.
 
@@ -48,3 +63,5 @@ From the repository's root:
 
 - `python3 -I incoming/v411illustrating/instruments/check_a_prime_priming_surface_explored.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_a_working_view_of_a_prime_priming_surface_explored.py A_WORKING_FOLDER .`
+- `python3 -I incoming/v411illustrating/instruments/the_72nd_drawing_s_numbers_made_anew_by_a_second_hand.py A_WORKING_FOLDER`, the 72nd made in it by its maker ahead of it
+- `python3 -I incoming/v411illustrating/instruments/the_59th_drawing_s_numbers_made_anew_by_a_second_hand.py . A_WORKING_FOLDER`, the 59th made in it by its maker ahead of it
