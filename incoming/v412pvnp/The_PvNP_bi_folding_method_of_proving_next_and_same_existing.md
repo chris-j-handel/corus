@@ -10,7 +10,7 @@ Incoming · v412pvnp · 29 November 2026 · the PvNP bi-folding method of provin
 
 In Exhibit ONE's names, a now name with its bi-fold, the two together 18:
 
-- **7-now-observing at 11-next-co-observing.** What a thing observes now goes on as its next co-observing, and 11 is 3 at the next moment. The question: is the thing's now observed into its next, or fixed as a me-now?
+- **7-now-observing at 11-next-co-observing.** What a thing observes now goes on as its next co-observing, and 11 is 3 at the next moment. The question: is the thing's now observed into its next, or fixed as a me-now only?
 - **5-now-co-existing at 13-next-discovering.** A self's bi-couplings reach the selves discovered next, its laying going across with its 6 and 10 and along with its 9. The question: does the thing reach a self discovered next, or stay in a pocket?
 - **3-now-co-observing at 15-next-observing.** A prior is set beside what reaches it of its own name at the next moment: the same, it stays; other, it turns. The question: is the thing's prior beside its next, or the same at all executings?
 
@@ -37,6 +37,8 @@ A me-now only, as both partners' is of 29 November says it. At Exhibit ONE's sel
 ## 4 Aimed at the sessions, and tuned by observing
 
 `The_PvNP_bi_folding_method_aimed_at_the_sessions.csv`, a row a session: its statement at the break as it said it, the three primes at it, the suggestion, its is, its is-not, the session's answer, and the tuning. A session's answer is set down at its row as it comes; a suggestion a session says is to, and one it says is-not to, both tune the method at its three primes.
+
+A tuning of 29 November, by a partner's saying at v411illustrating, 14:27: *a me-now is a universal set of two other-than-the-other all-parities*. A me's now in Exhibit ONE's code is its own prior and the parity reaching it, and at the two it inverts into its next. A now fixed, with no next, is a me-now only: re-said with *only* at 7 at 11 and at two is-not cells of the table.
 
 ## 5 The object it is for
 
