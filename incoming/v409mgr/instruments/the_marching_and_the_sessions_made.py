@@ -30,7 +30,7 @@ def notes(rev, title):
         if l.startswith('## '):
             h = l[3:].strip()
             sec = 'head' if h.startswith('Head') else 'droplets' if h.startswith('Droplets') else 'isnot' if h.lower().startswith('is-not') else 'placed'
-        elif l.startswith('- **') and sec: out[sec] += 1
+        elif l.startswith('- ') and sec: out[sec] += 1          # a note is a line opening '- ', the gathering kit's own count
     out['all'] = sum(out.values())
     return out
 def live_day(f):
