@@ -1,0 +1,6 @@
+Listings found, the given at (0, 0) and (0, 1), is laid + and is-not -: 16, at 64 openings.
+  a round of 2 moments at 59 openings; the self at its listed parity at 1 of its 2 nows at 59
+  a round of 4 moments at 2 openings; the self at its listed parity at 2 of its 4 nows at 2
+  a round of 8 moments at 3 openings; the self at its listed parity at 5 of its 8 nows at 3
+
+A listing is one now of the self's round, and the round goes on, prior to next, at all openings executed.
