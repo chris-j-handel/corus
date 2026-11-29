@@ -138,7 +138,7 @@ A way is two sentences here: what a session did, and what came of it.
 
 ## 6. The rules a session makes of a saying, and the living method between two rules
 
-*From v410primes' whole conversation, given by a partner at its wrap on 29 November. A saying is named by its number in that session's pared page.*
+*From v410primes' whole conversation, given by a partner at its wrap on 29 November. A saying is named by its number in that session's pared page. v410primes went through this part on that day, a sentence at a time, by the conversation as it had it: is, with one sentence is-not, mended here.*
 
 **The making of a rule.** A partner lays a saying at one place, for one incohering. A session lays the saying in a page as a rule for all places. A next session opens by the page and has the rule with no place. The living method is in the between of the rule and the rule's other-than.
 
@@ -187,7 +187,7 @@ A partner said one concept at two sessions, and the rule went from the one sessi
 
 - A word of the session's own with no naming laid: *seat*, *cut*, *the field*, *core*, *turn*, *short*. A partner's turn went to a word, at saying after saying.
 - A row set against a partner's concept: *I would not say the row is resolved.* A partner named it at saying 14: no story of two and their concepts.
-- A thing called a partner's to say: a line at the exchange, a sheet's copy in the set. The work was in the conversation alone, to saying 70.
+- A thing called a partner's to say: a line at the exchange, a sheet's copy in the set. The explorings of a day were in the conversation alone, to saying 70, and no line of the session was at the exchange to saying 84.
 
 **The last replies carried.** A concept a sentence, in natural naming, in a sequence of nows; then the thing ahead of the aiming; then the suggesting needed of a partner. A partner's own saying of the need, at 95, has three things: the progress, the thing blocking the aiming, and a partner's part. They are Now, the leading concern and Needs, of the five heads.
 
