@@ -15,6 +15,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **At its sixth turn:** a partner's asking of illustrating, to begin resolving the living into Euler's formula, the prime interests living interests of observing other living in other prime universes. Exhibit ONE's code executed in the workspace, three things found, and three drawings proposed, a co-chain, at a partner's is-or-is-not. Nothing laid.
 - **At its seventh turn:** a partner's saying, *alike* dissolving and other-than alone, is-or-is-not: a natural naming droplet offered for Natural Naming's gathering file, executed by Exhibit ONE's code re-said by other-than alone; this session's own pages restored with it; and the explaining of the sixth turn redone in the reply.
 - **At its eighth turn:** a partner's saying, same-as a same-named thing, no observing of same, the result of all the other-than-ing in the social all-parity: the droplet re-said, and its instrument re-said, the observing alone by other-than and the same-existing names same-named.
+- **At its ninth turn:** a partner's saying, a drop-in view of the concerns this session needs a partner's suggesting at, to resolve its aiming, with no back-reference: the session at a glance laid, in the five heads, prior, now, next, all or none at all, and needs, current at all turns.
 
 ## Entered by, and executed at its opening
 
@@ -108,6 +109,8 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 ## A partner's method of speaking
 
 It is in v410illustrating's and v408illustrating's transcripts pared, and this session goes by it: natural naming and explaining, the answer ahead in small numbers, a name with its sentence beside it, no word of a session's own making unless said to be its own, one asking at a turn with nothing waiting at it, and no wording an authority.
+
+At its ninth turn, a partner's saying: a reply to a partner is a drop-in, whole without a back-reference, with the concerns a partner's suggesting is needed at, the leading one ahead. This session's glance is that view.
 
 ## Its next reach
 
