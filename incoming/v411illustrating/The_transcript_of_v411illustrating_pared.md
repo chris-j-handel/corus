@@ -26,3 +26,4 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, at its
 - *we are illustrating the universal natural method of exploring and discovering next-and-same-existing. resolve out the unnatural naming and explaining.  lay is not natural naming. stepped is not. goes is not.  continue seeking and re reading the things looking for do no harm improving of our explaining and lableing of the illustrating of the explaining and namiong and resolving and discovering . continue* · saying 12
 - *yes continue this good working* · saying 13
 - *why is the universe about p mes. what is the value in this naming* · saying 14
+- *continue* · saying 15

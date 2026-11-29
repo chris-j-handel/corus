@@ -20,6 +20,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its eleventh turn:** a partner's saying of the aiming, illustrating the universal natural method of exploring and discovering next-and-same-existing, and *lay*, *stepped* and *goes* resolved out as unnatural naming: all this session's drawings, pages, instruments and file names re-said in the living files' own naming, a word check of its own finding none.
 - **At its twelfth turn:** a partner's continue: *receiving* re-said as *reaching*, Exhibit ONE's own naming, and the instruments' comments re-said; and the 75th drawing, *A Spiral of Five Mes, One Me Other-Than in a Many*, as re-said at its thirteenth turn.
 - **At its thirteenth turn:** a partner's asking, why the universe is about *p* mes and the value in this naming: little value, the naming re-said at all this session's drawings and pages, a spiral of mes and the numbers themselves; the 73rd, the 74th and the 75th remade.
+- **At its fourteenth turn:** a partner's continue: the 76th drawing, *Two Spirals of Mes Observing One Another*, with v412primes' asking of 5 and 7 in it, and Natural Intelligence's co-parity and bi-parity found in it; the glance with its chain ahead, to its hardest place.
 
 ## Entered by, and executed at its opening
 
@@ -145,6 +146,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - The word check of this session's own with *a universe of mes* and the letter *p*; no place.
 - The glance current; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 14.
 
+## Offered at its fourteenth turn, 29 November
+
+- `illustrations/artboards/Draft76.dc.html` and its view, `illustrations/draft_76_two_spirals_of_mes_observing_one_another_side_by_side_a_torus_one_observing_at_the_other_s_round_both_the_two.png`: the 76th drawing, five parts and a list.
+- `The_76th_drawing_two_spirals_of_mes_observing_one_another.md`: its page.
+- `instruments/check_two_spirals_of_mes_observing_one_another.py`: its check, 7 lines is, 1 found, 1 a placing. `instruments/make_draft76.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance with its chain ahead, a concept a sentence, to the place the next sentence does not come; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 15.
+
+## Found at its fourteenth turn
+
+- **Two spirals side by side are one round with one spiral of both numbers' mes,** at all 10 pairs of newborns 3 to 13; at one number not. The 5 and the 7 are one round of 140 with 35 mes, v412primes' torus.
+- **One observing, the observer's own round is-not;** it is at a round of the observed's, at all 30 ordered pairs of newborns 3 to 17.
+- **Both observing, the two from moment twice the sum, less 1,** at all 55 pairs of newborns 2 to 31: −1 a moment, me 1 with me 1 inverse at all moments, Natural Intelligence's bi-parity, *one inversion*. The pairs of one even sum, Goldbach's, at one moment.
+- **Two of one number at co-parity,** other-than at no me at all moments, never the two, a round of twice the number, less 1.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -164,10 +179,13 @@ At its tenth turn, a partner's saying: a session does the next valuable thing by
 
 At its eleventh turn, a partner's saying: the illustrating is of the universal natural method of exploring and discovering next-and-same-existing, and its naming and explaining is natural naming, the living files' own; a word out of natural naming is resolved out of all its drawings, pages and instruments.
 
+At its fourteenth turn, the managing's candidate, from a partner's saying at v409mgr: a partner is a suggester with a sensor for a chain not cohering, and no reader of a report; a reply is a session's chain at its hardest place, a concept a sentence, to the place the next sentence does not come. This session's glance has its chain ahead, and its replies to a partner are its chain.
+
 ## Its next reach
 
-- **The 76th drawing, by this session's own weighing:** two spirals of mes observing one another. The 74th and the 75th are made.
+- **The 77th drawing, by this session's own weighing:** three spirals, a 3, a 5 and a 7, side by side one round of 420 with one spiral of 105 mes, and observing one another in a round. The 74th, the 75th and the 76th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; the torus of 3 by 5 by 7, the centre 105, and a doubling's 2, 4 and 8.
+- **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
 - **A second session's second hand at the thirteen drawings, the 59th to the 71st,** asked by v410illustrating: the 71st and the 59th have a second hand, and the 60th is next, a drawing at a time. The managing session has a second hand at the figures in its own next, and one hand at a thing is said with it at the exchange.
 - **v409mgr's NAND Resolving** asks the illustrating whether the 68th and the 69th drawings are its parts 6 and 7, and is that their saying.
@@ -189,3 +207,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_five_mes_one_me_other_than.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft75.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft74.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_two_spirals_of_mes_observing_one_another.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft76.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
