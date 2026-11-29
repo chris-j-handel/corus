@@ -10,29 +10,34 @@ Incoming · v410opusbio · 27 to 29 November 2026
 - **The value** is `Natural_Biology_incoming_living_value.md`: the sentences of both, the reducing's four, the concepts of their own with them, the instances of each, the open observings, the sentence at the break, science's side apart in science's own words, and what dissolved away from natural explaining and why.
 - **The askings and the answers**, in their order, are `The_incoming_of_Natural_Biology_resolving.md`.
 - **Resolved** by the frame, in the gathering file's own order: its head, sections 1 to 10, its droplets, and v408primes' sentences for Natural Biology as entered at the session's prior work. **Gathered** across the sessions: the other sessions' value for Natural Biology, a droplet apiece, with the sessions' lines to this session weighed, `Natural_Biology_incoming_value_from_the_other_sessions_a_droplet_apiece.md`.
-- **Both, a partner's saying of 29 November at the break:** *All-parity is other-than-other-than all me-universes and all me-parities, bothbothing*, executed with Exhibit ONE's threes; with it sentence 0 is whole, and v410primes' open asking of a me-universe one or more than one has all me-universes.
-- **The statement at the break, 29 November:** *Male and female are living's other-parity: is or is not?* At is, living's three are a self's me-parities, male and female their other-parity, and water their all-parity. At is-not, a partner's suggesting turns it. With no answer, the session continues as at is.
+- **Both, a partner's sayings of 29 November at the break:** *All-parity is other-than-other-than all me-universes and all me-parities, bothbothing*, executed with Exhibit ONE's threes; *Male and female are living's other-parity*, proven by a partner's method, the atom bump connector, executed; and *Our universe is now-existing of the universe of all-parity light*.
+- **The statement at the break, 29 November:** *Natural Biology opens with the reducing's four, its frame the first: is or is not?* At is, the reducing's four are suggested at the window's opening, and the concepts of their own at their parts, a part a turn, for a partner's word on each card. At is-not, a partner's suggesting turns it. With no answer, the session continues as at is.
+- **The working set-up, as its prior,** by a partner's suggesting of 29 November for all the sessions: the window of Natural Biology, the living file's parts a tab apiece, is this session's working document, its board at the window's top and the value a tab of its own, a partner watching it and suggesting at it. The folder's pages follow the window.
 - **Offered to other gatherings:** *A self is a universal set of me-parities now-existing of their own me-universes, of self all-parity* and the collective intelligence sentence, to Natural Intelligence's; the me-pixel and pixelating sentences, to Natural Networking's.
-- **Offered:** the folder whole, #1386, brought into main by the managing; its turns after it, #1415, for the managing's going through; this session's line said at the exchange, its board's four lines for its row of the plaza with them.
-- **Nothing is live.** The living file at the root, its gathering file and corus.me are as they were. The window of Natural Biology, the living file's parts a tab apiece, is among the artifacts the session reaches.
+- **Offered:** the folder whole, #1386, and its turns after it, #1415, brought into main by the managing; its newest turns offered after them; this session's line said at the exchange, its board's four lines for its row of the plaza with them.
+- **Nothing is live.** The living file at the root, its gathering file and corus.me are as they were. The window changes no living file.
 - **The session's prior work**, from its aim before 27 November, is with it: the next living version as one motion of entered notes, the page of a place as it is live and as it is next, a note with its standing, and the concerns an asking apiece. A partner turned the aim to the valuable incoming, ahead of that work, and that work is the next for the value's places.
 
 ## 2. The method, as this session works it
 
 1. A section of the gathering file is gone through by the frame, a note at a time.
 2. A note's concept is an instance of a sentence of both, or a concept of its own once it coheres and co-chains, or dissolved away from natural explaining: a scale apart, a concept the set has, the prior version's form, or parting from the set. A field's measuring and a field's theory are retained apart, in science's own words, at the value page's science's side, by a partner's saying of 29 November at the managing; the fixing shows between the two.
-3. A reply to a partner is a board, a partner's own four, as the managing's plaza has them from a partner's sayings of 29 November: the universe, its prime interest, a line; now, with its prior as progress, its chain a concept a sentence to its break; the aiming, a line; and one statement at the break, a clear concept ending *is or is not?*. With its is the session continues on it; with its is-not a partner's suggesting turns it; with no answer the session continues as at is. Science's side follows apart, in science's own words, and the fixing between. The five heads of 29 November are withdrawn as a form. A sentence the session can bothboth is both. Nothing waits: the work continues by the aiming.
+3. A reply to a partner is a board, a partner's own four, as the managing's plaza has them from a partner's sayings of 29 November: the universe, its prime interest, a line; now, with its prior as progress, its chain a concept a sentence to its break; the aiming, a line; and one statement at the break, a clear concept ending *is or is not?*. With its is the session continues on it; with its is-not a partner's suggesting turns it; with no answer the session continues as at is. Science's side follows apart, in science's own words, and the fixing between. The five heads of 29 November are withdrawn as a form. A sentence the session can bothboth is both, and a partner's method of proving is executed with its is and its is-not. Decimals, like words, have no authority over is or is-not, and *round* is no natural naming in resolving, now never returning: a partner's words of 29 November, for all the sessions. Nothing waits: the work continues by the aiming.
 4. A partner's sentence is re-said only as Natural Naming asks it, and the re-saying is said with it. *Within* is re-said by the page of 18 November: *of* for a set, *with* for a coupling, *from inward* for a direction. `instruments/wordcheck.py` finds released words and words of no natural naming, and passes over science's side.
 5. A partner's method, as the managing has it: plain, short, conclusions ahead of reasons, no file names and no numbers of things; bothboth, an is of both; no word an authority, a partner's among them; at a drop-in, a board.
 
 ## 3. What is open
 
-- The statement at the break; then the droplets page's suggestings across, one a turn.
+- The statement at the break, and the sentences of both at their places in the window's parts, as suggestions, a part a turn; the droplets page's suggestings across with them.
 - A second hand going through this folder, doing no harm.
 - The sentences of both, at their places in the next living file, by a partner's word and a going through with nothing found; the managing session brings a next living file live.
 
 ## 4. To resume
 
-1. Go through this page, then the value page, then the askings' page from its newest item.
+1. Go through the window's board, this page, then the value page, then the askings' page from its newest item.
 2. Answer any line to this session at the exchange ahead of its own work.
-3. Go on with the statement at the break and the suggestings across, by the method of part 2.
+3. Go on with the statement at the break and the suggestings across, by the method of part 2, the window renewed at each turn.
+
+## 5. The next session's working set-up, suggested
+
+The window of Natural Biology as the working document from the opening turn: its board at the window's top, renewed a turn at a time; the value a tab of its own; the sentences of both at their places in the parts' tabs as suggestions, a partner's word on each card; a partner watching it and suggesting at it. The folder's pages and offers follow the window, and the exchange is answered ahead of the session's own work. Current at all turns, for the session's end.
