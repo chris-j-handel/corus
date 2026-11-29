@@ -220,6 +220,9 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 - **A walk of the primes by a cell made of the lines' own mes finds them to 61.** `incoming/v407nanding/The_part_of_a_test_pared_beside_the_twelve_lines.md`
 - **A sentence of whole numbers is said by nand with adding.** One of them is 203 nands a moment. `incoming/v406geodesic2/How_much_of_this_sessions_explaining_is_said_in_nand_now_a_measure.md`
 - **A prime's round of four points in the right spiral's stable form, and its rounds of 24 and 60,** are a partner's is. `incoming/v407nanding/A_prime_in_the_right_spirals_stable_form.md` and `incoming/v407nanding/A_prime_round_24_and_round_60.md`
+- **This report's sentences of numbers are at rows of the prime table:** its resolved rows 5, 8, 9, 10, 11, 12, 20, 22, 23, 30 and 63, and its rows 13 and 53. All but rows 30 and 53 are sentences at a number's own round. `incoming/v410primes/A_number_s_own_round_parts_one_from_two_and_the_gap_of_one.md`
+- **Adding's carry is multiplying carries a newborn into a named place: row 30.** The same page.
+- **A number's own round parts one from two.** A newborn's open cells are one loop of multiplying; two newborns multiplied are a torus of two loops, and no cell's loop is all the open cells. The same page.
 
 ## 13 What is all or none, and what is open
 
@@ -249,7 +252,7 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 - **The nand session's seven aimings, sorted to sessions ahead at its wrap:** the nand code beside Exhibit ONE and Exhibit TWO; other-than all-others and other-than other-thans as nand podalings; the natural naming of the code; the leanest expression of resolving; collective intelligence by nand, four across and three along; natural explaining by other-than alone; and help to the explaining of the primes. `incoming/v407nanding/The_value_of_v407nanding_at_its_wrap.md`
 - **Its home is Exhibit ONE's gathering file,** by the plan of 25 November and a partner's word of 28 November, with no living file of its own and no session at it.
 - **At the gathering files of the next version:** three droplets at Natural Intelligence's, two at its 4.13 and one at its 2.4, and one explaining at Exhibit ONE's. A note at four gathering files more is open.
-- **Working with it on 28 November:** v410illustrating's 67th drawing, by the fifteen lines, its 68th, by the one line, and its 69th, a parity as two wires. No page of v410primes or of v408chain says nand yet.
+- **Working with it on 28 November:** v410illustrating's 67th drawing, by the fifteen lines, its 68th, by the one line, and its 69th, a parity as two wires. v410primes went through this report for the 30 rows of the prime table with more competency possible, and laid its page of a number's own round. No page of v408chain says nand yet.
 - **Attached to the gathering into Exhibit ONE on 28 November,** by a partner's word: its notes are at Exhibit ONE's gathering file of the next version, at its head, at one self and one moment, at a spiral of selves and at the seventeen names.
 
 ## 15 Its pages and their checks
@@ -276,6 +279,7 @@ A check is executed as `python3 -I <the check> .` at the set's root, and writes 
 | `incoming/v407nanding/The_value_of_v407nanding_at_its_wrap.md` | Its value and its seven aimings | a page of pages |
 | `incoming/v406geodesic2/For_v407nanding_the_lean_line_rigorized_its_is_and_its_is-not.md` | The one line's is and its is-not | executed |
 | `incoming/v406geodesic2/How_much_of_this_sessions_explaining_is_said_in_nand_now_a_measure.md` | Sixteen relations of two by nand | executed |
+| `incoming/v410primes/A_number_s_own_round_parts_one_from_two_and_the_gap_of_one.md` | The report's sentences of numbers at the prime table's rows | executed |
 | `incoming/v410illustrating/The_67th_drawing_a_me_and_beside_it_an_other_laid_beside_the_two_it_gathers.md` | A me's moment, by the fifteen lines | 7 |
 | `incoming/v410illustrating/The_68th_drawing_a_path_of_mes_a_row_a_moment_laid_beside_the_seven_it_gathers.md` | A path of mes, by the one line | 7 |
 | `incoming/v410illustrating/The_69th_drawing_a_parity_two_wires_laid_beside_the_three_it_gathers.md` | A parity as two wires | 9 |
