@@ -212,3 +212,15 @@ This session's doing: the design written and executed both ways: the ten at a pa
 > *continue this working with mgr euler and pvnp as a team do no harm improving this as concept and exsiting object of value for us*
 
 This session's doing: the team at the ten, the managing, this session and v412pvnp: the managing's two fives weighed and executed as one five through the five constants; a partner's 5 + 2 + 3 and 6 + 3 + 1 at Euler, the constants at the odd names and the operations at the even, one fixed and the relation found between the other two; v412pvnp's three primes at the constants, and its is at the row of the 1. The glance a partner's four at its top, its prior and standing below. One statement next, the ten's seating, five, two and three.
+
+## 35
+
+> *bring me the explaining and do not tease something waiting for others*
+
+This session's doing: the open pairing resolved in the turn, the common beat at the row of +, π a ground, its scale, the size between 1 and −1, by the living files' own words; the explaining brought whole, the five fixings, the theory's two and the three operations all fixed already, and the living with none fixed.
+
+## 36
+
+> *yes continue*
+
+This session's doing: the explaining settled with the partner's yes; the three primes at all ten rows, v412pvnp's seven executed here too, a second hand; the ten resolved down into the fractal method, a row a fold of the 1–17 and the ten at all the spiral's scales, executed.

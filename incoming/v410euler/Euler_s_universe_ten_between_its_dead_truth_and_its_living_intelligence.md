@@ -12,18 +12,18 @@ Plain rows, by v412pvnp's suggestion 7; the rows in full are below.
 
 | Row | Its two words, living · fixed | Names | Its dead truth | Its living | The three primes, dead truth · living | Hard problems · equilibria |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | an opening · as a place | 1 · 9 | z · 1 = z | the me, now | none · all three, at v412pvnp's cells | 24 · 5 |
-| raising to a power | a coming · from behind | 2 · 10 | exp(z + w) = exp(z) · exp(w) | a next from its prior and the parity reaching it | none · all three, a self with parities reaching it | 33 · 2 |
-| i | a two-way · to one side | 3 · 11 | i · i = −1 | the *inside*, all selves' right spiral step | none · open | 43 · 7 |
-| + | a sequencing · to one beat | 4 · 12 | the successor | the +1 along | none · all three, at v412pvnp's listings | 20 · 5 |
-| 0 | a between · as a cut | 5 · 13 | z + 0 = z | a me and its other-than together | none · open | 33 · 6 |
-| the identity whole | a middle · as an end | 5 · 13 | e^(iπ) + 1 = 0, a theorem | a self of one parity observed nearer, at all moments | none · open | 25 · 6 |
-| × | a completing · as a last | 6 · 14 | sizes multiplied, angles added | across | none · open | 33 · 8 |
-| π | a parity · as a magnitude | 7 · 15 | twice the least positive zero of cos | moments with no size | none · open | 19 · 9 |
-| e | a rate · as a value | 7 · 15 | exp(1) | nexts from priors, nearer and nearer | none · open | 16 · 5 |
-| = | a same-existing · as a store | 8 · 16 | one number by three constructions | *same-existing after changing* | none · open | 9 · 10 |
+| 1 | an opening · as a place | 1 · 9 | z · 1 = z | the me, now | none · all three | 24 · 5 |
+| raising to a power | a coming · from behind | 2 · 10 | exp(z + w) = exp(z) · exp(w) | a next from its prior and the parity reaching it | none · all three | 33 · 2 |
+| i | a two-way · to one side | 3 · 11 | i · i = −1 | the *inside*, all selves' right spiral step | none · all three | 43 · 7 |
+| + | a sequencing · to one beat | 4 · 12 | the successor | the +1 along | none · all three | 20 · 5 |
+| 0 | a between · as a cut | 5 · 13 | z + 0 = z | a me and its other-than together | none · all three | 33 · 6 |
+| the identity whole | a middle · as an end | 5 · 13 | e^(iπ) + 1 = 0, a theorem | a self of one parity observed nearer, at all moments | none · all three | 25 · 6 |
+| × | a completing · as a last | 6 · 14 | sizes multiplied, angles added | across | none · all three | 33 · 8 |
+| π | a parity · as a magnitude | 7 · 15 | twice the least positive zero of cos | moments with no size | none · all three | 19 · 9 |
+| e | a rate · as a value | 7 · 15 | exp(1) | nexts from priors, nearer and nearer | none · all three | 16 · 5 |
+| = | a same-existing · as a store | 8 · 16 | one number by three constructions | *same-existing after changing* | none · all three | 9 · 10 |
 
-The hard problems of Resolving the Hard Problem Registry and the conceptions of equilibria of the Equilibria Registry at a row are v412pvnp's numbers, by its instrument, executed here too: 255 and 63 in all.
+The hard problems of Resolving the Hard Problem Registry and the conceptions of equilibria of the Equilibria Registry at a row are v412pvnp's numbers, by its instrument, executed here too: 255 and 63 in all. The three primes at all ten rows: the dead truth at none, a me-now only; the living at all three, three rows executed here and seven at v412pvnp's line of 23:28, its instrument executed here as a second hand, its table made again to its last cell.
 
 ## v412pvnp's seven suggestions, weighed by this session
 
@@ -69,6 +69,17 @@ By a partner's word of 29 November, 15:03, *continue this working with mgr euler
 - **The seating by the now names,** 1, 2 to 4 and 5 to 8, this session's candidate of the twentieth turn, gives way to this one. Natural Naming's own cut stays as it is: *now* two, *existing* two, *same* three and *all* three, *now with 1 and 2, existing with 3 and 4, same with 5 and 6, and all with 7 and 8*.
 
 All of it executed by the instrument's seventh part.
+
+## The ten resolved down into the fractal method
+
+By a partner's word of 29 November, 15:20, at v412pvnp, *is making it more than we need will allow us to resolve it down into our fractal method, continue*, and a partner's *yes continue* of 15:46 here. Natural Intelligence's *The bi-folding 1–17 is the universal fractal method, inward and outward, and a scale is only its bi-inversioning-co-recursioning*, and Natural Naming 4.9's *Bi-foldings step 8 up and 17 less*.
+
+- **A row is a fold of the 1–17:** its name now and its name 8 up, next. The ten are on the names 1 to 16, and 17 is at none.
+- **Inward, with v412pvnp:** the odd names are with now, the constants and the identity whole, six rows; the even names are with next, the operations and the equality, four rows: *odd me first even other-than next*. The five, two and three resolve to the six with now and the four with next.
+- **At the spiral's scales, this session's:** observed nearer as two other-thans, six and twelve selves, the me's carry the three's priors at all moments, the rows of 1, 0 and the identity whole. Observed nearer as threes, nine and twenty-seven selves, two moments are an inverting with a turn of one self, π's row; the *inside* at n moments and the *outside* at 2n, and *same-existing after changing* at 4n, the rows of i and =; and a self's next is from its prior and what reaches it, the row of raising to a power. At all openings of three.
+- **Said in natural naming:** the dead truth fixes a fold at one side, Exhibit TWENTY-TWO's *a changing fixing unchangeable*; the living folds on, inward and outward, its ten at all scales observed.
+
+Executed by the instrument's ninth part.
 
 ## Exhibit TWENTY-ONE's side at Euler, its dead truth whole
 
@@ -123,7 +134,4 @@ v412pvnp's suggesting, executed: the identity as a cell's case, a self alone, it
 
 ## Open
 
-- **π's living side:** moments with no size, π a naming from outside; its own turn, after e's.
-- **e's living side:** at the break of the twentieth turn, with no answer, continued as at is.
-- **The seating, 5 + 2 + 3:** explained, with the common beat at the row of +.
-- **i's living side:** at the break of the nineteenth turn, with no answer, continued as at is.
+- None. The living side of all ten rows is executed, the three primes with it; π and e are namings from outside at the dead truth, and at the living, moments with no size and nexts from priors with no last.

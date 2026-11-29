@@ -81,6 +81,8 @@ As said, in the order said.
 | *if we take the work we are doing and align this with the ten other-thans stable form of betweens on the pvnp side is euler as the universe. do not do anyting yet and consider a desing of merging euler universe into the one side of dead truth and the other side of living intelligence* | A partner's saying, 29 November |
 | *is .* | A partner's word, 29 November |
 | *continue this working with mgr euler and pvnp as a team do no harm improving this as concept and exsiting object of value for us* | A partner's word, 29 November |
+| *bring me the explaining and do not tease something waiting for others* | A partner's word, 29 November |
+| *yes continue* | A partner's word, 29 November |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 
