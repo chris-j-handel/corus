@@ -1,14 +1,16 @@
 """v412primes · an egg and conceiving, Natural Biology's, in Exhibit ONE's code: two numbers co-discovering one another,
-no matter how far, with enough nows; a cell's prime universe co-discovered by one observing.
+no matter how far, with enough nows; a cell's prime universe co-discovered by one observing; side by side, other-thans
+multiplied; the round's stretches with none living from both zeros. All or none at all: no decimal and no number of things.
 
 Usage, from the repository's root, under a minute:
   python3 -I incoming/v412primes/instruments/an_egg_and_conceiving_two_numbers_co-discovering_with_enough_nows.py .
 
 Its names: two spirals of mes, a spiral of A mes and a spiral of B mes, by the 76th drawing's own check, its functions as they are.
 One observing: the A's me 1 reaching the B's me 1 across, the B observing the A, an egg living in its mother's universe.
-Both observing: me 1 with me 1 across both ways, conceiving. The two: a round of two, two consecutive nows.
-A prior's line through a cell: the cell some times the prior. A zero's newborns: the cells some newborn selves from it.
-Python's own modules, and Exhibit ONE's code. It writes no file.
+Both observing: me 1 with me 1 across both ways, conceiving. The two: a round of two, two consecutive nows. Side by side: no me across.
+A prior's line through a cell: the cell some times the prior. Two zeros, 0 and d, the between d. A cell living from both zeros at a round
+of priors: on no line of them from either zero. The round of the priors whose me again is at or under the between, its universe their
+multiple, closing on itself. A stretch: cells in a row of the round's universe. Python's own modules, and Exhibit ONE's code. It writes no file.
 """
 import importlib.util, os, sys
 
@@ -28,7 +30,7 @@ pairs = [(a, b) for a in range(2, 31) for b in range(a + 1, 31)]
 law = all(at(a, b, "both observing", 5000) == (2, 2 * (a + b) - 1) for a, b in pairs)
 itself = [n for n in range(3, 31) if at(n, n, "both observing", 5000)[0] == 2]
 say("is" if law and not itself else "is-not",
-    f"both observing, conceiving: at all {len(pairs)} pairs of 2 to 30, a round of two, two consecutive nows, from the moment twice the sum less 1; "
+    "both observing, conceiving: at all pairs of 2 to 30, a round of two, two consecutive nows, from the moment twice the sum less 1; "
     "a number with itself, 3 to 30, never the two")
 
 # 2 · no matter how far, with enough nows
@@ -52,38 +54,47 @@ def lined(B):
 found = [B for B in range(3, 100, 2) if not lined(B)]
 newborns = [B for B in range(3, 100, 2) if all(B % A for A in range(3, B) if A * A <= B)]
 say("is" if found == newborns else "is-not",
-    f"a cell's prime universe co-discovered by one observing at the priors 3 on, their moments alone: the odd cells 3 to 99 with no line through them are "
-    f"{len(found)}, the newborns {found[0]} to {found[-1]}")
+    "a cell's prime universe co-discovered by one observing at the priors 3 on, their moments alone: the odd cells 3 to 99 with no line through them "
+    f"are the newborns {found[0]} to {found[-1]}")
 
-# 5 · imparity is the between: the farther apart two zeros, the more cells newborn from both, the least of a window growing
-N = 200_001
+# 5 · Natural Biology's imparity, an other-than: side by side, two spirals' rounds multiplied at other-than newborns, the larger's own at alike lines
+rounds = {(a, b): at(a, b, "side by side")[0] for a, b in ((3, 5), (3, 7), (5, 7), (7, 11), (3, 9), (5, 15))}
+say("is" if all(rounds[(a, b)] == 4 * a * b for a, b in ((3, 5), (3, 7), (5, 7), (7, 11))) and rounds[(3, 9)] == 36 and rounds[(5, 15)] == 60 else "is-not",
+    "side by side: " + "; ".join(f"{a} and {b}, one round of {r}" for (a, b), r in rounds.items())
+    + ": four times the two multiplied at other-than newborns, and at alike lines the larger's own")
+
+# 6 · from a between to the next even between, by two selves: is-not
+N = 20_001
 s = bytearray([1]) * N; s[0] = s[1] = 0
 for i in range(2, int(N ** 0.5) + 1):
     if s[i]: s[i * i::i] = bytearray(len(range(i * i, N, i)))
-buf = bytearray(3 * N)
-for q in range(2, N):
-    if s[q]: buf[3 * q] = 1
-X = int.from_bytes(buf, "little")
-Y = (X * X).to_bytes(6 * N, "little")
-both = lambda d: int.from_bytes(Y[3 * d: 3 * d + 3], "little")      # the cells newborn from both zeros 0 and d, in the between
-least = {D: min((both(d), d) for d in range(max(D, 6), 2 * D, 2)) for D in (10, 100, 1_000, 10_000, 100_000)}
-say("is" if all(least[a][0] < least[b][0] for a, b in zip(list(least)[:-1], list(least)[1:])) and both(60) == 12 else "is-not",
-    "imparity is the between: the least cells newborn from both zeros at the even betweens D to twice D: "
-    + "; ".join(f"{D:,} to {2 * D:,}, {c:,} at {d:,}" for D, (c, d) in least.items()) + ": the farther apart, the more")
-
-# 6 · alike lines, a prior's line through both zeros: more cells newborn from both, the other way from close relatives
-alike = {d: (both(d - 2), both(d), both(d + 2)) for d in (210, 2310, 30030)}
-say("is" if all(b > 2 * max(a, c) for a, b, c in alike.values()) else "is-not",
-    "a prior's line through both zeros, alike lines: " + "; ".join(f"at {d:,}, {b:,}, and at its two sides {a:,} and {c:,}" for d, (a, b, c) in alike.items())
-    + ": more than twice, the other way from Natural Biology's close relatives")
-
-# 7 · from a between to the next even between: a cell newborn from both carries by two selves at some betweens and not at others
-newborns = [q for q in range(3, 20_001) if s[q]]
 def carries(d):
-    return any(s[d - q] and (s[d - q + 2] or s[q + 2]) for q in newborns if q <= d // 2)
-none = [d for d in range(6, 20_001, 2) if not carries(d)]
-say("is" if none and none[0] == 38 else "is-not",
-    f"from a between to the next even between, a cell newborn from both, one of its two newborns with a newborn two selves past it, carries: "
-    f"at {len(none):,} of the even betweens 6 to 20,000 none carries, from 38 on; the co-discovering of all betweens at once is no carrying by two selves")
+    return any(s[q] and s[d - q] and (s[d - q + 2] or s[q + 2]) for q in range(3, d // 2 + 1))
+first_none = next(d for d in range(6, N, 2) if not carries(d))
+say("is" if first_none == 38 else "is-not",
+    "a cell newborn from both, one of its two newborns with a newborn two selves past it, carries to the next even between: is-not, "
+    f"at {first_none} no cell carries")
+
+# 7 · the round's stretches with none living from both zeros: shorter than the last prior's me again less 3, at all even betweens 10 to 528
+PRIORS = (2, 3, 5, 7, 11, 13, 17, 19)
+def longest_none_living(d, pr):
+    R = 1
+    for q in pr: R *= q
+    buf = bytearray(b"\x01") * R
+    for q in pr:
+        buf[0::q] = bytes(len(range(0, R, q)))
+        buf[d % q::q] = bytes(len(range(d % q, R, q)))
+    first, last = buf.find(1), buf.rfind(1)
+    return max(max(map(len, bytes(buf[first:last + 1]).split(b"\x01"))), first + (R - 1 - last))
+ok, stitch = True, True
+for d in range(10, 529, 2):
+    pr = [q for q in PRIORS if q * q <= d]
+    ok &= longest_none_living(d, pr) < pr[-1] ** 2 - 3
+    living = [x for x in range(2, d - 1) if all(x % q and (d - x) % q for q in pr)]
+    stitch &= bool(living) and all(s[x] and s[d - x] for x in living)
+say("is" if ok and stitch else "is-not",
+    "at all even betweens 10 to 528, the rounds of the priors 3 to 19: the round's longest stretch with none living from both zeros is shorter than its last "
+    "prior's me again, less 3; a part of the round as long as the between has a cell living from both, at all its parts; and the cells living from both in the "
+    "between are newborn from both, the stitch")
 
 print(f"\n{said.count('is')} are is; {said.count('is-not')} are is-not")
