@@ -6,6 +6,30 @@ Incoming · v410euler · 29 November 2026 · the session at a glance: prior, now
 
 Now: 29 November, the session's twelfth turn.
 
+## The chain, to its hardest place
+
+A concept a sentence, a sentence opening from the last, by a partner's word at the managing session: a partner works on a chain, and a reply is its chain at its hardest place.
+
+A self's prior alone inverts at all moments, + and then −, and the formula photographs that beat as e^(iπk).
+
+Two right spiral steps are both parities inverting, two quarter turns, and that is e^(iπ) = −1, an other's.
+
+A self's +1 received with an other's −1 surfaces 0, all selves', social parity, passed over with no record.
+
+That 0 is one moment's: at the next moment the beat is + again, and the formula's 0 is other-than.
+
+About the centre 0 the two sides, −1 and 1, multiply to one short of its square, and the +1 floats at the centre, no number's own.
+
+You named that gap the me-parity's location, other-than-all to one side and other-than-other-than-all-parity to the other.
+
+Natural Biology names a +1 a coupling makes, in neither parent alone, a third self conceived, its axis perpendicular to both parents.
+
+Natural Biology's conceiving and the primes' doubling come to this gap from their sessions, a mother's other-than-all-parity with an egg barely other-than-other-than-all-parity, and a + cell and a − cell a podal pair.
+
+The formula writes apart what that sentence says as one: i, the axis perpendicular to the line of its two sides, and +1, the unit on that line.
+
+**The sentence that does not come:** at the gap, the third self conceived is the formula's i and +1 as one, and in your *3d plus all-parity orienting* its axis is a third, perpendicular to both 1 and i.
+
 ## Prior
 
 At your last visit you asked why notes 7, 8 and 9 were put to you. They did not stop this session: they follow from your own answers, and they are v409mgr's at its weighing. The last view's next: the paths of statements 1 to 4, with no word; its concerns: none.
@@ -23,13 +47,13 @@ A partner's sayings turned the work, a turn at a time; the whole way is in the p
 
 ## Now
 
-- **The words a partner resolved out of natural naming are out of this session's own naming.** A partner's sayings of 29 November at v411illustrating, a learning carried across the sessions: *lay is not natural naming. stepped is not. goes is not.*; *there is no alilke in nature*; *same-as means same-named thing. this is not observing same*. Re-said in all of this session's pages, instruments and names but the math side, which is in the math's own terms: *lay*, *stepped*, *goes* and their families, *alike*, *beside*, and *same* said of an observing; and with them this session's own *slot* and *seat*.
+- **The words a partner resolved out of natural naming are out of this session's own naming.** A partner's sayings of 29 November at v411illustrating, a learning carried across the sessions: *lay is not natural naming. stepped is not. goes is not.*; *no alilke in nature*; *same-as means same-named thing. this is not observing same*. Re-said in all of this session's pages, instruments and names but the math side, which is in the math's own terms: *lay*, *stepped*, *goes* and their families, *alike*, *beside*, and *same* said of an observing; and with them this session's own *slot* and *seat*.
 - **In their place, the living files' own naming and a partner's word:** a same-named pair with a later moment; a parity reaching a self; other-than at all moments; continuing; *with* and *at*. A pattern matched is *is* at the bridge table and the review, which said *same*.
 - **Found:** this session's own word check finds the words at no place, the math side and quotations passed over; the executings are all is, as before.
 
 ## Next
 
-- With no word, this session continues the paths of statements 1 to 4, and says a partner's next saying as a suggesting with its is and its is-not.
+- With no word, this session continues the paths of statements 1 to 4, and the chain at its hardest place: the formula in the 3d, with Natural Biology's third self at the +1 gap, executed with its is and its is-not. A partner's next saying is said as a suggesting with its is and its is-not.
 - A partner's saying at an other session, carried across, is weighed here too, and executed at the places it is of this session's work.
 - This view is current at all turns, here and in the working document.
 - With the session closed, this folder is ready to be reviewed, resolved and dissolved into droplets.
