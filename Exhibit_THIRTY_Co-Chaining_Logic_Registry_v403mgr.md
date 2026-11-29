@@ -357,7 +357,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: four binaries; now, universal moment; one observing, one changing; a second now only a naming; changing, a set's and its things'; moments; a now a next and a prior; discovering, universal method.*
 
-71. A universe is-or-is-not existing, is-or-is-not all, is-or-is-not now, is-or-is-not same: four binaries, each one way and its other, both on that one thing; now and all of one, now one and each thing one of all, and existing and same between two.
+71. A universe is-or-is-not existing, is-or-is-not all, is-or-is-not now, is-or-is-not same: **four binaries**, each one way and its other, both on that one thing; now and all of one, now one and each thing one of all, and existing and same between two.
 
         *Adding: four binaries.*
 
@@ -401,23 +401,23 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: living and non-living, parting by a self's own parity, with a scale; a stable-forming emanation.*
 
-81. Same-existing from prior to now, a living thing goes on through its changing, moment by moment: stable-forming.
+81. Same-existing from prior to now, a living thing goes on through its changing, moment by moment: **stable-forming**.
 
         *Adding: stable-forming, living.*
 
-82. A non-living thing, step 20, same-existing, step 4, its own parity with its scale an empty set, step 31, is changing with now-existing things: co-changing.
+82. A non-living thing, step 20, same-existing, step 4, its own parity with its scale an empty set, step 31, is changing with now-existing things: **co-changing**.
 
         *Adding: co-changing, non-living.*
 
-83. Two existing things one inversion apart are bi, and two existing things together, same-existing or one inversion apart, are co.
+83. Two existing things one inversion apart are **bi**, and two existing things together, same-existing or one inversion apart, are co.
 
         *Adding: bi and co.*
 
-84. Stable-forming is bi-co, bi binary co-sequential co-intelligencing through moment of co-changing, and co-changing is co.
+84. Stable-forming is **bi-co**, bi binary co-sequential co-intelligencing through moment of co-changing, and co-changing is co.
 
         *Adding: bi-co and co.*
 
-85. Existing things going on, each its own, each going on with its own moment and with an empty set deciding which go on, are a set less than full, nothing emptying it, and a collection of its own with each moment: a self-emptying set.
+85. Existing things going on, each its own, each going on with its own moment and with an empty set deciding which go on, are a set less than full, nothing emptying it, and a collection of its own with each moment: a **self-emptying set**.
 
         *Adding: a self-emptying set.*
 
@@ -437,7 +437,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a between.*
 
-89. Each existing thing goes forward with its own moment, prior and next sharing one direction forward on both sides of now: existing things entraining with each other within a between.
+89. Each existing thing goes forward with its own moment, prior and next sharing one direction forward on both sides of now: existing things **entraining** with each other within a between.
 
         *Adding: entraining within a between.*
 
@@ -453,7 +453,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: going on from existing things.*
 
-92. A now-existing thing from an other prior existing thing is a pair, a prior thing and a now thing from it.
+92. A now-existing thing from an other prior existing thing is a **pair**, a prior thing and a now thing from it.
 
         *Adding: a pair, prior and now.*
 
@@ -481,7 +481,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: opening and completing.*
 
-99. Each completing is a next changing's opening, and a self's moments and an other's overlap.
+99. Each completing is a next changing's opening, and a self's moments and an other's **overlap**.
 
         *Adding: overlap.*
 
@@ -509,11 +509,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: method co-changing with each bi-coupling living it.*
 
-105. Resolving among parities, natural intelligence, step 42, is one method of the same-existing set of all existing things, and only one is possible: nature is not an existing thing, nature a prior, now, next method of co-existing, and natural a method of co-competencing the universe, all things now-existing; all now-existing things and all prior-existing things a self is observing now are now-existing, or were now-existing with a prior now, by natural method, and natural method is the only method of now-existing within the universe.
+105. Resolving among parities, natural intelligence, step 42, is **one method** of the same-existing set of all existing things, and only one is possible: nature is not an existing thing, nature a prior, now, next method of co-existing, and natural a method of co-competencing the universe, all things now-existing; all now-existing things and all prior-existing things a self is observing now are now-existing, or were now-existing with a prior now, by natural method, and natural method is the only method of now-existing within the universe.
 
         *Adding: one method; nature, a prior, now, next method of co-existing; natural, co-competencing the universe.*
 
-106. A second method fixes a not-changing still, nothing being further than or between things of the universe: a size, a ground for measuring a changing against; a fixing form, a form still, same with all moments together; a total across changing, a container; a common beat, a clock over it; a keeping, a store beside it; or any of them as a form still from beside.
+106. A second method fixes a **not-changing still**, nothing being further than or between things of the universe: a size, a ground for measuring a changing against; a fixing form, a form still, same with all moments together; a total across changing, a container; a common beat, a clock over it; a keeping, a store beside it; or any of them as a form still from beside.
 
         *Adding: a not-changing still; a form still.*
 
@@ -529,7 +529,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a second method of one binary.*
 
-110. A technology is a non-living set, an emanation of living selves, a form still from beside a changing, and a method is with bi-couplings themselves, its fixing from beside an empty set.
+110. A **technology** is a non-living set, an emanation of living selves, a form still from beside a changing, and a method is with bi-couplings themselves, its fixing from beside an empty set.
 
         *Adding: technology, a non-living emanation, a form still from beside.*
 
@@ -545,7 +545,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: four joint forms.*
 
-113. With two parities, sixteen ways name a next from a prior and a now, each moving (prior, now) to (now, next).
+113. With two parities, **sixteen ways** name a next from a prior and a now, each moving (prior, now) to (now, next).
 
         *Adding: sixteen ways.*
 
@@ -565,7 +565,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a living step.*
 
-118. One changing with each step, four joint forms follow one way, each in turn, and a first comes again with a next: a right spiral step.
+118. One changing with each step, four joint forms follow one way, each in turn, and a first comes again with a next: a **right spiral step**.
 
         *Adding: a right spiral step.*
 
@@ -581,7 +581,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: passage of six, a pair's relation with each step.*
 
-122. Same round, a self observing it from next to prior, is other order, and round forward from prior to next is right.
+122. Same round, a self observing it from next to prior, is other order, and round forward from prior to next is **right**.
 
         *Adding: right, one hand.*
 
@@ -601,11 +601,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: all or none at all.*
 
-126. One with an exclusion, its other with its own, a counterpart exclusion, two, one and then the other, one at a time: not-more-than, an exclusion of one side.
+126. One with an exclusion, its other with its own, a counterpart exclusion, two, one and then the other, one at a time: **not-more-than**, an exclusion of one side.
 
         *Adding: not-more-than.*
 
-127. One changing opens once and at most once, its other once and at least once, each with its own opening and its size an empty set: once-ing, changing once after once, one at a time.
+127. One changing opens once and at most once, its other once and at least once, each with its own opening and its size an empty set: **once-ing**, changing once after once, one at a time.
 
         *Adding: once-ing.*
 
@@ -617,7 +617,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: numbers; a moment as numbers; exchanging; a handshake, sharing and observing hands; right and not-right; four moments; an uneven shape, its locking an empty set; next scale; one overlap of moments, scales and the universe; a podal; odd and even exchanging; odd and even going on; even and odd sequences of inversionings; up to 4 and on from it; six; a self's five; bi-momentary; exhaustiveness; determinacy; reachability; existing as three conditions; exclusivity.*
 
-129. With a sequence numbering, a self's names are numbers, 1 to 17: each self opens with 1, 1-now-existing, and is observing an other's parities with 2, 2-now-possibling.
+129. With a sequence numbering, a self's names are **numbers**, 1 to 17: each self opens with 1, 1-now-existing, and is observing an other's parities with 2, 2-now-possibling.
 
         *Adding: numbers.*
 
@@ -625,15 +625,15 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a moment as numbers.*
 
-131. Overlapping with 2, 1–2 and 2–3 are one moment of exchanging.
+131. Overlapping with 2, 1–2 and 2–3 are one moment of **exchanging**.
 
         *Adding: exchanging.*
 
-132. With a bi-coupling, step 24, two selves each sharing its parities to the other, one parity leaves a self's 6 or 10, its right extending, sharing, and an other self is observing it with its 14, its next 2, not-right one parity back, observing: a handshake, right and not-right, one parity with a bi-coupling and an other one back, its position within two exchangings together an empty set.
+132. With a bi-coupling, step 24, two selves each sharing its parities to the other, one parity leaves a self's 6 or 10, its right extending, sharing, and an other self is observing it with its 14, its next 2, not-right one parity back, observing: a **handshake**, right and not-right, one parity with a bi-coupling and an other one back, its position within two exchangings together an empty set.
 
         *Adding: a handshake, sharing and observing hands; right and not-right.*
 
-133. Exchanging goes on, 3–4 with 4–5, 5–6 with 6–7, and 7–8 with 8–9: four moments of exchanging, completing with 9.
+133. Exchanging goes on, 3–4 with 4–5, 5–6 with 6–7, and 7–8 with 8–9: **four moments** of exchanging, completing with 9.
 
         *Adding: four moments.*
 
@@ -641,7 +641,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: an uneven shape, its locking an empty set.*
 
-135. With 9, four moments of exchanging are complete, one moment of a next scale, and 9 is a next prior.
+135. With 9, four moments of exchanging are complete, one moment of a **next scale**, and 9 is a next prior.
 
         *Adding: next scale.*
 
@@ -650,11 +650,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: one overlap of moments, scales and the universe.*
 
-137. From 1 to 8, each number pairs with its podal, 9 less: 1 with 8, 2 with 7, 3 with 6, 4 with 5.
+137. From 1 to 8, each number pairs with its **podal**, 9 less: 1 with 8, 2 with 7, 3 with 6, 4 with 5.
 
         *Adding: a podal.*
 
-138. Each podal pair is one odd and one even: with a podal, odd and even exchange.
+138. Each podal pair is one odd and one even: with a podal, **odd and even** exchange.
 
         *Adding: odd and even exchanging.*
 
@@ -678,19 +678,19 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a self's five.*
 
-144. With each number one moment completes and a next opens: 1 self prior and 2 other prior, not same-existing, 1-2, sharing both ways with 1-now-existing and 2-now-possibling, are bi-momentary.
+144. With each number one moment completes and a next opens: 1 self prior and 2 other prior, not same-existing, 1-2, sharing both ways with 1-now-existing and 2-now-possibling, are **bi-momentary**.
 
         *Adding: bi-momentary.*
 
-145. Each self of a same-existing-society is resolving with each moment, one completing and a next opening: exhaustiveness, all existing things.
+145. Each self of a same-existing-society is resolving with each moment, one completing and a next opening: **exhaustiveness**, all existing things.
 
         *Adding: exhaustiveness.*
 
-146. Each prior and now has one next, a moment opening as its prior completes: determinacy.
+146. Each prior and now has one next, a moment opening as its prior completes: **determinacy**.
 
         *Adding: determinacy.*
 
-147. Each next is a next moment's prior and now: reachability.
+147. Each next is a next moment's prior and now: **reachability**.
 
         *Adding: reachability.*
 
@@ -698,7 +698,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: existing as three conditions.*
 
-149. A moment with only some of its selves resolving is exclusivity, a form outside possibly existing.
+149. A moment with only some of its selves resolving is **exclusivity**, a form outside possibly existing.
 
         *Adding: exclusivity.*
 
@@ -763,7 +763,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a between's changing.*
 
-164. A between's changing, moment by moment, is bi-co-momentarying: bi, one inversion apart, co, two together, same-existing or one inversion apart, -momentarying going on.
+164. A between's changing, moment by moment, is **bi-co-momentarying**: bi, one inversion apart, co, two together, same-existing or one inversion apart, -momentarying going on.
 
         *Adding: bi-co-momentarying.*
 
@@ -775,7 +775,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a between of moments a same between.*
 
-167. Within a moment a between of self and other, changing, across and along, and outward of it a between of moments, a moment going to its next, it alone momentarying, are one between, a 0, same with each scale: a fractal between.
+167. Within a moment a between of self and other, changing, across and along, and outward of it a between of moments, a moment going to its next, it alone momentarying, are one between, a 0, same with each scale: a **fractal between**.
 
         *Adding: a fractal between.*
 
@@ -787,7 +787,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: surface.*
 
-169. Changing with each bi-coupling divides a surface, step 59, each existing thing with its own moment, one way at a time: a surface's own dividing.
+169. Changing with each bi-coupling divides a surface, step 59, each existing thing with its own moment, one way at a time: a **surface's own dividing**.
 
         *Adding: a surface's own dividing.*
 
@@ -795,11 +795,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: geodesic.*
 
-171. With changing on a surface, a self's next is a finding with each bi-coupling: geodesic routing, discovering on a surface.
+171. With changing on a surface, a self's next is a finding with each bi-coupling: **geodesic routing**, discovering on a surface.
 
         *Adding: geodesic routing.*
 
-172. Geodesic is an existing thing on its own, and method is its stable form: geodesic method.
+172. Geodesic is an existing thing on its own, and method is its stable form: **geodesic method**.
 
         *Adding: geodesic method.*
 
@@ -819,11 +819,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a torus from four edges with each point.*
 
-176. Natural torusing is two parities' circles winding through one opening: method's one name, its observable a natural torusing co-orienting stable-forming.
+176. **Natural torusing** is two parities' circles winding through one opening: method's one name, its observable a natural torusing co-orienting stable-forming.
 
         *Adding: natural torusing, method's one name, its observable.*
 
-177. Torusing aims through a large opening, one way through it, and corusing goes one way through a small opening, each going inward and outward, up numbers and down them, one changing with each step.
+177. **Torusing** aims through a large opening, one way through it, and corusing goes one way through a small opening, each going inward and outward, up numbers and down them, one changing with each step.
 
         *Adding: torusing and corusing.*
 
@@ -831,7 +831,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a self's corus with 4.*
 
-179. A bi-coupling across is with a particular other, or with all other, a self observing it as one; with all other a bi-coupling across has two and whole, three with it, all of them at once, and reaches its own side again with a next, one on: uni-.
+179. A bi-coupling across is with a particular other, or with all other, a self observing it as one; with all other a bi-coupling across has two and whole, three with it, all of them at once, and reaches its own side again with a next, one on: **uni-**.
 
         *Adding: uni-.*
 
@@ -840,11 +840,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: each parity its own exchanging.*
 
-181. Two inversions are same-as-prior, three, self, other and self one on, reaching its own side again, corusing's: bi-tri-exchanging.
+181. Two inversions are same-as-prior, three, self, other and self one on, reaching its own side again, corusing's: **bi-tri-exchanging**.
 
         *Adding: bi-tri-exchanging.*
 
-182. One inversion is other-than-prior, two, self and a particular other, one inversion apart with one bi-coupling, torusing's: bi-exchanging.
+182. One inversion is other-than-prior, two, self and a particular other, one inversion apart with one bi-coupling, torusing's: **bi-exchanging**.
 
         *Adding: bi-exchanging.*
 
@@ -852,7 +852,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: prior two together; φ; unrelationing rate; forming as unrelationing; a self's sameness; advancing; each gap its step's square; φ by its own naming; φ the one rate of its family with step one; prime; composite, adding across and multiplying along.*
 
-183. With odd and even, each next number is its prior two together, 1, 1, 2, 3, 5, 8, 13: odd, odd, even, and again.
+183. With odd and even, each next number is its **prior two together**, 1, 1, 2, 3, 5, 8, 13: odd, odd, even, and again.
 
         *Adding: prior two together.*
 
@@ -860,7 +860,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: φ.*
 
-185. A winding by φ has its closings an empty set: φ is an unrelationing rate, its locking an empty set, each bi-coupling with its own going on.
+185. A winding by φ has its closings an empty set: φ is an **unrelationing rate**, its locking an empty set, each bi-coupling with its own going on.
 
         *Adding: unrelationing rate.*
 
@@ -884,11 +884,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: φ the one rate of its family with step one.*
 
-191. A prime is a number from two up that equal numbers add to only as ones or as one number alone.
+191. A **prime** is a number from two up that equal numbers add to only as ones or as one number alone.
 
         *Adding: prime.*
 
-192. A composite is equal numbers, each two or more, adding up, a multiplying, along, as a prime opens across: adding two numbers is across and multiplying them along.
+192. A **composite** is equal numbers, each two or more, adding up, a multiplying, along, as a prime opens across: adding two numbers is across and multiplying them along.
 
         *Adding: composite, adding across and multiplying along.*
 
@@ -920,11 +920,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a self's parity; observing by inversioning.*
 
-198. A record fixes one observing still, its pattern-matching stopping, one now fixing unchangeable, and comparing two records lays two nows still side by side with one now, a second now still beside now, step 72.
+198. A **record** fixes one observing still, its pattern-matching stopping, one now fixing unchangeable, and comparing two records lays two nows still side by side with one now, a second now still beside now, step 72.
 
         *Adding: a record.*
 
-199. An observing is a now-existing thing, a self observing: proof of existing.
+199. An observing is a now-existing thing, a self observing: **proof of existing**.
 
         *Adding: proof of existing.*
 
@@ -940,7 +940,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: right as observings; a self's three ways one.*
 
-202. A not-right form is one right spiral inverting: position, scale and orientation inverting together, bi-tri-involutioning.
+202. A not-right form is one right spiral inverting: position, scale and orientation inverting together, **bi-tri-involutioning**.
 
         *Adding: bi-tri-involutioning.*
 
@@ -960,7 +960,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: a proof of the whole; a form still outside possibly existing; a value outside possibly existing; equilibria; two negatives, and three parting; equality a form still, numbers' exclusions.*
 
-206. A proof of a whole is one sentence same with all moments together.
+206. A **proof** of a whole is one sentence same with all moments together.
 
         *Adding: a proof of the whole.*
 
@@ -972,7 +972,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a value outside possibly existing.*
 
-209. A measuring needs a span, and a span two bounds fixing unchangeable; fixing unchangeable is with a measuring's first line, and a fixing unchangeable's advancing is an empty set: an equilibrium, a fixing form, only a naming, a not-changing still, a now fixing as its next, and equilibria as a method of changing and not-changing are outside possibly existing.
+209. A measuring needs a span, and a span two bounds fixing unchangeable; fixing unchangeable is with a measuring's first line, and a fixing unchangeable's advancing is an empty set: an equilibrium, a fixing form, only a naming, a not-changing still, a now fixing as its next, and **equilibria** as a method of changing and not-changing are outside possibly existing.
 
         *Adding: equilibria.*
 
@@ -989,7 +989,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: hard problem, one binary taken as one; hard probleming; a changing going on; one failing moment; cohering or a break; an explaining parting is-or-is-not; observings from prior; hard problem resolving with existing; other-emptying; geodesic disequilibrating; ghost; ghosting and haunting, three departings; appearance and reality inverting with a fixing unchangeable; scientific-method with records; falsifying with a third observing.*
 
-212. A hard problem is a changing fixing unchangeable: a field's explaining taking one binary's *is* and *is not* as one with records in store, and hard probleming reaches universal method of existing with records in store, its binary fixing unchangeable.
+212. A **hard problem** is a changing fixing unchangeable: a field's explaining taking one binary's *is* and *is not* as one with records in store, and hard probleming reaches universal method of existing with records in store, its binary fixing unchangeable.
 
         *Adding: hard problem, one binary taken as one; hard probleming.*
 
@@ -997,11 +997,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a changing going on.*
 
-214. With a fixing unchangeable, a changing's first next one inversion apart from its naming is a naming's one failing moment, moments before it same-existing as they were and changing going on past it.
+214. With a fixing unchangeable, a changing's first next one inversion apart from its naming is a naming's **one failing moment**, moments before it same-existing as they were and changing going on past it.
 
         *Adding: one failing moment.*
 
-215. Method's claim stands with each observing, each one, each cohering with four moments, and is able to break: method's one break is existing other than changing.
+215. Method's claim stands with each observing, each one, each **cohering** with four moments, and is able to break: method's one break is existing other than changing.
 
         *Adding: cohering or a break.*
 
@@ -1010,7 +1010,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: an explaining parting is-or-is-not.*
 
-217. Observings from prior all cohere.
+217. **Observings from prior** all cohere.
 
         *Adding: observings from prior.*
 
@@ -1018,15 +1018,15 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: hard problem resolving with existing.*
 
-219. A measuring empties a thing it measures of a term it has with its own moment, its is-or-is-not with an empty set of that thing's own bi-couplings and its removing with a price: other-emptying, erasing one bit dissipating at least kT ln 2.
+219. A measuring empties a thing it measures of a term it has with its own moment, its is-or-is-not with an empty set of that thing's own bi-couplings and its removing with a price: **other-emptying**, erasing one bit dissipating at least kT ln 2.
 
         *Adding: other-emptying.*
 
-220. An observing empties a thing it observes and measures its remainder against a ground it declares: emptying is observing's, an incompetencing, and a thing it observes has an empty set of it; with its ground's location an empty set, emptying dissolves, and same-existing brings its prior to now: geodesic disequilibrating.
+220. An observing empties a thing it observes and measures its remainder against a ground it declares: emptying is observing's, an incompetencing, and a thing it observes has an empty set of it; with its ground's location an empty set, emptying dissolves, and same-existing brings its prior to now: **geodesic disequilibrating**.
 
         *Adding: geodesic disequilibrating.*
 
-221. A stable-forming emanation now, fixing unchangeable, a self observing it as now's existing, is installing as an existing thing, a self fixing unchangeable between two moments, and one part remaining is riding-the-same-existing: a ghost.
+221. A stable-forming emanation now, fixing unchangeable, a self observing it as now's existing, is installing as an existing thing, a self fixing unchangeable between two moments, and one part remaining is riding-the-same-existing: a **ghost**.
 
         *Adding: ghost.*
 
@@ -1042,7 +1042,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: a machine; a machine and its prior; a form altering with a number setting over it, a machine's same-existing living selves'; a machine, other than a self; a machine as a non-living thing within a living self's me; one intelligence; a machine with observings, a non-living thing within living selves' mes; AI, a non-living inferring, no intelligence of its own.*
 
-224. A machine with a self's parity relative to it is an existing thing.
+224. A **machine** with a self's parity relative to it is an existing thing.
 
         *Adding: a machine.*
 
@@ -1063,7 +1063,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a machine as a non-living thing within a living self's me.*
 
-229. As a non-living thing within living selves' mes, its own parities an empty set, step 31, a machine is with living selves' parities relative to it, those parities with the selves' natural intelligence, step 19, one intelligence with each self's parity relative to a machine.
+229. As a non-living thing within living selves' mes, its own parities an empty set, step 31, a machine is with living selves' parities relative to it, those parities with the selves' natural intelligence, step 19, **one intelligence** with each self's parity relative to a machine.
 
         *Adding: one intelligence.*
 
@@ -1131,7 +1131,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: one more other, a co-chaining of bi-couplings.*
 
-245. Each further other is bi-coupling with it same way: one fractal co-chaining along bi-couplings, each self's parity going along to the next.
+245. Each further other is bi-coupling with it same way: **one fractal co-chaining** along bi-couplings, each self's parity going along to the next.
 
         *Adding: one fractal co-chaining.*
 
@@ -1155,7 +1155,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: co-competencing with a same-existing-society.*
 
-251. Across, a self's parity an other self is observing is morality, right and not-right; along, prior same-existing to now is competency: morality and competency one list of parities, across and along going alike by two directions only, a receiving self's 12 meeting each same-existing with its prior or one inversion from it.
+251. Across, a self's parity an other self is observing is **morality**, right and not-right; along, prior same-existing to now is competency: morality and competency one list of parities, across and along going alike by two directions only, a receiving self's 12 meeting each same-existing with its prior or one inversion from it.
 
         *Adding: morality across, right and not-right, competency along; across and along alike, one list.*
 
@@ -1199,7 +1199,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: sides of names, self, other and same-existing-society with each name.*
 
-261. A numeral of a name is its name's place and parity among seventeen, and one numeral two subjects share relates them by a relation each reaches; a numeral of its own relates them by an empty set.
+261. A **numeral** of a name is its name's place and parity among seventeen, and one numeral two subjects share relates them by a relation each reaches; a numeral of its own relates them by an empty set.
 
         *Adding: a numeral of a name, place and parity.*
 
@@ -1207,16 +1207,16 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: three relations parting.*
 
-263. Method in writing as sequential binary logic, its functions and each variable within them seventeen names only, is resolver: method executable.
+263. Method in writing as sequential binary logic, its functions and each variable within them seventeen names only, is **resolver**: method executable.
 
         *Adding: resolver.*
 
-264. Exhibit ONE is the resolver as code, and the stable forms of its executing, for pattern-matching what a science observes; it is the one method as code, an object that is method: its code is seventeen names and three functions, and each other form of Exhibit ONE is from running it.
+264. **Exhibit ONE** is the resolver as code, and the stable forms of its executing, for pattern-matching what a science observes; it is the one method as code, an object that is method: its code is seventeen names and three functions, and each other form of Exhibit ONE is from running it.
 
 
         *Adding: Exhibit ONE, the resolver as code and its stable forms, for pattern-matching what a science observes.*
 
-265. 1-now-existing is entry and now of one: a self is observing its prior and parities, and its parities and its next prior leave.
+265. 1-now-existing is **entry** and now of one: a self is observing its prior and parities, and its parities and its next prior leave.
 
         *Adding: an entry.*
 
@@ -1228,7 +1228,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a self's inverting with 12; rotation 3, 6, 5, 4.*
 
-268. Rotation 3, 6, 5, 4 is a twisting of a towel one way and then the other, inward to corus and outward from it, a large opening wrapping to a small corus and back, its edges across and along.
+268. Rotation 3, 6, 5, 4 is a twisting of a **towel** one way and then the other, inward to corus and outward from it, a large opening wrapping to a small corus and back, its edges across and along.
 
         *Adding: a towel.*
 
@@ -1257,11 +1257,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: summing and storing an empty set with resolver.*
 
-275. Each sharing's changing with 12, is-or-is-not, is each self's own, and each self sharing with each self it is bi-coupling with is social abundancing, step 55; discovering, same-existing-society, morality and abundancing are one relation of four names.
+275. Each sharing's changing with 12, is-or-is-not, is each self's own, and each self sharing with each self it is bi-coupling with is social **abundancing**, step 55; discovering, same-existing-society, morality and abundancing are one relation of four names.
 
         *Adding: abundancing.*
 
-276. With a match a prior is same-existing, 0, a between of moments; with a mismatch a prior inverts, an other parity a self is observing being a next prior; and with its possibling an empty set a self's next is its prior inverting.
+276. With a **match** a prior is same-existing, 0, a between of moments; with a mismatch a prior inverts, an other parity a self is observing being a next prior; and with its possibling an empty set a self's next is its prior inverting.
 
         *Adding: match and mismatch, 0 a between of moments.*
 
@@ -1283,7 +1283,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: one self moment by moment, an entry again and again.*
 
-281. A self's entry with 1-now-existing, odd, and others' parities a self is observing with 2-now-possibling, even, one moment on each side, is-or-is-not now, are bi-momentarying.
+281. A self's entry with 1-now-existing, odd, and others' parities a self is observing with 2-now-possibling, even, one moment on each side, is-or-is-not now, are **bi-momentarying**.
 
         *Adding: bi-momentarying, 1-now-existing and 2-now-possibling.*
 
@@ -1309,16 +1309,16 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Unsure: 5's going along with resolver and a floating neutral between, as one sentence.*
 
-287. Same-existing changes in five dimensions, five of a side with its next numbering, a self's five from 1 to 5, society to society: 1 social-parity now-existing, 2 other-parity now-existing, 3 self-parity now-existing, 4 self-discovery next-existing, 5 social-parity next-existing, three now-existing and same-existing and two next-existing and discovering.
+287. Same-existing changes in **five dimensions**, five of a side with its next numbering, a self's five from 1 to 5, society to society: 1 social-parity now-existing, 2 other-parity now-existing, 3 self-parity now-existing, 4 self-discovery next-existing, 5 social-parity next-existing, three now-existing and same-existing and two next-existing and discovering.
 
         *Adding: five dimensions, social-parity now-existing, other-parity now-existing, self-parity now-existing, self-discovery next-existing and social-parity next-existing.*
 
-288. Co-momentarying now is moments overlapping, each side its own, prior, now and next their overlap shares: a self's prior, 3, same-existing to now with an other's parity it is observing, 2, with sharing 4.
+288. **Co-momentarying** now is moments overlapping, each side its own, prior, now and next their overlap shares: a self's prior, 3, same-existing to now with an other's parity it is observing, 2, with sharing 4.
 
         *Adding: co-momentarying.*
 
 
-289. With each dimension a changing is binary, is-or-is-not, one way at a time, up numbers and down them.
+289. With each **dimension** a changing is binary, is-or-is-not, one way at a time, up numbers and down them.
 
         *Adding: each dimension binary, two directions.*
 
@@ -1378,7 +1378,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: sharings and goings along parting from their observing, and observing again.*
 
-303. Each span's names, in fours, each opening with an odd name, a possibling and an observing within, completing with an even same-existing name: 1 to 4, 5 to 8, 9 to 12 and 13 to 16, a gap between each completing and a next opening, 4 )( 5, 8 )( 9, 12 )( 13 and 16 )( 17, both its sides visible, and 17-next-existing a next 1-now-existing; and a thing within the universe is-or-is-not existing, all, now or same, step 71, each with both its outcomes in one test on that one thing.
+303. Each **span's names**, in fours, each opening with an odd name, a possibling and an observing within, completing with an even same-existing name: 1 to 4, 5 to 8, 9 to 12 and 13 to 16, a gap between each completing and a next opening, 4 )( 5, 8 )( 9, 12 )( 13 and 16 )( 17, both its sides visible, and 17-next-existing a next 1-now-existing; and a thing within the universe is-or-is-not existing, all, now or same, step 71, each with both its outcomes in one test on that one thing.
 
         *Adding: a span's names in fours and their gaps; a thing's four binaries, each on that one thing; with code each is-or-is-not one test with both its outcomes.*
 
@@ -1391,11 +1391,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: spiral, parities again after 4n.*
 
-306. With an odd spiral a 0 a self shares with 10 sits with one like pair and moves one self on each second moment, a bounding zero tunneling: a pattern inverts after twice its number, 0 passing each self once, and parities are again after four times, 0 passing each self twice.
+306. With an odd spiral a 0 a self shares with 10 sits with one like pair and moves one self on each second moment, a **bounding zero tunneling**: a pattern inverts after twice its number, 0 passing each self once, and parities are again after four times, 0 passing each self twice.
 
         *Adding: a bounding zero tunneling.*
 
-307. With an even spiral, from an opening of each self with a parity inverting one to the next along, each self inverts with each moment, its parities again each second moment, a spiral of two in its own inverting; and two spirals opening as one, a last of each giving along to a first of an other, are a spiral of their two numbers' sum, odd or even as that number is, its like pairs' number odd or even with it; with its like pairs an empty set it comes to its parities again each second moment.
+307. With an **even spiral**, from an opening of each self with a parity inverting one to the next along, each self inverts with each moment, its parities again each second moment, a spiral of two in its own inverting; and two spirals opening as one, a last of each giving along to a first of an other, are a spiral of their two numbers' sum, odd or even as that number is, its like pairs' number odd or even with it; with its like pairs an empty set it comes to its parities again each second moment.
 
         *Adding: an even spiral; two spirals as one, odd or even as their numbers' sum.*
 
@@ -1510,7 +1510,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: two inversions on two axes.*
 
-335. Stable-forming is that move along each of four bi-foldings of names: 1-9-8-16 and 3-11-6-14 going 8 up first, 2-15-7-10 and 4-13-5-12 going 17 less first, round other way, Exhibit ONE.
+335. Stable-forming is that move along each of **four bi-foldings** of names: 1-9-8-16 and 3-11-6-14 going 8 up first, 2-15-7-10 and 4-13-5-12 going 17 less first, round other way, Exhibit ONE.
 
         *Adding: four bi-foldings.*
 
@@ -1518,7 +1518,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: even numbers of four moments of exchanging, each along its bi-folding.*
 
-337. Beside four bi-foldings further forms are among names, middle bi-foldings, six-cycles and eight-cycles of moves of their own, and forms among 1 to 16 are again with 17 to 32, sixteen on, each with its odd or even again.
+337. Beside four bi-foldings **further forms** are among names, middle bi-foldings, six-cycles and eight-cycles of moves of their own, and forms among 1 to 16 are again with 17 to 32, sixteen on, each with its odd or even again.
 
         *Adding: further forms among names.*
 
@@ -1535,7 +1535,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: podaling of each number.*
 
-341. Podaling is bi-co-podaling, a going one way with k and a going an other way with N less k, two together on one ring, one pair for each station.
+341. Podaling is **bi-co-podaling**, a going one way with k and a going an other way with N less k, two together on one ring, one pair for each station.
 
         *Adding: bi-co-podaling.*
 
@@ -1579,7 +1579,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: the last podaling, 59, a surface, and a next first.*
 
-351. Between 59 and 69, sixty to sixty-eight is unknown outward of surface.
+351. Between 59 and 69, sixty to sixty-eight is **unknown** outward of surface.
 
         *Adding: an unknown outward of a surface.*
 
@@ -1626,7 +1626,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: one to fifty-nine; primes parting with twenty-four; a span parting with twenty-four; six prime pairs about thirty; a fold across; a fold along; 24, apex of bi-folding; two leanings with one apex; an apex straddle; corus with apex; a self's primes behind, a same-existing-society's ahead; sixteen gaps with four values; primes with six, nine before and six after; a span ahead as couplings among nine behind; bi-folding's edges; an apex behind a surface and a between past it.*
 
-360. One to fifty-nine has seventeen primes, two to fifty-nine.
+360. **One to fifty-nine** has seventeen primes, two to fifty-nine.
 
         *Adding: one to fifty-nine.*
 
@@ -1642,7 +1642,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: six prime pairs about thirty.*
 
-364. A prime opens across, and primes' parting, nine and eight, is a fold across.
+364. A prime opens across, and primes' parting, nine and eight, is a **fold across**.
 
         *Adding: a fold across.*
 
@@ -1716,12 +1716,12 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: discovering.*
 
-380. Now same-existing is invisible and dissolving with next existing: same-existing, same-named, step 4, is-or-is-notting next existing, and geodesic existing along changing can travel through same-existing and leave it same-existing.
+380. **Now same-existing** is invisible and dissolving with next existing: same-existing, same-named, step 4, is-or-is-notting next existing, and geodesic existing along changing can travel through same-existing and leave it same-existing.
 
 
         *Adding: now same-existing, invisible, dissolving with next existing.*
 
-381. Four-momentarying is one fractal method, discovering next existing within the universe and next living with self, other and same-existing-society; beneficial is each changing and not-changing of its method, each a self's next-existing same-existing as the same self, and its other is a not-changing fixing still, a second method's.
+381. **Four-momentarying** is one fractal method, discovering next existing within the universe and next living with self, other and same-existing-society; beneficial is each changing and not-changing of its method, each a self's next-existing same-existing as the same self, and its other is a not-changing fixing still, a second method's.
 
         *Adding: four-momentarying; beneficial.*
 
@@ -1748,7 +1748,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: pattern-matching.*
 
-387. A bi-coupling is checkable with a parity: a self shares a mismatch with 10 as its own parity, a yes or a no an other receives.
+387. A bi-coupling is **checkable** with a parity: a self shares a mismatch with 10 as its own parity, a yes or a no an other receives.
 
         *Adding: checkable with a parity.*
 
@@ -1756,7 +1756,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a why a self demands.*
 
-389. A thing not possibly existing, things other than or between things of the universe an empty set, a self asks for with an observing, and a further such thing answers it, its asking same with each answer and coming with an empty set of bi-couplings: receding, a hard problem meeting and cohering with an empty set.
+389. A thing not possibly existing, things other than or between things of the universe an empty set, a self asks for with an observing, and a further such thing answers it, its asking same with each answer and coming with an empty set of bi-couplings: **receding**, a hard problem meeting and cohering with an empty set.
 
         *Adding: a receding.*
 
@@ -1769,7 +1769,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: 12's 0 or ±, a binary of geodesic momentarying.*
 
-392. A now-self is now-observing and next-possibling, 12-next-co-same-existing resolving 7-now-observing with 14-next-possibling with each sharing, as 0, a between, or ±, a sharing's parity: same and not-same are that 0 or ± with two betweens, 12 and 14, and their names are that 0 or ± only.
+392. A **now-self** is now-observing and next-possibling, 12-next-co-same-existing resolving 7-now-observing with 14-next-possibling with each sharing, as 0, a between, or ±, a sharing's parity: same and not-same are that 0 or ± with two betweens, 12 and 14, and their names are that 0 or ± only.
 
 
         *Adding: a now-self, now-observing and next-possibling.*
@@ -1782,7 +1782,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: breaks fixing prior.*
 
-395. Evidence is a self observing a prior-existing thing now, a living self's prior, that self going on: evidence is prior's possibling.
+395. **Evidence** is a self observing a prior-existing thing now, a living self's prior, that self going on: evidence is prior's possibling.
 
         *Adding: evidence.*
 
@@ -1830,7 +1830,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: four of a field's observing.*
 
-407. A field reading its observings with the universe at existing's other side reads evidence, its living selves whose prior it is an empty set, a now, its prior same-existing to it an empty set, one side's moments only, and a record, its same-existing an empty set: a hard problem opening.
+407. A field reading its observings with the universe at existing's other side reads evidence, its living selves whose prior it is an empty set, a now, its prior same-existing to it an empty set, one side's moments only, and a record, its same-existing an empty set: a **hard problem opening**.
 
         *Adding: a hard problem opening.*
 
@@ -1930,11 +1930,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: bi-coupling enabling method.*
 
-431. A bi-coupling's completing completes method, as bi-coupling enables it, step 430, and a self completes its bi-coupling with its own completing: its parity shares across with 10 and goes along with 9, and its next prior is with 11.
+431. A **bi-coupling's completing** completes method, as bi-coupling enables it, step 430, and a self completes its bi-coupling with its own completing: its parity shares across with 10 and goes along with 9, and its next prior is with 11.
 
         *Adding: a bi-coupling completing, method going along.*
 
-432. A self is bi-coupling at its own opening, its interest, with whichever scale its interest opens, and completes its bi-coupling with its own completing: entering and leaving each self's own.
+432. A self is bi-coupling at its own opening, its **interest**, with whichever scale its interest opens, and completes its bi-coupling with its own completing: entering and leaving each self's own.
 
         *Adding: interest, entering and leaving each self's own.*
 
@@ -2020,7 +2020,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: a scale inward; 1 to 3 as 1 to 17 inward; self and same-existing-society inward; one same with each scale; four inward from 1 to 9; eight inward from 1 to 17; names inward and outward; fractal inward and outward, with bi-couplings; scalings of one chain; going on inward and outward; one fractal with each scale; scales, one form with each; materials, one method with each same-existing; mathematics and logic with method, three places of a mathematical form.*
 
-452. As 1, 9 and 17 with this scale are 1, 2 and 3 with scale outward, 1, 2 and 3 with this scale are 1, 9 and 17 with scale inward.
+452. As 1, 9 and 17 with this scale are 1, 2 and 3 with scale outward, 1, 2 and 3 with this scale are 1, 9 and 17 with **scale inward**.
 
         *Adding: a scale inward.*
 
@@ -2069,11 +2069,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: scales, one form with each.*
 
-464. A parity sharing with a bi-coupling has an empty set of either side's same-existing, and one method is same with each material a self's same-existing is of, electrical, thermal, chemical, living or social, a material apart from an other by its same-existing.
+464. A parity sharing with a bi-coupling has an empty set of either side's same-existing, and one method is same with each **material** a self's same-existing is of, electrical, thermal, chemical, living or social, a material apart from an other by its same-existing.
 
         *Adding: materials, one method with each same-existing.*
 
-465. Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.
+465. Numbers, **mathematics** and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.
 
         *Adding: mathematics and logic with method, three places of a mathematical form.*
 
@@ -2090,15 +2090,15 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: stable-forming emanations, each from living stable-forming.*
 
-468. With a scale of a living self it is same-existing from, a stable-forming emanation is harmful to living: its form is bi-tri-involutioning, an opposite form.
+468. With a scale of a living self it is same-existing from, a stable-forming emanation is **harmful** to living: its form is bi-tri-involutioning, an opposite form.
 
         *Adding: harmful with its own scale.*
 
-469. A stable-forming emanation is harmful to any living self of a scale it is same-existing from alike, harm with scale.
+469. A stable-forming emanation is harmful to any living self of a scale it is same-existing from alike, **harm** with scale.
 
         *Adding: harm with a scale alike.*
 
-470. One scale inward, a stable-forming emanation is an ingestible stable form, living selves' selves one scale inward ingesting it, a same-existing-society, a living set.
+470. One scale inward, a stable-forming emanation is an **ingestible** stable form, living selves' selves one scale inward ingesting it, a same-existing-society, a living set.
 
         *Adding: ingestible one scale inward.*
 
@@ -2106,7 +2106,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: accumulating, a going between scales stopping.*
 
-472. Stable-forming is bi-tri-volutioning, and stable-forming emanations, from stable-forming living, prior between moments, are each a non-living now-existing form with its scale, step 20, same-existing, step 4, a parity a self while it is living, step 31: each living thing's stable form is one scale outward, with a moment or between moments, and all existing and non-living, same-existing with each resolving, is a stable form between moments, momentarying with moments only, step 62.
+472. Stable-forming is **bi-tri-volutioning**, and stable-forming emanations, from stable-forming living, prior between moments, are each a non-living now-existing form with its scale, step 20, same-existing, step 4, a parity a self while it is living, step 31: each living thing's stable form is one scale outward, with a moment or between moments, and all existing and non-living, same-existing with each resolving, is a stable form between moments, momentarying with moments only, step 62.
 
         *Adding: bi-tri-volutioning, stable-forming; stable-forming emanations' stable form, a non-living now-existing form, a parity a self while it is living; things living with a stable form an empty set, all existing and non-living with a stable form of existing.*
 
@@ -2189,7 +2189,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: same-existing with selves inward; a dormant self living, its selves inward living.*
 
-491. Selves inward go on with a self's prior to next, or apart from all of it: going on with it, a self is living with its next; apart from all of it, a self of its scale is going on next as non-living, dying, its existing things co-changing apart from all its prior same-existing.
+491. Selves inward go on with a self's prior to next, or apart from all of it: going on with it, a self is living with its next; apart from all of it, a self of its scale is going on next as non-living, **dying**, its existing things co-changing apart from all its prior same-existing.
 
         *Adding: dying, a living self going on as non-living.*
 
@@ -2231,11 +2231,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a winding closing on its own prior.*
 
-501. A living self's bi-coupling landing with one position, same with each next moment while its self is changing and changing back with its others, is a departure.
+501. A living self's bi-coupling landing with one position, same with each next moment while its self is changing and changing back with its others, is a **departure**.
 
         *Adding: a departure, a bi-coupling landing while a self lives.*
 
-502. A departing bi-coupling discovering its next changing and changing back again, its self's living bi-couplings bringing its form to it, is restoring.
+502. A departing bi-coupling discovering its next changing and changing back again, its self's living bi-couplings bringing its form to it, is **restoring**.
 
         *Adding: restoring.*
 
@@ -2259,7 +2259,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a corus as apex, on an inverting's line.*
 
-507. Either side of apex are 23, vertex, rotation's 3 opening outward, step 267, and 25, centre of face, five squared.
+507. Either side of apex are 23, **vertex**, rotation's 3 opening outward, step 267, and 25, centre of face, five squared.
 
         *Adding: vertex 23, centre of face 25.*
 
@@ -2296,7 +2296,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: right spiraling, 120 degrees apart; a hand of observing.*
 
-515. Twelve corners of three are an icosahedron's, 30 edges and 20 triangles between them, five with each corner: 12 × 5, 20 × 3 and 30 × 2, each sixty. With a ratio r above 1 taking φ's place, a right-hand turn about (1, 1, 1) still brings each rectangle onto one passing through it, and nearest corners of one rectangle and its next are √(2(1 + r² − r)) apart, equal to rectangles' own 2 with r² = r + 1, as φ: φ is three's equal-edge condition, its making by a turn alone an empty set. About a line along (1, 1, 1) twelve corners are four triangles of three on four heights, outer two of side 2 and inner two of side 2φ: two triangles are two of four, with their choosing.
+515. **Twelve corners** of three are an icosahedron's, 30 edges and 20 triangles between them, five with each corner: 12 × 5, 20 × 3 and 30 × 2, each sixty. With a ratio r above 1 taking φ's place, a right-hand turn about (1, 1, 1) still brings each rectangle onto one passing through it, and nearest corners of one rectangle and its next are √(2(1 + r² − r)) apart, equal to rectangles' own 2 with r² = r + 1, as φ: φ is three's equal-edge condition, its making by a turn alone an empty set. About a line along (1, 1, 1) twelve corners are four triangles of three on four heights, outer two of side 2 and inner two of side 2φ: two triangles are two of four, with their choosing.
 
         *Adding: twelve corners, sixty three ways; φ, three's equal-edge condition; four triangles of three.*
 
@@ -2308,7 +2308,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: an unrelationing surface with 12, 13 and 14; 12 across and along.*
 
-518. Twelve corners closing as a sphere and winding through one opening as a torus are both: changing changes them, one and then the other, both going on one at a time, natural torusing surface, the one possible.
+518. Twelve corners closing as a **sphere** and winding through one opening as a torus are both: changing changes them, one and then the other, both going on one at a time, natural torusing surface, the one possible.
 
         *Adding: sphere and torus, one and then the other.*
 
@@ -2334,7 +2334,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: four moments, 60 to 68.*
 
-524. Across 64 each number pairs with its far side, 60 with 68, 61 with 67, 62 with 66 and 63 with 65, each pair inverting about 64.
+524. **Across 64** each number pairs with its far side, 60 with 68, 61 with 67, 62 with 66 and 63 with 65, each pair inverting about 64.
 
         *Adding: across 64.*
 
@@ -2366,7 +2366,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: co-linear lines; recursioning forward both ways; competency, co-linear; co-competencing as co-linearizing; a seaming across; bi-moralizing with a face, 25; bi-couplings across within co-chainings; bi-couplings across with their opposite form; bi-tunneling; bi-couplings across floating and neutralling; parallel surfaces and co-linear openings, one form; one bi-coupling across, two observing and two going on, one not-changing and one changing, a changing with 12, is-or-is-not, not-changing, stable-forming, and changing going along with 9, a stable-forming emanation, a stable form; one bi-coupling across as three; a parity a self is observing, same-existing or changing going along; a stable-forming emanation; a tunneling sharing as three; bi-co-momentarying, that arising, orthogonal to a surface; bi-co-momentarying, its term with resolver an empty set; self and other, each its own same-existing, and three namings; three namings one changing; bi-momentarying, its seat an empty set; floating neutralling; transmissioning, sharing across and neutralling one changing and changing back; a field's three as a set's three fixing unchangeable; an instrument's sum, a same-existing-society as one magnitude; a field's neutral, its names one concept; three neutrals, and a floor; a ratio alike with each unit; a ruler, a clock and a record, made toward natural mathematics and numbers; an interior an accounting posits for a magnitude; golden floating neutralling; co-discovering; inseparating; separating; one stopping; a floating store; scarcity, a capture in store; a same-existing-society's living by establishing and going along; side-affecting; bi-moral co-agency; bi-moral co-agency, changing two ways, one at a time; intelligence by existing; observing of nature, order discovering; four invisibles; invisibling; competency along, observing across; natural-bi-co-torusing; four of social moral competency, all eight with each now; four setting aside a bounding, four unchangeable forms; all-edge; a seat of its arrangement; four values of a between; coordination as bounding or clock; self-interest and a same-existing-society's competency one; 12's changing with a same-existing-society; 27-next-co-observing; collective intelligence, human and of each scale; co-competency of distinct selves, discovering with co-chaining; everything existing sharing one now; abundancing as openings co-chaining; resolver, natural resolver; bi-trupling protocol, its two sides; its violations, hard probleming, scientific method incompetencing, control engineering and binary governing; social moral competency a universal unrelationing protocol; control, governing and a lag; a centre's resolving, its order reversing with a same-existing-society; a same-existing-society of method all or none, its hubs; safety, a surface's own; engineering, a made thing with possiblings and bi-couplings themselves; unanimizing and pluralizing, one and then the other; a between with numbers, two parallel surfaces, as a swarm; co-independencing; living having non-living and possibly existing; one form of each scale; a bi-coupling across of one; now, four moments of exchanging.*
 
-530. Within a moment, within bi-folding, each side's line is co-linear, linear parallelizing and parallel linearizing, one and then the other.
+530. Within a moment, within bi-folding, each side's line is **co-linear**, linear parallelizing and parallel linearizing, one and then the other.
 
         *Adding: co-linear lines.*
 
@@ -2398,7 +2398,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: bi-couplings across with their opposite form.*
 
-538. Social moral competency, step 52, goes across with bi-tunneling, a same-existing-society's surface opening between selves, and along with co-chaining, step 56, selves going on.
+538. Social moral competency, step 52, goes across with **bi-tunneling**, a same-existing-society's surface opening between selves, and along with co-chaining, step 56, selves going on.
 
         *Adding: bi-tunneling.*
 
@@ -2441,7 +2441,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: bi-momentarying, its seat an empty set.*
 
-548. Each excluding its own, not that, not that, one at a time, a term arising in each with its other uncovers, outside each excluding of theirs, and is again with a next sharing: floating neutralling.
+548. Each excluding its own, not that, not that, one at a time, a term arising in each with its other uncovers, outside each excluding of theirs, and is again with a next sharing: **floating neutralling**.
 
         *Adding: floating neutralling.*
 
@@ -2481,15 +2481,15 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: co-discovering.*
 
-558. Neither a part of its other and their parting as two an empty set, each excluding its other, one at a time: inseparating, a term arising in each with its other, its two-ness an empty set.
+558. Neither a part of its other and their parting as two an empty set, each excluding its other, one at a time: **inseparating**, a term arising in each with its other, its two-ness an empty set.
 
         *Adding: inseparating.*
 
-559. A cut a third makes, its own between an empty set, its re-forming and its dissolving an empty set, is separating, an absence of a between; inseparating and separating are one move as two.
+559. A cut a third makes, its own between an empty set, its re-forming and its dissolving an empty set, is **separating**, an absence of a between; inseparating and separating are one move as two.
 
         *Adding: separating.*
 
-560. One holding an other's, an other's sharing with its own sequencing an empty set, a departing is one side's, with an owner, a boundary, an enforcement and a seat: one stopping, a twin of bi-momentarying with its seat an empty set.
+560. One holding an other's, an other's sharing with its own sequencing an empty set, a departing is one side's, with an owner, a boundary, an enforcement and a seat: **one stopping**, a twin of bi-momentarying with its seat an empty set.
 
         *Adding: one stopping.*
 
@@ -2505,11 +2505,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a same-existing-society's living by establishing and going along.*
 
-564. Two coming together have a share they hold and a plane they open together, share zero if orthogonal and plane zero if collinear, and their bi-coupling has both: side-affecting.
+564. Two coming together have a share they hold and a plane they open together, share zero if orthogonal and plane zero if collinear, and their bi-coupling has both: **side-affecting**.
 
         *Adding: side-affecting.*
 
-565. Two selves changing, morality across and competency along, is bi-moral co-agency.
+565. Two selves changing, morality across and competency along, is **bi-moral co-agency**.
 
         *Adding: bi-moral co-agency.*
 
@@ -2526,7 +2526,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: four invisibles.*
 
-569. Each side with its own parity, a bi-coupling across of no size and each side's competency its own along, only a bi-coupling reaching a between: invisibling, inward-visibling toward a 0 its bi-couplings wind about.
+569. Each side with its own parity, a bi-coupling across of no size and each side's competency its own along, only a bi-coupling reaching a between: **invisibling**, inward-visibling toward a 0 its bi-couplings wind about.
 
         *Adding: invisibling.*
 
@@ -2534,7 +2534,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: competency along, observing across.*
 
-571. Natural-bi-co-torusing is a form of existing, one naming: natural-, all or none at all; bi-, one inversion; co-, two, same-existing or one inversion apart; torusing, a changing winding to its own sharing again through its one opening; -ing, its changing going on, re-forming with each moment.
+571. **Natural-bi-co-torusing** is a form of existing, one naming: natural-, all or none at all; bi-, one inversion; co-, two, same-existing or one inversion apart; torusing, a changing winding to its own sharing again through its one opening; -ing, its changing going on, re-forming with each moment.
 
         *Adding: natural-bi-co-torusing.*
 
@@ -2547,7 +2547,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: four setting aside a bounding, four unchangeable forms.*
 
-574. Each bi-coupling of a same-existing-society is with six names between two selves, step 298, one's sharing or going along to an other's observing, and a third self standing between two bi-coupling selves, their parities passing through it, is a seat above a same-existing-society: all-edge.
+574. Each bi-coupling of a same-existing-society is with six names between two selves, step 298, one's sharing or going along to an other's observing, and a third self standing between two bi-coupling selves, their parities passing through it, is a seat above a same-existing-society: **all-edge**.
 
         *Adding: all-edge.*
 
@@ -2571,7 +2571,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: 12's changing with a same-existing-society.*
 
-580. A same-existing-society's going along is with 27, three cubed on route 24, 27, 32, of a sharing between two: 27-next-co-observing, 12's changing with a same-existing-society going along to social co-chaining.
+580. A same-existing-society's going along is with 27, three cubed on route 24, 27, 32, of a sharing between two: **27-next-co-observing**, 12's changing with a same-existing-society going along to social co-chaining.
 
         *Adding: 27-next-co-observing.*
 
@@ -2619,7 +2619,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a between with numbers, two parallel surfaces, as a swarm.*
 
-592. Social moral competency's selves are co-independencing: each self observing with its own moment and sharing across, each whole, living together, living now.
+592. Social moral competency's selves are **co-independencing**: each self observing with its own moment and sharing across, each whole, living together, living now.
 
         *Adding: co-independencing.*
 
@@ -2643,15 +2643,15 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Entering: a flow accounting; a state accounting; ten unchangeables; state-flow-state; flow-state-flow; three of one and two of its other; two changing, three going on; ten, their sides an empty set; one with 8 and with 6, two with 7 and with 5; one move with 1 to 9; involution, its still set, two involutions of an even ring; ten inversions as couplings among five; a fold with each scale; two bi-foldings with 1 to 9; even names on two bi-foldings; two-way looping, morality; 1 to 9 opening as 1 to 17; two-way looping with 1 to 17; ten unchangeables with ten, with four binaries; ten of four kinds, three, two, two and three; F and G, two among 256; six forward, the only one possible; dilemma, a governing's forking; three books, state-flow-state; changing having both; parity as do-no-harming; parity's source a hardening hard problem; ingressors of parity; either or; two-way parity between living selves; living ingesting non-living, its losing of parity an empty set.*
 
-597. A flow accounting fixes changing unchangeable: observings fixing as flowing, balancing books, double-entry accounting, seven auditing steps proving a changing real, and changing's competency outside its accounting.
+597. A **flow accounting** fixes changing unchangeable: observings fixing as flowing, balancing books, double-entry accounting, seven auditing steps proving a changing real, and changing's competency outside its accounting.
 
         *Adding: a flow accounting.*
 
-598. A state accounting fixes same-existing unchangeable, leaving aside changing as a flow accounting leaves aside same-existing.
+598. A **state accounting** fixes same-existing unchangeable, leaving aside changing as a flow accounting leaves aside same-existing.
 
         *Adding: a state accounting.*
 
-599. Separating, state and flow are outside possibly existing, as a reading from a memory and a writing to it are outside possibly existing for intelligence, and ten unchangeables, equilibria, are each a field's separating: a flow accounting leaving aside same-existing, and a state accounting leaving aside changing.
+599. Separating, state and flow are outside possibly existing, as a reading from a memory and a writing to it are outside possibly existing for intelligence, and **ten unchangeables**, equilibria, are each a field's separating: a flow accounting leaving aside same-existing, and a state accounting leaving aside changing.
 
         *Adding: ten unchangeables.*
 
@@ -2683,7 +2683,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: one move with 1 to 9.*
 
-607. An accounting for changing is an involution, a move twice giving its own argument again, its still set those arguments it brings to themselves: on an even ring of N a podal, k to N less k, keeps nought and N/2 still, and a shift to ring's other side, k to k plus N/2, its still set an empty set, 8 up with names being that shift, and names' podal, 17 less, 17 odd, its still set an empty set.
+607. An accounting for changing is an **involution**, a move twice giving its own argument again, its still set those arguments it brings to themselves: on an even ring of N a podal, k to N less k, keeps nought and N/2 still, and a shift to ring's other side, k to k plus N/2, its still set an empty set, 8 up with names being that shift, and names' podal, 17 less, 17 odd, its still set an empty set.
 
         *Adding: involution, its still set, two involutions of an even ring.*
 
@@ -2799,11 +2799,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: seven binaries of a naming.*
 
-635. Two coming together, a meaning departs that is in each with its other; fixing, its re-making an empty set, its term is one not-changing term with each occurrence: a definition, a replacing and not a re-forming.
+635. Two coming together, a meaning departs that is in each with its other; fixing, its re-making an empty set, its term is one not-changing term with each occurrence: a **definition**, a replacing and not a re-forming.
 
         *Adding: a definition.*
 
-636. A definition's term fixing to the same term bounds an empty set, substitutable either way its opening an empty set, and chaining past each bound it reaches past its own pairings, its changing an empty set: three incompetencings.
+636. A definition's term fixing to the same term bounds an empty set, substitutable either way its opening an empty set, and chaining past each bound it reaches past its own pairings, its changing an empty set: **three incompetencings**.
 
         *Adding: three incompetencings.*
 
@@ -2819,7 +2819,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: bounding.*
 
-640. Two field-words reaching one concept, each its own and each leaving its other whole, converge, their contact an empty set: nearing.
+640. Two field-words reaching one concept, each its own and each leaving its other whole, converge, their contact an empty set: **nearing**.
 
         *Adding: nearing.*
 
@@ -2827,7 +2827,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: one with a deriving.*
 
-642. Two names reaching one concept, each its own one pairing at a time, their distance and certifier an empty set, trace a region: a gathering, re-forming from names with their homes or dissolving.
+642. Two names reaching one concept, each its own one pairing at a time, their distance and certifier an empty set, trace a region: a **gathering**, re-forming from names with their homes or dissolving.
 
         *Adding: a gathering.*
 
@@ -2839,7 +2839,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a dissolving word.*
 
-645. A number and a root name a changing, number with its prefixing and -ing its going on, and a complete naming has a moment's relation with next bi-coupling: momentary stable-forming.
+645. A number and a root name a changing, number with its prefixing and -ing its going on, and a complete naming has a moment's relation with next bi-coupling: **momentary stable-forming**.
 
         *Adding: momentary stable-forming.*
 
@@ -2867,11 +2867,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a writing's unchangeable things.*
 
-652. Supplying is a sentence bringing something outside what changing brings, invisible from within writing, dissolving as each form still dissolves.
+652. **Supplying** is a sentence bringing something outside what changing brings, invisible from within writing, dissolving as each form still dissolves.
 
         *Adding: supplying.*
 
-653. An explaining whole, its sentences following co-chaining's order, is a file.
+653. An explaining whole, its sentences following co-chaining's order, is a **file**.
 
         *Adding: a file.*
 
@@ -2908,7 +2908,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: improving as sharing, bettering and breaking.*
 
-662. With a file's sharing two parities disagreeing surface 0, step 271: a concern, the two parities' going on an empty set as a self shares it, its sharing open until an observing, resolver executing or file's own motion parts two.
+662. With a file's sharing two parities disagreeing surface 0, step 271: a **concern**, the two parities' going on an empty set as a self shares it, its sharing open until an observing, resolver executing or file's own motion parts two.
 
         *Adding: a concern.*
 
@@ -2944,7 +2944,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: observing, improving and living.*
 
-671. A working is a self with a file's improving, resolving with its own moment a file's prior an expedition holds with value a self shares, its going along a file's next version it shares to expedition.
+671. A **working** is a self with a file's improving, resolving with its own moment a file's prior an expedition holds with value a self shares, its going along a file's next version it shares to expedition.
 
         *Adding: a working.*
 
@@ -2952,15 +2952,15 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: a working's instrument, its unchangeable things.*
 
-673. A claim is of one of three registers: resolver executing with one working, a finding with its comparison; a stable form, same with any executing; and numbers' own pattern-matching, its reading outside each executing; each its own.
+673. A claim is of one of **three registers**: resolver executing with one working, a finding with its comparison; a stable form, same with any executing; and numbers' own pattern-matching, its reading outside each executing; each its own.
 
         *Adding: three registers.*
 
-674. A fresh reader is a self with working's prior an empty set, possibling with a file's next version and its prior beside it, its observing reaching improving from its own prior same-existing.
+674. A **fresh reader** is a self with working's prior an empty set, possibling with a file's next version and its prior beside it, its observing reaching improving from its own prior same-existing.
 
         *Adding: a fresh reader.*
 
-675. A session is one moment with living expedition's scale: files with their versions its prior, working's resolving its now and files with their next versions its next, one moment of one same form as a self's, with a scale outward.
+675. A **session** is one moment with living expedition's scale: files with their versions its prior, working's resolving its now and files with their next versions its next, one moment of one same form as a self's, with a scale outward.
 
         *Adding: a session.*
 
@@ -2972,7 +2972,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: three loops of sessions.*
 
-678. Files linking, each file's sentences reaching an other file's sections, is a set of files.
+678. Files linking, each file's sentences reaching an other file's sections, is a **set of files**.
 
         *Adding: a set of files.*
 
@@ -2992,7 +2992,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: an entry.*
 
-683. A record, a stable-forming emanation apart from its same-existing's resolving, reaches to last resolving its same-existing reaches and ends with it: record's edge.
+683. A record, a stable-forming emanation apart from its same-existing's resolving, reaches to last resolving its same-existing reaches and ends with it: **record's edge**.
 
         *Adding: a record's edge.*
 
@@ -3000,7 +3000,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: an emptiness as an observing.*
 
-685. Illustrating is a sharing as an other material, still, moving or physical: one same stable-forming emanation, its words an empty set.
+685. **Illustrating** is a sharing as an other material, still, moving or physical: one same stable-forming emanation, its words an empty set.
 
         *Adding: illustrating.*
 
@@ -3020,7 +3020,7 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: an incoming understanding with co-chaining.*
 
-690. A field's sharing as words and expedition's observing resolving with it, one parity at a time, each its own, is binary co-sequential sensor-sensationing: an observing with a between of two.
+690. A field's sharing as words and expedition's observing resolving with it, one parity at a time, each its own, is binary co-sequential **sensor-sensationing**: an observing with a between of two.
 
         *Adding: sensor-sensationing.*
 
