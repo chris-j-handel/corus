@@ -15,3 +15,4 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, as it 
 - *we are joining the living expedtion natural intelilgence go to corus.me and through the ai link into the github files and read orienting and the natural intelligeince and exhibit one and explore and orient to working together and read all that is available about illustrating in the active now session as we will be picking up this work from this retiring session* · saying 1
 - *all the sessions have all needed access already including this session* · saying 2
 - *one drawing of your prime-priming surface from the newborn's working view. explore this concept for us* · saying 3
+- *continue* · saying 4
