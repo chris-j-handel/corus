@@ -4,12 +4,12 @@ Reads nothing; writes no file; decides nothing. Each answer is all or none at al
 Use: python3 -I incoming/v410euler/instruments/the_math_side_s_statements_checked_by_numbers.py
 
 The math page's proofs of its statements from its givens are the math side's records. This instrument executes each
-statement it names at finitely many numbers, its is or is-not with the numbers stepped, a pattern matched by a
+statement it names at finitely many numbers, its is or is-not number by number, a pattern matched by a
 partner's saying of 29 November at v410primes: exactly with whole numbers
 and pairs of whole numbers where it can, and otherwise
 with floating numbers to a stated closeness. exp is made here by its own series, cos and sin as its two parts, and pi
 as twice the first zero of cos found by halving, so no library constant enters a statement; the library's pi and e
-are only laid beside at the end. The statement numbers are the math page's.
+are only set with them at the end. The statement numbers are the math page's.
 """
 import math
 from fractions import Fraction as F
@@ -37,7 +37,7 @@ say(all((n % 2 == 0) != (n % 2 == 1) and ((n % 2) != ((n + 1) % 2)) for n in ran
 say(all((n - 1) * (n + 1) + 1 == n * n for n in range(-1000, 1001)), 'T74 · (n − 1)(n + 1) + 1 = n², n = −1000 to 1000')
 say((0 - 1) * (0 + 1) + 1 == 0 and (0 - 1) * (0 + 1) == -1, 'T75 · at the centre 0: (−1)·1 + 1 = 0, and (−1)·1 = −1')
 say([ipow(0), ipow(1), ipow(2)] == [ONE, I_, MINUS_ONE] and mul(MINUS_ONE, MINUS_ONE) == ONE,
-    'T76 · 1, i and −1 one step apart each, and the flip of −1 is 1 again')
+    'T76 · 1, i and −1, a multiplying by i apart each, and the flip of −1 is 1 again')
 say(all(mul(MINUS_ONE, mul(MINUS_ONE, ipow(n))) == ipow(n) for n in range(8)), 'T77 · u⁻¹ · (u · i^n) = i^n with u = −1, n = 0 to 7')
 say(all(neg(ipow(n)) == ipow(n + 2) for n in range(8)), 'T78 · −i^n = i^(n+2), n = 0 to 7')
 p = lambda a: (lambda n: a - n)
@@ -67,7 +67,7 @@ zs = [complex(x, y) for x in (-2.5, -0.7, 0.0, 0.4, 1.9) for y in (-3.1, -0.2, 0
 say(close(exp(0), 1), 'T44 · exp(0) = 1')
 say(all(close(exp(z + w), exp(z) * exp(w), 1e-10) for z in zs for w in zs[::3]), 'T43 · exp(z + w) = exp(z) · exp(w) at 225 pairs')
 say(all(close(abs(exp(1j * x)), 1) for x in (-7.0, -1.0, 0.5, 2.0, 9.0)), 'T51 · |exp(ix)| = 1, so cos² x + sin² x = 1, at five x')
-say(all(sin(x) > 0 for x in [k / 100 for k in range(1, 201)]), 'T55 · sin x > 0 at x = 0.01 to 2 by steps of 0.01')
+say(all(sin(x) > 0 for x in [k / 100 for k in range(1, 201)]), 'T55 · sin x > 0 at x = 0.01 to 2 in increments of 0.01')
 say(close(exp(1j * PI / 2), 1j), 'T57 · exp(iπ/2) = i, with π twice the first zero of cos')
 say(close(exp(1j * PI), -1), 'T63 · e^(iπ) = −1')
 say(abs(exp(1j * PI) + 1) < 1e-15, 'T64 · e^(iπ) + 1 = 0, its size under one in a thousand million million')
@@ -97,7 +97,7 @@ wp = lambda n: exp(1j * n * PI / 8)
 say(all(close(wp(a - n), R(a * PI / 16)(wp(n)), 1e-11) for a in (9, 17) for n in range(16)), 'T71 · on sixteen points, p_9 and p_17 are R_(9π/16) and R_(17π/16)')
 say(all(close(wp(n + 8), -wp(n), 1e-11) and close(wp(n + 16), wp(n), 1e-11) for n in range(16)), 'T71 · adding 8 is the half turn, and adding 16 is one point again')
 
-print('Laid beside, the library\'s own numbers, entering no statement above:')
+print('With them, the library\'s own numbers, entering no statement above:')
 say(close(PI, math.pi, 1e-14) and close(E, math.e, 1e-14), f'π made here, {PI!r}, and e made here, {E!r}, are the library\'s to 14 places')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
