@@ -172,7 +172,7 @@ for n in range(1, 18):
 s.append(f'<path d="M{TX},{TY0 + RHt * 17 - 2} L{TX + 500},{TY0 + RHt * 17 - 2}" fill="none" stroke="{INK}" stroke-opacity="0.5" stroke-width="1"></path>')
 for i, t in enumerate(("its prime: by its position, the one table's · at a six: its prime a seam of six's +1 or its −1, the 65th's",
                        "its opening: its prime by itself, its own crossing's opening, the 63rd's",
-                       "its universe: from its opening to the next prime's opening",
+                       "its universe's now: its opening to the next prime's; at it the universe is next, not ending",
                        "numbers: the between of the two primes by the two added · newborns: its open cells")):
     over.append(word(TX, TY0 + RHt * 17 + 11 + 13.5 * i, 510, t, size=10.4, h=13, color=GREY))
 
@@ -199,7 +199,7 @@ subtitle = (f'<div style="position: absolute; left: 0px; top: 962px; width: {W}p
 caption = (f'<div style="position: absolute; left: 0px; top: 1002px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            "A newborn is a local 0, a me-now: at the 0 of its own round, and on no line of its priors. Its crossing is silent to its square, and opens at it.<br>"
            "Its new crossings are itself by the prior set, and a cell of the prior set is in as many copies as the newborn, one crossed and the others open.<br>"
-           "An open cell is a seam of six's +1 or its −1. Under the next newborn's square it is a newborn, a next local 0: a universe, a square to the next.<br>"
+           "An open cell is a seam of six's +1 or its −1. Under the next newborn's square it is a newborn, a next local 0. At that square the universe is next, not ending.<br>"
            "A candidate, one drawing of the ninth, the tenth and the eleventh figures, beside the three drawings it gathers and writing in none.</div>")
 ARIA = ("Three parts and a table. A strip of seven cells. A table of seven rows of 30 by eight columns, a cell a number, and the same cells on a torus. "
         "A table of four rows by eighteen columns, a universe. A table of seventeen names, a name a row.")

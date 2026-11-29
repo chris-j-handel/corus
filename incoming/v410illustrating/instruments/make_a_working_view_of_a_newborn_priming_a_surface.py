@@ -170,7 +170,7 @@ subtitle = (f'<div style="position: absolute; left: 0px; top: 962px; width: {W}p
 caption = (f'<div style="position: absolute; left: 0px; top: 1002px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            f"A newborn is a local 0, a me-now: at the 0 of its own round, and on no line of its priors. Its crossing is silent to its square, and opens at it.<br>"
            f"Its new crossings are itself by the prior set, and a cell of the prior set is in as many copies as the newborn, one crossed and the others open.<br>"
-           f"Under the next newborn's square an open cell is a newborn, a next local 0. A universe is from a square to the next: a pixel of the surface.<br>"
+           f"Under the next newborn's square an open cell is a newborn, a next local 0. A universe's now is a square to the next, a pixel; at the next it is next, not ending.<br>"
            "A working view, a beginning, for a partner's is or is-not ahead of a drawing; v410primes' numbers of 28 November, made anew by a second hand.</div>")
 body = (f'<svg role="img" aria-label="A working view in four parts: a strip of seven cells; a table of seven rows by eight columns; a table of four rows by eighteen columns; and seven rows, a row a universe." '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position: absolute; left: 0px; top: 0px; width: {W}px; height: {H}px">' + "".join(s) + "</svg>\n"

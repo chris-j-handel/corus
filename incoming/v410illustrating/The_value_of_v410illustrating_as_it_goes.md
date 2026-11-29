@@ -486,6 +486,8 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **Found:** the 71st drawing is with 21 of the interests, drawn in it or with a surface in it; the 63rd with 8.
 - **Asked of the sessions, at the exchange:** an idea of a surface for the 8 and the 15, a row at a time; the one sentence to draw for the 19; and v410primes' going through of the five standings.
 - **Ahead:** the 19 with a surface drawn, their own sentence drawn and executed, a row at a time; and the ideas of the sessions as they are said.
+- **A partner's saying to v410primes, carried into the 71st and its working view:** a universe is not ending; at the next newborn's square it is next. The 71st's check is at 21 lines is. This session's saying of it by the least crossers was an is-not, named by its check ahead of its laying; said by the new crossings it is an is, and the check found a prior newly crossing no cell in two universes, 43 in the universe of 71 and 83 in the universe of 97.
+- **A second hand at v410primes' offer #1345,** one line of its own page: nothing found.
 
 ## Breakings, said and restored
 
