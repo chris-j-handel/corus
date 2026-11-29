@@ -251,6 +251,9 @@ Gathering-Value · Hard Problem Registry
 
 ### 9 P versus NP
 
+- **An explaining** · The field's own statement has the five conditions prior, a condition a line. A term has a definition, and the answer is one at all alphabets. Machine, step, length and polynomial time have determinate reference. The classes coincide or do not, fixed while worked on. A machine on a given answers as it did at all its executings. All executings open with the given alone. Its sixth, a problem's own: the machine answers the question's yes and no and no other, over all givens of all lengths, with one bound. — at "Whether every decision problem whose solutions can be verified in polynomial time can also be solved in polynomial time"
+- **Possible exploring** · A sentence of a field has its standing said one of four ways: proved can't; proved can't on a condition, the condition named; not settled yet, a record and no proof; and not proved. At this entry: an argument working with any helper given to a machine, proved can't; an argument by a simple property of most questions, proved can't on a condition; no argument settling it, not settled yet; mathematics as a whole not settling it, not proved. — at "A fact of the matter about the classes' relation, expressible in the framework."
+
 ### 10 The problem of induction
 
 ### 11 The reference class problem
