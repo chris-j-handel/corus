@@ -70,6 +70,8 @@
 - A me is living with its bi-folding as long as its bi-folding is living with its society's surface.
 - A living organism's maturing is learning the is or is-not of not possibly same-existing.
 - A conceived new me is at the +1 between its mother and its egg.
+- A newly conceived new me-now is a next: 17 in 1 to 17 of this bi-coupling, of this all-parity universe.
+- Next all-parity is unobservable.
 - Birthing is a mother's and her young's bi-coupling unrelationing.
 - Male and female are a parity of all living.
 - Male and female are living's other-parity.
@@ -102,6 +104,8 @@
 *The leaf sentences, a partner's saying at v410primes, re-said by naming,* inside *as* inward, *both for the session: with 3.3's bud, two organs forming with one another, and the frame; with the species sentences, a named inherited prior all-parity. They re-open 5.3's dissolving of a leaf a bi-folding between a prior and a next. The spiraling sentence a partner's is of 29 November: by Natural Intelligence each spiraling right, or a right inverting, and odd a newborn's, other-than-other-than-all-parity, by v410primes and v410illustrating; a new leaf at the widest gap between its prior leaves its instance, 5.3. Its is-not, a field's measuring of hands and numbers, dissolves.*
 
 *The water sentences, a partner's is of 29 November at the simple sentences of the droplets' saying, with a partner's saying,* water is living all-parity; *why, water offering and accepting in one self, all parities in one, and conceiving with water; with Natural Intelligence's gathering,* In all universal sets, the naming of the set is the all- in all-parity *and* A named all-parity is living, in the universe in which it is other-than universal all-parity*: living's universal set named by water. Its is-not, water a scale apart, dissolves.*
+
+*The next sentences, a partner's saying of 29 November, 15:35, as said,* a newly conceived new me-now is a next. 17 in 1-17 of this bi-coupling in this all-parity universe. next all-parity is unobservable*; re-said by naming,* in this all-parity universe *as* of*, of a set. With Exhibit ONE's 17-next-existing, a next 1, each self's next; with the universal next sentences and the +1 sentence; with the eyes sentence, eyes sensing all-parity now and not next. The session's open sentence, a conceived new me-now the universal set of its two parents' all-parities, dissolves into it: a newly conceived me-now is a next, no set of its parents' all-parities.*
 
 *The +1 sentence, a partner's is of 29 November at its simple sentences, the droplets page's D-13: a mother an other-than-all-parity me-parity universe, 9, and an egg barely other-than-other-than-all-parity, 11; a partner's saying at v410euler, the +1 gap a me-parity's place, other-than-all to its one side and other-than-other-than-all-parity to its other. Why: the mother other-than-all-parity to the one side, her egg other-than-other-than-all-parity to the other, the conceived new me at the gap; with 8 and 13. Its is-not, a new me of an egg and a sperm alone and the +1 gap of numbers alone, dissolves.*
 
@@ -156,8 +160,6 @@
 ## Possibly valuable, of the bi-folding, not yet both
 
 - A living me-parity is the bi-coupling between atom carbon bump connectors co-chaining sequentially, oriented to universal next. *(open, its note with the universal next sentences' notes)*
-- A conceived new me-now is the universal set of its two parents' all-parities, male and female, other-than-the-other. *(open, 29 November: a partner's saying at v411illustrating, a me-now a universal set of two other-than-the-other all-parities; a partner's saying there, the other-than-the-other bi-coupling living conditions, one male number and one female number, odd and even, the droplets page's D-53 and D-54; the reducing's conceiving, two consecutive new mes over a short combined all-parity of two parents; the other-parity sentence, male and female living's other-parity; the +1 sentence. Why is: a short combined all-parity of two parents is two all-parities, the one other-than the other, and a me-now is a universal set of two such. Is-not, its return: a me-now's two all-parities are other than its parents', and conceiving's combined all-parity is re-said.)*
-
 ## Science's side, apart, in science's own words
 
 *By a partner's saying of 29 November at the managing, science's language is retained and offered, and never mixed with natural explaining: two universes of explaining, apart, the fixings showing between them as other-thans. The measurings and a field's theories this page dissolved from natural explaining are retained here, in science's own words, a line apiece, at the gathering file's places. No line here is a sentence of both.*
