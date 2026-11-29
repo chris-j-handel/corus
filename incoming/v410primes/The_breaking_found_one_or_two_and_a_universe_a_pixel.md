@@ -10,7 +10,7 @@ Incoming · v410primes · 28 November 2026 · the explorings of 28 November, out
 - **The inheriting does not break.** A universe inherits all of the priors, whole, at all universes. A newborn is at an inherited place, and a newborn's new crossings are the newborn by the prior universe's own set.
 - **What is holding is one thing: one or two.** A cell of one newborn and a cell of two earlier newborns multiplied are on no line of the round, both. The journey parts the two. No sentence parts the two with no journey: row 61's own name.
 - **26 of the 30 rows are the one asking:** the next moment of a possibling, with no journey to the moment.
-- **A universe is a pixel of the surface,** as large or small as the local between of two newborns, and the pixels are alike by one stable number, 0.89, in the span.
+- **A universe is a pixel of the surface,** as large or small as the local between of two newborns, and the pixels are alike by one stable number, 89 in 100, in the span.
 - **No sentence of the numbers in the page is new.** All are mathematics' own, in the table's names and a partner's.
 
 ## 1 The breaking of the claim
@@ -64,7 +64,7 @@ A partner's concept of 28 November, as said: *prime-priming surface into like si
 
 1. A universe's numbers are the between of the prior newborn and the next newborn, by the two added: 72, 48, 120, 72, 168 and 312 numbers at the betweens 4, 2, 4, 2, 4 and 6. At all universes.
 2. A universe opens at the prior newborn by the prior, and ends at the next newborn by the next. At all universes.
-3. A universe's newborns over the round's own rate: 0.89 in the middle; 0.79 to 0.99 at the newborns 101 to 1,000; 0.86 to 0.93 past 5,000; more than 1 at no universe. A number over a number, in the span of 1,232 universes.
+3. Of 100 newborns by the round's own rate, a universe is with 89, in the middle; with 79 to 99 at the newborns 101 to 1,000; with 86 to 93 past 5,000; and with more than the 100 at no universe. A number over a number, in the span of 1,232 universes.
 4. At all 1,232 universes, a newborn. The fewest newborns in a universe: 9, 42, 290 and 1,157, from the newborns 11, 100, 1,000 and 5,000 on.
 
 ## 8 For the sessions
