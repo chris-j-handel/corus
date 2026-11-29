@@ -48,6 +48,8 @@ Gathering-Value · Natural Naming
 
 ### 1.2 Naming and resolving with one bi-coupling
 
+- **Possible exploring** · A partner's naming of 29 November, *our inseprating method of other-then-other-thans*. The incoming, ideas, language, concepts, observings and hard problems, parts itself into two sides, *equilibria non-existing side and naturally existing side*. One and then the other: an observing is dissolved as an other-than from the equilibria non-existing side, and resolved into the naming and explaining on the naturally existing side. With natural naming *as fast as the concepts and ideas and observings land*, less help is needed at all places. — at "Naming and resolving co-chain both ways"
+
 ### 1.3 Naming across, explaining along
 
 - **An explaining** · Naming is possibling: a cone's surface, each next thing is or is-not within a name. Explaining is existing: the line inside the cone, prior to now to next. Each *is* defines a name for a universal set: *naming is possibling* names possibling's cone *naming*: one cone, one name.
@@ -114,6 +116,8 @@ Gathering-Value · Natural Naming
 ### 2.6 Two prefixes with one spelling, and a one-way prefix installing a form it opposes
 
 ### 2.7 A field's word with a field's own result
+
+- **An explaining** · A partner's sayings of 29 November with this part's own sentence. Science's language is retained and offered, and never mixed with a partner's language. The two are two universes of explaining; with the two apart, the fixings show as other-thans, and the resolving is at them. An offering of help with a suggesting has the explaining of is and the explaining of is-not, both. Found at seven sessions that day: science's side apart at all seven, and the explaining of is-not with the one statement at one. — at "A finding goes on twice"
 
 ## THREE · RESOLVER NAMES
 
