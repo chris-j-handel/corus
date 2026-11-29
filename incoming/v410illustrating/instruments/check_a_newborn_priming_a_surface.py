@@ -113,7 +113,7 @@ def checks(root):
     # ---- a universe a pixel: of 100 newborns by the round's own rate
     us = [universe(p) for p in to_1000 if p >= 5]; big = sorted(u["in100"] for u in us if u["p"] > 100)
     middle = big[len(big) // 2]; gamma = 0.5772156649015329; field = 100 * math.exp(gamma) / 2
-    own.update(in100=(math.floor(big[0]), round(middle), math.ceil(big[-1])), field=round(field), universes=len(us), fewest=min(u["born"] for u in us if u["p"] > 100))
+    own.update(in100=(math.floor(big[0]), round(middle), math.ceil(big[-1])), field=round(field), field_1000=round(10 * field), universes=len(us), fewest=min(u["born"] for u in us if u["p"] > 100))
     line("is", all(u["in100"] <= 100 for u in us) and all(u["born"] > 0 for u in us) and round(field) == 89,
          f"of 100 newborns by the round's own rate, a universe of the newborns 101 to 1,000 is with {math.floor(big[0])} to {math.ceil(big[-1])}, {round(middle)} in the middle, "
          f"and with more than the 100 at no universe of the {len(us)} from 5 to 1,000; at all of them a newborn. e to Euler's gamma, over 2, is {round(field)} in 100")

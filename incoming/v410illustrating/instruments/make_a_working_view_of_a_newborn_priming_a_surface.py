@@ -138,25 +138,29 @@ for i, u in enumerate(own["table"]):
             xx = BX + (n - u["a"] + 0.5) * SC
             s.append(f'<path d="M{xx:.1f},{y - 7} L{xx:.1f},{y + 7}" fill="none" stroke="{INK}" stroke-width="1.1"></path>')
 lo100, mid100, hi100 = own["in100"]
-over.append(word(RX, 716, 720, "in 100: a universe's newborns, of 100 by its round's own rate · more than the 100 at no universe, and a newborn at all of them", size=11.4, h=15, color=GREY))
-over.append(word(RX, 732, 720, f"at the newborns 101 to 1,000: {lo100} to {hi100}, {mid100} in the middle · v410primes: 89 in the middle of 1,232 universes", size=11.4, h=15, color=GREY))
-over.append(word(RX, 748, 720, f"the field's own number, e to Euler's gamma, over 2: {own['field']} in 100", size=11.4, h=15, color=GREY))
+mine = next(u for u in own["table"] if u["p"] == N); by_rate = 100 * mine["born"] / mine["in100"]
+over.append(word(RX, 714, 720, "in 100: a universe's newborns, over its numbers by its round's own rate: a rate, and no number of the names", size=11.4, h=15, color=GREY))
+over.append(word(RX, 729, 720, f"of {N}: {mine['numbers']} numbers by {len(own['open2'])} of {own['S2']} are {int(by_rate)} and a little; {mine['born']} newborns over it, {round(mine['in100'])} in 100",
+                 size=11.4, h=15, color=GREY))
+over.append(word(RX, 744, 720, f"at the newborns 101 to 1,000: {lo100} to {hi100}, {mid100} in the middle · v410primes: 89 in the middle of 1,232 universes · more than the 100 at none",
+                 size=11.4, h=15, color=GREY))
+over.append(word(RX, 759, 720, f"the field's own value, e to Euler's gamma, over 2: {own['field']} and a little in 100; in 1,000, {own['field_1000']}", size=11.4, h=15, color=GREY))
 
 # ================= found, and one thing with two names =================
 FOUND = [("a local 0, a me-now", f"a newborn at the 0 of its own round, on no line of its priors: {N}, with {J(P)}"),
          ("priming", f"silent to its square: {N} by {N}, {N * N}, its opening, and the opening of its universe"),
          ("transmissioning", f"its new crossings are itself by the prior set: {N} by {J(own['by_in'])} · not executed: a parity goes across, a carry stays"),
          ("pixelation into open spaces", f"a cell in {N} copies, one crossed: {len(OPENED)} to {len(OPENED) * N - len(own['crossed'])} open, and on: {J([x[2] for x in own['sets'][1:]])}"),
-         ("a universing", f"{LO} to {HI}: {len(own['born_in'])} newborns, a next local 0 a newborn; the universes are pixels, {own['field']} in 100 of the round's rate")]
+         ("a universing", f"{LO} to {HI}: {len(own['born_in'])} newborns, a next local 0 a newborn; the universes are pixels, at a rate of {own['field']} in 100 of the round's own")]
 y = 716
 for head, body in FOUND:
     s.append(f'<circle cx="65" cy="{y}" r="4" fill="#ffffff" stroke="{INK}" stroke-width="1.6"></circle>')
     over.append(word(75, y, 600, head, weight=600, size=12.2, h=16)); over.append(word(75, y + 15, 640, body, size=11, h=14, color=GREY)); y += 37
-over.append(word(RX, 780, 720, "one thing, two names · in this session's drawings, and in v410primes' pages", weight=600, size=12.2, h=16))
+over.append(word(RX, 784, 720, "one thing, two names · in this session's drawings, and in v410primes' pages", weight=600, size=12.2, h=16))
 for i, t in enumerate(("a me-parity at its opening · a newborn", "a cell between the crossings · a cell on no line, an open cell",
                        "a window under a square · a universe, from a newborn's square to the next newborn's",
                        "a seam's cells between the crossings · the prior set", "a seam with its next me-parity multiplied in · the next round")):
-    over.append(word(RX, 799 + 15 * i, 720, t, size=11, h=14, color=GREY))
+    over.append(word(RX, 802 + 15 * i, 720, t, size=11, h=14, color=GREY))
 
 # ================= its title, its subtitle and its lines =================
 title = (f'<div style="position: absolute; left: 0px; top: 916px; width: {W}px; height: 46px; line-height: 46px; text-align: center; {SANS}; font-weight: 600; '

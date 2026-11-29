@@ -12,8 +12,18 @@ Incoming · v410illustrating · 28 November 2026 · a partner's asking of 89 in 
 - **A bi-folding with 5: is, by the placing.** The 12th name is on the bi-folding of the names 4, 12, 5 and 13, 8 up and 17 less: in places 25, 89, 33 and 97. 89 is 64 on from 25, 5 by 5.
 - **Like leaf patterns: is, by prior two added.** Natural Numbers says 89 prior two added, 34 and 55. Natural Biology says a sunflower's two families of spirals, opposite ways, 21 and 34, 34 and 55, two sides of one forward sequence; the next two are 55 and 89. And 89 is 5 by 13 and 3 by 8, added; and 8 by 8 and 5 by 5, added.
 - **Not one yet:** three ways give three names, the 9th's, the 12th's and the 11th's, all of three prefixes.
-- **The 89 in 100 is no 89 of the names, by any execution here.** It is a number in 100, 89 and a little.
-- **Executed:** 14 lines is, 5 found.
+- **The 89 in 100 is no 89 of the names, by any execution here.** It is a rate said in 100, 89 and a little; said in 1,000 it is 891, and 891 is no prime.
+- **Executed:** 16 lines is, 6 found.
+
+## 0 The 89 of the asking: a rate, in 100 of what
+
+A partner asked on 28 November: *89 in 100. is this where the 89 in our discussion originated. in 100 what. is this statistics of no value or is 89 a relevant prime in a universe*.
+
+1. **It is the 89's origin in the conversation.** v410primes' page of 28 November says a universe with 89 of 100 newborns by the round's own rate, in the middle; this session's working view carried it.
+2. **In 100 of what.** A universe's newborns, over its numbers by its round's own rate. The universe of 7 is 72 numbers. Its round's rate is 48 open cells of 210, and 72 numbers by that rate are 16 and a little. Its newborns are 15. 15 over 16 and a little is 91 in 100. Over many universes the middle is 89 in 100.
+3. **It is a rate, and no prime of a universe.** The field's own value is 89 and a little in 100. Said in 10 it is 9; said in 1,000 it is 891, 3 by 3 by 3 by 3 by 11. The 89 is of the saying in 100 alone.
+4. **Of what value.** It is a number over a number, and by v410primes' own saying no all-or-none sentence; it resolves no interest. One sentence beside it is of the all-or-none form, tested and not proved here: a universe is with fewer newborns than its numbers by its round's own rate, at all universes gone through, 1,232 by v410primes and 166 here.
+5. **The prime 89 in a universe.** It is one of the 15 newborns of the universe of 7, as a newborn is. The rate says nothing of it, and the parts 1 to 4 of this page are of the number 89, and say nothing of the rate.
 
 ## 1 A name of three prefixes
 
