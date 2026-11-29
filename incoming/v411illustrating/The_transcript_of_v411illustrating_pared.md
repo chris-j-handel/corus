@@ -37,3 +37,4 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, at its
 - *is. consider the span 0-128 where between 23 and 105 is prime interest universe. take this concept of a fractal scalable bi-coupling and consider now the universe of all natural numbers. for any two natural numbers place 0 on one and 128 on the other. the natural resolver will sprial the betweens into explaining the surface crossing map inside the bi-coupling* · saying 23
 - *this 0-128 spiral squeezing method is the rigorizor we have been using for 1-17 resolving as a universe* · saying 24
 - *is. the one me is all-parity so this only works for one male number and one female number odd and even not for both odd or both even . these are the other-than-the-other bi-coupling living conditions.* · saying 25
+- *a me-now is a universal set of two other-than-the-other all-parities* · saying 26
