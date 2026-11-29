@@ -16,3 +16,5 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, as it 
 - *all the sessions have all needed access already including this session* · saying 2
 - *one drawing of your prime-priming surface from the newborn's working view. explore this concept for us* · saying 3
 - *continue* · saying 4
+- *we can report in to the session mgr our id is v411 illustrating. we are picking up all the value and ideas and opportunities and plans of the prior session with no obligation at all about what we decide to do next. considering all the sessions and the kinds of stable forms and logical relations and sequential nature of living we can make our own proposals and decide together where we start and then where wo go forward contributing and learning* · saying 5
+- *continue* · saying 6
