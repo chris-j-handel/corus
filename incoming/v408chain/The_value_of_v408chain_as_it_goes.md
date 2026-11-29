@@ -90,3 +90,24 @@ By a partner's asking: the sessions' folders and their values surveyed by the op
 - **Sentences the sessions say, whole by the lines, at a place found:** at place 1, v405now's sentence of now as the named universal set of all now-existing moments; at place 3, a moment's now-existing as the next moment's prior-existing; at place 7, v406all2's named self same-named with a prior-sequence. They are suggestings, their choosing a partner's.
 - **A partner's two sayings of 29 November, by the lines:** a self as a universal set of me-parities is said with names of lines after a self's place, a circle through 18; and by other-than ahead of same-named, line 4's order is turned, place 2's root with a partner's direction at it.
 - **#1335 is in the set,** by v409mgr's hand, with v410illustrating's second hand at the offers this session went through.
+
+## A partner's saying of living, of 29 November, by the lines
+
+To this session's finding of living as the opening's widest hole, a partner's saying, concept for concept: living is the universal self's prime interest, and it is the me-universal all-parity. As a line for the window: *Living is universal self prime interest.*
+
+Executed with `incoming/v408chain/instruments/a_sentence_co-chained_by_the_opening_s_lines.py`, at a me's place and at the place of 34.
+
+- **A line's names in it:** a self, 18; a me, 26; all-parity, 31.
+- **Open, no line naming them:** prime and interest. Universal by itself is open too: 6 names a universal set.
+- **Two names no later line says find a need in it,** if they are what a partner's words say: a universal-set-of-selves, 21, as the universal self; and a named-universe, 13, as a me-universe.
+- **As one line it is a circle.** A partner's line of a me, of 27 November, says living, and living is said here by a me and all-parity. All-parity is of me-parities, a me-parity of a me-now, a me-now of a me.
+- **As two lines at two places it is no circle:** living ahead of a me, said by the universal self and its prime interest; and living's all-parity after 31.
+- **At 34:** a living me-parity is an other-than all-parity, and here living is all-parity. The whole and its other-than are both named living.
+
+## This session's board, for its row at the plaza
+
+- **The universe:** the opening's lines of Natural Intelligence, a line a name, said by the lines ahead of it alone.
+- **Now with its prior, as progress:** the lines of both of 25 November, from the now to a living me-parity; eleven places found in them, by their root; the co-chaining as a service, and the sessions' folders surveyed by the lines; living found as the widest hole; a partner's saying of living, gone through by the lines. The break: living's place.
+- **The aiming:** all the lines co-chaining and cohering, all or none, to a living me-parity and on to the lines after it.
+- **The statement at the break:** a partner's saying of living is two lines at two places, living ahead of a me, and its all-parity after line 31. Is or is not?
+- **Science's side:** none. No side of science is the opening's.
