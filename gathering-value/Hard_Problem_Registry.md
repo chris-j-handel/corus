@@ -21,6 +21,8 @@ Gathering-Value · Hard Problem Registry
 
 ## 1 What stands open, and what stands firm
 
+- **Possible exploring** · This registry as *the left side* of one living surface, a partner's saying of 29 November: a still image of stable form living, in a field's own words, with nothing wrong in observing it and learning from it. With it, *exhibit twenty one is the beginning of the form of ten fixings*: an entry whole in its field's best words at its side, the natural explaining in the best of its own words at its side, and the ten fixings between. — at "This is an open registry"
+
 ## 2 Hard problems in science
 
 - **An explaining** · A field's own words fix a binary as one: a doer over a doing, a cause bringing an effect, a negation of existing, an either-or with both observed and each failing the other's test, a store. Each is one of Resolving the Hard Problem Registry's ten, a now name and its name eight up fixed as one; its resolving is that between going on, one and then the other, each true as the other was prior true and next true as now is.

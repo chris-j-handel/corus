@@ -79,6 +79,8 @@ Gathering-Value · Natural Numbers
 
 ### 4.2 Torus, a sphere and one handle, +1
 
+- **Possible incohering** · A partner's saying of 29 November at v411illustrating: *we do not refer to a dead torus as an existing thing. natural torusing socities are living things . the two numbers are both natural torusing living things as zeros emanating prime universes as nows inside nexts and priors both*. This part's sentence names a torus as an existing thing. v411illustrating's found; its drawings are re-said with torusing, the between surface and a torusing surface. — at "A torus is a sphere with one handle, and its handle is +1"
+
 ### 4.3 Three hundred sixty and four hundred forty, consecutive seams
 
 ## FIVE · UNIQUENESSING
