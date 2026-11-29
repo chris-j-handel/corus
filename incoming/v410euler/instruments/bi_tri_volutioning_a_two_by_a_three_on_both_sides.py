@@ -13,7 +13,9 @@ line apiece, its universe named in the line:
      Numbers, a prime from five on one before or one after a multiple of six.
   2  The living side, Exhibit ONE's code: two selves bi-coupling both ways along, all four openings, moments 1 to
      55: the fives are six forms, three with the other's prior + and three with -, and at all six the fifth
-     parity is the other's prior inverting.
+     parity is the other's prior inverting. Co-sequentially the six are a four and a two: both priors one parity at
+     the opening, four forms round in four moments, a quarter round a moment, the formula's i; two parities at the
+     opening, two forms in two moments, its -1.
   3  The living side: a spiral of three selves along, other-than its two sides at its opening: all its priors
      inverting six moments on, a two by a three, and its round at twelve.
   4  The math side: the sixth of a round, w = e^(i pi/3), is two inversions on lines a twelfth of a round apart; its
@@ -31,6 +33,20 @@ line apiece, its universe named in the line:
      a half turn about the corus; and (105 - d)(105 + d) + d squared is 105 squared, at d = 1 the +1 gap. Round 3,
      5 and 7 together, 105 is the corus (0, 0, 0), the +1 along adds (1, 1, 1), and the six are on that line
      both ways: a line from a corus along (1, 1, 1), Natural Naming 5.48's line.
+  8  Both sides: a spiral of three selves, self 1's 9 to self 2, 2's to 3 and 3's to 1, Exhibit ONE's code, their
+     three priors a point of 3d, all-parity the line along (1, 1, 1). At all six openings of two parities, two moments
+     are an inverting with a turn of a third, T^2 = -S, S the turn (x, y, z) to (z, x, y) of T85; the route reversed,
+     -S^-1. At the two openings of one parity, T^2 = -1 alone. The six corners of two parities are one round of six, a
+     two, the all-parity sign, by a three, the self other-than the two others. Across the line, on the plane x + y + z
+     = 0, they are a regular hexagon, and two moments turn it a sixth of a round, e^(-i pi/3), its hand the route's
+     way; along the line the all-parity inverts, the formula's -1. Moment by moment, the living side's priors at m +
+     2k are the math side's w-bar^k across and (-1)^k along, k = 0 to 6. Along the line, at all eight openings, the
+     three priors together are -1 at two moments and as they were at four, a quarter of a round a moment, as
+     v411illustrating's 78th co-sequences prime universes' all-parities.
+  9  The -1 and its observing: conjugation by exp(t u) turns space by 2t about (1, 1, 1); at t = pi, e^(u pi) = -1,
+     all of space is as it was: -1 to the quaternion, +1 to the space it turns, the quaternion round at t = 2 pi.
+     A spiral of three selves: at six moments all their priors are inverted, and the self other-than the two others
+     is as it was; at twelve, all as it was.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
 is a pattern matched, is or is-not, with its universe named in the line.
@@ -106,6 +122,15 @@ say(len(fives) == 6 and sum(f[0] == 1 for f in fives) == 3 and sum(f[0] == -1 fo
     'all four openings, moments 1 to 55: the fives are six forms, three with the other\'s prior + and three with −, a two by a three')
 say(all(f[4] == -f[0] for f in fives) and {tuple(-x if x is not None else None for x in f) for f in fives} == fives,
     'at all six the fifth parity, the self\'s next prior, is the other\'s prior inverting; and the six are the three with all their parities inverted')
+in_time = {}
+for a, b in itertools.product((1, -1), repeat=2):
+    rows2 = moments({1: a, 2: b}, {(1, 9): 2, (2, 9): 1}, 30)
+    pairs2 = [(rows2[m][1], rows2[m][2]) for m in range(30)]
+    period = min(k for k in range(1, 9) if all(pairs2[m + k] == pairs2[m] for m in range(1, 20)))
+    forms = {(rows2[t][1][0], rows2[t][1][1], rows2[t + 1][2][0], rows2[t + 1][2][1], rows2[t + 2][2][0]) for t in range(1, 20)}
+    in_time[(a, b)] = (period, len(forms), all(pairs2[m + 2][0][0] == -pairs2[m][0][0] for m in range(1, 20)))
+say(in_time[(1, 1)] == in_time[(-1, -1)] == (4, 4, True) and in_time[(1, -1)][:2] == in_time[(-1, 1)][:2] == (2, 2),
+    'co-sequentially the six are a four and a two: both priors one parity at the opening, four forms round in four moments, −1 at two, a quarter round a moment, the formula\'s i; two parities, two forms in two moments, its −1')
 
 # ---- 3 -------------------------------------------------------------------------------------------------------------
 print('3 · The living side: a spiral of three selves along:')
@@ -236,5 +261,60 @@ say(tor(c) == (0, 0, 0) and all(tor(n + 1) == plus_one(tor(n)) for n in range(-2
     'round 3, 5 and 7 together, 105 is the corus (0, 0, 0) and the +1 along adds (1, 1, 1); e^(iπ) about 105 is (x, y, z) to (−x, −y, −z): T90')
 say(all(tor(b) == tuple(d % m for m in (3, 5, 7)) and tor(a) == tuple((-d) % m for m in (3, 5, 7)) for (a, b), d in zip(pairs, (2, 4, 8))),
     'the six are on that line both ways, 105 ± d at ±d(1, 1, 1), d = 2, 4 and 8: a line from a corus along (1, 1, 1), Natural Naming 5.48\'s line')
+
+# ---- 8 -------------------------------------------------------------------------------------------------------------
+print('8 · Both sides: a spiral of three selves, self 1\'s 9 to self 2, 2\'s to 3 and 3\'s to 1, their priors a point of 3d, all-parity the line along (1, 1, 1):')
+S3 = lambda p: (p[2], p[0], p[1])        # the turn of a third: a self with the prior of the self before it; T85's (x, y, z) to (z, x, y)
+ring_along = {(1, 9): 2, (2, 9): 3, (3, 9): 1}
+ring_back = {(1, 9): 3, (2, 9): 1, (3, 9): 2}
+corners = list(itertools.product((1, -1), repeat=3))
+two_parities = [p for p in corners if len(set(p)) == 2]
+one_parity = [p for p in corners if len(set(p)) == 1]
+
+
+def priors(opening, route, n=44):
+    rows3 = moments({s: opening[s - 1] for s in (1, 2, 3)}, route, n)
+    return [tuple(rows3[m][s][0] for s in (1, 2, 3)) for m in range(n)]
+
+
+say(all(all(pr[m + 2] == neg(S3(pr[m])) for m in range(1, 40)) for pr in (priors(o, ring_along) for o in two_parities))
+    and all(all(pr[m + 2] == neg(S3(S3(pr[m]))) for m in range(1, 40)) for pr in (priors(o, ring_back) for o in two_parities)),
+    'at all six openings of two parities, moments 1 to 41: two moments are an inverting with a turn of a third, T² = −S; the route reversed, T² = −S⁻¹')
+say(all(all(pr[m + 2] == neg(pr[m]) for m in range(1, 40)) for pr in (priors(o, ring_along) for o in one_parity)),
+    'at the two openings of one parity, +++ and −−−, two moments are an inverting alone: the turn of a third sees nothing there')
+orbit = [(1, 1, -1)]
+while len(orbit) < 7:
+    orbit.append(neg(S3(orbit[-1])))
+odd_self = lambda p: [s for s in range(3) if p.count(p[s]) == 1][0] + 1
+say(orbit[6] == orbit[0] and set(orbit[:6]) == set(two_parities)
+    and [sum(p) for p in orbit[:6]] == [1, -1] * 3 and [odd_self(p) for p in orbit[:6]] == [3, 1, 2] * 2,
+    'the six corners of two parities are one round of six under −S: a two, the all-parity sign + and −, by a three, the self other-than the two others, 3, 1, 2')
+dot = lambda a, b: sum(x * y for x, y in zip(a, b))
+e1, e2 = (1 / math.sqrt(2), -1 / math.sqrt(2), 0.0), (1 / math.sqrt(6), 1 / math.sqrt(6), -2 / math.sqrt(6))
+across = lambda p: complex(dot(p, e1), dot(p, e2))   # the plane x + y + z = 0, its frame with (1, 1, 1) its right hand
+w_bar = exp(-1j * PI / 3)
+say(all(abs(abs(across(p)) - math.sqrt(8 / 3)) < 1e-12 for p in orbit)
+    and all(abs(across(orbit[k + 1]) - w_bar * across(orbit[k])) < 1e-12 and sum(orbit[k + 1]) == -sum(orbit[k]) for k in range(6)),
+    'across the line the six are a regular hexagon, and −S turns it a sixth of a round, e^(−iπ/3); along the line the all-parity inverts, −1')
+say(all(all(abs(across(pr[m + 2 * k]) - w_bar ** k * across(pr[m])) < 1e-9 and sum(pr[m + 2 * k]) == (-1) ** k * sum(pr[m])
+            for m in range(1, 20) for k in range(7)) for pr in (priors(o, ring_along) for o in corners))
+    and all(all(abs(across(pr[m + 2 * k]) - w ** k * across(pr[m])) < 1e-9 for m in range(1, 20) for k in range(7))
+            for pr in (priors(o, ring_back) for o in corners)),
+    'moment by moment, all eight openings: the priors at m + 2k are the math side\'s w̄^k across and (−1)^k along, k = 0 to 6; the route reversed, w^k: e^(iπ) at six moments, both sides')
+
+say(all(all(sum(pr[m + 2]) == -sum(pr[m]) and sum(pr[m + 4]) == sum(pr[m]) for m in range(1, 36))
+        for pr in (priors(o, ring_along) for o in corners)),
+    'along the line, at all eight openings, the three priors together are −1 at two moments and as they were at four: a quarter of a round a moment, the all-parity\'s, as v411illustrating\'s 78th co-sequences prime universes\' all-parities')
+# ---- 9 -------------------------------------------------------------------------------------------------------------
+print('9 · The −1 and its observing, both sides:')
+conj = lambda c, v: qmul(qmul(c, v), (c[0], -c[1], -c[2], -c[3]))      # c · v · c̄, c of length 1
+points = [(0.0,) + tuple(float(x) for x in p) for p in corners] + [(0.0, 0.3, -1.2, 2.0)]
+close = lambda a, b: all(abs(x - y) < 1e-9 for x, y in zip(a, b))
+say(all(close(conj(qexp(PI / 3, U), p), (0.0, p[3], p[1], p[2])) for p in points)
+    and all(close(conj(qexp(PI, U), p), p) for p in points) and close(qexp(2 * PI, U), (1, 0, 0, 0)),
+    'conjugation by exp(tu) turns space by 2t: at t = π/3 the turn of a third; at t = π, e^(uπ) = −1, all of space as it was, a whole round: −1 to the quaternion, +1 to the space it turns; the quaternion round at t = 2π')
+say(all(all(pr[m + 6] == neg(pr[m]) and odd_self(pr[m + 6]) == odd_self(pr[m]) and pr[m + 12] == pr[m] for m in range(1, 30))
+        for pr in (priors(o, ring_along) for o in two_parities)),
+    'a spiral of three selves: at six moments all three priors inverted, −1, and the self other-than the two others as it was, +1 to its observing; all as it was at twelve')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

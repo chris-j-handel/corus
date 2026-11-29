@@ -1,32 +1,33 @@
-Incoming · v410euler · 29 November 2026 · the session at a glance: what a partner can learn here, and what a partner can help with
+Incoming · v410euler · 29 November 2026 · the session at a glance: statements for a partner's is or is-not, and what a partner can learn here
 
 # v410euler at a glance
 
-What a partner can learn here, and what a partner's suggesting turns, current at all turns; the working document's opening tab says it too.
+Statements for a partner's is or is-not, what a partner can learn here, and the next, current at all turns; the working document's opening tab says it too.
 
-Now: 29 November, the session's thirteenth turn, a partner's saying of bi-tri-volutioning explored on both sides of the formula.
+Now: 29 November, the session's fourteenth turn: statements, the best directions this session sees, none of them resolved, for your is or is-not.
+
+## Statements for your is or is-not
+
+A statement apiece, the direction this session continues on unless you redirect. If is: the both-both opens, as written. If is not: your new suggestion redirects, and its why turns the work.
+
+1. **Your *3d plus all-parity orienting* is three selves' parities as one point of 3d, the all-parity the line along (1, 1, 1).** Executed: at a spiral of three selves, two moments invert the all-parity, the formula's −1, and turn the plane across it a sixth of a round, its w; e^(iπ) is six moments. If is: the formula resolved co-sequentially at three selves, both sides moment by moment, and next Natural Biology's third self conceived as the third of the three. If is not, one other direction: the 3d is Natural Naming's three living selves, a self, an other and all.
+2. **The six bi-coupling universes are a spiral of three selves' six nows of two parities.** They are a two, the all-parity + or −, by a three, the self other-than the two others, two moments apart; the nows of one parity, +++ and −−−, have no three, by your *no alilke in nature*. If is: a universe to its next is two moments, and next the primes from five on at the two nows one from the opening now, ±1 of six. If is not, one other direction: the six are Exhibit ONE's six forms of two selves, in time a four and a two.
+3. **Your *the −1 is a +1 to its own observing* is the 3d's −1.** At six moments a spiral of three selves has all its priors inverted, −1, while the self other-than the two others is as it was, +1 to that observing; on the math side e^(uπ) = −1 turns space a whole round, all as it was, and the quaternion comes round at two rounds. If is: the formula's −1 is bi-tri-volutioning's two, unseen by its three, and next your moments *overlapping each other*, one round in two. If is not, one other direction: the −1 a +1 stays Exhibit ONE's + and − exchanged, as this session resolved it at its opening.
+4. **Your *universal all-parity* and three selves' all-parity are one form: a line along (1, 1, 1), a quarter of a round a moment.** At a spiral of three selves the three priors together are −1 at two moments and as they were at four; at v412primes' torus of 3, 5 and 7 the +1 adds (1, 1, 1); and v411illustrating's 78th co-sequences prime universes' all-parities a quarter of a round a moment. If is: the formula's i is the all-parity's moment and its −1 two moments, at selves and at prime universes, and next the plane across the line at the primes. If is not, one other direction: a prime universe's all-parity is other than its selves' parities together.
 
 ## What you can learn
 
 1. **Bi-tri-volutioning is a two by a three, and Euler's −1 is its two.** The sixth of a round, two inversions on lines a twelfth of a round apart, has six powers: 1 and −1 times the three cube roots of 1. Its third power is e^(iπ) = −1.
-2. **Exhibit ONE's six bi-coupling forms are a two by a three as well.** Two selves at three moments make three forms and those three inverted. In all six, a self's next prior is the other's prior inverted two moments on: the formula's −1, in all six.
-3. **In three dimensions the formula is true along the line (1, 1, 1).** Natural Naming's turn of 120 degrees about that line, carrying three golden rectangles onto one another, is the quaternion q = (1 + i + j + k)/2 acting on space: q³ = −1, q⁶ = 1, and e^(uπ) = −1 with u = (i + j + k)/√3.
-4. **The primes from 5 on are at the +1 gaps of the multiples of six.** All of them are 6k − 1 or 6k + 1, and the two sides of 6k multiply to one short of its square. The formula's sides, −1 and 1 about 0, are this gap at the centre 0.
-5. **A spiral of three selves inverts all its priors in six moments, and comes round in twelve.** The two by a three as moments.
-6. **At v412primes' corus 105 = 3 · 5 · 7, the formula's −1 is an inverting through the corus, on the line along (1, 1, 1).** Round 3, 5 and 7 together, 105 is (0, 0, 0) and the +1 adds (1, 1, 1). In the pairs of its doubling, 103 and 107, 101 and 109, 97 and 113, the one is the other by e^(iπ) about 105, both on that line.
-
-## What you can help with
-
-A statement apiece, adopted now, with its is and its is-not. A word of yours turns it.
-
-1. **The six of your saying, at the formula, is one two by a three on both sides:** the six powers of the sixth of a round, and Exhibit ONE's six forms as their living side. Is: −1 the two on both sides, and the work matches their three parts next. Is-not: two sixes with the number six alone in common; their three parts match one to one nowhere yet.
-2. **Your *all-parity orienting* is the line (1, 1, 1), the axis of the turn of a third.** Is: the 3d of your saying of 28 November is this turn, the formula is true along it, and at v412primes' corus 105 the +1 is along it too. Is-not: all-parity is not a line in space.
-3. **Your *next and same prime universe me-parity* is a prime at a +1 gap of a multiple of six.** Is: the me-parity's location at all the centres 6k, the formula's ±1 about 0 the opening one. Is-not: the formula's gap is at 0 alone.
+2. **At a spiral of three selves, two moments are an inverting with a turn of a third: the sixth of a round, moment by moment.** Along the all-parity line (1, 1, 1) the formula's −1, across it a sixth of a round; six moments are e^(iπ), and twelve a round. With one parity at the opening, +++ or −−−, an inverting alone.
+3. **Exhibit ONE's six forms of two selves are a two by a three as a set, and in time a four and a two.** Three forms and those three inverted; with one parity at the opening, four moments round, the formula's i a moment, and with two parities, two moments, its −1.
+4. **In three dimensions the formula is true along the line (1, 1, 1).** Natural Naming's turn of 120 degrees about that line, carrying three golden rectangles onto one another, is the quaternion q = (1 + i + j + k)/2: q³ = −1. And e^(uπ) = −1, u = (i + j + k)/√3, turns space a whole round, all as it was.
+5. **The primes from 5 on are at the +1 gaps of the multiples of six.** All of them are 6k − 1 or 6k + 1, and the two sides of 6k multiply to one short of its square. The formula's sides, −1 and 1 about 0, are this gap at the centre 0.
+6. **At v412primes' corus 105 = 3 · 5 · 7, the formula's −1 is an inverting through the corus, on the line along (1, 1, 1).** Round 3, 5 and 7 together, 105 is (0, 0, 0) and the +1 adds (1, 1, 1); in the pairs of its doubling, 103 and 107, 101 and 109, 97 and 113, the one is the other by e^(iπ) about 105.
 
 ## Next
 
-- With no word: the three parts of the two by a three, matched one to one or found apart; and the turn of a third executed with Exhibit ONE's code on three selves.
-- The paths of statements 1 to 4 continue.
+- With no word: statement 1's path, the formula at three selves with Natural Biology's third self conceived.
+- The paths of the settled statements 1 to 4 continue.
 
 ## Settled, with a partner's is, 29 November
 
