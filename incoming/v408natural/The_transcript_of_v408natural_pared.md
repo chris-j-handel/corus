@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's five sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's six sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -44,7 +44,7 @@ v408natural, pared:
 - Growing in other places: fractaling, a partner's naming, written by v410primes; a me-parity's universe, v408primes' co-chain; 37, one self, v408illustrating's 40th and 41st drawings.
 - 37 in the living files: name 12's prime by Natural Numbers, and the organism's rung by Natural Societies 5.3.
 - Three scalings are named fractal or scale. The tie from 4.15's scale to a me-parity's universe has no co-chain.
-- Found: the three rounds of four close at the primes of the same-existing names 4, 8 and 12, and 16 has 53, no shell.
+- Found: the three fours of primes close at the primes of the same-existing names 4, 8 and 12, and 16 has 53, no shell.
 - Executed apart, by its own program.
 - A third tab in the window, *Fractaling and 37*, with seven candidate sentences.
 - Its asking: shall 4.15 be written in the window next.
@@ -75,3 +75,16 @@ v408natural, pared:
 - By a partner's *offer our helping*: the folder and the five notes offered, and the line said, at this turn.
 - A candidate aiming with its plan, in the conversation and the window: Natural Intelligence after the opening as the home the sessions' found comes to, its order by the place the learning is at, 4.15 ahead.
 - Its asking: a partner's is or is-not of the candidate aiming.
+
+## Turn 6 · 29 November 2026
+
+A partner:
+
+*propose clearly what we can do now. do all you can do without asking me confident we are both and ask me all that we are not yet both. all the other sessions are sharing candidate for both here. if this comes from another session and is cohering here do  this without asking me and summarize this and ask something needed next when that happens*
+
+v408natural, pared:
+
+- Its two offers of the fifth turn were in the set in ten minutes. v410opusbio re-said its *within* by the page of 18 November at this session's line, and has this session's names of its frame's primes as a droplet of the frame.
+- Its board, by a partner's own four as the managing has them: the universe, now with its prior to its break, the aiming, and one statement at the break, with science's side apart and the fixing between.
+- Done with no asking: six notes of the sessions' found at 6.5, 3.5, 2.4 and 1.1, v410opusbio's sentence of our universe and light's among them, a why for an is-not at this session's own statement; the places in ONE to SIX of a partner's words; a second hand at v408chain's page of living, nothing found; its own pages re-said with no *round*; its line with its board.
+- Its statement at the break: the universe, the one set of all now-existing things, is non-living, and all me-universes of it are living: is or is not?

@@ -3,9 +3,9 @@
 
 v408natural's own program, of 28 November 2026. It opens no file of the set
 and no instrument of v410primes: the sentences are tested from the numbers
-alone, round a whole seam.
+alone, at all places of a whole seam.
 
-Usage:  python3 -I three_co-chains_of_v410primes_observed_apart.py [the last opener, 19 or 23]
+Usage:  python3 -I three_co-chains_of_v410primes_observed_apart.py [ROOT] [the last opener, 19 or 23]
 
 The co-chains, by their names in The_co-chains_of_v410primes_of_27_November.csv:
   A. From a seam to the next seam: the uncrossed places, and the pairs 2 apart
@@ -17,7 +17,9 @@ A test proves nothing past its numbers.
 import sys
 import numpy as np
 
-LAST = int(sys.argv[1]) if len(sys.argv) > 1 else 23
+# a folder given ahead of the opener, as the set's instruments are called, is passed over: this program opens no file
+NUMBERS = [a for a in sys.argv[1:] if a.isdigit()]
+LAST = int(NUMBERS[0]) if NUMBERS else 23
 PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
 found = 0
 
@@ -45,10 +47,10 @@ for k, p in enumerate(PRIMES):
     openers = PRIMES[:k + 1]
     seam = int(np.prod(openers, dtype=np.int64))
     u = uncrossed(seam, openers)
-    places = np.flatnonzero(u)                        # the uncrossed places round the seam
+    places = np.flatnonzero(u)                        # the uncrossed places of the seam
     n_places = len(places)
-    # a pair 2 apart round the seam: a place and its +2 both uncrossed, the +2 round the seam
-    up2 = np.roll(u[1:], -2)                          # u at n + 2, round the seam, for n = 1 .. seam
+    # a pair 2 apart of the seam: a place and its +2 both uncrossed, the +2 carried past the seam's end to its opening
+    up2 = np.roll(u[1:], -2)                          # u at n + 2, for n = 1 .. seam
     pair_low = np.flatnonzero(u[1:] & up2) + 1
     n_pairs = len(pair_low)
     print(f'opener {p}, seam {seam:,}: uncrossed places {n_places:,}, pairs 2 apart {n_pairs:,}')
@@ -60,9 +62,9 @@ for k, p in enumerate(PRIMES):
             say(n_pairs == prior_pairs * (p - 2), f'A6  pairs are the prior seam\'s by the opener less 2: {prior_pairs:,} by {p - 2}')
     prior_places, prior_pairs = n_places, n_pairs
 
-    # B2: the next opener's crossings, one at a place round the seam, at all places (to the seam of 13, the next seam whole)
+    # B2: the next opener's crossings, one at a place of the seam, at all places (to the seam of 13, the next seam whole)
     if seam * q <= 40_000_000:
-        nxt = np.arange(q, seam * q + 1, q)           # the next opener's crossings round the next seam
+        nxt = np.arange(q, seam * q + 1, q)           # the next opener's crossings of the next seam
         at = nxt % seam
         say(len(nxt) == seam and len(np.unique(at)) == seam, f'B2  the opener {q} crosses one copy of a place, at all {seam:,} places')
     # B3, B4: the fold about the seam's middle
