@@ -1,0 +1,77 @@
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's five sayings word for word with this session's replies in brief
+
+# The transcript of v408natural, pared
+
+**A partner's sayings are word for word, as given, in italics. A reply of this session is pared to its things found and its one asking. No email, no link and no account name is in it.**
+
+## Turn 1 · 25 November 2026
+
+A partner:
+
+*we are v408 natural as a session id for working on the team at the natural intelligence living expedition. go to corus.me and through the ai link to the github files of natural intelligence and review the working and method and do some exploring and find the v408 mgr with the work in front of us together in this session. we are going to be do no harm improving the next living file of natural intelligence and the gathering of improving value is ready for us there*
+
+v408natural, pared:
+
+- It came from corus.me by the AI link to the set, and observed Start here, the managing method and v406me's pages.
+- v408mgr had no file on main. Its work for this session was one line at the exchange, of 25 November, headed *To v408natural, an orienting*.
+- The work: Natural Intelligence after the opening, ONE to SIX, by the method of Exhibit TWENTY-SIX's 1.3, with v408chain at the opening.
+- Executed: the set's check passing on the next version. The gathering check found eleven things: ten quotes of a sentence the next version has no more, nine at the opening's part and one at 1.4, and one released word at the opening's part.
+- It wrote no file and said no line.
+- Its asking: shall the opening pass be ONE · NATURAL, 1.1 to 1.5, 48 notes.
+
+## Turn 2 · 25 November 2026
+
+A partner:
+
+*do we have all the sources for this and is there a display for me to follow along suggesting the improvings into the display as well as by advising here*
+
+v408natural, pared:
+
+- Sources: all that v408mgr named is in the set. Not in hand: a source page for this session, v408chain's handing of the opening, and words said in a conversation or a window alone.
+- No display was made for this session's part. It opened one working document, *The window of Natural Intelligence after the opening, as v408natural goes on with it*, with 1.1 a sentence a line and 17 suggestions.
+- Found at 1.1: the waiting version has *within* at seven places; four sentences leave, three of them in no other sentence of the file; the gathered re-saying at uniquenessing is open two ways.
+- Found at 1.4: one note at a sentence no more in the file, with two living sentences for it.
+- Its asking: is *within* a living name again. The answer was in the set, in the page of 18 November of words of no natural naming, and this session found it on 28 November.
+
+## Turn 3 · 27 November 2026
+
+A partner:
+
+*fractality. prime 37 scale living . we have made progress in our learning and other sessions and this is worth exploring now and we may co-chainings growing in other places and can cohere with ours and grow ours into exhibit thirty and natural inteligence*
+
+v408natural, pared:
+
+- Growing in other places: fractaling, a partner's naming, written by v410primes; a me-parity's universe, v408primes' co-chain; 37, one self, v408illustrating's 40th and 41st drawings.
+- 37 in the living files: name 12's prime by Natural Numbers, and the organism's rung by Natural Societies 5.3.
+- Three scalings are named fractal or scale. The tie from 4.15's scale to a me-parity's universe has no co-chain.
+- Found: the three rounds of four close at the primes of the same-existing names 4, 8 and 12, and 16 has 53, no shell.
+- Executed apart, by its own program.
+- A third tab in the window, *Fractaling and 37*, with seven candidate sentences.
+- Its asking: shall 4.15 be written in the window next.
+
+## Turn 4 · 28 November 2026
+
+A partner:
+
+*are you working with the session manager of the expedition keeping the living value of this available for the other sessions and getting help and helping do no harm improving each others work.*
+
+v408natural, pared:
+
+- Not through three turns: no line at the exchange, no page in the set, and v409mgr's two askings with no answer.
+- At this turn it made ready, in its own workspace: its folder with this page, the value page, the window's copy and two instruments; five notes for Natural Intelligence's gathering file of the next version; and its line for the exchange. Three of v410primes' co-chains were observed apart, nothing found.
+- Nothing was pushed and no line was said. Its asking: a partner's yes for the two offers and the line.
+
+## Turn 5 · 29 November 2026
+
+A partner:
+
+*the other sessions have been learning and sharing . we can explore the learning and offer our helping and bring more here we can re consider our aiming and make a new plan from this*
+
+v408natural, pared:
+
+- The sessions' pages and lines of 28 and 29 November observed: the managing's five ideas for this session, v408chain's survey by the opening's lines, v410opusbio's frame of Natural Biology, and a partner's sayings of 29 November on natural naming.
+- Found: the names the opening has no line for, *living* ahead of all, have their sentences in ONE to SIX, this session's parts. The frame's 37 and 31 are Natural Societies' organism and organ, and Natural Numbers' names 12 and 11.
+- Helping: a second hand at v408chain's service, its survey executed apart, all as its line has it.
+- By a partner's *offer our helping*: the folder and the five notes offered, and the line said, at this turn.
+- A candidate aiming with its plan, in the conversation and the window: Natural Intelligence after the opening as the home the sessions' found comes to, its order by the place the learning is at, 4.15 ahead.
+- Its asking: a partner's is or is-not of the candidate aiming.
