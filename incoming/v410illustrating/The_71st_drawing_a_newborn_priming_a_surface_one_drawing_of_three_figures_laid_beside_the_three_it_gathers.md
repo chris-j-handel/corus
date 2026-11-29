@@ -10,7 +10,7 @@ Incoming · v410illustrating · 28 November 2026 · the 71st drawing, one drawin
 - **Twelve figures are ten drawings with it:** one drawing for the ninth, the tenth and the eleventh. The twelve figures' own table is as it was, and the 71st is beside it.
 - **One drawing, three parts and a table.** A local 0 and a silence to its square; rows of 30 with a cell in 7 copies, one crossed, and the same cells on a torus of 30 by 7; the open cells of a universe, 49 to 120; and a name a row, with its prime, its seam of six, its opening and its universe.
 - **A +1 living in a seam, three ways in one drawing:** a seam's +1 is crossed by none of the seam's own; an open cell is a seam of six's +1 or its −1, four and four; and two newborns about one centre are a seam of six with a newborn at both its sides.
-- **Executed ahead of its laying:** its check, 20 lines is, 4 found and 1 a placing, the three gathered drawings' own checks executed in it whole; and the plan's lines at it, 9 is and 3 found.
+- **Executed ahead of its laying:** its check, 21 lines is, 4 found and 1 a placing, the three gathered drawings' own checks executed in it whole; and the plan's lines at it, 9 is and 3 found.
 - **The three are with 4294 words of their own together; the 71st is with 1436.**
 
 ## 1 Its parts
@@ -37,7 +37,8 @@ The three drawings' own checks are executed in the 71st's check, by their own us
 2. **Its new crossings are itself by the prior set.** 7 by 7, 11, 13 and 17, in its universe. Beside Natural Transmissioning, which says a parity goes across and a carry stays: on a line or on no line goes across to the next round, in copies. Not executed, and this session's own saying.
 3. **A cell in its copies, one crossed.** 8 to 48 open, and on: 2, 8, 48, 480 and 5,760.
 4. **A +1 living in a seam.** By a partner's aiming of 27 November, in three ways in this one drawing.
-5. **A rate is said with its two numbers.** The universe of 7 is 72 numbers; by 48 of 210 they are 16 and a little; its newborns are 15, 91 in 100. It is a rate, and no number of the names.
+5. **A universe is not ending.** A partner's saying of 28 November to v410primes, as its page says it: *a me-universe is not ending in the living bi-coupling until the bi-coupling is ending. this is next.* Carried into the drawing: at the next newborn's square, 121, the universe is next; 11's crossing, silent to it, newly crosses from it on, beside the new crossings of 2, 3, 5 and 7. And found by the check, at the newborns 3 to 97: a prior newly crosses no cell in two universes, 43 in the universe of 71 and 83 in the universe of 97.
+6. **A rate is said with its two numbers.** The universe of 7 is 72 numbers; by 48 of 210 they are 16 and a little; its newborns are 15, 91 in 100. It is a rate, and no number of the names.
 
 ## What it is not
 

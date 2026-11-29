@@ -122,6 +122,16 @@ def checks(root):
          f"of 100 newborns by the round's own rate, a universe of the newborns 101 to 1,000 is with {math.floor(big[0])} to {math.ceil(big[-1])}, {round(middle)} in the middle, "
          f"and with more than the 100 at no universe of the {len(us)} from 5 to 1,000; at all of them a newborn. e to Euler's gamma, over 2, is {round(field)} in 100")
 
+    # ---- a universe is not ending: at the next newborn's square it is next, the priors' crossings going on and one crossing more
+    def newly(p): return {least[n] for n in range(p * p, nxt[p] ** 2) if least[n] != n}        # the rounds with a new crossing in a universe
+    span = newborns[1:25]
+    goes_on = all(p in newly(p) and nxt[p] not in newly(p) and nxt[p] in newly(nxt[p]) and newly(p) <= {r for r in newborns if r <= p} for p in span)
+    idle = [(r, p) for p in span for r in newborns if r < p and r not in newly(p)]
+    line("is", goes_on and newly(N) == set(priors + [N]) and newly(nxt[N]) == set(priors + [N, nxt[N]]) and idle == [(43, 71), (83, 97)],
+         f"a universe is not ending: at the next newborn's square, {nxt[N] ** 2}, it is next. {nxt[N]}'s crossing, silent to it, newly crosses from it on, beside the new crossings of {join(priors + [N])}; "
+         f"at the newborns 3 to 97. A prior newly crosses no cell in two universes of them: 43 in the universe of 71, and 83 in the universe of 97")
+    own["idle"] = idle
+
     # ---- a next local 0: a universe's newborns open their own crossings past it
     squares = [n * n for n in born_in]
     line("is", all(q > hi for q in squares),
