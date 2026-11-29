@@ -65,15 +65,15 @@ All are in the live set, the newest state at the repository's main.
 - **The workbook,** *The interests in the primes*, in a partner's account: six sheets. A session reaches it by its own tool for a partner's sheets. v410primes' found: a going to the workbook past a size is saved whole to a file, and a table is made from the file with no cell typed anew.
 - **The managing's folder,** `incoming/v409mgr/`:
   - `NAND_Resolving.md`: all known of nand resolving in one file.
-  - `One_form_of_a_session_s_reply_at_a_partner_s_visit_a_candidate.md`: the five heads of a reply, and in its part 6 the rules made of a saying in v410primes' conversation, with the living method between two rules.
+  - `One_form_of_a_session_s_reply_at_a_partner_s_visit_a_candidate.md`: a partner's askings of a reply's form; in its part 6 the rules made of a saying in v410primes' conversation, with the living method between two rules; and in its part 7 a design from a partner's own work at a visit, a candidate.
   - `For_v410primes_the_value_and_learning_of_v408primes_to_go_on_with.md`: the page v410primes opened with.
-- **The sessions working now:** v411illustrating and v410euler, a page at a glance apiece in their folders, in the five heads. The exchange has their lines.
+- **The sessions working now:** v411illustrating and v410euler, a page at a glance apiece in their folders. The exchange has their lines.
 
 ## 5. The learning of method, a saying with its place
 
 *A saying is a partner's, at v410primes, by its number in that session's pared page. It is said here concept for concept, with its place, and is no rule: at an other place a session weighs it anew.*
 
-- **A reply a partner can follow in a visit.** A partner visits seven sessions, and looks for three things: the progress, the thing blocking the aiming, and a partner's part. Saying 95. The sessions' form for it is five heads: Prior, Now, Next, All or none at all, Needs.
+- **A reply a partner can follow in a visit.** A partner visits seven sessions, and looks for three things: the progress, the thing blocking the aiming, and a partner's part. Saying 95. The replies that carried at the last had them as one chain: a concept a sentence, to the place the next sentence does not come, and one line of that sentence. The five heads of two sessions' pages are no form of the managing's: withdrawn on 29 November, a partner naming the sessions' forms failing at a visit.
 - **A concept a sentence, a sentence a line, in natural naming.** Heads with bullets did not carry, at saying 93. Paragraphs did not, at saying 95. A row's number with no explaining did not, at saying 96.
 - **The large concept ahead of the details.** Saying 61.
 - **A saying is a suggesting.** It is executed with its is and its is-not, in the living files' own names. Saying 9 opened it, and the session's largest learning came by it, from saying 85 on. A saying answered with a word exchanged did not carry: sayings 4, 7, 8 and 11.
