@@ -85,8 +85,8 @@ for k, (label, out10, out11) in enumerate(own["one_me"]):
     over.append(word(60, y + CH + 8, 168, "its next prior", size=10.5, h=14, color=GREY))
     for i, v in enumerate(out11):
         over.append(word(CX + CW * i + CW / 2, y + CH + 8, CW, SYM[v], "center", 400, 11, 14, GREY, NUM))
-over.append(word(60, 456, 470, "● receiving its own −, a 0 at all moments: its prior same-existing", size=11.5, h=16, color=GREY))
-over.append(word(60, 474, 470, "● receiving none, or parities parting, its prior inverts at all moments", size=11.5, h=16, color=GREY))
+over.append(word(60, 456, 470, "● its own − reaching it, a 0 at all moments: its prior same-existing", size=11.5, h=16, color=GREY))
+over.append(word(60, 474, 470, "● none reaching it, or parities parting, its prior inverts at all moments", size=11.5, h=16, color=GREY))
 
 # ================= 2 · a spiral of 3 and of 5 mes, from outward =================
 MX = 545
@@ -164,7 +164,7 @@ TR = 1004
 at = own["traced"]
 v = lambda lst: SYM[dict(lst)["s"]]
 vals = {1: f"me 1's moment: in, {v(at['3'])} and {v(at['2'])}; out, a 0 and {v(at['11'])}",
-        2: f"{v(at['2'])}, received from me 3",
+        2: f"{v(at['2'])}, reaching it from me 3",
         3: f"{v(at['3'])}, its prior",
         4: f"{at['4']}, the spiral's one 4",
         5: "1 to 2, 2 to 3 and 3 to 1, along",
@@ -178,8 +178,8 @@ vals = {1: f"me 1's moment: in, {v(at['3'])} and {v(at['2'])}; out, a 0 and {v(a
         13: f"me {at['13']}, in 17's round of the mes",
         14: f"{SYM[at['14']['s']]}, surfacing",
         15: f"{SYM[at['15']]}, the parity surfacing",
-        16: "priors " + ", ".join(v(at['16'][i][0]) for i in (1, 2, 3)) + "; received " + ", ".join(v(at['16'][i][1]) for i in (1, 2, 3)),
-        17: f"moment 3: me 2 receives the {v(at['17'][2][1])}"}
+        16: "priors " + ", ".join(v(at['16'][i][0]) for i in (1, 2, 3)) + "; reaching them " + ", ".join(v(at['16'][i][1]) for i in (1, 2, 3)),
+        17: f"moment 3: the {v(at['17'][2][1])} reaching me 2"}
 NAMES = re.findall(r"^\| (\d+) \| \*\*(\d+-[a-z-]+)\*\* \|", c.the_code(ROOT)[2], re.M)
 over.append(word(TR, 196, 506, "a name a row · me 1 of the 3 at moment 2, its 0: the code's own frames", weight=600, size=12.5))
 over.append(word(TR, 214, 30, "n", size=11, h=14, color=GREY, extra="font-weight: 600;"))

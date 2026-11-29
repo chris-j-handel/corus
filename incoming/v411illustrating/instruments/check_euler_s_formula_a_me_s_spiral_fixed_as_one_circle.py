@@ -63,7 +63,7 @@ def checks(root):
         f"{', '.join(SYM[x] for x in priors[:8])} and on, its possiblings {', '.join(SYM[x] for x in lays[:8])} and on; its possibling is its next prior "
         "at a moment its prior inverts, and a 0 at a moment its prior is its next prior")
 
-    # 2 · its pair at moment k is √2·e^(−i(2k−1)π/4), a right spiral step a moment
+    # 2 · its pair at moment k is √2·e^(−i(2k−1)π/4), a quarter of a round a moment
     pairs = [(priors[k], priors[k + 1]) for k in range(MOMENTS)]
     own["pairs"] = pairs
     z = [math.sqrt(2) * cmath.exp(-1j * (2 * k - 1) * math.pi / 4) for k in range(1, MOMENTS + 1)]
@@ -100,7 +100,7 @@ def checks(root):
     say("is" if ok else "is-not", f"the field's iⁿ, by its own multiplying of pairs, (1, 0), (0, 1), (−1, 0) and (0, −1), at the eighths "
         f"{', '.join(str(e) for e in ev)}; the code's four and the field's four are the eight eighths of a round")
 
-    # 6 · 1 and its −1 received together surface 0; a prior + receiving + lays 0, receiving − inverts
+    # 6 · 1 and its −1 reaching a me together surface 0; a prior + with a + reaching it possibles 0, with a − it inverts
     s0 = dict(ns["_1_now_existing"]([], [("s", 1), ("s", -1)])[0])["s"]
     a10, a11 = ns["_1_now_existing"]([("s", 1)], [("s", 1)])
     b10, b11 = ns["_1_now_existing"]([("s", 1)], [("s", -1)])

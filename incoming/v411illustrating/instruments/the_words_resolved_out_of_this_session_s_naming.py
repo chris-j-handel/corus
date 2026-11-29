@@ -12,7 +12,8 @@ quotation; and its files' own names. It says a line apiece of a place found,
 and all is at none. It writes no file.
 
 Its words, a family a row: lay, lays, laid, laying; stepped, stepping, and step and steps but in a right spiral step,
-Natural Mathematics' own naming; go, goes, going, gone, went; alike; beside; the same.
+Natural Mathematics' own naming; go, goes, going, gone, went; alike; beside; the same; and receive, receives, received and
+receiving, this session's own: a parity reaching a me is Exhibit ONE's own naming of its 2-now-possibling.
 """
 import ast, glob, os, re, sys
 
@@ -25,6 +26,7 @@ FAMILIES = {
     "alike": r"\balike\b",
     "beside": r"\bbeside\b",
     "the same": r"\bthe same\b(?!-)",
+    "receiving": r"\breceiv(?:e|es|ed|ing)\b",
 }
 
 

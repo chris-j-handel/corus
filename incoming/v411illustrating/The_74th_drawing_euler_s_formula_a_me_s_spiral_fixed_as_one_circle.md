@@ -12,7 +12,7 @@ Incoming · v411illustrating · 29 November 2026 · the 74th drawing, Euler's fo
 - **Two moments on, −1:** both parities of the pair are their other-than. Four moments on, 1, by parities.
 - **With its moment,** the pair is other-than at all sixteen moments: a spiral of nexts rising. **With the moment dropped,** sixteen moments are four points on one circle: a fixing, one form with many nows.
 - **The field's iⁿ** is at the even eighths: the code's four and the field's four are the eight eighths of a round.
-- **e^(iπ) + 1 = 0:** 1 and its −1, received together by a me, surface a 0, a between.
+- **e^(iπ) + 1 = 0:** 1 and its −1, reaching a me together, surface a 0, a between.
 - **Executed ahead of its offering:** its check, 7 lines is, 1 found and 1 a placing; the artboard made a next time by its maker, byte for byte, and its view pixel for pixel; the drawing's words with no word of no natural naming and no released word.
 
 ## 1 Its parts

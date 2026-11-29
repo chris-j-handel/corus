@@ -80,7 +80,7 @@ class ObservingByOtherThanAlone(ast.NodeTransformer):
         if isinstance(op, ast.Gt) and isinstance(b, ast.Constant) and b.value == 0:
             return isnot(ask(a, ast.Constant(1)))                    # a parity's +: is-not other-than +1
         if isinstance(op, ast.Is) and isinstance(b, ast.Constant) and b.value is None:
-            return isnot(ask(a, ast.Constant(None)))                 # a parity received to now: is-not other-than none
+            return isnot(ask(a, ast.Constant(None)))                 # a parity reaching a me to now: is-not other-than none
         raise ValueError(f"a comparison of the observing this instrument has no re-saying for: {ast.unparse(node)}")
 
 
@@ -107,7 +107,7 @@ of_a_name = [n for n in compares if not names_in(n) <= OBSERVING]
 kinds = {}
 for n in of_observing:
     kinds[type(n.ops[0]).__name__] = kinds.get(type(n.ops[0]).__name__, 0) + 1
-words = {"NotEq": "other-than", "Eq": "is-not other-than", "Gt": "a parity's +", "Is": "a parity received to now"}
+words = {"NotEq": "other-than", "Eq": "is-not other-than", "Gt": "a parity's +", "Is": "a parity reaching a me to now"}
 say(all(len(n.ops) == 1 for n in compares) and set(kinds) <= set(words) and len(of_a_name) == 1
     and ast.unparse(of_a_name[0]) == "_4_now_co_same_existing in _5_now_co_existing",
     f"{len(compares)} comparisons, all of two sides: {len(of_observing)} of the observing names 7 and 15 alone, "

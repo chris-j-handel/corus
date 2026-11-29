@@ -126,7 +126,7 @@ for p, ks in COLS.items():
     lx, ly = x + dx * 58, y - dy * 26
     over.append(word(lx, ly, 120, pair_t(p), "center", 600, 12.5, 16, ACC))
     over.append(word(lx, ly + 16, 120, "moments " + ", ".join(str(k) for k in ks), "center", 400, 10.5, 14, GREY))
-# a moment on, a quarter step, the right spiral step: (+, −) to (−, −), along the circle
+# a moment on, a quarter of a round, the right spiral step: (+, −) to (−, −), along the circle
 a0, a1 = math.radians(-45), math.radians(-135)
 arc = [(OX + (R - 20) * math.cos(a0 + (a1 - a0) * t / 30), OY - (R - 20) * math.sin(a0 + (a1 - a0) * t / 30)) for t in range(31)]
 s.append('<path d="M' + " L".join(f"{x:.1f},{y:.1f}" for x, y in arc) + f'" stroke="{ACC}" stroke-width="1.6" fill="none"></path>')

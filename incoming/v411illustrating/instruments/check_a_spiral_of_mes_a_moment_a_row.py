@@ -117,8 +117,8 @@ def checks(root="."):
 
     # 1 · one me, from inward: Exhibit ONE's own table of one self, moment by moment
     R1 = ns["_1_now_existing"]
-    cases = (("receiving none", lambda m: []), ("receiving −, its own", lambda m: [("s", -1)]), ("receiving +", lambda m: [("s", 1)]),
-             ("receiving +, −, +, − inverting", lambda m: [("s", 1 if m % 2 == 0 else -1)]), ("receiving + and − together", lambda m: [("s", 1), ("s", -1)]))
+    cases = (("none reaching it", lambda m: []), ("its own − reaching it", lambda m: [("s", -1)]), ("+ reaching it", lambda m: [("s", 1)]),
+             ("+, −, +, − reaching it", lambda m: [("s", 1 if m % 2 == 0 else -1)]), ("+ and − together", lambda m: [("s", 1), ("s", -1)]))
     rows = []
     for label, recv in cases:
         prior, out10, out11 = [("s", -1)], [], []
@@ -144,7 +144,7 @@ def checks(root="."):
     say("is" if ok else "is-not", f"a spiral of 3 mes from outward, a moment a row: its 0 at moments {join([m for m, _ in z3])}, at the mes {join([s for _, s in z3])}, "
         f"one me on, two moments on; at moment 13 a next of its parities at moment 1. A spiral of 5: its 0 one me on, two moments on, ten 0s, and at moment 21 a next of moment 1")
 
-    # 3 · a me laying the parity it receives lays a 0: the 0 in the spiral, by the code's own frames
+    # 3 · a me with its own parity reaching it possibles a 0: the 0 in the spiral, by the code's own frames
     at = one_moment_traced(ns, 3, 1, 2)
     own["traced"] = at
     p3, r2 = dict(at["3"])["s"], dict(at["2"])["s"]

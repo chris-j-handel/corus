@@ -130,7 +130,7 @@ def main(root, work):
             out.append([v for v in ring if v not in out and frozenset((out[-1], v)) in sides][0])
         return out
     ra, rb = ring_order(ring_a, pole_a), ring_order(ring_b, pole_b)
-    # the band's own lean: b's corner beside a's corner by the kept triangles
+    # the band's own lean: b's corner with a's corner by the kept triangles
     tori = {}
     for k in range(5):
         for flip in (False, True):
@@ -169,7 +169,7 @@ def main(root, work):
     say("is" if ok and said("8 up: two rows on · 17 less: across its middle") else "is-not",
         "sixteen patches, four rows of four on a torus: 16 corners, 32 sides and 16 patches, at nought; 8 up is a patch two rows on, and 17 less the patch across the middle")
 
-    # 6 · the seventeen names beside Exhibit ONE's own table
+    # 6 · the seventeen names with Exhibit ONE's own table
     one = open(glob.glob(os.path.join(root, "Exhibit_ONE_Natural_Resolver_v*.md"))[0], encoding="utf-8").read()
     three = dict((int(n), t) for n, t in re.findall(r"^\| (\d+) \| \*\*\d+-[a-z-]+\*\* \| [^|]+\| [^|]+\| [^|]+\| ([a-z-]+) \|$", one, re.M))
     primes = [p for p in range(2, 60) if all(p % q for q in range(2, p))]

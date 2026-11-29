@@ -90,7 +90,7 @@ def checks(root="."):
     say("is" if ok else "is-not", f"two rounds stay, and one torus is between them: at the seams {join([P for P, _ in rounds])} with the newborns {join([p for _, p in rounds])}, "
         "a cell of the next round is one cell of the seam's round with one cell of the newborn's round, all their pairs, and no pair twice")
 
-    # 4 · a parity goes across
+    # 4 · a parity across
     ok = all(all((gcd(c + k * P, P) == 1) == (gcd(c, P) == 1) and gcd(c + k * P, P) == gcd(c, P) for k in range(p)) for P, p in rounds for c in range(P))
     say("is" if ok else "is-not", "a parity across: of a cell's copies one seam on, as many as the newborn, all are on a line or all on no line of the seam's own, on those lines; "
         "at all cells of the five rounds. Its whole reason: a seam is on all its priors' lines, and a copy one seam on is at one cell of all their rounds")
