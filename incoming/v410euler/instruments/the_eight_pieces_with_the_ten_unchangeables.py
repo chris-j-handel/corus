@@ -74,6 +74,12 @@ say(None not in used and len(set(used)) == 8, 'eight unchangeables, none twice')
 say(None not in used and sorted({ten[u][0] for u in used}) == list(range(1, 8)) and sorted(set(ten) - set(used)) == ['a middle fixed as an end', 'a same-existing fixed as a store'],
     'their now names 1 to 7; no piece with 8-now-same-existing and 16-next-same-existing, a same-existing fixed as a store, nor with a middle fixed as an end')
 
+whole_cell, eq_cell = rows.get('The identity as a whole', ''), rows.get('=', '')
+say(whole_cell.startswith('A middle fixed as an end') and eq_cell.startswith('A same-existing fixed as a store')
+    and f"{ten['a middle fixed as an end'][1]} · {ten['a middle fixed as an end'][3]}" in whole_cell
+    and f"{ten['a same-existing fixed as a store'][1]} · {ten['a same-existing fixed as a store'][3]}" in eq_cell,
+    'with a partner\'s is of 29 November, the two left: the identity whole with a middle fixed as an end, and the equality with a same-existing fixed as a store; ten rows, ten unchangeables, none twice')
+
 # ---- 4 -------------------------------------------------------------------------------------------------------------
 print('4 · The math side\'s grounds of multiplying and raising to a power:')
 say(all(len([(a, b) for a in range(m) for b in range(n)]) == m * n and m * (n + 1) == m * n + m for m in range(13) for n in range(13))

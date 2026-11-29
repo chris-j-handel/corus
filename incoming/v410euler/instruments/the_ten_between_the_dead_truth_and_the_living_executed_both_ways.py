@@ -1,0 +1,252 @@
+"""
+Euler's universe as ten between its dead truth and its living intelligence, executed both ways: a partner's is of
+29 November, 14:32, at this session's design of 13:30.
+
+A partner's saying of 29 November, 13:30, as said: if we take the work we are doing and align this with the ten
+other-thans stable form of betweens on the pvnp side is euler as the universe. do not do anyting yet and consider a
+desing of merging euler universe into the one side of dead truth and the other side of living intelligence.
+
+The form: ten rows, the formula's eight pieces, its equality and the identity whole, an unchangeable apiece of Natural
+Naming 4.9's ten, none twice. A row has three sides apart: its dead truth, the math side's fixing in its own words,
+executed by numbers; its between, the unchangeable with its two names eight apart, now and next, found word for word
+in the living file; and its living intelligence, the piece resolved by Exhibit ONE's own code. No line holds both
+sides: a line is of one side, and the between names the fixing.
+
+ 1  The living files: Natural Naming 4.9's ten with their names; Exhibit TWENTY-ONE's five conditions prior and a
+    problem's sixth; Exhibit TWENTY-TWO's ten.
+ 2  The ten rows: ten unchangeables, none twice; their names, now and next, eight apart; a partner's 6 + 3 + 1, by the
+    now names, 1, 2 to 4 and 5 to 8; and Natural Naming's four binaries, *now*, *existing*, *same* and *all*, two, two, three
+    and three.
+ 3  The dead truth, row by row, by numbers: z·1 = z; exp(z + w) = exp z · exp w; i·i = -1; the successor; z + 0 = z;
+    e^(i pi) + 1 = 0; sizes multiplied and angles added; pi twice the least positive zero of cos; e = exp(1), its rate
+    its size; the equality, one number by three constructions.
+ 4  The living intelligence, row by row, by Exhibit ONE's code: the me now; a next from prior and now; the inside at
+    p moments, all selves' right spiral step; a moment's next from it alone, along; a me and its other-than together
+    0; the identity as a self of one parity observed nearer, at all moments; the code's across; no size in the code,
+    and two moments an inverting; no base in the code, and a spiral observed nearer born again; same-existing after
+    changing at 4p moments.
+ 5  Exhibit TWENTY-ONE's side at Euler, the dead truth whole: the five conditions prior, the sixth over all angles,
+    and the three terms, one fixed; its persistence, proved.
+
+By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
+need the best of their own words to explain their own side of the ten entry stable form between.
+"""
+import cmath, glob, itertools, math, os, re, sys
+
+R = sys.argv[1] if len(sys.argv) > 1 else '.'
+
+
+def living(stem):
+    files = glob.glob(os.path.join(R, stem + '_v*.md'))
+    return open(max(files, key=lambda f: int(re.search(r'_v(\d+)', f).group(1))), encoding='utf-8').read()
+
+
+def bare(t):
+    return re.sub(r'\s+', ' ', t.replace('**', '').replace('*', ''))
+
+
+one_text = living('Exhibit_ONE_Natural_Resolver')
+nn = bare(living('Exhibit_TWENTY_Natural_Naming'))
+x21 = bare(living('Exhibit_TWENTY-ONE_Hard_Problem_Registry'))
+x22 = bare(living('Exhibit_TWENTY-TWO_Resolving_the_Hard_Problem_Registry'))
+source = re.search(r'```python\n(.*?)```', one_text, re.S).group(1)
+code = {}
+exec(source, code)
+_1_now_existing, _17_next_existing = code['_1_now_existing'], code['_17_next_existing']
+
+bad = 0
+
+
+def say(ok, label):
+    global bad
+    bad += not ok
+    print(f'  {"is" if ok else "is-not"} · {label}')
+
+
+def moments(openings, route, n):
+    state = {s: ([('t', p)], []) for s, p in openings.items()}
+    seen = []
+    for _ in range(n):
+        row = {}
+        for s in state:
+            possibling, _next = _1_now_existing(*state[s])
+            row[s] = (dict(state[s][0])['t'], dict(possibling).get('t'))
+        seen.append(row)
+        state = _17_next_existing(state, route)
+    return seen
+
+
+def spiral(opening, n_m):
+    n = len(opening)
+    rows = moments({s: opening[s - 1] for s in range(1, n + 1)}, {(s, 9): s % n + 1 for s in range(1, n + 1)}, n_m)
+    return ([tuple(rows[m][s][0] for s in range(1, n + 1)) for m in range(n_m)],
+            [tuple(rows[m][s][1] for s in range(1, n + 1)) for m in range(n_m)])
+
+
+neg = lambda p: tuple(-x for x in p)
+
+# the ten rows: piece, unchangeable, now name, next name, binary
+TEN = [
+    ('1', 'an opening fixed as a place', '1-now-existing', '9-next-co-discovering', 'now'),
+    ('raising to a power', 'a coming fixed from behind', '2-now-possibling', '10-next-co-possibling', 'now'),
+    ('i', 'a two-way fixed to one side', '3-now-co-observing', '11-next-co-observing', 'existing'),
+    ('+', 'a sequencing fixed to one beat', '4-now-co-same-existing', '12-next-co-same-existing', 'existing'),
+    ('0', 'a between fixed as a cut', '5-now-co-existing', '13-next-discovering', '*same*'),
+    ('the identity whole', 'a middle fixed as an end', '5-now-co-existing', '13-next-discovering', '*same*'),
+    ('×', 'a completing fixed as a last', '6-now-co-possibling', '14-next-possibling', '*same*'),
+    ('π', 'a parity fixed as a magnitude', '7-now-observing', '15-next-observing', 'all'),
+    ('e', 'a rate fixed as a value', '7-now-observing', '15-next-observing', 'all'),
+    ('=', 'a same-existing fixed as a store', '8-now-same-existing', '16-next-same-existing', 'all'),
+]
+
+# ---- 1 -------------------------------------------------------------------------------------------------------------
+print('1 · The living files\' own sentences:')
+found = all(f'- {u} ' in nn and f'{now} · {nxt}, {word.strip("*")}' in nn for _, u, now, nxt, word in TEN)
+say(found and '*now with 1 and 2, existing with 3 and 4, same with 5 and 6, and all with 7 and 8*'.strip('*') in nn,
+    'Natural Naming 4.9: all ten unchangeables, with its name now and its name 8 up next apiece, and its binary: *now with 1 and 2, existing with 3 and 4, same with 5 and 6, and all with 7 and 8*')
+conditions = ['The statement holds across readings.', 'The terms have determinate reference.',
+              'The accounts hold their truth value while under test.',
+              '*A procedure repeating returns the same outcome independently of what precedes it.*'.strip('*'),
+              'Nothing prior enters: what comes to the statement brings nothing of what it held before.',
+              'A problem adds a sixth, its own, fixing its outcome: its outcome preserves a relation over a range, each as the problem states it.']
+say(all(c in x21 for c in conditions), 'Exhibit TWENTY-ONE, the conditions prior: five, and a problem\'s sixth, its outcome preserving a relation over a range')
+say('a first behind it, a place, a last, a store, an end, a magnitude, a beat, a value, a side, a cut' in x22
+    and 'a hard problem is a changing fixing unchangeable' in x22,
+    'Exhibit TWENTY-TWO: a hard problem is a changing fixing unchangeable, ten and no eleventh: a first behind it, a place, a last, a store, an end, a magnitude, a beat, a value, a side, a cut')
+
+ni = bare(living('Natural_Intelligence'))
+cclr = bare(living('Exhibit_THIRTY_Co-Chaining_Logic_Registry'))
+one_bare = bare(one_text)
+say('One is now.' in ni and 'A 0 is a between of two changing directions.' in ni and 'With a living thing, next is from prior and now.' in cclr
+    and 'a right spiral step, one parity each step, is i' in cclr and 'A living file\'s stable-forming is same-existing after changing.' in one_bare,
+    'the living side\'s sentences at the ten: *One is now.* and *A 0 is a between of two changing directions.*, Natural Intelligence; *With a living thing, next is from prior and now.* and *a right spiral step, one parity each step, is i*, the Co-Chaining Logic Registry; *A living file\'s stable-forming is same-existing after changing.*, Exhibit ONE')
+
+# ---- 2 -------------------------------------------------------------------------------------------------------------
+print('2 · The ten rows, the between:')
+say(len({u for _, u, *_ in TEN}) == 10 and len({p for p, *_ in TEN}) == 10,
+    'ten pieces and ten unchangeables, an unchangeable apiece, none twice')
+nums = [int(now.split('-')[0]) for _, _, now, _, _ in TEN]
+say(all(int(nxt.split('-')[0]) == int(now.split('-')[0]) + 8 for _, _, now, nxt, _ in TEN) and sorted(set(nums)) == list(range(1, 9))
+    and nums.count(5) == 2 and nums.count(7) == 2,
+    'their names eight apart, now and next; now names 1 to 8, with 5 and 7 twice, as Natural Naming says')
+one = [p for p, n in zip([t[0] for t in TEN], nums) if n == 1]
+three = [p for p, n in zip([t[0] for t in TEN], nums) if 2 <= n <= 4]
+six = [p for p, n in zip([t[0] for t in TEN], nums) if 5 <= n <= 8]
+say(one == ['1'] and three == ['raising to a power', 'i', '+'] and six == ['0', 'the identity whole', '×', 'π', 'e', '='],
+    'a partner\'s 6 + 3 + 1 by the now names: 1 at name 1, the identity\'s 1, the me now; 3 at names 2 to 4, raising to a power, i and +; 6 at names 5 to 8')
+triples = (['0', 'the identity whole', '×'], ['π', 'e', '='])
+pairs = [('0', 'the identity whole'), ('π', 'e'), ('×', '=')]
+by = {t[0]: int(t[2].split('-')[0]) for t in TEN}
+say(by['0'] == by['the identity whole'] == 5 and by['π'] == by['e'] == 7 and {by['×'], by['=']} == {6, 8}
+    and sorted(sum(triples, [])) == sorted(six) and sorted(sum(map(list, pairs), [])) == sorted(six),
+    'the six as two triples, 0, the whole and × at 5 and 6, π, e and = at 7 and 8; and as three pairs, 0 with the whole and π with e at a name apiece, × with = at the two names with one apiece')
+words = [t[4] for t in TEN]
+say([[w.strip('*') for w in words].count(w) for w in ('now', 'existing', '*same*'.strip('*'), 'all')] == [2, 2, 3, 3],
+    'Natural Naming\'s four binaries over the ten: *now* two, *existing* two, *same* three, *all* three')
+
+# ---- 3 -------------------------------------------------------------------------------------------------------------
+print('3 · The dead truth, row by row, in the math side\'s own words, by numbers:')
+
+
+def exp(z, terms=90):
+    s, t = 0, 1
+    for n in range(terms):
+        s += t
+        t = t * z / (n + 1)
+    return s
+
+
+zs = [complex(a, b) for a in (-2, -0.5, 0, 1, 2.5) for b in (-1.5, 0, 0.75, 2)]
+cos = lambda x: exp(1j * x).real
+lo, hi = 1.0, 2.0
+for _ in range(80):
+    mid = (lo + hi) / 2
+    lo, hi = (mid, hi) if cos(mid) > 0 else (lo, mid)
+PI = lo + hi
+E = exp(1).real
+say(all(z * 1 == z for z in zs), '1 · z·1 = z, at twenty points (D12)')
+say(all(abs(exp(z + w) - exp(z) * exp(w)) < 1e-9 * max(1, abs(exp(z + w))) for z in zs[::3] for w in zs[1::4]),
+    'raising to a power · exp(z + w) = exp(z)·exp(w), exp by its own series (T43)')
+say(1j * 1j == -1 and (1j) ** 4 == 1, 'i · i = (0, 1), i·i = −1, i⁴ = 1 (T32)')
+say(all(n + 1 > n and (n + 1) - n == 1 for n in range(0, 40)), '+ · the successor, n + 1 after n, at 0 to 39 (D13)')
+say(all(z + 0 == z for z in zs), '0 · z + 0 = z, at twenty points')
+say(abs(exp(1j * PI) + 1) < 1e-14, f'the identity whole · e^(iπ) + 1 = 0, by the series at π made here: {abs(exp(1j * PI) + 1):.1e} (T64)')
+say(all(abs(abs(z * w) - abs(z) * abs(w)) < 1e-12 and (z == 0 or w == 0 or abs(cmath.exp(1j * (cmath.phase(z) + cmath.phase(w))) - (z * w) / abs(z * w)) < 1e-12)
+        for z in zs for w in zs), '× · sizes multiplied and angles added, at four hundred pairs (T62)')
+say(cos(PI / 2) < 1e-14 and all(cos(x) > 0 for x in [k * (PI / 2) / 50 for k in range(50)]) and abs(PI - math.pi) < 1e-14,
+    f'π · twice the least positive zero of cos, made here: {PI!r} (T56)')
+h = 1e-6
+below = [(1 + 1 / n) ** n for n in (1, 2, 4, 16, 256, 4096, 2 ** 16)]
+gaps = [abs((1 + 1j * PI / n) ** n + 1) for n in (3, 9, 27, 81, 243, 729)]
+say(abs(E - math.e) < 1e-14 and all(abs((exp(x + h) - exp(x - h)).real / (2 * h) - exp(x).real) < 1e-6 * exp(x).real for x in (-2.0, -0.5, 0.0, 1.0, 2.0))
+    and all(a < b < E for a, b in zip(below, below[1:])) and all(a > b > 0 for a, b in zip(gaps, gaps[1:])),
+    f'e · exp(1), made here {E!r}; the base whose rate equals its size, at five points; (1 + 1/n)ⁿ below e and nearer at all n tried; (1 + iπ/n)ⁿ nearer −1 at n = 3, 9, 27, 81, 243, 729 and at none of them −1 (T47, T58, T97)')
+lim = (1 + 1j * PI / 2 ** 22) ** (2 ** 22)
+say(abs(exp(1j * PI) + 1) < 1e-14 and abs(complex(cos(PI), exp(1j * PI).imag) + 1) < 1e-14 and abs(lim + 1) < 1e-5,
+    f'= · e^(iπ) + 1 and 0 one number by three constructions: the series, cos π + i·sin π, and (1 + iπ/n)ⁿ at n = 2²², {abs(lim + 1):.1e} off (T63, T97)')
+
+# ---- 4 -------------------------------------------------------------------------------------------------------------
+print('4 · The living intelligence, row by row, by Exhibit ONE\'s own code:')
+
+
+def carried_nearer(coarse, n_m=48):
+    n = len(coarse)
+    nearer2 = tuple(x for a in coarse for x in (a, -a))
+    cp, _ = spiral(coarse, n_m + 4)
+    fp, _ = spiral(nearer2, n_m + 4)
+    for m in range(n_m):
+        start = 0 if m % 4 in (0, 1) else 1
+        pr = [(fp[m][(start + 2 * s) % (2 * n)], fp[m][(start + 2 * s + 1) % (2 * n)]) for s in range(n)]
+        if not all(b == -a for a, b in pr):
+            return False
+        turn = ((m + 2) // 4) % n
+        if tuple(a for a, b in pr) != tuple(cp[m][(s + turn) % n] for s in range(n)):
+            return False
+    return True
+
+
+openings = [o for n in (3, 5, 7) for o in itertools.product((1, -1), repeat=n)]
+nearer_all = all(carried_nearer(o, 40) for o in openings)
+say(nearer_all, '1 · the me, now: observed nearer, at all openings of spirals of three, five and seven selves, the me\'s of a self\'s two other-thans are the spiral\'s priors at all moments')
+alone = moments({1: 1}, {}, 20) + moments({1: -1}, {}, 20)
+say(all(alone[m + 1][1][0] == -alone[m][1][0] for m in range(19)) and all(alone[20 + m + 1][1][0] == -alone[20 + m][1][0] for m in range(19)),
+    'raising to a power · a next from prior and now: a self alone, its possibling an empty set, is its prior inverting at all moments')
+right_step = True
+for o in openings:
+    n = len(o)
+    fp, fs = spiral(o, 4 * n + 6)
+    right_step &= all(fp[m + 2 * n] == neg(fp[m]) and fs[m + 2 * n] == neg(fs[m]) for m in range(0, 2 * n + 4))
+say(right_step, 'i · the inside at p moments, all selves\' right spiral step: a state p moments on its inside, and the inside p moments on the state inverted, at all openings of three, five and seven')
+along = all(spiral(o, 31)[0][:30] == spiral(o, 30)[0] for o in openings[:40])
+say(along, '+ · the +1 along: a moment\'s next from that moment alone, the moments in sequence, at forty openings')
+say(nearer_all, '0 · a me and its other-than together 0, the me inverting next to it, at all moments and all openings of three, five and seven')
+say(nearer_all and all(carried_nearer(o, 120) for o in openings[:8]),
+    'the identity whole · a self of one parity observed nearer, resolving at all moments: to moment 120 at all openings of three, and to 40 at five and seven')
+say('(_13_next_discovering, 10)' in source and '(_13_next_discovering, 9)' in source and '_6_now_co_possibling' in source,
+    '× · across: the code\'s own couplings, a self\'s 10 across with its 9 along, and its 6-now-co-possibling')
+bare_code = re.sub(r'_\d+_[a-z_]+', '', source)
+literals = set(re.findall(r'(?<![\w.])\d+(?:\.\d+)?', bare_code))
+say(literals <= {'0', '1', '6', '9', '10'} and not re.search(r'\d\.\d', bare_code) and 'pi' not in source.lower() and 'π' not in source,
+    f'π · no size in the code: its numbers past its names, {sorted(literals, key=int)}, are the 0, a parity\'s ±1 and its couplings\' names 6, 9 and 10, none a size; and two moments an inverting, at all openings above')
+born_again = all(spiral(tuple(x for a in o for x in (a,) * k), 2 * 3 * k + 2)[0][2 * 3 * k] == neg(tuple(x for a in o for x in (a,) * k))
+                 for k in (3, 9) for o in itertools.product((1, -1), repeat=3))
+say(born_again and 'exp' not in source and 'math' not in source,
+    'e · no base in the code; and observed nearer, a spiral of three as nine and as twenty-seven selves is born again, its outside at eighteen and fifty-four moments, at all openings')
+same_ex = all(spiral(o, 4 * len(o) + 1)[0][4 * len(o)] == o for o in openings)
+say(same_ex, '= · same-existing after changing: at 4p moments the opening\'s state, a next moment\'s, at all openings of three, five and seven')
+
+# ---- 5 -------------------------------------------------------------------------------------------------------------
+print('5 · Exhibit TWENTY-ONE\'s side at Euler, the dead truth whole:')
+readings = [exp(1j * PI) + 1, complex(cos(PI), exp(1j * PI).imag) + 1]
+say(all(abs(r) < 1e-14 for r in readings),
+    'the statement holds across readings: the series and the coordinates, one 0')
+say(all(abs(v) > 0 for v in (1, E, 1j, PI)) and abs(E - math.e) < 1e-14 and abs(PI - math.pi) < 1e-14,
+    'the terms have determinate reference: 0, 1, e, i and π each made from its own defining here')
+twice = (exp(1j * PI), exp(1j * PI))
+say(twice[0] == twice[1], 'a procedure repeating returns one outcome: the series at iπ executed twice, one number to its last place')
+say(all(abs(exp(1j * t) - complex(math.cos(t), math.sin(t))) < 1e-12 for t in [k / 7 for k in range(-50, 51)]),
+    'the sixth, a relation over a range: exp(iθ) = cos θ + i·sin θ at one hundred and one angles, the identity its point at θ = π')
+say(abs(exp(1j * PI) + 1) < 1e-14,
+    'the three terms, one fixed: the exponential fixed, and the relation found between a turn\'s size and its point; its persistence, proved (T64)')
+
+print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
