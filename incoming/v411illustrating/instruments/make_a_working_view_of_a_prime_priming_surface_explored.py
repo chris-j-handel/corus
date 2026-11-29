@@ -12,7 +12,7 @@ check's own.
 
 Its placings, no execution says them: its four parts and its table side by side; a tint a crosser; an accent cell a
 newborn's crossing; a white cell with a dark edge a newborn; a grey cell two newborns multiplied; an arc a fold.
-Do no harm: it writes its preview and its words in the folder given, outside the set.
+Do no harm: it writes its preview and its words in the folder named, outside the set.
 """
 import importlib.util, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
