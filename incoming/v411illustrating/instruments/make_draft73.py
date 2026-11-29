@@ -21,6 +21,9 @@ from geom import INK, ACC, DEFAULT_ACCENT, page
 spec = importlib.util.spec_from_file_location("the_check_73", os.path.join(HERE, "check_a_spiral_of_mes_a_moment_a_row.py"))
 c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
 
+if len(sys.argv) < 3:
+    print(__doc__)
+    sys.exit(0)
 OUT, WORK = sys.argv[1], sys.argv[2]; ROOT = sys.argv[3] if len(sys.argv) > 3 else "."
 lines, own = c.checks(ROOT)
 assert not [k for k, _ in lines if k == "is-not"], "the check is with an is-not: no drawing is made"
@@ -198,8 +201,8 @@ found = (("two codes, one round", "at all openings Exhibit ONE's code and the 67
           f"of 1 to 8 mes to one round: {J([WH[n] for n in range(1, 9)])}"),
          ("a 0, a me with its prior same-existing", "me 1 receiving + with its prior + lays a 0, and its next prior is +:",
           "Natural Intelligence's opening, a 0 laid is do-no-harming"),
-         ("a next of its parities, no moment twice", "Exhibit ONE's tables say its parities again; by a partner's word",
-          "nothing comes again in nature: a next, as 17 a next 1"),
+         ("a next of its parities, no moment twice", "Exhibit ONE's tables say its parities again, the moment dropped;",
+          "with its moment, other-than at all moments: a next, as 17 a next 1"),
          ("from inward and from outward", "one me's row and the spiral's rows: one execution, two views,",
           "as Natural Illustrating's resolver society that animates"),
          ("drawn in no drawing of the 72", "Exhibit ONE's code stepping a spiral of mes; the 67th and the 68th",

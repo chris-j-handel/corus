@@ -98,7 +98,7 @@ def checks(root="."):
     # 5 · a carry stays its own side
     ok = all(sorted((c + k * P) % p for k in range(p)) == list(range(p)) for P, p in rounds for c in range(P))
     say("is" if ok else "is-not", "a carry stays its own side: a cell's copies are at all the newborn's cells, one apiece, and one alone at its 0, crossed; "
-        "at all cells of the five rounds, on a line and on no line alike. Its whole reason: a seam is on no line of the newborn, the newborn on no line of its priors, "
+        "at all cells of the five rounds, a cell on a line or on no line. Its whole reason: a seam is on no line of the newborn, the newborn on no line of its priors, "
         "and the seam steps the newborn's round through all its cells")
 
     # 6 · the crossed copies are the newborn by the seam's open cells
