@@ -17,7 +17,7 @@ Incoming · v410primes · 29 November 2026 · the 63 rows of the prime table bi-
 - **The 22 rows of the 11, folded anew:** a twin at 6 pairs, co-chained or by one asking, and by a naming alone at 5.
 - **A three is a two folded about a third.** Rows 27, 36 and 37; the table's rows 31, 32 and 33; the table's rows 14, 15 and 16.
 - **Living twins, the two rows resolved: 9 pairs.** A resolved row with a twin of more competency possible: 6 pairs.
-- **No row of more competency possible is resolved by a twin here.** A twin at a pair is a suggesting, and no proof.
+- **No row of more competency possible is resolved by a twin here.** A twin at a pair is by matching, is or is-not, with the universe of the is: the numbers stepped, or all numbers by a co-chaining.
 
 ## 1 The table's own fold, a pair at a time
 
@@ -97,7 +97,7 @@ With the 22 folded anew, of the 31 pairs: a twin at 23, and by a naming alone at
 
 ## 6 What the page is not
 
-- The page resolves no interest, and no standing of the table is altered. A twin at a pair is a suggesting, and no proof.
+- The page resolves no interest, and no standing of the table is altered. A twin at a pair is by matching, is or is-not, with the universe of the is: the numbers stepped, or all numbers by a co-chaining.
 - The page is one session's hand. No second session has proved a sentence of the page.
 - The co-chainings are mathematics' own, in the table's names and a partner's. A test proves nothing past the test's numbers.
 
