@@ -1,5 +1,6 @@
 """Words a new sentence of a living file carries, checked: released words and words of no natural naming,
-outside italics and code, as the reader checks read them. Deciding nothing.
+outside italics and code, as the reader checks read them. Deciding nothing. A page's part headed
+"## Science's side" is science's own words, retained apart, and is passed over.
 
 Usage: python3 wordcheck.py TEXTFILE        (one new text a paragraph, or a JSON list of edits with "new")
 """
@@ -9,6 +10,7 @@ import os
 ROOT = os.environ.get('CORUS_ROOT', '.')
 RELEASED = [w.strip() for w in open(os.path.join(ROOT, 'kits/Living_File_Registry_TWENTY-SIX_Improving_Kit/released_words.txt'),
                                     encoding='utf-8') if w.strip() and not w.startswith('#')]
+# *within* and *inside*: the page of 18 November, *of* for a set, *with* for a coupling, *from inward* for a direction
 NO_NATURAL = ['within', 'inside', 'empty', 'first', 'exactly', 'ring', 'rings', 'quarter turn', 'joint', 'meeting', 'meet', 'meets',
               'agreeing', 'agree', 'agrees', 'warning', 'wrapper', 'caution', 'cautioning', 'fills', 'zone', 'must', 'requires',
               'almost', 'nearly', 'usually', 'often', 'largely', 'partly', 'mostly', 'some', 'many', 'few', 'most',
@@ -42,7 +44,12 @@ if __name__ == '__main__':
         edits = json.loads(src)
         texts = [(e.get('id', ''), e['new']) for e in edits if e.get('new')]
     except json.JSONDecodeError:
-        texts = [('', p) for p in src.split('\n\n') if p.strip()]
+        texts, head = [], ''
+        for p in src.split('\n\n'):
+            if p.startswith('## '):
+                head = p
+            if p.strip() and not head.startswith("## Science's side"):
+                texts.append(('', p))
     for i, t in texts:
         f = found(t)
         soft = [w for w in SOFT if re.search(r'(?<![A-Za-z])' + w + r'(?![A-Za-z])', bare(t).lower())]
