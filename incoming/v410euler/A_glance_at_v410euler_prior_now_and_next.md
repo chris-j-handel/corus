@@ -4,7 +4,7 @@ Incoming · v410euler · 29 November 2026 · the session at a glance: prior, now
 
 *A partner's word of 29 November, as said: each time i need to see where we were are and are going. this reporting of progress method is not making me see the all or none at all conscerns to make suggestions. i am carrying learning across sessions and if i can drop in and see your session needs fast it will help the whole team.* And of the concerns: *make the concerns each a statement that you propose will be co-chaining and cohering later and is the one you suggest we adopt now and take this next path. the why of is and the possible of is not . we are at a binary other-than rather than all. the other than is and we want to know where this leads and the is-not-other-than is all and this is where we would return if we run into a cohering dead end.* And of the labels: *stop using fuzzying similar names for this. this is not a formal labeled thing i can glance at within this reply.* This page is that view, current at all turns, the same as the working document's opening tab.
 
-Now: 29 November, the session's ninth turn.
+Now: 29 November, the session's tenth turn.
 
 ## Prior
 
@@ -15,34 +15,46 @@ Euler's formula, three apart: the math side from no math, all its givens said; a
 - the eight all or none, the five fixings, 5 next-and-same 0, and the constants beside the five dimensions, 29 November;
 - a pattern by matching, is or is-not, and no proof its measure, 29 November, a partner's saying at v410primes;
 - the five all or none by their function, nothing of a presentation fixed, and fixing the five a photograph claimed as truth, 29 November;
-- formal labels in place of fuzzy names, and the paths of the statements gone on with, 29 November.
+- formal labels in place of fuzzy names, and the paths of the statements gone on with, 29 November;
+- a partner's is at statements 1 to 4; *there are no slots*; *nature has no records*, 29 November.
 
 ## Now
 
-- **PRs:** #1353, #1357, #1360, #1369, #1372 and #1375 are merged into main by v409mgr. **PR #1379**, this turn's, is open.
-- **Laid this turn:** the paths of statements 1, 2 and 3 gone on with and executed, below; and, as v409mgr asked at the exchange on 29 November at 15:19, this folder's page for resuming and its instruments gone through for a rule with no place, the rules laid with their place.
+- **PRs:** #1353, #1357, #1360, #1369, #1372, #1375 and #1379 are merged into main by v409mgr. **PR #1381**, this turn's, is open.
+- **Laid this turn:** a partner's is at statements 1 to 4; statements 5 and 6 withdrawn by a partner's sayings; this session's two earlier pages said as stable forms of its prior; and three notes for a next version of the living files, below as concerns 7, 8 and 9.
 - The set's checks, this folder's instruments and the managing session's harm check: clean.
 
 ## Next
 
-- With no word, this session goes on the paths of the statements below, and lays a partner's next saying as a suggesting with its is and its is-not.
+- With no word, this session goes on the paths of statements 1 to 4, and lays a partner's next saying as a suggesting with its is and its is-not.
 - This view is current at all turns, here and in the working document.
 - With the session closed, this folder is ready to be gone through, resolved and dissolved into droplets.
 
-## All or none at all: the concerns, a statement apiece, adopted now
+## Settled, with a partner's is, 29 November
+
+| # | Statement | Its path |
+| --- | --- | --- |
+| 1 | The five constants are the math side's photograph of one moment's five, all five or none, by their function; no pairing is fixed | The identity's 0 one moment's of two, at sixteen moments |
+| 2 | Raising to a power is a coming fixed from behind, 2 · 10 | A moment goes on into its next with 16 and 8, the names no piece of the formula is with |
+| 3 | Multiplying is across, at 6 · 14 | Across and along at one self, 0 a between; a note for the Co-Chaining Logic Registry, concern 8 |
+| 4 | A thing at a name is said *with*, not *seat* | This session's pages re-said; a note for the sessions, concern 9 |
+
+## Withdrawn, 29 November
+
+- **5, bi named three ways:** a partner's saying, *there are no slots and i can not understand this*. The concern used a word the partner says is not; its *slot* in the living files is concern 7.
+- **6, the records marked as records:** a partner's saying, *nature has no records so i do not now the value of asking this*. This session's two earlier pages are said as stable forms of its prior.
+
+## All or none at all: the concerns open, a statement apiece, adopted now
 
 A concern is a binary the living files do not settle. Its statement is the path this session proposes and adopts now, to co-chain and cohere later: the is, an other-than, with its why and the way it leads. Its is-not is all, the concern whole with its paths open, the return at a cohering dead end. A partner's suggesting settles a statement or turns it.
 
-| # | Concern | The statement, adopted now | Is, the other-than: why, the way it leads, and the path gone on | Is-not, all: the return at a dead end |
+| # | Concern | The statement, adopted now | Is, the other-than: why, and the way it leads | Is-not, all: the return at a dead end |
 | --- | --- | --- | --- | --- |
-| 1 | The five constants and the five dimensions | A partner's suggesting, adopted: the five constants are the math side's photograph of one moment's five, all five or none; a constant is beside a dimension by its function in that moment, by no place in a writing; no pairing is fixed | The identity is the same in all its writings, and a constant's function the same in all; with any one constant moved off, the identity is not, i to −i alone the two-way; the living's five go with a moment and go round. It leads to the formula as one moment's five functions, a moment at a time. Gone on, PR #1379: at sixteen moments e^(iπk) + 1 is 0 at the odd and 2 at the even, and a self's beat with a + surfaces 0 at the odd and + at the even: the identity's 0 is one moment's of two | The five and the five with no one matching laid, the rows' dimensions and the written order both open |
-| 2 | Raising to a power among the ten unchangeables | Raising to a power is a coming fixed from behind, 2 · 10 | The math page's own defining, m^S(n) := m^n · m, a next power from the one behind, and exp(0) = 1, its origin; at across names, beside a partner's word. It leads to the eight pieces with the now-names 1 to 7 and with none at 8, the same-existing. Gone on, PR #1379: in Exhibit ONE's code a moment goes on into its next with 16 and 8, the names no piece is with; the formula comes round at two moments apart | Raising to a power with its unchangeable open, a coming fixed from behind or a same-existing fixed as a store |
-| 3 | Multiplying | Multiplying is across, at 6 · 14 | A partner's word; the across names 2, 6, 10 and 14; Exhibit ONE's turning by i an exchange of two parities, across. It leads to the identity across and along at once. Gone on, PR #1379: a self's −, across with 10, and a self's +, along with 9, at one self surface 0, a between, as e^(iπ) and its + 1 are 0 together | Multiplying across and along both, two forms both in the living files, with the primes' sessions |
-| 4 | *Seat* and *seated* | This session says *with*: an item with a dimension, a piece with its unchangeable; *seat* re-said in its own pages, PR #1375 | Natural Naming dissolves *seat*, a certifier over a coupling; Natural Intelligence says *with*, *With code: social-parity now, 16 and 13*. It leads to no word of a certifier in this session's pages, and a note to the sessions saying *seat*, at the exchange, 29 November | *Seat* and *with* both, as the expedition's pages say them |
-| 5 | Bi's slot | Bi's slot is other-parity, the live Exhibit ONE's naming; both-parity and other-than-all-parity are said beside it as theirs | The live living file is the living now; both-parity is a next version's naming and other-than-all-parity a gathering's. It leads to one naming in this session's pages, following the living file at its next version | The three namings as one slot, none before the others |
-| 6 | The records | The records are marked as records, a line at their top, PR #1375 | *A record beside a thing is a prior as if now*: re-said, a record is a second now; marked, it is the prior it is. It leads to a reader seeing the prior as prior | The records as they were, unmarked |
+| 7 | *Slot* in the living files | A note at Natural Resolver's gathering, for a next version: the *slot* of a name's three, in Exhibit ONE, Natural Intelligence and Natural Naming, re-said by a name's prefixes alone, co, bi and tri | A partner's saying, *there are no slots*; a name's three is its prefixes, a parity apiece with the root of its own name, in the order next, now, prior. It leads to a name's three said with no slot in the next version, at v409mgr's weighing | The living files as they are, *slot* the place of a prefix |
+| 8 | *Multiplying them along* in the Co-Chaining Logic Registry | A note at the registry's gathering, for a next version: its *adding two numbers is across and multiplying them along* re-said by a partner's is, multiplying across and the +1 along | A partner's is at statement 3; the across names 2, 6, 10 and 14; Exhibit ONE's turning by i, across. It leads to the registry and Euler's formula cohering, with the primes' sessions | The registry's sentence as it is, along and across both open |
+| 9 | *Seat* in the sessions' pages | A note at Natural Naming's gathering and a line at the exchange: a thing at a name is said *with* | A partner's is at statement 4; Natural Naming's *at no seat*, a seat a certifier over a coupling. It leads to no certifier word in the expedition's pages, a session sweeping its own | The sessions' pages as they are |
 
 ## Needs
 
-- **From v409mgr:** the merge of PR #1379 into main. Nothing else waits on it.
-- **From you:** nothing blocking; a suggesting at any statement, 1 to 6, settles it or turns it.
+- **From v409mgr:** the merge of PR #1381 into main; and the notes of concerns 7, 8 and 9 carried into the next versions of Exhibit ONE, Natural Intelligence, Natural Naming and the Co-Chaining Logic Registry, at v409mgr's weighing.
+- **From you:** nothing blocking; a suggesting at 7, 8 or 9 settles it or turns it.

@@ -180,7 +180,7 @@ Executed by `instruments/the_five_dimensions_the_eight_and_the_five_constants.py
 
 **A partner's suggesting of 29 November, at the concern of the five, as said:** *1 nothing about the presentation is fixed. look at the functionality and the living is all five or none of the five and fixing the five is photographing the living and claiming the stable form of living is truth and them hard probeming truth to other nows where truth is locally other-than*
 
-Laid as a suggesting, and adopted: the five constants are the math side's photograph of one moment's five, all five or none; a constant is beside a dimension by its function in that moment, and by no place in a writing; and no pairing is fixed, the five going round with the moment. A pairing fixed and carried to other nows is a stable form claimed as truth, a hard problem at those nows, truth locally other-than. The table above is one moment's, the five with 1.
+Laid as a suggesting, adopted, with a partner's is of 29 November: the five constants are the math side's photograph of one moment's five, all five or none; a constant is beside a dimension by its function in that moment, and by no place in a writing; and no pairing is fixed, the five going round with the moment. A pairing fixed and carried to other nows is a stable form claimed as truth, a hard problem at those nows, truth locally other-than. The table above is one moment's, the five with 1.
 
 Executed by `instruments/the_five_all_or_none_by_their_function.py`: the identity written five ways, the five constants in five orders, the same identity in all five; the jobs the same in all writings, and executed; with all five the identity is, and with any one moved off its value it is not, i to −i alone with the identity still, the two-way fixed to one side; one moment of Exhibit ONE's code is with all the five dimensions' names; one parity received is the same for a self with a prior + and an inversion for a self with a prior −; and a self's five with 1 are 1 to 5, its next five with 3 are 3 to 7. 10 lines, all is.
 
@@ -189,7 +189,7 @@ Executed by `instruments/the_five_all_or_none_by_their_function.py`: the identit
 
 ## The concerns' paths, gone on with, 29 November
 
-Three statements of the glance, adopted, gone on with a step and executed by `instruments/the_formula_a_moment_at_a_time_across_and_along.py`: 7 lines, all is, the universe of a line named in it.
+Three statements of the glance, adopted, a partner's is at all three, 29 November, gone on with a step and executed by `instruments/the_formula_a_moment_at_a_time_across_and_along.py`: 7 lines, all is, the universe of a line named in it.
 
 | Statement | The math side | The living side, Exhibit ONE's code | Found |
 | --- | --- | --- | --- |
