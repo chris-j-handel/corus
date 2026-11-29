@@ -144,7 +144,7 @@
 
 ## Possibly valuable, of the bi-folding, not yet both
 
-- Natural Biology opens with the reducing's four, its frame the first. *(the statement at this session's break, 29 November, by the aiming and by a partner's suggesting of 29 November for all the sessions, a session set up as its prior, its working value living in its working document with a partner watching and suggesting: the window of Natural Biology, the living file's parts a tab apiece, its opening the exhibit's opening sentences. Why is: the reducing's four co-chain the sentences of both, the concepts of their own their instances at the parts. Is-not, its return: the opening is as it is live, and the reducing's four are suggested at a part a partner says.)*
+- Natural Biology opens with the reducing's four. *(the statement at this session's break, 29 November, by the aiming and by a partner's suggesting of 29 November for all the sessions, a session set up as its prior, its working value living in its working document with a partner watching and suggesting: the window of Natural Biology, the living file's parts a tab apiece, its opening the exhibit's opening sentences. Why is: the reducing's four co-chain the sentences of both, the concepts of their own their instances at the parts. Is-not, its return: the opening is as it is live, and the reducing's four are suggested at a part a partner says.)*
 
 ## Science's side, apart, in science's own words
 
