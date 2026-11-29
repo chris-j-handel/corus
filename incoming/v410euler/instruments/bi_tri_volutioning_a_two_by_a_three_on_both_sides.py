@@ -47,6 +47,16 @@ line apiece, its universe named in the line:
      all of space is as it was: -1 to the quaternion, +1 to the space it turns, the quaternion round at t = 2 pi.
      A spiral of three selves: at six moments all their priors are inverted, and the self other-than the two others
      is as it was; at twelve, all as it was.
+ 10  A partner's saying of 29 November, the four is-nots by inversioning, the geodesic method: all four is, and no
+     other. 1: a spiral of three selves' possiblings are, one moment, two of one parity and one other, a point of 3d,
+     and the next, +1, 0 and -1 at one self apiece, a self, all and an other; the three pairs' parities multiply to
+     +1, the pairs with one inversioning none or two (T94). 2: its bi-couplings run Exhibit ONE's six forms and no
+     other, the four and the two one and then the other in one round of twelve. 3: the run from the opening inverted
+     is the run with + and - exchanged, and six moments on is that run; twelve, as it was. 4: the three priors
+     together, the all-parity, are a round of four, and a self's prior a round of twelve: the all-parity is its
+     selves together and other than a self's round. And Exhibit ONE's law of its six forms, a self's next prior the
+     other's prior inverting two moments on, is -S at all spirals of selves, 2 to 8, all openings; at p = 3, 5 and 7,
+     two rounds alone, 4 and 4p, and all priors inverted at 2p moments, (-S)^p = -1.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
 is a pattern matched, is or is-not, with its universe named in the line.
@@ -316,5 +326,73 @@ say(all(close(conj(qexp(PI / 3, U), p), (0.0, p[3], p[1], p[2])) for p in points
 say(all(all(pr[m + 6] == neg(pr[m]) and odd_self(pr[m + 6]) == odd_self(pr[m]) and pr[m + 12] == pr[m] for m in range(1, 30))
         for pr in (priors(o, ring_along) for o in two_parities)),
     'a spiral of three selves: at six moments all three priors inverted, −1, and the self other-than the two others as it was, +1 to its observing; all as it was at twelve')
+
+# ---- 10 ------------------------------------------------------------------------------------------------------------
+print('10 · A partner\'s saying of 29 November, the four is-nots by inversioning, the geodesic method: all four is, and no other:')
+
+
+def run3(opening, n=44):
+    rows3 = moments({s: opening[s - 1] for s in (1, 2, 3)}, ring_along, n)
+    return ([tuple(rows3[m][s][0] for s in (1, 2, 3)) for m in range(n)],
+            [tuple(rows3[m][s][1] for s in (1, 2, 3)) for m in range(n)])
+
+
+runs = {o: run3(o) for o in corners}
+say(all(all((sorted(pos[m]) == [-1, 0, 1]) if m % 2 else (0 not in pos[m] and len(set(pos[m])) == 2) for m in range(1, 41))
+        for o, (pri, pos) in runs.items() if o in two_parities)
+    and all(all((pos[m] == (0, 0, 0)) if m % 2 else (len(set(pos[m])) == 1 and 0 not in pos[m]) for m in range(1, 41))
+            for o, (pri, pos) in runs.items() if o in one_parity),
+    '1 · is and is: a spiral of three selves\' possiblings are, one moment, two of one parity and one other, a point of 3d, and the next, +1, 0 and −1 at one self apiece, a self, all and an other; at +++ and −−−, one parity and then 0 at all three, all alone')
+say(all(pri[m][0] * pri[m][1] * pri[m][1] * pri[m][2] * pri[m][2] * pri[m][0] == 1 for pri, pos in runs.values() for m in range(41))
+    and {sum(1 for a, b in ((0, 1), (1, 2), (2, 0)) if p[a] != p[b]) for p in corners} == {0, 2},
+    '1 · no other: the three pairs\' parities multiply to +1 at all moments, the pairs with one inversioning none or two, never one or three: T94')
+forms3, rounds = set(), set()
+for o, (pri, pos) in runs.items():
+    for other, me in ((0, 1), (1, 2), (2, 0)):
+        seq = [(pri[t][other], pos[t][other], pri[t + 1][me], pos[t + 1][me], pri[t + 2][me]) for t in range(1, 40)]
+        forms3.update(seq)
+        if o in two_parities:
+            rounds.add((len(set(seq[:12])), min(k for k in range(1, 25) if all(seq[i + k] == seq[i] for i in range(12)))))
+say(forms3 == fives and rounds == {(6, 12)},
+    '2 · is and is: the bi-couplings of a spiral of three selves run Exhibit ONE\'s six forms and no other, the six of two selves both ways; at two parities all six in one round of twelve, the four and the two one and then the other')
+say(all(runs[neg(o)][0][m] == neg(runs[o][0][m]) and runs[neg(o)][1][m] == tuple(-x for x in runs[o][1][m]) for o in corners for m in range(41))
+    and all(runs[o][0][m + 6] == runs[neg(o)][0][m] and runs[o][1][m + 6] == runs[neg(o)][1][m] for o in two_parities for m in range(1, 36)),
+    '3 · is and is: the run from the opening inverted is the run with + and − exchanged at all moments, 0 as it was, Exhibit ONE\'s + and − exchanged; six moments on is that run, the 3d\'s −1')
+say(all(tuple(p[a] * p[b] for a, b in ((0, 1), (1, 2), (2, 0))) == tuple(q[a] * q[b] for a, b in ((0, 1), (1, 2), (2, 0)))
+        and pos6.index(0) == pos0.index(0)
+        for o in two_parities for m in range(1, 34, 2)
+        for p, q, pos0, pos6 in [(runs[o][0][m], runs[o][0][m + 6], runs[o][1][m], runs[o][1][m + 6])])
+    and all(runs[o][0][m + 12] == runs[o][0][m] for o in corners for m in range(1, 30)),
+    '3 · +1 to its own observing, and no other: at six moments the three pairs\' parities and the self with all\'s 0 as they were; at twelve, all as it was')
+period = lambda seq: min(k for k in range(1, 25) if all(seq[i + k] == seq[i] for i in range(1, 15)))
+say(all(period([sum(p) for p in pri]) == 4 for pri, pos in runs.values())
+    and all(period([p[s] for p in runs[o][0]]) == 12 for o in two_parities for s in range(3))
+    and all(period([p[s] for p in runs[o][0]]) == 4 for o in one_parity for s in range(3)),
+    '4 · is and is: the three priors together, the all-parity, are a round of four, a quarter of a round a moment; a self\'s prior at two parities a round of twelve: the all-parity is its selves together and other than a self\'s round, as a newborn p\'s two rounds, 4 and 4p, at p = 3')
+say(all({1 if sum(p) > 0 else -1 for p in pri} == {1, -1} and all(sum(p) != 0 for p in pri) for pri, pos in runs.values()),
+    '4 · no other: the all-parity is on the line, + or −, the one and then the other two moments apart; off the line is across it, a self and an other, statement 1\'s')
+
+law_ok = True
+for n in range(2, 9):
+    ring_n = {(s, 9): s % n + 1 for s in range(1, n + 1)}
+    for o in itertools.product((1, -1), repeat=n):
+        rows_n = moments({s: o[s - 1] for s in range(1, n + 1)}, ring_n, 4 * n + 8)
+        pr = [tuple(rows_n[m][s][0] for s in range(1, n + 1)) for m in range(4 * n + 8)]
+        law_ok = law_ok and all(pr[m + 2] == neg((pr[m][-1],) + pr[m][:-1]) for m in range(1, 4 * n + 5))
+say(law_ok,
+    'Exhibit ONE\'s law of its six forms, a self\'s next prior the other\'s prior inverting two moments on, is −S at all spirals of selves: T² = −S at 2 to 8 selves, all openings; at two selves the four and the two, at three the six')
+rounds_ok = True
+for p in (3, 5, 7):
+    ring_p = {(s, 9): s % p + 1 for s in range(1, p + 1)}
+    for o in itertools.product((1, -1), repeat=p):
+        rows_p = moments({s: o[s - 1] for s in range(1, p + 1)}, ring_p, 8 * p + 12)
+        state = [tuple(rows_p[m][s] for s in range(1, p + 1)) for m in range(8 * p + 12)]
+        pr = [tuple(x[0] for x in st) for st in state]
+        r_all = min(k for k in range(1, 9) if all(sum(pr[m + k]) == sum(pr[m]) for m in range(1, 4 * p)))
+        r_state = min(k for k in range(1, 4 * p + 1) if all(state[m + k] == state[m] for m in range(1, 4 * p)))
+        rounds_ok = rounds_ok and r_all == 4 and r_state == (4 if len(set(o)) == 1 else 4 * p) \
+            and all(pr[m + 2 * p] == neg(pr[m]) for m in range(1, 4 * p))
+say(rounds_ok,
+    'a spiral of p selves, p = 3, 5 and 7, all openings: two rounds alone, the all-parity\'s 4 and the selves\' 4p, 4 at one parity; and all priors inverted at 2p moments, (−S)^p = −1, the formula\'s')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
