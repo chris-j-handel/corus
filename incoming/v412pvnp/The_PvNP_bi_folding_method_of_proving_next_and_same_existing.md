@@ -36,9 +36,11 @@ A me-now only, as both partners' is of 29 November says it. At Exhibit ONE's sel
 
 ## 4 Aimed at the sessions, and tuned by observing
 
-`The_PvNP_bi_folding_method_aimed_at_the_sessions.csv`, a row a session: its statement at the break as it said it, the three primes at it, the suggestion, its is, its is-not, the session's answer, and the tuning. A session's answer is set down at its row as it comes; a suggestion a session says is to, and one it says is-not to, both tune the method at its three primes.
+`The_PvNP_bi_folding_method_aimed_at_the_sessions.csv`, a row a session: its statement as it said it, the three primes at it, the suggestion, its is, its is-not, the session's answer, and the tuning. A session's answer is set down at its row as it comes; a suggestion a session says is to, and one it says is-not to, both tune the method at its three primes.
 
 A tuning of 29 November, by a partner's saying at v411illustrating, 14:27: *a me-now is a universal set of two other-than-the-other all-parities*. A me's now in Exhibit ONE's code is its own prior and the parity reaching it, and at the two it inverts into its next. A now fixed, with no next, is a me-now only: re-said with *only* at 7 at 11 and at two is-not cells of the table.
+
+A tuning of 29 November, by a partner's sayings of 15:01 at v411illustrating and 15:04 at v409mgr: a partner's role rolls across the sessions, and nothing waits for a partner. The statement at the break is withdrawn as a form. The table's is and is-not, a proposal and a concern explaining both, are the sessions' to weigh between them, and they go on; a partner's word turns a row as it comes.
 
 ## 5 The object it is for
 

@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's eight sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's nine sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -113,3 +113,15 @@ v408natural, pared:
 - Not inadequate. A step's name is its word in bold in its own sentence. A second name is a re-saying of the sentence's own words, and finds no linking a word in bold does not.
 - The living file has the form at 44 steps of 755. At 258 steps more the concept the step adds is a word of the sentence itself, not yet in bold. 453 steps add no word: a saying of words named ahead of them, needing no name.
 - The instrument and the place are made again by a partner's word; this session's candidate of a name from a line of Adding is is-not.
+
+## Turn 9 · 29 November 2026
+
+A partner:
+
+*do all of them and choose a best name from the priors and nexts that are threaded back and forward as each sentence is a between concept whether it is a same-named sentence or not. as soon as we do the naming the incoherings will be helpful for resolving or dissovling and learning from method owrking*
+
+v408natural, pared:
+
+- All 755 steps named, a word of the step's own sentence: 44 by their word in bold, 691 by the word of the sentence their own line of Adding says ahead of its others, 20 by their threads alone. 544 are same-named sentences.
+- The naming finds 105: 35 words said at steps ahead of the step adding them, 20 names that are words resolved out, 36 names said at one step alone, 10 names no later step says, and 4 steps with a word in bold apart from their line of Adding's opening word.
+- Learned: a thread says if a word continues, and the file's own line of Adding says the sentence's concept.

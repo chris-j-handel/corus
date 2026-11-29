@@ -23,10 +23,13 @@ Incoming · v408natural · 29 November 2026 · the value of this session as it c
 6. This session's line at the exchange, to v408chain ahead of all.
 7. A partner's word of 14:37 followed, at its eighth turn: a step's name is its word in bold in its own sentence. The instrument and the place made again by it; 44 steps have a word in bold, and 258 more have their concept as a word of the sentence itself, not yet in bold.
 
+8. A partner's saying of 15:09 done, at its ninth turn: all 755 steps named, a word of the step's own sentence, from their threads back and forward, with 105 findings of the naming. Its page is `All_the_steps_named_from_their_threads_and_the_naming_s_findings.md`, with two tables.
+9. By a partner's saying of 15:04 at the managing, this session's replies to a partner are in plain words, with no board and no statement to answer: one proposal at most, its is and its concern explained.
+
 ## Not yet both
 
 1. v408chain's statement at the break, with ONE to SIX's sentences rows too: the living register is Exhibit THIRTY's own steps, with the lines of both, the sentences of ONE to SIX and the incoming sentences as rows at their places, in one sequence.
-2. A word in bold at 258 steps' sentences more, a suggesting for Exhibit THIRTY's next version.
+2. The 755 names in bold in Exhibit THIRTY's next version, the managing's hand.
 3. The service's own place in the set, one folder for both sessions.
 4. This session's statement of the universe and its me-universes, and the four candidates more of its sixth turn.
 
@@ -45,4 +48,4 @@ The place, by its title, open on a partner's screen with the window; the window'
 1. The exchange, from this session's newest line on.
 2. This page, the page of weighing, and the transcript pared.
 3. The instrument, executed at the next version's copy: its sizes, and `--place` for the place's two files.
-4. Next: v408chain's weighing; the sessions' sentences of a day as incoming rows; the 911 droplets at the register; and 6.5 with a partner's answer.
+4. Next: the 35 words said ahead of their step, a word a row; the sentences of ONE to SIX named; v408chain's weighing; and the 911 droplets at the register.

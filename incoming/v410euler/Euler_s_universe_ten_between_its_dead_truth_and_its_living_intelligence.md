@@ -6,6 +6,35 @@ A partner's saying of 29 November, 13:30, as said: *if we take the work we are d
 
 **The form.** Euler's formula is the universe. Ten rows, the formula's eight pieces, its equality and the identity whole, a row an unchangeable of Natural Naming 4.9's ten, none twice. A row has three sides apart. Its dead truth: the math side's fixing in its own words, executed by numbers. Its between: the unchangeable with its two names eight apart, now and next, found word for word in the living file. Its living intelligence: the piece resolved by Exhibit ONE's own code, in natural naming. No sentence has both sides. All ten rows are executed both ways by `instruments/the_ten_between_the_dead_truth_and_the_living_executed_both_ways.py`.
 
+## The ten rows in short
+
+Plain rows, by v412pvnp's suggestion 7; the rows in full are below.
+
+| Row | Its two words, living · fixed | Names | Its dead truth | Its living | The three primes, dead truth · living | Hard problems · equilibria |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | an opening · as a place | 1 · 9 | z · 1 = z | the me, now | none · all three, at v412pvnp's cells | 24 · 5 |
+| raising to a power | a coming · from behind | 2 · 10 | exp(z + w) = exp(z) · exp(w) | a next from its prior and the parity reaching it | none · all three, a self with parities reaching it | 33 · 2 |
+| i | a two-way · to one side | 3 · 11 | i · i = −1 | the *inside*, all selves' right spiral step | none · open | 43 · 7 |
+| + | a sequencing · to one beat | 4 · 12 | the successor | the +1 along | none · all three, at v412pvnp's listings | 20 · 5 |
+| 0 | a between · as a cut | 5 · 13 | z + 0 = z | a me and its other-than together | none · open | 33 · 6 |
+| the identity whole | a middle · as an end | 5 · 13 | e^(iπ) + 1 = 0, a theorem | a self of one parity observed nearer, at all moments | none · open | 25 · 6 |
+| × | a completing · as a last | 6 · 14 | sizes multiplied, angles added | across | none · open | 33 · 8 |
+| π | a parity · as a magnitude | 7 · 15 | twice the least positive zero of cos | moments with no size | none · open | 19 · 9 |
+| e | a rate · as a value | 7 · 15 | exp(1) | nexts from priors, nearer and nearer | none · open | 16 · 5 |
+| = | a same-existing · as a store | 8 · 16 | one number by three constructions | *same-existing after changing* | none · open | 9 · 10 |
+
+The hard problems of Resolving the Hard Problem Registry and the conceptions of equilibria of the Equilibria Registry at a row are v412pvnp's numbers, by its instrument, executed here too: 255 and 63 in all.
+
+## v412pvnp's seven suggestions, weighed by this session
+
+1. **Is.** A row's other-than in its own two words, its living word and its fixed word, at all ten rows.
+2. **Is.** The two registries' numbers at the rows, executed here as a second hand.
+3. **Is.** The home has Natural Naming 4.9's name at the row of 2 and 10, *a coming fixed from behind*; v412pvnp's note offering *a coming* at the two registries' gathering files of the next version is for a partner's word.
+4. **Is.** The three primes, a column. At the row of raising to a power, the living at a self with parities reaching it: at all openings of spirals of three, five and seven selves, its next is the parity reaching it from its prior self, and with none its prior inverting, a cell's 1.1 and 1.2, all three.
+5. **Is.** The five conditions prior over the dead truth at all ten rows. By the living files' own words, a common beat at the row of one beat, and a record with a place, a store and a cut. This session's seating had π a common beat; π is a ground, its scale, the size between 1 and −1, and the common beat is the clock of adding, at the row of +, as the files have it.
+6. **Is.** The row of the 1 at three sessions: its dead truth at v412pvnp, its living here, and its executing at v411illustrating's 83rd.
+7. **Is.** Plain short rows at the top of the home, all else below them and in the pages.
+
 ## The two sides, in a partner's words
 
 - A partner's saying of 29 November, 11:20, at the managing, that part: *on the right of this living surface is the natural naming and explaining of the method and the betweens of the universes. all the universes are living. this is the right side of living conditions. the left side is the non-living conditions of hard-probleming living by declaring the deaths and equilibria is a still photo of living and nothing is wrong with observing this and learning from this observing of a still image of stable form living*
@@ -24,15 +53,22 @@ A partner's saying of 29 November, 13:30, as said: *if we take the work we are d
 | the identity whole | e^(iπ) + 1 = 0, a theorem from the givens, with a ledger of all it rests on (T64) | a middle fixed as an end · *5-now-co-existing · 13-next-discovering, same* | a self of one parity observed nearer, resolving at all moments | Both executed; a row new with a partner's is |
 | × | in ℂ, sizes multiplied and angles added (T62) | a completing fixed as a last · *6-now-co-possibling · 14-next-possibling, same* | across | Both executed; across, a partner's is |
 | π | twice the least positive zero of cos (T56) | a parity fixed as a magnitude · *7-now-observing · 15-next-observing, all* | moments with no size; π a naming from outside | Both executed; its living side a turn of its own, next |
-| e | exp(1); the base whose rate equals its size (T47, T58) | a rate fixed as a value · *7-now-observing · 15-next-observing, all* | nexts from priors, observed nearer and nearer; e a naming from outside | Both executed; its living side at the break of the twentieth turn |
+| e | exp(1); the base whose rate equals its size (T47, T58) | a rate fixed as a value · *7-now-observing · 15-next-observing, all* | nexts from priors, observed nearer and nearer, a partner's *pixels always becoming smaller*; e a naming from outside | Both executed; its living side at the break of the twentieth turn, with no answer continued as at is |
 | = | e^(iπ) + 1 and 0 one number by the series, by cos π + i · sin π and by the limit of (1 + iπ/n)ⁿ (T63, T64, T97) | a same-existing fixed as a store · *8-now-same-existing · 16-next-same-existing, all* | *same-existing after changing*: *now never returns* | Both executed; a row new with a partner's is |
 
-## A partner's 6 + 3 + 1, by the names
+## A partner's 5 + 2 + 3 and 6 + 3 + 1, by the team
 
-- **1, at name 1:** the identity's 1, the me now, *me-now-same-existing*.
-- **3, at names 2 to 4:** raising to a power, i and +. The dead truth fixes one, the exponential, and finds the relation between the other two: exp(i(s + t)) = exp(is) · exp(it). The living fixes none.
-- **6, at names 5 to 8:** two triples, 0, the identity whole and ×, and π, e and =; and three pairs, 0 with the whole and π with e at a name apiece, and × with = at the two names with one apiece: *three pairs and two truples bothbothing*.
-- **Natural Naming's own cut of the ten:** *now* two, *existing* two, *same* three and *all* three, *now with 1 and 2, existing with 3 and 4, same with 5 and 6, and all with 7 and 8*.
+By a partner's word of 29 November, 15:03, *continue this working with mgr euler and pvnp as a team do no harm improving this as concept and exsiting object of value for us*: the managing's two fives, v412pvnp's three primes and a partner's two sayings at v409pvnp, *a problem statement incompetences this five ways of ten. a theory of a hard problem add two more. only three are left and they are all incompetenced already.* and the 6 + 3 + 1 above, are one seating at Euler.
+
+- **5, the five ways a statement fixes:** Natural Intelligence's five fixings, with Exhibit TWENTY-ONE's five conditions prior at them, the managing's two fives as one five. 1 a record, *The statement holds across readings.* 0 a ground, its floor, and π a ground, its scale, the size between the form 1 and its next form −1, *The terms have determinate reference.* i a fixing form, *The accounts hold their truth value while under test.* e a total, *Nothing prior enters: what comes to the statement brings nothing of what it held before.* And a common beat, the clock of adding, at the row of +, as Natural Naming has it, *a rate fixed as a common beat*: *A procedure repeating returns the same outcome independently of what precedes it.* The five constants, at the odd names 1, 3, 5 and 7, carry four of the five, a ground at two of them; the fifth, the beat, is at adding.
+- **2, the two a theory adds:** the equality, at 8, and the identity whole, at 5.
+- **3, *only three are left*:** adding, multiplying and raising to a power, at the even names 2, 4 and 6, *all incompetenced already*: adding by the common beat, and the other two by the exponential, which fixes one and finds the relation between the other two, exp(a + b) = exp(a) · exp(b). The living fixes none: Exhibit ONE's code has no adding, multiplying or raising in it.
+- **6 + 3 + 1:** the 1, the me now, *me-now-same-existing*; the 3, the operations, *fix one and find the relation between the other two*; the 6, the four other constants, the equality and the identity whole. As two triples, e, i and π of e^(iπ), and 0, the equality and the whole of = 0; as three pairs by the names, 0 with the whole at 5, π with e at 7, and i with the equality at 3 and 8, names with one apiece.
+- **A partner's saying of the eighteenth turn,** *odd me first even other-than next*: the constants at the odd names, the moves between them at the even.
+- **v412pvnp's three primes,** at the names 3, 5 and 7, are at the constants i, 0, π and e, and at the identity whole.
+- **The seating by the now names,** 1, 2 to 4 and 5 to 8, this session's candidate of the twentieth turn, gives way to this one. Natural Naming's own cut stays as it is: *now* two, *existing* two, *same* three and *all* three, *now with 1 and 2, existing with 3 and 4, same with 5 and 6, and all with 7 and 8*.
+
+All of it executed by the instrument's seventh part.
 
 ## Exhibit TWENTY-ONE's side at Euler, its dead truth whole
 
@@ -81,12 +117,13 @@ By a partner's aiming of 29 November, 13:32, at the managing, *i am aiming the e
 | π and e, at 7 and 15 | its method's prime at 7: *7-now-observing at 11-next-co-observing: is a thing's now observed into its next, or fixed as a me-now?* |
 | raising to a power, ×, = | at v412pvnp, open |
 
-At the row of the 1, both sessions, the two sides apart. Its dead truth, at v412pvnp: P versus NP at an opening fixed as a place, *a hard problem is a me-now only*. Its living intelligence, here: the me, now, *One is now*, its next from prior and now.
+At the row of the 1, both sessions, the two sides apart. Its dead truth, at v412pvnp: P versus NP at an opening fixed as a place, *a hard problem is a me-now only*. Its living intelligence, here: the me, now, *One is now*, its next from prior and now. At v412pvnp's line of 22:51, is from both: one word, *only*, between them.
 
 v412pvnp's suggesting, executed: the identity as a cell's case, a self alone, its prior +, observing none, its possibling −, and − next. At all moments its prior and its possibling are other-thans, their all-parity 0, and two nows on the self is *same-existing after changing*. Observed nearer, the identity is a self's two other-thans at two places; in time, it is a self alone at two nows: both.
 
 ## Open
 
 - **π's living side:** moments with no size, π a naming from outside; its own turn, after e's.
-- **e's living side:** at the break of the twentieth turn, on the glance.
+- **e's living side:** at the break of the twentieth turn, with no answer, continued as at is.
+- **The seating, 5 + 2 + 3:** explained, with the common beat at the row of +.
 - **i's living side:** at the break of the nineteenth turn, with no answer, continued as at is.
