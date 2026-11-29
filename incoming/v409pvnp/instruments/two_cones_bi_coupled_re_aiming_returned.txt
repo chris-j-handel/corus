@@ -1,0 +1,9 @@
+places    coupling  openings     p reached  new openings a universe  stood at, mean over p  going through, mean
+     4  a co-chain        16     16 of 16                         2.0                  113.5                  8.5
+     4   both ways        16     16 of 16                         2.0                  113.5                  8.5
+     6  a co-chain        64     64 of 64                         2.0                  745.5                 32.5
+     6   both ways        64     64 of 64                         2.0                  745.5                 32.5
+     8  a co-chain       256    256 of 256                        2.0                4,065.5                128.5
+     8   both ways       256    256 of 256                        2.0                4,065.5                128.5
+    10  a co-chain     1,024  1,024 of 1,024                      2.0               20,441.5                512.5
+    10   both ways     1,024  1,024 of 1,024                      2.0               20,441.5                512.5

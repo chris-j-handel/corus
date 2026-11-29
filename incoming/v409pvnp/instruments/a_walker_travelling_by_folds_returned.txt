@@ -1,0 +1,5 @@
+ places      the table  a place a step   by folds   at the cap of 200,000 moves
+     10          1,024              11         24   0 and 0 of 48
+     14         16,384              28        115   0 and 0 of 48
+     18        262,144              23        265   0 and 0 of 48
+     22      4,194,304              52        562   0 and 0 of 48

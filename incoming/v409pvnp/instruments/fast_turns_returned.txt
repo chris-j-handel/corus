@@ -1,0 +1,7 @@
+4 5 0
+4 4 32
+5 7 0
+5 6 88
+8 14 0
+8 13 2048
+an executing of 8 selves to moment 13: 153 millionths of a second
