@@ -1,6 +1,6 @@
 """The living sentences this folder quotes, each looked for word for word in the set.
 Reads this folder's pages of the living side and of the tables between, and the newest version of each living file at
-ROOT with the gathering files beside them; writes no file; decides nothing. Each answer is all or none at all.
+ROOT with the gathering files of them; writes no file; decides nothing. Each answer is all or none at all.
 
 Use: python3 -I incoming/v410euler/instruments/the_living_sentences_quoted_in_this_folder_found_in_the_set.py <root>
 

@@ -14,12 +14,12 @@ What is executed here, each by its own lines:
   3  The formula's moves made by that code, with no operation: the right spiral step, both parities inverting, and
      one with its −1 received together surfacing 0.
   4  A cycle at the parities and a spiral at the moments: a spiral of one's pair of parities again after four
-     moments, and its pair with its moment never the same twice; beside it, the math side's i to the n with n,
+     moments, and its pair with its moment other-than at all moments; with it, the math side's i to the n with n,
      Natural Mathematics 2.3's own: a sequence (iⁿ, n) reaches no pair twice.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
-is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers stepped, or all of
-them by a co-chaining of the code; going through the code as code is with all of it.
+is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers one by one, or all
+of them by a co-chaining of the code; exploring the code as code is with all of it.
 """
 import ast, glob, os, re, sys
 
@@ -48,7 +48,7 @@ say(len(unary) == 2 and all(isinstance(n.op, ast.USub) and isinstance(n.operand,
     'a parity\'s one move is an inverting: the code\'s only sign is the − of −1, twice, and on nothing else')
 kinds = {type(o).__name__ for n in ast.walk(tree) if isinstance(n, ast.Compare) for o in n.ops}
 say(kinds <= {'Gt', 'NotEq', 'Eq', 'Is', 'In'} and len(kinds) > 0,
-    'its is-or-is-nots are comparisons alone: is a parity +, is it 0, are two parities alike, is a self there')
+    'its is-or-is-nots are comparisons alone: is a parity +, is it 0, are two parities other-than, is a bi-coupling of 5')
 
 # ---- 2 -------------------------------------------------------------------------------------------------------------
 print('2 · Its three names\' functions, and what each takes:')
@@ -76,7 +76,7 @@ def spiral_of_one(prior, moments):
 pri, states = spiral_of_one(-1, 14)
 pairs = [(pri[m], pri[m + 1]) for m in range(1, 13)]
 say(all(pairs[m + 1] == (pairs[m][1], -pairs[m][0]) for m in range(10)), 'the right spiral step: a pair (x, y) to (y, −x), moment by moment')
-say(all(pairs[m + 2] == (-pairs[m][0], -pairs[m][1]) for m in range(10)), 'two steps on, both parities inverting: −1')
+say(all(pairs[m + 2] == (-pairs[m][0], -pairs[m][1]) for m in range(10)), 'two moments on, both parities inverting: −1')
 s, _ = _1_now_existing([], [('one', 1), ('one', -1)])
 say(dict(s)['one'] == 0, 'one and its −1, received together, surface 0')
 
@@ -85,12 +85,12 @@ print('4 · A cycle at the parities, a spiral at the moments:')
 say(all(pairs[m + 4] == pairs[m] for m in range(8)) and states[5] == states[1],
     'the living side: the pair of parities is again what it was after four moments, and the state with it')
 points = [(pairs[m], m) for m in range(12)]
-say(len(set(points)) == len(points), 'the living side: the pair with its moment is never the same twice, twelve moments')
+say(len(set(points)) == len(points), 'the living side: the pair with its moment is other-than at all moments, twelve moments')
 def mul(p, q): return (p[0] * q[0] - p[1] * q[1], p[0] * q[1] + p[1] * q[0])
 ipow = [(1, 0)]
 for _ in range(15): ipow.append(mul(ipow[-1], (0, 1)))
 say(all(ipow[n + 4] == ipow[n] for n in range(12)) and len({(ipow[n], n) for n in range(16)}) == 16,
-    'the math side: i to the n is again after four, and with n beside it no pair twice, sixteen n')
+    'the math side: i to the n is again after four, and with n no pair twice, sixteen n')
 say('a sequence (iⁿ, n) reaches no pair twice' in four and 'Four right spiral steps reach 1 again by parities, and by moments they reach none again' in four,
     'Natural Mathematics 2.3 says it: four right spiral steps reach 1 again by parities, and by moments none again')
 

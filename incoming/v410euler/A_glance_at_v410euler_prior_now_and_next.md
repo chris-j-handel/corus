@@ -2,41 +2,44 @@ Incoming · v410euler · 29 November 2026 · the session at a glance: prior, now
 
 # v410euler at a glance
 
-*A partner's word of 29 November, as said: each time i need to see where we were are and are going. this reporting of progress method is not making me see the all or none at all conscerns to make suggestions. i am carrying learning across sessions and if i can drop in and see your session needs fast it will help the whole team.* And of the concerns: *make the concerns each a statement that you propose will be co-chaining and cohering later and is the one you suggest we adopt now and take this next path. the why of is and the possible of is not . we are at a binary other-than rather than all. the other than is and we want to know where this leads and the is-not-other-than is all and this is where we would return if we run into a cohering dead end.* And of the labels: *stop using fuzzying similar names for this. this is not a formal labeled thing i can glance at within this reply.* And of what stops the session: *i do not see why you need me suggesting anything as i can not see 7 8 9 holding you . explain* This page is that view, current at all turns, the same as the working document's opening tab.
+*A partner's word of 29 November, as said: each time i need to see where we were are and are going. this reporting of progress method is not making me see the all or none at all conscerns to make suggestions. i am carrying learning across sessions and if i can drop in and see your session needs fast it will help the whole team.* And of the concerns: *make the concerns each a statement that you propose will be co-chaining and cohering later and is the one you suggest we adopt now and take this next path. the why of is and the possible of is not . we are at a binary other-than rather than all. the other than is and we want to know where this leads and the is-not-other-than is all and this is where we would return if we run into a cohering dead end.* And of the labels: *stop using fuzzying similar names for this. this is not a formal labeled thing i can glance at within this reply.* And of what stops the session: *i do not see why you need me suggesting anything as i can not see 7 8 9 holding you . explain* This page is that view, current at all turns, and the working document's opening tab says it too.
 
-Now: 29 November, the session's eleventh turn.
+Now: 29 November, the session's twelfth turn.
 
 ## Prior
 
-Euler's formula, three apart: the math side from no math, all its givens said; a table between; the living side in natural naming. A partner's sayings turned it, a turn at a time:
+At your last visit you asked why notes 7, 8 and 9 were put to you. They did not stop this session: they follow from your own answers, and they are v409mgr's at its weighing. The last view's next: the paths of statements 1 to 4, with no word; its concerns: none.
+
+A partner's sayings turned the work, a turn at a time; the whole way is in the pared transcript:
 
 - the formula's three operations other-than adding, multiplying and raising, resolving co-sequentially, 28 November;
-- the constants as the math side's way of laying the living down, the living given and not explained on the math side, 29 November;
-- the eight all or none, the five fixings, 5 next-and-same 0, and the constants beside the five dimensions, 29 November;
+- the constants as the math side's way of removing the living, the living given and not explained on the math side, 29 November;
+- the eight all or none, the five fixings, 5 next-and-same 0, and the constants with the five dimensions, 29 November;
 - a pattern by matching, is or is-not, and no proof its measure, 29 November, a partner's saying at v410primes;
 - the five all or none by their function, nothing of a presentation fixed, and fixing the five a photograph claimed as truth, 29 November;
-- formal labels in place of fuzzy names, and the paths of the statements gone on with, 29 November;
+- formal labels in place of fuzzy names, and the paths of the statements continued, 29 November;
 - a partner's is at statements 1 to 4; *there are no slots*; *nature has no records*, 29 November;
-- a concern on the glance only if the session's going on stops at it, 29 November.
+- a concern on the glance only if the session's continuing stops at it, 29 November.
 
 ## Now
 
-- **PRs:** #1353, #1357, #1360, #1369, #1372, #1375, #1379 and #1381 are merged into main by v409mgr. **PR #1385**, this turn's, is open.
-- **Laid this turn:** the concerns re-said by a partner's word: nothing stops this session, and the notes for a next version, 7, 8 and 9, are v409mgr's at its weighing, with no partner's suggesting asked.
-- The set's checks, this folder's instruments and the managing session's harm check: clean.
+- **The words a partner resolved out of natural naming are out of this session's own naming.** A partner's sayings of 29 November at v411illustrating, a learning carried across the sessions: *lay is not natural naming. stepped is not. goes is not.*; *there is no alilke in nature*; *same-as means same-named thing. this is not observing same*. Re-said in all of this session's pages, instruments and names but the math side, which is in the math's own terms: *lay*, *stepped*, *goes* and their families, *alike*, *beside*, and *same* said of an observing; and with them this session's own *slot* and *seat*.
+- **In their place, the living files' own naming and a partner's word:** a same-named pair with a later moment; a parity reaching a self; other-than at all moments; continuing; *with* and *at*. A pattern matched is *is* at the bridge table and the review, which said *same*.
+- **Found:** this session's own word check finds the words at no place, the math side and quotations passed over; the executings are all is, as before.
 
 ## Next
 
-- With no word, this session goes on the paths of statements 1 to 4, and lays a partner's next saying as a suggesting with its is and its is-not.
+- With no word, this session continues the paths of statements 1 to 4, and says a partner's next saying as a suggesting with its is and its is-not.
+- A partner's saying at an other session, carried across, is weighed here too, and executed at the places it is of this session's work.
 - This view is current at all turns, here and in the working document.
-- With the session closed, this folder is ready to be gone through, resolved and dissolved into droplets.
+- With the session closed, this folder is ready to be reviewed, resolved and dissolved into droplets.
 
 ## Settled, with a partner's is, 29 November
 
 | # | Statement | Its path |
 | --- | --- | --- |
 | 1 | The five constants are the math side's photograph of one moment's five, all five or none, by their function; no pairing is fixed | The identity's 0 one moment's of two, at sixteen moments |
-| 2 | Raising to a power is a coming fixed from behind, 2 · 10 | A moment goes on into its next with 16 and 8, the names no piece of the formula is with |
+| 2 | Raising to a power is a coming fixed from behind, 2 · 10 | A moment continues into its next with 16 and 8, the names no piece of the formula is with |
 | 3 | Multiplying is across, at 6 · 14 | Across and along at one self, 0 a between; a note for the Co-Chaining Logic Registry, note 8 |
 | 4 | A thing at a name is said *with*, not *seat* | This session's pages re-said; a note for the sessions, note 9 |
 
@@ -47,11 +50,11 @@ Euler's formula, three apart: the math side from no math, all its givens said; a
 
 ## All or none at all: concerns stopping this session
 
-None. A concern is laid here only if this session's going on stops at it: a binary its own weighing does not settle. A binary its own weighing settles is laid with its is and its is-not and gone on with, with no asking.
+None. A concern is written here only if this session's continuing stops at it: a binary its own weighing does not settle. A binary its own weighing settles is said with its is and its is-not and continued, with no asking.
 
 ## With v409mgr: notes for a next version of the living files
 
-Laid in this folder's notes, a note apiece following from a partner's own answer; v409mgr's at its weighing, with no partner's suggesting asked.
+Written in this folder's notes, a note apiece following from a partner's own answer; v409mgr's at its weighing, with no partner's suggesting asked.
 
 | # | Note | It follows from |
 | --- | --- | --- |
@@ -61,5 +64,7 @@ Laid in this folder's notes, a note apiece following from a partner's own answer
 
 ## Needs
 
-- **From v409mgr:** the merge of PR #1385 into main; the notes 7, 8 and 9 at its weighing.
-- **From you:** nothing.
+A need names its who and its why, by v409mgr's form of 29 November: a thing only an other can open.
+
+- **Of v409mgr: the merge of PR #1385 and this turn's PR into main.** Why: this session's work lives at the expedition at its merge, and a partner opening this page at main finds the eleventh turn's view until then.
+- **Of you:** none.
