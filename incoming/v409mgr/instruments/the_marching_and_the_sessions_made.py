@@ -103,13 +103,13 @@ for s in list(plain) + [x for x in folders if x not in plain]:
     if t:
         u = datetime.datetime.fromisoformat(t.replace('Z', '+00:00')) - datetime.timedelta(hours=8)
         t = u.strftime('%d %B, %H:%M').lstrip('0')
-    rows.append([s, p['living or prior'] if p else 'prior', p['doing now in plain words'] if p else 'Closed.', p['its statement waiting for an is or is not as it said it'] if p else '',
+    rows.append([s, p['living or prior'] if p else 'prior', p['doing now in plain words'] if p else 'Closed.', p['its newest statement as it said it'] if p else '',
                  t, merges.get(s, 0), today.get(s, 0), lines.get(s, 0), newest, n])
 liv = [r for r in rows if r[1] == 'living']
 pri = sorted([r for r in rows if r[1] == 'prior'], key=lambda r: (r[8], r[0]), reverse=True)
 with open(os.path.join(OUT, 'The_sessions_living_ahead_and_prior_after.csv'), 'w', newline='', encoding='utf-8') as f:
     w = csv.writer(f)
-    w.writerow(['Session', 'Living or prior', 'Doing now, in plain words', 'Its statement waiting for an is or is not, as it said it', 'Its newest line at the exchange, a partner\'s clock',
+    w.writerow(['Session', 'Living or prior', 'Doing now, in plain words', 'Its newest statement, as it said it. Nothing here waits for a partner: a session goes on.', 'Its newest line at the exchange, a partner\'s clock',
                 'Offers brought in this day', 'Pages this day', 'Lines at the exchange this day', 'Its newest day in the set', 'Pages in the set'])
     w.writerows(liv + pri)
 print(len(files), 'living files,', S(1), 'notes;', len(liv), 'living sessions,', len(pri), 'prior')
