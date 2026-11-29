@@ -10,6 +10,8 @@ Incoming · v408natural · 29 November 2026 · the copy of this session's window
 
 Its lines, its part *Both now* and its part *Not yet both* are in the value page of this folder, word for word but for *our* and *your* in place of *this session's* and *a partner's*.
 
+At its seventh turn the board has one part more, *One co-chaining service*, with the place by its title, *The register of co-chaining sentences*; its words are in `The_value_of_v408natural_as_it_goes.md`.
+
 ## Tab 1 · ONE · NATURAL
 
 ### 1.1 Now, one universal moment

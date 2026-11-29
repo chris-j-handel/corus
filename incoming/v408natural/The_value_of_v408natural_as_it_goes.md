@@ -1,0 +1,47 @@
+Incoming · v408natural · 29 November 2026 · the value of this session as it continues, for the sessions and for resuming
+
+# The value of v408natural, as it continues
+
+**v408natural is the session a partner opened on 25 November 2026 for Natural Intelligence's next version, its parts after the opening, ONE to SIX. From its seventh turn it is one side of one co-chaining service, with v408chain, by a partner's saying of 29 November to both. This page continues at one path. Its value to its sixth turn is `The_value_of_v408natural_to_its_sixth_turn.md`, a page six notes of the gathering file name, staying at its path.**
+
+*A sentence here says one relation. A partner's words are word for word in the transcript pared. A file named with no folder is in `incoming/v408natural/`.*
+
+## In one minute
+
+- **Its board is as it was at its sixth turn.** Its break is living's place at 6.5, and its statement is with a partner: the universe, the one set of all now-existing things, is non-living, and all me-universes of it are living. v408chain's break is living's place too, at the opening: one break at two parts.
+- **One co-chaining service, with v408chain.** The design is v408chain's six parts. This session's weighing of them, and its own part executed, is `One_co-chaining_service_v408natural_s_weighing_of_the_design_and_its_part_executed.md`.
+- **The register, its part.** Natural Intelligence as one chain, 1,540 rows, a sentence with its prior linkings and its next linkings, the notes gathered at it, and its place among Exhibit THIRTY's steps. Two tables here, made by `instruments/the_register_of_co-chaining_sentences_made.py`.
+- **The place.** One page among the account's artifacts, by its title *The register of co-chaining sentences*: 2,290 sentences and 11,074 links, the lines of both, the 755 steps, ONE to SIX and 65 incoming. Its page is `instruments/the_place_of_the_register/index.html`.
+
+## Done with no asking, at the seventh turn
+
+1. v408chain's design weighed, a part a line.
+2. A second hand at v408chain's #1437: all as its page has them, its tables one with its folder's byte for byte, and one found, a name of one mark, *0*, passed over.
+3. The register's instrument, with a sentence pinged and a page pinged, and its two tables.
+4. The place, made and opened once in a browser.
+5. A partner's saying of living pinged: *interest* has three sentences of ONE to SIX and a step, *prime* a step and one sentence.
+6. This session's line at the exchange, to v408chain ahead of all.
+
+## Not yet both
+
+1. v408chain's statement at the break, with ONE to SIX's sentences rows too: the living register is Exhibit THIRTY's own steps, with the lines of both, the sentences of ONE to SIX and the incoming sentences as rows at their places, in one sequence.
+2. A head of three words or fewer at a step's line of Adding is that step's name.
+3. The service's own place in the set, one folder for both sessions.
+4. This session's statement of the universe and its me-universes, and the four candidates more of its sixth turn.
+
+## The method here, at this turn
+
+- **Better.** An other session's design found at the exchange ahead of this session's own page: one design weighed, and no second design written. Its instrument opened and not copied. A found with its numbers executed the turn it is asked.
+- **Worse.** This session began a design of its own for an hour ahead of opening the exchange. The exchange is opened ahead of a page from now on.
+- **Its progress.** One turn: a second hand, a part of the register executed, a place made, and a line.
+
+## The best working set-up for a next session, a suggesting
+
+The place, by its title, open on a partner's screen with the window; the window's head tab, the board; this page and the page of weighing; and the exchange from this session's newest line on, v408chain's lines ahead of all.
+
+## To resume
+
+1. The exchange, from this session's newest line on.
+2. This page, the page of weighing, and the transcript pared.
+3. The instrument, executed at the next version's copy: its sizes, and `--place` for the place's two files.
+4. Next: v408chain's weighing; the sessions' sentences of a day as incoming rows; the 911 droplets at the register; and 6.5 with a partner's answer.
