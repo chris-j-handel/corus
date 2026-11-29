@@ -10,6 +10,7 @@ Gathering-Value · Natural Emanating
 - **Possible incohering** · "Self-Welcoming Social Moral Co-Sharings" → *Surfacing One Form Whole, with One Bound*. This file's own first sentence has *Each sentence below is a short whole surfacing of one form with one bound*; its subtitle names sharing between selves, and nine of its 67 sections are within that subtitle at a first reading. Three sides go on: the subtitle re-said, its body re-formed toward its subtitle, or its value received whole into other files.
 - **Possible incohering** · "Three common things, three kinds, and no fourth" → Beside it a hard problem is of ten unchangeables, Exhibit TWENTY Natural Naming 4.9. Three kinds and ten unchangeables, their relation, is at no sentence.
 - **Possible incohering** · "It needs an owner. An owner needs a boundary. A boundary needs an enforcement. An enforcement needs a seat." → A chain of four, each needing its next, beside Exhibit TWENTY Natural Naming 5.30's four together. One after an other, or the four together: two sides open.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 14 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## Opening
 

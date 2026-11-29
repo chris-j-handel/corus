@@ -17,6 +17,7 @@ Gathering-Value · Natural Medicine
 - **Possible incohering** · "Sensor-Sensationing Human Health" → Restoring Human Health at Each Departure. Its subtitle names Natural Health's subject; its parts open with restoration and a departure. Re-said, *sensor-sensationing* stands at one subtitle, Resolving the Hard Problem Registry's. Both sides stand: the subtitle re-said, or *sensor-sensationing* a seam between the two files.
 - **Possible exploring** · is-or-is-not? A field's accounting over many human selves, a trial's or a cohort's total, is value for a gathering. Why it is open: this gathering file has such accountings, an open-label pill trial across eighty, a placebo knee surgery across one hundred and eighty, and a cohort across 282,541, each a field's total over selves.
 - **Possible incohering** · "a food-as-primary-determinant with a liver collar" → Beside it 1.3 has a food-cause set down, and a gathered saying has a form explaining itself by consistently ingesting a stable form with a flaw. A food as a cause, set down or said: two sides open.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 79 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## Opening
 

@@ -12,6 +12,7 @@ Gathering-Value · Hard Problem Registry
 - **Possible incohering** · "An Open Registry of Hard Problems in Science" → The subtitle has no -ing and no relation unfolded. A re-saying beside it: an -ing in place of *An Open Registry of*, at the relation the subtitle unfolds.
 - **An explaining** · Each *sharing* of this file is said at its improving as Natural Naming has it, one concept with one name: *sharing*, one sense, one item of Exhibit ONE's list, a key, 4-now-co-same-existing, with its parity, 7-now-observing, going from a self across with 6 and 10 or along with 9, 2.5. A *sharing* with a sense other than this one is said with the naming of its own concept at its sentence.
 - **An explaining** · Its address lines also have working notes, *In view at v342*, *no fetch* and *keyed at the next pass*, a record of passes and no part of science's language; each leaves at its next pass.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 908 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## The conditions prior
 

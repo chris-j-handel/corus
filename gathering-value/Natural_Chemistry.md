@@ -19,6 +19,7 @@ Gathering-Value · Natural Chemistry
 - **Possible exploring** · Zinc and iron in water exchange which of the two is eaten: zinc below about 60 degrees and iron above. Two metals' roles inverting with warmth.
 - **Possible exploring** · A field parts two orderings of one giving of an electron pair: by rates, and by the place of an equilibrium. One same molecule ranks differently by each.
 - **Possible exploring** · Hydrogen's molecule is of two forms by its two nuclear spins, alike or opposite, three to one with room warmth. The form with spins alike is higher by 1.455 kJ a mole, and its going to the other gives out heat enough to boil liquid hydrogen.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 49 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## Opening
 
