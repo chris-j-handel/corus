@@ -34,7 +34,7 @@ tri_with_bi = all(all(t[j] == 'bi' for j in (i - 1, i + 1) if 0 <= j < 3) for _,
 oks.append(say(tri_with_bi, 'at each three with tri, bi is next to it at each side it has: other-parity between'))
 eight = 'co bi co bi co bi tri bi'.split()
 oks.append(say('co bi co bi co bi tri bi' in text and all(eight[(i - 1) % 8] == 'bi' and eight[(i + 1) % 8] == 'bi' for i, s in enumerate(eight) if s == 'tri'),
-               "the eight's first prefixes, co bi co bi co bi tri bi, round: tri with bi at both sides, never co"))
+               "Exhibit ONE's eight, co bi co bi co bi tri bi, round: tri with bi at both sides, never co"))
 with_tri = sorted(n for n, (_, t) in threes.items() if 'tri' in t)
 co_with_tri = sorted(n for n in with_tri if 'co' in threes[n][1])
 oks.append(say(with_tri == [1, 7, 8, 9, 15, 16, 17] and co_with_tri == [1, 7, 9, 15, 17],
