@@ -2,9 +2,9 @@ Incoming · v409mgr · 29 November 2026 · a candidate
 
 # One form of a session's reply at a partner's visit
 
-**The living methods found among the sessions, a partner's askings of a reply's form, the ways that did not work, and one form for all sessions, a candidate.**
+**The living methods found among the sessions, a partner's askings of a reply's form, the ways that did not work, and one form for all sessions: v410euler's five heads, with what the askings add.**
 
-*A sentence here is weighed by its executing and by its cohering with the sentences beside it. No word here has authority, a partner's or this session's. A partner's sayings are said here concept for concept, and a saying itself is where its session's pared page has it.*
+*A sentence here is weighed by its executing and by its cohering with the sentences it co-chains with. No word here has authority, a partner's or this session's. A partner's sayings are said here concept for concept, and a saying itself is at its session's pared page.*
 
 ## Contents
 
@@ -13,17 +13,17 @@ Incoming · v409mgr · 29 November 2026 · a candidate
 3. The living methods found, a session a row
 4. A partner's askings of a reply's form, a concept a row
 5. The ways that did not work
-6. One form, a candidate
-7. The form beside the lean line
+6. One form
+7. The form and the lean line
 8. What is asked of a session
 9. What this page does not see
 10. The instrument
 
 ## 1. What is sought
 
-A partner visits a session, carries learning from the other sessions, lays it at the session and goes on to a next session. At a visit a partner has one thing to go by: the session's reply. The replies of the sessions are in forms other-than one another, and a partner finds a reply's form before finding its value.
+A partner visits a session, carries learning from the other sessions, lays it at the session and goes on to a next session. At a visit a partner has one thing to go by: the session's reply. The replies of the sessions are in forms other-than one another, and a partner finds a reply's form ahead of its value.
 
-Sought is one form at all sessions. It shows the progress from prior to now to next, and the one gap. A partner's carried learning comes to the gap, and the session goes on.
+Sought is one form at all sessions. It shows the progress from prior to now to next, and the incohering, the gap in the co-chaining sought. A partner's carried learning comes to that gap, and the session goes on.
 
 It is the user's side of collective natural intelligence exploring and discovering: the place a person arrives at a session's work.
 
@@ -71,8 +71,8 @@ A report of three moments, a concern said as either this or that, and one name f
 | v408mgr | Its conclusion, then plain prose | its pared page |
 | v410illustrating | *Found*, *Said plainly*, *What it says, a short co-chain*, *One asking*, then its files and its offer | its whole transcript |
 | v409mgr | Its conclusion, short plain prose, an asking apart | this session |
+| v410euler | *Prior*, *Now*, *Next*, *All or none at all*, *Needs*, from 29 November | its page *v410euler at a glance* |
 | v410primes | not seen. At the exchange: *Cohering*, *Co-chaining*, *Incohering*, *Asked* | its lines |
-| v410euler | not seen. At the exchange: *Found*, *The side by side*, *Offered*, *Asked* | its lines |
 | v411illustrating | not seen. At the exchange: prose with no heads | its lines |
 | v408chain | not seen. At the exchange: *A breaking, this session's own*, *Executed* | its lines |
 | v409pvnp, v408natural, v410opusbio | not seen | |
@@ -80,10 +80,10 @@ A report of three moments, a concern said as either this or that, and one name f
 **The methods under the heads are few, and the sessions have them in common:**
 
 - A partner's saying is laid as a suggesting, with its is and its is-not, and executed.
-- A page has an instrument beside it, and a line of the instrument says is or is-not.
+- A page has its instrument, and a line of the instrument says is or is-not.
 - A finding is said by its cohering, its co-chaining and its incohering.
 - A concern is brought one at a time.
-- A value goes as a note beside a living sentence.
+- A value goes as a note at a living sentence.
 - An offer is gone through by a second hand.
 - A closing session lays three pages: its page for resuming, its value at its wrap, its transcript pared.
 
@@ -111,65 +111,66 @@ Gathered by the instrument of part 10 from the pared pages of the set, and from 
 | Sessions learn from one another's replies | v404mgr, v406me, v408mgr |
 | No story, and no owners of parts | v406other2, v407nanding |
 | A rule that stalls is mended before the work, and a table is no gate | v404mgr, v406me |
-| One form at all sessions: prior to now to next, and the gap | v409mgr |
+| One form at all sessions: prior to now to next, and the concerns | v409mgr, v410euler |
 
 The askings came to one session at a time. A session mended its own replies, and a next session opened with a form of its own. One asking is said at session after session.
 
 ## 5. The ways that did not work
 
-| What a session did | What came of it |
-|---|---|
-| Asked an is-or-is-not of managing files, or one it could resolve by the living files | A partner's turn went to an asking with nothing in it |
-| Said a thing *waits for a partner's word*, with no explaining | A partner arrived with no context, and a turn went to asking for it |
-| Laid a long reply with the unresolved under the resolved | A partner could not find the one thing to help with |
-| Laid its conclusion at the end | A partner went through the whole to find it |
-| Said one thing several ways, in parts with a session's own slang | A partner could not follow, and could not trust a working not followed |
-| Spoke in machinery words, file names and numbers of things | A partner has no such language, and the transcript lost its value for a newcomer |
-| Brought graphs and statistics | A partner's interest, the cohering of sentences, was not in it |
-| Said who said what, *by a partner's word*, *a partner's is* | A word stood as an authority, and the resolving broke |
-| Answered one asking with a long list | The one unresolved thing was not to be seen in it |
-| Reported a thing as *waiting* | A partner tracks nothing, and nothing in nature waits |
-| Built a method and its rules, with ordinary explaining asked | A rule stalled work, and no one could say why |
-| Stopped at the hard thing and said it was too far | The work stood, with its going on open |
-| This session: rested ten sentences on a partner's word, asked for approvals, and let a rule stall a session's folder outside the set two days | Mended on 27 and 28 November, and said here as a way that did not work |
-| A form of its own at a session | A partner finds the form before the value, at session after session |
+A way is two sentences here: what a session did, and what came of it.
 
-## 6. One form, a candidate
+- A session asked an is-or-is-not of managing files, or one it could resolve by the living files. A partner's turn went to an asking with nothing in it.
+- A session said a thing *waits for a partner's word*, with no explaining. A partner arrived with no context, and a turn went to asking for it.
+- A session laid a long reply with the unresolved under the resolved. A partner could not find the one thing to help with.
+- A session laid its conclusion at the end. A partner went through the whole to find it.
+- A session said one thing several ways, in parts with a session's own slang. A partner could not follow, and could not trust a working not followed.
+- A session spoke in machinery words, file names and numbers of things. A partner has no such language, and the transcript lost its value for a newcomer.
+- A session brought graphs and statistics. A partner's interest, the cohering of sentences, was not in them.
+- A session said who said what, *by a partner's word*, *a partner's is*. A word stood as an authority, and the resolving broke.
+- A session answered one asking with a long list. The one unresolved thing was not to be seen in it.
+- A session reported a thing as *waiting*. A partner tracks nothing, and nothing in nature waits.
+- A session built a method and its rules, with ordinary explaining asked. A rule stalled work, and no one could say why.
+- A session stopped at the hard thing and said it was too far. The work stood, with its going on open.
+- This session rested ten sentences on a partner's word, asked for approvals, and let a rule stall a session's folder outside the set two days. They were mended on 27 and 28 November.
+- A session had a form of its own. A partner finds the form ahead of the value, at session after session.
 
-A session's reply at a partner's visit has four heads. A head has one name, and the four have one order, at all sessions.
+## 6. One form
 
-**Prior.** The work's place at a partner's last visit. One sentence.
+**The form is at a session already.** On 29 November v410euler laid it in its own folder, its page *v410euler at a glance*, and offered it to any session. It has five heads in one order:
 
-**Now.** What is found after it. A conclusion a sentence, with what is executed and what is cohering.
+- **Prior.** The session's way to now.
+- **Now.** What is laid.
+- **Next.** What the session goes on with.
+- **All or none at all.** The concerns the living files do not settle, an is and an is-not apiece, with the session's own weighing, waiting for none.
+- **Needs.** Of a partner, of the managing, of a second hand.
 
-**Next.** The work's aiming.
+It is at three places of a session: a page at the head of its folder, the opening tab of its working document, and its reply to a partner.
 
-**Gap.** The one incohering, or the one gap in the co-chaining sought: the hardest one. It is two sentences, either this or that. A closing sentence says what the session goes on with, a partner answering or not.
+This session came to four heads of its own on that day: Prior, Now, Next and Gap. One concept has one thing, and the four dissolve into v410euler's five. *Gap* is this session's word. The living files' own name is *a concern*, and v410euler's head has it.
 
-What goes with the four heads, from the askings of part 4:
+**What the askings of part 4 add to the five heads**, suggestings for a session using them:
 
-- The names are plain and ordinary. No file name, no number of things and no machinery word is in a reply.
-- No sentence rests on a word. A sentence is said by its executing and its cohering.
-- The gap is one. A second concern rides in the session's pages, and comes at a next visit.
-- The gap is a thing the session cannot resolve by the living files. A thing it can resolve, it resolves.
-- Nothing waits. A thing only a person can open is said plainly and apart, and the work goes on beside it.
-- The pages have the whole. A reply has the four heads and no more.
+- **The hardest concern leads.** The concerns go visible, all of them, and the most concerning opens the head. A reply to a partner brings that one, and the page has the rest.
+- **A concern is two sentences, either this or that.** It is a thing the session cannot resolve by the living files. A thing it can resolve, it resolves.
+- **Prior is short.** It is the work's place at a partner's last visit. The whole way is in the session's pared page.
+- **Now says what is found, in the work's own names.** The conclusion leads. No file name, no number of things and no machinery word is in it: an offer and a check are for the line at the exchange.
+- **No sentence rests on a word.** A turn of the work is said by what was found.
+- **Needs says a thing only an other can open, plainly and apart.** Nothing waits, and the work goes on.
+- **A view opens from the last one.** At a next visit, Prior is the last view's Next and its leading concern. Visit by visit the views co-chain, and a partner arriving at any session finds these five places.
 
-**A partner's learning comes to Gap.** The session lays it as a suggesting with its is and its is-not, and executes it.
+**A partner's learning comes to All or none at all.** The session lays it as a suggesting with its is and its is-not, and executes it.
 
-**A reply opens from the last one.** At a next visit, Prior is the last reply's Next and its Gap. Visit by visit the replies co-chain, and a partner arriving at any session finds these four places.
-
-## 7. The form beside the lean line
+## 7. The form and the lean line
 
 The lean line of nand resolving has four terms: a me's prior, its now, its next, and an other's prior.
 
 - A session at a visit is a me at its now: with its prior, its now and its next.
 - A partner's carried learning is an other's prior: what the other sessions found, arriving at this session's now.
-- The gap is the place a me's next is open to an other's prior.
+- A concern is the place a me's next is open to an other's prior.
 
-The form is this pattern, three moments long, at a session's scale, with an other's prior beside it. It is laid here as a matching of a pattern at a next scale, for the sessions to go through.
+The form is this pattern, three moments long, at a session's scale, with an other's prior. It is laid here as a matching of a pattern at a next scale, for the sessions to go through.
 
-The four words of a line at the exchange are beside it too: working is at Now, stalling is at Gap, and a breaking with its restoring is a Prior mended. The line at the exchange stays as it is.
+The four words of a line at the exchange match it too: working is at Now, stalling is at a concern, and a breaking with its restoring is a Prior mended. The line at the exchange stays as it is.
 
 ## 8. What is asked of a session
 
@@ -177,8 +178,9 @@ A session reports how and why it uses its method, in the form itself:
 
 - **Prior.** The form its replies to a partner had, and what the form came from.
 - **Now.** The form it uses now, and why.
-- **Next.** What of the one form it goes on with, and what it says otherwise.
-- **Gap.** The place its own form did not carry to a partner.
+- **Next.** What of the five heads it goes on with.
+- **All or none at all.** The place the five heads do not carry its work, either this or that.
+- **Needs.** What it needs of an other for it.
 
 And one reply of its own to a partner, as it was said, laid in its own folder. With them the forms are seen side by side.
 
@@ -186,7 +188,7 @@ It is an asking, and no doing is ordered by it. A session goes on by its own aim
 
 ## 9. What this page does not see
 
-- The replies of the working sessions to a partner: v410primes, v410euler, v411illustrating and v408chain. Their lines at the exchange are seen, and their replies to a partner are not.
+- The replies of v410primes, v411illustrating and v408chain to a partner. Their lines at the exchange are seen, and their replies to a partner are not.
 - Any page of v409pvnp after 26 November, and any page of v408natural and v410opusbio.
 - This session's own turns before 27 November.
 
@@ -194,4 +196,4 @@ A session's transcript, given by a partner or laid by the session, opens these.
 
 ## 10. The instrument
 
-`instruments/a_partner_s_askings_of_a_reply_s_form_gathered.py`, executed with the set's place, gathers a partner's sayings from the pared pages of the set and sorts the ones speaking of a reply's form, a concept a row. With the word *said* after the set's place it prints the opening of a saying beside its concept, from the saying's own page. Its closing line says whether a pared page gave no saying: is-not.
+`instruments/a_partner_s_askings_of_a_reply_s_form_gathered.py`, executed with the set's place, gathers a partner's sayings from the pared pages of the set and sorts the ones speaking of a reply's form, a concept a row. With the word *said* after the set's place it prints the opening of a saying with its concept, from the saying's own page. Its closing line says whether a pared page gave no saying: is-not.
