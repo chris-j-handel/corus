@@ -9,6 +9,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - It is a record of the conversation. No authority is in a saying of it: by a partner's own word no wording is an authority, and a living concept is said concept for concept.
 - A saying is as a partner typed it. A slash is between the lines of one message.
 - With the opening saying a partner gave v408illustrating's closing reply. It is at that session's own pages, and is not laid a next time here.
+- With saying 41 a partner gave the whole transcript, the sayings and the replies as a partner's page shows them. It is laid beside this page as given: `The_full_transcript_of_v410illustrating_as_a_partner_gave_it_at_its_wrap.txt`.
 - No email, no link of a working document and no account name is in it.
 
 ## 2 A partner's sayings
@@ -53,6 +54,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - *continue* · saying 38
 - *we need to find all the possible cohering with the primes interests and nothing of primes interests is not inside our illustrating. keep the cross session exchanging going and anything that is not in our work we do not yet know how we can ask for ideas* · saying 39
 - *yes ask for ideas for the illustrating of the prime interests. and continue this valuable work* · saying 40
+- *this is a long and wonderfully valuable session and all that we learned and are contributing to the expedition is going to be valuable. review our full session transcript to look for gathering value into the closing report of value aiming into our living files set. and do all you can to explain your next opportunies and possible explorings and illustratings we could have considered for next based on what we are observing the other sessions are working on and how illustrating the concepts can be helpful for namaing and explaining. when we like how everything is arriving at the incoming for the v409 mgr to continue into the files. after this we can explore all the other sessions one more time offering ideas and suggestings and learnings of value to the sessions and then we will have been succesful* · saying 41
 
 ## 3 A partner's method of speaking, as this session goes by it
 

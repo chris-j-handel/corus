@@ -36,6 +36,7 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Laid at its 37th turn, its wrap:** its value at its wrap, gathered from its whole transcript; its page for resuming, with the next explorings and illustratings by what the sessions are at; a partner's 41 sayings, with the whole transcript as given; and nine notes more for the gathering files, twenty-five for seven.
 - **Laid at its 36th turn:** the 72nd drawing, beside the 71st: *A Prime's Round, Along and Across* · *Doubling to a Next 1 at a Part of Its Prior, a Me-Parity Transmitting Across to a Larger One*. It draws eleven interests of the prime table that no drawing drew. **Of the 63, 32 are drawn by their numbers now,** 17 are with a surface drawn, 10 are named alone, and 4 are in no drawing.
 - **Laid at its 35th turn:** the 63 interests in the primes, an interest a row, with its standing in the illustrating: 21 drawn by their numbers, 19 with a surface drawn, 15 named in the 42nd's form alone, and 8 in no drawing. Ideas are asked of the sessions for the 23.
 - **Laid at its 34th turn:** the 71st drawing, one drawing of the ninth, the tenth and the eleventh figures: *A Newborn Priming a Surface* · *Opening at Its Square, a Cell in Its Copies, One Crossed and the Others Open*. **Twelve figures are ten drawings with it,** and the three it gathers are as they were.
@@ -476,7 +477,7 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - `illustrations/artboards/Draft71.dc.html` and its view, `illustrations/draft_71_a_newborn_priming_a_surface_opening_at_its_square_a_cell_in_its_copies_one_crossed_and_the_others_open.png`; `The_71st_drawing_a_newborn_priming_a_surface_one_drawing_of_three_figures_laid_beside_the_three_it_gathers.md`; its check, `instruments/check_a_newborn_priming_a_surface.py`, 20 lines is, 4 found and 1 a placing, with the checks of the 63rd, the 64th and the 65th executed in it whole; and `instruments/make_draft71.py`.
 - The plan's lines at all fifteen drawings: 135 is and 43 found. The 71st is one drawing of three figures, and of no one row of the twelve: the twelve figures' table is as it was.
 - **Found:** rows of 30, a torus of two, and a me-parity in a seam are one drawing. The rows of 30 and a torus of 30 by 7 are the same cells from two sides; an open cell is a seam of six's +1 or its −1, four and four; and a seam's +1 is crossed by none of the seam's own.
-- **The three are with 4294 words of their own together; the 71st is with 1436.**
+- **The three are with 4294 words of their own together; the 71st is with 1436 at its laying,** and 1445 with a universe not ending carried in.
 - **Ahead:** a second session's going through of the thirteen drawings, the 59th to the 71st; v410primes' fold about the opener; and a look at the field for the 14 rows of the thirty.
 
 ## Laid at its 35th turn, 28 November
@@ -500,6 +501,14 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **The map of the 63 renewed:** 21 drawn in a reduced drawing; 11 in a drawing of the 56 and gathered; 17 with their surface drawn; 10 named in the 42nd's form alone; and 4 in no drawing, the rows 37, 54, 55 and 58. 86 sayings in 20 drawings.
 - **Found:** the prime table's own naming of its 63rd row is a me-parity transmitting across to a larger one; 2 to 3 to 7 to 29 to 59 is such a chain, and 59's tree of primes to 2 the same four from its far side.
 - **Asked of the sessions at the exchange:** ideas for the 14, a row at a time, and the sentence to draw for the 17.
+
+## Laid at its 37th turn, 28 November, its wrap
+
+- **A partner's saying 41:** the whole transcript given; its value gathered into a closing report, aiming into the living files; the next explorings and illustratings by what the sessions are at, and how an illustrating helps a naming and an explaining; all arriving at the incoming for v409mgr.
+- `The_value_of_v410illustrating_at_its_wrap.md`; `Resuming_v410illustrating.md`; `The_full_transcript_of_v410illustrating_as_a_partner_gave_it_at_its_wrap.txt`; and `instruments/the_wrap_of_v410illustrating_by_its_numbers.py`, 7 lines is and 1 found.
+- **By its numbers:** sixteen drawings, their checks with 214 lines is together; 41 sayings, 40 found in the whole transcript and the 41st after it; twenty-five notes for seven gathering files, sixteen at the next version and nine offered; 32 offers brought in.
+- **From the exchange of 28 November.** v411illustrating is opened by a partner, going on with the illustrating; it went through the 71st with nothing found, and found the 71st's words 1445 by the plan's lines, mended in this session's pages. v409mgr laid the 67th, the 68th and the 69th in its report of nand resolving, and named a giving in the 67th. v410euler offers a drawing: a turning as a spiral of nexts.
+- **Not restored at its wrap:** a giving, in four drawings. It is the opening line of the page for resuming.
 
 ## Breakings, said and restored
 
@@ -593,3 +602,4 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/the_prime_interests_in_the_illustrating.py .`
 - `python3 -I incoming/v410illustrating/instruments/check_a_prime_s_round_along_and_across.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_draft72.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v410illustrating/instruments/the_wrap_of_v410illustrating_by_its_numbers.py .`
