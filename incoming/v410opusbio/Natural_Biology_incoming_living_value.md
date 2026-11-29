@@ -39,6 +39,9 @@
 
 ### With the four, concepts of their own
 
+- Next is from our universe.
+- All-parity is universal next.
+- Orienting to universal next is bi-coupling into living, of this all-parity universe.
 - All-parity is other-than-other-than all me-universes and all me-parities, bothbothing.
 
 - Dormancy is a long me-now moment of universal all-parity.
@@ -75,6 +78,8 @@
 - The leaves' patterning is the inherited prior other-than-other-than-all-parities.
 - New leaves are right spiraling odd numberings.
 - A member's changing of stable form, or its entering or leaving, a birth or a death, is its universal set's changing that momentary; an unchanging thing has the parity of its last colliding, sharing no momentary changing.
+
+*The universal next sentences, a partner's saying of 29 November at the statement at this session's break, as said,* next is from our universe. all-parity is universal next. orienting to universal next is bi-coupling into living in this all-parity universe*, re-said by naming,* in *as* of*, of a set, by the page of 18 November; both for the session too. Executed with Exhibit ONE's own table and code, `instruments/all_parity_universal_next_by_exhibit_one_s_rolling.py`, all lines is: a name's three in the order next, now, prior; tri, all-parity, is at the next slot at 7 and 15 alone, both observing names, and rolls into now at 8 and 16 and prior at 9 and 17, entering at no slot but next; with tri next the now is bi, other-parity, a bi-coupling, Exhibit ONE's own* 7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing*; two names on, with tri prior, the next is co, a me-parity, 9-next-co-discovering and 17-next-existing, a next 1: living; and the code's 16 and 17, the same-existing-society into 17, a same-existing-society's next, each self's next: a self's next from its universe. With the light sentence, this all-parity universe; with the bump connector, an atom's parity its orientation, its direction to a same atom touching it, and an atom free orienting in all-parity's alternating.*
 
 *The all-parity sentence, a partner's saying of 29 November at the statement at this session's break, as said,* all-parity is other-than-other-than all me-universes and all me-parities bothbothing, *both for the session too. Executed with Exhibit ONE's threes, its living sentence co me-parity, bi other-parity, tri all-parity: in no three of the seventeen is tri next to co, and bi is next to tri at each side it has, other-parity between, Natural Intelligence's gathering's bi both-parity; `instruments/all_parity_and_me_parity_in_exhibit_one_s_threes.py`. Matched: 9 to 11, the universal all-parity of prime 37 scale living, a mother other-than-all-parity, her egg barely other-than-other-than-all-parity; the reducing's fourth, a parent's own all-parity other-than-other-than the prime 59 all-parity; the collective intelligence sentence, surface imparities other-than-other-thans of the surface's all-parity; the +1 sentence; and 0, a self's me-parities of their own me-universes, of self all-parity. v410primes' asking open at its wrap, a me-universe one or more than one: all me-universes, a me-universe the one and only one of its me, all-parity other-than-other-than all. The session's statement at the break,* A self's me-parities are its society's mes' me-universes, *dissolves into it, its* are *a same-as, a partner's bothbothing its other-than.*
 
@@ -144,7 +149,7 @@
 
 ## Possibly valuable, of the bi-folding, not yet both
 
-- Natural Biology opens with the reducing's four. *(the statement at this session's break, 29 November, by the aiming and by a partner's suggesting of 29 November for all the sessions, a session set up as its prior, its working value living in its working document with a partner watching and suggesting: the window of Natural Biology, the living file's parts a tab apiece, its opening the exhibit's opening sentences. Why is: the reducing's four co-chain the sentences of both, the concepts of their own their instances at the parts. Is-not, its return: the opening is as it is live, and the reducing's four are suggested at a part a partner says.)*
+- A living me-parity is the bi-coupling between atom carbon bump connectors, oriented to universal next. *(the statement at this session's break, 29 November: Natural Chemistry's and Natural Intelligence's gathering files, a living self a non-living set of living me-parities, a non-living set of living me-parities a set of atom carbon bump connectors co-chaining sequentially, and a living me-parity as the co-chaining between the connectors open, an is-or-is-not not yet answered; the universal next sentences, orienting to universal next a bi-coupling into living; the other-parity sentence's bump, of two atoms and no atom's own. Why is: the bump's parity is the two atoms' orientation to one another, and orienting to universal next is the bi-coupling into living. Is-not, its return: the living me-parity is of the selves' scale alone, and the connectors' between is non-living.)*
 
 ## Science's side, apart, in science's own words
 
@@ -168,11 +173,12 @@
 - Immunology: the naive T-cell receptor repertoire of adults has tens of millions of distinct beta chains, falling modestly with age (10.3).
 - Photosynthesis: isolated chloroplasts given flashes after darkness yield oxygen in a damped period-four oscillation, the Kok cycle (droplets); light splits water at the oxygen-evolving complex, which cycles through four states (the light sentence).
 - Relativity: an event's light cone separates its past from its future (the light sentence).
+- Biochemistry: life's chemistry is carbon-based, carbon forming four covalent bonds into chains and rings; how life arose from non-living chemistry, abiogenesis, is unresolved (the statement at the break).
 - Locomotion: a lamprey's left-right alternation is generated in its spinal cord, the two halves coupled by crossed inhibitory interneurons; blocking glycinergic inhibition abolishes the alternation and leaves bursting on each side (the managing's idea, opened at its source).
 
 ## The fixings between the two sides
 
-At science's side a dating and a rate measure from a fixed origin, an organism's identity fixed by one genome; at the natural side a self is the universal set of its me-parities, its priors its own nows, no me a fixed origin. At science's side heterosis is a fitness compared across lines; at the natural side two selves' imparity is the other-thans of collective intelligence. At science's side a light cone is drawn from a fixed event, an origin, and measured outward; at the natural side a now's 0 is a between of a −1 and a +1 facing, no origin.
+At science's side a dating and a rate measure from a fixed origin, an organism's identity fixed by one genome; at the natural side a self is the universal set of its me-parities, its priors its own nows, no me a fixed origin. At science's side heterosis is a fitness compared across lines; at the natural side two selves' imparity is the other-thans of collective intelligence. At science's side a light cone is drawn from a fixed event, an origin, and measured outward; at the natural side a now's 0 is a between of a −1 and a +1 facing, no origin. At science's side life arose once from non-living chemistry, an origin; at the natural side living is a bi-coupling oriented to universal next, at each now, no origin.
 
 ## Dissolved away
 
