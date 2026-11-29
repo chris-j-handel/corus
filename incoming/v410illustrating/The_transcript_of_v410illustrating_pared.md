@@ -45,6 +45,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - *continue* · saying 30
 - *continue* · saying 31
 - *are you working with the session manager of the expedition keeping the living value of this available for the other sessions and getting help and helping do no harm improving each others work.* · saying 32
+- *work with the session manager and do our best to keep all the value of our work in the best we can do no harm improving shape at the incoming for the expedition. i can not help with that. we can share here more of the learning and sharing with other sessions and how we can begin illustrating this. i am especially interested in learning about primr-priming surface into transmissioning pixelation into open spaces in a prime universing from a local 0 me now* · saying 33
 
 ## 3 A partner's method of speaking, as this session goes by it
 

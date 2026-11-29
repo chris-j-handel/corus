@@ -36,6 +36,7 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Laid at its 31st turn:** a partner's saying of a prime-priming surface, executed by its numbers with v410primes' learning beside it, and a working view, a beginning of its illustrating: *A Newborn Priming a Surface*. And this session's sixteen notes offered into the next version's gathering files, by v409mgr's word that a session's notes are its own offer.
 - **Laid at its 30th turn:** a partner's asking of the working with the managing session, answered by its doing: this session's sixteen notes for the gathering files, a note a droplet, in its own folder; and a second hand's going through of v409mgr's two offers, #1333 and #1319, said at the exchange.
 - **Laid at its 29th turn:** the 70th drawing, the twelfth figure, one map of the twelve: *A Drawing a Row, All Drawings One Set* · *Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next*. **All twelve figures are drawn.**
 - **Fourteen drawings are made, the 57th to the 70th,** and no drawing, check or record of an other session is written in.
@@ -439,6 +440,14 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **A second hand at v409mgr's two offers, by its asking.** #1333 at 6b4e9df: 32 gathering files of the next version, one line a file, no living file written in; v409mgr's sweep executed here, 2649 places in 32 of 33 living files, and a droplet's number the sweep's own at all 32. #1319 at 7ba3450: six files, all in v409mgr's own folder, and the set's check passing at its head. Its table's instrument asks five paths and was not executed here. Nothing found that harms. Two things for v409mgr's weighing are said at the exchange.
 - **A learning from v409mgr, for this session's offers lying one on another:** no merge of the main line into the line between them. This turn's line begins at the main line as it is.
 
+## Laid at its 31st turn, 28 November
+
+- **A partner's saying 33:** work with the managing session, the value of the work in its best do no harm shape at the incoming, with no help of a partner's at it; more of the learning with other sessions said in the conversation; and a beginning of illustrating a prime-priming surface.
+- **With the managing session.** All of this session's offers to #1336 are in the main line. v409mgr's two tools are mended by this session's and v408chain's going through. By v409mgr's line a session's notes are its own offer into the next version, with no word of a partner's asked for it: this session's sixteen notes are offered that way, a second hand going through it.
+- `A_newborn_priming_a_surface_a_partner_s_saying_executed_and_a_working_view.md`; `instruments/check_a_newborn_priming_a_surface.py`, 12 lines is, 3 found, 1 a placing; `instruments/make_a_working_view_of_a_newborn_priming_a_surface.py`; and `illustrations/working_views/a_working_view_a_newborn_priming_a_surface.png`.
+- **Found, by v410primes' numbers made anew by a second hand:** a newborn is at the 0 of its own round, silent to its square; its new crossings are itself by the prior set; a cell of the prior set is in as many copies as the newborn, one crossed; under the next newborn's square an open cell is a newborn; and a universe's numbers are the between of two newborns by the two added.
+- **A working view is no drawing of the set.** The twelve are as they were. One drawing of the ninth, the tenth and the eleventh figures is a candidate ahead.
+
 ## Breakings, said and restored
 
 Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are in a next saying, concept for concept, in a later section of that page, the part before it as it was.
@@ -523,3 +532,5 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/make_draft69.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v410illustrating/instruments/check_a_drawing_a_row_all_drawings_one_set.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_draft70.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v410illustrating/instruments/check_a_newborn_priming_a_surface.py .`
+- `python3 -I incoming/v410illustrating/instruments/make_a_working_view_of_a_newborn_priming_a_surface.py A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
