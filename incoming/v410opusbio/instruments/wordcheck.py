@@ -19,7 +19,9 @@ NO_NATURAL = ['within', 'inside', 'empty', 'first', 'exactly', 'ring', 'rings', 
               # no alike in nature, only other-than (v411illustrating); nothing comes again in nature (v410illustrating)
               'beside', 'alike', 'again',
               # a partner's saying of 29 November at v411illustrating: lay, stepped and goes are no natural naming
-              'lay', 'laid', 'laying', 'lays', 'goes', 'stepped']
+              'lay', 'laid', 'laying', 'lays', 'goes', 'stepped',
+    # a partner's word of 29 November, for all the sessions: there are no rounds in resolving, as now never returns
+    'round', 'rounds']
 SOFT = ['each', 'sharing', 'changing', 'improving']
 ITALIC = re.compile(r'(?<!\*)\*(?!\*)[^*\n]+?(?<!\*)\*(?!\*)')
 

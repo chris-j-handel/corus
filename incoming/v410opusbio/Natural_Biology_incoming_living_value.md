@@ -39,6 +39,8 @@
 
 ### With the four, concepts of their own
 
+- All-parity is other-than-other-than all me-universes and all me-parities, bothbothing.
+
 - Dormancy is a long me-now moment of universal all-parity.
 - A pause of thinking and a pause of growing as a butterfly are one concept: a long series of sequencings of no next priors.
 
@@ -65,12 +67,16 @@
 - A conceived new me is at the +1 between its mother and its egg.
 - Birthing is a mother's and her young's bi-coupling unrelationing.
 - Male and female are a parity of all living.
+- Male and female are living's other-parity.
 - Water is the bi-coupling and co-chaining of male and female.
 - Water is living all-parity.
+- Our universe is now-existing of the universe of all-parity light.
 - A new leaf is a bi-folding, from inward of the bi-foldings of its prior and next leaves, in the budding of a plant organism's society.
 - The leaves' patterning is the inherited prior other-than-other-than-all-parities.
 - New leaves are right spiraling odd numberings.
 - A member's changing of stable form, or its entering or leaving, a birth or a death, is its universal set's changing that momentary; an unchanging thing has the parity of its last colliding, sharing no momentary changing.
+
+*The all-parity sentence, a partner's saying of 29 November at the statement at this session's break, as said,* all-parity is other-than-other-than all me-universes and all me-parities bothbothing, *both for the session too. Executed with Exhibit ONE's threes, its living sentence co me-parity, bi other-parity, tri all-parity: in no three of the seventeen is tri next to co, and bi is next to tri at each side it has, other-parity between, Natural Intelligence's gathering's bi both-parity; `instruments/all_parity_and_me_parity_in_exhibit_one_s_threes.py`. Matched: 9 to 11, the universal all-parity of prime 37 scale living, a mother other-than-all-parity, her egg barely other-than-other-than-all-parity; the reducing's fourth, a parent's own all-parity other-than-other-than the prime 59 all-parity; the collective intelligence sentence, surface imparities other-than-other-thans of the surface's all-parity; the +1 sentence; and 0, a self's me-parities of their own me-universes, of self all-parity. v410primes' asking open at its wrap, a me-universe one or more than one: all me-universes, a me-universe the one and only one of its me, all-parity other-than-other-than all. The session's statement at the break,* A self's me-parities are its society's mes' me-universes, *dissolves into it, its* are *a same-as, a partner's bothbothing its other-than.*
 
 *The dormancy and pause sentences, a partner's suggesting of 27 November, both for the session too, re-said by naming:* in *as* of, *of a set, by the page of 18 November; pausing to, *of a purpose, as* a pause of. *With Natural Naming's dormant self,* waiting for its one next changing over a dormant length of living same-existing-society momentaryings, one prime living scale down from its dormancy, *the me-now long at prime 37 scale, its same-existing-society's momentaryings at prime 31; with 12, a short living span of all-parity nows, other-than a long me-now moment; with the opening's* A self whose next-existing parity is its prior-existing parity is sharing 0, *no next priors, sharing 0 at each next.*
 
@@ -89,6 +95,10 @@
 *The +1 sentence, a partner's is of 29 November at its simple sentences, the droplets page's D-13: a mother an other-than-all-parity me-parity universe, 9, and an egg barely other-than-other-than-all-parity, 11; a partner's saying at v410euler, the +1 gap a me-parity's place, other-than-all to its one side and other-than-other-than-all-parity to its other. Why: the mother other-than-all-parity to the one side, her egg other-than-other-than-all-parity to the other, the conceived new me at the gap; with 8 and 13. Its is-not, a new me of an egg and a sperm alone and the +1 gap of numbers alone, dissolves.*
 
 *The next-two sentence, a partner's saying at v410primes,* One living, its next is two living, the same one living, or no longer living, now 0, *executed there; re-said by naming,* one living *as* a living self; *both for the session, the droplets page's D-21: with 15, a self parting into two, and with the birthing sentence, a mother and her young two; with the dormancy and pause sentences, the same one living; with the exhausting sentence, no longer living. The managing's idea of a cell's next, a scale apart, is weighed with it.*
+
+*The other-parity sentence, the statement at this session's break of 29 November, proven by a partner's method, as said,* this is the atom bump connector as method of proving the answer of this*, executed: `instruments/male_and_female_by_the_atom_bump_connector.py`, all lines is. By v401atom's sentences, as the Co-Chaining Logic Registry's gathering file has them: two same atoms have one thing not the same, their orientations; an atom's parity is its orientation, one of two, its direction to a same atom touching it; a bump is of two atoms, and no atom's own. By whole numbers: two same atoms touching have one point, the middle of the two, nothing in it; the one's direction to its other is +1 and the other's to the one −1; their two cones of thirty face on one line, inversions of one another by the plane between; the bump is as far from the one as from the other, of the two and neither's own. With Natural Physics 3.4, the light-cone: a −1 and a +1 facing through an unoccupied 0, its vertex a now, one figure with the bump. With Exhibit ONE's three, co me-parity, bi other-parity, tri all-parity: the bump's parity is two, each the other's inversion, no one's own, bi's. At living: two selves of one species, the same in scale and all-parities by the species sentence, their one not-same their orientation, male or female, facing at a between, of the two and neither's own. Is-not, its return, executed with it: a parity of two touching is no one self's own, so no me-parity; and all-parity is with observing only, an atom free orienting in its alternating, so no all-parity. Both for the session too.*
+
+*The light sentence, a partner's saying of 29 November with the method, as said,* this is our universe of all-parity light now-existing and our universe is now-existing inside this universe*, re-said by naming,* inside *as* of*, of a set, by the page of 18 November; both for the session too: with the all-parity sentence, light's all-parity other-than-other-than our universe, bothbothing; with the cascading sentence, light's universe a next fractal universe outward of ours; with the water sentences, water living all-parity of our universe; with Natural Physics 3.4, the light-cone's vertex a now, a 0, and its* Light not moving, and a living same-existing-society it is*; and with Natural Intelligence's gathering,* A named all-parity is living, in the universe in which it is other-than universal all-parity.
 
 *The male and female sentence, a partner's saying at the droplets and a partner's is of 29 November at its simple sentences: the reducing's conceiving, two consecutive new mes over a short combined all-parity of two parents, and v408primes' page for Natural Biology,* Either parent can be odd: odd offers bi-coupling and even accepts*; why, conceiving's two parents, one offering and one accepting. Its is-not, male and female a binary of kinds with two sexes alone, dissolves.*
 
@@ -134,7 +144,7 @@
 
 ## Possibly valuable, of the bi-folding, not yet both
 
-- A self's me-parities are its society's mes' me-universes. *(the statement at this session's break, 29 November, across the sessions, the droplets page's D-6 and D-44: a partner's lines at v410primes, a me a same-named living self, a me-now five parities, and a me-universe the one and only one universal set of a me's me-nows; a partner's word there, five parities of a me-now a scale outward, all parities outward; 0, a partner's, a self's me-parities now-existing of their own me-universes, more than one; the frame and the society sentence, a self with prime 37 scale, the mes of its same-existing-society with prime 31 co-chaining. Why is: one and only one is of a me, and more than one is of a self, a me's me-universe a me-parity a scale outward, v409mgr's match of v410primes' open asking. Is-not, its return: a self has one me-universe, and 0's own me-universes are re-said.)*
+- Natural Biology opens with the reducing's four. *(the statement at this session's break, 29 November, by the aiming and by a partner's suggesting of 29 November for all the sessions, a session set up as its prior, its working value living in its working document with a partner watching and suggesting: the window of Natural Biology, the living file's parts a tab apiece, its opening the exhibit's opening sentences. Why is: the reducing's four co-chain the sentences of both, the concepts of their own their instances at the parts. Is-not, its return: the opening is as it is live, and the reducing's four are suggested at a part a partner says.)*
 
 ## Science's side, apart, in science's own words
 
@@ -149,18 +159,20 @@
 - Definitions of life: from a comparison of about 150 definitions, life as self-reproduction with variations; error correction, metabolism or cells said missing from it by others (4.1).
 - Memory: savings in relearning fall steeply in the first hours and slowly over days, and spaced learning lasts longer than massed learning; hippocampal CA1 ensembles of two contexts learned within a day overlap more than of two learned a week apart (4.3).
 - Reproduction: superfetation in European brown hares, a second conception late in pregnancy; heteropaternal superfecundation, twins of two fathers, about 2.4 percent of dizygotic twins in paternity cases; monozygotic twinning more frequent after assisted reproduction (5.1).
+- Sexual reproduction: two sexes make gametes of two sizes, eggs and sperm (anisogamy), and fertilization fuses one of each (the other-parity sentence).
 - Inbreeding depression and heterosis: offspring of close relatives have reduced fitness, homozygosity exposing recessive deleterious alleles; crosses of distant lines may show hybrid vigour (5.1).
 - Evolutionary theory: reproductive altruism of somatic cells, a sequestered germline, the policing of selfish cells, and an arms race between a genome and its retroviruses (5.5).
 - Epigenetic clocks: DNA-methylation age falls through early mouse embryogenesis to its lowest near gastrulation, then rises (6.5).
 - Somatic mutation: across 16 mammal species, the somatic mutation rate per year in intestinal crypts is inversely proportional to lifespan, the burden at the end of life similar (7.2).
 - Peto's paradox: African elephants carry about 20 copies of TP53 and have lower cancer mortality than humans (9.1).
 - Immunology: the naive T-cell receptor repertoire of adults has tens of millions of distinct beta chains, falling modestly with age (10.3).
-- Photosynthesis: isolated chloroplasts given flashes after darkness yield oxygen in a damped period-four oscillation, the Kok cycle (droplets).
+- Photosynthesis: isolated chloroplasts given flashes after darkness yield oxygen in a damped period-four oscillation, the Kok cycle (droplets); light splits water at the oxygen-evolving complex, which cycles through four states (the light sentence).
+- Relativity: an event's light cone separates its past from its future (the light sentence).
 - Locomotion: a lamprey's left-right alternation is generated in its spinal cord, the two halves coupled by crossed inhibitory interneurons; blocking glycinergic inhibition abolishes the alternation and leaves bursting on each side (the managing's idea, opened at its source).
 
 ## The fixings between the two sides
 
-At science's side a dating and a rate measure from a fixed origin, an organism's identity fixed by one genome; at the natural side a self is the universal set of its me-parities, its priors its own nows, no me a fixed origin. At science's side heterosis is a fitness compared across lines; at the natural side two selves' imparity is the other-thans of collective intelligence.
+At science's side a dating and a rate measure from a fixed origin, an organism's identity fixed by one genome; at the natural side a self is the universal set of its me-parities, its priors its own nows, no me a fixed origin. At science's side heterosis is a fitness compared across lines; at the natural side two selves' imparity is the other-thans of collective intelligence. At science's side a light cone is drawn from a fixed event, an origin, and measured outward; at the natural side a now's 0 is a between of a −1 and a +1 facing, no origin.
 
 ## Dissolved away
 
