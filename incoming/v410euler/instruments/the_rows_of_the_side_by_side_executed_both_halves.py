@@ -6,7 +6,7 @@ decides nothing. Each answer is all or none at all.
 Use: python3 -I incoming/v410euler/instruments/the_rows_of_the_side_by_side_executed_both_halves.py <root>
 
 A row coheres when its two halves name one form, the living side with its moment and the math side with none. An
-executing of both halves shows the two forms alike at what was run, and proves nothing past it. The rows and their
+executing of both halves is the two forms matched, is or is-not, with what was stepped. The rows and their
 names are the side by side page's; a row with a half that does not execute is gone through in that page by its
 words alone. A line marked "between" executes the bridge from one half to the other, the sixteen names set round one
 circle as the sixteen points of the math page's statement 71.

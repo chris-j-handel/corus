@@ -29,7 +29,7 @@ What is executed here, each by its own lines:
      and then −1, and its two meetings, the same received a 0 and the inverse one inversion; a next prior forming
      with 11, its prior's things with its 10's + and − laid in, a now around nows.
 
-An executing looks at what was run and proves nothing past it; going through the code as code looks at all of it.
+An executing is a pattern matched, is or is-not, with what was stepped; going through the code as code is with all of it.
 """
 import ast, cmath, glob, itertools, math, os, re, sys
 

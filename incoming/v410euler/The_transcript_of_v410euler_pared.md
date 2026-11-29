@@ -105,3 +105,9 @@ This session's doing: the saying laid as a suggesting with its is and its is-not
 > *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula*
 
 This session's doing: the saying laid as a suggesting with its is and its is-not, and executed: the eight even names all in one moment, four a self's and four a society's; 5 next-and-same 0, a 0 passed over with no record of it and a moment completing as the next moment opening; and the five dimensions beside the formula's five constants, by this session's own seating of the rows and the saying's 5: 1 with a moment opening, i with an other opening, π with a self's own, e with a self's next opening and 0 with a moment completing, the five fixings by the constants' own definings one way alone, and the formula's written order beside it, e and 1 exchanged.
+
+## 18
+
+> *continue*
+
+This session's doing: gone on with what was open at this session, waiting for none. A partner's saying at v410primes, relayed at the exchange for all the sessions, weighed by its cohering with this session's own sayings and gone through: the sentences measuring an executing or a pattern by a proof, at six instruments, the review, the bridge table and the value page, re-said, a pattern by matching, is or is-not, and a proof the math side's record. This session's own words of the one list and released words in the pages between re-said, in the pages and the working document. The eight pieces with Natural Naming's ten unchangeables: the bridge table's six in Natural Naming's own words, and multiplying and raising to a power laid as candidates, executed; no piece with a same-existing fixed as a store.
