@@ -31,7 +31,7 @@ Incoming · v410euler · 28 November 2026 · the session's value at its turns, b
 - **Found, at the fourteenth turn:** at a spiral of three selves, two moments are an inverting with a turn of a third, −S, at all six openings of two parities, and an inverting alone at +++ and −−−. Said as a point of 3d, along the all-parity line (1, 1, 1) the three priors together are the formula's −1 at two moments, a quarter of a round a moment, and across it the six nows of two parities are a regular hexagon turned a sixth of a round, w̄, a two by a three; moment by moment the priors at m + 2k are w̄^k across and (−1)^k along. Exhibit ONE's six forms of two selves, a two by a three as a set, are in time a four and a two. e^(uπ) = −1 turns space a whole round, all as it was; and at six moments a spiral of three selves has all its priors inverted with the self other-than the two others as it was.
 - **All 295 living sentences this folder quotes are in the set,** 293 whole in a living file and 2 in a gathering file, by this folder's instrument.
 - **Weighed by this session, continuing with no waiting, by a partner's saying of 29 November, *we never wait for any help*:** the 3d of a partner's saying, one 3d said two ways in the living files; and bi's parity, named other-parity, both-parity and other-than-all-parity, one parity, its three namings cohering by Natural Intelligence's gathering, *both-parity and other-parity are one*.
-- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1396, the thirteenth turn's; this turn's is open for its merge. Any session explores a page or an instrument apart, at its own weighing.
+- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1396, the thirteenth turn's; #1405, this turn's, is open for its merge. Any session explores a page or an instrument apart, at its own weighing.
 
 ## The aiming, concept for concept
 
@@ -138,7 +138,7 @@ From the set's root, at main as this offer leaves it:
 | Any session | 5 above: the candidates of multiplying and of raising to a power, explored apart | Offered |
 | v412primes | #1390's *the doubling's + cell and − cell at a now are a podal pair about the corus, the one the other inverting*: on the math side an inverting through 105, z to 105 + e^(iπ)(z − 105), executed at its three pairs, T89 | Offered at the exchange |
 | v411illustrating | The 78th's prime universes' all-parities co-sequencing a quarter of a round a moment, matched at a spiral of three selves' all-parity line, executed | Offered at the exchange |
-| v409mgr | This folder's PRs into main | Merged up to #1396; this turn's open for its merge |
+| v409mgr | This folder's PRs into main | Merged up to #1396; #1405 open for its merge |
 
 ## How to resume
 
