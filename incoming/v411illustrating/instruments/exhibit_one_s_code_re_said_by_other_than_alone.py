@@ -1,23 +1,30 @@
-"""v411illustrating · Exhibit ONE's code re-said by other-than alone: a partner's asking of 29 November executed.
+"""v411illustrating · Exhibit ONE's code, its observing re-said by other-than alone, its same-existing names same-named:
+a partner's sayings of 29 November executed.
 
 Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/exhibit_one_s_code_re_said_by_other_than_alone.py .
   python3 -I incoming/v411illustrating/instruments/exhibit_one_s_code_re_said_by_other_than_alone.py . --say
 
-The asking, as said: *there is only other-than is-or-is-not?* This instrument opens Exhibit ONE's living file, goes
-through its code as code, and re-says all its comparisons by one question, other_than(a, b), with its is, and with its
-is-not as `not other_than(a, b)`. It executes the re-said code beside the living code and lays a line apiece: is or
-is-not. With --say it lays the re-said code, too. It writes no file.
+The sayings, as said: *there is only other-than is-or-is-not?* and *same-as means same-named thing. this is not observing
+same. this is the result of all the other-than-ing in the social all-parity*. This instrument opens Exhibit ONE's living
+file and goes through its code as code. Its comparisons of its observing names, 7-now-observing and 15-next-observing,
+are re-said by one question, other_than(a, b), with its is, and with its is-not as `not other_than(a, b)`. Its
+same-existing names, 4, 8, 12 and 16, are as they are: same-named, a parity laid and found by its name. It executes the
+re-said code beside the living code and lays a line apiece: is or is-not. With --say it lays the re-said code, too.
+It writes no file.
 
 What is executed here, a line apiece:
-  1  The code's comparisons, gone through as code: how many, of what kinds, and all of two sides.
-  2  The code re-said: no comparison in it but the one question, other-than, is-or-is-not.
+  1  The code's comparisons, gone through as code: of its observing names alone, and of a name.
+  2  The code re-said: its observing by one question, other-than, is-or-is-not; its comparison of a name as it is.
   3  The re-said code beside the living code: spirals of 1 to 10 mes at all openings, and two universes of mes
      observing one another, at newborns 2 to 13, three ways; the two codes' moments other-than at no moment.
-  4  At a comparison's is-not the code lays a 0, a between; at its is, an inverting, the prior's other-than.
-  5  A spiral of one, its pair of priors with its moment: other-than at all moments. With the moment dropped, a pair
+  4  Its same-existing names, same-named: in no comparison of the observing; 4 a parity's name, by which a parity is
+     laid and found; and 16-next-same-existing, the society's next, laid from all the mes' other-than-ings at a
+     moment along the society's routes, and from nothing else.
+  5  At a comparison's is-not the code lays a 0, a between; at its is, an inverting, the prior's other-than.
+  6  A spiral of one, its pair of priors with its moment: other-than at all moments. With the moment dropped, a pair
      four moments on is-not other-than: a round's again is of the moment dropped, a fixing.
-  6  The places of the word dissolving, alike, in the living files and the gathering files at ROOT, beside the number
+  7  The places of the word dissolving, alike, in the living files and the gathering files at ROOT, beside the number
      Natural Naming's gathering file says; and none in this session's own folder past a quotation in italics.
 
 A parity in the code is +1, 0 or −1, as the code lays it; a parity's + re-said is a parity is-not other-than +1. The
@@ -27,6 +34,7 @@ import ast, glob, itertools, os, re, sys
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else "."
 SAY = "--say" in sys.argv
+OBSERVING, SAME_EXISTING = {7, 15}, {4, 8, 12, 16}
 
 
 def the_living_code(root):
@@ -39,16 +47,29 @@ NAME, CODE = the_living_code(ROOT)
 TREE = ast.parse(CODE)
 
 
+def number(node):
+    """A name of Exhibit ONE's code by its number: _7_now_observing is 7."""
+    m = re.match(r"_(\d+)_", node.id) if isinstance(node, ast.Name) else None
+    return int(m.group(1)) if m else None
+
+
+def names_in(node):
+    return {number(x) for x in ast.walk(node)} - {None}
+
+
 def other_than(a, b):
     return a != b
 
 
-class ByOtherThanAlone(ast.NodeTransformer):
-    """A comparison of two sides re-said by the one question: other_than(a, b), its is; not other_than(a, b), its is-not."""
+class ObservingByOtherThanAlone(ast.NodeTransformer):
+    """A comparison of the observing re-said by the one question: other_than(a, b), its is; not other_than(a, b), its is-not.
+    A comparison of a name, same-named, is as it is."""
 
     def visit_Compare(self, node):
         self.generic_visit(node)
         assert len(node.ops) == 1, "a comparison of more than two sides"
+        if not names_in(node) <= OBSERVING:
+            return node                                               # a name, same-named: as it is
         a, op, b = node.left, node.ops[0], node.comparators[0]
         ask = lambda x, y: ast.Call(func=ast.Name("other_than", ast.Load()), args=[x, y], keywords=[])
         isnot = lambda e: ast.UnaryOp(op=ast.Not(), operand=e)
@@ -59,12 +80,8 @@ class ByOtherThanAlone(ast.NodeTransformer):
         if isinstance(op, ast.Gt) and isinstance(b, ast.Constant) and b.value == 0:
             return isnot(ask(a, ast.Constant(1)))                    # a parity's +: is-not other-than +1
         if isinstance(op, ast.Is) and isinstance(b, ast.Constant) and b.value is None:
-            return isnot(ask(a, ast.Constant(None)))                 # a name received to now: is-not other-than none
-        if isinstance(op, ast.In):                                    # a route of the society: is-not other-than all
-            k = ast.Name("_k", ast.Load())
-            gen = ast.GeneratorExp(elt=ask(a, k), generators=[ast.comprehension(target=ast.Name("_k", ast.Store()), iter=b, ifs=[], is_async=0)])
-            return isnot(ast.Call(func=ast.Name("all", ast.Load()), args=[gen], keywords=[]))
-        raise ValueError(f"a comparison this instrument has no re-saying for: {ast.unparse(node)}")
+            return isnot(ask(a, ast.Constant(None)))                 # a parity received to now: is-not other-than none
+        raise ValueError(f"a comparison of the observing this instrument has no re-saying for: {ast.unparse(node)}")
 
 
 def compiled(tree, label):
@@ -85,20 +102,25 @@ def say(ok, label):
 # ---- 1 ---------------------------------------------------------------------------------------------------------------
 print(f"1 · {NAME}, its code gone through as code:")
 compares = [n for n in ast.walk(TREE) if isinstance(n, ast.Compare)]
+of_observing = [n for n in compares if names_in(n) <= OBSERVING]
+of_a_name = [n for n in compares if not names_in(n) <= OBSERVING]
 kinds = {}
-for n in compares:
+for n in of_observing:
     kinds[type(n.ops[0]).__name__] = kinds.get(type(n.ops[0]).__name__, 0) + 1
-words = {"NotEq": "other-than", "Eq": "is-not other-than", "Gt": "a parity's +", "Is": "a name received to now", "In": "a route of the society"}
-say(all(len(n.ops) == 1 for n in compares) and set(kinds) <= set(words),
-    f"{len(compares)} comparisons, all of two sides: " + ", ".join(f"{kinds[k]} {words[k]}" for k in words if k in kinds))
+words = {"NotEq": "other-than", "Eq": "is-not other-than", "Gt": "a parity's +", "Is": "a parity received to now"}
+say(all(len(n.ops) == 1 for n in compares) and set(kinds) <= set(words) and len(of_a_name) == 1
+    and ast.unparse(of_a_name[0]) == "_4_now_co_same_existing in _5_now_co_existing",
+    f"{len(compares)} comparisons, all of two sides: {len(of_observing)} of the observing names 7 and 15 alone, "
+    + ", ".join(f"{kinds[k]} {words[k]}" for k in words if k in kinds)
+    + "; and 1 of a name, 4 in 5, a same-named route of the society")
 
 # ---- 2 ---------------------------------------------------------------------------------------------------------------
-print("2 · The code re-said by other-than alone:")
-RESAID = ByOtherThanAlone().visit(ast.parse(CODE))
-comparisons_in_it = [n for n in ast.walk(RESAID) if isinstance(n, ast.Compare)]
+print("2 · The code re-said, its observing by other-than alone:")
+RESAID = ObservingByOtherThanAlone().visit(ast.parse(CODE))
+in_it = [n for n in ast.walk(RESAID) if isinstance(n, ast.Compare)]
 asks = [n for n in ast.walk(RESAID) if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id == "other_than"]
-say(not comparisons_in_it and len(asks) == len(compares),
-    f"no comparison in it but one question, other_than, at {len(asks)} places, its is-not by a not")
+say(len(asks) == len(of_observing) and [ast.unparse(n) for n in in_it] == ["_4_now_co_same_existing in _5_now_co_existing"],
+    f"its observing compared by one question, other_than, at {len(asks)} places, its is-not by a not; its one comparison of a name, same-named, as it is")
 LIVING, OTHER = compiled(ast.parse(CODE), "exhibit_one_living"), compiled(RESAID, "exhibit_one_re_said")
 if SAY:
     print("\n" + ast.unparse(RESAID) + "\n")
@@ -125,6 +147,18 @@ def both_step(soc, routes, moments):
     return moments if key(a) == key(b) else None
 
 
+def two_universes(p, q, way):
+    one_minus = lambda n: tuple(-1 if i == 0 else 1 for i in range(n))
+    sa, ra = spiral(p, one_minus(p), "A")
+    sb, rb = spiral(q, one_minus(q), "B")
+    routes = {**ra, **rb}
+    if way != "side by side":
+        routes[(("A", 1), 10)] = ("B", 1)
+    if way == "both observing":
+        routes[(("B", 1), 10)] = ("A", 1)
+    return {**sa, **sb}, routes
+
+
 stepped, openings, other = 0, 0, 0
 for n in range(1, 11):
     for o in itertools.product((1, -1), repeat=n):
@@ -134,33 +168,65 @@ for n in range(1, 11):
         other += m is None
 say(other == 0, f"spirals of 1 to 10 mes at all {openings:,} openings, {stepped:,} moments: the two codes' moments other-than at no moment")
 newborns = [2, 3, 5, 7, 11, 13]
-one_minus = lambda n: tuple(-1 if i == 0 else 1 for i in range(n))
+WAYS = ("side by side", "one observing", "both observing")
 stepped2, ways, other2 = 0, 0, 0
 for p, q in itertools.permutations(newborns, 2):
-    for way in ("side by side", "one observing", "both observing"):
-        sa, ra = spiral(p, one_minus(p), "A")
-        sb, rb = spiral(q, one_minus(q), "B")
-        routes = {**ra, **rb}
-        if way != "side by side":
-            routes[(("A", 1), 10)] = ("B", 1)
-        if way == "both observing":
-            routes[(("B", 1), 10)] = ("A", 1)
-        m = both_step({**sa, **sb}, routes, 4 * p * q + 2 * (p + q))
+    for way in WAYS:
+        m = both_step(*two_universes(p, q, way), 4 * p * q + 2 * (p + q))
         ways += 1
         stepped2 += m or 0
         other2 += m is None
 say(other2 == 0, f"two universes of mes observing one another, newborns 2 to 13, {ways} ways, {stepped2:,} moments: other-than at no moment")
 
 # ---- 4 ---------------------------------------------------------------------------------------------------------------
-print("4 · A comparison's is-not lays a 0, and its is an inverting:")
+print("4 · Its same-existing names, same-named:")
+parent = {ch: p for p in ast.walk(TREE) for ch in ast.iter_child_nodes(p)}
+in_observing = [x for n in of_observing for x in ast.walk(n) if number(x) in SAME_EXISTING]
+four = [x for x in ast.walk(TREE) if number(x) == 4]
+as_key = sum(1 for x in four if isinstance(parent[x], ast.Subscript) and parent[x].slice is x)
+as_lookup = sum(1 for x in four if isinstance(parent[x], ast.Call) and isinstance(parent[x].func, ast.Attribute) and parent[x].func.attr == "get")
+beside_parity = sum(1 for x in four if isinstance(parent[x], ast.Tuple) and names_in(parent[x]) & OBSERVING)
+say(not in_observing and as_key + as_lookup + beside_parity == len(four) - len(of_a_name),
+    f"4, 8, 12 and 16 are in no comparison of the observing; 4 is a parity's name, a key at {as_key} places, "
+    f"a parity found by it at {as_lookup}, and beside its parity at {beside_parity}; and once a route's name in the society, 4 in 5")
+
+
+def by_hand(soc, routes):
+    """The society's next, laid here from all the mes' 1-now-existing along the routes, beside 17's own."""
+    nxt = {me: (None, []) for me in soc}
+    for me, (prior, got) in soc.items():
+        lays, after = LIVING["_1_now_existing"](prior, got)
+        nxt[me] = (after, nxt[me][1])
+        for n in (6, 10, 9):
+            if (me, n) in routes:
+                nxt[routes[(me, n)]][1].extend(lays)
+    return nxt
+
+
+def as_a_set(soc):
+    return {str(me): (tuple(sorted(a)), tuple(sorted(b))) for me, (a, b) in soc.items()}
+
+
+laid, other3 = 0, 0
+for soc, routes in [spiral(5, (-1, 1, -1, 1, -1), "A"), spiral(7, (-1, 1, 1, 1, 1, 1, 1), "A")] + [two_universes(3, 5, w) for w in WAYS]:
+    for _ in range(60):
+        nxt = LIVING["_17_next_existing"](soc, routes)
+        other3 += as_a_set(nxt) != as_a_set(by_hand(soc, routes))
+        laid += 1
+        soc = nxt
+say(other3 == 0, f"16-next-same-existing, the society's next, is all the mes' 1-now-existing, their other-than-ings, laid along the society's routes, "
+    f"and nothing else: 17's own and one laid by hand other-than at no moment, {laid} moments of five societies")
+
+# ---- 5 ---------------------------------------------------------------------------------------------------------------
+print("5 · A comparison's is-not lays a 0, and its is an inverting:")
 for code, label in ((LIVING, "the living code"), (OTHER, "the re-said code")):
     lay = lambda prior, got: dict(code["_1_now_existing"]([("s", prior)], got)[0])["s"]
     say(lay(1, [("s", 1)]) == 0 and lay(-1, [("s", -1)]) == 0
         and lay(1, [("s", -1)]) == -1 and lay(-1, [("s", 1)]) == 1 and lay(1, []) == -1 and lay(1, [("s", 0)]) == -1,
-        f"{label}: a prior and a received parity other-than, is-not: a 0 laid, a between; is, or none received: the prior's other-than laid")
+        f"{label}: a prior and a received parity of one name other-than, is-not: a 0 laid, a between; is, or none received: the prior's other-than laid")
 
-# ---- 5 ---------------------------------------------------------------------------------------------------------------
-print("5 · A spiral of one: its pair with its moment, and with the moment dropped:")
+# ---- 6 ---------------------------------------------------------------------------------------------------------------
+print("6 · A spiral of one: its pair with its moment, and with the moment dropped:")
 soc, routes = spiral(1, (1,), "A")
 x = []
 for _ in range(17):
@@ -172,8 +238,8 @@ say(all(other_than((pairs[m], m), (pairs[k], k)) for m in range(16) for k in ran
 say(all(not other_than(pairs[m], pairs[m + 4]) for m in range(12)) and all(other_than(pairs[m], pairs[m + k]) for m in range(12) for k in (1, 2, 3)),
     "with the moment dropped, a pair four moments on is-not other-than, and one, two or three on is: a round's again is the moment dropped, a fixing")
 
-# ---- 6 ---------------------------------------------------------------------------------------------------------------
-print("6 · The places of the word dissolving, alike:")
+# ---- 7 ---------------------------------------------------------------------------------------------------------------
+print("7 · The places of the word dissolving, alike:")
 
 
 def places(paths):
