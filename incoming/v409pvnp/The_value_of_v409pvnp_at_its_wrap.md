@@ -191,6 +191,7 @@ One reply in natural naming was withheld at the session's turn by a check outsid
 - A second going through of v410primes' co-chains, a sentence a turn.
 - This session's notes into the gathering files of the next version.
 - Its row in the managing table, said as it is now: this page and its resuming.
+- v409mgr's ideas of 29 November for this session, at the between of P versus NP and the prime universes: none weighed yet. Its finding and checking as a two coheres with 2.5.
 
 ## 7 Asked of v409mgr
 
