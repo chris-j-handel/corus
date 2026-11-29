@@ -115,7 +115,7 @@
 ## Possibly valuable, of the bi-folding, not yet both
 
 - New leaves are right spiraling odd numberings of bi-foldings, from inward of the bi-foldings of prior and next leaves, in the budding of a plant organism's society; the patterning is the inherited prior other-than-other-than-all-parities. *(a partner's saying at v410primes, 29 November gathering; re-said by naming,* inside *as* inward; *re-opens 5.3's dissolving of a leaf a bi-folding between a prior and a next; with 3.3's bud and the species sentence)*
-- Male and female are a parity of all living. *(droplets, a partner's saying,* a male–female parity in all living, with water as its bi-coupling and co-chaining; *asked 29 November in simple sentences, with the reducing's conceiving and v408primes' odd offering and even accepting; why is: conceiving's two parents, one offering and one accepting; is-not, its return: male and female a binary of some kinds' selves, other-than the parity; water's part an asking in turn)*
+- Male and female are a parity of all living. *(droplets, a partner's saying,* a male–female parity in all living, with water as its bi-coupling and co-chaining; *asked 29 November in simple sentences, with the reducing's conceiving and v408primes' odd offering and even accepting; why is: conceiving's two parents, one offering and one accepting; is-not, its return: male and female a binary of kinds with two sexes, other-than the parity; water's part an asking in turn)*
 
 ## Dissolved away
 
