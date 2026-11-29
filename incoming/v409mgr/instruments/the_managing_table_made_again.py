@@ -68,8 +68,13 @@ LIVING = [
      "27 November: its window is found, the window of Natural Biology, the living file's ten parts a tab apiece. No line at the exchange, no folder and no offer yet.",
      "Natural Biology in its window; its aiming is not yet said at the exchange",
      'Its opening line', 'a session, working', '', 'none', 'v410opusbio', 'its window, a working document; no folder yet', 'its window, found 27 November'),
+ row('NAND Resolving', 'incoming',
+     "28 November: a candidate report, by a partner's aiming of that day: all we know of nand resolving gathered into one file with its contents, fifteen parts. The gate's four, the fifteen lines as given and by their natural naming, the one line, and what is all or none and what is open, a sentence with its page beside it. Its code is the pages' own, line for line, and executes; the pages it names are in the live set. Its subtitle and its aiming are ahead.",
+     "A partner's now aiming of 28 November: all the value and aiming of nand resolving in one place, for all the sessions",
+     "A second session's going through of it. The sessions' own nand findings laid into it. Its subtitle and its aiming, with a partner.", 'a candidate report', '1 page, 1 check', "none; three droplets and one explaining of the nand work are at two gathering files of the next version",
+     'v409mgr, with all the sessions', 'incoming/v409mgr/NAND_Resolving.md', "a partner's word of 28 November"),
 ]
-LIVING[-2][15] = '3'  # v410illustrating's askings open, by its own line
+[r for r in LIVING if r[0] == 'v410illustrating'][0][15] = '3'  # v410illustrating's askings open, by its own line
 GATHERING = [
  row('v408primes', 'gathering',
      "Wrapped 27 November by a partner's word. Its co-chain from source to destiny, its table of the interests in the primes, its generator in seventeen sentences, its value at its wrap and its ten aimings sorted are in the live set from 27 November, its own folder whole, byte for byte as it laid it, gathered by the managing, #1317. Its offer #1296 lay open from 25 November with eleven gathering files among its files, and is closed, all of it in the set.",
