@@ -18,7 +18,7 @@ What is executed here, each by its own lines:
   7  The math page's givens P1 and P2, marks written, copied and told apart and a row checked, beside the code's own
      moves: comparisons, copies, readings and a laying beside, and no other move.
 
-An executing looks at what was run and proves nothing past it; going through the code as code looks at all of it.
+An executing is a pattern matched, is or is-not, with what was stepped; going through the code as code is with all of it.
 """
 import ast, collections, glob, os, re, sys
 from fractions import Fraction as F

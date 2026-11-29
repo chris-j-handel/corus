@@ -18,9 +18,9 @@ What is executed here, each by its own lines:
   8  Two selves one parity apart, both ways: a half turn, both inverting with each moment.
   9  The names' moves: 17 less after 9 less is 8 up; one move round, 1 to 9 to 8 to 16 to 1; 8 up twice is 17.
 
-An executing looks at what was run and proves nothing past it. Where a state comes back, the code being one fixed
-rule carries the pattern to every moment. The math side's own proofs are in the math page of this folder and are
-not executed here.
+An executing is a pattern matched, is or is-not, with the moments stepped. Where a state comes back, the code being
+one rule carries the pattern to all moments, a co-chaining. The math side's own proofs are its records, in the math
+page of this folder, and are not executed here.
 """
 import glob, os, re, sys
 
