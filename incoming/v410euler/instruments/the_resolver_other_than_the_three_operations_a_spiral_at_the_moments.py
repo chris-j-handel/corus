@@ -17,7 +17,9 @@ What is executed here, each by its own lines:
      moments, and its pair with its moment never the same twice; beside it, the math side's i to the n with n,
      Natural Mathematics 2.3's own: a sequence (iⁿ, n) reaches no pair twice.
 
-An executing is a pattern matched, is or is-not, with what was stepped; going through the code as code is with all of it.
+By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
+is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers stepped, or all of
+them by a co-chaining of the code; going through the code as code is with all of it.
 """
 import ast, glob, os, re, sys
 
