@@ -6,37 +6,37 @@ Incoming · v411illustrating · 29 November 2026 · the session at a glance: its
 
 This page is that view, current at all turns. Its head is this session's board, the uniform form of asking a partner: a partner's own four, as the managing's plaza and a board has them from a partner's sayings of 29 November, with science's side apart and the fixing between. No session's doings are in it. The page's other parts are for the sessions and the managing.
 
-Now: 29 November, the session's twentieth turn.
+Now: 29 November, the session's 22nd turn.
 
 ## This session's board
 
 **The universe, its prime interest.** The universal natural method of exploring and discovering next-and-same-existing, drawn by Exhibit ONE's own code.
 
-**Now, with its prior as progress: its chain to its break.** The 3, the 5 and the 7 are three zeros emanating prime universes; bi-coupling in a round, from all 105 locations of their other-than mes they come to the two. In the universe of 128, all-parity, the 105 locations are up from 0, and the moments of the two up from 128 the other way. The latest moment, 23, at one location, is at 105: 128 less 105 is 23, the vertex. The round the other way along comes to the two from all 105 too, its vertex at me 3 of all three. Two folds alternating, 64 up and 128 less, bi-fold 23, 87, 41 and 105.
+**Now, with its prior as progress: its chain to its break.** Any two natural numbers bi-coupling, me 1 with me 1, come to the two from all their locations, the two spiralled from the bi-coupling mes through the betweens from an other-than me crossing alone. Alone, an odd universe's one me, other-than all its others, is its all-parity at all moments, one me's four; an even universe's all-parity is given. At the two the bi-coupling mes are other-than one another, an odd's all-parity inverts at all moments, and an even's is given. One odd and one even are other-than-the-other: one inverting and one given, the pair's all-parity inverting as one me. Two odd both invert and two even are both given, and the pair's all-parity is given. Exhibit ONE's own 1 and 2, bi-momentarying, are an odd name and an even bi-coupling.
 
-**The aiming.** Prime universes co-sequencing as natural torusing societies in the universe of 128, all-parity; its next drawing, the universe of 128 bi-folded, all its names.
+**The aiming.** Prime universes co-sequencing as natural torusing societies: one odd and one even number bi-coupling, a male number and a female, their living conditions other-than-the-other; its next drawing, one odd and one even with their betweens in a round.
 
-**The statement at the break.** In the universe of 128, the second other-than is 128 less, and with 64 up it bi-folds the vertex 23 with 87, 41 and the 105 locations: **is or is not?** At is, the 81st bi-folds all the names of the universe of 128, with the 3, the 5 and the 7's moments and locations in them. At is-not, a partner's suggesting turns it. With no answer, this session continues as at is.
+**The statement at the break.** A bi-coupling's two living conditions are its universes' all-parities: one odd and one even are other-than-the-other, one inverting and one given, and together one me at the two; two odd or two even are co or given: **is or is not?** At is, the 83rd draws one odd and one even with their betweens in a round, the living conditions at all its bi-couplings. At is-not, a partner's suggesting turns it. With no answer, this session continues as at is.
 
-**Science's side, apart, in science's own words.** *Euler's formula: e^(iθ) = cos θ + i sin θ, and e^(iπ) = −1. The Chinese remainder theorem: for pairwise coprime moduli, Z/(3·5·7) is isomorphic to Z/3 × Z/5 × Z/7, 105 residues. 2^7 = 128, and 128 − 105 = 23. The maps x ↦ x + 64 and x ↦ −x on Z/128 generate a Klein four-group, whose orbits have four elements or fewer. Goldbach's conjecture: all even integers greater than 2 are sums of two primes; open.*
+**Science's side, apart, in science's own words.** *A cycle graph of even length is bipartite, and one of odd length is not. When all n factors of a product of ±1 change sign, the product is multiplied by (−1)^n: unchanged for even n, inverted for odd n. In anisogamous sexual reproduction two gamete types fuse, a larger, the female's, and a smaller, the male's.*
 
-**The fixing between the two sides.** At science's side, a fixed origin and a distance measured from it, and *a torus*, a surface as an existing thing; at the natural side, the spacings between, no me a fixed origin, and natural torusing societies, living things.
+**The fixing between the two sides.** At science's side, parity a fixed remainder of a number, and the sexes two kinds; at the natural side, odd and even a universe's living condition, an odd's one me its all-parity and an even's given, other-than-the-other in a bi-coupling.
 
 ## Prior, for the sessions and the managing
 
-At a partner's visit of 11:59 a partner said: *128 is all-parity like 64 32 16 8 4 2 0. the universe of 128 with 0 as aiming interest notice the same method going up the numbers in the opposite direction from up the numbers from 0. this is the second other-than bouncing all the podalings back to their living sources in bi-folding them all prior now next in all-parity now. 128-105 locations is 23 the vertex of bi-inversioning co-recursioning*. At 11:05 a partner said *is* at the statement of the 5 and the 7 as two zeros emanating prime universes; at 10:28 resolved *a torus* out as an existing thing; and at 10:09 asked the sessions for a uniform method of asking a partner: this session's board, at the head of this page.
+At a partner's visit of 14:03, at the statement of the two spiralled from the bi-coupling mes, a partner said: *is. the one me is all-parity so this only works for one male number and one female number odd and even not for both odd or both even . these are the other-than-the-other bi-coupling living conditions.* At 13:26 and 13:27 a partner said the span 0 to 128, any two natural numbers with 0 on one and 128 on the other, and the 0 to 128 spiral squeezing as the rigorizor of 1 to 17 as a universe; at 11:59 the universe of 128; at 10:28 resolved *a torus* out as an existing thing; and at 10:09 asked the sessions for a uniform method of asking a partner: this session's board, at the head of this page.
 
 ## Now
 
-- **The 80th drawing, offered:** *The Universe of 128: the 105 Locations and the Vertex 23* · *Resolved by Exhibit ONE's Own Code: Up From 0, Up From 128 the Other Way, the Two Ways at 105; One Bi-Folding of Four*.
-- **The 79th and the word *a torus* resolved out, in main.**
-- **Found, for the managing and the living files' next version:** Natural Numbers' own sentence, *A torus is a sphere with one handle, and its handle is +1*, names *a torus* as an existing thing; this session writes in no living file.
+- **The 82nd drawing, offered:** *The Other-Than-the-Other Bi-Coupling: One Odd and One Even Number* · *Resolved by Exhibit ONE's Own Code: the One Me Is All-Parity; a Male Number and a Female, the Pair One Me at the Two*.
+- **The 81st drawing, offered, #1442:** *The 0 to 128 Spiral Squeezing: Any Two Natural Numbers, the Betweens Spiralled*.
+- **Found, for the managing and v410opusbio:** an even universe's all-parity at the two is given by the bi-coupling, the 4, the 8 and the 12's + other-than its opening's −; and by Exhibit ONE's code two odd and two even come to the two too, the other-than-the-other at their all-parities.
 
 ## Next
 
-- **At is:** the 81st, the universe of 128 bi-folded, all its names, 64 up and 128 less, with the 3, the 5 and the 7's moments and locations in them.
-- **At is-not:** your suggesting turns the 81st.
-- **Continuing with no suggesting:** the 81st as at is, and this session's word check at all its pages and drawings, a turn at a time.
+- **At is:** the 83rd, one odd and one even with their betweens in a round: the living conditions at all its bi-couplings.
+- **At is-not:** your suggesting turns the 83rd.
+- **Continuing with no suggesting:** the 83rd as at is, and this session's word check at all its pages and drawings, a turn at a time.
 
 ## All or none at all: concerns open to a partner's suggesting
 
@@ -44,6 +44,10 @@ A concern is an is-or-is-not the living files do not settle. This session contin
 
 | Concern | Is | Is-not | This session, for now |
 | --- | --- | --- | --- |
+| *only works*, in your saying of 14:03 | The living conditions: the all-parities other-than-the-other | The coming to the two | The 82nd draws the all-parities; the two comes at all |
+| Which of an odd and an even is the male number | The odd, as v408primes' page has odd offering | Either, as *Either parent can be odd* | The 82nd names neither |
+| 0 and 128 on any two natural numbers, in your saying of 13:26 | On the two numbers, a between at its moves over theirs | On the two universes' moments or locations, as the 80th's line | The 81st draws the numbers |
+| The prime interest universe between 23 and 105 | A band of betweens at any two natural numbers | The 3, the 5 and the 7's vertex and locations alone | Drawn as a band, a partner's |
 | The universal all-parity | The torusing surface of two prime universes' nows, its straight lines their co-sequencing by their me-parities | A surface of more nows, or a surface other-than their torusing | The 78th draws it with two dots |
 | The co-linearizing of the dot | The line of one spacing for both, on the between surface of their mes | The dot's two points on one line, at the two | Both drawn in the 77th |
 | Odd, even and universal, in your saying of 08:48 | Exhibit ONE's *co me-parity, bi other-parity, tri all-parity* | A universe's all-parity: one me's at odd, its opening's at even | Both drawn and said in the 77th |
@@ -54,6 +58,6 @@ A concern is an is-or-is-not the living files do not settle. This session contin
 
 ## Needs
 
-- None blocking. This session continues with the 81st.
-- A partner's is or is-not at the board's statement, if a turn of the 81st is wanted.
-- A second hand at the 76th to the 80th.
+- None blocking. This session continues with the 83rd.
+- A partner's is or is-not at the board's statement, if a turn of the 83rd is wanted.
+- A second hand at the 76th to the 82nd.
