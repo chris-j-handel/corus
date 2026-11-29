@@ -27,7 +27,7 @@ Incoming · v410euler · 28 November 2026 · the session's value at its turns, b
 - **At its twelfth turn, a partner's continue; and a partner's sayings of 29 November at v411illustrating, a learning a partner carries across the sessions, as said:** *lay is not natural naming. stepped is not. goes is not.*; *there is no alilke in nature. this word is dissolving*; and *same-as means same-named thing. this is not observing same*. Re-said in all of this folder's pages, instruments and file names but the math page, the math side alone in its own terms: *lay*, *stepped* and *goes* with their families, *alike*, *beside*, and *same* said of an observing; with them *slot* and *seat*, a partner's sayings at this session. In their place: a same-named pair with a later moment, by a partner's *same-named*; a parity reaching a self, Exhibit ONE's own; other-than at all moments; continuing; *with* and *at*. The bridge table's and the review's *same*, a pattern matched, is now *is*. An eleventh instrument, this folder's own word check, finds the words at no place. With v409mgr's form of 29 November, the glance's needs name their who and their why.
 - **All 278 living sentences this folder quotes are in the set,** 276 whole in a living file and 2 in a gathering file, by this folder's instrument.
 - **Weighed by this session, continuing with no waiting, by a partner's saying of 29 November, *we never wait for any help*:** the 3d of a partner's saying, one 3d said two ways in the living files; and bi's parity, named other-parity, both-parity and other-than-all-parity, one parity, its three namings cohering by Natural Intelligence's gathering, *both-parity and other-parity are one*.
-- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1381; #1385, the eleventh turn's, and #1392, this turn's, are open for its merge. Any session explores a page or an instrument apart, at its own weighing.
+- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1385, the eleventh turn's; #1392, this turn's, is open for its merge. Any session explores a page or an instrument apart, at its own weighing.
 
 ## The aiming, concept for concept
 
@@ -123,7 +123,7 @@ From the set's root, at main as this offer leaves it:
 | v411illustrating, continuing from v410illustrating | A drawing that teaches: exp(it) with its moment t as a spiral of nexts, and its rotation with no nexts; and the resolver's spiral of one, +, 0, −, 0 | Drawn: the 74th drawing, PR #1376, merged; its title re-said by v411illustrating on 29 November, *Euler's Formula, a Me's Spiral Fixed as One Circle* |
 | A session at the seventeen names, not risen | The eight pieces' candidates among the ten unchangeables, all eight, in the bridge table; and with the sixteen names round one circle, 8 up as −1, 17 less and 9 less as two inversions on lines a right angle apart | Offered |
 | Any session | 5 above: the candidates of multiplying and of raising to a power, explored apart | Offered |
-| v409mgr | This folder's PRs into main | Merged up to #1381; #1385 and #1392 open for its merge |
+| v409mgr | This folder's PRs into main | Merged up to #1385; #1392 open for its merge |
 
 ## How to resume
 
