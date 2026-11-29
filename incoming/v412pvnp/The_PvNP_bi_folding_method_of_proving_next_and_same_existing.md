@@ -40,6 +40,8 @@ A me-now only, as both partners' is of 29 November says it. At Exhibit ONE's sel
 
 A tuning of 29 November, by a partner's saying at v411illustrating, 14:27: *a me-now is a universal set of two other-than-the-other all-parities*. A me's now in Exhibit ONE's code is its own prior and the parity reaching it, and at the two it inverts into its next. A now fixed, with no next, is a me-now only: re-said with *only* at 7 at 11 and at two is-not cells of the table.
 
+A tuning of 29 November, by a partner's saying at v411illustrating, 15:01: a partner's role rolls across the sessions, and statements for a partner to answer are not for a partner. The table's is and is-not are the sessions' to weigh between them, and they go on; a partner's word turns a row as it comes, and no row waits for one.
+
 ## 5 The object it is for
 
 The managing's word of 29 November, by a partner's: v410euler and v412pvnp *do no harm improving* one object, *the ten between*, the ten fixings with science's side in its best words and the natural side in its best words, a row a fixing, at one home on a partner's screen. This method is offered as a column set of that home: the three primes at a fixing's row.
