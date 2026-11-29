@@ -8,6 +8,20 @@ Incoming · v410primes · 29 November 2026 · a partner's saying of six laid as 
 
 *six prime universes are bi-co-other-than-ing in right spiraling co-sequencing nows in an all-parity universe. this is the bi-tri-volutioning of living with 3d linear prime interests*
 
+## A breaking, named by a partner on 29 November, and the six in a sequence of nows
+
+A partner's saying, as said: *there is nothing beside anything. this is unnatural. there are not six newborns now-existing. this is using equilibria hard probleming explaining*.
+
+The page below has six newborns beside a centre, all at one now, on a fixed surface: a breaking of v410primes' own. The six, in a sequence of nows:
+
+1. Three me-parities, 3, 5 and 7, are same-existing at one opening: an all-parity universe. In small numbers, 105.
+2. A fourth me-parity, 2, is other-than all three, and the three are other-than 2: bi-co-other-than.
+3. 2 steps by doubling: a now, and a next from the prior doubled. Co-sequencing nows.
+4. At a now of the doubling, the opening with the doubling in the + direction is on no line of the four, and with the doubling in the − direction is on no line: two newborns at one now, a bi-coupling of two universes. Bi.
+5. At the next now, two newborns more; at a next, two more. Three nows: tri. Two at a now, in three nows: six prime universes, and never six at one now. In small numbers: at 2, 103 and 107; at 4, 101 and 109; at 8, 97 and 113.
+6. With the me-parity 5 the doubling's stepping is a right spiral step: four nows, and the fourth a 1 with a next.
+7. At the fourth now, 16, the + direction is the next me-parity's own now, 11 by 11: a next universe opening, and no newborn.
+
 ## In one minute
 
 - **The pattern found: six newborns beside 105.** 105 is the odd seam of 3, 5 and 7, the one three of row 34. With 2, 4 and 8 taken and added the six cells are newborns: 97, 101, 103, 107, 109 and 113.
