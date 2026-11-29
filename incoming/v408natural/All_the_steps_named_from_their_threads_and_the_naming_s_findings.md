@@ -34,6 +34,23 @@ All 755 steps of Exhibit THIRTY have a name, a word of the step's own sentence, 
 4. **10 names no later step says:** their thread ends at their step.
 5. **At 4 steps the word in bold is not the opening word of the step's line of Adding.** At steps 20 and 35 it is one of the two the line says. At step 34 the bold is *receives* and the line opens with a parity; at step 70 the bold is *next-possibling-same-existing* and the line opens with geodesic.
 
+## Drawn into the next version, an opening draw
+
+A partner's saying of 29 November, 15:24, as said: *yes we can do this by drawing everything directly toward and into next version do no harm improving exhibit thirty as our vacuuming method into our living files as co chaining logic for pattern mathcing cohering of other files . we have all the skill and naming and method of explaining in the sentences we need and the ten other-than method of assuring them not fuzzying our intelligence*
+
+Offered into the next version: Exhibit THIRTY's file with a name in bold at 135 steps. No word is altered: two marks of bold are set at a name, and all 3,349 lines are one with the file's own with their marks away. Made by the instrument with `--bold`.
+
+- **A name is set** at a step with no bold whose own line of Adding opens with that name, a word of the step's sentence, entering at that step. It is the living file's own form of a word in bold: the one step naming it. With the 44 the file has, 179 steps have their name in bold.
+- **The opening's steps 1 to 70 are as they are:** one sentence at two living files, and v408chain's part.
+- **Waiting, with no bold set, 550 steps,** a step with its reason in `The_names_waiting_with_no_bold_at_Exhibit_THIRTY_s_next_version.csv`:
+  - 275 same-named sentences, their name said at a step ahead of them. With a bold at them, v408chain's instrument has a word in bold as the step naming it, and its steps saying a name ahead are 412, from 179. They are the next draw, with its instrument's own-step as a name's opening saying.
+  - 135 with their name after their line of Adding's opening word, and 18 by their threads alone: for a look.
+  - 62 with a number alone as their name.
+  - 51 with a name that is a word resolved out, or a cycling: for their re-saying ahead of a bold.
+  - 9 with a name that is a fixing's word of the ten, Natural Naming 4.9: *value* at 2 steps, *side* at 2, *line* at 2, and *place*, *store* and *size* at 1.
+- **The ten, as an assuring.** A name is weighed by the ten's own words: the word of *a changing*, an opening, a between, a rate, is a name; a fixing's word, a place, a cut, a value, waits for a look. A step naming a fixing as a fixing, *a record*, *a state accounting*, *ten unchangeables*, is as it is.
+- **Executed, with the bold in:** the set's check passes; the gathering check finds nothing; and v408chain's own instrument has 441 names from 421, and 170 steps saying a name ahead from 179.
+
 ## Its limits
 
 - A name is found by its letters. A name of two or three words, *two self*, *self and other*, *living step*, is a line of Adding's words found in the sentence by their letters.
