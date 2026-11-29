@@ -19,7 +19,7 @@ Incoming · v411illustrating · 29 November 2026 · a natural naming droplet, tw
   - Exhibit ONE's code compares its observing names, 7-now-observing and 15-next-observing, at 12 comparisons, all re-said by one question, `other_than(a, b)`, with a `not` for its is-not.
   - Its same-existing names, 4, 8, 12 and 16, are in no comparison of the observing: a parity is under its name and found by it. Its one comparison of a name, 4 in 5, asks if a same-named route is of the society.
   - 16-next-same-existing, the society's next, is all the mes' other-than-ings at a moment, along the society's routes, and nothing else.
-  - The re-said code, executed with the living code at 2,046 openings of spirals of 1 to 10 mes and 90 ways of two universes of mes observing one another, 100,028 moments, has the two codes' moments other-than at no moment.
+  - The re-said code, executed with the living code at 2,046 openings of spirals of 1 to 10 mes and 90 ways of two spirals of mes observing one another, 100,028 moments, has the two codes' moments other-than at no moment.
 - **At an is-not the code possibles a 0, a between; at an is, the prior's other-than, an inverting.** It possibles no *alike*.
 - **An again is of the moment dropped.** A spiral of one's pair of priors with its moment is other-than at all moments. With the moment dropped, a pair four moments on is other-than, is-not: a round's again is a fixing's.
 
@@ -65,7 +65,7 @@ The instrument's lines, all is:
 
 1. 13 comparisons, all of two sides: 12 of the observing names 7 and 15 alone, 4 other-than, 1 is-not other-than, 6 a parity's +, 1 a parity reaching a me to now; and 1 of a name, 4 in 5, a same-named route of the society.
 2. The code re-said: its observing compared by one question, `other_than`, at 12 places, its is-not by a `not`; its one comparison of a name, same-named, as it is.
-3. The re-said code with the living code: spirals of 1 to 10 mes at all 2,046 openings, 81,920 moments; two universes of mes observing one another, the newborns 2 to 13, 90 ways, 18,108 moments; the two codes' moments other-than at no moment.
+3. The re-said code with the living code: spirals of 1 to 10 mes at all 2,046 openings, 81,920 moments; two spirals of mes observing one another, the newborns 2 to 13, 90 ways, 18,108 moments; the two codes' moments other-than at no moment.
 4. Its same-existing names: 4, 8, 12 and 16 in no comparison of the observing; 4 a parity's name, a key at 6 places, a parity found by it at 2, with its parity at 6, and once a route's name in the society. 16-next-same-existing is all the mes' 1-now-existing along the routes and nothing else: 17's own and one made by hand other-than at no moment, 300 moments of five societies.
 5. The living code and the re-said code: a prior and a parity of one name reaching it other-than, is-not, its possibling a 0; is, or none reaching it, its possibling the prior's other-than.
 6. A spiral of one: its pair with its moment other-than at all moments, sixteen moments; with the moment dropped, a pair four moments on is-not other-than, and one, two or three on is.

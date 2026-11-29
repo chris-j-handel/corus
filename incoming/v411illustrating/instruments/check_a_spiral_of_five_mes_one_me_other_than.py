@@ -1,10 +1,10 @@
-"""v411illustrating · the check of the 75th drawing: a universe of p mes, one me other-than in a many with the four.
+"""v411illustrating · the check of the 75th drawing: a spiral of five mes, one me other-than in a many with the four.
 
 Usage, from the repository's root:
-  python3 -I incoming/v411illustrating/instruments/check_a_universe_of_p_mes.py .
+  python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_five_mes_one_me_other_than.py .
 
-A universe of p mes is a spiral of p mes resolved by Exhibit ONE's own code from its living file: a me's possibling
-reaches its next me by its 9, and the last me's reaches me 1. With one − at the opener, me 1, and + at the other mes,
+A spiral of mes is Exhibit ONE's spiral of selves, resolved by its own code from its living file: a me's possibling
+reaches its next me by its 9, and the last me's reaches me 1. A newborn number of mes is a number of them a newborn. With one − at the opener, me 1, and + at the other mes,
 this check says a line apiece of what the 75th drawing draws: is, is-not, found or a placing. The drawing's numbers
 are made here, and the maker draws what this check gives. It writes no file.
 
@@ -16,9 +16,9 @@ the moment dropped.
 import glob, itertools, os, re, sys
 
 SYM = {1: "+", -1: "−", 0: "0"}
-P = 5                      # the universe the drawing has a moment a row
-NEWBORNS = (3, 5, 7, 11)   # its rounds over all openings, and its families
-NINE = 9                   # a universe of a newborn's square, beside... its rounds over all openings
+P = 5                      # the spiral the drawing has a moment a row, five mes
+NEWBORNS = (3, 5, 7, 11)   # newborn numbers of mes: their rounds over all openings, and their families
+NINE = 9                   # a newborn's square of mes: its rounds over all openings
 
 
 def the_code(root):
@@ -34,7 +34,7 @@ def living(root, stem):
     return open(f, encoding="utf-8").read()
 
 
-def universe(n, opening):
+def spiral(n, opening):
     return {i: ([("s", opening[i - 1])], []) for i in range(1, n + 1)}, {(i, 9): i % n + 1 for i in range(1, n + 1)}
 
 
@@ -44,7 +44,7 @@ def one_minus(n):
 
 def resolved(ns, n, opening, moments):
     """Priors and possiblings at moments 1 to moments, moment 1 the opening."""
-    soc, routes = universe(n, opening)
+    soc, routes = spiral(n, opening)
     priors, possiblings = [], []
     for _ in range(moments):
         priors.append(tuple(dict(soc[i][0])["s"] for i in range(1, n + 1)))
@@ -58,7 +58,7 @@ def key(soc):
 
 
 def its_round(ns, n, opening):
-    soc, routes = universe(n, opening)
+    soc, routes = spiral(n, opening)
     seen, m = {}, 0
     while key(soc) not in seen:
         seen[key(soc)] = m
@@ -83,13 +83,13 @@ def checks(root):
     name, src, ns = the_code(root)
     own["file"] = name
 
-    # 1 · a universe of 5 mes: one me other-than, one me on at two moments
+    # 1 · a spiral of 5 mes: one me other-than, one me on at two moments
     priors, possiblings = resolved(ns, P, one_minus(P), 4 * P + 1)
     own["priors"], own["possiblings"] = priors, possiblings
     ot = [other_than_mes(v) for v in priors]
     own["other_than"] = [x[0] if len(x) == 1 else None for x in ot]
     ok = all(len(x) == 1 for x in ot) and all(ot[k][0] == (k // 2) % P + 1 for k in range(len(ot)))
-    say("is" if ok else "is-not", f"a universe of {P} mes, one − at the opener, by Exhibit ONE's code from {name}: at all {4 * P + 1} moments one me is "
+    say("is" if ok else "is-not", f"a spiral of {P} mes, one − at the opener, by Exhibit ONE's code from {name}: at all {4 * P + 1} moments one me is "
         f"other-than both mes at its sides, the mes {join(own['other_than'][:8])} and on: one me on at two moments")
 
     # 2 · the many with the four, the spiral of one's prior; at odd sizes 3 to 39
@@ -105,12 +105,12 @@ def checks(root):
     say("is" if ok else "is-not", "the many's parity at moment k is the spiral of one's prior at moment k, +, −, −, + and on: the four, at odd sizes "
         "3 to 39, all moments of a round and one more; at all of them one me other-than")
 
-    # 3 · at 2p moments the opening's other-than, −1; at 4p a next of the opening
+    # 3 · at twice the number of moments the opening's other-than, −1; at four times a next of the opening
     ok = True
     for n in range(3, 40, 2):
         pr, _ = resolved(ns, n, one_minus(n), 4 * n + 1)
         ok &= pr[2 * n] == tuple(-x for x in pr[0]) and pr[4 * n] == pr[0] and all(pr[k] != pr[0] and pr[k] != tuple(-x for x in pr[0]) for k in range(2, 2 * n))
-    say("is" if ok else "is-not", f"at moment 2p + 1 all priors are the opening's other-than, −1, and at moment 4p + 1 the opening's, 1, the moment "
+    say("is" if ok else "is-not", f"at twice the number of moments and one all priors are the opening's other-than, −1, and at four times and one the opening's, 1, the moment "
         f"dropped: at {P} mes, moments {2 * P + 1} and {4 * P + 1}; at odd sizes 3 to 39")
 
     # 4 · over all openings, a newborn's two rounds; a 9's three
@@ -123,11 +123,11 @@ def checks(root):
         rounds[n] = dict(sorted(c.items()))
     own["rounds"] = rounds
     ok = all(rounds[p] == {4: 2, 4 * p: 2 ** p - 2} for p in NEWBORNS) and rounds[NINE] == {4: 2, 12: 6, 36: 504}
-    say("is" if ok else "is-not", "over all openings, a newborn p has two rounds alone, 4 at 2 openings and 4p at 2^p − 2: "
+    say("is" if ok else "is-not", "over all openings, a newborn number of mes has two rounds alone, 4 at 2 openings and 4 by the number at all the others: "
         + "; ".join(f"{p}, {join([f'{r} at {k}' for r, k in rounds[p].items()])}" for p in NEWBORNS)
         + f". A 9 has three: {join([f'{r} at {k}' for r, k in rounds[NINE].items()])}")
 
-    # 5 · the openings at 4p, families of p by rotation: p divides 2^p − 2
+    # 5 · the openings at a whole, families of the number by rotation: 5 divides 30, 7 divides 126
     rot = lambda v, s: v[s:] + v[:s]
     fam = {}
     ok = True
@@ -138,9 +138,9 @@ def checks(root):
         fam[p] = len(families)
         ok &= sizes == {p} and len(families) * p == 2 ** p - 2 and all(its_round(ns, p, rot(o, 1)) == 4 * p for o in whole)
     own["families"] = fam
-    say("is" if ok else "is-not", "the openings at a round of 4p are families of p by rotation, a family p openings apiece: "
-        + "; ".join(f"{p}, {fam[p]} families of {p}" for p in NEWBORNS) + ": p divides 2^p − 2, the field's little theorem of Fermat, "
-        "as a number of a universe's openings")
+    say("is" if ok else "is-not", "the openings at a whole round are families of the number by rotation, a family the number of openings apiece: "
+        + "; ".join(f"{p}, {fam[p]} families of {p}" for p in NEWBORNS) + ": the number divides 2 to the number, less 2, the field's little theorem of Fermat, "
+        "as a number of a spiral's openings")
 
     # 6 · a 9 with an opening of period 3: a round of the 3 in it
     o9 = (-1, 1, 1) * 3
@@ -164,12 +164,12 @@ def checks(root):
         return re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", " ", t, flags=re.S)).replace("&#x27;", "'")
     number = lambda p: int(m.group(1)) if (m := re.search(r"Draft(\d+)\.dc\.html$", p)) else 1
     ahead = [p for p in boards if number(p) < 75]            # the drawings ahead of this one: a later drawing naming it is no drawing of it
-    named = [os.path.basename(p) for p in ahead if re.search(r"universe of (?:p|\d+) mes(?!, ahead)", words(p), re.I)]   # a drawing naming it as its next, ahead, draws it not
+    named = [os.path.basename(p) for p in ahead if re.search(r"families of", words(p), re.I)]
     own["boards"] = len(ahead)
-    say("found" if not named else "is-not", f"the words of the set's {len(ahead)} artboards ahead of this one: a universe of p mes, its other-than me "
-        "and its rounds over all openings, drawn in none; the 74th names it as its next, ahead")
+    say("found" if not named else "is-not", f"the words of the set's {len(ahead)} artboards ahead of this one: a spiral's openings in families of its number, "
+        "drawn in none")
 
-    say("placing", "a grid of 21 moments for a universe of 5 mes, the other-than me outlined and a dashed line through it; a strip of the many and "
+    say("placing", "a grid of 21 moments for a spiral of 5 mes, the other-than me outlined and a dashed line through it; a strip of the many and "
         "the spiral of one; a table of rounds over all openings; a grid of the 9 at its opening of period 3: the drawing's own")
     return lines, own
 

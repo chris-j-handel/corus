@@ -136,3 +136,9 @@ This session's doing: the glance's needs named as PRs by number and v409mgr by n
 > *1 is. 2 is 3 is 4 is 5 there are no slots and i can not understand this. 6 nature has no records so i do not now the value of asking this*
 
 This session's doing: a partner's is laid at statements 1 to 4; 5 and 6 withdrawn, the partner's sayings laid as notes, *slot* in the living files for a next version and *nature has no records* beside Natural Intelligence's record; this session's earlier pages said as stable forms of its prior; a partner's is at 3 and 4 laid as notes for a next version, multiplying across and *with*; the glance's concerns new, 7, 8 and 9.
+
+## 23
+
+> *i do not see why you need me suggesting anything as i can not see 7 8 9 holding you . explain*
+
+This session's doing: the asking owned: notes 7, 8 and 9 follow from the partner's own answers and are v409mgr's at its weighing, and nothing stops this session; the glance re-said, a concern laid only if the session's going on stops at it, and nothing asked of a partner.

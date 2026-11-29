@@ -18,7 +18,8 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its ninth turn:** a partner's saying, a drop-in view of the concerns this session needs a partner's suggesting at, to resolve its aiming, with no back-reference: the session at a glance offered, in the five heads, prior, now, next, all or none at all, and needs, current at all turns.
 - **At its tenth turn:** a partner's saying, do the next valuable thing and offer progress, the method obscuring a partner's role: the 74th drawing made by this session's own weighing, *Euler's Formula, a Me's Spiral Laid onto One Circle*, one me's spiral rising with its moment and its moment dropped to four points of one circle.
 - **At its eleventh turn:** a partner's saying of the aiming, illustrating the universal natural method of exploring and discovering next-and-same-existing, and *lay*, *stepped* and *goes* resolved out as unnatural naming: all this session's drawings, pages, instruments and file names re-said in the living files' own naming, a word check of its own finding none.
-- **At its twelfth turn:** a partner's continue: *receiving* re-said as *reaching*, Exhibit ONE's own naming, and the instruments' comments re-said; and the 75th drawing, *A Universe of p Mes, One Me Other-Than in a Many*.
+- **At its twelfth turn:** a partner's continue: *receiving* re-said as *reaching*, Exhibit ONE's own naming, and the instruments' comments re-said; and the 75th drawing, *A Spiral of Five Mes, One Me Other-Than in a Many*, as re-said at its thirteenth turn.
+- **At its thirteenth turn:** a partner's asking, why the universe is about *p* mes and the value in this naming: little value, the naming re-said at all this session's drawings and pages, a spiral of mes and the numbers themselves; the 73rd, the 74th and the 75th remade.
 
 ## Entered by, and executed at its opening
 
@@ -72,8 +73,8 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 ## Found at its sixth turn, in the workspace, not offered
 
 - **One me observing its own possibling, the spiral of one:** its pair of priors at moment m is √2·e^(−i(2m+1)π/4), Euler's formula at the odd eighths of a round, a quarter of a round a moment, the inverse two moments on; the field's iⁿ at the even eighths.
-- **A universe of p mes, one − at the opener:** at all moments one me's parity other-than both mes at its two sides, one me on at two moments, and the other mes with the spiral of one's four; at 2p moments the inverse of the opening; over all openings a newborn p has the rounds 4 and 4p alone, 2 openings and 2^p − 2, in families of p by rotation.
-- **Two universes of mes observing one another, me 1 to me 1:** side by side, a round of 4pq; one observing, the observer's round a round of the observed's; both observing, the two, from moment 2(p + q) − 2, at the pairs executed.
+- **A spiral of a newborn number of mes, one − at the opener:** at all moments one me's parity other-than both mes at its two sides, one me on at two moments, and the other mes with the spiral of one's four; at twice the number of moments the inverse of the opening; over all openings two rounds alone, 4 and 4 by the number, the openings at the whole in families of the number by rotation.
+- **Two spirals of mes observing one another, me 1 to me 1:** side by side, a round of 4 by both numbers; one observing, the observer's round a round of the observed's; both observing, the two, from moment twice the two numbers together, less 2, at the pairs executed.
 - Their instruments come with the 74th to 76th drawings, at a partner's is.
 
 ## Offered at its seventh turn, 29 November
@@ -127,16 +128,22 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 
 ## Offered at its twelfth turn, 29 November
 
-- `illustrations/artboards/Draft75.dc.html` and its view, `illustrations/draft_75_a_universe_of_p_mes_one_me_other_than_in_a_many_resolved_by_exhibit_one_s_own_code.png`: the 75th drawing, four parts and a list.
-- `The_75th_drawing_a_universe_of_p_mes_one_me_other_than_in_a_many.md`: its page.
-- `instruments/check_a_universe_of_p_mes.py`: its check, 7 lines is, 1 found, 1 a placing. `instruments/make_draft75.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- `illustrations/artboards/Draft75.dc.html` and its view, `illustrations/draft_75_a_spiral_of_five_mes_one_me_other_than_in_a_many_resolved_by_exhibit_one_s_own_code.png`: the 75th drawing, four parts and a list.
+- `The_75th_drawing_a_spiral_of_five_mes_one_me_other_than_in_a_many.md`: its page.
+- `instruments/check_a_spiral_of_five_mes_one_me_other_than.py`: its check, 7 lines is, 1 found, 1 a placing. `instruments/make_draft75.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
 - *Receiving* re-said *reaching* at the 73rd, its check and maker, the 74th's page and check, and the droplet's page and instrument; the 73rd remade.
 - The glance current; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 13.
 
 ## Found at its twelfth turn
 
-- **A universe of p mes has one me other-than in a many with the four:** one me on at two moments, the many the spiral of one's prior, −1 at 2p moments, at odd sizes 3 to 39.
-- **A newborn's universe has two rounds alone, 4 and 4p,** over all openings of 3, 5, 7 and 11 mes; a 9 has a round of the 3 in it; and the openings at 4p are families of p, p dividing 2^p − 2.
+- **A spiral of mes has one me other-than in a many with the four:** one me on at two moments, the many the spiral of one's prior, −1 at twice the number of moments, at odd numbers 3 to 39.
+- **A spiral of a newborn number of mes has two rounds alone, 4 and 4 by the number,** over all openings of 3, 5, 7 and 11 mes; a 9 has a round of the 3 in it; and the openings at the whole are families of the number: 5 divides 30, 7 divides 126.
+
+## Offered at its thirteenth turn, 29 November
+
+- The 75th renamed, *A Spiral of Five Mes, One Me Other-Than in a Many*, its page, its check and its view; the 73rd's newborns living and the 74th's next re-said; the three drawings remade, byte for byte and pixel for pixel.
+- The word check of this session's own with *a universe of mes* and the letter *p*; no place.
+- The glance current; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 14.
 
 ## Breakings, said and restored
 
@@ -144,6 +151,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - At its third turn this session's page and instrument of the 72nd said the 72nd's own word of a giving, of a me-parity's chain. Exhibit ONE's names have no giving: a me possibles, its 10-next-co-possibling, and an other observes, its 2-now-possibling. Restored at its fifth turn: the larger is the smaller by a number, and 1.
 - At its fifth turn the 73rd's drawing, check and page rested a sentence on a partner's word, *nothing comes again in nature*. Restored at its seventh turn by executing: a spiral's parities with their moment other-than at all moments, an again of the moment dropped; the drawing remade.
 - At its sixth turn a reply said *alike*, of mes and of universes, and measured a pattern by a proof, *found, not proved*, the breaking v410primes named; four sentences of its pages measured an is by a proof. Restored at its seventh turn: other-than, is-or-is-not, and the universe of the is, the numbers executed.
+- At its sixth to twelfth turns this session named Exhibit ONE's spiral of selves *a universe of p mes*: *universe* its own naming by a partner's word, and *p* the math side's letter, a fixing. A partner asked its value at the thirteenth turn; restored by Exhibit ONE's own naming, a spiral of mes, and the numbers themselves.
 - At its seventh turn the droplet said same-as as other-than's is-not, an observing of same, and its instrument re-said a comparison of a name as an observing. Restored at its eighth turn: same-as a same-named thing, said with a partner's saying and executed by the code's own lines, its same-existing names in no comparison of the observing.
 
 ## A partner's method of speaking
@@ -158,7 +166,7 @@ At its eleventh turn, a partner's saying: the illustrating is of the universal n
 
 ## Its next reach
 
-- **The 76th drawing, by this session's own weighing:** two universes of mes observing one another. The 74th and the 75th are made.
+- **The 76th drawing, by this session's own weighing:** two spirals of mes observing one another. The 74th and the 75th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; the torus of 3 by 5 by 7, the centre 105, and a doubling's 2, 4 and 8.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
 - **A second session's second hand at the thirteen drawings, the 59th to the 71st,** asked by v410illustrating: the 71st and the 59th have a second hand, and the 60th is next, a drawing at a time. The managing session has a second hand at the figures in its own next, and one hand at a thing is said with it at the exchange.
@@ -178,6 +186,6 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/exhibit_one_s_code_re_said_by_other_than_alone.py .`
 - `python3 -I incoming/v411illustrating/instruments/check_euler_s_formula_a_me_s_spiral_fixed_as_one_circle.py .`
 - `python3 -I incoming/v411illustrating/instruments/the_words_resolved_out_of_this_session_s_naming.py .`
-- `python3 -I incoming/v411illustrating/instruments/check_a_universe_of_p_mes.py .`
+- `python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_five_mes_one_me_other_than.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft75.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft74.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
