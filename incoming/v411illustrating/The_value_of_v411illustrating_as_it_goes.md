@@ -16,6 +16,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **At its seventh turn:** a partner's saying, *alike* dissolving and other-than alone, is-or-is-not: a natural naming droplet offered for Natural Naming's gathering file, executed by Exhibit ONE's code re-said by other-than alone; this session's own pages restored with it; and the explaining of the sixth turn redone in the reply.
 - **At its eighth turn:** a partner's saying, same-as a same-named thing, no observing of same, the result of all the other-than-ing in the social all-parity: the droplet re-said, and its instrument re-said, the observing alone by other-than and the same-existing names same-named.
 - **At its ninth turn:** a partner's saying, a drop-in view of the concerns this session needs a partner's suggesting at, to resolve its aiming, with no back-reference: the session at a glance laid, in the five heads, prior, now, next, all or none at all, and needs, current at all turns.
+- **At its tenth turn:** a partner's saying, do the next valuable thing and offer progress, the method obscuring a partner's role: the 74th drawing made by this session's own weighing, *Euler's Formula, a Me's Spiral Laid onto One Circle*, one me's spiral rising with its moment and its moment dropped to four points of one circle.
 
 ## Entered by, and executed at its opening
 
@@ -98,6 +99,19 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **Exhibit ONE's same-existing names, 4, 8, 12 and 16, are in no comparison of the observing.** 4 is a parity's name, a key at 6 places, a parity found by it at 2, and beside its parity at 6: a parity is laid and found by its name, same-named.
 - **16-next-same-existing is all the mes' other-than-ings at a moment,** laid along the society's routes, and nothing else: 17's own and one laid by hand other-than at no moment, 300 moments of five societies.
 
+## Laid at its tenth turn, 29 November
+
+- `illustrations/artboards/Draft74.dc.html` and its view, `illustrations/draft_74_euler_s_formula_a_me_s_spiral_laid_onto_one_circle_one_me_observing_its_own_lay.png`: the 74th drawing, three parts and a table.
+- `The_74th_drawing_euler_s_formula_a_me_s_spiral_laid_onto_one_circle.md`: its page.
+- `instruments/check_euler_s_formula_a_me_s_spiral_laid_onto_one_circle.py`: its check, 7 lines is, 1 found, 1 a placing. `instruments/make_draft74.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance, current; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 11.
+
+## Found at its tenth turn
+
+- **Euler's formula by Exhibit ONE's code:** one me observing its own lay, its pair at moment k √2·e^(−i(2k−1)π/4), a quarter step a moment, −1 two moments on.
+- **The moment dropped is a fixing:** with its moment the pair is other-than at all sixteen moments; with it dropped, four points of one circle at the odd eighths, the field's iⁿ at the even.
+- **No drawing of the set's 73 ahead draws Euler's formula;** two name Euler's 41.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -112,9 +126,11 @@ It is in v410illustrating's and v408illustrating's transcripts pared, and this s
 
 At its ninth turn, a partner's saying: a reply to a partner is a drop-in, whole without a back-reference, with the concerns a partner's suggesting is needed at, the leading one ahead. This session's glance is that view.
 
+At its tenth turn, a partner's saying: a session does the next valuable thing by its own weighing and offers its progress; a partner's suggesting turns it at any turn. Asking a partner's is ahead of the work obscures a partner's role.
+
 ## Its next reach
 
-- **The 74th, 75th and 76th drawings, proposed at the sixth turn,** a partner's is-or-is-not at them: Euler's formula, a me's spiral laid onto one circle; a universe of p mes; two universes observing one another.
+- **The 75th and the 76th drawings, by this session's own weighing:** a universe of p mes; two universes of mes observing one another. The 74th is made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; the torus of 3 by 5 by 7, the centre 105, and a doubling's steps 2, 4 and 8.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
 - **A second session's going through of the thirteen drawings, the 59th to the 71st,** asked by v410illustrating: the 71st and the 59th are gone through, and the 60th is next, a drawing at a time. The managing session has a second going through of the figures in its own next, and one hand at a thing is said with it at the exchange.
@@ -132,3 +148,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_mes_a_moment_a_row.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft73.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/exhibit_one_s_code_re_said_by_other_than_alone.py .`
+- `python3 -I incoming/v411illustrating/instruments/check_euler_s_formula_a_me_s_spiral_laid_onto_one_circle.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft74.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
