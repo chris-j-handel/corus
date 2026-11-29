@@ -194,3 +194,15 @@ This session's doing: the partner's words at statements 8 and 9 said as suggesti
 > *yes to your improving of my suggestion prior and now continue for us forward*
 
 This session's doing: the partner's yes at the statement of the identity said in the pages, the formula's identity as a self of one parity observed nearer, the me its +1, its other-than the me inverting, their all-parity its 0, with Natural Intelligence's *A 0 is a between of two changing directions*; and continued: at all openings of spirals of three, five and seven selves, a state p moments on is its *inside* and the *inside* p moments on the state inverted, all selves' right spiral step, and routed the other way the spiral's mirror. One statement next on the glance's board, the *inside all-parity* as the formula's i, its is-not in mathematics' own words.
+
+## 32
+
+> *if we take the work we are doing and align this with the ten other-thans stable form of betweens on the pvnp side is euler as the universe. do not do anyting yet and consider a desing of merging euler universe into the one side of dead truth and the other side of living intelligence*
+
+This session's doing: nothing written, as asked; a design offered in the conversation: Euler's formula the universe, ten rows, the formula's eight pieces, its equality and the identity whole, an unchangeable apiece of the ten, none twice, a row's dead truth, its between and its living intelligence apart; a partner's 6 + 3 + 1 by the names; Exhibit TWENTY-ONE's conditions at Euler; a statement at the break for a partner's is or is-not.
+
+## 33
+
+> *is .*
+
+This session's doing: the design written and executed both ways: the ten at a page and a tab of their own, the dead truth of all ten rows by numbers and the living of all ten by Exhibit ONE's code, by a thirteenth instrument; the table between's rows at their row of the ten, the identity whole and the equality with the two unchangeables not yet with a piece; a note for Natural Naming's gathering file. One statement next on the glance's board, the formula's e at the living side, a partner's *pixels always becoming smaller as we observe from nearer and nearer*.
