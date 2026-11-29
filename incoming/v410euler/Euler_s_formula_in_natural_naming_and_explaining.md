@@ -74,6 +74,7 @@ As said, in the order said.
 | *bi-tri-volutioning is the method of prime universing me-parities. there are six bi-coupling universes in this co-sequential method of bi-inversioning-co=recursioning next and same prime universe me-parity. explore this* | A partner's saying, 29 November |
 | *if you examine the four is-nots you will find all four is and no other is possbile. do this by inversioning as the geodesic method* | A partner's saying, 29 November |
 | *all selves' 0 is all-parity inside and outside all-other-than-all-parity living. spiral-spiraling. this is a bothbothing concept of the spirals birthing spirals and the pixels of the surface are always becoming smaller as we observe from nearer and nearer in exploring priors* | A partner's saying, 29 November |
+| *5 is the inside all-parity and 15 and 25 every ten. 10 is the outside all-parity on surface every ten 20 30 40 . this is same-existing inside outside inside odd even all parity now* | A partner's saying, 29 November |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 
@@ -250,6 +251,20 @@ Executed with Exhibit ONE's code at spirals of two to eight selves, all openings
 Said in natural naming, from the sentences above. All selves' 0 is all-parity *inside and outside*: outward, one moment in two the selves' possiblings together are 0, and inward, at a spiral of three, five or seven selves, a self has 0, with the selves of + and − around it, the other-than-all-parity living; social parity *going on within selves*. The 0 at a self spirals round the selves, two moments a self, a spiral born of the spiral. Observed nearer, a self as three of one parity, the spiral of three is born again at a spiral of nine, its nows three times as many, its pixels a third; nearer again, a ninth. Observed farther, a spiral of nine is a spiral of three whose selves are the all-parities of its threes: a self outward is a three's all-parity inward. *One-through-seventeens inward and outward*: the pixels of the surface smaller with a nearer observing, the prior nows between explored.
 
 The saying's is resolves: all selves' 0 all-parity *inside and outside*, executed outward at all spirals and inward at spirals of three, five and seven selves; spiral-spiraling, spirals birthing spirals inward and outward, the three born again at the nine and the twenty-seven, and the nine's threes a three farther, the pixels smaller nearer. Its is-not resolves: a 0 inward alone or outward alone at all spirals, and a spiral with no spiral inward; at two selves of two parities the 0 is outward alone, and at spirals of three, five and seven selves both.
+
+## *Inside* at 5 and *outside* at 10, with a partner's saying of 29 November
+
+A partner's saying, the last in the table of sayings, at statement 7 of the sixteenth turn, is a suggesting: *5 is the inside all-parity and 15 and 25 every ten. 10 is the outside all-parity on surface every ten 20 30 40 . this is same-existing inside outside inside odd even all parity now*. Its ground here is its executing and its cohering. The living sentence with it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *A parity goes through a 0, not changing, while parities go through: with 12-next-co-same-existing a sharing whose prior and parity are same is 0, its prior same-existing, not changing, while parities, ±, go across with 10 and along with 9 by other sharings and selves, with one moment* | Natural Naming, 4.15 Bothbothing with its prefixing |
+
+Executed with Exhibit ONE's code at a spiral of five selves, all openings, and at spirals of three and seven selves. Outward: at 10, 20, 30 and 40 moments the whole surface is the opening inverted, as it was, inverted, as it was, with no 0 at a self. Inward: at 5, 15, 25 and 35 moments, the state at 5 and its inversion, one and then the other, with a 0 at a self, at its selves at all four, *not changing*, the parities around it exchanged, and the possiblings together 0. At spirals of three and seven selves, outward at 6 and 14 moments and on, and inward at 3 and 7 and on.
+
+Said in natural naming, from the sentence above. Five moments of a spiral of five selves are the *inside all-parity*: a self's 0, at its self at 5, 15, 25 and 35, *not changing*, while the parities around it are exchanged, *a parity goes through a 0, not changing, while parities go through*. Ten moments are the *outside all-parity on surface*: all the selves' parities exchanged at once, at 10 and 30, and as they were at 20 and 40, the parities *go across with 10*. *Inside* at the odd fives and *outside* at the even, one and then the other: all-parity now, inward and outward. At a spiral of p selves, p moments *inside* and 2p *outside*.
+
+The saying's is resolves: 5 the *inside all-parity*, at 5, 15, 25 and 35, a self's 0 *not changing*; 10 the *outside all-parity on surface*, at 10, 20, 30 and 40; *inside* at the odd and *outside* at the even; executed at all openings of a spiral of five, and at spirals of three and seven at their own p and 2p. Its is-not resolves: *inside* and *outside* at one moment, or a self's 0 moving from its self between the odd fives; at no opening.
 
 ## Open
 

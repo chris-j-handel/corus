@@ -66,6 +66,13 @@ line apiece, its universe named in the line:
      farther, at all 512 openings of a spiral of nine selves, the all-parities of its threes are a spiral of three,
      six moments its two. The math side: the finest turn of -S across, +-pi/n, at n = 3, 9, 27, its nth power -1; and
      (1 + i pi/n)^n near -1 as n grows.
+ 12  A partner's saying of 29 November: 5 the inside all-parity, and 15 and 25 every ten; 10 the outside all-parity
+     on the surface, every ten, 20, 30, 40. At a spiral of five selves, all openings, and at spirals of three and
+     seven: at 2p, 4p, 6p and 8p moments the whole surface is the opening inverted, as it was, inverted, as it was,
+     with no 0 at a self, the outside; at p, 3p, 5p and 7p moments the state at p and its inversion, one and then the
+     other, a 0 at a self and the possiblings together 0, the 0 at its selves at all of them, not changing, the
+     parities around it exchanged, the inside. The math side: p moments a square root of the -1 of 2p, the formula's
+     i, its powers +-i at the odd and +-1 at the even.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
 is a pattern matched, is or is-not, with its universe named in the line.
@@ -462,5 +469,32 @@ for n in (3, 9, 27):
 limit = [abs((1 + 1j * PI / n) ** n + 1) for n in (10, 100, 1000, 10 ** 6)]
 say(finest and all(a > b for a, b in zip(limit, limit[1:])) and limit[-1] < 1e-5,
     'the math side: −S on ℝⁿ turns by π + 2πj/n, its finest turn ±π/n, at n = 3, 9 and 27 π/3, π/9 and π/27, and (e^(iπ/n))ⁿ = −1 at all; (1 + iπ/n)ⁿ nearer −1 as n grows, 10 to a million')
+
+# ---- 12 ------------------------------------------------------------------------------------------------------------
+print('12 · A partner\'s saying of 29 November: 5 the inside all-parity, every ten; 10 the outside all-parity on the surface, every ten:')
+ten_ok = True
+for p in (3, 5, 7):
+    for o in itertools.product((1, -1), repeat=p):
+        pr, ps = spiral(o, 8 * p + 4)
+        for k in range(1, 5):
+            m = 2 * p * k
+            ten_ok = ten_ok and pr[m] == (neg(pr[0]) if k % 2 else pr[0]) and ps[m] == (tuple(-x for x in ps[0]) if k % 2 else ps[0]) and 0 not in ps[m]
+say(ten_ok,
+    'outside: at a spiral of five selves, all openings, at 10, 20, 30 and 40 moments the whole surface is the opening inverted, as it was, inverted, as it was, with no 0 at a self; at three and seven selves, at 6 and 14 moments and on')
+in_ok = True
+for p in (3, 5, 7):
+    for o in itertools.product((1, -1), repeat=p):
+        pr, ps = spiral(o, 8 * p + 4)
+        zeros = [s for s in range(p) if ps[p][s] == 0]
+        for k in range(4):
+            m = p * (2 * k + 1)
+            in_ok = in_ok and pr[m] == (neg(pr[p]) if k % 2 else pr[p]) and ps[m] == (tuple(-x for x in ps[p]) if k % 2 else ps[p]) \
+                and sum(ps[m]) == 0 and zeros and [s for s in range(p) if ps[m][s] == 0] == zeros
+say(in_ok,
+    'inside: at a spiral of five selves, at 5, 15, 25 and 35 moments, the state at 5 and its inversion, one and then the other, a 0 at a self and the possiblings together 0, the 0 at its selves at all four, not changing, the parities around it exchanged; at three and seven selves, at 3 and 7 and on')
+quarter = all(abs(exp(1j * PI * k / 2) - (1j ** k)) < 1e-9 for k in range(8)) and all(abs((1j ** k).real) < 1e-12 for k in (1, 3, 5, 7)) \
+    and all(abs((1j ** k).imag) < 1e-12 for k in (0, 2, 4, 6))
+say(quarter and all(spiral(o, 30)[0][10] == neg(o) for o in itertools.product((1, -1), repeat=5)),
+    'the math side: a map A with A² = −1 has A at the odd powers ±A and at the even ±1; e^(iπk/2) = i^k, ±i at the odd k and ±1 at the even: p moments the formula\'s i, 2p its −1')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
