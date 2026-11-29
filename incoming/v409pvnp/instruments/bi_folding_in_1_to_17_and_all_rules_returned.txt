@@ -1,0 +1,10 @@
+1 by nand alone a name's three moves are other-thans of its places: 8 up of its top place, 17 less of all four, 9 less of its three low places: is
+2 by the three moves the sixteen names are four bi-foldings, 1-9-8-16, 3-11-6-14, 2-15-7-10 and 4-13-5-12: is
+3 of all 65,536 rules, the ones the same under the three moves are the 16 made of whole bi-foldings, the all and the none among them: is
+   rules the same under the three moves: 16 · rules broken by one of them: 65,520
+4 the folds inward are 3 less with a two, 5 less with a four, 9 less with an eight and 17 less with the sixteen: is
+5 by the folds inward all sixteen names are carried to one another: is
+6 of all 65,536 rules, the ones the same under the folds inward are two: the all and the none: is
+7 all other rules, 65,534, are broken by a fold inward: a marked name carried to a name not marked: is
+
+7 lines is, 0 is-not, 1 sized

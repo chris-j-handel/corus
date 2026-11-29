@@ -1,0 +1,11 @@
+1 a fold with 2^j names is the other-than of a name's j low places, by nand alone: universes of 1 to 12 binaries, all names: is
+2 the other-than of one place alone is a fold after the fold of its prior scale, at all places: universes of 1 to 12 binaries, all names: is
+3 by its folds inward all names of a universe are carried to one another: universes of 1 to 20 binaries, to 1,048,576 names: is
+   its reason whole, with all universes: by 2 a name is carried to any name by the other-thans of the places they are unlike at; and a rule the same under the folds, marking one name, marks all it is carried to (a reason)
+4 the rules the same under a universe's folds inward are two, the all and the none: all rules of universes of 1 to 4 binaries: is
+   1 binaries, 4 rules, 2 the same · 2 binaries, 16 rules, 2 the same · 3 binaries, 256 rules, 2 the same · 4 binaries, 65,536 rules, 2 the same
+5 the folds inward of a universe carry a name of one universe to a name of the same universe: two universes, 1 to 10 binaries apiece: is
+6 one fold more carries all names of one universe to names of the other, and with it the two are one universe, all names carried to one another: is
+7 a rule of two universes bi-coupled is a rule of one with a rule of the other: the rules of a next universe are its prior's rules by themselves, 4, 16, 256, 65,536: is
+
+7 lines is, 0 is-not

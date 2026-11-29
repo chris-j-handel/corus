@@ -1,0 +1,13 @@
+Kind 1, drawn conditions with a marked opening
+ binaries     openings  conflicts  seconds
+       50         2^50          0     0.00   found: True
+      200        2^200        441     0.00   found: True
+    1,000       2^1000     21,011     0.52   found: True
+    5,000       2^5000     78,033     5.74   found: True
+
+Kind 2, n + 1 pigeons into n holes
+ holes  binaries    conflicts  seconds   conflicts, one hole more
+     6        42          994     0.00                              found: False
+     7        56        6,383     0.03                      x 6.4   found: False
+     8        72       37,288     0.26                      x 5.8   found: False
+     9        90      319,668     3.59                      x 8.6   found: False

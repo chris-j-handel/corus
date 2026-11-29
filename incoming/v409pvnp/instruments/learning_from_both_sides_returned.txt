@@ -1,0 +1,6 @@
+n + 1 pigeons into n holes, learning from both sides, carried through the whole search
+ holes   neither way better: set   learned   one way better: set   learned
+     3                        15         7                    10         5
+     4                        79        37                    46        23   per hole: x5.3 and x4.6
+     5                       458       211                   238       119   per hole: x5.8 and x5.2
+     6                     2,926     1,364                 1,438       719   per hole: x6.4 and x6.0

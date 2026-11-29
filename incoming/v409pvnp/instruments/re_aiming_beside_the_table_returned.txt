@@ -1,0 +1,12 @@
+Part 1: k-clauses, one marked opening planted, n = 16 places; the table's mean is 32,768
+   k = 3: re-aiming stood at, median        45   Schoening's bound grows as (2 - 2/k)^n = 1.333^n
+   k = 4: re-aiming stood at, median       248   Schoening's bound grows as (2 - 2/k)^n = 1.500^n
+   k = 5: re-aiming stood at, median       918   Schoening's bound grows as (2 - 2/k)^n = 1.600^n
+   k = 6: re-aiming stood at, median     3,798   Schoening's bound grows as (2 - 2/k)^n = 1.667^n
+
+Part 2: one clause per unmarked opening, 'not this opening'; only p is marked
+ places  the table, mean  re-aiming, median  re-aiming / table
+      6             32.5                 37                1.1
+      8            128.5                243                1.9
+     10            512.5                916                1.8
+     12          2,048.5              2,434                1.2
