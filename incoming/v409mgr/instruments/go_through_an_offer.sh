@@ -2,8 +2,9 @@
 # usage: go_through.sh N   — one open offer gone through apart at its newest head; prints what is found, brings nothing in
 set -u
 N="$1"; R=/home/claude/corus; cd "$R" || exit 1
+REPO=$(git remote get-url origin | sed -E 's#\.git$##; s#^.*[:/]([^/]+/[^/]+)$#\1#')   # the set's address at the host, from the copy's own remote; no account's name in this page
 git fetch -q --depth=300 origin main 2>/dev/null
-J=$(gh api repos/chris-j-handel/corus/pulls/$N --jq '"\(.head.sha) \(.base.ref) \(.head.ref)"'); HEAD=${J%% *}; REST=${J#* }; BASE=${REST%% *}; REF=${REST#* }
+J=$(gh api repos/$REPO/pulls/$N --jq '"\(.head.sha) \(.base.ref) \(.head.ref)"'); HEAD=${J%% *}; REST=${J#* }; BASE=${REST%% *}; REF=${REST#* }
 SESS=${REF##*-}
 echo "== #$N head ${HEAD:0:7} base ${BASE:0:24} session $SESS"
 if [ "${SKIP:-0}" != "1" ]; then timeout 900 python3 -I incoming/v404mgr/instruments/read_for_harm.py . $N incoming/v404mgr/The_sessions_v403cohering_and_v404helping_read_whole.md > /tmp/scratch/harm_$N.txt 2>&1; fi
