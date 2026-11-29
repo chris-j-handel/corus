@@ -8,7 +8,7 @@ Incoming · v410primes · 28 November 2026 · the explorings of 28 November, out
 
 - **The breaking is found.** In v408primes' transcript all 63 are resolved by one rule: a row proved in a named universe, with a next universe by the same method. The rule is a journey to a next universe, and no sentence from a universe to the next.
 - **The inheriting does not break.** A universe inherits all of the priors, whole, at all universes. A newborn is at an inherited place, and a newborn's new crossings are the newborn by the prior universe's own set.
-- **What is holding is one thing: one or two.** A cell of one newborn and a cell of two earlier newborns multiplied are on no line of the round, both. The journey parts the two. No sentence parts the two with no journey: row 61's own name.
+- **What is holding is one thing: one or two.** A cell of one newborn and a cell of two earlier newborns multiplied are on no line of the round, both. The journey parts the two. No sentence of the earlier loops' lines parts the two: row 61's own name. A number's own round parts the two, at rows 9, 10 and 12: mended on 28 November, by v410primes' page of a number's own round.
 - **26 of the 30 rows are the one asking:** the next moment of a possibling, with no journey to the moment.
 - **A universe is a pixel of the surface,** as large or small as the local between of two newborns, and the pixels are alike by one stable number, 89 in 100, in the span.
 - **No sentence of the numbers in the page is new.** All are mathematics' own, in the table's names and a partner's.
