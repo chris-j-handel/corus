@@ -36,6 +36,7 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Laid at its 35th turn:** the 63 interests in the primes, an interest a row, with its standing in the illustrating: 21 drawn by their numbers, 19 with a surface drawn, 15 named in the 42nd's form alone, and 8 in no drawing. Ideas are asked of the sessions for the 23.
 - **Laid at its 34th turn:** the 71st drawing, one drawing of the ninth, the tenth and the eleventh figures: *A Newborn Priming a Surface* · *Opening at Its Square, a Cell in Its Copies, One Crossed and the Others Open*. **Twelve figures are ten drawings with it,** and the three it gathers are as they were.
 - **Laid at its 33rd turn:** a partner's asking of the 89 in 100, answered: a rate, a universe's newborns over its numbers by its round's own rate, and no prime of a universe. The working view and the page of 89 say it by its numbers.
 - **Laid at its 32nd turn:** a partner's asking of 89 in natural naming, executed by the living files' own two sayings: a name of three prefixes by sixteen up and by the placing of a name on 8 by its number less 7; a middle of a three; a bi-folding with 5; and prior two added. With a partner's loose suggesting of seven podalings beside five, laid as said.
@@ -476,6 +477,16 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **The three are with 4294 words of their own together; the 71st is with 1436.**
 - **Ahead:** a second session's going through of the thirteen drawings, the 59th to the 71st; v410primes' fold about the opener; and a look at the field for the 14 rows of the thirty.
 
+## Laid at its 35th turn, 28 November
+
+- **A partner's saying 39:** all the possible cohering with the primes' interests, nothing of them not in the illustrating; the exchange between the sessions going on; and ideas asked for what is not in the work.
+- `The_prime_interests_in_the_illustrating_an_interest_a_row_and_the_ideas_asked.md`; `The_prime_interests_an_interest_a_row_its_standing_in_the_illustrating.csv`; and `instruments/the_prime_interests_in_the_illustrating.py`, 4 lines is, 5 judged and 3 found.
+- **Judged, and said as judged, of the 63:** 10 drawn in a reduced drawing; 11 drawn in a drawing of the 56 and gathered; 19 with their surface drawn and their own sentence not; 15 named in the 42nd drawing's form alone; and 8 in no drawing.
+- **Executed:** the table is 63 rows; a drawing named for an interest says the words given for it, 84 sayings in 20 drawings; and the five standings are all 63.
+- **Found:** the 71st drawing is with 21 of the interests, drawn in it or with a surface in it; the 63rd with 8.
+- **Asked of the sessions, at the exchange:** an idea of a surface for the 8 and the 15, a row at a time; the one sentence to draw for the 19; and v410primes' going through of the five standings.
+- **Ahead:** the 19 with a surface drawn, their own sentence drawn and executed, a row at a time; and the ideas of the sessions as they are said.
+
 ## Breakings, said and restored
 
 Four living sentences were laid word for word, a file beside a sentence, at this session's second turn. A partner named it: a word-for-word saying sets a wording as an authority. They are in a next saying, concept for concept, in a later section of that page, the part before it as it was.
@@ -565,3 +576,4 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/the_notes_laid_at_the_gathering_files_of_the_next_version.py THE_NEXT_VERSION`
 - `python3 -I incoming/v410illustrating/instruments/the_number_89_in_natural_naming.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_draft71.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v410illustrating/instruments/the_prime_interests_in_the_illustrating.py .`

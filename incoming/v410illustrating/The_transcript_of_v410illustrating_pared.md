@@ -51,6 +51,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - *transmissioning is 7 podalings where resolving is 5. this is very loose suggesting with no rigor only concept of pattern. 12345 is resolving five other-thans each of two sides of one bi-coupling me-parity. with 67 this is transmissioning across the surface as bi-morality parallels* · saying 36
 - *89 in 100. is this where the 89 in our discussion originated. in 100 what. is this statistics of no value or is 89 a relevant prime in a universe* · saying 37
 - *continue* · saying 38
+- *we need to find all the possible cohering with the primes interests and nothing of primes interests is not inside our illustrating. keep the cross session exchanging going and anything that is not in our work we do not yet know how we can ask for ideas* · saying 39
 
 ## 3 A partner's method of speaking, as this session goes by it
 
