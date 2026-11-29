@@ -447,6 +447,7 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - `A_newborn_priming_a_surface_a_partner_s_saying_executed_and_a_working_view.md`; `instruments/check_a_newborn_priming_a_surface.py`, 12 lines is, 3 found, 1 a placing; `instruments/make_a_working_view_of_a_newborn_priming_a_surface.py`; and `illustrations/working_views/a_working_view_a_newborn_priming_a_surface.png`.
 - **Found, by v410primes' numbers made anew by a second hand:** a newborn is at the 0 of its own round, silent to its square; its new crossings are itself by the prior set; a cell of the prior set is in as many copies as the newborn, one crossed; under the next newborn's square an open cell is a newborn; and a universe's numbers are the between of two newborns by the two added.
 - **A working view is no drawing of the set.** The twelve are as they were. One drawing of the ninth, the tenth and the eleventh figures is a candidate ahead.
+- **This session's sixteen notes are offered into the next version, #1340:** six gathering files, 16 lines added and none removed, a note at the end of its file's head; the set's check at the next version passing. Laid by `instruments/the_notes_laid_at_the_gathering_files_of_the_next_version.py`; a second laying by it lays none. The working view is offer #1339.
 
 ## Breakings, said and restored
 
@@ -534,3 +535,4 @@ From the repository's root, the paths as an instrument's own usage says them:
 - `python3 -I incoming/v410illustrating/instruments/make_draft70.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v410illustrating/instruments/check_a_newborn_priming_a_surface.py .`
 - `python3 -I incoming/v410illustrating/instruments/make_a_working_view_of_a_newborn_priming_a_surface.py A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v410illustrating/instruments/the_notes_laid_at_the_gathering_files_of_the_next_version.py THE_NEXT_VERSION`

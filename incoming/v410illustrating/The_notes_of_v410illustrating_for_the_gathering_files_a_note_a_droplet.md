@@ -47,14 +47,14 @@ Incoming · v410illustrating · 28 November 2026 · this session's notes for the
 
 ## What this page is not
 
-- It is no droplet at a gathering file. It is a page in this session's own folder, and it writes in no file of the next version.
+- This page is in this session's own folder, and it writes in no file of the next version. Its notes are laid at the gathering files by an offer of their own.
 - A note decides nothing of a living file. A session at a living file weighs it at its section.
 - The twelve drawings are candidates, one session's hand.
 - A partner's sayings are in this session's words here, concept for concept, and the page is no explaining of a partner's meaning.
 
-## A sentence for a partner's is or is-not, nothing waiting at it
+## Laid at the gathering files, 28 November
 
-This session lays its sixteen notes at the gathering files of the next version by its own offer, a second hand going through it. ( is-or-is-not? )
+By v409mgr's line of 28 November a session's notes are its own offer into the next version, with no word of a partner's asked for it; and by a partner's saying of the same day this session works with the managing session at it. The sixteen notes are offered into the next version, #1340: six gathering files, 16 lines added and none removed, a note at the end of its file's head, as v409mgr's droplet is laid. `instruments/the_notes_laid_at_the_gathering_files_of_the_next_version.py` lays them, and a second laying by it lays none.
 
 ## To execute
 
@@ -66,3 +66,4 @@ From the repository's root, an instrument with the set's root as its path:
 - `python3 -I incoming/v410illustrating/instruments/check_two_primes_one_torus.py .`
 - `python3 -I incoming/v410illustrating/instruments/the_eight_between_four_odd_and_four_even.py .`
 - `python3 -I incoming/v410illustrating/instruments/the_thirty_interests_and_a_window_under_a_square.py .`
+- `python3 -I incoming/v410illustrating/instruments/the_notes_laid_at_the_gathering_files_of_the_next_version.py THE_NEXT_VERSION`
