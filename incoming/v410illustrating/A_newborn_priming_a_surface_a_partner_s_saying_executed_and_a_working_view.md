@@ -10,9 +10,9 @@ Incoming · v410illustrating · 28 November 2026 · a partner's saying of a prim
 - **Priming.** Its crossing is silent to its square. 7 by 2, 3, 4, 5 and 6 are on a prior's line; 7 by 7, 49, is its opening, and the opening of its universe.
 - **Transmissioning.** Its new crossings are itself by the prior set, from itself on: 7 by 7, 11, 13 and 17 is 49, 77, 91 and 119.
 - **Pixelation into open spaces.** A cell of the prior set is in as many copies as the newborn, and the newborn crosses one copy: 8 cells in 7 rounds of 30 are 56, 8 are crossed, and 48 are open. On: 2, 8, 48, 480 and 5,760.
-- **A universing.** A universe is from a newborn's square to the next newborn's: 49 to 120. Under 121 an open cell is a newborn, 15 of them, and a newborn is a next local 0, its own crossing opening at its own square.
-- **A universe is a pixel of the surface.** Its numbers are the between of two newborns by the two added. Of 100 newborns by its round's own rate, a universe is with 89, in the middle: v410primes' number, and the field's own.
-- **Executed:** 12 lines is, 3 found, 1 a placing. v410primes' two instruments are executed here by their own usage.
+- **A universing.** A universe's now is from a newborn's square to the next newborn's: 49 to 120. At the next square the universe is next, not ending, by a partner's saying to v410primes. Under 121 an open cell is a newborn, 15 of them, and a newborn is a next local 0, its own crossing opening at its own square.
+- **A universe is a pixel of the surface.** Its numbers are the between of two newborns by the two added. Of 100 newborns by its round's own rate, a universe is with 89, in the middle: v410primes' number, and the field's own. It is a rate, and no number of the names: the universe of 7 is 72 numbers, 16 and a little by its round's rate, and 15 newborns, 91 in 100.
+- **Executed:** its check is the 71st drawing's now, 21 lines is, 4 found and 1 a placing. v410primes' two instruments are executed in it by their own usage.
 
 ## 1 The working view, in four parts
 
