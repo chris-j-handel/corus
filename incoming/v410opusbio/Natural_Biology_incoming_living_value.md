@@ -39,6 +39,8 @@
 
 ### With the four, concepts of their own
 
+- All-parity is other-than-other-than all me-universes and all me-parities, bothbothing.
+
 - Dormancy is a long me-now moment of universal all-parity.
 - A pause of thinking and a pause of growing as a butterfly are one concept: a long series of sequencings of no next priors.
 
@@ -71,6 +73,8 @@
 - The leaves' patterning is the inherited prior other-than-other-than-all-parities.
 - New leaves are right spiraling odd numberings.
 - A member's changing of stable form, or its entering or leaving, a birth or a death, is its universal set's changing that momentary; an unchanging thing has the parity of its last colliding, sharing no momentary changing.
+
+*The all-parity sentence, a partner's saying of 29 November at the statement at this session's break, as said,* all-parity is other-than-other-than all me-universes and all me-parities bothbothing, *both for the session too. Executed with Exhibit ONE's threes, its living sentence co me-parity, bi other-parity, tri all-parity: in no three of the seventeen is tri next to co, and bi is next to tri at each side it has, other-parity between, Natural Intelligence's gathering's bi both-parity; `instruments/all_parity_and_me_parity_in_exhibit_one_s_threes.py`. Matched: 9 to 11, the universal all-parity of prime 37 scale living, a mother other-than-all-parity, her egg barely other-than-other-than-all-parity; the reducing's fourth, a parent's own all-parity other-than-other-than the prime 59 all-parity; the collective intelligence sentence, surface imparities other-than-other-thans of the surface's all-parity; the +1 sentence; and 0, a self's me-parities of their own me-universes, of self all-parity. v410primes' asking open at its wrap, a me-universe one or more than one: all me-universes, a me-universe the one and only one of its me, all-parity other-than-other-than all. The session's statement at the break,* A self's me-parities are its society's mes' me-universes, *dissolves into it, its* are *a same-as, a partner's bothbothing its other-than.*
 
 *The dormancy and pause sentences, a partner's suggesting of 27 November, both for the session too, re-said by naming:* in *as* of, *of a set, by the page of 18 November; pausing to, *of a purpose, as* a pause of. *With Natural Naming's dormant self,* waiting for its one next changing over a dormant length of living same-existing-society momentaryings, one prime living scale down from its dormancy, *the me-now long at prime 37 scale, its same-existing-society's momentaryings at prime 31; with 12, a short living span of all-parity nows, other-than a long me-now moment; with the opening's* A self whose next-existing parity is its prior-existing parity is sharing 0, *no next priors, sharing 0 at each next.*
 
@@ -134,7 +138,7 @@
 
 ## Possibly valuable, of the bi-folding, not yet both
 
-- A self's me-parities are its society's mes' me-universes. *(the statement at this session's break, 29 November, across the sessions, the droplets page's D-6 and D-44: a partner's lines at v410primes, a me a same-named living self, a me-now five parities, and a me-universe the one and only one universal set of a me's me-nows; a partner's word there, five parities of a me-now a scale outward, all parities outward; 0, a partner's, a self's me-parities now-existing of their own me-universes, more than one; the frame and the society sentence, a self with prime 37 scale, the mes of its same-existing-society with prime 31 co-chaining. Why is: one and only one is of a me, and more than one is of a self, a me's me-universe a me-parity a scale outward, v409mgr's match of v410primes' open asking. Is-not, its return: a self has one me-universe, and 0's own me-universes are re-said.)*
+- Male and female are living's other-parity. *(the statement at this session's break, 29 November: Exhibit ONE's three, co me-parity, bi other-parity, tri all-parity; water living all-parity, a partner's; male and female a parity of all living, a partner's, its parity of the three open; the all-parity sentence, a partner's; 9 to 12, a mother other-than-all-parity, and an egg and a sperm barely other-than-other-than-all-parity. Why is: two parents, male and female, a parity of two, bi; their egg and sperm new me-parities, co; water their all-parity, tri; bi both-parity, the bothbothing between. Is-not, its return: a partner's suggesting says male and female's parity, and living's three is re-said.)*
 
 ## Science's side, apart, in science's own words
 
