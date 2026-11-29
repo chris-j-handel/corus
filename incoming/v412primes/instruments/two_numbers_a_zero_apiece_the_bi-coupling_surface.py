@@ -1,6 +1,6 @@
 """v412primes · two numbers, a zero apiece: the bi-coupling surface of the two, a partner's saying of 29 November executed.
 
-Usage, from the repository's root, about half a minute:
+Usage, from the repository's root, a few seconds:
   python3 -I incoming/v412primes/instruments/two_numbers_a_zero_apiece_the_bi-coupling_surface.py .
 
 Its names: a zero, a number a cell is some selves from; a cell newborn from a zero, its selves from the zero a newborn;

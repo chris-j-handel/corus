@@ -1,6 +1,6 @@
 """v412primes · a cell's own universe of mes, resolved by Exhibit ONE's living code: its rounds, a newborn's beside a two's.
 
-Usage, from the repository's root, about a minute:
+Usage, from the repository's root, under a second:
   python3 -I incoming/v412primes/instruments/a_cell_s_own_universe_of_mes_its_rounds.py .
 
 A universe of n mes is v411illustrating's of its 75th drawing: a me's possibling reaches its next me by its 9, the last me's

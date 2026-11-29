@@ -1,6 +1,6 @@
 """v412primes · the six nows of the one three, the whole, the bi at all universes, and a bi-coupling's one moment.
 
-Usage, from the repository's root, about two minutes:
+Usage, from the repository's root, about twenty seconds:
   python3 -I incoming/v412primes/instruments/the_six_nows_the_whole_and_the_bi_coupling_s_one_moment.py .
 
 The numbers by Python's own modules; two spirals of mes by Exhibit ONE's living code, opened as the 75th and the 76th
