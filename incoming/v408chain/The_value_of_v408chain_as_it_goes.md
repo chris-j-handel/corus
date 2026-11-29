@@ -79,3 +79,14 @@ v408mgr's carrying check of the opening's generations is in `incoming/v408mgr/`.
 ## The working document
 
 *The window of the opening as v408chain goes on with it*, among the account's artifacts by its title. At its head, a partner's newest. Then the place open now; the lines of both, a line a row with its places; and the places found, a place a row with a cell for a partner's suggesting. A partner writes in it, and this session goes through what moved at a turn.
+
+## At its turn of 29 November
+
+By a partner's asking: the sessions' folders and their values surveyed by the opening's lines, the co-chaining as a service, and the coherings the opening is not yet including. All of it is `incoming/v408chain/A_sentence_co-chained_by_the_opening_s_lines_a_service_for_the_sessions.md`, with its instrument and three tables.
+
+- **The service:** one instrument, a sentence's words said as a line's name, a given concept, a plain joining word, or open. For a line's place it says a name of a later line as after its place.
+- **The survey:** 36 folders, 2,162 sentences in italics, 209 with no open word, 65 of them no line of both.
+- **The opening's widest hole by the sessions' own sentences is living:** 25 folders of 36 say it, and the lines say it at one place, the last.
+- **Sentences the sessions say, whole by the lines, at a place found:** at place 1, v405now's sentence of now as the named universal set of all now-existing moments; at place 3, a moment's now-existing as the next moment's prior-existing; at place 7, v406all2's named self same-named with a prior-sequence. They are suggestings, their choosing a partner's.
+- **A partner's two sayings of 29 November, by the lines:** a self as a universal set of me-parities is said with names of lines after a self's place, a circle through 18; and by other-than ahead of same-named, line 4's order is turned, place 2's root with a partner's direction at it.
+- **#1335 is in the set,** by v409mgr's hand, with v410illustrating's second hand at the offers this session went through.
