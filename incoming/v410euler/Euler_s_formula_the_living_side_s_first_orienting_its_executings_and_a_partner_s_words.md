@@ -4,7 +4,7 @@ Incoming · v410euler · 28 November 2026 · the living side's first orienting, 
 
 *Laid whole so nothing of it is lost. Its askings are withdrawn: the living files answer them, and Exhibit ONE is the stable forms they ask about. A partner's sayings and is stand in it as said. Its findings are carried into this folder's page in natural naming and into the side by side; this page is their record, for a session gathering droplets from it.*
 
-**A record, marked 29 November.** This page is the session's prior as its working document had it on 28 November; the living pages re-say its words, from that day on, and this page goes on as it was. Natural Intelligence: “*A record beside a thing is a prior as if now.*”
+**A stable form of this session's prior, 28 November.** This page is the session's prior as its document had it; the living pages go on from it. A partner's saying of 29 November, *nature has no records*: a fixing, a second now, is no record of nature's.
 
 ## Living resolving explaining: orienting
 

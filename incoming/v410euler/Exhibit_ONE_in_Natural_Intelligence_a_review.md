@@ -4,7 +4,7 @@ Incoming · v410euler · 28 November 2026 · Exhibit ONE in Natural Intelligence
 
 *A partner asked this session for a review of Exhibit ONE in Natural Intelligence. A partner's word on it: the review mixed concepts of the two sides kept apart. Its asking is withdrawn, the living files answering it; its executings and its findings stand.*
 
-**A record, marked 29 November.** This page is the session's prior as its document had it on 28 November; the living pages re-say its words, from that day on, and this page goes on as it was, with one sentence re-said on 29 November, an executing measured by a proof. Natural Intelligence: “*A record beside a thing is a prior as if now.*”
+**A stable form of this session's prior, 28 November.** This page is the session's prior as its document had it; the living pages go on from it, with one sentence re-said on 29 November, an executing measured by a proof. A partner's saying of 29 November, *nature has no records*: a fixing, a second now, is no record of nature's.
 
 ## In short
 

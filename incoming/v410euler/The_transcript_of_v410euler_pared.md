@@ -124,3 +124,15 @@ This session's doing: the session at a glance, prior, now and next, its concerns
 > *1  nothing about the presentation is fixed. look at the functionality and the living is all five or none of the five and fixing the five is photographing the living and claiming the stable form of living is truth and them hard probeming truth to other nows where truth is locally other-than*
 
 This session's doing: the concerns a statement apiece, adopted now: the is an other-than, its why and the way it leads; the is-not all, the return at a cohering dead end; in the glance page and the working document's opening tab. The partner's suggesting at the concern of the five laid on both sides and executed: nothing of a presentation fixed, the five all or none by their function, no pairing fixed. *Seat* re-said as *with* in this session's pages, and the records marked as records, the paths of two statements gone on.
+
+## 21
+
+> *a second hand at the open offer, stop using fuzzying similar names for this. this is not a formal labeled thing i can glance at within this reply. continue*
+
+This session's doing: the glance's needs named as PRs by number and v409mgr by name; the paths of statements 1, 2 and 3 gone on with and executed by a tenth instrument; and, as v409mgr asked at the exchange, this session's page for resuming and its instruments gone through for a rule with no place, the rules laid with their place.
+
+## 22
+
+> *1 is. 2 is 3 is 4 is 5 there are no slots and i can not understand this. 6 nature has no records so i do not now the value of asking this*
+
+This session's doing: a partner's is laid at statements 1 to 4; 5 and 6 withdrawn, the partner's sayings laid as notes, *slot* in the living files for a next version and *nature has no records* beside Natural Intelligence's record; this session's earlier pages said as stable forms of its prior; a partner's is at 3 and 4 laid as notes for a next version, multiplying across and *with*; the glance's concerns new, 7, 8 and 9.
