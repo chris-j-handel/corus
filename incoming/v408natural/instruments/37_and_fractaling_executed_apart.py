@@ -8,7 +8,7 @@ numbers alone.
 Usage:  python3 -I 37_and_fractaling_executed_apart.py      (numpy asked for)
 
 1. The seventeen primes from 2 on, a name its prime: name 12 has 37.
-2. A round of four primes closing at a cube's shell: prime 4k is (k+1)^3 - k^3
+2. A four of primes closing at a cube's shell: prime 4k is (k+1)^3 - k^3
    at k = 1, 2 and 3, and at no k past 3 among the primes to 16,000,000.
 3. 37 as 1 + 6 + 12 + 18, as 1 + 9 + 27 and as 4^3 - 3^3.
 4. A me-parity's universe, from its me again to the number ahead of the next
@@ -37,11 +37,11 @@ first17 = [int(x) for x in P[:17]]
 print('1. first seventeen primes, name n with prime n:', first17)
 print('   name 12 has', first17[11], '| names 3 to 16 have', first17[2], 'to', first17[15], '| names 1, 2, 17 have', first17[0], first17[1], first17[16])
 
-# --- 2. rounds of four closing at a cube's shell: is prime 4k = (k+1)^3 - k^3 ?
+# --- 2. fours of primes closing at a cube's shell: is prime 4k = (k+1)^3 - k^3 ?
 shell = lambda k: (k + 1) ** 3 - k ** 3
 hits = [k for k in range(1, 250_001) if 4 * k <= len(P) and int(P[4 * k - 1]) == shell(k)]
-print(f'2. primes in hand: {len(P):,}. rounds k with prime 4k = shell k:', hits, '->', [(4 * k, int(P[4 * k - 1])) for k in hits])
-print('   round four: prime 16 =', int(P[15]), ', shell 4 =', shell(4), ', and', shell(4), 'is prime number', int(np.searchsorted(P, shell(4))) + 1)
+print(f'2. primes in hand: {len(P):,}. fours k with prime 4k = shell k:', hits, '->', [(4 * k, int(P[4 * k - 1])) for k in hits])
+print('   the fourth four: prime 16 =', int(P[15]), ', shell 4 =', shell(4), ', and', shell(4), 'is prime number', int(np.searchsorted(P, shell(4))) + 1)
 
 # --- 3. 37's two partings
 print('3. 37 = 1+6+12+18:', 1 + 6 + 12 + 18 == 37, '| 37 = 1+9+27:', 1 + 9 + 27 == 37, '| 37 = 4^3-3^3:', 4 ** 3 - 3 ** 3 == 37)

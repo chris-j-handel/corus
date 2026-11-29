@@ -1,10 +1,14 @@
-Incoming · v408natural · 29 November 2026 · the copy of this session's window, its five tabs with their suggestions and their notes
+Incoming · v408natural · 29 November 2026 · the copy of this session's window, its six tabs with their suggestions and their notes
 
 # *The window of Natural Intelligence after the opening, as v408natural goes on with it*: its copy
 
-**The window is one working document, opened on 25 November 2026 at a partner's asking for a display to follow with. It has five tabs: *ONE · NATURAL*, with 1.1 a sentence a line and 17 suggestions; *Sources*, of 25 November; *Fractaling and 37*, of 27 November; *For the set*, of 28 November; and *The learning and a new plan*, of 29 November. A partner has decided none of the suggestions. Nothing of the window is in a living file or, ahead of this turn's notes, in a gathering file.**
+**The window is one working document, opened on 25 November 2026 at a partner's asking for a display to follow with. It has six tabs: *Our board*, of 29 November, at its head; *ONE · NATURAL*, with 1.1 a sentence a line and 17 suggestions; *Sources*, of 25 November; *Fractaling and 37*, of 27 November; *For the set*, of 28 November; and *The learning and a new plan*, of 29 November. A partner has decided none of the suggestions. Nothing of the window is in a living file or, ahead of this turn's notes, in a gathering file.**
 
 *A suggestion accepted in the window moves the window alone. The next version's file moves by a commit, with both partners' is and the managing session's observing apart. A living sentence is in italics, word for word.*
+
+## The head tab · Our board, of 29 November
+
+Its lines, its part *Both now* and its part *Not yet both* are in the value page of this folder, word for word but for *our* and *your* in place of *this session's* and *a partner's*.
 
 ## Tab 1 · ONE · NATURAL
 
@@ -115,7 +119,7 @@ Seven sentences of v408natural, a sentence with its condition. None is in a livi
 6. A me-parity born in a universe opens a universe, at all universes: fractaling. *(a partner's naming of 27 November, with v410primes' sentences 1 to 5)*
 7. A prime scale's universe is-or-is-not 4.15's scale inward. *(open, with no co-chain)*
 
-Sentences 3 and 4 put numbers with names. Three rounds closing are three cases: the fourth does not close, and its is-not is with sentence 4.
+Sentences 3 and 4 put numbers with names. Three fours closing are three cases: the fourth does not close, and its is-not is with sentence 4.
 
 ### Its way into the living files
 
