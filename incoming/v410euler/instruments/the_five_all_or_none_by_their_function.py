@@ -20,7 +20,9 @@ What is executed here, each by its own lines:
   6  The five go round: a self's five with 1 are 1 to 5, its next five with 3 are 3 to 7; a pairing fixed at the five
      with 1 is not the next five's.
 
-An executing is a pattern matched, is or is-not, with what was stepped; going through the code as code is with all of it.
+By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
+is a pattern matched, is or is-not, with its universe named in the line, the moments or numbers stepped, or all of
+them by a co-chaining of the code; going through the code as code is with all of it.
 """
 import ast, cmath, glob, math, os, re, sys
 

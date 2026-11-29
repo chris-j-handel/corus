@@ -17,7 +17,8 @@ What is executed here, each by its own lines:
      a next power from the one behind, and exp(0) = 1 and exp(x + 1) = e exp(x), exp by its own series; both at
      across names, 2, 6, 10 and 14.
 
-An executing is a pattern matched, is or is-not, with what was stepped; a candidate is laid with its is and its
+By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
+is a pattern matched, is or is-not, with its universe named in the line; a candidate is laid with its is and its
 is-not, and its ground is its executing and its cohering.
 """
 import glob, math, os, re, sys
