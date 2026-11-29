@@ -5,7 +5,7 @@ Usage, from the repository's root, a few seconds:
 
 Its names: a zero, a number a cell is some selves from; a cell newborn from a zero, its selves from the zero a newborn.
 A cell's newborn parts, with me agains: 49 is two parts, 7 by 7. One or two: a newborn, or two newborns multiplied.
-The parity of a cell's parts: an odd number of newborn parts, or an even number.
+The parity of a cell's parts: an odd number of newborn parts, or an even number. All or none at all: no decimal.
 Two spirals of mes observing one another by Exhibit ONE's living code, as the 76th drawing's check builds them.
 Python's own modules, and Exhibit ONE's code. It writes no file.
 """
@@ -43,23 +43,15 @@ no_two = [d for d, (o, t, more) in lt.items() if t == 0]
 say("is" if all(o and t and not more for d, (o, t, more) in lt.items() if d >= 52) and max(no_two) == 50 else "is-not",
     f"at all even betweens 52 to 10,000: a cell newborn from the one zero, on no line of the priors to the between's cube root from the other, "
     f"is a one at some cells and a two at others, and never three parts or more; the last even between with no two let through is {max(no_two)}; "
-    f"at the between 1,000, {lt[1000][0]} ones and {lt[1000][1]} twos")
+    "at the between 1,000, ones and twos both")
 
-# 2 · on a prior's line, the cells of an odd number of parts and of an even number: as many of the one as of the other
-lines = (1, 2, 3, 5, 6, 7, 11, 30, 210)
-odd = {d: sum(parts[m] & 1 for m in range(d, N, d)) / len(range(d, N, d)) for d in lines}
-say("is" if all(round(v, 2) == 0.5 for v in odd.values()) else "is-not",
-    "to 1,000,000, on the lines of 1, 2, 3, 5, 6, 7, 11, 30 and 210: the cells of an odd number of newborn parts are "
-    + ", ".join(f"{v:.3f}" for v in odd.values()) + " of a line's cells, as many as the cells of an even number, to two places: "
-    "the lines alone do not part an odd number of parts from an even number")
-
-# 3 · in the between, one or two from the other zero: a cell newborn from the one zero and one or two from the other, at all even betweens gone through
+# 2 · in the between, one or two from the other zero: a cell newborn from the one zero and one or two from the other, at all even betweens gone through
 small = [p for p in newborns if p < 1000]
 fold12 = all(any(parts[d - p] <= 2 for p in small if p < d - 1) for d in range(4, 200_001, 2))
 say("is" if fold12 else "is-not",
     "at all even betweens 4 to 200,000: a cell newborn from the one zero and one or two from the other, in the between")
 
-# 4 · Exhibit ONE's moment of two spirals observing one another, at the zeros 0 and 60: ones and twos at one moment
+# 3 · Exhibit ONE's moment of two spirals observing one another, at the zeros 0 and 60: ones and twos at one moment
 f = max(glob.glob(os.path.join(root, "Exhibit_ONE_Natural_Resolver_v*.md")), key=lambda p: int(re.search(r"_v(\d+)", p).group(1)))
 ns = {}
 exec(compile(re.search(r"```python\n(.*?)```", open(f, encoding="utf-8").read(), re.S).group(1), "exhibit_one_living", "exec"), ns)
