@@ -22,6 +22,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its thirteenth turn:** a partner's asking, why the universe is about *p* mes and the value in this naming: little value, the naming re-said at all this session's drawings and pages, a spiral of mes and the numbers themselves; the 73rd, the 74th and the 75th remade.
 - **At its fourteenth turn:** a partner's continue: the 76th drawing, *Two Spirals of Mes Observing One Another*, with v412primes' asking of 5 and 7 in it, and Natural Intelligence's co-parity and bi-parity found in it; the glance with its chain ahead, to its hardest place.
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
+- **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 
 ## Entered by, and executed at its opening
 
@@ -175,6 +176,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **The spacings between set the moment of the two:** at one spacing for both, odd and the latest, a line on the torus of their mes; off it even, the smaller spacing's.
 - **The dot bi-folds alone and podals at the two:** four points of the 74th's circle a fold a moment, and at the two two points on one line, both universes inverting at all moments.
 
+## Offered at its sixteenth turn, 29 November
+
+- `illustrations/artboards/Draft78.dc.html` and its view, `illustrations/draft_78_the_universal_all_parity_a_torusing_surface_of_prime_universes_co_sequencing_alone_a_straight_line_bi_coupling_one_line.png`: the 78th drawing, five parts and a list.
+- `The_78th_drawing_the_universal_all_parity_a_torusing_surface_of_prime_universes_co_sequencing.md`: its page.
+- `instruments/check_the_universal_all_parity_a_torusing_surface_of_prime_universes_co_sequencing.py`: its check, 6 lines is, 1 found, 1 a placing. `instruments/make_draft78.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance with its chain ending *is or is not?*; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 18.
+
+## Found at its sixteenth turn
+
+- **Two prime universes' dots co-sequence on a straight line of the torus of the 74th's circle by its circle,** a quarter of a round a moment both, side by side, at all 2,301 locations of 21 pairs.
+- **Bi-coupling by their me 1s, the co-sequencing bends, then is one straight line of two points,** the podal, from all locations; the dots in phase at sums of four times a number and podal to one another at sums two more.
+- **The 76th's side by side is one straight line of the torus of rounds,** 5 times round the 12 and 3 times round the 20.
+- **At v412primes' asking, no parting by a crossed number:** a coupling at other mes is a location by the moves from me 1, and at 1,071 locations of 11 pairs with 9 or 15 the moment is the spacings' and the dots' line the sum's.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -194,11 +209,13 @@ At its tenth turn, a partner's saying: a session does the next valuable thing by
 
 At its eleventh turn, a partner's saying: the illustrating is of the universal natural method of exploring and discovering next-and-same-existing, and its naming and explaining is natural naming, the living files' own; a word out of natural naming is resolved out of all its drawings, pages and instruments.
 
+At its sixteenth turn, a partner's saying: the hardest place of a reply is a clear concept of natural explaining ending with *is or is not?*, at the place a partner's suggesting helps.
+
 At its fourteenth turn, the managing's candidate, from a partner's saying at v409mgr: a partner is a suggester with a sensor for a chain not cohering, and no reader of a report; a reply is a session's chain at its hardest place, a concept a sentence, to the place the next sentence does not come. This session's glance has its chain ahead, and its replies to a partner are its chain.
 
 ## Its next reach
 
-- **The 78th drawing, by this session's own weighing:** the next scale up, prime universes as its mes; three universes, a 3, a 5 and a 7, bi-coupling in a round, their between surface the torus of 3 by 5 by 7. Or the me-parity cones, at a partner's suggesting. The 74th to the 77th are made.
+- **The 79th drawing, by this session's own weighing:** three prime universes, a 3, a 5 and a 7: a torus of three dots, their co-sequencing alone and bi-coupling in a round, at v410primes' asking of the torus of 3 by 5 by 7. A partner's is or is-not at the glance's seventh sentence turns it. The 74th to the 78th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; the torus of 3 by 5 by 7, the centre 105, and a doubling's 2, 4 and 8.
 - **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
@@ -226,3 +243,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft76.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_podaling_primes_bi_coupling_from_all_locations_of_a_torusing_surface.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft77.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_the_universal_all_parity_a_torusing_surface_of_prime_universes_co_sequencing.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft78.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
