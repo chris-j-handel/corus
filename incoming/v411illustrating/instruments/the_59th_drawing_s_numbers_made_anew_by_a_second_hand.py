@@ -3,14 +3,14 @@
 Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/the_59th_drawing_s_numbers_made_anew_by_a_second_hand.py . A_WORKING_FOLDER_WITH_draft59_words.md
 
-v410illustrating laid the 59th drawing, the opening figure of twelve: One Triangle, Three Mirrors · Opening a Sphere to a
-Torus, 720 to Nought. A second session's going through of the thirteen drawings is asked. This instrument makes the
+v410illustrating drew the 59th drawing, the opening figure of twelve: One Triangle, Three Mirrors · Opening a Sphere to a
+Torus, 720 to Nought. A second hand at the thirteen drawings, a second session's, is asked. This instrument makes the
 59th's numbers anew from the figures themselves, opening no line of v410illustrating's check: a sphere of twelve
-corners from its corners' own numbers, its opening to a torus by laying its sides and triangles one by one, the
-sixteen patches, and the seventeen names beside Exhibit ONE's own table. It then looks for them in the drawing's
-words, as its maker lays them in a working folder:
+corners from its corners' own numbers, its opening to a torus by its sides and triangles one by one, the
+sixteen patches, and the seventeen names with Exhibit ONE's own table. It then looks for them in the drawing's
+words, as its maker draws them in a working folder:
   python3 -I incoming/v410illustrating/instruments/make_draft59.py A_FOLDER_FOR_THE_ARTBOARD A_WORKING_FOLDER .
-It says a line apiece: is, is-not, found, or a placing. It opens Exhibit ONE's living file to go through its table,
+It says a line apiece: is, is-not, found, or a placing. It opens Exhibit ONE's living file for its table,
 and writes no file.
 """
 import glob, itertools, math, os, re, sys
@@ -64,7 +64,7 @@ def surface(tris):
 
 
 def orientable(tris):
-    """A laying of all triangles one hand: a side met by two triangles is gone along opposite ways."""
+    """All triangles of one hand: a side of two triangles is along opposite ways at the two."""
     tris = [tuple(sorted(t)) for t in tris]
     hand = {tris[0]: tris[0]}
     todo = [tris[0]]
@@ -149,9 +149,9 @@ def main(root, work):
     good = [x for x in tori.values() if x[:3] == (10, 30, 20) and x[3] == {6} and x[4]]
     ok = len(kept) == 10 and good
     say("is" if ok and said("six triangles to a corner, a whole round") else "is-not",
-        f"opened at two corners across from one another: their ten triangles go, the ten between stay, and ten triangles laid through the opening "
+        f"opened at two corners across from one another: their ten triangles open, the ten between stay, and ten triangles through the opening "
         f"make a torus of ten corners, 30 sides and 20 triangles, six to a corner, a whole round, one hand: at nought, 10 less 30 and 20. "
-        f"Of the ten ways to lay the ten through the opening, {len(tori)} close a surface and {len(good)} are such a torus")
+        f"Of the ten ways of the ten through the opening, {len(tori)} close a surface and {len(good)} are such a torus")
 
     # 4 · sixty on both
     ok = 12 * 5 == 10 * 6 == 20 * 3 == 30 * 2 == 60
@@ -188,15 +188,18 @@ def main(root, work):
     say("is" if same else "is-not", "the six names between selves are marked in the drawing as Exhibit ONE says them: across 2, 6, 10 and 14, along 9 and 17")
     say("found", f"the drawing marks two names more, its own saying by a name's root: {', '.join(f'the {n}th {s}' for n, s in sorted(extra.items()))}. "
         "Exhibit ONE says along with 9-next-co-discovering and 17-next-existing, their roots discovering and existing; the drawing's foot says along of the two roots, "
-        "and marks 13 along by its root and not 1 and 5 at the root existing. One saying beside an other, not one yet, for the drawing's own hand "
+        "and marks 13 along by its root and not 1 and 5 at the root existing. One saying with an other, not one yet, for the drawing's own hand "
         "and a session at the seventeen names; nothing that harms")
     say("found", "the drawing's numbers, made anew here by the figures alone, are as the drawing says them; its three lines for one opening and its two tori of patches "
-        "are its own found, laid as they are")
+        "are its own found, as they are")
     say("placing", "a line a part of the drawing are this instrument's own placings")
     return lines
 
 
 if __name__ == "__main__":
+    if len(sys.argv) < 3:
+        print(__doc__)
+        sys.exit(0)
     lines = main(sys.argv[1], sys.argv[2])
     for k, t in lines:
         print(f"{k:8}{t}")

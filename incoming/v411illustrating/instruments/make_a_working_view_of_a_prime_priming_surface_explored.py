@@ -4,7 +4,7 @@ Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/make_a_working_view_of_a_prime_priming_surface_explored.py A_WORKING_FOLDER .
   python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_WORKING_FOLDER/a_working_view_a_prime_priming_surface_explored_preview.html A_VIEW.png
 
-It is a working view and no drawing of the set: no number and no artboard are its own. It is laid beside the 71st
+It is a working view and no drawing of the set: no number and no artboard are its own. It is with the 71st
 drawing of v410illustrating, a partner's saying of 28 November explored: prime-priming surface into transmissioning
 pixelation into open spaces in a prime universing from a local 0 me now. What it draws is executed by
 `check_a_prime_priming_surface_explored.py`, opened here, and no view is made with an is-not. Its numbers are the
@@ -54,13 +54,13 @@ f = lambda n: f"{n:,}"
 
 # ================= its head, its three sentences, and what it is between =================
 over.append(word(60, 34, 1420, "a working view, and no drawing of the set · a prime-priming surface explored · a partner's saying of 28 November · "
-                 "beside the 71st drawing, with v410primes' fold about the opener", size=12.5, weight=600, color=GREY))
+                 "with the 71st drawing, and v410primes' fold about the opener", size=12.5, weight=600, color=GREY))
 for i, t in enumerate(("A newborn is a local 0, a me-now: silent to its square, it opens at it.",
-                       "A cell goes across to the next round in copies, its line or no line the same at all.",
+                       "A cell is across at the next round in copies, on a line at all of them or on no line at all.",
                        "One copy alone is at the newborn's 0, crossed: the open copies are the open spaces.")):
     over.append(word(60, 78 + 30 * i, 850, t, size=20, h=28))
 over.append(word(920, 70, 580, "between Exhibit ONE and Exhibit THIRTY, with Natural Naming · concept for concept", weight=600, size=12.5))
-for i, t in enumerate(("Natural Transmissioning · a parity goes across and a carry stays; a +1 in neither alone",
+for i, t in enumerate(("Natural Transmissioning · a parity across and a carry its own side; a +1 in neither alone",
                        "Natural Numbers · a seam and its +1; a torus, a sphere with one handle",
                        "v410illustrating, the 71st · a local 0, a cell in its copies, a universe",
                        "v410primes, 28 November · two multiplied, folded about the opener")):
@@ -89,7 +89,7 @@ for row in range(5):
 over.append(word(GX + CW * 6 + 8, GY + CH / 2, 120, "5's 0: 25 and 5", size=11.5, h=16, color=A, extra="font-weight: 600;"))
 over.append(word(GX + CW * 1.5, GY + CH * 5 + 12, 110, "1's copies", "center", 400, 11, 14, GREY))
 over.append(word(GX + CW * 5.5, GY + CH * 5 + 12, 110, "5's copies", "center", 400, 11, 14, GREY))
-for i, t in enumerate(("● a column is a cell of 6 in its 5 copies: its line or no line is the same down it",
+for i, t in enumerate(("● a column, a cell of 6 in 5 copies: on a line at all or on no line at all",
                        "● a row is a cell of 5: a cell's copies are at all 5, and one at 5's 0 is crossed",
                        "● 5 by the prior set, 1 and 5: 5, its own 0, and 25, its opening",
                        "● the open cells: 1, 7, 11, 13, 17, 19, 23 and 29, the eight of 30")):
@@ -117,7 +117,7 @@ for i, t in enumerate((f"3 · by 1: 3, its own 0",
                        f"7 · by the eight of 30: {c.join(c7)}",
                        f"11 · by the 48 of 210: {', '.join(f(x) for x in c11[:6])} and on, 48")):
     over.append(word(RX, 426 + 18 * i, 440, t, size=12, h=16, color=INK if i < 2 else GREY, extra=NUM))
-for i, t in enumerate(("● a seam is on all its priors' lines: a copy one seam on is on the same lines",
+for i, t in enumerate(("● a seam is on all its priors' lines: a copy one seam on is on those lines",
                        "● a seam is on no line of the newborn: its copies are at all its cells, one at 0")):
     over.append(word(RX, 508 + 18 * i, 440, t, size=12, h=16, color=GREY))
 
@@ -188,7 +188,7 @@ s.append(f'<path d="M{TXR},208 L1510,208" stroke="{INK}" stroke-opacity="0.5" st
 rows = (("from a local 0, a me-now", "a newborn at the 0 of its own round, on no line of its priors", "1"),
         ("priming", "silent to its square, opening at it: the newborn by the prior set", "1, 2"),
         ("surface", "two rounds, one torus between: a cell, one cell of both", "1"),
-        ("transmissioning", "a cell in copies, its line or no line the same at all; one crossed", "1, 2"),
+        ("transmissioning", "a cell in copies, its line or no line at all of them; one crossed", "1, 2"),
         ("pixelation", "a round by its newborn, finer: 6, 30, 210 and 2,310 cells", "2"),
         ("into open spaces", "the cells on no line, 2, 8, 48 and 480; under a square, newborns", "2"),
         ("in a prime universing", "a square to the next, side by side, next and not ending; a fold", "4"))
@@ -202,12 +202,12 @@ for i, (w_, sent, part) in enumerate(rows):
 over.append(word(TXR, 554, 506, "and a +1 at a seam, by a partner's aiming of 27 November: part 3", size=11.2, h=15, color=GREY))
 
 over.append(word(TXR, 590, 506, "found, and what this view leaves", weight=600, size=15))
-found = (("transmissioning, beside the living file", "a parity goes across and a carry stays: on the surface a cell's line or",
-          "no line goes to all its copies, one copy at the newborn's 0, crossed"),
+found = (("transmissioning, with the living file", "a parity across and a carry its own side: on the surface a cell's line or",
+          "no line is at all its copies, one copy at the newborn's 0, crossed"),
          ("the fold's middle is the opening", "the 71st's silence to its square and v410primes' fold about the opener",
           "are one cell: the opener by itself"),
-         ("a +1 in neither alone, beside a seam's +1", "a seam's +1 is the cell 1's copy one seam on, on no line of its own:",
-          "one saying beside an other, not executed as an abundancing"),
+         ("a +1 in neither alone, with a seam's +1", "a seam's +1 is the cell 1's copy one seam on, on no line of its own:",
+          "one saying with an other, not executed as an abundancing"),
          ("nothing new to the field's mathematics", "one torus of two rounds, the remainder theorem; open cells, Euler's totient;",
           "a seam, a primorial; its +1, Euclid's number"),
          ("with the 71st as it was", "a working view, no drawing of the set: the 71st, the twelve and all 56",
@@ -225,10 +225,10 @@ title = (f'<div style="position: absolute; left: 0px; top: 906px; width: {W}px; 
 subtitle = (f'<div style="position: absolute; left: 0px; top: 952px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
             f'font-size: 21px; color: {A}">Transmissioning a Cell in Its Copies: a Parity Across, a Carry Its Own Side</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 992px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
-           "Two rounds stay, the seam's and the newborn's, and a cell goes across between them, a cell of both: a torus, 6 by 5 the round of 30.<br>"
-           "Its line or no line is the same at all its copies, a parity across; one copy alone is at the newborn's 0, crossed, a carry its own side.<br>"
+           "Two rounds stay, the seam's and the newborn's, and a cell is across between them, a cell of both: a torus, 6 by 5 the round of 30.<br>"
+           "Its line or no line is at all its copies, other-than at none, a parity across; one copy alone is at the newborn's 0, crossed, a carry its own side.<br>"
            "The open copies are the open spaces, 2, 8, 48 and 480. A seam's +1 and −1 are on no line of its own, and two multiplied fold about the opener.<br>"
-           "A working view and no drawing of the set, beside the 71st: a partner's saying explored, for a partner's is or is-not ahead of a drawing.</div>")
+           "A working view and no drawing of the set, with the 71st: a partner's saying explored, for a partner's is or is-not ahead of a drawing.</div>")
 body = (f'<svg role="img" aria-label="A working view in four parts and a table: a torus of six by five cells; a table of five rounds; a table of a seam with its +1 and its −1; '
         f'a strip of the universe of 5 with arcs folding about the opener; and a partner\'s saying, a word a row." '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position: absolute; left: 0px; top: 0px; width: {W}px; height: {H}px">' + "".join(s) + "</svg>\n"

@@ -3,9 +3,9 @@
 Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/the_72nd_drawing_s_numbers_made_anew_by_a_second_hand.py A_WORKING_FOLDER_WITH_draft72_words.md
 
-v410illustrating laid the 72nd drawing, A Prime's Round, Along and Across, on 28 November. A second session's going
-through of it is asked. This instrument makes its numbers anew from the arithmetic alone, opening no line of
-v410illustrating's check, and then looks for them in the drawing's own words, as its maker lays them in a working
+v410illustrating drew the 72nd drawing, A Prime's Round, Along and Across, on 28 November. A second hand at it,
+a second session's, is asked. This instrument makes its numbers anew from the arithmetic alone, opening no line of
+v410illustrating's check, and then looks for them in the drawing's own words, as its maker draws them in a working
 folder:
   python3 -I incoming/v410illustrating/instruments/make_draft72.py A_FOLDER_FOR_THE_ARTBOARD A_WORKING_FOLDER .
 It says a line apiece: is, is-not, found, or a placing. It writes no file.
@@ -23,7 +23,7 @@ def newborns(n):
 
 
 def round_of(a, n):
-    """a's round across by multiplying, round n: the steps from 1 to a next 1."""
+    """a's round across by multiplying, round n: the multiplyings from 1 to a next 1."""
     if gcd(a, n) != 1:
         return None
     x, k = a % n, 1
@@ -62,7 +62,7 @@ def main(work):
         seq.append(x); x = 2 * x % 11
     ok = seq[:10] == [1, 2, 4, 8, 5, 10, 9, 7, 3, 6] and seq[10] == 1 and seq[7] == 7
     say("is" if ok and said("next 1 at the 10th step", "7 is at the 7th") else "is-not",
-        f"round 11 across by a doubling: {join(seq[:10])}, and a next 1 at the 10th step; 7 is at the 7th. The drawing says the same")
+        f"round 11 across by a doubling: {join(seq[:10])}, and a next 1 at the 10th doubling; 7 is at the 7th. The drawing says it")
 
     # 2 · a doubling's round a part of the prime's prior
     ok = all((p - 1) % round_of(2, p) == 0 for p in odd3000)
@@ -130,7 +130,7 @@ def main(work):
     ok = all(lens[n] == 2 ** n - 1 for n in lens)
     say("is" if ok and said("131,071") else "is-not",
         f"a path of mes, a next me either but not both of two priors, passes all the cells of its binaries but the all-0: {', '.join(f'{n} mes, {lens[n]}' for n in lens)}; "
-        "the drawing's 17 mes, 131,071, a doubling less 1, is the field's own and not stepped here")
+        "the drawing's 17 mes, 131,071, a doubling less 1, is the field's own and not executed here")
 
     # 9 · a me-parity transmitting across to a larger one
     chain = [2, 3, 7, 29, 59]
@@ -152,7 +152,7 @@ def main(work):
         "the 17th's 59, 58, all, 28 and 29: the drawing's table, made anew")
 
     say("found", "the drawing's numbers, made anew here in eleven lines by the arithmetic alone, are as the drawing says them: nothing found that harms. "
-        "The 17 mes of its third part are the field's own, and not stepped here")
+        "The 17 mes of its third part are the field's own, and not executed here")
     say("placing", "a line a part of the drawing, and its table a line, are this instrument's own placings")
     return lines
 
@@ -165,6 +165,9 @@ def eval_fact(m, n):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print(__doc__)
+        sys.exit(0)
     lines = main(sys.argv[1])
     for k, t in lines:
         print(f"{k:8}{t}")
