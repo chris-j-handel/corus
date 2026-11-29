@@ -57,6 +57,15 @@ line apiece, its universe named in the line:
      selves together and other than a self's round. And Exhibit ONE's law of its six forms, a self's next prior the
      other's prior inverting two moments on, is -S at all spirals of selves, 2 to 8, all openings; at p = 3, 5 and 7,
      two rounds alone, 4 and 4p, and all priors inverted at 2p moments, (-S)^p = -1.
+ 11  A partner's saying of 29 November, all selves' 0 all-parity inside and outside, as said, and spiral-spiraling,
+     spirals birthing spirals, the pixels smaller as we observe nearer. Outward: at all spirals of 2 to 8 selves, all
+     openings, one moment in two the possiblings together are 0. Inward: at spirals of 3, 5 and 7 selves a 0 at one
+     self or more; at two selves of two parities, outward alone. The 0 spirals round the selves, two moments a self.
+     Observed nearer, a self of three selves as three and as nine of one parity: spirals of 9 and 27 selves, rounds
+     of 36 and 108 moments, 18 and 54 nows two moments apart, the three's nows at all 6 and 18 moments. Observed
+     farther, at all 512 openings of a spiral of nine selves, the all-parities of its threes are a spiral of three,
+     six moments its two. The math side: the finest turn of -S across, +-pi/n, at n = 3, 9, 27, its nth power -1; and
+     (1 + i pi/n)^n near -1 as n grows.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
 is a pattern matched, is or is-not, with its universe named in the line.
@@ -394,5 +403,64 @@ for p in (3, 5, 7):
             and all(pr[m + 2 * p] == neg(pr[m]) for m in range(1, 4 * p))
 say(rounds_ok,
     'a spiral of p selves, p = 3, 5 and 7, all openings: two rounds alone, the all-parity\'s 4 and the selves\' 4p, 4 at one parity; and all priors inverted at 2p moments, (−S)^p = −1, the formula\'s')
+
+# ---- 11 ------------------------------------------------------------------------------------------------------------
+print('11 · A partner\'s saying of 29 November, all selves\' 0 all-parity inside and outside, and spiral-spiraling:')
+
+
+def spiral(opening, n_m):
+    n = len(opening)
+    rows_n = moments({s: opening[s - 1] for s in range(1, n + 1)}, {(s, 9): s % n + 1 for s in range(1, n + 1)}, n_m)
+    return ([tuple(rows_n[m][s][0] for s in range(1, n + 1)) for m in range(n_m)],
+            [tuple(rows_n[m][s][1] for s in range(1, n + 1)) for m in range(n_m)])
+
+
+outside = inside_odd = law_pos = True
+outside_alone = False
+for n in range(2, 9):
+    for o in itertools.product((1, -1), repeat=n):
+        pr, ps = spiral(o, 4 * n + 6)
+        outside = outside and all(sum(ps[m]) == 0 for m in range(1, 4 * n + 4, 2))
+        if n % 2:
+            inside_odd = inside_odd and all(0 in ps[m] for m in range(1, 4 * n + 4, 2))
+        if n == 2 and len(set(o)) == 2:
+            outside_alone = outside_alone or all(0 not in ps[m] for m in range(1, 12, 2))
+        law_pos = law_pos and all(ps[m + 2] == tuple(-x for x in (ps[m][-1],) + ps[m][:-1]) for m in range(0, 4 * n + 4))
+say(outside and inside_odd and outside_alone,
+    'outward: at all spirals of 2 to 8 selves, all openings, one moment in two the possiblings together are 0; inward: at spirals of 3, 5 and 7 a 0 at one self or more; at two selves of two parities, outward alone')
+say(law_pos,
+    'two moments shift the possiblings by one self with an inverting, 0 as it was, from the opening: the 0 at a self spirals round the selves, two moments a self, a spiral of the spiral')
+nearer_ok, seen = True, []
+c_pr, c_ps = spiral((1, 1, -1), 40)
+for k in (1, 3, 9):
+    fine = tuple(x for x in (1, 1, -1) for _ in range(k))
+    n = len(fine)
+    pr, ps = spiral(fine, 4 * n + 8)
+    rnd = min(r for r in range(1, 4 * n + 1) if all(pr[m + r] == pr[m] and ps[m + r] == ps[m] for m in range(0, 4)))
+    nows = len({pr[m] for m in range(0, rnd, 2)})
+    grow = lambda p: tuple(x for x in p for _ in range(k))
+    nearer_ok = nearer_ok and rnd == 12 * k and nows == 6 * k and all(pr[2 * k * j] == grow(c_pr[2 * j]) for j in range(6))
+    seen.append((n, rnd, nows))
+say(nearer_ok and seen == [(3, 12, 6), (9, 36, 18), (27, 108, 54)],
+    'observed nearer, a self of three selves as three and as nine of one parity: spirals of 9 and 27 selves, rounds of 36 and 108 moments, 18 and 54 nows two moments apart, passing the three\'s nows at all 6 and all 18 moments: the three born again at them, its pixels a third and a ninth')
+farther_ok = True
+for o in itertools.product((1, -1), repeat=9):
+    pr, ps = spiral(o, 48)
+    threes = lambda p: tuple(sum(p[3 * b:3 * b + 3]) for b in range(3))
+    farther_ok = farther_ok and all(threes(pr[m + 6]) == neg(S3(threes(pr[m]))) and threes(ps[m + 6]) == tuple(-x for x in S3(threes(ps[m])))
+                                    for m in range(0, 40))
+say(farther_ok,
+    'observed farther, at all 512 openings of a spiral of nine selves: the all-parities of its threes, priors and possiblings, are a spiral of three, six moments its two: a self of the farther spiral the all-parity of a three, inward')
+finest = True
+for n in (3, 9, 27):
+    for j in range(n):
+        v = [exp(-2j * PI * ((j * s) % n) / n) for s in range(n)]     # ω^(−js), its turn within one round
+        mv = [-x for x in [v[-1]] + v[:-1]]                       # −S v
+        finest = finest and all(abs(a - exp(1j * (PI + 2 * PI * j / n)) * b) < 1e-9 for a, b in zip(mv, v))
+    angles = [abs(math.remainder(math.pi + 2 * math.pi * j / n, 2 * math.pi)) for j in range(n)]
+    finest = finest and abs(min(angles) - math.pi / n) < 1e-12 and abs(exp(1j * PI / n) ** n + 1) < 1e-9
+limit = [abs((1 + 1j * PI / n) ** n + 1) for n in (10, 100, 1000, 10 ** 6)]
+say(finest and all(a > b for a, b in zip(limit, limit[1:])) and limit[-1] < 1e-5,
+    'the math side: −S on ℝⁿ turns by π + 2πj/n, its finest turn ±π/n, at n = 3, 9 and 27 π/3, π/9 and π/27, and (e^(iπ/n))ⁿ = −1 at all; (1 + iπ/n)ⁿ nearer −1 as n grows, 10 to a million')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

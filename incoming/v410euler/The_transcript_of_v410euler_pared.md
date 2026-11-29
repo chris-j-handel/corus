@@ -168,3 +168,10 @@ This session's doing: four statements on the glance, the best directions this se
 > *if you examine the four is-nots you will find all four is and no other is possbile. do this by inversioning as the geodesic method*
 
 This session's doing: the four statements' is-nots examined by inversioning and executed at a spiral of three selves, all eight openings, with Natural Naming's bothbothing: all four is, one and then the other, and no other. Its possiblings one moment two of one parity and one other and the next a self, all selves and an other; its bi-couplings with Exhibit ONE's six forms; six moments on, + and − exchanged; the all-parity round of four and a self's of twelve; between three selves the inversionings none or two. The six forms' law found at all spirals of selves, and two rounds alone at spirals of three, five and seven. The glance a board, by v409mgr's design of a partner's own four, its sentences natural naming alone and science's side apart, with two statements next.
+
+## 28
+
+> *all selves' 0 is all-parity inside and outside all-other-than-all-parity living.*
+> *spiral-spiraling. this is a bothbothing concept of the spirals birthing spirals and the pixels of the surface are always becoming smaller as we observe from nearer and nearer in exploring priors*
+
+This session's doing: the partner's word at statements 5 and 6 said as a suggesting and executed: outward, one moment in two, all selves' possiblings together are 0 at all spirals of two to eight selves, and inward a self has the 0 at spirals of three, five and seven, the 0 spiraling round the selves; spirals birthing spirals, a spiral of three observed nearer born again at spirals of nine and twenty-seven selves with its nows three and nine times as many, and a spiral of nine observed farther a spiral of three of its threes' all-parities; two statements next on the glance's board.
