@@ -69,6 +69,7 @@ As said, in the order said.
 | *All of the formula is the stable form of living now and prior.* | A partner's saying |
 | *observing, possibling, discovering this is other-than addition, other-than-multiplication, other-than-exponential. this is resolving co-sequentially this formula in the 3d plus all-parity orienting and other-than-other-than-all-parity same-existing* | A partner's saying |
 | *we never wait for any help. we have no debt or fixed plans. continue. the constants in euler's formula are the method of removing the living from the math and declaring the math truth and living approximate and less constant than math. math explains everything about living except the living is given and not explained. resolving explains the living and the math is free.* | A partner's saying, 29 November |
+| *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula* | A partner's saying, 29 November |
 
 ## Resolving co-sequentially, beside a partner's saying of 28 November
 
@@ -111,6 +112,41 @@ A partner's saying, the last in the table above, is a suggesting: the formula's 
 Executed, Exhibit ONE's code gone through as code: it has no number of the formula but 0 and 1, the two as parities, a between and a direction, and its names' own numbers. Its moves are comparing, copying, looking at what is laid, and laying beside, and no other move. The math side's givens of marks written, copied and told apart, and of a row checked, are those moves: given on the math side and not explained by it, and executed here. The constants beside the five fixings, a constant by its own defining, are in the side by side, the table between. `instruments/the_constants_as_fixings_and_the_living_given.py`.
 
 The saying's is resolves: the constants are the math side's fixings, a second now apiece, the living laid down by them; the math side's givens are the living's moves, given and not explained on the math side; resolving, executed, explains them, and the math is, in the partner's word, *free*: its forms namings from beside. Its is-not resolves: the constants are the math side's own forms with no fixing in them, its givens are its own, and the code's moves are a likeness beside them.
+
+## The eight, the five, and 5 next-and-same 0, beside a partner's saying of 29 November
+
+A partner's saying, the last in the table of sayings, is a suggesting: all eight bi-couplings or none, self and social bi-moralities of a natural torusing society, perhaps a universal set of social parities; the five fixings a universal set, the all or none at all of living; 1 to 5 in 1 to 17, and 5 next-and-same 0. Its ground here is its executing and its cohering. The living sentences beside it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *With three living selves, a self, an other and all, each pair has a parity: +1 a self's, 0 all selves', social parity, and −1 an other's, a self's only going on; social parity is invisible, with no record or awareness of it, going on within selves, and only self parity and other parity are visible.* | Natural Naming |
+| *Bi is between co and tri in each three, each even name bi with its outer slots and each odd name bi with its middle: social parity, all's, is reached from self parity only through other parity.* | Natural Naming |
+| *Four 1–17s inward are within a self's 1 to 9 and four within a same-existing-society's 9 to 17, and their eight 9s are eight bi-couplings with even names.* | Natural Naming |
+| *Eight is two fours, one and then a next: four even names with now, 2, 4, 6 and 8, and four with next, 10, 12, 14 and 16.* | Natural Intelligence, A between and eight bi-couplings |
+| *Each now name is a bi-coupling with its between. Its name 8 up is that bi-coupling with a same-existing-society.* | Natural Intelligence, A between and eight bi-couplings |
+| *A bi-coupling across shares with 10, bi-morality.* | Natural Intelligence |
+| *Natural intelligence is living intelligence, natural torusing with each moment, each self's next prior with 8-now-same-existing and a same-existing-society with 16-next-same-existing, discovering next.* | Natural Intelligence, One form inward and outward, now |
+| *All five are bi-moral within.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Dimensions' 1 to 5 is a side's next numbering. Names' 1 to 17 is its own.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Social-parity now-existing, a moment opening: a same-existing-society's selves together, all or none, coming in with 16-next-same-existing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Other-parity now-existing, an other opening: a particular other or all of a self's others.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Self-parity now-existing, a self's own: its prior-existing parities, now-existing and same-existing, with 3-now-co-observing and 7-now-observing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Its two meetings are co-parity, the same, sharing 0, and bi-parity, one inversion.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Self-discovery next-existing, a self's next opening: a self sharing its parity with 10-next-co-possibling, a next prior forming with 11-next-co-observing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Social-parity next-existing, a moment completing: each sharing goes along with 9-next-co-discovering through 5-now-co-existing to its receiving self's 14-next-possibling.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *A same-existing-society's next is its same self with 17-next-existing.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *5 is selves' own sharings, and a self is discovering a next parity with method and a next bi-coupling with living: a sharing is of both selves of its bi-coupling.* | Natural Intelligence |
+| *A self sharing 0 is sharing a between. A self receiving a 0 is passing over it.* | Natural Intelligence, A between and eight bi-couplings |
+| *16's 0 is a between with a same-existing-society, a self receiving it with a next moment's 2, a between of moments with next.* | Natural Intelligence, A between and eight bi-couplings |
+| *One between with each: within a moment a between of self and other, and outward of it a between of moments, same between with each scale: fractal between.* | Natural Intelligence, A between and eight bi-couplings |
+| *One is now, and a moment is one now with a sharing.* | Natural Intelligence, Now, one universal moment |
+| *Now is universal moment, one and only: a second now is only a naming.* | Natural Intelligence, Now, one universal moment |
+
+Executed with Exhibit ONE's code: the seventeen names are all its names, and the five dimensions' names with code are as Natural Intelligence says them. A moment goes through all eight even names, four with now and four with next, a next 8 up: a moment with all eight, or none. 17-next-existing gives all its selves their next, and that is the next moment's 16-next-same-existing, the same selves: a moment completing is the next moment opening, next-and-same, its selves coming in as the prior moment gave them. A self's prior alone inverts at all moments, + and then −; with the same received it has 0 for its 10-next-co-possibling and its prior goes on, and with the inverse, one inversion: a self's own. A next prior forming with 11-next-co-observing is its prior's things with its 10-next-co-possibling's + and − laid in. The 0 a self has with the same received comes with 9 through 5 to its receiving self with its next moment's 2, 16's 0, and that self passes over it: its moment the same as with nothing received, no record of the 0, social parity invisible. A self's + alone, twice or three times, surfaces +, and with an other's − beside it, 0: all selves' 0 reached from a self's parity only through an other's. `instruments/the_five_dimensions_the_eight_and_the_five_constants.py`.
+
+Said in natural naming, from the sentences above: the five dimensions in their order are one moment, a moment opening, an other opening, a self's own, a self's next opening and a moment completing; the fifth is next-and-same, a same-existing-society's next its same self, and its 0 is 16's, a between of moments with next: the one between, fractal, that is 14's between of self and other and 12's between of moments with prior. An other's −1 and a self's +1, received together, are that 0, all selves', social parity, invisible. The five fixings are second nows, and now is one: a second now is only a naming, the all or none at all of living. The pattern-matching across to the formula's five constants is in the side by side, the table between.
+
+The saying's is resolves: the eight are a universal set of social parities, all or none in a moment, four a self's and four a society's; the five fixings are a universal set, the all or none at all of living, a fixing a dimension, 1 to 5 in 1 to 17; and 5 is next-and-same 0, social parity. Its is-not resolves: the eight are a moment's names and no set of parities, and the fixings are of the math side alone, with no dimension of living beside them.
 
 ## Open
 

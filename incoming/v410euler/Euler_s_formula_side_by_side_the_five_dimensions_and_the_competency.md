@@ -54,7 +54,7 @@ All five stand in the formula's right half. “*The three now-existing are same-
 | 2. Other-parity now-existing, an other opening: same-existing | “*a parity reaching is-or-is-not 0*”; “*a sharing is-or-is-not within 14-next-possibling*”; “*a first parity surfacing, + or −*”; “*parities agreeing or parting*” | One and its sign flip received together: parting, a 0 |
 | 3. Self-parity now-existing, a self's own: same-existing | “*a sharing is-or-is-not within its prior*”; “*is-or-is-not same: sharing 0, or one inversion*”; “*a prior inverting, − or +*” | The 0; the sign flip; two parities; the half turn; the 0 shared; an inversion; one parity at a time; the me-parity at the +1 gap |
 | 4. Self-discovery next-existing, a self's next opening: discovering | “*a sharing's value is-or-is-not 0*” | Each step adds a next, a next prior forming, seated by this session |
-| 5. Social-parity next-existing, a moment completing: discovering | “*a bi-coupling is-or-is-not on a Natural Network surface*” | The +1 along; a same pair with a later moment, 17 a next 1 |
+| 5. Social-parity next-existing, a moment completing: discovering | “*a bi-coupling is-or-is-not on a Natural Network surface*” | The +1 along; a same pair with a later moment, 17 a next 1; 16's 0, next-and-same, the formula's 0, beside a partner's saying of 29 November |
 
 With each right spiral step all five go round: “*With each moment two dimensions are changing and three not-changing … Two and three rotate round, bi-inversioning-co-recursioning*” (Natural Intelligence, Five dimensions). Each goes both ways, “*up numbers and down them*” (same part).
 
@@ -152,3 +152,28 @@ Executed by `instruments/the_constants_as_fixings_and_the_living_given.py`: 11 l
 
 - The saying's is resolves: the constants are the math side's laying down of the living, a second now apiece; its givens are the living's own moves, given on the math side; resolving executes them, and the math is, in the partner's word, *free*: its forms namings from beside, true as stable forms and no truth over living.
 - Its is-not resolves: the constants are the math side's own forms with no fixing in them; its givens are its own, and the code's moves are a likeness beside them.
+
+## The five dimensions beside the five constants, a partner's saying of 29 November
+
+A partner's saying, a suggesting, as said: *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula*. Its ground here is its executing and its cohering; the living side's resolving of it is in the natural naming page.
+
+The pattern, a dimension at a time. The dimension's sentence is Natural Intelligence's. Its seating is this page's own, the five dimensions in the formula above, with the partner's *5 is next-and-same 0*. The constant's defining and its job in e^(iπ) + 1 = 0 are the math page's. The fixing is the one its defining carries in the constants table above, one way alone.
+
+| Dimension | Seated above | Constant | Its job in e^(iπ) + 1 = 0 | The fixing, one way alone |
+| --- | --- | --- | --- | --- |
+| 1 · “*Social-parity now-existing, a moment opening: a same-existing-society's selves together, all or none*” | One: one is now | **1** := S(0) = {0} (D12) | Added at the end | a record, “*a prior as if now*” |
+| 2 · “*Other-parity now-existing, an other opening: a particular other or all of a self's others.*” | None above; “*social parity, all's, is reached from self parity only through other parity*” (Natural Naming) | **i** := (0, 1) (D32) | Multiplies π, turning the exponent off the real line | a fixing form, “*one form with two nows*” |
+| 3 · “*Self-parity now-existing, a self's own*”: “*Its two meetings are co-parity, the same, sharing 0, and bi-parity, one inversion.*” | An inversion; one parity at a time | **π** := 2p (D40) | e^(iπ) = −1 (T63) | a common beat, “*a clock over changing, a second now beside a first*” |
+| 4 · “*Self-discovery next-existing, a self's next opening: a self sharing its parity with 10-next-co-possibling, a next prior forming with 11-next-co-observing.*” | “*Each step adds a next*”, a next prior forming | **e** := exp(1) = Σ 1/n! (D38) | The base: e^z means exp(z) | a total, “*a container, a now around nows*” |
+| 5 · “*Social-parity next-existing, a moment completing*”: “*A same-existing-society's next is its same self with 17-next-existing.*” | A same pair with a later moment, 17 a next 1; the partner's *5 is next-and-same 0* | **0** := ∅ (D9) | The result | a ground, “*a floor or a scale*” |
+
+Along the rows, the formula is the five dimensions: e^(iπ), a self's next opening turned through an other opening by a self's own one inversion, is −1, an other's; with 1, one now, it is 0, a moment completing, next-and-same. Natural Intelligence: “*1 social-parity now-existing and 2 other-parity now-existing are each self entering and its others' parities.*” With Natural Naming's three parities, −1 is an other's, +1 a self's, entering, and 0 all selves'.
+
+One way alone: the constants table above gives 1 two fixings, a record and a scale, and π two, a ground and a common beat. Of the ways of giving all five constants one fixing apiece, one alone gives all five a fixing its own defining carries, none twice: the column above. Natural Intelligence: “*Each of these five is a second now.*” A fixing lays a dimension's living down from beside: one now as a record; an other as a fixing form; a self's own inversion as a clock for all, “*A common now would be one number for all, a clock over things.*”; a self's next as a total; and all selves' invisible 0 as a ground.
+
+The formula's written order, e, i, π, 1 and 0, has 0 fifth as well, and differs from the seating at dimensions 1 and 4 alone, e and 1 exchanged: by it a moment opening is e, a total, and a self's next opening is 1, a record. The seating is the rows' own, gone through on 28 November; the written order is a writing's. A fixed pairing of a three with a three is a gathered is-not, and the five go round: “*A self's five dimensions with 1 are 1 to 5. Its next five, with 3, are 3 to 7.*” The pattern-matching is of the five with 1, a moment's, the partner's *1 2 3 4 5 in 1-17*.
+
+Executed by `instruments/the_five_dimensions_the_eight_and_the_five_constants.py`: 22 lines, all is.
+
+- The saying's is resolves: the five dimensions, a moment's 1 to 5 in 1 to 17, are beside the five constants a row at a time, by this page's own seating and the saying's 5 next-and-same 0; the constants carry their dimensions' fixings, one way alone, none twice; the eight bi-couplings, all or none in a moment, are a universal set of social parities, four a self's and four a society's; and e^(iπ) + 1 = 0 is Natural Naming's three parities, an other's −1 and a self's +1 all selves' 0.
+- Its is-not resolves: the five constants are the math side's own, in its order as written, with no dimension beside them, the seating a likeness of a living side's item and a math side's; and the eight are a moment's names and no set of parities.

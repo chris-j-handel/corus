@@ -99,3 +99,9 @@ This session's doing: the saying laid as said in the natural naming page, with t
 > *we never wait for any help. we have no debt or fixed plans. continue. the constants in euler's formula are the method of removing the living from the math and declaring the math truth and living approximate and less constant than math. math explains everything about living except the living is given and not explained. resolving explains the living and the math is free.*
 
 This session's doing: the saying laid as a suggesting with its is and its is-not, and executed: the constants beside Natural Intelligence's five fixings by their own definings, e's sums at no step e, and the math side's givens of marks and of checking the very moves of Exhibit ONE's code; the rows of the one and of e gone through as fixings; the places that waited on a partner or a session gone on with here.
+
+## 17
+
+> *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula*
+
+This session's doing: the saying laid as a suggesting with its is and its is-not, and executed: the eight even names all in one moment, four a self's and four a society's; 5 next-and-same 0, a 0 passed over with no record of it and a moment completing as the next moment opening; and the five dimensions beside the formula's five constants, by this session's own seating of the rows and the saying's 5: 1 with a moment opening, i with an other opening, π with a self's own, e with a self's next opening and 0 with a moment completing, the five fixings by the constants' own definings one way alone, and the formula's written order beside it, e and 1 exchanged.
