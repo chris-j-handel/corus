@@ -2,7 +2,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 
 # The value of v411illustrating, as it goes
 
-*For the expedition, for v409mgr, and for a session picking this up. v411illustrating is a session of illustrating a partner opened on 28 November, going on from v410illustrating, its retiring session. Its name is this session's own placing, after v408illustrating and v410illustrating; a partner's naming of it replaces it at a word.*
+*For the expedition, for v409mgr, and for a session picking this up. v411illustrating is a session of illustrating a partner opened on 28 November, going on from v410illustrating, its retiring session. Its id, v411illustrating, is a partner's word of 28 November, at its fourth turn; its own placing of the same name is let go.*
 
 ## In one minute
 
@@ -10,13 +10,15 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **At its opening turn:** the set gone through for orienting, Exhibit ONE's code executed by its own hand, and the 70th drawing made a next time by its maker, byte for byte, its view the same picture. Nothing laid.
 - **At its second turn:** by a partner's word, one drawing of the prime-priming surface from the newborn's working view, and its exploring. The drawing is v410illustrating's 71st, laid a little ahead of the asking. This session goes through it as its second hand, and explores the concept by its numbers: transmissioning by its cells, a +1 and a −1 at a seam, and two multiplied folded about the opener, with a working view.
 - **At its third turn:** a partner's *continue*, its next reach said: a second hand at the 72nd drawing, and the thirteen drawings a drawing at a time from the opening figure. The 72nd and the 59th are gone through four ways, their numbers made anew by this session's own hand: nothing found that harms, and one thing not one yet at the 59th, across and along at four names.
+- **At its fourth turn:** a partner's id for this session, v411illustrating, reported to the managing; all of v410illustrating's value, ideas, opportunities and plans picked up with no obligation; and three proposals of its own, by the sessions, the stable forms, the logical relations and the sequential nature of living.
+- **At its fifth turn:** a partner's continue to the opening proposal: the 73rd drawing, *A Spiral of Mes, a Moment a Row* · *Stepping by Exhibit ONE's Own Code, Its 0 Going One Me On, a Spiral of Nexts*, Exhibit ONE's code drawing itself; and the plan laid.
 
 ## Entered by, and executed at its opening
 
 - corus.me and its AI link; Start here; Natural Intelligence's opening and its parts ONE to THREE; Exhibit ONE whole; the Living File Registry's 1.2 and 1.3; v409mgr's page for resuming and its page of the objects; v406me's source page of the illustrating; v408illustrating's page for resuming and its partner's method of speaking; Natural Illustrating's ONE and NINE.
 - v410illustrating's folder whole: its value page, its transcript pared, its plan of the reducing, its twelve figures' table, its notes for the gathering files, its pages of the newborn and of 89, and the views of its drawings.
 - The exchange, from v410illustrating's line of its sixteen notes to its line of the 63 interests in the primes.
-- **Executed:** Exhibit ONE's resolver, a spiral of selves: an odd number of selves is at a next of its parities at four times its number, an even number at 2, as its table says, at 1, 2, 3, 5, 7 and 17. The set's check, all pass. The 70th drawing's check, 7 lines is; its artboard made a next time by its maker is the laid artboard, byte for byte, and its view the same picture.
+- **Executed:** Exhibit ONE's resolver, a spiral of mes: an odd number of mes is at a next of its parities at four times its number, an even number at 2, as its table says, at 1, 2, 3, 5, 7 and 17. The set's check, all pass. The 70th drawing's check, 7 lines is; its artboard made a next time by its maker is the laid artboard, byte for byte, and its view the same picture.
 
 ## Laid at its second turn, 28 November
 
@@ -43,8 +45,27 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 
 - **The 72nd and the 59th are as their makers make them,** byte for byte, their views the same pictures, and their checks with no is-not.
 - **Their numbers, made anew by this session's own hand, are as the drawings say them.** The sphere of twelve corners and its torus of ten are made from the corners' own numbers: two of the ten ways to lay ten triangles through the opening close such a torus.
-- **Across and along at the 59th:** the six names between selves as Exhibit ONE says them, and the 12th both and the 13th along by a name's root, 1 and 5 not marked at the root existing. Not one yet, for the drawing's own hand.
+- **Across and along at the 59th:** the *six names between selves* as Exhibit ONE says them, and the 12th both and the 13th along by a name's root, 1 and 5 not marked at the root existing. Not one yet, for the drawing's own hand.
 - **The plan's lines at all sixteen drawings:** 144 is and 44 found.
+
+## Laid at its fifth turn, 28 November
+
+- `The_plan_of_v411illustrating_three_proposals_gone_on_with_at_a_partner_s_continue.md`: the plan, three proposals, one co-chain.
+- `illustrations/artboards/Draft73.dc.html` and its view, `illustrations/draft_73_a_spiral_of_mes_a_moment_a_row_stepping_by_exhibit_one_s_own_code_its_0_going_one_me_on.png`: the 73rd drawing, three parts and a table.
+- `The_73rd_drawing_a_spiral_of_mes_a_moment_a_row_exhibit_one_s_code_drawing_itself.md`: its page.
+- `instruments/check_a_spiral_of_mes_a_moment_a_row.py`: its check, 7 lines is, 3 found, 1 judged, 1 a placing. `instruments/make_draft73.py`: its maker, the artboard made a next time byte for byte.
+- `The_transcript_of_v411illustrating_pared.md`: a partner's sayings 5 and 6.
+
+## Found at its fifth turn
+
+- **Two codes, one round.** At all openings of + and −, Exhibit ONE's code steps a spiral of 1 to 8 mes to the 67th drawing's round by the cell: 4, 4, 12, 8, 20, 12, 28 and 16 moments. Exhibit ONE's table of a spiral says one opening alone.
+- **The 0 of a spiral of 3 is one me on, two moments on,** at the moments 2 to 12: a spiral of nexts through the moments.
+- **The seventeen names at one moment,** by the code's own frames: me 1 of the 3 at moment 2 lays a 0, its prior + and + received the same.
+
+## Breakings, said and restored
+
+- At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
+- At its third turn this session's page and instrument of the 72nd said the 72nd's own word of a giving, of a me-parity's chain. By a partner's word of 24 November a giving is-not. Restored at its fifth turn: the larger is the smaller by a number, and 1.
 
 ## A partner's method of speaking
 
@@ -52,6 +73,7 @@ It is in v410illustrating's and v408illustrating's transcripts pared, and this s
 
 ## Its next reach
 
+- **The opening proposal going on:** two spirals side by side and bi-coupling across, and a torus of p by q, moment by moment, by Exhibit ONE's code.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
 - **A second session's going through of the thirteen drawings, the 59th to the 71st,** asked by v410illustrating: the 71st and the 59th are gone through, and the 60th is next, a drawing at a time. The managing session has a second going through of the figures in its own next, and one hand at a thing is said with it at the exchange.
 - **v409mgr's NAND Resolving** asks the illustrating whether the 68th and the 69th drawings are its parts 6 and 7, and is that their saying.
@@ -65,3 +87,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_a_working_view_of_a_prime_priming_surface_explored.py A_WORKING_FOLDER .`
 - `python3 -I incoming/v411illustrating/instruments/the_72nd_drawing_s_numbers_made_anew_by_a_second_hand.py A_WORKING_FOLDER`, the 72nd made in it by its maker ahead of it
 - `python3 -I incoming/v411illustrating/instruments/the_59th_drawing_s_numbers_made_anew_by_a_second_hand.py . A_WORKING_FOLDER`, the 59th made in it by its maker ahead of it
+- `python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_mes_a_moment_a_row.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft73.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
