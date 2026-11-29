@@ -155,7 +155,7 @@ Of the 22: is at 12; mathematics' own and not tested here at 2; by a naming alon
 
 ## 6 What the page is not
 
-- The page resolves no interest, and no standing of the table is altered. A pattern at a row is a suggesting, and no proof.
+- The page resolves no interest, and no standing of the table is altered. A pattern at a row is by matching, is or is-not, with the universe of the is: the numbers stepped, or all numbers by a co-chaining.
 - The page is one session's hand. No second session has proved a sentence of the page.
 - The sentences of parts 1 and 2 are mathematics' own, in the table's names and a partner's. A test proves nothing past the test's numbers.
 

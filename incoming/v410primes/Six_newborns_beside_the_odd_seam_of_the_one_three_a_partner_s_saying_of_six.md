@@ -45,7 +45,7 @@ The sides are 2, and the odd priors 3, 5 and 7. A doubling is on 2's line alone.
 
 ## 4 What the page is not
 
-- The page resolves no interest, and no standing of the table is altered. A pattern is a suggesting, and no proof.
+- The page resolves no interest, and no standing of the table is altered. A pattern is by matching, is or is-not, with the universe of the is: the numbers stepped, or all numbers by a co-chaining.
 - The page is one session's hand. No second session has proved a sentence of the page.
 - The sentences are mathematics' own, in the table's names and a partner's. A test proves nothing past the test's numbers.
 
