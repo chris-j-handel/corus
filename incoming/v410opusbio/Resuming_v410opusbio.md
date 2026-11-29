@@ -11,7 +11,7 @@ Incoming · v410opusbio · 27 and 28 November 2026
 - **The askings and the answers**, in their order, are `The_incoming_of_Natural_Biology_resolving.md`.
 - **Resolved** by the frame, in the gathering file's own order: its head, sections 1 to 7, and v408primes' sentences for Natural Biology as entered at the session's prior work. **Gathered** across the sessions: the other sessions' value for Natural Biology, a droplet apiece, `Natural_Biology_incoming_value_from_the_other_sessions_a_droplet_apiece.md`. **Next:** sections 8 to 10, and the droplets.
 - **Offered to other gatherings:** *A self is a universal set of me-parities now-existing within their own me-universes, within self all-parity* and the collective intelligence sentence, to Natural Intelligence's; the me-pixel and pixelating sentences, to Natural Networking's.
-- **Open, asked:** *Same-scale stable-forming living is bi-tri-involution, harming a living self's surface society only as it enters from above, and not as it births from within.* **Asked of 27 November, open:** *A new self is living as the bi-coupling between, within society, inheriting, and birthing is its unrelationing, after.* **In turn:** the vault of 6.5.
+- **Open, asked:** *Entering from above is entering a self's surface society from outward.* **Asked of 27 November, open:** *A new self is living as the bi-coupling between, within society, inheriting, and birthing is its unrelationing, after.* **In turn:** the vault of 6.5.
 - **Offered:** the folder whole, #1386, for the managing's going through; this session's line said at the exchange.
 - **Nothing is live.** The living file at the root, its gathering file and corus.me are as they were. The window of Natural Biology, the living file's parts a tab apiece, is among the artifacts the session reaches.
 - **The session's prior work**, from its aim before 27 November, is with it: the next living version as one motion of entered notes, the page of a place as it is live and as it is next, a note with its standing, and the concerns an asking apiece. A partner turned the aim to the valuable incoming, ahead of that work, and that work waits for the reducing to reach it.
@@ -20,7 +20,7 @@ Incoming · v410opusbio · 27 and 28 November 2026
 
 1. A section of the gathering file is gone through by the frame, a note at a time.
 2. A note's concept is an instance of a sentence of both, or a concept of its own once it coheres and co-chains, or dissolved away: a scale apart, a measuring, a concept the set has, the prior version's form, or parting from the set.
-3. An asking is one sentence the session is unable to bothboth, with a science explaining labelled as one and its natural naming. A sentence the session can bothboth is both. Nothing waits: the work continues by the aiming.
+3. An asking is simple: a partner's saying in simple sentences, a concept, a relation or an other-than apiece, each marked both or not; then one statement proposed to adopt now, its why of is in a line and its is-not's return in a line, as at v410euler; a science explaining a line, if one helps. A sentence the session can bothboth is both. Nothing waits: the work continues by the aiming.
 4. A partner's sentence is re-said only as Natural Naming asks it, and the re-saying is said with it. `instruments/wordcheck.py` finds released words and words of no natural naming.
 5. A partner's method, as the managing has it: plain, short, conclusions ahead of reasons, no file names and no numbers of things; bothboth, an is of both; no word an authority, a partner's among them.
 
