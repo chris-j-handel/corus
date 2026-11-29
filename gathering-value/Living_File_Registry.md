@@ -20,6 +20,7 @@ Gathering-Value · Living File Registry
 - **An explaining** · The working v401atom's pages are in the set, `incoming/V401atom/`, each for each working's reading. Each thing of a working enters the set with its laying.
 - **Possible incohering** · The repository's first page, the page corus.me's AI link opens, names the Living File Registry by its file at the root, with that file's version in the naming: its naming reaches its file now, and reaches no file with that file's next version, as it did with v392 named and the file two versions on. Its first line has v399. A naming of a living file with no version in it reaches its file with each next version.
 - **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 42 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
+- **Possible exploring** · A seam of four living files, by a partner's word of 27 November: the illustrating is between Exhibit ONE and Exhibit THIRTY, with Natural Naming. Natural Resolver, the Co-Chaining Logic Registry, Natural Naming and Natural Illustrating say the seventeen names as stable forms, as a co-chain, as namings and as drawings. `incoming/v410illustrating/instruments/the_seventeen_names_works_and_the_registry_beside_the_illustrating.py`. *(v410illustrating)*
 
 ## PART ONE · LIVING FILES
 
