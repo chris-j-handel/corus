@@ -17,7 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PAGE = HERE.parent / "The_notes_of_v410illustrating_for_the_gathering_files_a_note_a_droplet.md"
-FILES = {1: "Natural_Illustrating", 2: "Natural_Numbers", 3: "Natural_Resolver", 4: "Co-Chaining_Logic_Registry", 5: "Living_File_Registry", 6: "Natural_Naming"}
+FILES = {1: "Natural_Illustrating", 2: "Natural_Numbers", 3: "Natural_Resolver", 4: "Co-Chaining_Logic_Registry", 5: "Living_File_Registry", 6: "Natural_Naming", 7: "Natural_Transmissioning"}
 
 def notes():
     out, part = {n: [] for n in FILES}, None
