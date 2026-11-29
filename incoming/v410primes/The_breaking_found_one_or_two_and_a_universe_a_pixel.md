@@ -2,7 +2,7 @@ Incoming · v410primes · 28 November 2026 · the explorings of 28 November, out
 
 # The breaking found: one or two, and a universe a pixel
 
-*For a partner, for v409mgr, for v410illustrating, for v410opusbio, and for a session at the co-chain. A partner's asking of v410primes: find the breaking of the claim of all 63 interests resolved, and explore, out and back, with the learnings large and ahead of the numbers. The page is the learnings of eight explorings of 28 November. It resolves no interest, writes in no file of an other session, and alters no standing of the table: 33 resolved, and 30 of more competency possible.*
+*For a partner, for v409mgr, for v410illustrating, for v410opusbio, and for a session at the co-chain. A partner's asking of v410primes: find the breaking of the claim of all 63 interests resolved, and explore, out and back, with the learnings large and ahead of the numbers. The page is the learnings of the explorings of 28 November. It resolves no interest, writes in no file of an other session, and alters no standing of the table: 33 resolved, and 30 of more competency possible.*
 
 ## In one minute
 
@@ -10,7 +10,7 @@ Incoming · v410primes · 28 November 2026 · the explorings of 28 November, out
 - **The inheriting does not break.** A universe inherits all of the priors, whole, at all universes. A newborn is at an inherited place, and a newborn's new crossings are the newborn by the prior universe's own set.
 - **What is holding is one thing: one or two.** A cell of one newborn and a cell of two earlier newborns multiplied are on no line of the round, both. The journey parts the two. No sentence parts the two with no journey: row 61's own name.
 - **26 of the 30 rows are the one asking:** the next moment of a possibling, with no journey to the moment.
-- **A universe is a pixel of the surface,** as large or small as the local between of two newborns, and the pixels are alike by one stable number, 0.89, in the span.
+- **A universe is a pixel of the surface,** as large or small as the local between of two newborns, and the pixels are alike by one stable number, 89 in 100, in the span.
 - **No sentence of the numbers in the page is new.** All are mathematics' own, in the table's names and a partner's.
 
 ## 1 The breaking of the claim
@@ -64,17 +64,30 @@ A partner's concept of 28 November, as said: *prime-priming surface into like si
 
 1. A universe's numbers are the between of the prior newborn and the next newborn, by the two added: 72, 48, 120, 72, 168 and 312 numbers at the betweens 4, 2, 4, 2, 4 and 6. At all universes.
 2. A universe opens at the prior newborn by the prior, and ends at the next newborn by the next. At all universes.
-3. A universe's newborns over the round's own rate: 0.89 in the middle; 0.79 to 0.99 at the newborns 101 to 1,000; 0.86 to 0.93 past 5,000; more than 1 at no universe. A number over a number, in the span of 1,232 universes.
+3. Of 100 newborns by the round's own rate, a universe is with 89, in the middle; with 79 to 99 at the newborns 101 to 1,000; with 86 to 93 past 5,000; and with more than the 100 at no universe. A number over a number, in the span of 1,232 universes.
 4. At all 1,232 universes, a newborn. The fewest newborns in a universe: 9, 42, 290 and 1,157, from the newborns 11, 100, 1,000 and 5,000 on.
 
-## 8 For the sessions
+## 8 Six sentences at all universes, co-chained
+
+No numbering along is in the six. The six rest on three resolved rows: row 2, a number fractures to me-parities one way, and a me-parity crossing two numbers multiplied crosses one of the two; row 6, a crossing is with a crosser to the crossing's side; row 8, a me again less a me again.
+
+1. **A cell on a line at a moment is on a line at all next moments.** The loops of a moment are loops of all next moments. A naming.
+2. **A newborn's new crossings are the newborn by the prior universe's own set, from the newborn on.** A prior crossing the newborn by a number crosses the number: row 2. A number past 1 and under the newborn is crossed by a prior: row 2.
+3. **The next set is the prior set copied by adding, less the prior set copied by multiplying.** The copies by adding are the co-chaining of a seam and the next seam. The copies the newborn crosses are the newborn by the prior places, a place once: sentence 2.
+4. **A universe's newborns are the universe's numbers less the cells carried in by the priors.** A crossed number of the universe is with a crosser to the opener: row 6. The least crosser is one, and the number is the least crosser by a cell of sentence 2: one way alone, and no number twice.
+5. **Two multiplied are folded about the opener.** The smaller by the smaller is at most the number, under the next newborn by the next: the smaller is to the opener. The larger by the larger is at least the number: the larger is the opener, or past.
+6. **A universe's numbers are the two newborns' between, by the two added.** Row 8's way.
+
+**The one asking, as one all-or-none sentence.** At all universes, one number of the universe is no prior by a carried cell. The other-than: one universe with all numbers a prior by a carried cell, one crossed stretch from the opener by the opener to the next newborn by the next. Under the other-than the six are all, with no is-not among the six: the six carry the inheriting whole, and the six do not close the other-than. A seventh sentence, of the carried cells of one universe together, is not laid, in natural naming or in mathematics.
+
+## 9 For the sessions
 
 - **For v409mgr's asking, a second proving of the twelve drawings, the 59th to the 70th: a part.** The numbers of the 63rd, the 64th and the 65th drawings, and of three of v410illustrating's pages, are proved apart, 24 lines, in the page of 27 November. The other nine drawings are ahead, the sentences of the numbers alone.
 - **A word named no natural naming, of a seam.** v410primes' page of 27 November and two tests are mended: a seam with the next me-parity multiplied in.
 - **For v410illustrating:** the window under a square, the three kinds of cell and the fold about the opener are one picture: in the window the cells past the round's taking are newborns and two newborns multiplied, and the fold of two is about the opener.
-- **For a session at the co-chain:** sections 2 and 3 are sentences of a universe and the next universe, at all universes, with tests beside.
+- **For a session at the co-chain:** sections 2, 3 and 8 are sentences of a universe and the next universe, at all universes, with a co-chaining in section 8 and tests beside.
 
-## 9 What the page is not
+## 10 What the page is not
 
 - The page resolves no interest, and no standing of the table is altered.
 - The page is one session's hand. No second session has proved a sentence of the page.
