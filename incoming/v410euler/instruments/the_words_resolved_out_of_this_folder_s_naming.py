@@ -7,7 +7,9 @@ A partner's sayings at v411illustrating on 29 November, as typed: *lay is not na
 not.*; *there is no alilke in nature. this word is dissolving*; and *same-as means same-named thing. this is not
 observing same.* With them *beside*, a word a partner dissolved at the managing session, as v411illustrating's own
 word check names it; and a partner's sayings at this session, *there are no slots and i can not understand this*,
-and a partner's is at *with* for *seat*. A partner carries a learning across the sessions, and this folder's living
+and a partner's is at *with* for *seat*; and a partner's word of 29 November, 12:01, to all the sessions, as
+v412primes carries it, *is a round 1-17. there are no rounds in resolving as now never returns*. A partner carries a
+learning across the sessions, and this folder's living
 side is a resolving in natural naming: the words are resolved out of this folder too.
 
 This instrument looks at the whole folder: its pages, outside a quotation in italics and outside code, and a page's
@@ -18,7 +20,8 @@ side's page, a quotation; and its files' own names. It prints a line apiece of a
 Its words, a family a row: lay, lays, laid, laying; stepped, stepping, step and steps, with a spiral step, Natural
 Mathematics' own naming, passed over; go, goes, going, gone, went; alike; beside; same said of an observing: same
 as a word of its own, and not a name joined by a hyphen, as same-as, same-named and next-and-same-existing are; slot
-and slots; seat, seats and seated. In their place, on the living side, the living files' own naming.
+and slots; seat, seats and seated; round and rounds, with around and ground, other words, passed over. In their place,
+on the living side, the living files' own naming: same-existing after changing, Exhibit ONE's, for a round.
 
 The math side's page is passed over: it is the math side alone, in the math's own terms, one of the *two sides we are
 keeping isolated*, a partner's saying of 28 November, and its own header says nothing on the other sides moves a line
@@ -37,6 +40,7 @@ FAMILIES = {
     'same, of an observing': r'(?<![\w-])same(?![\w-])',
     'slot': r'\bslots?\b',
     'seat': r'\bseat(?:s|ed)?\b',
+    'round': r'\brounds?\b',
 }
 MATH_SIDE = 'Euler_s_formula_math_explaining_the_stable_form_from_its_givens.md'
 

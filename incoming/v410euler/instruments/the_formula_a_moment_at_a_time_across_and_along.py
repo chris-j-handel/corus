@@ -12,7 +12,7 @@ What is executed here, each by its own lines, its universe named in the line:
   2  Across and along at once: a self's parity −, across with 10, and a self's parity +, along with 9, at one
      receiving self surface 0 at that self, a between; e^(iπ), a turning by i, and its + 1, a next, are 0 together.
   3  No piece for the continuing: 17-next-existing has the moment as 16-next-same-existing and gives its next priors
-     as 8-now-same-existing, the two names no piece of the formula is with; e^(iπk) comes round at two moments apart,
+     as 8-now-same-existing, the two names no piece of the formula is with; e^(iπk) is same-named two moments apart,
      and the beat with its moment, the pair of a parity and its k, is other-than at all moments.
 
 By a partner's saying of 29 November at v410primes, the method is pattern matching universes of betweens: a line here
@@ -76,6 +76,6 @@ say(f17.args.args[0].arg == '_16_next_same_existing' and '_8_now_same_existing' 
     'the code as code: 17-next-existing has a moment as 16-next-same-existing and gives its next priors as 8-now-same-existing')
 pairs = [(beat[k], k) for k in K]
 say(all(near(cmath.exp(1j * math.pi * (k + 2)) - cmath.exp(1j * math.pi * k)) for k in K) and len(set(pairs)) == len(pairs) and len(set(beat)) == 2,
-    'sixteen moments: e^(iπk) comes round at two moments apart, same-named again; the beat\'s parity is two forms, and with its moment other-than at all moments')
+    'sixteen moments: e^(iπk) is same-named two moments apart, same-named again; the beat\'s parity is two forms, and with its moment other-than at all moments')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
