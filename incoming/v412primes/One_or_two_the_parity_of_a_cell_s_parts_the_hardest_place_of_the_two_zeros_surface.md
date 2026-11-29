@@ -12,7 +12,7 @@ The page has no decimal and no number of things, and science's side is at a plac
 
 ## In one minute
 
-- **The surface carried to its hardest place.** Two zeros; the cells newborn from both, the between's own; the fold in the between and the step past both zeros; the living cells from both zeros at the round of the priors, never none at an even between.
+- **The surface carried to its hardest place.** Two zeros; the cells newborn from both, the between's own; the fold in the between and the step past both zeros; the living cells from both zeros in the priors' multiple, never none at an even between.
 - **At the between itself, one or two is whole at all far betweens:** a cell newborn from the one zero and one or two from the other, a newborn or two newborns multiplied. Past both zeros, such cells without end. Science's side, 1.
 - **The priors' lines let through ones and twos both.** At all even betweens 52 to 10,000, a cell newborn from the one zero, on no line of the priors to the between's cube root from the other, is a one at some cells and a two at others.
 - **The lines alone do not part one from two.** Science's side, 2.
@@ -41,7 +41,7 @@ The page has no decimal and no number of things, and science's side is at a plac
 1. Two numbers, a zero apiece: a cell is some selves from the one zero and some from the other.
 2. The cells newborn from both zeros are the between's own: no zero is a fixed location.
 3. In the between, the fold of the between; past both zeros, the step of the between.
-4. At the round of the priors, the living cells from both zeros at an even between are never none.
+4. In the priors' multiple, the living cells from both zeros at an even between are never none.
 5. At the between itself, one or two is whole at all far betweens.
 6. The priors' lines let through ones and twos both.
 7. The moment of the two names the other zero, at ones and at twos.

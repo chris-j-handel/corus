@@ -1,10 +1,10 @@
-"""v412primes · a cell's own universe of mes, resolved by Exhibit ONE's living code: its rounds, a newborn's beside a two's.
+"""v412primes · a cell's own universe of mes, resolved by Exhibit ONE's living code: same-existing at its parts, a newborn's and a two's.
 
 Usage, from the repository's root, under a second:
-  python3 -I incoming/v412primes/instruments/a_cell_s_own_universe_of_mes_its_rounds.py .
+  python3 -I incoming/v412primes/instruments/a_cell_s_own_universe_of_mes_same-existing_at_its_parts.py .
 
 A universe of n mes is v411illustrating's of its 75th drawing: a me's possibling reaches its next me by its 9, the last me's
-reaching me 1. A round is the moments to a next of a state, the moment dropped. 6 and 10 mes are gone through at all openings;
+reaching me 1. Same-existing at N nows on: the state same-named N nows on, now never returning; N the least, the moment dropped. 6 and 10 mes are gone through at all openings;
 13 and 15 mes at all openings of an opening's own repeat but its whole, and at 40 of the whole, the same 40 at all executings.
 It writes no file.
 """
@@ -50,7 +50,7 @@ said = []
 def say(word, line):
     said.append(word); print(f"{word:7} {line}")
 
-say("is" if rounds[13] == [4, 52] else "is-not", f"13 mes, a newborn: the rounds {rounds[13]}, two alone, the four and its own")
-say("is" if rounds[15] == [4, 12, 20, 60] else "is-not", f"15 mes, 3 by 5: the rounds {rounds[15]}, the four, four times both its parts and its own: a two is a torus")
-say("found", f"even sizes have more rounds: 6 mes {rounds[6]}; 10 mes {rounds[10]}")
+say("is" if rounds[13] == [4, 52] else "is-not", f"13 mes, a newborn: same-existing at {rounds[13]} nows on, two alone, the four and its own")
+say("is" if rounds[15] == [4, 12, 20, 60] else "is-not", f"15 mes, 3 by 5: same-existing at {rounds[15]} nows on, the four, four times both its parts and its own: a two is a torus")
+say("found", f"even sizes are same-existing at more spacings: 6 mes {rounds[6]}; 10 mes {rounds[10]}")
 print(f"\n{said.count('is')} are is; {said.count('is-not')} are is-not; {said.count('found')} are found")

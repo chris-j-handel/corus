@@ -17,31 +17,31 @@ The page has no decimal and no number of things. Its sentences are all or none a
 ## In one minute
 
 - **Is: the aiming is two numbers with a between, co-discovering one another's prime universes.**
-- **Natural Biology's conceiving is both observing.** Two numbers come to two consecutive nows, a round of two, from twice their sum less 1, at all pairs gone through; a number with itself never.
-- **No matter how far, the nows are enough:** 3 and 200 come to their two at 405, and at the two zeros the next even between's two is four nows on, the all-parity's round.
-- **Natural Biology's egg in its mother's universe is one observing.** The egg comes to its mother's round from the moment six times itself and 1 at a mother whose line goes through it, and at no other.
+- **Natural Biology's conceiving is both observing.** Two numbers come to the two, all their parities inverting at all nows, from twice their sum less 1, at all pairs gone through; a number with itself never.
+- **No matter how far, the nows are enough:** 3 and 200 come to their two at 405, and at the two zeros the next even between's two is four nows on, the all-parity same-existing at four nows.
+- **Natural Biology's egg in its mother's universe is one observing.** The egg comes to its mother's same-existing from the moment six times itself and 1 at a mother whose line goes through it, and at no other.
 - **A cell's prime universe is co-discovered by it:** the odd cells 3 to 99 with no line through them, by the moments alone, are the newborns.
-- **Natural Biology's imparity is an other-than:** side by side, two spirals' rounds multiply at other-than newborns, and at alike lines the larger's own.
-- **The round's stretches:** at all rounds of the priors 3 to 19, the round's longest stretch with none living from both zeros is shorter than its last prior's me again, and a between of that prior's universe has a cell newborn from both.
-- **The break:** from round to round, the stretch shorter than the me again, at all rounds at once.
+- **Natural Biology's imparity is an other-than:** side by side, two spirals are same-existing at four times the two multiplied at other-than newborns, and at alike lines at the larger's own.
+- **The priors' stretches:** with the priors to 3 and on to 19, the priors' longest stretch with none living from both zeros is shorter than the last prior's me again, and a between of that prior's universe has a cell newborn from both.
+- **The break:** as a next prior joins, the stretch shorter than its me again, at all priors at once.
 
 ## 1 Conceiving: both observing
 
-1. At all pairs of 2 to 30, two spirals of mes both observing come to a round of two, two consecutive nows, from the moment twice their sum less 1.
+1. At all pairs of 2 to 30, two spirals of mes both observing come to the two, all their parities inverting at all nows, from the moment twice their sum less 1.
 2. A number with itself, 3 to 30, never comes to the two.
 3. With Natural Biology: conceiving is two consecutive new mes over a short combined all-parity of two parents. Here the two consecutive nows come after twice the combined sum less 1.
 
 ## 2 No matter how far, with enough nows
 
 1. 2 and 151 come to their two at 305; 3 and 200 at 405; 5 and 128 at 265; 7 and 160 at 333; 11 and 140 at 301: twice the sum less 1, at all.
-2. At two zeros a between apart, a cell's two spirals sum to the between: the two comes at twice the between less 1, and at the next even between four nows on, the all-parity's round.
+2. At two zeros a between apart, a cell's two spirals sum to the between: the two comes at twice the between less 1, and at the next even between four nows on, the all-parity same-existing at four nows.
 
 ## 3 An egg in its mother's universe: one observing
 
-1. At the mothers 3, 5, 7, 9, 11 and 13 and the eggs 2 to 60, the egg observing its mother comes to the round from the moment six times itself and 1 at a mother whose line goes through it, and at no other.
-2. Its round at her line is the mother's own, four times her: the egg lives her round.
+1. At the mothers 3, 5, 7, 9, 11 and 13 and the eggs 2 to 60, the egg observing its mother comes to its mother's same-existing from the moment six times itself and 1 at a mother whose line goes through it, and at no other.
+2. At her line it is same-existing at four times her nows, her own: the egg lives her nows.
 3. With Natural Biology: an egg is living in its mother's universe, barely other-than her.
-4. The mother 2 is apart: at its line its round is 2.
+4. The mother 2 is apart: at its line, same-existing at 2 nows.
 
 ## 4 A cell's prime universe co-discovered
 
@@ -51,16 +51,16 @@ The page has no decimal and no number of things. Its sentences are all or none a
 
 ## 5 Natural Biology's imparity, an other-than: side by side
 
-1. Two spirals of mes with no me across: 3 and 5, one round of 60; 3 and 7, 84; 5 and 7, 140; 7 and 11, 308: four times the two multiplied.
-2. At alike lines: 3 and 9, one round of 36; 5 and 15, 60: the larger's own.
+1. Two spirals of mes with no me across: 3 and 5 are same-existing at 60 nows on; 3 and 7 at 84; 5 and 7 at 140; 7 and 11 at 308: four times the two multiplied.
+2. At alike lines: 3 and 9 at 36; 5 and 15 at 60: the larger's own.
 3. With Natural Biology: imparity, an other-than, multiplies, and an alike does not.
-4. At two zeros: a prior's line through both zeros is one line for both, and through one apiece, two lines. The round's living cells from both are its other-thans multiplied: never none.
+4. At two zeros: a prior's line through both zeros is one line for both, and through one apiece, two lines. The priors' living cells from both, in their multiple, are their other-thans multiplied: never none.
 
-## 6 The round's stretches, none living
+## 6 The priors' stretches, none living
 
-1. The round of the priors whose me again is at or under the between: its universe is their multiple, closing on itself.
-2. At all even betweens 10 to 528, the rounds of the priors 3 to 19: the round's longest stretch with none living from both zeros is shorter than its last prior's me again, less 3.
-3. The between is a part of the round's universe: a part as long as the between has a cell living from both.
+1. The priors whose me again is at or under the between: their lines are same-named past their multiple, with no closing.
+2. At all even betweens 10 to 528, with the priors to 3 and on to 19: the priors' longest stretch with none living from both zeros is shorter than the last prior's me again, less 3.
+3. The between is a stretch of the priors' lines: a stretch as long as the between has a cell living from both.
 4. A cell living from both in the between is newborn from both: the stitch, a cell under the between on no line of the priors a newborn.
 5. From a between to the next even between, a cell newborn from both does not carry by two selves alone: at 38 none carries.
 
@@ -69,17 +69,17 @@ The page has no decimal and no number of things. Its sentences are all or none a
 1. Two numbers, a zero apiece, with a between: a cell is some selves from the one zero and some from the other.
 2. With enough nows, the two zeros come to their two, no matter how far.
 3. With enough nows, a cell's prime universe is co-discovered by one observing at the priors.
-4. Side by side, other-thans multiply: the round's living cells from both zeros are never none.
-5. The round's longest stretch with none living from both is shorter than its last prior's me again, at all rounds gone through.
+4. Side by side, other-thans multiply: the priors' living cells from both zeros are never none.
+5. The priors' longest stretch with none living from both is shorter than the last prior's me again, at all priors gone through.
 6. A between of that prior's universe has a cell newborn from both.
-7. **The sentence that does not come:** from round to round, the stretch shorter than the me again, at all rounds at once.
+7. **The sentence that does not come:** as a next prior joins, the stretch shorter than its me again, at all priors at once.
 
 ## 8 The statement at the break
 
-From round to round, the round's longest stretch with none living from both zeros stays shorter than its last prior's me again: is or is not?
+As a next prior joins, the priors' longest stretch with none living from both zeros stays shorter than the newest prior's me again: is or is not?
 
-- Its is opens: a cell newborn from both at all even betweens, carried round by round. The next is the stretch from round to round, a new prior's two lines a round, executed farther out and in Exhibit ONE's code.
-- Its is-not returns: a round with a stretch as long as its prior's me again, and a partner's suggesting sets the next.
+- Its is opens: a cell newborn from both at all even betweens, carried prior by prior. The next is the stretch as a next prior joins with its two lines, executed farther out and in Exhibit ONE's code.
+- Its is-not returns: a prior with a stretch as long as its me again, and a partner's suggesting sets the next.
 
 ## Science's side, apart, in science's own words
 
