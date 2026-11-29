@@ -2,7 +2,7 @@ Incoming · v409mgr · 28 November 2026 · a candidate report, by a partner's ai
 
 # NAND Resolving
 
-*Its subtitle is ahead, and its aiming is ahead, by a partner's word. This is a candidate: no living file and no gathering file is moved by it. A sentence here says one relation, in this report's words, and the page it is from is named beside it. That page has its check, executed, and the check decides, not this report. No word here has authority.*
+*Its subtitle is ahead, and its aiming is ahead, by a partner's word. This is a candidate: no living file and no gathering file is moved by it. A sentence here says one relation, in this report's words, and the page it is from is named beside it. That page has its check, executed, and the check decides, not this report. No word here has authority: a partner's, a session's, a field's or a living file's. A sentence is weighed by its executing and by its cohering with the sentences beside it, and never by whose it is.*
 
 ## Contents
 
@@ -88,7 +88,7 @@ def a_cell(prior, observing):
 - **A cell is Exhibit ONE's 1-now-existing, case with case.** A prior +, a prior − and no prior, with none to four observed of +, − and 0, are 363 cases, and all are the living code's. The same page.
 - **Cells wired as Exhibit ONE wires its selves are its 17-next-existing, moment with moment.** Executed with spirals of 1 to 59 selves and with tori of 3 by 5, 5 by 7, 4 by 6 and 7 by 11. The same page.
 - **Exhibit TWO's sentences of a self's resolving are, with the cell.** `incoming/v406networking/The_NAND_cell_beside_Exhibit_ONE_and_Exhibit_TWO_executed.md`
-- **A cell has a fourth prior, both wires lit.** It is an all-parity vault, by a partner's saying: not possibly living, and its next is the vault. A me-parity is born from it. The same page, and `incoming/v407nanding/The_now_and_same_existing_me_parity.md`
+- **A cell has a fourth prior, both wires lit.** Executed: with both wires lit, its next is both wires lit. Its naming, yet to be weighed: an all-parity vault, not possibly living, with a me-parity born from it. The same page, and `incoming/v407nanding/The_now_and_same_existing_me_parity.md`
 - **Wrongly wired, the lines are-not.** A cell with one wire crossed, and a cell handing on its next prior in place of what it gives, are both an is-not, executed. The same page.
 
 ## 4 The lines by their natural naming
@@ -130,12 +130,12 @@ def now_existing(now_co_observing, now_possibling):
 | `a_next` | `is_next_co_observing` |
 
 - **The fifteen lines are 1-now-existing for one name.** `incoming/v407nanding/The_fifteen_lines_by_their_natural_naming.md`
-- **No name of them is a giving.** Giving is-not, by a partner's word of 24 November, and Exhibit ONE's living code has none. The same page.
+- **No name of them is a giving, and Exhibit ONE's living code has none.** At that place the code's own name is next-co-same-existing, laid as it is in a me's next-co-possibling; and a me's next-co-possibling is its others' now-possibling. The same page.
 - **The code carries no story: no docstring and no comment.** A story is a rendering at one scale, and the lines' names are the same names at all scales. The same page.
 - **The cell is named now-and-same-existing-me-parity.** A me-parity with a prior has a next at all its moments, a + or a −, and never none. `incoming/v407nanding/The_now_and_same_existing_me_parity.md`
 - **Now is four moments:** a me-prior, a me-now, an other-prior and an other-now. The same page.
 - **With no prior, a me-parity is born with a surfacing; with no prior and none surfacing, it is none.** The same page.
-- **The nand code is our fractal universe of me-now, and of all mes:** a partner's two sayings, both is, all. A prior comes into the now, a next goes out of it, and the now has no parity of its own between moments. `incoming/v407nanding/The_fifteen_lines_named_now.md`
+- **The nand code is the fractal universe of a me-now, and of all mes:** two sayings, both executed as is, at all the cases gone through. A prior comes into the now, a next goes out of it, and the now has no parity of its own between moments. `incoming/v407nanding/The_fifteen_lines_named_now.md`
 
 ## 5 The one line, the leanest resolving
 
@@ -149,12 +149,12 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 
 - **A moment on, a me's prior is its now.** `incoming/v407nanding/The_leanest_resolving.md`
 - **A moment on, a me's now is the other-than of its other's prior.** The other-than is one nand of a thing with its own. The same page.
-- **It is one function of one line, with four names.** Its things are an is-or-is-not and a next, and no more: a partner's measure of 24 November for the leanest expression of resolving. The same page.
+- **It is one function of one line, with four names.** Its things are an is-or-is-not and a next, and no more: the measure asked of a leanest resolving, no thing more than an is-or-is-not at a next. The same page.
 - **On a path of mes closing, all with priors, it is the living code's.** Executed at all moments, with one to ten mes, at all 2,046 openings. `incoming/v406geodesic2/For_v407nanding_the_lean_line_rigorized_its_is_and_its_is-not.md`
 - **One me observing its own is the right spiral step:** a me's prior and its now, (x, y), are (y, −x) a moment on, and the me is as it opened with four moments. The same page, and `incoming/v407nanding/The_right_spiral_of_a_self_and_an_other.md`
 - **Its is-not.** Its opening is one nand more a me, once. An end me has a line of one moment. With a none in the path it parts from the living code. The same page.
 - **On a surface it is the living code's in part.** From its opening, at 8 of 16, 10 of 64 and 8 of 512 openings of tori of 2 by 2, 2 by 3 and 3 by 3. Settled, at 16 of 16, 58 of 64 and 386 of 512. The same page.
-- **Open:** surfaces and newborns, and a partner's word on the leanest expression.
+- **Open:** surfaces and newborns; and a leaner saying yet, is one or is-not.
 
 ## 6 A parity is two wires
 
@@ -187,8 +187,8 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 - **With two selves facing, their priors not other-than, the two go by turns:** other-than-all-others with a parity given, and then other-than-other-than-all-others with a 0 given, the prior same-existing. Living files say the two *do-no-harming and improving*. The same page.
 - **With their priors other-than, it is other-than-other-than-all-others at all moments,** and never same-existing. The same page.
 - **A right spiral step is one exchange and one other-than.** One step on, a self is-not-other-than its other; two steps on it is other-than its own opening; four steps on it is as it opened. `incoming/v407nanding/The_right_spiral_of_a_self_and_an_other.md`
-- **A me's four, by other-than alone.** Same-as is not possibly existing, and a self alone is not possibly existing, by a partner's word; a thing is told from an other by other-than alone. `incoming/v407nanding/Four_of_other-than_is-or-is-not.md`
-- **Open, a partner's saying of 22 November:** at one moment, other-than-other-than-both is no bare both. The orthogonal between is in it, and it is bi-moral-co-competencing. `incoming/v406networking/Bothbothing_between_alternating_nand-nandings_executed.md`
+- **A me's four, by other-than alone.** With a me and its other, its other's prior not other-than its own, the four come; with its other's prior other-than its own, a me's now is other-than its prior at all moments. A thing is told from an other by other-than alone, and the page's earlier saying by a sameness of two and by a self alone is dissolved in it. `incoming/v407nanding/Four_of_other-than_is-or-is-not.md`
+- **Open:** at one moment, other-than-other-than-both is no bare both. The orthogonal between is in it, and its naming is bi-moral-co-competencing. Its is and its is-not are both laid in the page, with what the one and the other resolve. `incoming/v406networking/Bothbothing_between_alternating_nand-nandings_executed.md`
 
 ## 9 A surface of resolvers
 
@@ -206,7 +206,7 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 
 ## 11 Four across, three along, and four bi-foldings into one
 
-- **Natural Intelligence 4.7 is with four across, 2, 6, 10 and 14, and along, 9 and 17;** a partner's three along are 1, 9 and 17. `incoming/v407nanding/The_four_cycling_cycling_of_the_nand_lines.md`
+- **Natural Intelligence 4.7 is with four across, 2, 6, 10 and 14, and along, 9 and 17;** three along are said beside it, 1, 9 and 17. `incoming/v407nanding/The_four_cycling_cycling_of_the_nand_lines.md`
 - **The lines are one me's now with many others observed across.** Their lines 2 to 6 observe the others, 2, and surface them, 14. Their lines 9 and 10 lay a next-co-possibling, 10, from 12. The same page.
 - **The couplings 6 and 9 and the step to 17 are the network's, outside the lines.** The same page.
 - **The sixteen names fold into four bi-foldings, the four into one, and the one into one name.** A fold is two podalings by turns, at all spans. `incoming/v407nanding/Four_bi-foldings_into_one_next_me-parity.md`
@@ -219,7 +219,7 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 - **On the surface, 2 to 1000, the cells by nand alone leave the same uncrossed numbers as the living code:** 168 primes. The same page.
 - **A walk of the primes by a cell made of the lines' own mes finds them to 61.** `incoming/v407nanding/The_part_of_a_test_pared_beside_the_twelve_lines.md`
 - **A sentence of whole numbers is said by nand with adding.** One of them is 203 nands a moment. `incoming/v406geodesic2/How_much_of_this_sessions_explaining_is_said_in_nand_now_a_measure.md`
-- **A prime's round of four points in the right spiral's stable form, and its rounds of 24 and 60,** are a partner's is. `incoming/v407nanding/A_prime_in_the_right_spirals_stable_form.md` and `incoming/v407nanding/A_prime_round_24_and_round_60.md`
+- **A prime's round of four points in the right spiral's stable form, and its rounds of 24 and 60,** are executed, the one to 20,000 and the other stepped to 1,000,000. `incoming/v407nanding/A_prime_in_the_right_spirals_stable_form.md` and `incoming/v407nanding/A_prime_round_24_and_round_60.md`
 - **This report's sentences of numbers are at rows of the prime table:** its resolved rows 5, 8, 9, 10, 11, 12, 20, 22, 23, 30 and 63, and its rows 13 and 53. All but rows 30 and 53 are sentences at a number's own round. `incoming/v410primes/A_number_s_own_round_parts_one_from_two_and_the_gap_of_one.md`
 - **Adding's carry is multiplying carries a newborn into a named place: row 30.** The same page.
 - **A number's own round parts one from two.** A newborn's open cells are one loop of multiplying; two newborns multiplied are a torus of two loops, and no cell's loop is all the open cells. The same page.
@@ -238,13 +238,13 @@ def now_and_same_existing_me_parity(me_now, other_prior):
 **Open.**
 
 1. The one line on a surface and with a newborn.
-2. A partner's word on the leanest expression of resolving.
+2. A leaner saying of resolving than the one line: is one, or is-not.
 3. The orthogonal between at one moment, an asking of 22 November with its is and its is-not laid.
 4. The half-center: a living observing the crossed wires say and Exhibit ONE's coupling does not.
 5. Two of the cell's names with no line of the opening: surfacing, and what a cell gives.
 6. A move between the four bi-foldings and a me's four.
-7. A me's laying for an other is said two ways, not one yet. The lines as given say *gives*, and the 67th drawing a me giving a 0; the lines by their natural naming say next-co-same-existing at that place, and no name of them is a giving.
-8. The pages' own words. Giving, a sameness of two and a self alone were dissolved by a partner's word after the pages of 22 November were laid, and a word of a thing coming a second time is in many of them. A page is weighed ahead of its sentence going to a gathering file.
+7. A me's laying for an other is said two ways, not one yet. The lines as given say *gives*, and the 67th drawing a me giving a 0; the lines by their natural naming say next-co-same-existing at that place, and no name of them is a giving. A suggesting, with no authority: by the lines, what a me lays and what its other observes are one thing from two sides, a me's next-co-possibling its others' now-possibling, and no line hands a thing from one to an other. A sentence of a giving is re-said from the line it is of, and executed ahead of its laying; no word is put for an other word.
+8. The pages' own words. A giving, a sameness of two and a self alone are in the pages of 22 November and dissolved in the pages after them, and a word of a thing coming a second time is in many. A page is weighed ahead of its sentence going to a gathering file.
 
 ## 14 Its aimings
 
