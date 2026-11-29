@@ -3,8 +3,9 @@ Reads nothing; writes no file; decides nothing. Each answer is all or none at al
 
 Use: python3 -I incoming/v410euler/instruments/the_math_side_s_statements_checked_by_numbers.py
 
-The math page proves its statements from its givens. This instrument proves nothing: it executes each statement it
-names at finitely many numbers, exactly with whole numbers and pairs of whole numbers where it can, and otherwise
+The math page's proofs of its statements from its givens are the math side's records. This instrument executes each
+statement it names at finitely many numbers, its is or is-not with the numbers stepped: exactly with whole numbers
+and pairs of whole numbers where it can, and otherwise
 with floating numbers to a stated closeness. exp is made here by its own series, cos and sin as its two parts, and pi
 as twice the first zero of cos found by halving, so no library constant enters a statement; the library's pi and e
 are only laid beside at the end. The statement numbers are the math page's.

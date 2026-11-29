@@ -17,7 +17,7 @@ What is executed here, each by its own lines:
      moments, and its pair with its moment never the same twice; beside it, the math side's i to the n with n,
      Natural Mathematics 2.3's own: a sequence (iⁿ, n) reaches no pair twice.
 
-An executing looks at what was run and proves nothing past it; reading the code as code looks at all of it.
+An executing is a pattern matched, is or is-not, with what was stepped; going through the code as code is with all of it.
 """
 import ast, glob, os, re, sys
 

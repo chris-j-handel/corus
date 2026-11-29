@@ -46,7 +46,7 @@ The part's code was copied word for word and executed by itself, with nothing el
 | Alike selves, a right spiral | 17-next-existing, alike openings | Same, every row |
 | Two selves | 17-next-existing, four ways of receiving, two openings | Same, every row |
 
-An executing looks at what was run and proves nothing past it. These tables are finite executings, so *same* is their whole claim, and it holds. The spiral of one's pattern holds at every moment for a further reason: its state comes back after four moments.
+An executing is a pattern matched, is or is-not, with the rows stepped. These tables are finite executings, and *same* is their is at all rows. The spiral of one's pattern is at all moments by a co-chaining too: its state comes back after four moments.
 
 Not executed in this review, open for a second hand: the tori of selves, two spirals beside each other, three selves on one line, the eight 1 to 17s inward, and the fives.
 
