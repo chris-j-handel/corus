@@ -112,6 +112,22 @@ def checks(root):
          "and a newborn 7's seven cells with five on a prior's line")
 
     field = 100 * math.exp(0.5772156649015329) / 2
+
+    # ---- in 100 of what: a universe's newborns, over its numbers by its round's own rate
+    lo, hi, rnd = 49, 120, 2 * 3 * 5 * 7
+    cells = sum(1 for c in range(1, rnd + 1) if math.gcd(c, rnd) == 1); numbers_ = hi - lo + 1
+    by_rate = numbers_ * cells / rnd; born = sum(1 for n in range(lo, hi + 1) if is_prime(n))
+    line("is", (cells, numbers_, born) == (48, 72, 15) and 16 < by_rate < 17 and round(100 * born / by_rate) == 91,
+         f"in 100 of what: the universe of 7 is {numbers_} numbers; by its round's own rate, {cells} open cells of {rnd}, {numbers_} numbers are with 16 and a little; "
+         f"its newborns are {born}: {born} over 16 and a little is {round(100 * born / by_rate)} in 100")
+    v = field / 100; parts = []; m = round(1000 * v)
+    for d in (2, 3, 5, 7, 11, 13):
+        while m % d == 0: parts.append(d); m //= d
+    line("is", (round(10 * v), round(100 * v), round(1000 * v)) == (9, 89, 891) and m == 1 and parts == [3, 3, 3, 3, 11],
+         f"the field's value said in 10 is {round(10 * v)}; in 100, {round(100 * v)}; in 1,000, {round(1000 * v)}, and 891 is {' by '.join(map(str, parts))}: "
+         "the 89 is of the saying in 100 alone, and no prime of a universe")
+    line("found", True, "a partner asked on 28 November: 89 in 100, in 100 what; statistics of no value, or 89 a relevant prime in a universe. It is a rate, a number over a number, and by "
+         "v410primes' own saying no all-or-none sentence. The prime 89 is one of the 15 newborns of the universe of 7, as a newborn is, and the rate says nothing of it")
     line("found", 89 < field < 89.1, "the 89 in 100 of a universe's rate is a number in 100, 89 and a little by the field's own value. No execution here says it is the number 89 of the names: "
          "Natural Numbers' own saying is matching numerals coupling no relations")
     line("found", True, f"three ways, three names, and not one yet: by sixteen up, {names[at]}'s; by the placing, {names[k]}'s; by its far side's prime, {names[11]}'s. All three are of three prefixes")

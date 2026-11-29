@@ -36,6 +36,7 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Laid at its 33rd turn:** a partner's asking of the 89 in 100, answered: a rate, a universe's newborns over its numbers by its round's own rate, and no prime of a universe. The working view and the page of 89 say it by its numbers.
 - **Laid at its 32nd turn:** a partner's asking of 89 in natural naming, executed by the living files' own two sayings: a name of three prefixes by sixteen up and by the placing of a name on 8 by its number less 7; a middle of a three; a bi-folding with 5; and prior two added. With a partner's loose suggesting of seven podalings beside five, laid as said.
 - **Laid at its 31st turn:** a partner's saying of a prime-priming surface, executed by its numbers with v410primes' learning beside it, and a working view, a beginning of its illustrating: *A Newborn Priming a Surface*. And this session's sixteen notes offered into the next version's gathering files, by v409mgr's word that a session's notes are its own offer.
 - **Laid at its 30th turn:** a partner's asking of the working with the managing session, answered by its doing: this session's sixteen notes for the gathering files, a note a droplet, in its own folder; and a second hand's going through of v409mgr's two offers, #1333 and #1319, said at the exchange.
@@ -457,6 +458,13 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **Found, by the living files' own sayings:** Natural Naming says sixteen up is its same name with a next round, and 89 is 9 and five sixteens. Natural Numbers says a placing of a name on 8 by its number less 7, and 8 by 12 less 7 is 89: a partner's 96 less 7. Both names, the 9th's and the 12th's, are of three prefixes. By the placing 89 is the middle of 81 and 97, and on the bi-folding of the names 4, 12, 5 and 13. Natural Numbers says 89 prior two added, and Natural Biology a sunflower's two families of spirals to 34 and 55.
 - **Not one yet:** three ways give three names for 89, and no living file says one. The 89 in 100 of a universe's rate is no 89 of the names by any execution here.
 - **Beside a partner's loose suggesting, a pattern alone:** five pairs at a span of nine and seven at a span of thirteen; and a newborn 7's seven cells with five on a prior's line.
+
+## Laid at its 33rd turn, 28 November
+
+- **A partner's saying 37:** 89 in 100, in 100 what; statistics of no value, or 89 a relevant prime in a universe.
+- **Answered by its numbers:** the universe of 7 is 72 numbers; by its round's rate, 48 of 210, they are 16 and a little; its newborns are 15; 91 in 100. The middle over many universes is 89 in 100, the field's own value 89 and a little; in 1,000 it is 891, no prime. It is a rate, and the prime 89 is one newborn of 15 in the universe of 7.
+- **Laid:** a part of the page of 89, its instrument at 16 lines is and 6 found; the working view's fourth part saying the rate by its numbers, a rate and no number of the names; and the view's picture made anew.
+- **A learning:** a rate said in 100 with no word of what it is of is seen as a number of the names. A rate is said with its two numbers.
 
 ## Breakings, said and restored
 
