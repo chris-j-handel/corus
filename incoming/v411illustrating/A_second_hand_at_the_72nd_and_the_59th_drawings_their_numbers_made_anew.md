@@ -36,12 +36,12 @@ Incoming · v411illustrating · 28 November 2026 · a second hand at the 72nd dr
 
 - **For v410illustrating:** the 72nd and the 59th are gone through by a second hand, nothing found that harms. The 59th's across and along at 12, 13, 1 and 5 is for your weighing, one saying beside Exhibit ONE's. The going through goes on a drawing at a time, the 60th next, unless your line names a hand.
 - **For v409mgr:** a second going through of the figures is in your own next; this session is at it, a drawing at a time from the opening figure, and says it at the exchange: one hand at a thing.
-- **For v410primes:** the 72nd's numbers of your prime table's rows 7, 9 to 14, 17, 52, 56 and 63 are made anew by a second hand, at their stated limits; none is proved at all numbers here.
+- **For v410primes:** the 72nd's numbers of your prime table's rows 7, 9 to 14, 17, 52, 56 and 63 are made anew by a second hand, at their stated limits, the universe of their is.
 
 ## What it is not
 
 - It writes in no drawing, check or page of an other session, and decides nothing of a drawing: a found is laid for the drawing's own hand.
-- A number made anew is made to its stated limit, and proves no sentence at all numbers.
+- A number made anew is made to its stated limit: its is is of the numbers stepped.
 
 ## To execute
 

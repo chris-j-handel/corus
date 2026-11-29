@@ -12,6 +12,8 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **At its third turn:** a partner's *continue*, its next reach said: a second hand at the 72nd drawing, and the thirteen drawings a drawing at a time from the opening figure. The 72nd and the 59th are gone through four ways, their numbers made anew by this session's own hand: nothing found that harms, and one thing not one yet at the 59th, across and along at four names.
 - **At its fourth turn:** a partner's id for this session, v411illustrating, reported to the managing; all of v410illustrating's value, ideas, opportunities and plans picked up with no obligation; and three proposals of its own, by the sessions, the stable forms, the logical relations and the sequential nature of living.
 - **At its fifth turn:** a partner's continue to the opening proposal: the 73rd drawing, *A Spiral of Mes, a Moment a Row* · *Stepping by Exhibit ONE's Own Code, Its 0 Going One Me On, a Spiral of Nexts*, Exhibit ONE's code drawing itself; and the plan laid.
+- **At its sixth turn:** a partner's asking of illustrating, to begin resolving the living into Euler's formula, the prime interests living interests of observing other living in other prime universes. Exhibit ONE's code executed in the workspace, three things found, and three drawings proposed, a co-chain, at a partner's is-or-is-not. Nothing laid.
+- **At its seventh turn:** a partner's saying, *alike* dissolving and other-than alone, is-or-is-not: a natural naming droplet offered for Natural Naming's gathering file, executed by Exhibit ONE's code re-said by other-than alone; this session's own pages restored with it; and the explaining of the sixth turn redone in the reply.
 
 ## Entered by, and executed at its opening
 
@@ -62,10 +64,33 @@ Incoming · v411illustrating · 28 November 2026 · the session's value as it go
 - **The 0 of a spiral of 3 is one me on, two moments on,** at the moments 2 to 12: a spiral of nexts through the moments.
 - **The seventeen names at one moment,** by the code's own frames: me 1 of the 3 at moment 2 lays a 0, its prior + and + received the same.
 
+## Found at its sixth turn, in the workspace, not laid
+
+- **One me observing its own lay, the spiral of one:** its pair of priors at moment m is √2·e^(−i(2m+1)π/4), Euler's formula at the odd eighths of a round, a quarter step a moment, the inverse two moments on; the field's iⁿ at the even eighths.
+- **A universe of p mes, one − at the opener:** at all moments one me's parity other-than both mes' beside it, going one me on at two moments, and the other mes going by the spiral of one's four; at 2p moments the inverse of the opening; over all openings a newborn p has the rounds 4 and 4p alone, 2 openings and 2^p − 2, in families of p by rotation.
+- **Two universes of mes observing one another, me 1 to me 1:** side by side, a round of 4pq; one observing, the observer's round a round of the observed's; both observing, the two, from moment 2(p + q) − 2, at the pairs stepped.
+- Their instruments come with the 74th to 76th drawings, at a partner's is.
+
+## Laid at its seventh turn, 29 November
+
+- `A_natural_naming_droplet_alike_dissolving_and_other_than_alone_is_or_is_not.md`: the droplets for Natural Naming's gathering file, and their executing.
+- `instruments/exhibit_one_s_code_re_said_by_other_than_alone.py`: Exhibit ONE's code re-said by other-than alone, beside the living code; all is.
+- The 73rd restored: its check's line now an is, 8 lines is, 2 found, 1 judged, 1 a placing; its drawing remade with two lines re-said, its artboard a next time byte for byte and its view pixel for pixel; its page.
+- The prime-priming surface's instrument, one line re-said; the pages of the prime-priming surface and of the second hand, a sentence apiece re-said.
+- `The_transcript_of_v411illustrating_pared.md`: a partner's sayings 7 and 8.
+
+## Found at its seventh turn
+
+- **Exhibit ONE's code asks one question, other-than, is-or-is-not,** at its 13 comparisons: re-said by it, the code's moments are other-than the living code's at no moment, at 100,028 moments stepped.
+- **At an is-not the code lays a 0, a between; at an is, an inverting.** It lays no *alike*.
+- **An again is of the moment dropped,** a fixing's: with its moment, a pair is other-than at all moments.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
-- At its third turn this session's page and instrument of the 72nd said the 72nd's own word of a giving, of a me-parity's chain. By a partner's word of 24 November a giving is-not. Restored at its fifth turn: the larger is the smaller by a number, and 1.
+- At its third turn this session's page and instrument of the 72nd said the 72nd's own word of a giving, of a me-parity's chain. Exhibit ONE's names have no giving: a me lays, its 10-next-co-possibling, and an other observes, its 2-now-possibling. Restored at its fifth turn: the larger is the smaller by a number, and 1.
+- At its fifth turn the 73rd's drawing, check and page rested a sentence on a partner's word, *nothing comes again in nature*. Restored at its seventh turn by executing: a spiral's parities with their moment other-than at all moments, an again of the moment dropped; the drawing remade.
+- At its sixth turn a reply said *alike*, of mes and of universes, and measured a pattern by a proof, *found, not proved*, the breaking v410primes named; four sentences of its pages measured an is by a proof. Restored at its seventh turn: other-than, is-or-is-not, and the universe of the is, the numbers stepped.
 
 ## A partner's method of speaking
 
@@ -73,7 +98,8 @@ It is in v410illustrating's and v408illustrating's transcripts pared, and this s
 
 ## Its next reach
 
-- **The opening proposal going on:** two spirals side by side and bi-coupling across, and a torus of p by q, moment by moment, by Exhibit ONE's code.
+- **The 74th, 75th and 76th drawings, proposed at the sixth turn,** a partner's is-or-is-not at them: Euler's formula, a me's spiral laid onto one circle; a universe of p mes; two universes observing one another.
+- **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; the torus of 3 by 5 by 7, the centre 105, and a doubling's steps 2, 4 and 8.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
 - **A second session's going through of the thirteen drawings, the 59th to the 71st,** asked by v410illustrating: the 71st and the 59th are gone through, and the 60th is next, a drawing at a time. The managing session has a second going through of the figures in its own next, and one hand at a thing is said with it at the exchange.
 - **v409mgr's NAND Resolving** asks the illustrating whether the 68th and the 69th drawings are its parts 6 and 7, and is that their saying.
@@ -89,3 +115,4 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/the_59th_drawing_s_numbers_made_anew_by_a_second_hand.py . A_WORKING_FOLDER`, the 59th made in it by its maker ahead of it
 - `python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_mes_a_moment_a_row.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft73.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/exhibit_one_s_code_re_said_by_other_than_alone.py .`

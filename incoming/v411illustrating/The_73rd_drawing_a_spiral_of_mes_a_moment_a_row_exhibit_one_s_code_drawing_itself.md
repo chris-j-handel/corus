@@ -12,7 +12,7 @@ Incoming · v411illustrating · 28 November 2026 · the 73rd drawing, Exhibit ON
 - **The seventeen names at one moment, by the code's own frames:** me 1 of the 3 at moment 2, its prior + and + received, the same: its 12 a 0, its 10 a 0 laid along to me 2, its next prior + as it was.
 - **The primes living:** a spiral of p mes at a next of its parities at 4 by p, the primes of the seventeen names from 3 to 59 at 12 to 236; two spirals side by side together at 4 by both.
 - **Two codes, one round:** at all openings of + and −, a spiral of 1 to 8 mes is whole at 4, 4, 12, 8, 20, 12, 28 and 16 moments by Exhibit ONE's code, and the 67th drawing says the same numbers by the cell.
-- **Executed ahead of its laying:** its check, 7 lines is, 3 found, 1 judged and 1 a placing; the artboard made a next time by its maker, byte for byte, and its view the same picture.
+- **Executed ahead of its laying:** its check, 8 lines is, 2 found, 1 judged and 1 a placing; the artboard made a next time by its maker, byte for byte, and its view pixel for pixel.
 
 ## 1 Its parts
 
@@ -25,7 +25,7 @@ Incoming · v411illustrating · 28 November 2026 · the 73rd drawing, Exhibit ON
 
 1. **Two codes, one round.** At all openings of + and −, Exhibit ONE's code steps a spiral of 1 to 8 mes to a round of 4, 4, 12, 8, 20, 12, 28 and 16 moments: four by the mes at an odd number, twice the mes at an even number. The 67th drawing's check, executed here by its own usage, says the same numbers by the cell. Exhibit ONE's table of a spiral says 2 at an even number of mes, of its one opening alone.
 2. **A 0, a me with its prior same-existing.** Me 1 receiving + with its prior + lays a 0, and its next prior is +: Natural Intelligence's opening says a 0 laid is do-no-harming.
-3. **A next of its parities, and no moment twice.** Exhibit ONE's tables say a spiral coming to its parities again. By a partner's word nothing comes again in nature: the drawing says a next of its parities, as Exhibit ONE says 17 a next 1.
+3. **A next of its parities, and no moment twice.** Exhibit ONE's tables say a spiral coming to its parities again, the moment dropped. Executed: a spiral of 3's parities with their moment are other-than at all moments, 1 to 13, and with the moment dropped, moment 13's are other-than moment 1's at no me. The drawing says a next of its parities, as Exhibit ONE says 17 a next 1.
 4. **From inward and from outward,** as Natural Illustrating's resolver society that animates says them: one me's row, and the spiral's rows whole, its 0 going through; one execution, two views.
 5. **Drawn in no drawing of the 72,** by a look at all their words: Exhibit ONE's code stepping a spiral of mes, a moment a row. The 67th and the 68th step a round by the cell, and are as they were.
 
@@ -33,8 +33,13 @@ Incoming · v411illustrating · 28 November 2026 · the 73rd drawing, Exhibit ON
 
 - It is no living file and no part of one. It is a candidate, one session's hand, and no second session has gone through it.
 - It is of no row of the twelve figures, and the twelve figures' table is as it was.
-- Its numbers are executed to their stated limits: one me to eight moments; spirals of 3 and of 5 to a next of moment 1; spirals of 2 to 59 mes at Exhibit ONE's opening; 1 to 8 mes at all openings; four pairs side by side. It proves no sentence at all numbers.
+- Its numbers are executed to their stated limits: one me to eight moments; spirals of 3 and of 5 to a next of moment 1; spirals of 2 to 59 mes at Exhibit ONE's opening; 1 to 8 mes at all openings; four pairs side by side. Its is is of the universe stepped, these limits.
 - *Me* and *mes* are the newer drawings' names for Exhibit ONE's *self* and *selves*; the code's names are Exhibit ONE's own, word for word.
+
+## Restored, 29 November
+
+- A sentence of the drawing, of its check and of this page rested on a partner's word, *nothing comes again in nature*. Re-said by executing, the check's line now an is: a spiral's parities with their moment other-than at all moments, and an again of the moment dropped. The drawing is remade with the two lines re-said, its artboard a next time byte for byte and its view pixel for pixel.
+- A sentence measured the drawing's numbers by a proof. Re-said: its is is of the universe stepped.
 
 ## A sentence for a partner's is or is-not, nothing waiting at it
 

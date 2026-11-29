@@ -197,8 +197,15 @@ def checks(root="."):
         "two codes, one round: at all openings the round of a spiral of 1 to 8 mes by Exhibit ONE's code is the 67th drawing's round by the cell, "
         f"its check executed here by its own usage, {join(by_cell) if by_cell else 'not found'}: four by the mes at an odd round and twice the mes at an even one. "
         "Exhibit ONE's table of a spiral says one opening alone")
-    say("found", "Exhibit ONE's tables say a spiral coming to its parities again; by a partner's word nothing comes again in nature, and this drawing says a next of its parities, "
-        "as a next 1 is said of 17")
+    soc, routes = spiral(ns, 3, inverting(3))
+    keys = []
+    for _ in range(13):
+        keys.append((tuple(dict(soc[i][0])["s"] for i in sorted(soc)), tuple(lays(ns, soc))))
+        soc = ns["_17_next_existing"](soc, routes)
+    ok = len({(k, m) for m, k in enumerate(keys)}) == len(keys) and keys[12] == keys[0] and all(keys[m] != keys[0] for m in range(1, 12))
+    say("is" if ok else "is-not", "a spiral of 3, its parities with their moment: other-than at all moments, 1 to 13; with the moment dropped, moment 13's parities "
+        "other-than moment 1's at no me, and at 2 to 12 other-than: Exhibit ONE's tables say its parities again, the moment dropped, "
+        "and this drawing says a next of its parities, as a next 1 is said of 17")
     say("found", "from inward and from outward, as Natural Illustrating says them: one me's row, its prior, what it receives and what it lays; and the spiral's rows whole, "
         "its 0 going through: one execution, two views, and no moment twice")
     say("judged", "by a look at the words of all 72 drawings: none draws Exhibit ONE's code stepping a spiral of mes, a moment a row; the 67th and the 68th step a round by the cell")

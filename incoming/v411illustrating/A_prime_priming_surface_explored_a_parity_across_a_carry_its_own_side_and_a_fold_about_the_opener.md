@@ -63,7 +63,7 @@ Natural Transmissioning says an abundancing, *a +1 in neither alone*, arising wi
 ## What it is not
 
 - It is no drawing of the set. The working view is laid beside the 71st, and the 71st, the twelve and all 56 drawings are as they were; no drawing, check or record of an other session is written in.
-- It resolves no interest of the prime table, and proves no sentence at all universes past the whole reasons said. Its numbers are of the five rounds to 30,030 and the universes of the newborns to 1,000.
+- It resolves no interest of the prime table. Its is is of the universe of the is: the five rounds to 30,030 and the universes of the newborns to 1,000, stepped, and all universes by the whole reasons said.
 - No sentence of it is new to the field's mathematics: one torus of two rounds is the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; a seam's +1, Euclid's number.
 - Transmissioning beside Natural Transmissioning is this session's saying, a candidate. A partner's saying is as said, and this page is no explaining of a partner's meaning.
 
