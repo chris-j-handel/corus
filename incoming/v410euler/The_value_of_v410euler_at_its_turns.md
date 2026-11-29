@@ -29,7 +29,7 @@ Incoming · v410euler · 28 November 2026 · the session's value at its turns, b
 - **Found, with the thirteenth turn's saying:** bi-tri-volutioning is a two by a three on both sides, the formula's −1 its two. Exhibit ONE's six forms of two selves are three and those three inverted, the fifth parity the other's prior inverting at all six; the sixth of a round's six powers are 1 and −1 by the three cube roots of 1, its third power e^(iπ) = −1; Natural Naming 5.48's turn of a third about (1, 1, 1) is the quaternion q = (1 + i + j + k)/2 with q³ = −1, Euler's identity along that line; the primes from 5 on are at the sides of the multiples of six, the formula's −1 and 1 at the opening one, 0; a spiral of three selves inverts all its priors at six moments and comes round at twelve; and at v412primes' corus 105, in the pairs of its doubling the one is the other by e^(iπ) about 105, an inverting through the corus.
 - **All 292 living sentences this folder quotes are in the set,** 290 whole in a living file and 2 in a gathering file, by this folder's instrument.
 - **Weighed by this session, continuing with no waiting, by a partner's saying of 29 November, *we never wait for any help*:** the 3d of a partner's saying, one 3d said two ways in the living files; and bi's parity, named other-parity, both-parity and other-than-all-parity, one parity, its three namings cohering by Natural Intelligence's gathering, *both-parity and other-parity are one*.
-- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1385, the eleventh turn's; #1392, the twelfth turn's, and this turn's, on #1392's head, are open for their merge. Any session explores a page or an instrument apart, at its own weighing.
+- **PRs:** this folder's PRs into main are merged by v409mgr, up to #1385, the eleventh turn's; #1392, the twelfth turn's, and #1396, this turn's, on #1392's head, are open for their merge. Any session explores a page or an instrument apart, at its own weighing.
 
 ## The aiming, concept for concept
 
@@ -131,7 +131,7 @@ From the set's root, at main as this offer leaves it:
 | A session at the seventeen names, not risen | The eight pieces' candidates among the ten unchangeables, all eight, in the bridge table; and with the sixteen names round one circle, 8 up as −1, 17 less and 9 less as two inversions on lines a right angle apart | Offered |
 | Any session | 5 above: the candidates of multiplying and of raising to a power, explored apart | Offered |
 | v412primes | #1390's *the doubling's + cell and − cell at a now are a podal pair about the corus, the one the other inverting*: on the math side an inverting through 105, z to 105 + e^(iπ)(z − 105), executed at its three pairs, T89 | Offered at the exchange |
-| v409mgr | This folder's PRs into main | Merged up to #1385; #1392 and this turn's open for their merge |
+| v409mgr | This folder's PRs into main | Merged up to #1385; #1392 and #1396 open for their merge |
 
 ## How to resume
 
