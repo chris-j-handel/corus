@@ -18,6 +18,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its ninth turn:** a partner's saying, a drop-in view of the concerns this session needs a partner's suggesting at, to resolve its aiming, with no back-reference: the session at a glance offered, in the five heads, prior, now, next, all or none at all, and needs, current at all turns.
 - **At its tenth turn:** a partner's saying, do the next valuable thing and offer progress, the method obscuring a partner's role: the 74th drawing made by this session's own weighing, *Euler's Formula, a Me's Spiral Laid onto One Circle*, one me's spiral rising with its moment and its moment dropped to four points of one circle.
 - **At its eleventh turn:** a partner's saying of the aiming, illustrating the universal natural method of exploring and discovering next-and-same-existing, and *lay*, *stepped* and *goes* resolved out as unnatural naming: all this session's drawings, pages, instruments and file names re-said in the living files' own naming, a word check of its own finding none.
+- **At its twelfth turn:** a partner's continue: *receiving* re-said as *reaching*, Exhibit ONE's own naming, and the instruments' comments re-said; and the 75th drawing, *A Universe of p Mes, One Me Other-Than in a Many*.
 
 ## Entered by, and executed at its opening
 
@@ -124,6 +125,19 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **The living files have the naming the illustrating needs:** a me observes its prior, possibles its next and discovers, Exhibit THIRTY-ONE Me 4.1; a me's 10-next-co-possibling, its possibling; a parity reaching a me, its 2-now-possibling; a moment, one 17-next-existing, resolving.
 - **Natural Transmissioning's own sentence has *goes across*:** *A parity goes across and a carry stays*, a found for the managing and the living file's next version; this session writes in none.
 
+## Offered at its twelfth turn, 29 November
+
+- `illustrations/artboards/Draft75.dc.html` and its view, `illustrations/draft_75_a_universe_of_p_mes_one_me_other_than_in_a_many_resolved_by_exhibit_one_s_own_code.png`: the 75th drawing, four parts and a list.
+- `The_75th_drawing_a_universe_of_p_mes_one_me_other_than_in_a_many.md`: its page.
+- `instruments/check_a_universe_of_p_mes.py`: its check, 7 lines is, 1 found, 1 a placing. `instruments/make_draft75.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- *Receiving* re-said *reaching* at the 73rd, its check and maker, the 74th's page and check, and the droplet's page and instrument; the 73rd remade.
+- The glance current; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 13.
+
+## Found at its twelfth turn
+
+- **A universe of p mes has one me other-than in a many with the four:** one me on at two moments, the many the spiral of one's prior, −1 at 2p moments, at odd sizes 3 to 39.
+- **A newborn's universe has two rounds alone, 4 and 4p,** over all openings of 3, 5, 7 and 11 mes; a 9 has a round of the 3 in it; and the openings at 4p are families of p, p dividing 2^p − 2.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -144,7 +158,7 @@ At its eleventh turn, a partner's saying: the illustrating is of the universal n
 
 ## Its next reach
 
-- **The 75th and the 76th drawings, by this session's own weighing:** a universe of p mes; two universes of mes observing one another. The 74th is made.
+- **The 76th drawing, by this session's own weighing:** two universes of mes observing one another. The 74th and the 75th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; the torus of 3 by 5 by 7, the centre 105, and a doubling's 2, 4 and 8.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
 - **A second session's second hand at the thirteen drawings, the 59th to the 71st,** asked by v410illustrating: the 71st and the 59th have a second hand, and the 60th is next, a drawing at a time. The managing session has a second hand at the figures in its own next, and one hand at a thing is said with it at the exchange.
@@ -164,4 +178,6 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/exhibit_one_s_code_re_said_by_other_than_alone.py .`
 - `python3 -I incoming/v411illustrating/instruments/check_euler_s_formula_a_me_s_spiral_fixed_as_one_circle.py .`
 - `python3 -I incoming/v411illustrating/instruments/the_words_resolved_out_of_this_session_s_naming.py .`
+- `python3 -I incoming/v411illustrating/instruments/check_a_universe_of_p_mes.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft75.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft74.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`

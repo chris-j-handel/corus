@@ -120,8 +120,10 @@ def checks(root):
     def words(p):
         t = open(p, encoding="utf-8").read()
         return re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", " ", t, flags=re.S)).replace("&#x27;", "'")
-    formula = [os.path.basename(p) for p in boards if re.search(r"Euler's formula|e\^\(iπ\)|e\^\(iπ\)", words(p)) and "Draft74" not in p]
-    own["boards"] = len([p for p in boards if "Draft74" not in p])
+    number = lambda p: int(m.group(1)) if (m := re.search(r"Draft(\d+)\.dc\.html$", p)) else 1
+    ahead = [p for p in boards if number(p) < 74]            # the drawings ahead of this one: a later drawing naming it is no drawing of it
+    formula = [os.path.basename(p) for p in ahead if re.search(r"Euler's formula|e\^\(iπ\)", words(p))]
+    own["boards"] = len(ahead)
     say("found" if not formula else "is-not", f"the words of the set's {own['boards']} artboards ahead of this one: Euler's formula drawn in none")
 
     say("placing", "the spiral rising with its moment, its four columns of moments four on; the circle of the eight eighths; a strip of sixteen "
