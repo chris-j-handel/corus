@@ -102,6 +102,6 @@ moves = {'dict': 'copying', 'list': 'copying', 'get': 'finding at a name', 'item
          '_1_now_existing': 'a name', '_9_next_co_discovering': 'a name'}
 compares = sum(len(n.ops) for n in ast.walk(tree) if isinstance(n, ast.Compare))
 say(set(calls) <= set(moves) and compares > 0 and not [n for n in ast.walk(tree) if isinstance(n, (ast.BinOp, ast.AugAssign))],
-    f'the code\'s moves: {compares} comparisons, telling apart; {calls["dict"] + calls["list"]} copies; {calls["get"] + calls["items"]} findings at a name; {calls["extend"]} puttings at a name; and its names; no other move')
+    f'the code\'s moves: comparing {compares}, telling apart; copying {calls["dict"] + calls["list"]}; finding at a name {calls["get"] + calls["items"]}; putting at a name {calls["extend"]}; and its names; no other move')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
