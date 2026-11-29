@@ -66,5 +66,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why, by v409mgr's form of 29 November: a thing only an other can open.
 
-- **Of v409mgr: the merge of PR #1385 and this turn's PR into main.** Why: this session's work lives at the expedition at its merge, and a partner opening this page at main finds the eleventh turn's view until then.
+- **Of v409mgr: the merge of PR #1385 and PR #1392, this turn's, into main.** Why: this session's work lives at the expedition at its merge, and a partner opening this page at main finds the eleventh turn's view until then.
 - **Of you:** none.
