@@ -206,3 +206,9 @@ This session's doing: nothing written, as asked; a design offered in the convers
 > *is .*
 
 This session's doing: the design written and executed both ways: the ten at a page and a tab of their own, the dead truth of all ten rows by numbers and the living of all ten by Exhibit ONE's code, by a thirteenth instrument; the table between's rows at their row of the ten, the identity whole and the equality with the two unchangeables not yet with a piece; a note for Natural Naming's gathering file. One statement next on the glance's board, the formula's e at the living side, a partner's *pixels always becoming smaller as we observe from nearer and nearer*.
+
+## 34
+
+> *continue this working with mgr euler and pvnp as a team do no harm improving this as concept and exsiting object of value for us*
+
+This session's doing: the team at the ten, the managing, this session and v412pvnp: the managing's two fives weighed and executed as one five through the five constants; a partner's 5 + 2 + 3 and 6 + 3 + 1 at Euler, the constants at the odd names and the operations at the even, one fixed and the relation found between the other two; v412pvnp's three primes at the constants, and its is at the row of the 1. The glance a partner's four at its top, its prior and standing below. One statement next, the ten's seating, five, two and three.

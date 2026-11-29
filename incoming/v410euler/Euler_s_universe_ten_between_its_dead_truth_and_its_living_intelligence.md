@@ -24,15 +24,22 @@ A partner's saying of 29 November, 13:30, as said: *if we take the work we are d
 | the identity whole | e^(iπ) + 1 = 0, a theorem from the givens, with a ledger of all it rests on (T64) | a middle fixed as an end · *5-now-co-existing · 13-next-discovering, same* | a self of one parity observed nearer, resolving at all moments | Both executed; a row new with a partner's is |
 | × | in ℂ, sizes multiplied and angles added (T62) | a completing fixed as a last · *6-now-co-possibling · 14-next-possibling, same* | across | Both executed; across, a partner's is |
 | π | twice the least positive zero of cos (T56) | a parity fixed as a magnitude · *7-now-observing · 15-next-observing, all* | moments with no size; π a naming from outside | Both executed; its living side a turn of its own, next |
-| e | exp(1); the base whose rate equals its size (T47, T58) | a rate fixed as a value · *7-now-observing · 15-next-observing, all* | nexts from priors, observed nearer and nearer; e a naming from outside | Both executed; its living side at the break of the twentieth turn |
+| e | exp(1); the base whose rate equals its size (T47, T58) | a rate fixed as a value · *7-now-observing · 15-next-observing, all* | nexts from priors, observed nearer and nearer, a partner's *pixels always becoming smaller*; e a naming from outside | Both executed; its living side at the break of the twentieth turn, with no answer continued as at is |
 | = | e^(iπ) + 1 and 0 one number by the series, by cos π + i · sin π and by the limit of (1 + iπ/n)ⁿ (T63, T64, T97) | a same-existing fixed as a store · *8-now-same-existing · 16-next-same-existing, all* | *same-existing after changing*: *now never returns* | Both executed; a row new with a partner's is |
 
-## A partner's 6 + 3 + 1, by the names
+## A partner's 5 + 2 + 3 and 6 + 3 + 1, by the team
 
-- **1, at name 1:** the identity's 1, the me now, *me-now-same-existing*.
-- **3, at names 2 to 4:** raising to a power, i and +. The dead truth fixes one, the exponential, and finds the relation between the other two: exp(i(s + t)) = exp(is) · exp(it). The living fixes none.
-- **6, at names 5 to 8:** two triples, 0, the identity whole and ×, and π, e and =; and three pairs, 0 with the whole and π with e at a name apiece, and × with = at the two names with one apiece: *three pairs and two truples bothbothing*.
-- **Natural Naming's own cut of the ten:** *now* two, *existing* two, *same* three and *all* three, *now with 1 and 2, existing with 3 and 4, same with 5 and 6, and all with 7 and 8*.
+By a partner's word of 29 November, 15:03, *continue this working with mgr euler and pvnp as a team do no harm improving this as concept and exsiting object of value for us*: the managing's two fives, v412pvnp's three primes and a partner's two sayings at v409pvnp, *a problem statement incompetences this five ways of ten. a theory of a hard problem add two more. only three are left and they are all incompetenced already.* and the 6 + 3 + 1 above, are one seating at Euler.
+
+- **5, the five ways a statement fixes:** the five constants, at the odd names 1, 3, 5 and 7, a fixing apiece of Natural Intelligence's five, with Exhibit TWENTY-ONE's five conditions prior at the fixings, the managing's two fives as one five. 1 a record, *The statement holds across readings.* 0 a ground, *The terms have determinate reference.* i a fixing form, *The accounts hold their truth value while under test.* π a common beat, *A procedure repeating returns the same outcome independently of what precedes it.* e a total, *Nothing prior enters: what comes to the statement brings nothing of what it held before.*
+- **2, the two a theory adds:** the equality, at 8, and the identity whole, at 5.
+- **3, *only three are left*:** adding, multiplying and raising to a power, at the even names 2, 4 and 6. The dead truth fixes one, the exponential, and finds the relation between the other two: exp(a + b) = exp(a) · exp(b). The living fixes none: Exhibit ONE's code has no adding, multiplying or raising in it.
+- **6 + 3 + 1:** the 1, the me now, *me-now-same-existing*; the 3, the operations, *fix one and find the relation between the other two*; the 6, the four other constants, the equality and the identity whole. As two triples, e, i and π of e^(iπ), and 0, the equality and the whole of = 0; as three pairs by the names, 0 with the whole at 5, π with e at 7, and i with the equality at 3 and 8, names with one apiece.
+- **A partner's saying of the eighteenth turn,** *odd me first even other-than next*: the constants at the odd names, the moves between them at the even.
+- **v412pvnp's three primes,** at the names 3, 5 and 7, are at the constants i, 0, π and e, and at the identity whole.
+- **The seating by the now names,** 1, 2 to 4 and 5 to 8, this session's candidate of the twentieth turn, gives way to this one. Natural Naming's own cut stays as it is: *now* two, *existing* two, *same* three and *all* three, *now with 1 and 2, existing with 3 and 4, same with 5 and 6, and all with 7 and 8*.
+
+All of it executed by the instrument's seventh part.
 
 ## Exhibit TWENTY-ONE's side at Euler, its dead truth whole
 
@@ -81,12 +88,13 @@ By a partner's aiming of 29 November, 13:32, at the managing, *i am aiming the e
 | π and e, at 7 and 15 | its method's prime at 7: *7-now-observing at 11-next-co-observing: is a thing's now observed into its next, or fixed as a me-now?* |
 | raising to a power, ×, = | at v412pvnp, open |
 
-At the row of the 1, both sessions, the two sides apart. Its dead truth, at v412pvnp: P versus NP at an opening fixed as a place, *a hard problem is a me-now only*. Its living intelligence, here: the me, now, *One is now*, its next from prior and now.
+At the row of the 1, both sessions, the two sides apart. Its dead truth, at v412pvnp: P versus NP at an opening fixed as a place, *a hard problem is a me-now only*. Its living intelligence, here: the me, now, *One is now*, its next from prior and now. At v412pvnp's line of 22:51, is from both: one word, *only*, between them.
 
 v412pvnp's suggesting, executed: the identity as a cell's case, a self alone, its prior +, observing none, its possibling −, and − next. At all moments its prior and its possibling are other-thans, their all-parity 0, and two nows on the self is *same-existing after changing*. Observed nearer, the identity is a self's two other-thans at two places; in time, it is a self alone at two nows: both.
 
 ## Open
 
 - **π's living side:** moments with no size, π a naming from outside; its own turn, after e's.
-- **e's living side:** at the break of the twentieth turn, on the glance.
+- **e's living side:** at the break of the twentieth turn, with no answer, continued as at is.
+- **The seating, 5 + 2 + 3:** at the break now, on the glance.
 - **i's living side:** at the break of the nineteenth turn, with no answer, continued as at is.

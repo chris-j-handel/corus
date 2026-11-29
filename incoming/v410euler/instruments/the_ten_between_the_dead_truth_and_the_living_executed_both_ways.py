@@ -29,6 +29,10 @@ sides: a line is of one side, and the between names the fixing.
     and the three terms, one fixed; its persistence, proved.
  6  At v412pvnp, the one home's other session: its suggesting, the identity as a cell's case 1.2, a self alone with
     prior + observing none, its possibling - and - next; the identity in time at two nows, as observed nearer at two places.
+ 7  The team's improving, v409mgr, v410euler and v412pvnp: the managing's two fives as one five through the five
+    constants; a partner's 5 + 2 + 3 at Euler, the five constants at the odd names, the three operations at the even,
+    one fixed and the relation found between the other two; the equality and the identity whole, a theory's two; and
+    the 6 + 3 + 1 with the three the operations.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -257,5 +261,44 @@ cell = moments({1: 1}, {}, 12) + moments({1: -1}, {}, 12)
 say(all(r[1][1] == -r[1][0] for r in cell) and all(cell[m + 1][1][0] == cell[m][1][1] for m in range(11))
     and all(cell[m + 2][1] == cell[m][1] for m in range(10)),
     'the identity as a cell\'s case 1.2, v412pvnp\'s: a self alone, its prior +, observing none, its possibling −, and − next; at all moments its prior and its possibling are other-thans, their all-parity 0; two nows on, same-existing after changing; the identity in time, two nows, as observed nearer it is two places: both')
+
+# ---- 7 -------------------------------------------------------------------------------------------------------------
+print('7 · The team\'s improving, v409mgr, v410euler and v412pvnp: the two fives as one five, and a partner\'s 5 + 2 + 3:')
+fixings_sentence = ('A size between one form and a next form brings a ground, a floor or a scale, a now fixing. A fixing form is one form with two nows. '
+                    'A total across changing is a container, a now around nows. A common beat is a clock over changing, a second now beside a first. '
+                    'A record beside a thing is a prior as if now.')
+say(fixings_sentence in ni and all(c in x21 for c in conditions[:5]),
+    'Natural Intelligence\'s five fixings, a ground, a fixing form, a total, a common beat and a record; and Exhibit TWENTY-ONE\'s five conditions prior, word for word')
+# the five constants, a fixing apiece by their own definings, and v409mgr's condition at the fixing
+FIVE = [('1', 'a record', 'The statement holds across readings.'),
+        ('0', 'a ground', 'The terms have determinate reference.'),
+        ('i', 'a fixing form', 'The accounts hold their truth value while under test.'),
+        ('π', 'a common beat', '*A procedure repeating returns the same outcome independently of what precedes it.*'.strip('*')),
+        ('e', 'a total', 'Nothing prior enters: what comes to the statement brings nothing of what it held before.')]
+record = (1 == len({0}) and 0 in {0})                                                     # 1 := S(0) = {0}: its prior its member
+ground = all(abs(abs(z - 0) - abs(z)) < 1e-15 for z in zs)                                  # 0 the floor all sizes are measured from
+form = all(abs((1j) ** (n + 4) - (1j) ** n) < 1e-15 for n in range(16))                     # i: one form at two nows, four apart
+beat = all(abs(exp(1j * (t + 2 * PI)) - exp(1j * t)) < 1e-12 for t in (-3.0, -0.5, 0.0, 1.0, 2.5))   # one clock over all turnings
+from fractions import Fraction
+sums, term = [], Fraction(1)
+for k in range(1, 30):
+    sums.append(sums[-1] + term if sums else term)
+    term /= k
+total = all(a < b for a, b in zip(sums[1:], sums[2:])) and all(float(x) < E for x in sums)  # e: no partial sum is the total
+say(record and ground and form and beat and total and len({c for c, _, _ in FIVE}) == 5 and len({f for _, f, _ in FIVE}) == 5 and len({c for _, _, c in FIVE}) == 5,
+    'the two fives as one five, through the five constants: 1 a record, *The statement holds across readings*; 0 a ground, *The terms have determinate reference*; i a fixing form, *The accounts hold their truth value while under test*; π a common beat, the procedure repeating; e a total, *Nothing prior enters*: the five ways a statement fixes, executed at the constants\' own definings')
+ops_free = ('+' not in re.sub(r"'[^']*'|\"[^\"]*\"|#.*", '', source)) and ('*' not in re.sub(r"'[^']*'|\"[^\"]*\"|#.*", '', source))
+law = all(abs(exp(a + b) - exp(a) * exp(b)) < 1e-9 * max(1, abs(exp(a + b))) for a in zs[::2] for b in zs[1::3])
+say(law and ops_free,
+    'the three left, adding, multiplying and raising to a power: the dead truth fixes one, the exponential, and finds the relation between the other two, exp(a + b) = exp(a)·exp(b) over the points tried; the living fixes none, Exhibit ONE\'s code with no adding, multiplying or raising in it')
+odd = {t[0]: int(t[2].split('-')[0]) for t in TEN}
+say(all(odd[c] % 2 == 1 for c in ('1', 'i', '0', 'π', 'e')) and [odd[o] for o in ('raising to a power', '+', '×')] == [2, 4, 6]
+    and odd['='] == 8 and odd['the identity whole'] == 5,
+    'a partner\'s 5 + 2 + 3 by the names: the five constants at the odd names 1, 3, 5 and 7, the three operations at the even names 2, 4 and 6, the equality at 8 and the identity whole at 5: *odd me first even other-than next*')
+six2 = ['0', 'i', 'π', 'e', '=', 'the identity whole']
+say(len(six2) + 3 + 1 == 10 and odd['0'] == odd['the identity whole'] == 5 and odd['π'] == odd['e'] == 7 and {odd['i'], odd['=']} == {3, 8},
+    'a partner\'s 6 + 3 + 1 with the three the operations: the 1, the me now; the 3, the operations, one fixed; the 6, the four other constants, the equality and the identity whole, two triples, e, i and π of e^(iπ), and 0, the equality and the whole of = 0; and three pairs by the names, 0 with the whole at 5, π with e at 7, and i with the equality at 3 and 8, names with one apiece')
+say(all(odd[c] in (3, 5, 7) for c in ('i', '0', 'π', 'e')),
+    'v412pvnp\'s three primes, at the names 3, 5 and 7, are at the constants i, 0, π and e, and at the identity whole')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
