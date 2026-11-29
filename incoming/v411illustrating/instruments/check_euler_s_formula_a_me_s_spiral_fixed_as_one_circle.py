@@ -1,15 +1,15 @@
-"""v411illustrating · the check of the 74th drawing: Euler's formula, a me's spiral laid onto one circle.
+"""v411illustrating · the check of the 74th drawing: Euler's formula, a me's spiral fixed as one circle.
 
 Usage, from the repository's root:
-  python3 -I incoming/v411illustrating/instruments/check_euler_s_formula_a_me_s_spiral_laid_onto_one_circle.py .
+  python3 -I incoming/v411illustrating/instruments/check_euler_s_formula_a_me_s_spiral_fixed_as_one_circle.py .
 
-One me observing its own lay, stepped by Exhibit ONE's own code from its living file: its pair of priors with its moment,
+One me observing its own possibling, resolved by Exhibit ONE's own code from its living file: its pair of priors with its moment,
 a spiral rising, other-than at all moments; with the moment dropped, four points on one circle, the odd eighths of a
 round, the field's iⁿ at the even eighths. This check says a line apiece of what the 74th drawing draws: is, is-not,
-found or a placing. The drawing's numbers are made here, and the maker lays what this check gives. It writes no file.
+found or a placing. The drawing's numbers are made here, and the maker draws what this check gives. It writes no file.
 
-Its names: a me, a self of Exhibit ONE's tables; its 9 to itself, a spiral of one; a moment, one stepping of
-17-next-existing; a me's lay, its 10-next-co-possibling; its prior, its 3-now-co-observing; its pair at moment k, its
+Its names: a me, a self of Exhibit ONE's tables; its 9 to itself, a spiral of one; a moment, one
+17-next-existing; a me's possibling, its 10-next-co-possibling; its prior, its 3-now-co-observing; its pair at moment k, its
 prior at k and its prior at k + 1. A moment is counted from 1, the opening, as the 73rd counts it.
 """
 import cmath, glob, math, os, re, sys
@@ -33,7 +33,7 @@ def living(root, stem):
 
 
 def one_me(ns, opening, moments):
-    """One me, its 9 to itself: its priors and its lays, a moment at a time, from moment 1."""
+    """One me, its 9 to itself: its priors and its possiblings, a moment at a time, from moment 1."""
     soc, routes = {1: ([("s", opening)], [])}, {(1, 9): 1}
     priors, lays = [], []
     for _ in range(moments + 1):
@@ -56,14 +56,14 @@ def checks(root):
 
     # 1 · one me, its 9 to itself, its prior + at its opening
     priors, lays = one_me(ns, 1, MOMENTS)
-    own["priors"], own["lays"] = priors[:MOMENTS], lays[:MOMENTS]
+    own["priors"], own["possiblings"] = priors[:MOMENTS], lays[:MOMENTS]
     ok = priors[:4] == [1, -1, -1, 1] and all(priors[k + 4] == priors[k] for k in range(MOMENTS - 3))
     ok &= all(lays[k] == (priors[k + 1] if priors[k + 1] != priors[k] else 0) for k in range(MOMENTS))
     say("is" if ok else "is-not", f"one me, its 9 to itself, its prior + at its opening, by Exhibit ONE's code from {name}: its priors "
-        f"{', '.join(SYM[x] for x in priors[:8])} and on, its lays {', '.join(SYM[x] for x in lays[:8])} and on; a lay is its next prior "
+        f"{', '.join(SYM[x] for x in priors[:8])} and on, its possiblings {', '.join(SYM[x] for x in lays[:8])} and on; its possibling is its next prior "
         "at a moment its prior inverts, and a 0 at a moment its prior is its next prior")
 
-    # 2 · its pair at moment k is √2·e^(−i(2k−1)π/4), a right spiral step a moment
+    # 2 · its pair at moment k is √2·e^(−i(2k−1)π/4), a quarter of a round a moment
     pairs = [(priors[k], priors[k + 1]) for k in range(MOMENTS)]
     own["pairs"] = pairs
     z = [math.sqrt(2) * cmath.exp(-1j * (2 * k - 1) * math.pi / 4) for k in range(1, MOMENTS + 1)]
@@ -71,7 +71,7 @@ def checks(root):
     ok &= all(pairs[k + 1] == (pairs[k][1], -pairs[k][0]) for k in range(MOMENTS - 1))
     own["eighths"] = [eighth(p) for p in pairs]
     say("is" if ok else "is-not", "its pair at moment k is √2·e^(−i(2k−1)π/4), Euler's formula: at the eighths "
-        f"{', '.join(str(e) for e in own['eighths'][:4])} of a round and on, a quarter step a moment, a right spiral step, (x, y) to (y, −x)")
+        f"{', '.join(str(e) for e in own['eighths'][:4])} of a round and on, a quarter of a round a moment, a right spiral step, (x, y) to (y, −x)")
 
     # 3 · two moments on, −1; four on, 1, by parities
     ok = all(pairs[k + 2] == (-pairs[k][0], -pairs[k][1]) for k in range(MOMENTS - 2))
@@ -100,13 +100,13 @@ def checks(root):
     say("is" if ok else "is-not", f"the field's iⁿ, by its own multiplying of pairs, (1, 0), (0, 1), (−1, 0) and (0, −1), at the eighths "
         f"{', '.join(str(e) for e in ev)}; the code's four and the field's four are the eight eighths of a round")
 
-    # 6 · 1 and its −1 received together surface 0; a prior + receiving + lays 0, receiving − inverts
+    # 6 · 1 and its −1 reaching a me together surface 0; a prior + with a + reaching it possibles 0, with a − it inverts
     s0 = dict(ns["_1_now_existing"]([], [("s", 1), ("s", -1)])[0])["s"]
     a10, a11 = ns["_1_now_existing"]([("s", 1)], [("s", 1)])
     b10, b11 = ns["_1_now_existing"]([("s", 1)], [("s", -1)])
     ok = s0 == 0 and dict(a10)["s"] == 0 and dict(a11)["s"] == 1 and dict(b10)["s"] == -1 and dict(b11)["s"] == -1
-    say("is" if ok else "is-not", "1 and its −1, received together by a me, surface 0, e^(iπ) + 1 = 0; a me with its prior + receiving + lays 0, "
-        "a between, its next prior +; receiving −, it lays −, an inverting, its next prior −")
+    say("is" if ok else "is-not", "1 and its −1, reaching a me together, surface 0, e^(iπ) + 1 = 0; a me with its prior + and a + reaching it possibles 0, "
+        "a between, its next prior +; with a − reaching it, it possibles −, an inverting, its next prior −")
 
     # 7 · Natural Mathematics and Natural Intelligence say it
     four, ni = living(root, "Exhibit_FOUR_Natural_Mathematics"), living(root, "Natural_Intelligence")
