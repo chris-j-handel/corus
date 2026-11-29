@@ -22,7 +22,7 @@ even = [n for n in eight if n in k30["other-than-all"]]; odd = [n for n in eight
 t("the eight of 3 by 5 with the line of 2: four and four", (even, odd) != ([2, 4, 8, 14], [1, 7, 11, 13])); print("the eight:", eight, "; on the line of 2:", even, "; on no line:", odd)
 for ps, q in (((3, 5), 2), ((2, 3, 5), 7), ((2, 3, 5, 7), 11)):
     m, k = kinds(ps)
-    t("lifted: a cell on no line is as many finer cells as the me-parity, one on the next line", any(sum(1 for j in range(q) if (c + m*j) % q == 0) != 1 for c in k["other-than-other-than-all"]))
+    t("a me-parity multiplied in: a cell on no line is as many finer cells as the me-parity, one on the next line", any(sum(1 for j in range(q) if (c + m*j) % q == 0) != 1 for c in k["other-than-other-than-all"]))
 P = [p for p in range(2, 5001) if isp(p)]
 t("a me-parity: a number on no line of the torus of all the me-parities ahead, alone, 2 to 5,000", any(all(n % p for p in P if p < n) != isp(n) for n in range(3, 5001)))
 # the digits

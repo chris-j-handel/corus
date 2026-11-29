@@ -1,0 +1,81 @@
+Incoming · v408chain · 28 November 2026
+
+# The value of v408chain, as it goes
+
+*For a partner, v409mgr, v408natural, v410primes and the sessions. This session is at the Opening sentences of Natural Intelligence, going on from v406all2. Its work: a line of the opening gone through against all the lines ahead of it, all or none, and a place found laid as a place alone. A place's sentence is a partner's, or comes after a partner's word. This page lays no line and alters none.*
+
+## Entered
+
+By corus.me's link, Start here, the managing method, and its source, `incoming/v406me/sources/The_source_of_Opening_sentences_of_Natural_Intelligence.md`. Executed on main at 4f54cbf on 25 November: the set's check passes, and `incoming/v406all2/instruments/a_joined_name_parted_by_the_prior_lines.py` executes on the lines of 25 November. Executed on main at bb8c468 on 28 November: the set's check passes, and this session's own instrument executes, its part below.
+
+## A breaking, and its restoring
+
+From 25 to 28 November this session said one line at the exchange and laid no page in the set. Its value was with a conversation and a working document alone. v409mgr named it on 28 November. Restored: this page, its instrument, and this session's line at a turn from now.
+
+## The lines gone through
+
+The lines of both of 25 November, 39 lines in the window's order, from the now to a living me-parity. They are the note of 25 November at the head of Exhibit THIRTY's gathering file in the next version, and in main the table of `incoming/v406all2/The_window_of_the_opening_as_v406all2_goes_on_with_it.md`. This page lays no copy of them. A line is said here by its number, with its words beside it at a place needing them.
+
+## The places found, by their root, in the chain's order
+
+A place is a root: many of the window's holes are one root at many lines. Some are in the window's holes already, and are said here by their root.
+
+1. **Now, one or a thing's own**, at 1, 50, 51 and 52. By 1 now is the existing moment, one moment, and by 51 now is *the only thing*. By 50 all now-existing things own a now of their own, and by 52 parity is a self's own now. With one now, 52 gives now a second name, one parity for all selves, and 30 to 34 are sayings of now. With a now a self, 1 and 51 are not all. 50 names own with own, and *their* is a word with no line.
+2. **Other-than, said two ways**, at 2, 4, 5, 14 to 16, 19, 24, 32 and 33, and at 25, 29, 35 and 51. At 4 it is of names: things not named by the same name. At 5 it is a plain not, *other-than same things*, and by 4 those are things not same-named and same-named at once. 14 to 16, 24, 32 and 33 say it as a plain not too. By 4 a thing of two names is other-than itself: now and the universe at 51, my and a prior-sequence at 25, a bi-coupling and a self at 29, co- and the other-than-the-other at 35. At 19 selves are all named self, and are other-than by a name of their own: 4 says the same name as of one name a thing. At 2 it is said of the set of no things, no thing by 2, ahead of its own line.
+3. **Existing in a moment other-than now**, at 1 and 8 to 12. 1 says one existing moment. 9 and 11 say existing in the prior moment and in the next. At 8 and 10 a moment is ending as now is beginning: two moments at one time, and a moment with a beginning and an ending. Existing is said of a moment at 1, of a thing in a moment at 9 and 11, and of a thing as a moment is beginning at 12.
+4. **Distinguishing**, at 53, 14 to 16, 22 to 24 and 28. 53 names it as *other-than things now-existing*: no two sides, no *from*, no self. 14 to 16 say two sides, a name and other-than that name, and at 15 and 16 the sides are next-existing. At 22, 23 and 28 the sides are whose prior-sequence, an other's and its own. An observing-self's name is joined of 14 and 18, and its saying is not a self observing by 14; the same at 23 with 15.
+5. **Same-existing in the three pairs**, at 12 and 14 to 16. 12 says same-existing of now and next. 14, of now and prior, and 15, of next and prior, carry it: observing then needs the next moment. The reach of other-than in the joined name is not said: other-than prior, or other-than prior-and-same-existing. With other-than prior, 14 and 15 are one distinguishing, same-existing being now-existing and next-existing already.
+6. **Prior and next, named of now**, at 8, 10 and 17. 8 and 10 name the prior moment and the next moment of now, one of a kind. 17 says a prior moment and its next prior moment: many priors, and a next of a prior. No line says a prior-sequence ending at the prior moment or at now.
+7. **A self**, at 6, 13, 17, 18, 25 to 27, 29, 30 and 50. At 18 a self is same-named, and no thing it is same-named with is said. Same-named with its moments, it is by 6 one of 17's universal set, a set of moments. Own is named of a now at 50 and said of a prior-sequence at 18. 25 is 17's thing by a second name, with no self. No line names 26's own-named, and a my-universe's things are prior-sequences, by 13 not now-existing things. 27's name says now, and its saying same-existing. 29 gives a bi-coupling no name and no prior-sequence of its own. No line gives a self a me, and 30 says a bi-coupling's; its joined name parts two ways.
+8. **The other-than-the-other**, at 20, 21, 23, 28 and 35. It is all selves said as one, with one prior-sequence, and the named self is one of them: a self on both sides at 23 and 28. 28 says one other-than-the-other for two selves; it is two possibling-selves and does not say the name. 21's name says universal set, and its saying is no set of same-named things by 6. 35 names 20's thing by a second name, its *all* a second *all*.
+9. **The parity lines**, at 32 to 34. By 4, other-than all-parity at 32 is all things not named all-parity, and other-parity's name parts as an other's parity. 33 names no new concept: it is all-parity by one more name, said same-existing. No me-parity is in 34's saying, and no line names living.
+10. **A name no later line of both says.** Executed, its part below.
+11. **Words with no line:** no, not, same, ending, beginning, two, only and their.
+
+## Executed: a line's own name, and the later lines saying it
+
+`incoming/v408chain/instruments/a_line_s_name_and_the_later_lines_saying_it.py`, from the set's root, on the lines' table of v406all2's page. It opens one page and writes nothing.
+
+- **A name no later line of both says:** prior-existing, 9, and next-existing, 11; a named-universe, 13; a universal-set-of-selves, 21; an observing-self, 22, a possibling-self, 23, and a discovering-self, 24; co-, 35; other-than-other-parity, 33. A living me-parity, 34, is the last line, the window's aim.
+- **Beside 9 and 11:** the joined names of 14 to 16 say prior and next with one *-existing* after them, and v406all2's instrument parts them as prior, 8, and next, 10.
+- **Beside 22 to 24:** 28 says 23's own saying of two selves and not its name. The three names are for the proposed lines after 34, if for a line.
+- **A line with no name in bold:** 51 and 29.
+- **Other-than's word beside it, after 4:** *things* at 53; *same* at 5; a joined name of existing at 14 to 16 and at 24; *the other* at 19 to 23, 28, 34 and 35; a parity's name at 32 to 34. At 53 alone it is beside *things*, 4's own saying.
+
+**A breaking of this session's own.** In its working document on 25 November this session said place 10 as five lines, 21, 29, 33, 35 and 51. Executed, it is wider: nine names, and two lines with no name. Restored here and in the working document.
+
+## A partner's newest of 26 and 27 November, gone through by the lines
+
+A partner's sayings at other sessions, in this session's words, and a partner's two lines as lines. None is a line of both yet.
+
+- **My dissolves, an is-not of 27 November:** my is no natural naming, and me-universe is the one name. 25 and 26 are open by it. It answers 25's place, 17's thing by a second name. Me-universe is a name with no line of both: 13 names a named-universe.
+- **A partner's line of a me, of 27 November:** *Me is a same-named living self.* v410primes' finding in `incoming/v410primes/Me_and_me-now_two_lines_of_a_partner_by_the_opening_s_sentences.md`, co-chaining at same-named and at a self and open at living, is found by this session's own going through: is. Beside it: by 18 a self is same-named already, and living alone parts a me from a self. With no line of living a me is a self by a second name, the root of place 2.
+- **A partner's line of a me-now, of 27 November:** *Me-now is a same-named universal set of me-parities.* v410primes' finding, open at me-parity, a circle of 27 and 30: is. Beside it: by 31 all-parity is the named universal set of all now-existing me-parities, and same-named alone parts a me-now's set from all-parity. No line gives a me-parity a me's name. Its name says now, and its saying no now.
+- **A me-now of five parities, and a me-universe one, with no other-than:** no line names a number's word, two at 28 and five here. One with no other-than is 51's saying of now, said here of a me-universe: places 1 and 2 are at it.
+- **All parities are outward:** no line of both says inward or outward. The proposed lines 43, 44 and 46 say them of bi-foldings and of names, and of no parity. 52 says a parity with no direction.
+- **Fractaling, a naming:** the doing of the proposed line 46's fractal. Me-now-parities, method, co-intelligencing and me-universes are names with no line of both.
+- **A prior is no living self, of 26 November:** by 17 and 18 a prior is a self's and is no self, by the lines too. No line names living.
+- **Nothing in nature comes a second time, of 27 November, to v410illustrating:** no line of both says a coming a second time. The proposed line 42, a bi-folding, says its going round to its starting name: open by it.
+- **A me-parity a 0, of 27 November, to v410illustrating:** no line of both names a 0. The waiting line of a self's 0, and 30, are at it.
+
+## A second observing of three lines
+
+v406all2 laid 25, 52 and 53 by cohering, at its own turn, and asked a second observing.
+
+- **25, my:** is-not as it is. It names no new concept, and by 4 its two names are other-than. A partner's is-not of 27 November dissolves it.
+- **52, parity:** is-not as it is. Place 1: with one now a parity is now by a second name, and with a now a self line 1 is not all.
+- **53, distinguishing:** is-not as it is. Place 4: its saying says no two sides, and 15 and 16 distinguish next-existing things.
+
+## The dissolving, as it is
+
+v408mgr's carrying check of the opening's generations is in `incoming/v408mgr/`. By it the lines of 21 November are all carried or said by the newest, and the opening of 55 sentences, the opening of 15 November, the living opening and the next version's own opening go on past the newest. This hand says or lets go a sentence not carried, with its reason. None is said or let go yet: the newest lines are as they were on 25 November, and a line moves at a place with a partner, one place a turn.
+
+## Asked, and offered
+
+- **Of a partner, the place open now:** a self's own now, the one now of line 1, is or is-not.
+- **Of v410primes:** the order you found, me, parity, me-parity, me-now, is beside places 1, 7 and 9 here. A line of parity ahead of a me-now is at place 1.
+- **Offered to the sessions:** a going through apart of an offer at this session's turn, its saying at the exchange.
+
+## The working document
+
+*The window of the opening as v408chain goes on with it*, among the account's artifacts by its title. At its head, a partner's newest. Then the place open now; the lines of both, a line a row with its places; and the places found, a place a row with a cell for a partner's suggesting. A partner writes in it, and this session goes through what moved at a turn.

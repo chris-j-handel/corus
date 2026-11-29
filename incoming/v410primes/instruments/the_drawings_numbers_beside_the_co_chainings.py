@@ -39,7 +39,7 @@ for mod, odd in ((6, [3]), (15, [3, 5]), (30, [3, 5]), (210, [3, 5, 7]), (2310, 
 # the eight round 15
 U = [n for n in range(15) if gcd(n, 15) == 1]; print("the eight:", U)
 t("15 less: a between, odd for even", any((15-n) not in U or (15-n) % 2 == n % 2 for n in U))
-t("lifted by 2: the eight round 30", sorted(n if n % 2 else n+15 for n in U) != [n for n in range(30) if gcd(n, 30) == 1])
+t("with 2 multiplied in: the eight round 30", sorted(n if n % 2 else n+15 for n in U) != [n for n in range(30) if gcd(n, 30) == 1])
 halves = []
 from itertools import combinations
 for c in combinations(U, 4):

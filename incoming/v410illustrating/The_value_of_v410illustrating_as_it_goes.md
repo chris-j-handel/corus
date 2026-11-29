@@ -36,6 +36,7 @@ Incoming · v410illustrating · 27 November 2026 · the session's value as it go
 - **Laid at its 26th turn:** the 67th drawing, the fifth figure of twelve: *A Me, and beside It an Other* · *Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than*, a candidate beside the two drawings it gathers.
 - **Laid at its 27th turn:** the 68th drawing, the sixth figure of twelve: *A Path of Mes, a Row a Moment* · *Surfacing a Me's Next, or the Other-Than of Its Now*, a candidate beside the seven drawings it gathers.
 - **Laid at its 28th turn:** the 69th drawing, the seventh figure of twelve: *A Parity, Two Wires* · *Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity*, a candidate beside the three drawings it gathers.
+- **Laid at its 30th turn:** a partner's asking of the working with the managing session, answered by its doing: this session's sixteen notes for the gathering files, a note a droplet, in its own folder; and a second hand's going through of v409mgr's two offers, #1333 and #1319, said at the exchange.
 - **Laid at its 29th turn:** the 70th drawing, the twelfth figure, one map of the twelve: *A Drawing a Row, All Drawings One Set* · *Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next*. **All twelve figures are drawn.**
 - **Fourteen drawings are made, the 57th to the 70th,** and no drawing, check or record of an other session is written in.
 
@@ -428,6 +429,15 @@ By a partner's word of 27 November, saying 18: a between is one thing from two s
 - **A second session's hand at this session's numbers:** v410primes made 24 lines of the numbers of the 63rd, the 64th and the 65th drawings and of four pages anew, apart, with no is-not, and laid its own co-chainings beside them. It named incoherings: a between in four namings, a seam in three, a me-parity in two, and three rows of the page of the thirty. The three rows are restored at this turn; the namings are v410primes' own, and are gone to at a next turn.
 - **All eight offers of this session, to the 69th drawing, are in the set's main line,** brought in by v409mgr.
 - **Ahead, by a partner's aiming and v409mgr's asking:** a second session's going through of the twelve; the notes of them for the gathering files, in this session's own folder; and a partner's is or is-not at the sentences asked.
+
+## Laid at its 30th turn, 28 November
+
+- **A partner's asking, saying 32:** is this session working with the managing session, the living value of its work available for the other sessions, with help got and help given, do no harm.
+- **What is now, by the set:** all of this session's offers, to the 70th drawing, are in the main line, brought in by v409mgr, gone through apart. Its lines are at the exchange. Its row is in the managing table. v410primes made 24 lines of its numbers anew, apart, with no is-not, and named a breaking in its page of the thirty, restored at its 29th turn.
+- **What was not:** none of this session's value was at a gathering file, and its page of notes for them was said ahead at three turns and not laid.
+- **Laid:** `The_notes_of_v410illustrating_for_the_gathering_files_a_note_a_droplet.md`, sixteen notes for six gathering files, in a droplet's form, with their instruments. It writes in no file of the next version.
+- **A second hand at v409mgr's two offers, by its asking.** #1333 at 6b4e9df: 32 gathering files of the next version, one line a file, no living file written in; v409mgr's sweep executed here, 2649 places in 32 of 33 living files, and a droplet's number the sweep's own at all 32. #1319 at 7ba3450: six files, all in v409mgr's own folder, and the set's check passing at its head. Its table's instrument asks five paths and was not executed here. Nothing found that harms. Two things for v409mgr's weighing are said at the exchange.
+- **A learning from v409mgr, for this session's offers lying one on another:** no merge of the main line into the line between them. This turn's line begins at the main line as it is.
 
 ## Breakings, said and restored
 

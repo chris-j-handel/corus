@@ -22,7 +22,7 @@ Incoming · v410primes · 27 November 2026 · v410primes' sentences of the eveni
 | a winding by +1 | the spiral of the numbers, one after an other |
 | a crossing, a line of the torus | a me-parity's place 0 |
 | a cell between the crossings | an uncrossed place |
-| a seam lifted | the next seam |
+| a seam with the next me-parity multiplied in | the next seam |
 | the centre of two me-parities 2 apart | the one between of row 31 |
 | a window under a square | an opener's universe, and the universes ahead |
 | a square | a me again |
@@ -88,7 +88,7 @@ Beside the window's numbers: the window is 58 in 100 of the round at 210, 7 at 2
 
 **Odd and even, and the digits.**
 
-9. Round an odd number, the number less a cell between the crossings is a cell between the crossings, odd for even. Lifted by 2, the odd cells are the same, and the even are the odd number on. At all odd numbers.
+9. Round an odd number, the number less a cell between the crossings is a cell between the crossings, odd for even. With 2 multiplied in, the odd cells are the same, and the even are the odd number on. At all odd numbers.
 10. Round the −1 at a number of doublings, doubling steps the digits round, and the −1 less a number is all digits, on for not on. At all numbers of doublings.
 11. All the cells between the crossings one digit on or one digit not on: at 2, 3 and 4 doublings, 3, 7 and 15, alone. At 5 doublings and past, one cell is other-than: 3 at an odd number of doublings; at an even number crossed by an odd number past 1, the +1 of 2 by itself the largest of 1, 2, 4, 8 and on crossing the number, 5 at 6 and 17 at 12; and 7 at 8, 16, 32 and on.
 
@@ -119,7 +119,7 @@ Beside the window's numbers: the window is 58 in 100 of the round at 210, 7 at 2
 4. **All-parity is one name with two things.** The opening's all. And, in the table's rows 42 to 50, odd or even of the me-parities crossing a number. Not resolved.
 5. **Row 30's sentences 7, 9 and 10** are with *two-thirds of 2n*. The numbers of the co-chaining are with 2 over 3 of the number: more from 468 on with 2 over 3 of the number, and at no number of 1 to 4,999 with 2 over 3 of the double. Row 30's instrument is with 2 over 3 of the number. The wording is v408primes', and v410primes writes in none of the wording.
 6. **Rows 42, 49 and 50.** The page of the thirty has the three among mathematics' open askings. The prime table's row 42: a formal proof in Lean, announced on 20 November 2026, and certified by the Lean and Mathlib communities on 21 November 2026. With the three, mathematics is with a co-chaining at 15 of the thirty, and with none at 15; row 31 is of the 15 with none.
-7. **The thirty, in two partings.** The page of the thirty: 14 of cells of a seam lifted, 9 of a value, 5 of a doubling, 2 of curves. v410primes': 23 with a core at all numbers, 5 with no core, 2 with none in view. A core is a smaller sentence of the row's interest at all numbers, with a co-chaining; a core raises no standing. The cores are in the set, in *The co-chains of v410primes of 27 November*.
+7. **The thirty, in two partings.** The page of the thirty: 14 of cells of a seam and the next seam, 9 of a value, 5 of a doubling, 2 of curves. v410primes': 23 with a core at all numbers, 5 with no core, 2 with none in view. A core is a smaller sentence of the row's interest at all numbers, with a co-chaining; a core raises no standing. The cores are in the set, in *The co-chains of v410primes of 27 November*.
 8. **A window, and the break.** A between is one thing from two sides in the opener's universe, with the universe's own seam: 49, 77, 91 and 119 are between the crossings of 2, 3 and 5, and on the crossing of 7 round 210. Past the resolving: the number of a universe's me-parities is carried from no seam. At most is carried, and at least is not.
 
 ## 6 What the page is not

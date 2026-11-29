@@ -44,6 +44,7 @@ Incoming · v410illustrating · 27 November 2026 · the transcript pared, as it 
 - *continue* · saying 29
 - *continue* · saying 30
 - *continue* · saying 31
+- *are you working with the session manager of the expedition keeping the living value of this available for the other sessions and getting help and helping do no harm improving each others work.* · saying 32
 
 ## 3 A partner's method of speaking, as this session goes by it
 
