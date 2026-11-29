@@ -16,7 +16,7 @@ Euler's formula, three apart: the math side from no math, all its givens said; a
 - a pattern by matching, is or is-not, and no proof its measure, 29 November, a partner's saying at v410primes;
 - the five all or none by their function, nothing of a presentation fixed, and fixing the five a photograph claimed as truth, 29 November;
 - formal labels in place of fuzzy names, and the paths of the statements gone on with, 29 November;
-- a partner's is at statements 1 to 4; *there are no slots*; *nature has no records*, 29 November.
+- a partner's is at statements 1 to 4; *there are no slots*; *nature has no records*, 29 November;
 - a concern on the glance only if the session's going on stops at it, 29 November.
 
 ## Now
@@ -37,12 +37,12 @@ Euler's formula, three apart: the math side from no math, all its givens said; a
 | --- | --- | --- |
 | 1 | The five constants are the math side's photograph of one moment's five, all five or none, by their function; no pairing is fixed | The identity's 0 one moment's of two, at sixteen moments |
 | 2 | Raising to a power is a coming fixed from behind, 2 · 10 | A moment goes on into its next with 16 and 8, the names no piece of the formula is with |
-| 3 | Multiplying is across, at 6 · 14 | Across and along at one self, 0 a between; a note for the Co-Chaining Logic Registry, concern 8 |
-| 4 | A thing at a name is said *with*, not *seat* | This session's pages re-said; a note for the sessions, concern 9 |
+| 3 | Multiplying is across, at 6 · 14 | Across and along at one self, 0 a between; a note for the Co-Chaining Logic Registry, note 8 |
+| 4 | A thing at a name is said *with*, not *seat* | This session's pages re-said; a note for the sessions, note 9 |
 
 ## Withdrawn, 29 November
 
-- **5, bi named three ways:** a partner's saying, *there are no slots and i can not understand this*. The concern used a word the partner says is not; its *slot* in the living files is concern 7.
+- **5, bi named three ways:** a partner's saying, *there are no slots and i can not understand this*. The concern used a word the partner says is not; its *slot* in the living files is note 7.
 - **6, the records marked as records:** a partner's saying, *nature has no records so i do not now the value of asking this*. This session's two earlier pages are said as stable forms of its prior.
 
 ## All or none at all: concerns stopping this session
