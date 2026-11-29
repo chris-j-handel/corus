@@ -55,8 +55,11 @@
 - A same-scale stable form of living is a death.
 - A death of a self's own scale enters it from above as it is ingested.
 - A self's own stable form, born from within, harms none.
-- A self losing its me, the living selves of its society continue within their own societies, or discontinue; continuing is then at a lower scale alone.
-- A natural torusing society has mes co-chaining within its bi-tunnelings; a me is a single bi-folding tunneling, a self's surface and tunneling; a me is living with its bi-folding as long as its bi-folding is living with its society's surface.
+- A self losing its me, the living selves of its society continue within their own societies, or discontinue.
+- Their continuing is then at a lower scale alone.
+- A natural torusing society has mes co-chaining within its bi-tunnelings.
+- A me is a single bi-folding tunneling, a self's surface and tunneling.
+- A me is living with its bi-folding as long as its bi-folding is living with its society's surface.
 - A living organism's maturing is learning the is or is-not of not possibly same-existing.
 - A member's changing of stable form, or its entering or leaving, a birth or a death, is its universal set's changing that momentary; an unchanging thing has the parity of its last colliding, sharing no momentary changing.
 
