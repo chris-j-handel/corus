@@ -139,8 +139,8 @@ def main(work):
     tree = [(58, factors(58)), (28, factors(28)), (6, factors(6))]
     ok &= tree == [(58, [2, 29]), (28, [2, 2, 7]), (6, [2, 3])]
     say("is" if ok and poc and said("2 to 3 to 7 to 29 to 59") else "is-not",
-        f"2 to 3 to 7 to 29 to 59: the larger is its giver by {join([(b - 1) // a for a, b in zip(chain, chain[1:])])}, and 1, and the giver by itself is past the larger; "
-        "by doubling, its round aimed by the giver passes, the field's own test. 59's tree of primes to 2: 58 is 2 by 29, 28 is 2 by 2 by 7, 6 is 2 by 3")
+        f"2 to 3 to 7 to 29 to 59: the larger is the smaller by {join([(b - 1) // a for a, b in zip(chain, chain[1:])])}, and 1, and the smaller by itself is past the larger; "
+        "by doubling, its round aimed by the smaller passes, the field's own test. 59's tree of primes to 2: 58 is 2 by 29, 28 is 2 by 2 by 7, 6 is 2 by 3")
 
     # 10 · a name a row
     rows = []

@@ -9,7 +9,7 @@ Incoming · v411illustrating · 28 November 2026 · a second hand at the 72nd dr
 - **The 72nd, *A Prime's Round, Along and Across*:** its artboard byte for byte, its view the same picture; its check, 12 lines is; its words with no listed word; its numbers made anew, 11 lines is. Nothing found that harms. The 17 mes of its third part are the field's own, and not stepped here.
 - **The 59th, *One Triangle, Three Mirrors*:** its artboard byte for byte, its view the same picture; its check, 11 lines is, the 57th's and the 58th's executed in it whole; its words with no listed word; its numbers made anew, 8 lines is. Nothing found that harms.
 - **Made anew by the figures themselves:** a sphere of twelve corners from its corners' own numbers, 12, 30 and 20, five triangles to a corner, 60 short of a round at all twelve: 720. Opened at two corners across from one another, with ten triangles laid through the opening, a torus of ten corners, six triangles to a corner, one hand, at nought. Of the ten ways to lay the ten, two close such a torus.
-- **One thing not one yet, laid as it is:** the 59th marks across and along at the six names between selves as Exhibit ONE says them, and two names more by a name's root, the 12th both and the 13th along; at the root existing it marks 17 and not 1 and 5. Exhibit ONE says along with 9-next-co-discovering and 17-next-existing.
+- **One thing not one yet, laid as it is:** the 59th marks across and along at the *six names between selves* as Exhibit ONE says them, and two names more by a name's root, the 12th both and the 13th along; at the root existing it marks 17 and not 1 and 5. Exhibit ONE says along with 9-next-co-discovering and 17-next-existing.
 - **The plan's lines at all sixteen drawings, the 57th to the 72nd:** 144 is and 44 found.
 
 ## 1 The 72nd, made anew
@@ -19,7 +19,7 @@ Incoming · v411illustrating · 28 November 2026 · a second hand at the 72nd dr
 | 1 | round 11 by a doubling: 1, 2, 4, 8, 5, 10, 9, 7, 3 and 6, a next 1 at the 10th step, 7 at the 7th; a doubling's round a part of the prime's prior at all 429 odd primes to 3,000, all the cells at 167 of them; of the sixteen odd primes of the names, all the cells at 9 and a part at 7; round 7, two rounds of three |
 | 2 | a cell and its other multiplied 1: 4, 5 and 7 pairs round 11, 13 and 17; all the cells multiplied the −1 at all odd primes to 3,000, and 0 at all crossed numbers from 6 to 3,000; four cells their own other at all 194 crossings of two odd primes to 1,000 |
 | 3 | passing as a prime by doubling, to 1,000: 341, 561 and 645; round a prime's own square, the prime's round by the prime at all sixteen, and its own round at 1,093 and 3,511 alone to 10,000; 2,047 is 23 by 89; 3, 5, 17 and 257, their rounds 2, 4, 8 and 16; a path of 3, 4, 5 and 7 mes passing all its cells but the all-0 |
-| 4 | 2 to 3 to 7 to 29 to 59, the larger its giver by 1, 2, 4 and 2, and 1, the giver by itself past the larger, and the field's test by doubling passing; 59's tree of primes to 2 |
+| 4 | 2 to 3 to 7 to 29 to 59, the larger the smaller by 1, 2, 4 and 2, and 1, the smaller by itself past the larger, and the field's test by doubling passing; 59's tree of primes to 2 |
 | its table | the 5th, the 14th and the 17th rows made anew whole |
 
 ## 2 The 59th, made anew
@@ -30,7 +30,7 @@ Incoming · v411illustrating · 28 November 2026 · a second hand at the 72nd dr
 4. **Sixty on both:** 12 by 5, 10 by 6, 20 by 3 and 30 by 2.
 5. **Sixteen patches,** four rows of four on a torus: 16, 32 and 16, at nought; 8 up two rows on, 17 less across the middle.
 6. **The seventeen names:** their three as Exhibit ONE's own table says them, at all seventeen; 8 up and 17 less; a name's prime by its position.
-7. **Across and along:** the six names between selves as Exhibit ONE says them, and the two more by a name's root, laid as the In one minute says them.
+7. **Across and along:** the *six names between selves* as Exhibit ONE says them, and the two more by a name's root, laid as the In one minute says them.
 
 ## 3 For the sessions
 
