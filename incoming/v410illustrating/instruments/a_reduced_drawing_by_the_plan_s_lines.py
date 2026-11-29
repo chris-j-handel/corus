@@ -34,7 +34,10 @@ REDUCED = {57: (1, [1, 2, 3, 4, 5, 6], "make_draft57.py", "check_one_triangle_th
            67: (5, [25, 26], "make_draft67.py", "check_a_me_and_beside_it_an_other.py"),
            68: (6, [27, 28, 32, 33, 34, 47, 51], "make_draft68.py", "check_a_path_of_mes_a_row_a_moment.py"),
            69: (7, [29, 30, 35], "make_draft69.py", "check_a_parity_two_wires.py"),
-           70: (12, [31, 42, 44], "make_draft70.py", "check_a_drawing_a_row_all_drawings_one_set.py")}
+           70: (12, [31, 42, 44], "make_draft70.py", "check_a_drawing_a_row_all_drawings_one_set.py"),
+           71: (None, [63, 64, 65], "make_draft71.py", "check_a_newborn_priming_a_surface.py")}
+# one drawing of more than one figure: the figures it is of. It is of no one row of the twelve, and the twelve figures' table is as it was
+OF_FIGURES = {71: (9, 10, 11)}
 # a drawing's head line: how it opens, and what it says on its own face
 HEAD = {57: ("57 · figure 1 of twelve", ("it gathers the 1st to the 6th drawings", "its prior figure", "its next figures")),
         58: ("58 · beside the 57th", ("it gathers no drawing of the 56", "its prior: the 57th", "its next figures")),
@@ -49,7 +52,8 @@ HEAD = {57: ("57 · figure 1 of twelve", ("it gathers the 1st to the 6th drawing
         67: ("67 · figure 5 of twelve", ("it gathers the 25th and the 26th drawings", "its prior figure", "its next figures")),
         68: ("68 · figure 6 of twelve", ("it gathers the 27th, the 28th, the 32nd to the 34th, the 47th and the 51st drawings", "its prior figure", "its next figures")),
         69: ("69 · figure 7 of twelve", ("it gathers the 29th, the 30th and the 35th drawings", "its prior figure", "its next figures")),
-        70: ("70 · figure 12 of twelve", ("it gathers the 31st, the 42nd and the 44th drawings", "its prior figure", "its next figures"))}
+        70: ("70 · figure 12 of twelve", ("it gathers the 31st, the 42nd and the 44th drawings", "its prior figure", "its next figures")),
+        71: ("71 · figures 9, 10 and 11 of twelve", ("it gathers the 63rd, the 64th and the 65th drawings", "its prior figure", "its next figures"))}
 # a drawing of a figure whole, its title and its subtitle in a next saying for the whole: this session's composing
 WHOLE = {59: ("One Triangle, Three Mirrors", "Opening a Sphere to a Torus, 720 to Nought"),
          60: ("Shells of a Cube, 1, 7, 19, 37 and 61", "Living a +1 in a Seam of Six, a Round Opening beside Its Closing"),
@@ -62,7 +66,8 @@ WHOLE = {59: ("One Triangle, Three Mirrors", "Opening a Sphere to a Torus, 720 t
          67: ("A Me, and beside It an Other", "Observing What Surfaces from an Other, Its Prior Same-Existing or Its Other-Than"),
          68: ("A Path of Mes, a Row a Moment", "Surfacing a Me's Next, or the Other-Than of Its Now"),
          69: ("A Parity, Two Wires", "Nand-Nanding a Me to a Next of Its Own, 0 and 3 All-Parity"),
-         70: ("A Drawing a Row, All Drawings One Set", "Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next")}
+         70: ("A Drawing a Row, All Drawings One Set", "Co-Chaining Twelve Figures, a Figure's Prior, Its Now and Its Next"),
+         71: ("A Newborn Priming a Surface", "Opening at Its Square, a Cell in Its Copies, One Crossed and the Others Open")}
 # a drawing beside a figure's own drawing, of no row of the twelve: its title and its subtitle, this session's composing
 BESIDE = {58: ("One Triangle, Three Golden Rectangles", "Bi-Tri-Volutioning a Round of Five, Twelve Corners Closing as a Sphere")}
 SAID_NEXT = {59: "its title and its subtitle are the figure's candidate in a next saying for the whole, this session's composing",
@@ -76,8 +81,9 @@ SAID_NEXT = {59: "its title and its subtitle are the figure's candidate in a nex
               67: "its title is the figure's candidate, and its subtitle is the candidate's, its last word said as an other-than, this session's composing",
               68: "its title and its subtitle are the figure's candidate, whole",
               69: "its title is the figure's candidate, and its subtitle is the candidate's, a me to a next of its own, this session's composing",
-              70: "its title is the figure's candidate, and its subtitle is said of twelve figures, this session's composing"}
-STANDING = {57: "laid, a candidate", 58: "laid beside it, a candidate, by a partner's is", 59: "laid, a candidate, one drawing of both", 60: "laid, a candidate", 61: "laid, a candidate", 62: "laid, a candidate", 63: "laid, a candidate", 64: "laid, a candidate", 65: "laid, a candidate", 66: "laid, a candidate", 67: "laid, a candidate", 68: "laid, a candidate", 69: "laid, a candidate", 70: "laid, a candidate, one map of the twelve"}
+              70: "its title is the figure's candidate, and its subtitle is said of twelve figures, this session's composing",
+              71: "its title and its subtitle are this session's composing, for one drawing of three figures, by a partner's saying of a prime-priming surface"}
+STANDING = {57: "laid, a candidate", 58: "laid beside it, a candidate, by a partner's is", 59: "laid, a candidate, one drawing of both", 60: "laid, a candidate", 61: "laid, a candidate", 62: "laid, a candidate", 63: "laid, a candidate", 64: "laid, a candidate", 65: "laid, a candidate", 66: "laid, a candidate", 67: "laid, a candidate", 68: "laid, a candidate", 69: "laid, a candidate", 70: "laid, a candidate, one map of the twelve", 71: "laid, a candidate, one drawing of three figures"}
 ASKED = r"(?<![\w-])(?:twins?|loops?|rooms?|vaults?|rules?|distances?|apart|directions?|turn(?:s|ed|ing|ings)?|places?|sel(?:f|ves))(?![\w-])"
 FILES = ("Exhibit ONE", "Exhibit THIRTY", "Natural Naming", "Natural Illustrating")
 
@@ -108,9 +114,10 @@ if __name__ == "__main__":
         said[kind if ok else "is-not"] += 1; print(f"{kind if ok else 'is-not':7s} {words_}")
 
     for n, (fig, gathers, maker, check) in REDUCED.items():
-        print(f"The {nth(n)} drawing, figure {fig} of twelve" if n not in BESIDE else f"The {nth(n)} drawing, beside the {nth(n - 1)}, on figure {fig}'s own sphere")
-        t = text_of(ROOT, n); low = t.lower(); f = figures[fig - 1]
-        title, subtitle = BESIDE.get(n, WHOLE.get(n, (f["A candidate title, a whole bounding context"], f["A candidate subtitle, an -ing head with a term it holds"])))
+        print(f"The {nth(n)} drawing, one drawing of the figures {OF_FIGURES[n][0]}, {OF_FIGURES[n][1]} and {OF_FIGURES[n][2]} of twelve" if n in OF_FIGURES else
+              f"The {nth(n)} drawing, figure {fig} of twelve" if n not in BESIDE else f"The {nth(n)} drawing, beside the {nth(n - 1)}, on figure {fig}'s own sphere")
+        t = text_of(ROOT, n); low = t.lower(); f = figures[fig - 1] if fig else {}
+        title, subtitle = BESIDE.get(n) or WHOLE.get(n) or (f["A candidate title, a whole bounding context"], f["A candidate subtitle, an -ing head with a term it holds"])
         line("is", len(t.split()) > 100, f"its artboard is in this session's folder, with {len(t.split())} words of its own")
         head = next((l for l in t.splitlines() if l.startswith(HEAD[n][0])), "")
         line("is", all(x in head for x in HEAD[n][1]),
@@ -145,7 +152,7 @@ if __name__ == "__main__":
             line("found", True, f"the {len(gathers)} are with {sum(len(G[k].split()) for k in gathers)} words of their own together; it is with {len(t.split())}")
         else:
             line("found", True, "it gathers no drawing of the 56: none draws its form, as this folder's instrument of the five finds with the 56 opened")
-        rows.setdefault(fig, []).append((n, check, STANDING[n]))
+        if fig: rows.setdefault(fig, []).append((n, check, STANDING[n]))
         print()
 
     if LAY:

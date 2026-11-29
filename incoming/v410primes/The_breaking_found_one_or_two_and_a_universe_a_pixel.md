@@ -63,7 +63,7 @@ The same number, a sentence of crossed at all numbers and a sentence of one in a
 A partner's concept of 28 November, as said: *prime-priming surface into like size pixels as large or small as the local society density of me-nows*, and *each new out is from the between of a prior and a next*.
 
 1. A universe's numbers are the between of the prior newborn and the next newborn, by the two added: 72, 48, 120, 72, 168 and 312 numbers at the betweens 4, 2, 4, 2, 4 and 6. At all universes.
-2. A universe opens at the prior newborn by the prior, and ends at the next newborn by the next. At all universes.
+2. Now is at the prior newborn by the prior, and next is at the next newborn by the next. A universe is not ending: the prior universe is same-existing, the same loops and the same places, and is the same universe, next, with the next newborn's loop. At all universes. A partner's words of 28 November, as said: *a me-universe is not ending in the living bi-coupling until the bi-coupling is ending. this is next.*
 3. Of 100 newborns by the round's own rate, a universe is with 89, in the middle; with 79 to 99 at the newborns 101 to 1,000; with 86 to 93 past 5,000; and with more than the 100 at no universe. A number over a number, in the span of 1,232 universes.
 4. At all 1,232 universes, a newborn. The fewest newborns in a universe: 9, 42, 290 and 1,157, from the newborns 11, 100, 1,000 and 5,000 on.
 
