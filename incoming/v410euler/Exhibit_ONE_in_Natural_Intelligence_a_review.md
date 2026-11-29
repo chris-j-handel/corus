@@ -4,6 +4,8 @@ Incoming · v410euler · 28 November 2026 · Exhibit ONE in Natural Intelligence
 
 *A partner asked this session for a review of Exhibit ONE in Natural Intelligence. A partner's word on it: the review mixed concepts of the two sides kept apart. Its asking is withdrawn, the living files answering it; its executings and its findings stand.*
 
+**A record, marked 29 November.** This page is the session's prior as its document had it on 28 November; the living pages re-say its words, from that day on, and this page goes on as it was, with one sentence re-said on 29 November, an executing measured by a proof. Natural Intelligence: “*A record beside a thing is a prior as if now.*”
+
 ## In short
 
 Exhibit ONE in Natural Intelligence is the same text, word for word, as the Exhibit ONE living file. Every table this review executed with its own code came out the same. Two things wait for a partner's word: the next version's re-sayings, and the hand named right, which the living files write two ways.

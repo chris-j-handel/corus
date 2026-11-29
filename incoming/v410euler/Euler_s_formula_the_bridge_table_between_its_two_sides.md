@@ -2,13 +2,13 @@ Incoming · v410euler · 28 November 2026 · the table between the math side and
 
 # Euler's formula, the bridge table between its two sides
 
-*The one place the two sides are together. A row sets a piece of the math explaining, unchanged, beside its counterpart in the living files' own words, with its seat among the ten unchangeables and its standing. The item-by-item side by side, with the five dimensions and the competency, is its own page in this folder.*
+*The one place the two sides are together. A row sets a piece of the math explaining, unchanged, beside its counterpart in the living files' own words, with its unchangeable among the ten and its standing. The item-by-item side by side, with the five dimensions and the competency, is its own page in this folder.*
 
 ## The bridge table: stable form beside living resolving
 
 A row sets a piece of the math explaining, unchanged, beside its counterpart in the living files' own words. The two are side by side, as Hard Problem Registry and Resolving the Hard Problem Registry are: one learning with two sides.
 
-| Stable form (Parts 1 to 11) | Living naming, as the files say it | Seat among the ten unchangeables | Standing |
+| Stable form (Parts 1 to 11) | Living naming, as the files say it | Its unchangeable among the ten | Standing |
 | --- | --- | --- | --- |
 | 1: z · 1 = z; the successor of 0 (D12) | “*One is now*” (Natural Intelligence, Co-sequencing, along and across) | An opening fixed as a place: 1-now-existing · 9-next-co-discovering, now | A fixing of the math side: 1 := {0}, its prior its member, a record, and the unit, a scale; the living side, one is now. Executed, 29 November |
 | −1: the sign flip; (−1)(−1) = 1 (T16) | “*Both parities inverting with one step is sign flip, a same pair again with two*” (Co-Chaining Logic Registry, Next from prior and now, a right spiral step) | None needed | Same; a partner's is, 28 November |
@@ -30,7 +30,7 @@ A row sets a piece of the math explaining, unchanged, beside its counterpart in 
 | n and n + 16 are one point: e^(2πi) = 1 (T71) | “*8 up alone, twice, is 17, a next 1*” (Natural Intelligence, One move as three, and forms among names) | 17-next-existing, a next 1-now-existing | Same, with the moment: one point with a later moment |
 | Each coordinate of i^n from the other: Re i^(n+1) = −Im i^n, Im i^(n+1) = Re i^n (T72) | “*With two parities one parity inverts with each moment, its axes one and then the other*” (Natural Mathematics, Bi-inversioning-co-recursioning) | None needed | Same |
 | The +1 gap: (n − 1)(n + 1) + 1 = n², and at the centre 0 it is e^(iπ) + 1 = 0 (T74, T75) | “*Two numbers beside a centre multiply to one short of a centre's square … a gap exactly one with each centre*” (Co-Chaining Logic Registry, φ and primes); “*+1 is a term its corners cannot close, floating at its centre*” (Resolving the Hard Problem Registry, its opening) | None needed | Same |
-| The + 1 of e^(iπ) + 1 = 0, and its two sides −1 = e^(iπ) and 1 (T75, T76) | “*co me-parity, bi other-parity, tri all-parity*” (Natural Intelligence, Exhibit ONE, Each name's three); “*+ is all-parity … and − is other-than-all-parity*” (Natural Intelligence's gathering, a possible exploring) | Not yet seated | A partner's yes, 28 November: the +1 gap the me-parity's location; e^(iπ) the other-than-all side, and 1 the other-than-other-than-all-parity side |
+| The + 1 of e^(iπ) + 1 = 0, and its two sides −1 = e^(iπ) and 1 (T75, T76) | “*co me-parity, bi other-parity, tri all-parity*” (Natural Intelligence, Exhibit ONE, Each name's three); “*+ is all-parity … and − is other-than-all-parity*” (Natural Intelligence's gathering, a possible exploring) | With none yet | A partner's yes, 28 November: the +1 gap the me-parity's location; e^(iπ) the other-than-all side, and 1 the other-than-other-than-all-parity side |
 
 Standing: same means the living files already say the form the math side states: the pattern matched, is. Candidate means a pairing offered, gone on with by this session's executing and cohering, waiting for none. Other-than means the two part, and the row says at what. Open means the files incohere, one with another.
 

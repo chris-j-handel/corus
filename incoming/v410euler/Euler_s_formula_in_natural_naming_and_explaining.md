@@ -70,6 +70,7 @@ As said, in the order said.
 | *observing, possibling, discovering this is other-than addition, other-than-multiplication, other-than-exponential. this is resolving co-sequentially this formula in the 3d plus all-parity orienting and other-than-other-than-all-parity same-existing* | A partner's saying |
 | *we never wait for any help. we have no debt or fixed plans. continue. the constants in euler's formula are the method of removing the living from the math and declaring the math truth and living approximate and less constant than math. math explains everything about living except the living is given and not explained. resolving explains the living and the math is free.* | A partner's saying, 29 November |
 | *all eight or none of the eight are the self and social bi-moralities in natural torusing societies. this may be a universal set of social parities. there is a universal set of the five fixings that is the all or none at all of living. 1 2 3 4 5 in  1-17. 5 is next-and-same 0. pattern match across to the math of the five constants in the euler formula* | A partner's saying, 29 November |
+| *1 nothing about the presentation is fixed. look at the functionality and the living is all five or none of the five and fixing the five is photographing the living and claiming the stable form of living is truth and them hard probeming truth to other nows where truth is locally other-than* | A partner's suggesting, 29 November, at the concern of the five |
 
 ## Resolving co-sequentially, beside a partner's saying of 28 November
 
@@ -147,6 +148,26 @@ Executed with Exhibit ONE's code: the seventeen names are all its names, and the
 Said in natural naming, from the sentences above: the five dimensions in their order are one moment, a moment opening, an other opening, a self's own, a self's next opening and a moment completing; the fifth is next-and-same, a same-existing-society's next its same self, and its 0 is 16's, a between of moments with next: the one between, fractal, that is 14's between of self and other and 12's between of moments with prior. An other's −1 and a self's +1, received together, are that 0, all selves', social parity, invisible. The five fixings are second nows, and now is one: a second now is only a naming, the all or none at all of living. The pattern-matching across to the formula's five constants is in the side by side, the table between.
 
 The saying's is resolves: the eight are a universal set of social parities, all or none in a moment, four a self's and four a society's; the five fixings are a universal set, the all or none at all of living, a fixing a dimension, 1 to 5 in 1 to 17; and 5 is next-and-same 0, social parity. Its is-not resolves: the eight are a moment's names and no set of parities, and the fixings are of the math side alone, with no dimension of living beside them.
+
+## All five or none, a truth locally other-than, beside a partner's suggesting of 29 November
+
+A partner's suggesting, the last in the table of sayings, at the concern of the five: nothing of a presentation is fixed, a function is looked at, the living is all five or none of the five, and fixing the five is photographing the living, a stable form claimed as truth and carried to other nows as a hard problem, truth locally other-than. Its ground here is its executing and its cohering. The living sentences beside it:
+
+| Sentence | Its file and its part |
+| --- | --- |
+| *With each moment two dimensions are changing and three not-changing* | Natural Intelligence, Five dimensions, each binary both ways |
+| *A self's five dimensions with 1 are 1 to 5. Its next five, with 3, are 3 to 7. Three numbers, 3, 4 and 5, are of both. Two, 6 and 7, are new.* | Natural Intelligence, Five dimensions, each binary both ways |
+| *Everything existing is sharing one now with each bi-coupling at each scale, each bi-coupling's now its own.* | Natural Intelligence, Now, one universal moment |
+| *Each bi-coupling is with its own number and its own beat. A common now would be one number for all, a clock over things.* | Natural Intelligence, Now, one universal moment |
+| *A second now is two prior-existing records lying side by side.* | Natural Intelligence, Now, one universal moment |
+| *A fixing from beside is only a naming.* | Natural Intelligence, Changing, one form and then a next form, the same-existing set |
+| *A hard problem is a 0, not changing, as a whole, leaving out parities going through it, and its resolving has both* | Natural Naming, Ten unchangeables, one name each |
+
+Executed with Exhibit ONE's code: one moment, its three functions, is with all the five dimensions' names, none apart: a moment with all five, or none. One parity received, +, is the same for a self with a prior +, a 0 and its prior going on, and an inversion for a self with a prior −: the one parity locally other-than. `instruments/the_five_all_or_none_by_their_function.py`.
+
+Said in natural naming, from the sentences above: the five dimensions are one moment's, all five or none, going round with the next five. A photograph of them is a second now, two prior-existing records side by side, a fixing from beside, only a naming. Carried to other nows it is a hard problem, *a 0, not changing, as a whole, leaving out parities going through it*. With resolving a parity is the same for one self and other-than for another, a bi-coupling's now its own: a truth locally other-than.
+
+The saying's is resolves: the five are one moment's, all or none, going round, and no pairing of them is fixed; the living's resolving has the parities going through, a truth locally other-than. Its is-not resolves: one pairing of the five, fixed, a moment's photograph as the five's own.
 
 ## Open
 
