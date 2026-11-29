@@ -87,4 +87,22 @@ line(4, bool(np.all(past % 105 == 0)) and four_ok and [int(c) for c in six_c[:2]
 cells6 = [15 - 2, 15 + 2, 10 - 3, 10 + 3, 6 - 5, 6 + 5]
 print(f"  5  found   the priors 2, 3 and 5, one against the two multiplied, taken and added: {cells6}: on no line of "
       "the three; 13 at two, and the cell 1 at one: five newborn cells, four newborns")
+# 6. The doubling's loops round the one three: bi at 3's round, a right spiral at 5's, tri at 7's; and the nows.
+def loop_of(r):
+    x, cells = 2 % r, [2 % r]
+    while x != 1:
+        x = x * 2 % r
+        cells.append(x)
+    return cells
+
+
+l3, l5, l7, l105 = loop_of(3), loop_of(5), loop_of(7), loop_of(105)
+six_ = l3 == [2, 1] and l5 == [2, 4, 3, 1] and l7 == [2, 4, 1] and len(l105) == 12 \
+    and l3[0] == 3 - 1 and l5[1] == 5 - 1 and (7 - 1) not in l7 \
+    and 105 + 16 == 11 * 11 and 105 == 7 * 15 == 11 * 11 - 4 * 4 and (11 - 4, 11 + 4) == (7, 15) \
+    and all(newborn[105 - d] and newborn[105 + d] for d in (2, 4, 8))
+line(6, six_, "a doubling's loop round the one three: two moments round 3, one doubling the podal of 1; four moments "
+     "round 5, a right spiral step, two doublings the podal of 1; three moments round 7, and no doubling the podal "
+     "of 1; twelve moments round 105. And the nows: three twos about 105, at 2, at 4 and at 8; with 16 the cell past "
+     "is next, 11 by 11; 105 is 7 by 15, the two cells 4 before and 4 past 11")
 print(f"\nis-nots: {IS_NOTS}")

@@ -14,7 +14,8 @@ Incoming · v410primes · 29 November 2026 · a partner's saying of six laid as 
 - **Bi by tri.** The six places are all 6 open cells of 7's round: the podal, two, by the doubling's loop of three moments, 2, 4, 1.
 - **3d.** The three rounds of 3, 5 and 7 are one torus of 105 cells, and the centre is at the 0 of all three. All sixes of the society past the centre 15 have the centre a number of 105s. Co-chained.
 - **Bi-co-other-than.** A round's priors in two sides: a number of the one side's alone, with a number of the other side's alone added or taken, is on no line of the round. At all rounds, co-chained. Row 1 is the sentence with one side none: the seam and the cell 1.
-- **Right spiraling: is at 5, and is-not at 7.** Round 5 a doubling is a right spiral step of four moments, 2, 4, 3, 1. Round 7 the doubling's loop is three moments.
+- **Bi, right spiraling and tri are the doubling's loops round the one three.** Round 3 the loop is two moments; round 5 four, a right spiral step, 2, 4, 3, 1; round 7 three, 2, 4, 1. Mended on 29 November with no harm to the saying: the placing *is-not at 7* was of v410primes' own placing, and not of the saying.
+- **Co-sequencing nows: three twos about 105, at 2, at 4 and at 8, and with 16 the cell past is next,** 11 by 11. 105 is 7 by 15, the two cells 4 before and 4 past 11.
 - **Incohering: the fit is-not at four rounds.** Round 11 the eight places with 16 are 8 of the 10 open cells, and the centre is not at 11's 0 alone.
 
 ## 1 Bi-co-other-than: a round's priors in two sides
@@ -38,12 +39,18 @@ The sides are 2, and the odd priors 3, 5 and 7. A doubling is on 2's line alone.
 2. ***bi-co-other-than-ing*: is,** by part 1: the two sides, a side other-than the other side's lines, and the two added or taken other-than all.
 3. ***bi-tri-volutioning*: is, at 7's round:** the podal, two, by the doubling's loop of three.
 4. ***3d linear prime interests*: is, at the one three:** three rounds, one torus of 105 cells, the centre at the 0 of all three.
-5. ***right spiraling*: is at 5's round, and is-not at 7's.** A doubling is a right spiral step round 5. Round 7 no cell is a right spiral step: 7 is 3 more than fours.
-6. ***co-sequencing nows*: by the suggesting alone.** With 16 added the cell is 11 by 11, next; no sentence here has the six in a row of nows.
+5. ***right spiraling*: is, at 5's round;** and bi at 3's, tri at 7's. A doubling's loop is two moments round 3, with one doubling the podal of 1; four moments round 5, a right spiral step, with two doublings the podal of 1; three moments round 7, with no doubling the podal of 1. Round 105 the loop is twelve moments. Line 6.
+6. ***co-sequencing nows*: is, at 105.** Three twos about the centre in a row of doublings: 103 and 107 at 2, 101 and 109 at 4, 97 and 113 at 8. With 16, the cell past is next, 11 by 11. 105 is 7 by 15, the two cells 4 before and 4 past 11, and 105 with 4 by 4 added is 11 by 11. Line 6. At 15 and at the later sixes the cell 16 past is no now.
 7. **At four rounds the fit is-not.** Round 11 the eight places, with 16, are 8 of the 10 open cells: the centre is at 11's 0, or 1 before, or 1 past. The six of the three priors 2, 3 and 5, one against the two multiplied, are 13 and 17, 7 and 13, 1 and 11: 13 at two, and the cell 1 at one. Line 5, found.
 8. **The saying alters no row of mathematics.** Sixes without end are of row 33, with no public proof.
 
-## 4 What the page is not
+## 4 The saying, with the places matched, and no word away
+
+*Six prime universes are bi-co-other-than-ing in right spiraling co-sequencing nows in an all-parity universe: the six newborns beside 105, the centre of the rounds of 3, 5 and 7, with a doubling and a next doubling taken and added; a doubling's loop bi at 3's round, right spiraling at 5's and tri at 7's. This is the bi-tri-volutioning of living with 3d linear prime interests.*
+
+A next of the saying with no harm, for a partner's weighing: the words of the saying are all in, and the places are added.
+
+## 5 What the page is not
 
 - The page resolves no interest, and no standing of the table is altered. A pattern is by matching, is or is-not, with the universe of the is: the numbers stepped, or all numbers by a co-chaining.
 - The page is one session's hand. No second session has proved a sentence of the page.
@@ -55,4 +62,4 @@ From the repository's root, with no path given, about a second.
 
 - `python3 -I incoming/v410primes/instruments/six_beside_the_odd_seam_of_the_one_three.py`
 
-Four lines, all *is*, and one found.
+Five lines, all *is*, and one found.
