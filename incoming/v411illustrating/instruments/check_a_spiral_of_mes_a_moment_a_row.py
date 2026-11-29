@@ -153,15 +153,15 @@ def checks(root="."):
     say("is" if ok else "is-not", "me 1 of the spiral of 3 at moment 2, by the code's own frames: its prior +, and a + reaching it from me 3, other-than, is-not; "
         "its 12 a 0, its 10 a 0, its possibling along to me 2, and its next prior + as it was: a me with its own parity reaching it possibles a 0")
 
-    # 4 · the primes living: a spiral of p mes, at Exhibit ONE's opening and at all openings
+    # 4 · the newborns living: a newborn number of mes, at Exhibit ONE's opening and at all openings
     P = [p for p in range(2, 60) if all(p % q for q in range(2, p))]
     at_one = {p: its_round(ns, p, inverting(p)) for p in P}
     own["primes"] = at_one
     ok = all(at_one[p] == (2 if p == 2 else 4 * p) for p in P) and len(P) == 17
     table1 = re.findall(r"\*\*Number of selves: (\d+)\*\* · \*a\*: [^·]+· \*b\*: (\d+)", src)
     ok &= all(its_round(ns, int(n), inverting(int(n))) == int(b) for n, b in table1)
-    say("is" if ok else "is-not", f"the primes living, a spiral of p mes at Exhibit ONE's opening: at 2 mes a next of its parities at 2 moments, and at 3 to 59, the primes of the "
-        f"seventeen names, at 4 by p: {join([at_one[p] for p in P[1:6]])} and on to {at_one[59]}; Exhibit ONE's own table of a spiral, made by the code, row for row")
+    say("is" if ok else "is-not", f"the newborns living, a spiral of a newborn number of mes at Exhibit ONE's opening: at 2 mes a next of its parities at 2 moments, and at 3 to 59, the primes of the "
+        f"seventeen names, at 4 by the number: {join([at_one[p] for p in P[1:6]])} and on to {at_one[59]}; Exhibit ONE's own table of a spiral, made by the code, row for row")
 
     whole = {}
     for n in range(1, 9):

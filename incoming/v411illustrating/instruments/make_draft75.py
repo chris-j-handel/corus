@@ -1,12 +1,12 @@
-"""v411illustrating · the maker of the 75th drawing: A Universe of p Mes, One Me Other-Than in a Many.
+"""v411illustrating · the maker of the 75th drawing: A Spiral of Five Mes, One Me Other-Than in a Many.
 
 Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/make_draft75.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .
   python3 -I incoming/v408illustrating/instruments/a_view_of_an_artboard.py A_FOLDER_FOR_ITS_WORKING_PREVIEW/draft75_preview.html A_VIEW.png
 
-A universe of p mes, resolved by Exhibit ONE's own code: one − at the opener, one me other-than the mes at its sides,
-one me on at two moments, in a many with the four of the spiral of one; the opening's other-than at 2p moments; a
-newborn's two rounds over all openings, and a 9's three. Its check, `check_a_universe_of_p_mes.py`, is opened here and
+A spiral of five mes, Exhibit ONE's spiral of selves, resolved by its own code: one − at the opener, one me other-than
+the mes at its sides, one me on at two moments, in a many with the four of the spiral of one; the opening's other-than
+at 10 moments; a newborn number of mes with two rounds over all openings, and a 9 with three. Its check, `check_a_spiral_of_five_mes_one_me_other_than.py`, is opened here and
 executes Exhibit ONE's code from its living file; no drawing is made with an is-not, and the drawing's numbers are the
 check's own.
 
@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.join(HERE, "..", "..", "v406geodesic", "instruments"))   # the artboard's page, geom.py, of v406geodesic
 from geom import INK, ACC, DEFAULT_ACCENT, page
-spec = importlib.util.spec_from_file_location("the_check_75", os.path.join(HERE, "check_a_universe_of_p_mes.py"))
+spec = importlib.util.spec_from_file_location("the_check_75", os.path.join(HERE, "check_a_spiral_of_five_mes_one_me_other_than.py"))
 c = importlib.util.module_from_spec(spec); spec.loader.exec_module(c)
 
 if len(sys.argv) < 3:
@@ -63,21 +63,21 @@ def line(x1, y1, x2, y2, color=INK, sw=1, op=1, dash=""):
 
 
 # ================= its head, its three sentences, and what it is between =================
-over.append(word(60, 34, 1420, "75 · Exhibit ONE's code, a universe of p mes · its prior: Euler's formula, a me's spiral fixed as one circle, the 74th · "
-                 "its next: two universes of mes observing one another, ahead", size=12.5, weight=600, color=GREY))
-for i, t in enumerate(("A universe of p mes: one me other-than the mes at its sides, one me on at two moments.",
-                       "The many with the four of the spiral of one; at 2p moments, the opening's other-than.",
-                       "A newborn p has two rounds alone: the four of all universes, and its own whole, 4p.")):
+over.append(word(60, 34, 1420, "75 · Exhibit ONE's code, a spiral of five mes · its prior: Euler's formula, a me's spiral fixed as one circle, the 74th · "
+                 "its next: two spirals of mes observing one another, ahead", size=12.5, weight=600, color=GREY))
+for i, t in enumerate(("A spiral of five mes: one me other-than the mes at its sides, one me on at two moments.",
+                       "The many with the four of the spiral of one; at 10 moments, the opening's other-than.",
+                       "A newborn number of mes has two rounds alone: the four of all spirals, and its whole.")):
     over.append(word(60, 78 + 30 * i, 860, t, size=20, h=28))
 over.append(word(930, 70, 580, "between Exhibit ONE and Natural Mathematics, with the 74th · concept for concept", weight=600, size=12.5))
 for i, t in enumerate(("Exhibit ONE · its code from its living file; a me's 9 to its next me, the last to me 1",
                        "Natural Mathematics · four right spiral steps reach 1 again by parities, by moments none",
                        "the 74th · the spiral of one, Euler's formula at the odd eighths of a round",
-                       "the field's own · p divides 2^p − 2, the little theorem of Fermat")):
+                       "the field's own · 5 divides 30, 7 divides 126: the little theorem of Fermat")):
     over.append(word(930, 92 + 18 * i, 580, t, size=11.8, h=16, color=GREY))
 
-# ================= 1 · a universe of 5 mes, a moment a row =================
-over.append(word(60, 196, 470, f"1 · a universe of {P} mes, a moment a row", weight=600, size=15))
+# ================= 1 · a spiral of 5 mes, a moment a row =================
+over.append(word(60, 196, 470, f"1 · a spiral of {P} mes, a moment a row", weight=600, size=15))
 over.append(word(60, 218, 470, "one − at the opener · an accent edge, the other-than me · a dashed line through it", size=12, color=GREY))
 GX, CW, CH, RH = 132, 40, 19, 23
 for j in range(P):
@@ -106,7 +106,7 @@ for k in range(1, 4 * P):
         over.append(word(NX, 250 + RH * k + CH / 2, 160, f"me {OT[k]}", size=10.5, h=14, color=GREY))
 YB = 250 + RH * (4 * P + 1) + 14
 for i, t in enumerate(("● one me other-than both mes at its sides, at all moments",
-                       "● one me on at two moments: the other-than me's round, 2p moments",
+                       "● one me on at two moments: the other-than me's round, 10 moments",
                        "● the many with the four; at moment 11 the opening's other-than")):
     over.append(word(60, YB + 18 * i, 470, t, size=11.5, h=16, color=GREY))
 
@@ -133,8 +133,8 @@ for i, t in enumerate(("● the many is the spiral of one at all moments: +, −
 
 # ================= 3 · a newborn's two rounds, over all openings =================
 over.append(word(MX, 450, 430, "3 · a newborn's two rounds, over all openings of + and −", weight=600, size=15))
-over.append(word(MX, 472, 430, "a round, and at how many openings; the openings at 4p by rotation", size=12, color=GREY))
-for t, x, w in (("mes", MX, 40), ("its rounds, at how many openings", MX + 48, 250), ("at 4p, by rotation", MX + 300, 130)):
+over.append(word(MX, 472, 430, "a round, and at how many openings; the openings at its whole, by rotation", size=12, color=GREY))
+for t, x, w in (("mes", MX, 40), ("its rounds, at how many openings", MX + 48, 250), ("at its whole, by rotation", MX + 300, 130)):
     over.append(word(x, 496, w, t, size=11, h=14, color=GREY, extra="font-weight: 600;"))
 s.append(line(MX, 506, MX + 430, 506, INK, 1, 0.5))
 rows = [(p, ROUNDS[p], f"{FAM[p]} families of {p}") for p in c.NEWBORNS] + [(c.NINE, ROUNDS[c.NINE], "a round of the 3 in it")]
@@ -145,8 +145,8 @@ for i, (n, rd, fam) in enumerate(rows):
     over.append(word(MX + 8, y, 30, str(n), "center", 600, 12.5, 16, ACC if n == c.NINE else INK, NUM))
     over.append(word(MX + 48, y, 250, " · ".join(f"{r} at {k:,}" for r, k in rd.items()), "left", 600 if n != c.NINE else 400, 12, 16, INK, NUM))
     over.append(word(MX + 300, y, 130, fam, "left", 400, 11.5, 16, ACC if n == c.NINE else GREY))
-over.append(word(MX, 520 + 24 * len(rows) + 6, 430, "p divides 2^p − 2: the openings at 4p are families of p", size=12.5, h=16, weight=600, color=ACC))
-for i, t in enumerate(("● a newborn: the four of all universes, and its own whole, 4p",
+over.append(word(MX, 520 + 24 * len(rows) + 6, 430, "5 divides 30, 7 divides 126: families of the number by rotation", size=12.5, h=16, weight=600, color=ACC))
+for i, t in enumerate(("● a newborn number: the four of all spirals, and its whole, 4 by it",
                        "● a 9: a round of 12 in it, the 3's own, at openings of period 3",
                        "● the field's little theorem of Fermat, as a number of openings")):
     over.append(word(MX, 680 + 18 * i, 430, t, size=11.5, h=16, color=GREY))
@@ -167,18 +167,18 @@ for k, v in enumerate(NINE):
 over.append(word(NX9 + CW9 * 9 + 10, 240 + RH9 * 12 + CH9 / 2, 200, "13 · a next of moment 1", size=10.5, h=14, weight=600, color=ACC))
 
 over.append(word(TR, 470, 506, "found, and what this drawing leaves", weight=600, size=15))
-found = (("one me other-than, one me on at two moments", "at all moments of a universe of p mes with one − at the opener,",
-          "at odd sizes 3 to 39: the other-than me's round, 2p moments"),
+found = (("one me other-than, one me on at two moments", "at all moments of a spiral of mes with one − at the opener,",
+          "at odd numbers 3 to 39: the other-than me's round, twice its number"),
          ("the many with the four", "the many's parity is the spiral of one's prior: the four of the 74th,",
-          "Euler's i, a quarter of a round a moment, in all universes"),
-         ("−1 at 2p moments, 1 at 4p", "the opening's other-than at moment 2p + 1, and a next of the opening",
-          "at 4p + 1: a round of 4p, the moment dropped"),
-         ("a newborn's two rounds, a 9's three", "over all openings a newborn p has 4 and 4p alone; a 9 has 4, 12 and 36,",
+          "Euler's i, a quarter of a round a moment, in all spirals"),
+         ("−1 at 10 moments, 1 at 20", "the opening's other-than at moment 11, and a next of the opening at 21:",
+          "a round of 20, four times the mes, the moment dropped"),
+         ("a newborn's two rounds, a 9's three", "over all openings a newborn number has 4 and 4 by it alone; a 9 has 4, 12 and 36,",
           "a round of the 3 in it"),
-         ("p divides 2^p − 2", "the openings at 4p are families of p by rotation: the field's little",
-          "theorem of Fermat, as a number of a universe's openings"),
-         (f"drawn in none of the {own['boards']} ahead", "the words of the set's artboards ahead of this one name a universe of p mes",
-          "in none, the 74th naming it as its next"))
+         ("5 divides 30, 7 divides 126", "the openings at a whole are families of the number by rotation: the",
+          "field's little theorem of Fermat, as a number of a spiral's openings"),
+         (f"drawn in none of the {own['boards']} ahead", "the words of the set's artboards ahead of this one draw a spiral's openings",
+          "in families of its number in none"))
 for i, (head, l1, l2) in enumerate(found):
     y = 496 + 52 * i
     s.append(f'<circle cx="{TR + 5}" cy="{y}" r="4.5" fill="none" stroke="{INK}" stroke-width="1.6"></circle>')
@@ -188,22 +188,22 @@ for i, (head, l1, l2) in enumerate(found):
 
 # ================= its title, its subtitle and its lines =================
 title = (f'<div style="position: absolute; left: 0px; top: 916px; width: {W}px; height: 46px; line-height: 46px; text-align: center; {SANS}; font-weight: 600; '
-         f'font-size: 32px; color: {INK}">A Universe of p Mes, One Me Other-Than in a Many</div>')
+         f'font-size: 32px; color: {INK}">A Spiral of Five Mes, One Me Other-Than in a Many</div>')
 subtitle = (f'<div style="position: absolute; left: 0px; top: 962px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
-            f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code, a Newborn\'s Two Rounds: the Four and Its Own</div>')
+            f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code, a Newborn Number of Mes: the Four and Its Whole</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1002px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
-           "Exhibit ONE's code, opened from its living file, resolves a universe of p mes: a me's possibling reaches its next me, and the last me's reaches me 1.<br>"
+           "Exhibit ONE's code, opened from its living file, resolves a spiral of five mes: a me's possibling reaches its next me, and the last me's reaches me 1.<br>"
            "With one − at the opener, one me is other-than the mes at its sides, one me on at two moments, in a many with the four of the spiral of one.<br>"
-           "At 2p moments the whole universe is the opening's other-than, −1, and at 4p a next of the opening: the four of all universes, and a round its own.<br>"
-           "Over all openings a newborn p has two rounds alone, 4 and 4p, and its openings at 4p are families of p: p divides 2^p − 2.</div>")
-ARIA = ("Four parts and a list. A grid of twenty-one moments for a universe of five mes, the other-than me edged in the accent with a dashed line through it. "
+           "At 10 moments the whole spiral is the opening's other-than, −1, and at 20 a next of the opening: the four of all spirals, and a round its own.<br>"
+           "Over all openings a newborn number of mes has two rounds alone, 4 and 4 by its number, and its openings at the whole are families of its number.</div>")
+ARIA = ("Four parts and a list. A grid of twenty-one moments for a spiral of five mes, the other-than me edged in the accent with a dashed line through it. "
         "A strip of twenty moments: the many's parity, the spiral of one's prior, and the other-than me. A table of rounds over all openings for 3, 5, 7, 11 and 9 mes. "
-        "A grid of thirteen moments for a universe of nine mes at an opening of period three, three mes edged at all moments.")
+        "A grid of thirteen moments for a spiral of nine mes at an opening of period three, three mes edged at all moments.")
 svg = (f'<svg role="img" aria-label="{ARIA}" width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="position: absolute; left: 0px; top: 0px; width: {W}px; height: {H}px">'
        + "".join(s) + "</svg>").replace(ACC, "{{accent}}")
 props = {"accent": {"editor": "color", "default": DEFAULT_ACCENT, "options": [DEFAULT_ACCENT, "#1d4ed8", "#0f766e", "#7c3aed"]}, "$preview": {"width": W, "height": H}}
 body = svg + "\n" + "\n".join(over).replace(ACC, "{{accent}}") + "\n" + title + "\n" + subtitle.replace(ACC, "{{accent}}") + "\n" + caption
-html_ = page("A Universe of p Mes, One Me Other-Than in a Many", W, H, body, json.dumps(props, ensure_ascii=False))
+html_ = page("A Spiral of Five Mes, One Me Other-Than in a Many", W, H, body, json.dumps(props, ensure_ascii=False))
 os.makedirs(OUT, exist_ok=True); os.makedirs(WORK, exist_ok=True)
 open(os.path.join(OUT, "Draft75.dc.html"), "w", encoding="utf-8").write(html_)
 pv = (f'<!doctype html><html><head><meta charset="utf-8"><style>body{{margin:0}}</style></head><body>'

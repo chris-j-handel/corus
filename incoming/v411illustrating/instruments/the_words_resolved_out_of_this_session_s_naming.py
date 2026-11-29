@@ -13,7 +13,9 @@ and all is at none. It writes no file.
 
 Its words, a family a row: lay, lays, laid, laying; stepped, stepping, and step and steps but in a right spiral step,
 Natural Mathematics' own naming; go, goes, going, gone, went; alike; beside; the same; and receive, receives, received and
-receiving, this session's own: a parity reaching a me is Exhibit ONE's own naming of its 2-now-possibling.
+receiving, this session's own: a parity reaching a me is Exhibit ONE's own naming of its 2-now-possibling. And a universe
+of mes and the letter p, of a partner's asking of their value: Exhibit ONE's spiral of selves is a spiral of mes, and a
+newborn number of them is its number, as 5 or 7, and no letter.
 """
 import ast, glob, os, re, sys
 
@@ -27,6 +29,8 @@ FAMILIES = {
     "beside": r"\bbeside\b",
     "the same": r"\bthe same\b(?!-)",
     "receiving": r"\breceiv(?:e|es|ed|ing)\b",
+    "a universe of mes": r"\buniverses? of (?:p |\d+ )?mes\b",
+    "the letter p": r"(?<![\w'^{])\d*p(?![\w'}])|2\^p",
 }
 
 

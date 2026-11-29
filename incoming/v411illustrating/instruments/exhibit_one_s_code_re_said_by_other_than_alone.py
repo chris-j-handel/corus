@@ -16,7 +16,7 @@ It writes no file.
 What is executed here, a line apiece:
   1  The code's comparisons, as code: of its observing names alone, and of a name.
   2  The code re-said: its observing by one question, other-than, is-or-is-not; its comparison of a name as it is.
-  3  The re-said code with the living code: spirals of 1 to 10 mes at all openings, and two universes of mes
+  3  The re-said code with the living code: spirals of 1 to 10 mes at all openings, and two spirals of mes
      observing one another, at newborns 2 to 13, three ways; the two codes' moments other-than at no moment.
   4  Its same-existing names, same-named: in no comparison of the observing; 4 a parity's name, by which a parity is
      under its name and found; and 16-next-same-existing, the society's next, from all the mes' other-than-ings at a
@@ -147,7 +147,7 @@ def both_step(soc, routes, moments):
     return moments if key(a) == key(b) else None
 
 
-def two_universes(p, q, way):
+def two_spirals(p, q, way):
     one_minus = lambda n: tuple(-1 if i == 0 else 1 for i in range(n))
     sa, ra = spiral(p, one_minus(p), "A")
     sb, rb = spiral(q, one_minus(q), "B")
@@ -172,11 +172,11 @@ WAYS = ("side by side", "one observing", "both observing")
 stepped2, ways, other2 = 0, 0, 0
 for p, q in itertools.permutations(newborns, 2):
     for way in WAYS:
-        m = both_step(*two_universes(p, q, way), 4 * p * q + 2 * (p + q))
+        m = both_step(*two_spirals(p, q, way), 4 * p * q + 2 * (p + q))
         ways += 1
         stepped2 += m or 0
         other2 += m is None
-say(other2 == 0, f"two universes of mes observing one another, newborns 2 to 13, {ways} ways, {stepped2:,} moments: other-than at no moment")
+say(other2 == 0, f"two spirals of mes observing one another, newborns 2 to 13, {ways} ways, {stepped2:,} moments: other-than at no moment")
 
 # ---- 4 ---------------------------------------------------------------------------------------------------------------
 print("4 · Its same-existing names, same-named:")
@@ -208,7 +208,7 @@ def as_a_set(soc):
 
 
 laid, other3 = 0, 0
-for soc, routes in [spiral(5, (-1, 1, -1, 1, -1), "A"), spiral(7, (-1, 1, 1, 1, 1, 1, 1), "A")] + [two_universes(3, 5, w) for w in WAYS]:
+for soc, routes in [spiral(5, (-1, 1, -1, 1, -1), "A"), spiral(7, (-1, 1, 1, 1, 1, 1, 1), "A")] + [two_spirals(3, 5, w) for w in WAYS]:
     for _ in range(60):
         nxt = LIVING["_17_next_existing"](soc, routes)
         other3 += as_a_set(nxt) != as_a_set(by_hand(soc, routes))
