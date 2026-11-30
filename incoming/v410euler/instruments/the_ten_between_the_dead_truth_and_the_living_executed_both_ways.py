@@ -47,6 +47,16 @@ sides: a line is of one side, and the between names the fixing.
     and 15 alone; along a me's bi-couplings it shares its co-possibling and returns a new me now and next; a me alone
     inverts; one odd and one even bi-coupled invert their all-parity a moment, two of a kind not; the code's three
     functions at the names 1, 9 and 17, a me with the all-parity of 7 or 15 its prior; 15 is 3 times 5.
+13  The new me resolved, by a partner's is of 18:10: two spirals bi-coupled invert all their mes a moment, so their
+    all-parity is -1 to their number of mes, the formula at whole turns; a spiral alone of an odd number never; 17's
+    podals within 1 to 16, one odd and one even all, a new me of 17 mes; the next scale along a chain; a me with three
+    bi-couplings at equal openings, mes staying.
+14  Changing and accounting dissolved, by a partner's directions of 30 November at v408natural, at the ten's row of pi
+    and e: the Equilibria Registry's ten are the ten at Euler; a parity a direction, compared at 7 and 15, its other-than
+    its turn by pi; a me's moment a state and a flow both, the parities of a turn summing to the identity's 0.
+15  At v408chain's asking: the Co-Chaining Logic Registry's 621, state-flow-state and flow-state-flow at a me in
+    Exhibit ONE's code; and a two by a three and a three by two, a spiral of three and of two carried as a six of a me's
+    other-thans at all moments, bi-inversioning, the math side's T104.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -587,5 +597,266 @@ say(len(threes) == 17 and sorted(k_ for k_, v in threes.items() if v == 'co-bi-t
 is_prime = lambda n_: n_ > 1 and all(n_ % d for d in range(2, int(n_ ** 0.5) + 1))
 say(is_prime(7) and is_prime(17) and not is_prime(15) and 3 * 5 == 15 and next_of['π'] == now_of['π'] + 8,
     'trimmed: 7 and 17 are primes, and 15 is 3 times 5; as names, 15 is 7 eight up, its next, observing now and observing next')
+
+# ---- 13 ------------------------------------------------------------------------------------------------------------
+print('13 · The new me resolved, by a partner\'s *is. this is resolving continue this* of 18:10:')
+
+
+def society(sizes, links, minus):
+    st, route = {}, {}
+    for tag, n_ in sizes.items():
+        for i_ in range(1, n_ + 1):
+            st[(tag, i_)] = ([('s', -1 if (tag, i_) in minus else 1)], [])
+            route[((tag, i_), 9)] = (tag, i_ % n_ + 1)
+    for (x, sx), (y, sy) in links:
+        route[(x, sx)] = y
+        route[(y, sy)] = x
+    return st, route
+
+
+def from_its_same_existing(st, route):
+    seen = set()
+    while frozen(st) not in seen:
+        seen.add(frozen(st))
+        st = _17_next_existing(st, route)
+    return st, route
+
+
+def all_inverting(st, route, moments=4):
+    ok_, alls = True, []
+    for _ in range(moments):
+        alls.append(math.prod(dict(v[0])['s'] for v in st.values()))
+        n2 = _17_next_existing(st, route)
+        ok_ &= all(dict(n2[k_][0])['s'] == -dict(st[k_][0])['s'] for k_ in st)
+        st = n2
+    return ok_, alls
+
+
+ACROSS = [((('A', 1), 10), (('B', 1), 10))]
+inv_ok, count_ok, tried_ = True, True, 0
+for lo, hi in itertools.combinations(range(1, 13), 2):
+    for a in range(1, lo + 1):
+        for b in range(1, hi + 1):
+            st, route = from_its_same_existing(*society({'A': lo, 'B': hi}, ACROSS, {('A', a), ('B', b)}))
+            ok_, alls = all_inverting(st, route)
+            tried_ += 1
+            inv_ok &= ok_
+            count_ok &= all(alls[t] == (-1) ** (lo + hi) * alls[t - 1] for t in range(1, 4))
+say(inv_ok and count_ok,
+    f'why one odd and one even: at two spirals bi-coupled me 1 with me 1, both observing, from all {tried_:,} locations of the pairs 1 to 12, '
+    'from the state\'s same-existing after changing all their mes invert at all moments, at 7 or at 15, none staying; so their all-parity a '
+    'moment is −1 to their number of mes, inverting at an odd number and given at an even: one odd and one even are an odd number, two odd or two '
+    'even an even number')
+def period_of(st, route):
+    first, m_ = frozen(st), 0
+    while True:
+        st, m_ = _17_next_existing(st, route), m_ + 1
+        if frozen(st) == first:
+            return m_
+
+
+alone_counts, alone_flipping = {}, 0
+for n_ in range(1, 10):
+    alone_counts[n_] = 0
+    for o in itertools.product((1, -1), repeat=n_):
+        st, route = from_its_same_existing(*society({'A': n_}, [], {('A', i_ + 1) for i_ in range(n_) if o[i_] < 0}))
+        alone_counts[n_] += all_inverting(st, route)[0]
+        alls = all_inverting(st, route, period_of(st, route) + 1)[1]
+        alone_flipping += all(alls[t] == -alls[t - 1] for t in range(1, len(alls)))
+say(all(alone_counts[n_] == (0 if n_ % 2 else 2) for n_ in alone_counts) and alone_flipping == 0,
+    'a spiral alone, 1 to 9 mes, all openings: of an odd number, at no opening do all its mes invert a moment, and of an even number at its two '
+    'openings of alternating parities alone; and at no opening does its all-parity invert at all moments of its same-existing after changing: '
+    'the bi-coupling makes all mes invert, and a new me needs it')
+podal_line = ('With 9 less, a podal within 1 to 8, and with 17 less, a podal within 1 to 16, eight ends of four moments are their own set, '
+              'an odd end with an even end each pair, and within each four-cycling each possibling podals to an observing, now-possibling next-observing.')
+s17_ok, s17_tried = podal_line in nn, 0
+for k_ in range(1, 9):
+    for a in range(1, k_ + 1):
+        for b in range(1, 17 - k_ + 1):
+            st, route = from_its_same_existing(*society({'A': k_, 'B': 17 - k_}, ACROSS, {('A', a), ('B', b)}))
+            ok_, alls = all_inverting(st, route)
+            s17_tried += 1
+            s17_ok &= ok_ and (k_ % 2) != ((17 - k_) % 2) and all(alls[t] == -alls[t - 1] for t in range(1, 4))
+s17_ok &= {17 - 10, 17 - 2} == {7, 15}
+say(s17_ok,
+    f'a new me 17: 17\'s podals within 1 to 16, 1 and 16 to 8 and 9, are one odd and one even all, Natural Naming 3.4\'s *an odd end with an even end '
+    f'each pair*; bi-coupled, from all {s17_tried} of their locations, all their mes invert and the all-parity of their 17 mes inverts at all moments, a new me of '
+    f'17; and with 17 less, 7-now-observing is 10-next-co-possibling\'s podal and 15-next-observing 2-now-possibling\'s, *each possibling podals to an observing*')
+CHAIN = [((('A', 1), 10), (('B', 1), 10)), ((('B', 2), 10), (('C', 1), 10))]
+chain_ok, chain_tried = True, 0
+for la, lb, lc in itertools.product(range(1, 6), range(2, 6), range(1, 6)):
+    for a in range(1, la + 1):
+        for b in range(1, lb + 1):
+            for c_ in range(1, lc + 1):
+                st, route = from_its_same_existing(*society({'A': la, 'B': lb, 'C': lc}, CHAIN, {('A', a), ('B', b), ('C', c_)}))
+                ok_, alls = all_inverting(st, route)
+                chain_tried += 1
+                chain_ok &= ok_ and all(alls[t] == (-1) ** (la + lb + lc) * alls[t - 1] for t in range(1, 4))
+say(chain_ok,
+    f'the next scale, along a chain: a pair\'s me 2 of B bi-coupled across with a third spiral\'s me 1, from all {chain_tried:,} locations of 1 to 5 mes '
+    'apiece: all mes invert at all moments, and the all-parity is −1 to the number of mes: a new me, an odd number, with an even spiral is a new me, '
+    'and with an odd spiral none, *the odd and the even* again')
+STAR = [((('A', 1), 10), (('B', 1), 10)), ((('B', 1), 6), (('C', 1), 10))]
+star_staying, star_tried = [], 0
+for la, lb, lc in itertools.product(range(1, 5), repeat=3):
+    for a in range(1, la + 1):
+        for b in range(1, lb + 1):
+            for c_ in range(1, lc + 1):
+                st, route = from_its_same_existing(*society({'A': la, 'B': lb, 'C': lc}, STAR, {('A', a), ('B', b), ('C', c_)}))
+                star_tried += 1
+                if not all_inverting(st, route)[0]:
+                    star_staying.append(((la, lb, lc), (a, b, c_)))
+say(star_staying and all(z[0] == (z[0][0],) * 3 and z[1] == (z[1][0],) * 3 for z in star_staying),
+    f'found, a me with three bi-couplings, B\'s me 1 across with A\'s and with C\'s: of {star_tried:,} locations of 1 to 4 mes apiece, at {len(star_staying)} '
+    f'mes stay, and all {len(star_staying)} are three spirals of one number with their − at one place: the new me is carried along a chain, a me bi-coupled once across')
+e_ipi = exp(1j * PI)
+say(abs(e_ipi + 1) < 1e-12 and all(abs(e_ipi ** n_ - (-1) ** n_) < 1e-9 for n_ in range(0, 18)),
+    'the dead truth, in the math side\'s own words: e^(iπ) = −1 by the series, and e^(iπn) = (e^(iπ))^n = (−1)^n at n = 0 to 17, the formula at whole turns (T43, T63): an odd n −1, an even n 1')
+
+# ---- 14 ------------------------------------------------------------------------------------------------------------
+print('14 · Changing and accounting dissolved, by a partner\'s directions of 30 November at v408natural, *changing is dissolved as there '
+      'is nothing that can be described without an orientation aiming direction in unrelationing space* and *accounting. dissolve this word '
+      'as equilibria.*, at the ten\'s row of π and e:')
+x28_raw = living('Exhibit_TWENTY-EIGHT_Equilibria_Registry')
+x28, ni = bare(x28_raw), bare(living('Natural_Intelligence'))
+blocks = re.findall(r'- \*\*(\w+)\*\*\n  - \*a\* [^\n]*\n  - \*b\* ([^\n]*)', x28_raw[x28_raw.index('## 3.3 '):x28_raw.index('## 3.4 ')])
+seated = []
+for _, b_ in blocks:
+    for part in b_.split('; '):
+        m_ = re.match(r'(.*?), with (\d+) · (\d+)$', part.strip())
+        for fixing in m_.group(1).split(' and '):
+            seated.append((fixing.replace(' fixing ', ' fixed '), int(m_.group(2)), int(m_.group(3))))
+ours = [(u, int(a_.split('-')[0]), int(b2.split('-')[0])) for _, u, a_, b2, _ in TEN]
+differ = [(x, y) for x, y in zip(seated, ours) if x != y]
+older = sorted(re.sub(r'^Exhibit_[A-Z-]+_|_v\d+\w*\.md$', '', os.path.basename(f_)).replace('_', ' ')
+               for f_ in glob.glob(os.path.join(R, '*_v*.md')) if 'an observing fixing from behind' in bare(open(f_, encoding='utf-8').read()))
+say('Each conception of equilibria a self proposes fixes a changing unchangeable by one of ten ways' in x28
+    and len(seated) == 10 and differ == [(('an observing fixed from behind', 2, 10), ('a coming fixed from behind', 2, 10))]
+    and 'a coming fixed from behind' in nn and 'an observing fixing from behind' not in nn
+    and older == ['Co-Chaining Logic Registry', 'Equilibria Registry', 'Natural Illustrating', 'Natural Philosophy', 'Natural Physics',
+                  'Resolving the Hard Problem Registry'],
+    'the Equilibria Registry\'s ten are the ten at Euler, by Natural Naming 4.9\'s one seating, *Each conception of equilibria a self proposes '
+    'fixes a changing unchangeable by one of ten ways*: nine word for word at their names, fixing for fixed; at 2 and 10 the registry\'s *an '
+    'observing fixing from behind*, where Natural Naming 4.9 alone has *a coming fixed from behind*, v412pvnp\'s found; the older wording is '
+    f'at {len(older)} living files: ' + ', '.join(older))
+dirs_ok = ('A self\'s parity is the self\'s changing direction relative to a now-existing thing within the self\'s me.' in ni
+           and '+ and − are two changing directions, and a 0 is a between of them.' in ni)
+grid = [k_ * 2 * PI / 96 for k_ in range(97)]
+dirs_ok &= all(abs(abs(exp(1j * th)) - 1) < 1e-12 and abs(exp(1j * (th + PI)) + exp(1j * th)) < 1e-12 for th in grid)
+for n_ in range(1, 10):
+    for o in itertools.product((1, -1), repeat=n_):
+        pr, ps = spiral(o, 2 * n_ + 4)
+        dirs_ok &= all(pr[m + 1][k_] in (pr[m][k_], -pr[m][k_]) for m in range(2 * n_ + 3) for k_ in range(n_))
+say(dirs_ok,
+    'changing dissolved, a direction saying it, at the row of π, *a parity fixed as a magnitude*: Natural Intelligence\'s *A self\'s parity is '
+    'the self\'s changing direction relative to a now-existing thing within the self\'s me.* and *+ and − are two changing directions, and a 0 '
+    'is a between of them.*; at Exhibit ONE\'s code a me\'s next is its direction or its other-than, and two directions are compared at 7 and 15 '
+    'alone, part 12; at the formula a direction at all angles has magnitude 1, and its other-than is its turn by π: what a changing says, a '
+    'direction other-than its prior says, π the magnitude')
+f1 = next(f_ for f_ in ast.walk(tree) if isinstance(f_, ast.FunctionDef) and f_.name == '_1_now_existing')
+rets = [r_ for r_ in ast.walk(f1) if isinstance(r_, ast.Return)]
+acct_ok = ('A state accounting and a flow accounting each omit one side.' in x28 and 'Separated, state and flow are not possibly existing' in x28
+           and [a_.arg for a_ in f1.args.args] == ['_3_now_co_observing', '_2_now_possibling']
+           and len(rets) == 1 and ast.unparse(rets[0].value) == '(_10_next_co_possibling, list(_11_next_co_observing.items()))')
+for n_ in range(1, 10):
+    for o in itertools.product((1, -1), repeat=n_):
+        pr, ps = spiral(o, 2 * n_ + 6)
+        acct_ok &= all(ps[m][k_] in (0, -pr[m][k_]) for m in range(1, 2 * n_ + 6) for k_ in range(n_))
+        acct_ok &= all(sum(pr[m]) + sum(pr[m + 2]) == 0 for m in range(2 * n_ + 4))
+for lo, hi in ((3, 4), (5, 2), (7, 10), (1, 16)):
+    for a in range(1, lo + 1):
+        for b in range(1, hi + 1):
+            st, route = from_its_same_existing(*society({'A': lo, 'B': hi}, ACROSS, {('A', a), ('B', b)}))
+            for _ in range(3):
+                n2 = _17_next_existing(st, route)
+                acct_ok &= sum(dict(v[0])['s'] for v in st.values()) + sum(dict(v[0])['s'] for v in n2.values()) == 0
+                st = n2
+h_ = 1e-6
+acct_ok &= all(abs((exp(1j * (th + h_)) - exp(1j * (th - h_))) / (2 * h_) - 1j * exp(1j * th)) < 1e-8 for th in grid)
+acct_ok &= all(abs(sum(exp(1j * (th + 2 * PI * j_ / n_)) for j_ in range(n_))) < 1e-12 for n_ in range(2, 13) for th in grid[:12])
+say(acct_ok,
+    'accounting dissolved as equilibria, at the row of e, *a rate fixed as a value*: the Equilibria Registry\'s *A state accounting and a flow '
+    'accounting each omit one side.* and *Separated, state and flow are not possibly existing*; at Exhibit ONE\'s code a me\'s moment is both, a '
+    'state and a flow reaching it in, 3-now-co-observing and 2-now-possibling, a flow and a state out, 10-next-co-possibling and 11-next-co-observing, '
+    'its flow a 0 or its prior\'s other-than; the parities of a spiral two moments apart sum to 0, and of two spirals bi-coupled a moment apart: '
+    'a me and its other-than one at a time, the identity\'s 0, and no still is conserved; at the formula the rate is the value turned a quarter, '
+    'across it, and the directions of a turn sum to 0')
+
+# ---- 15 ------------------------------------------------------------------------------------------------------------
+print('15 · At v408chain\'s asking, the Co-Chaining Logic Registry\'s 621 and a partner\'s *two-by-three and three-by-two bi-inversioning of '
+      'geodesic paths*, at the identity\'s two other-thans:')
+s621 = 'Changing geodesically, one and then the other and bothbothing, has both, one at a time, state-flow-state and flow-state-flow, one and then the other: a parity travels through a 0, not-changing, while parities travel through, bi-inversioning-co-recursioning up and down numbers, step 333.'
+threes_ok, kinds = s621 in x30, set()
+for n_ in range(1, 10):
+    for o in itertools.product((1, -1), repeat=n_):
+        pr, ps = spiral(o, 2 * n_ + 6)
+        for m in range(1, 2 * n_ + 4):
+            for k_ in range(n_):
+                s_, f_, s2 = pr[m][k_], ps[m][k_], pr[m + 1][k_]
+                threes_ok &= (s_, f_, s2) in ((s_, 0, s_), (s_, -s_, -s_))
+                kinds.add('through a 0' if f_ == 0 else 'its other-than')
+                reach = ps[m - 1][k_ - 1]
+                threes_ok &= s2 == (reach if reach else -s_) and ps[m + 1][k_] in (0, -s2)
+say(threes_ok and kinds == {'through a 0', 'its other-than'},
+    'the Co-Chaining Logic Registry\'s 621, its two threes at a me, by Exhibit ONE\'s code, all openings of spirals of 1 to 9 selves: state-flow-state is a parity, a 0 and the '
+    'parity, *a parity travels through a 0, not-changing*, or a parity, its other-than and its other-than; flow-state-flow is the flow reaching '
+    'it, its state, the parity reaching it if one does, and its own flow, a 0 or its other-than, *parities travel through*; both occur, one '
+    'and then the other')
+
+
+def alternating(a_, k_):
+    return [x * (-1) ** j_ for x in a_ for j_ in range(k_)]
+
+
+def grouped(x, k_, off):
+    n_ = len(x)
+    return [[x[(off + g * k_ + j_) % n_] for j_ in range(k_)] for g in range(n_ // k_)]
+
+
+carry_ok = True
+for k_, n_ in ((2, 3), (3, 2), (2, 4), (3, 3), (4, 2), (5, 2)):
+    for a in itertools.product((1, -1), repeat=n_):
+        pr, _ = spiral(alternating(a, k_), 4 * k_ * n_ + 2)
+        cpr, _ = spiral(a, 4 * n_ + 2)
+        for m in range(4 * k_ * n_ + 2):
+            offs = [off for off in range(k_) if all(all(g[j_] == g[0] * (-1) ** j_ for j_ in range(k_)) for g in grouped(list(pr[m]), k_, off))]
+            carry_ok &= bool(offs)
+        for j2 in range(2 * n_ + 1):
+            want = alternating(cpr[2 * j2], k_)
+            carry_ok &= list(pr[2 * k_ * j2]) == (want if k_ % 2 or j2 % 2 == 0 else [-x for x in want])
+for a in itertools.product((1, -1), repeat=3):
+    pr, _ = spiral(alternating(a, 2), 6)
+    carry_ok &= [g[0] for g in grouped(list(pr[2]), 2, 1)] == [-x for x in a]
+for a in itertools.product((1, -1), repeat=2):
+    pr, _ = spiral(alternating(a, 3), 6)
+    carry_ok &= [g[0] for g in grouped(list(pr[2]), 3, 1)] == [-x for x in a]
+say(carry_ok,
+    'the two-by-three and the three-by-two at the identity\'s two other-thans, by Exhibit ONE\'s code, all openings: a spiral of three carried '
+    'as a six of pairs, a me and its other-than, and a spiral of two as a six of threes, a me, its other-than and the me, at all moments groups of '
+    'that form; two moments on, the groups one place on and their firsts inverted, *bi-inversioning*; and so a spiral of 4 by 2, 3 by 3, 2 by 4 and '
+    '2 by 5; at 2kj moments of the k by n, the n\'s 2j moments, as they are at k odd, and at k even read from their other-thans at j odd: the '
+    'three-by-two carries the two\'s −1 in six moments, and the two-by-three holds the three\'s −1 inside its pairs at four, its groups read from their other-thans (T104)')
+
+t104_ok = True
+for k_ in range(1, 6):
+    for n_ in range(1, 6):
+        for a in (itertools.product((1, -1, 2, 3), repeat=n_) if n_ <= 3 else [tuple(range(1, n_ + 1))]):
+            x = alternating(a, k_)
+            sh = lambda v: [v[-1]] + list(v[:-1])
+            msh = lambda v: [-y for y in sh(v)]
+            y = x
+            for _ in range(k_):
+                y = sh(y)
+            t104_ok &= y == alternating(sh(list(a)), k_)
+            t104_ok &= all([msh(x)[(1 + g * k_ + j_) % (k_ * n_)] for j_ in range(k_)] == [-a[g] * (-1) ** j_ for j_ in range(k_)] for g in range(n_))
+            for j2 in range(4):
+                y, z = x, list(a)
+                for _ in range(k_ * j2):
+                    y = msh(y)
+                for _ in range(j2):
+                    z = msh(z)
+                t104_ok &= y == [(-1) ** ((k_ + 1) * j2) * v for v in alternating(z, k_)]
+say(t104_ok, 'the dead truth, in the math side\'s own words, by numbers at k and n from 1 to 5: S_(kn)^k·F_k = F_k·Sₙ, −S_(kn)·F_k(a) groups one place '
+    'on with firsts −a, and (−S_(kn))^(kj)·F_k = (−1)^((k+1)j)·F_k·(−Sₙ)^j (T104)')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
