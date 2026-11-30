@@ -6,7 +6,7 @@ Usage, from the repository's root:
 
 A me's now at 7 and at 15 in Exhibit ONE's code, as small figures with the code's lines; the bi-coupling mes
 of the 5 and the 4, the 5 and the 7, and the 4 and the 6 at the two, and the pair's me-now a moment; the pairs of 1 to
-12 by their bi-coupling mes' other-thans as a triangle; and a partner's saying re-said. Its check,
+12 by their bi-coupling mes' other-thans as a triangle; and a partner's re-saying of 18:10 with its words in the code. Its check,
 `check_a_new_me_17_other_thans_at_7_and_15_one_odd_and_one_even.py`, is opened here and executes Exhibit ONE's code
 from its living file; no drawing is made with an is-not, and its numbers are the check's own.
 
@@ -81,9 +81,9 @@ for i, t in enumerate(("At a me's now the code has other-thans at 7 or at 15: th
                        "Together a new me 17 a moment; two odd have them at 7 alone, two even at 15: none.")):
     over.append(word(60, 78 + 30 * i, 880, t, size=20, h=28))
 over.append(word(960, 62, 550, "concept for concept, between", weight=600, size=12.5))
-for i, t in enumerate(("a partner's saying · the odd and the even, other-thans at 7 and 15, a new me 17",
+for i, t in enumerate(("a partner's sayings · the odd and the even, other-thans at 7 and 15, observing now and next",
                        "Exhibit ONE · 7-now-observing and 15-next-observing, its two tri names",
-                       "Exhibit ONE · 17-next-existing, existing, a next 1",
+                       "Exhibit ONE · 10-next-co-possibling, me 1 to me 1 across; 17-next-existing",
                        "the 82nd and the 83rd · one odd and one even, a me-now at the two")):
     over.append(word(960, 82 + 16.6 * i, 550, t, size=11.8, h=16, color=GREY))
 
@@ -163,19 +163,23 @@ notes(60, GY + CH * 11 + 20, 470, ("● 7·15, the accent: one odd and one even,
 
 # ================= the saying re-said, and found =================
 XF = 620
-over.append(word(XF, Y3, 890, "a partner's saying, re-said with the code's names", weight=600, size=15))
-s.append(box(XF, Y3 + 18, 880, 74, WARM, ACC, 1, 0.5, 6))
-for i, t in enumerate(("In a bi-coupling of one odd and one even, the odd's bi-coupling me has other-thans at 7",
-                       "and the even's at 15; together they co-possible a new me-now at 17 a moment.",
-                       "Two odd have them at 7 alone, two even at 15 alone, and make no new me.")):
-    over.append(word(XF + 16, Y3 + 36 + 20 * i, 860, t, "left", 600, 13, 17, INK))
-over.append(word(XF, Y3 + 120, 890, "found, and what this drawing leaves", weight=600, size=15))
-found = (("rigor: the saying is at the code's own 7 and 15", "at all 66 pairs of 1 to 12 from all locations; all other mes at the two have theirs at 15"),
-         ("trimmed: 7 is a prime, 15 is 3 times 5", "the two are Exhibit ONE's tri names, all-parity observing; a partner's prime 7 and 15 said as them"),
+over.append(word(XF, Y3, 890, "a partner's re-saying of 18:10, v410euler's proposal, as said, and its words in Exhibit ONE's code", weight=600, size=15))
+s.append(box(XF, Y3 + 18, 880, 96, WARM, ACC, 1, 0.5, 6))
+for i, t in enumerate(("bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling",
+                       "of other-thans at 7 and 15, observing now and next, for a new me 17.")):
+    over.append(word(XF + 16, Y3 + 36 + 20 * i, 860, f"<em>{t}</em>", "left", 600, 13, 17, INK))
+over.append(word(XF + 16, Y3 + 82, 860, "co-possibling: _10_next_co_possibling, across at (me, 10) · observing now and next: "
+                 "_7_now_observing, _15_next_observing", "left", 400, 10.6, 14, GREY, MONO))
+over.append(word(XF + 16, Y3 + 100, 860, "Exhibit ONE's own: <em>Bi-coupling across, self 1 of each spiral sharing across with 10-next-co-possibling "
+                 "to self 1 of the other</em>", "left", 400, 11.2, 14, GREY))
+over.append(word(XF, Y3 + 136, 890, "found, and what this drawing leaves", weight=600, size=15))
+AH = own["ahead"]
+found = (("rigor: a partner's re-saying is in the code's own names", "co-possibling, other-thans at 7 and 15, observing now and next: at all 66 pairs of 1 to 12 from all locations, at the two"),
+         ("the need is at the two", f"coming to it, the pair's all-parity inverts at {AH[(False, True)]:,} moments with other cells, and is given at {AH[(True, False)]:,} with 7 and 15"),
          ("the new me 17 is the pair's me-now", "at one odd and one even it inverts at all moments of the two; two in a row, at the higher's me 1"),
          (f"drawn in none of the {own['boards']} ahead", "other-thans at 7 and at 15, a new me 17, in none"))
 for i, (hd, l1) in enumerate(found):
-    yy = Y3 + 152 + 44 * i
+    yy = Y3 + 166 + 42 * i
     s.append(dot(XF + 5, yy, 4.5, "none", INK, 1.6))
     over.append(word(XF + 16, yy, 870, hd, size=12.3, weight=600, h=16))
     over.append(word(XF + 16, yy + 17, 870, l1, size=11, h=14, color=GREY))
@@ -184,7 +188,7 @@ for i, (hd, l1) in enumerate(found):
 title = (f'<div style="position: absolute; left: 0px; top: 918px; width: {W}px; height: 46px; line-height: 46px; text-align: center; {SANS}; font-weight: 600; '
          f'font-size: 32px; color: {INK}">A New Me 17: Other-Thans at 7 and at 15, One Odd and One Even</div>')
 subtitle = (f'<div style="position: absolute; left: 0px; top: 964px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
-            f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code: the Odd\'s Bi-Coupling Me at 7, the Even\'s at 15; Two Odd or Two Even, No New Me</div>')
+            f'font-size: 21px; color: {ACC}">Co-Possibling, Observing Now and Next: the Odd\'s Bi-Coupling Me at 7, the Even\'s at 15; Two Odd or Two Even, No New Me</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1004px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            "In Exhibit ONE's code a me's now has other-thans at 7, the parities reaching it parting, or at 15, one surfacing parity other-than its prior: at either the me inverts.<br>"
            "At the two, one odd and one even: the odd's bi-coupling me has them at 7, its own along and the other's across, and the even's at 15.<br>"
@@ -203,7 +207,7 @@ pv = (f'<!doctype html><html><head><meta charset="utf-8"><style>body{{margin:0}}
       f'<div style="position: relative; width: {W}px; height: {H}px; overflow: hidden; background: #ffffff; {SANS}; color: {INK}">'
       + body.replace("{{accent}}", DEFAULT_ACCENT) + '</div></body></html>')
 open(os.path.join(WORK, "draft86_preview.html"), "w", encoding="utf-8").write(pv)
-words = re.sub(r"<svg.*?</svg>", "", body, flags=re.S)
+words = re.sub(r"</?em>", "*", re.sub(r"<svg.*?</svg>", "", body, flags=re.S))
 words = [re.sub(r"<[^>]+>", "", w).strip() for w in re.sub(r"<br>", "\n", re.sub(r"</div>", "\n", words)).split("\n")]
 open(os.path.join(WORK, "draft86_words.md"), "w", encoding="utf-8").write("\n".join(w for w in words if w) + "\n")
 print(len(html_), "bytes;", len([w for w in words if w]), "lines of words")
