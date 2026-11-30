@@ -6,8 +6,8 @@ Executed from the set root, with this session's two instruments beside it:
 
 1. A right spiral step, Exhibit FOUR's F(P, Q) = (-Q, P) on two parities, from ++ at moments 0 to 8:
    a moment's form of two parities, the parity inverting, both parities' inversionings, and the two
-   same or not same. By parities a first comes again at 4; by moments no pair comes again.
-   Beside it the sign flip alone, one parity: two inversions the same again.
+   same or not same. By parities the form of moment 0 is same-named at 4, a later moment; by moments no pair comes back.
+   Beside it the sign flip alone, one parity: two inversions, a form same-named with an earlier one.
 2. The opening's four parity lines, 31 to 34, by the other-thans each says, and line 33's
    same-existing read two ways: the sign flip's two, or the right spiral step's two.
 3. A right spiral step and adding one, on the line of numbers with its far end: which places each leaves
@@ -29,11 +29,11 @@ REGISTER = HERE / 'the_living_register_of_co-chaining_sentences.py'
 
 SENTENCES = [
     ('a right spiral step, in the opening\'s names', 'A right spiral step is all-parity, other-parity, '
-              'other-than-other-parity and a living me-parity, and all-parity again with a next.'),
-    ('a set', 'A set is a right spiral step\'s four forms of two parities, its form at 0 again with a next.'),
+              'other-than-other-parity and a living me-parity, and a next all-parity.'),
+    ('a set', 'A set is a right spiral step\'s four forms of two parities, and their next.'),
     ('logic', 'Logic is a right spiral step by parities, odd and even: a step one parity or its other, '
               'an odd number of inversionings other-than and an even number same-as.'),
-    ('math', 'Math is a right spiral step by moments: numbers 0, 1, 2 and 3, a next with a step, and no pair again.'),
+    ('math', 'Math is a right spiral step by moments: numbers 0, 1, 2 and 3, a next with a step, and no pair coming back.'),
     ('the set of no things and infinity', 'The set of no things and infinity are same-named: a right spiral step '
               'leaves both the same, and adding one with a parity makes the set of no things a thing.'),
 ]
@@ -99,15 +99,15 @@ def main():
     root = sys.argv[1] if len(sys.argv) > 1 else '.'
 
     print('1. A right spiral step, F(P, Q) = (-Q, P), from ++')
-    print('   moment  form  P inverted  Q inverted  the two     a pair again by moments')
+    print('   moment  form  P inverted  Q inverted  the two     a pair coming back by moments')
     for n, form, ip, iq, rel, again in right_spiral():
         print(f'   {n:>6}  {form:>4}  {ip:>10}  {iq:>10}  {rel:<10}  {"yes" if again else "no"}')
     rows = right_spiral()
     first_again = [n for n, form, *_ in rows[1:] if form == rows[0][1]]
-    print(f'   by parities the first form, {rows[0][1]}, comes again at moments {first_again}; '
-          f'by moments no pair comes again')
+    print(f'   by parities the form of moment 0, {rows[0][1]}, is same-named at moments {first_again}, a later moment each; '
+          f'by moments no pair comes back')
     print(f'   the sign flip alone, one parity, at moments 0 to 4: {" ".join(sign_flip())}: '
-          f'two inversions the same again')
+          f'two inversions, a form same-named with an earlier one')
     print('   even moments: the two parities same; odd moments: not same')
 
     print('\n2. The opening\'s four parity lines, by the other-thans each says')
@@ -117,7 +117,7 @@ def main():
     print('   line 33, at two, says same-existing. Read as the sign flip\'s two, one parity twice inverted: ++,')
     print('   and the four lines are ++, -+, ++, +-: three forms in four moments, the other\'s side entering at three.')
     print('   Read as the right spiral step\'s two, both parities once inverted, the two same: --,')
-    print('   and the four lines are ++, -+, --, +-: one turn of all four forms, ++ again with a next.')
+    print('   and the four lines are ++, -+, --, +-: one turn of all four forms, and a next ++.')
 
     print('\n3. A right spiral step and adding one, at 0, 1, i and the far end')
     places = {'0': (0, 1), '1': (1, 1), 'i': (1j, 1), 'the far end': (1, 0)}
