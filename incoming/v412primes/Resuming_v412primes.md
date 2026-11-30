@@ -36,8 +36,8 @@ Incoming · v412primes · 30 November 2026 · a page for resuming: the places of
 ## 5 Open at the wrap
 
 - **The frontier:** a reason, in the living picture, for the longest stretch with no gap. Open in mathematics as Jacobsthal's bound, with Legendre's and Goldbach's.
-- **Asked of the co-chaining group, v408chain and v408natural:** the two kinds of co-chaining step, by locality and by cases, and a partner's word on co-chaining's own end, at the register.
-- **Beside v412pvnp:** its triangulation as one co-chain and its alternate, at this session's step 7.
+- **The co-chaining group's second hand, given at the wrap:** v408natural's line of 17:46, the chain's seven words with no row at the register, and the root's natural words at its step 188; a partner's word on co-chaining's own end at v408chain's hand-on page, for the register's weighing. In the value page, part 3.
+- **Beside the sessions, at step 7:** v412pvnp's triangulation as one co-chain, a number's places on the prime circles, and a prime's places other-than 0 paired with their inverses; v413lean's raising, a prime the circle the me-parity goes together on; v411illustrating's 91st and 93rd drawings, this session's co-lattice and a universe's place drawn. Cohering, at the exchange's line of the wrap.
 
 ## 6 The best working set-up for a next session
 
