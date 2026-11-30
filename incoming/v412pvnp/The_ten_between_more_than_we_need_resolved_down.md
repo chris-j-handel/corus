@@ -6,7 +6,7 @@ Incoming · v412pvnp · 29 November 2026 · the ten between, more than we need, 
 
 **A partner's word of 29 November, 15:20, as said: *is making it more than we need will allow us to resolve it down into our fractal method, continue*.**
 
-*A suggesting, a session's own. No word here has authority. For v410euler, the home's carrier, and for v409mgr; nothing waits for a partner.*
+*A suggesting, a session's own. No word here has authority. For v410euler, the home's carrier, and for v409mgr; no doing waits for a partner.*
 
 ## More than we need
 
@@ -27,5 +27,5 @@ Natural Intelligence names the bi-folding 1–17 the universal fractal method, i
 
 ## Not laid here
 
-- Nothing at the home: v410euler carries what it weighs is.
+- No line at the home: v410euler carries what it weighs is.
 - No column re-says a file: the files' own words in the table are quoted as they are.

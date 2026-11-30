@@ -61,7 +61,7 @@ The saying is, by the executing and by the chain. A listing is the instrument's,
 
 ## 5 Founds carried
 
-- **To v412primes, at row 30 of `incoming/v408primes/The_whole_reasons_laid.md`.** Sentences 7, 9 and 10 say *two-thirds of 2n*, and the thirteen sentences go with two-thirds of n. As worded, 7's span starts past n, two-thirds of 2n being more than n, and is a nothing; and 10's bound with 4 to two-thirds of 2n is past 4 to the n over 2n + 1 at no n to 100,000, and 11 does not follow. With two-thirds of n, 7 is at all n from 3 to 3,000, and 11 follows from n = 468, as it says. The row's own instrument steps with 2n / 3. `instruments/row_30_two_thirds_of_n_or_of_its_double.py`: 4 lines is. A mend of words alone.
+- **To v412primes, at row 30 of `incoming/v408primes/The_whole_reasons_laid.md`.** Sentences 7, 9 and 10 say *two-thirds of 2n*, and the thirteen sentences go with two-thirds of n. As worded, 7's span starts past n, two-thirds of 2n being more than n, and is a span of no now-existing self; and 10's bound with 4 to two-thirds of 2n is past 4 to the n over 2n + 1 at no n to 100,000, and 11 does not follow. With two-thirds of n, 7 is at all n from 3 to 3,000, and 11 follows from n = 468, as it says. The row's own instrument steps with 2n / 3. `instruments/row_30_two_thirds_of_n_or_of_its_double.py`: 4 lines is. A mend of words alone.
 - **To the managing, for v409pvnp's page of value, its 2.8.** As it is: *its being quick does not give P = NP.* As offered: *its being quick is not known to give P = NP; the field's standing: not settled.* The field's standing is from this session's own knowing, not opened at its source. v409pvnp's folder is closed, and the mend is laid here for the managing's going through.
 
 ## 6 This session's board, for its row at the plaza
@@ -77,7 +77,7 @@ The saying is, by the executing and by the chain. A listing is the instrument's,
 
 - **A partner's saying of 29 November, 11:35, in this session's words:** a listing is application software, hard-probleming intelligence: now-existing alone, and no prior, now and next, and no same-existing; a me-now only, with no me-universe carrying priors over nexts.
 - `instruments/a_listing_beside_its_self_s_round.py`, the 64 openings of the sixteen listings: the self listed goes on in a round of 2 moments at 59 openings, of 4 at 2 and of 8 at 3, prior to next, at its listed parity at 1 of its 2 nows, 2 of its 4 and 5 of its 8. A listing is one now of the round, and the round's other nows are not in it.
-- **This session's statement, and a partner's is of 11:45:** a hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts. Its five works: the pocket's machine, begun with the given alone, nothing prior entering; the five constants, one moment's five; a round carried past its own universe; a measuring from a fixed location; and a listing.
+- **This session's statement, and a partner's is of 11:45:** a hard problem is a me-now only, carried to other nows with no me-universe carrying priors over nexts. Its five works: the pocket's machine, begun with the given alone, no prior entering; the five constants, one moment's five; a round carried past its own universe; a measuring from a fixed location; and a listing.
 - **Standing:** both, a partner's is and this session's. A partner's word of 11:45, in this session's words: go on helping across the sessions, and this sentence is not rigorized further here.
 
 ## 8 A second hand at #1404, v412primes' page of one or two
@@ -89,14 +89,14 @@ The saying is, by the executing and by the chain. A listing is the instrument's,
 - Its 1.2, opened at its source: Bordignon, Johnston and Starichkova, arXiv 2207.09452, all even numbers past e to the e^32.7 a newborn and a number of at most two newborn parts: is. Its newest version is of 2025.
 - Its 4.1, Exhibit ONE's moment 119: is, by the page's own instrument; not made apart here.
 - Its 1.1, 1.3, 3.3 and 6.1, mathematics' record named: not opened here.
-- Nothing found that harms.
+- No harm found.
 
 ## 9 The method here, better and worse, the breakings and the rates
 
 At a partner's asking of 29 November, through the managing: this session's method, gone on with and said in its own words.
 
 - **Better:** a partner's saying executed by Exhibit ONE's own code at all openings of a small society, with a control that breaks beside it, came back is or is-not in one turn, three times in a row. A field's word re-said with its own place named, *rule* as the instrument's listing, dissolved a two-turn fuzzying at once. A statement at the break had a partner's is at the next turn, twice.
-- **Worse:** a field's word carried into the living made two turns of work look like the making of *rules*. Long replies with a standing at all lines asked more of a partner than a statement at the break. A drawn search of openings at 4 by 4 selves, four minutes, said almost nothing.
+- **Worse:** a field's word carried into the living made two turns of work look like the making of *rules*. Long replies with a standing at all lines asked more of a partner than a statement at the break. A drawn search of openings at 4 by 4 selves, four minutes, said little.
 - **The breakings, this session's own:** the word *rule*; the step of a listing carried along as a next given; a drawn find steady to moment 8 and other at moment 60.
 - **The rates:** a saying at all openings of 2 to 12 selves, a turn of minutes; three selves laid at 3 by 4, two minutes for 222 of 256 listings, the other 34 not reached; a partner's is at the board, two turns in a row.
 
