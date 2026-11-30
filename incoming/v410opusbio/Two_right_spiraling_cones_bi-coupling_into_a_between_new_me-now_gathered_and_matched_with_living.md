@@ -44,5 +44,5 @@ A stable form of former living is a prior self's or a prior society's sequencing
 
 ## 6 Open
 
-- DNA's two strands are both right-handed, each the other's inversion, antiparallel. v411illustrating's living bi-coupling is one odd and one even. Is a right spiral's other-than its antiparallel twin, of one hand, and not its mirror?
+- DNA's two strands are both right-handed, each the other's inversion, antiparallel. Asked: is a right spiral's other-than its antiparallel twin, of one hand, and not its mirror? A partner, 17:54: *yes this is the three cycling of two orthogonal other-thans at a time five other thans each side is resolving two forward next other-thans.* Matched: codons of three nucleotides, read in three frames on each strand; a base pair, two other-thans across the helix; each nucleotide's sugar of five carbons, 1' to 5'; both new strands made forward, 5' to 3'.
 - A snail's coil is set by its mother's genotype, a prior one generation ahead of its own: with the inheriting sentence, inheriting is prior to conceiving.
