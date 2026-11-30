@@ -1,0 +1,17 @@
+lean TwoParities.lean   (Lean 4.33.1, no library)
+'round_by_moment_three' does not depend on any axioms
+'again_iff_window' depends on axioms: [propext, Quot.sound]
+'only_the_right_spiral_step_and_its_mirror' depends on axioms: [propext, Quot.sound]
+'waiting_and_living_three' depends on axioms: [propext, Quot.sound]
+'waiting_living_parting_two' depends on axioms: [propext, Quot.sound]
+'the_right_spiral_step_and_its_mirror_live_wait_and_part' depends on axioms: [propext, Quot.sound]
+'right_step_each_from_the_other' does not depend on any axioms
+'right_spiral_step_relation_inverts' does not depend on any axioms
+'sign_flip_relation_same' does not depend on any axioms
+'two_right_spiral_steps_are_the_sign_flip' does not depend on any axioms
+'four_right_spiral_steps_are_none' does not depend on any axioms
+'a_hand_s_whole' does not depend on any axioms
+'with_two_at_one_moment_a_third_lives' depends on axioms: [propext, Quot.sound]
+'with_q_still_p_lives_alone' depends on axioms: [propext, Quot.sound]
+'without_parting_the_sign_flip_lives' depends on axioms: [propext, Quot.sound]
+exit 0

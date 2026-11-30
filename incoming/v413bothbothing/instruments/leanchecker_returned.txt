@@ -1,0 +1,4 @@
+leanchecker --fresh TakingTurns   (Lean 4.33.1's own replay of every declaration through the kernel, a second hand)
+exit 0
+leanchecker --fresh TwoParities   (Lean 4.33.1's own replay of every declaration through the kernel, a second hand)
+exit 0
