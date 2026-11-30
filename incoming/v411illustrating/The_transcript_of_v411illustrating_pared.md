@@ -40,3 +40,5 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, at its
 - *a me-now is a universal set of two other-than-the-other all-parities* · saying 26
 - *The statement at the break. is this garble not for me. drop the rules in your replies and restart by aiming all of this at helping me and knowing my role is rolling across sessions and finding ways to suggest resolvings so the sessions can continue between farther unitl i resturn .* · saying 27
 - *3 5 7 is co-co-tri and 15 13 11  is tri-co-co. 7-11 is the bothbothing between tri bi co bi co in right spiral* · saying 28
+- *without any suggesting i can not even tell if you know where you are aiming* · saying 29
+- *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this* · saying 30
