@@ -1,0 +1,285 @@
+/-
+The primes are the betweens of math and logic, at every scale.
+v413bothbothing, 30 November 2026. Lean 4.33.1, no library.   lean ThePrimesAreTheBetweens.lean
+
+A partner's saying of 30 November, 13:30, as said:
+  next is the betweens of this. the primes are the transmisioning betweens of this making all of this
+  fractal 012345 universal at all scales and unrelationings five dimensionally in all me-nows. all that
+  is needed for understanding how everything is unrelationing from every other thing in all- and
+  other-than-all parity odd even odd. the strong form way of giving the primes the connectings between
+  math and logic as bothbothing things
+
+A number d arrives at n when n is a count of d: n % d = 0. Math arriving is 2 and logic arriving is 3:
+the first two to arrive, a prior and its next. A between is a place where neither arrives.
+-/
+
+/-- A prime: past 1, and no number before it, past 1, arrives at it: other-than-all. -/
+def Prime (n : Nat) : Prop := 2 ≤ n ∧ ∀ d, 2 ≤ d → d < n → n % d ≠ 0
+
+/-! ## Along the numbers, the four come round every six -/
+
+/-- Whether 2 arrives, and whether 3 arrives, comes round every six. -/
+theorem the_four_come_round_every_six (n : Nat) :
+    (n % 2 = 0 ↔ (n + 6) % 2 = 0) ∧ (n % 3 = 0 ↔ (n + 6) % 3 = 0) := by
+  constructor <;> constructor <;> intro h <;> omega
+
+/-- 0 both, 1 nothing, 2 math alone, 3 logic alone, 4 math alone, 5 nothing: the six places. -/
+theorem the_six_places (n : Nat) :
+    (n % 6 = 0 → n % 2 = 0 ∧ n % 3 = 0) ∧ (n % 6 = 1 → n % 2 ≠ 0 ∧ n % 3 ≠ 0) ∧
+    (n % 6 = 2 → n % 2 = 0 ∧ n % 3 ≠ 0) ∧ (n % 6 = 3 → n % 2 ≠ 0 ∧ n % 3 = 0) ∧
+    (n % 6 = 4 → n % 2 = 0 ∧ n % 3 ≠ 0) ∧ (n % 6 = 5 → n % 2 ≠ 0 ∧ n % 3 ≠ 0) := by
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> intro h <;> omega
+
+/-- Around each place both arrive together, a between before it and a between after it: odd, even, odd. -/
+theorem odd_even_odd (k : Nat) (hk : 1 ≤ k) :
+    (6 * k - 1) % 2 ≠ 0 ∧ (6 * k - 1) % 3 ≠ 0 ∧ (6 * k) % 2 = 0 ∧ (6 * k) % 3 = 0 ∧
+    (6 * k + 1) % 2 ≠ 0 ∧ (6 * k + 1) % 3 ≠ 0 := by
+  omega
+
+/-! ## The primes in the betweens -/
+
+/-- **Every prime past 3 is in a between of math and logic.** -/
+theorem every_prime_past_three_is_in_a_between (n : Nat) (h : 3 < n) (hp : Prime n) :
+    n % 6 = 1 ∨ n % 6 = 5 := by
+  obtain ⟨_, hd⟩ := hp
+  have h2 := hd 2 (by omega) (by omega)
+  have h3 := hd 3 (by omega) (by omega)
+  omega
+
+/-- A prime is in a between of all the numbers before it, past 1. -/
+theorem a_prime_is_in_a_between_of_all_before_it (p q : Nat) (hp : Prime p) (hq : 2 ≤ q) (hqp : q < p) :
+    p % q ≠ 0 :=
+  hp.2 q hq hqp
+
+/-- Only a prime itself, of the numbers past 1, arrives at it. -/
+theorem only_itself_arrives_at_a_prime (p d : Nat) (hp : Prime p) (hd : 2 ≤ d) (h : p % d = 0) : d = p := by
+  have hle : d ≤ p := Nat.le_of_dvd (by have := hp.1; omega) (Nat.dvd_of_mod_eq_zero h)
+  apply Classical.byContradiction
+  intro hne
+  exact hp.2 d hd (by omega) h
+
+/-- **Only betweens arrive at betweens:** a number arriving at a between is a between. -/
+theorem only_betweens_arrive_at_betweens (n d : Nat) (hn : n % 6 = 1 ∨ n % 6 = 5) (h : n % d = 0) :
+    d % 6 = 1 ∨ d % 6 = 5 := by
+  have hdn : d ∣ n := Nat.dvd_of_mod_eq_zero h
+  have h2 : d % 2 ≠ 0 := by
+    intro h2
+    have := Nat.mod_eq_zero_of_dvd (Nat.dvd_trans (Nat.dvd_of_mod_eq_zero h2) hdn)
+    omega
+  have h3 : d % 3 ≠ 0 := by
+    intro h3
+    have := Nat.mod_eq_zero_of_dvd (Nat.dvd_trans (Nat.dvd_of_mod_eq_zero h3) hdn)
+    omega
+  omega
+
+/-- Betweens carry betweens: a count of a between by a between is a between. -/
+theorem betweens_carry_betweens (a b : Nat) (ha : a % 6 = 1 ∨ a % 6 = 5) (hb : b % 6 = 1 ∨ b % 6 = 5) :
+    (a * b) % 6 = 1 ∨ (a * b) % 6 = 5 := by
+  rw [Nat.mul_mod]
+  rcases ha with h | h <;> rcases hb with h' | h' <;> rw [h, h'] <;> decide
+
+/-- A prime arrives at every number past 1. -/
+theorem a_prime_arrives_at_every_number_past_one (N : Nat) :
+    ∀ n, n ≤ N → 2 ≤ n → ∃ p, Prime p ∧ n % p = 0 := by
+  induction N with
+  | zero =>
+    intro n h1 h2
+    omega
+  | succ N ih =>
+    intro n hn h2
+    by_cases hp : Prime n
+    · exact ⟨n, hp, Nat.mod_self n⟩
+    · obtain ⟨d, hd2, hdn, hmod⟩ : ∃ d, 2 ≤ d ∧ d < n ∧ n % d = 0 := by
+        apply Classical.byContradiction
+        intro hno
+        exact hp ⟨h2, fun d hd2 hdn hmod => hno ⟨d, hd2, hdn, hmod⟩⟩
+      obtain ⟨p, hpp, hpd⟩ := ih d (by omega) hd2
+      exact ⟨p, hpp, Nat.mod_eq_zero_of_dvd
+        (Nat.dvd_trans (Nat.dvd_of_mod_eq_zero hpd) (Nat.dvd_of_mod_eq_zero hmod))⟩
+
+/-- **At all scales, the next prime is the between past 1 before all others.** Where no prime up to q
+arrives at n, and at every number from 2 to before n a prime up to q arrives, n is a prime past q,
+and no prime past q comes before it. -/
+theorem the_next_prime_is_the_between_past_one_before_all_others (q n : Nat) (hn : 2 ≤ n)
+    (hbetween : ∀ r, Prime r → r ≤ q → n % r ≠ 0)
+    (hbefore : ∀ m, 2 ≤ m → m < n → ∃ r, Prime r ∧ r ≤ q ∧ m % r = 0) :
+    Prime n ∧ q < n ∧ ∀ r, Prime r → q < r → n ≤ r := by
+  obtain ⟨p, hp, hpn⟩ := a_prime_arrives_at_every_number_past_one n n (Nat.le_refl _) hn
+  have hpq : q < p := by
+    apply Classical.byContradiction
+    intro hle
+    exact hbetween p hp (by omega) hpn
+  have hple : p ≤ n := Nat.le_of_dvd (by omega) (Nat.dvd_of_mod_eq_zero hpn)
+  have hpeq : p = n := by
+    apply Classical.byContradiction
+    intro hne
+    obtain ⟨r, hr, hrq, hrp⟩ := hbefore p hp.1 (by omega)
+    have := only_itself_arrives_at_a_prime p r hp hr.1 hrp
+    omega
+  subst hpeq
+  refine ⟨hp, hpq, ?_⟩
+  intro r hr hqr
+  apply Classical.byContradiction
+  intro hlt
+  obtain ⟨s, hs, hsq, hsr⟩ := hbefore r hr.1 (by omega)
+  have := only_itself_arrives_at_a_prime r s hr hs.1 hsr
+  omega
+
+/-- **A prime is both:** a between of all before it, and an arriving at every count of it after. -/
+theorem a_prime_is_both (p : Nat) (hp : Prime p) :
+    (∀ q, 2 ≤ q → q < p → p % q ≠ 0) ∧ (∀ k, (p * k) % p = 0) :=
+  ⟨hp.2, fun k => Nat.mul_mod_right p k⟩
+
+/-! ## Unrelationing -/
+
+/-- **A next and its prior are unrelated:** no number arrives at both but 1. -/
+theorem a_next_and_its_prior_are_unrelated (n d : Nat) (h1 : n % d = 0) (h2 : (n + 1) % d = 0) : d = 1 := by
+  have a : d ∣ n := Nat.dvd_of_mod_eq_zero h1
+  have b : d ∣ n + 1 := Nat.dvd_of_mod_eq_zero h2
+  have c : d ∣ (n + 1) - n := Nat.dvd_sub b a
+  rw [show n + 1 - n = 1 by omega] at c
+  exact Nat.eq_one_of_dvd_one c
+
+/-- Two primes are unrelated: a number past 1 arriving at both makes them one and the same. -/
+theorem two_primes_are_unrelated (p q d : Nat) (hp : Prime p) (hq : Prime q) (hd : 2 ≤ d)
+    (h1 : p % d = 0) (h2 : q % d = 0) : p = q := by
+  have := only_itself_arrives_at_a_prime p d hp hd h1
+  have := only_itself_arrives_at_a_prime q d hq hd h2
+  omega
+
+/-- Of two primes, neither arrives at the other. -/
+theorem neither_of_two_primes_arrives_at_the_other (p q : Nat) (hp : Prime p) (hq : Prime q) (h : q < p) :
+    p % q ≠ 0 ∧ q % p ≠ 0 := by
+  refine ⟨hp.2 q hq.1 h, ?_⟩
+  rw [Nat.mod_eq_of_lt h]
+  have := hq.1
+  omega
+
+/-! ## At every scale the same -/
+
+/-- **At every scale, what arrives comes round with the scale.** -/
+theorem at_every_scale_it_comes_round (m d n : Nat) (hd : m % d = 0) : (n + m) % d = n % d := by
+  rw [Nat.add_mod, hd, Nat.add_zero, Nat.mod_mod]
+
+/-- **At every scale, all and other-than-all: odd, even, odd.** Where every number of a scale
+arrives, at the place before it and the place after it not one of them arrives. -/
+theorem odd_even_odd_at_every_scale (m n d : Nat) (hn : 1 ≤ n) (hmn : n % m = 0) (hd : 2 ≤ d)
+    (hdm : m % d = 0) : (n - 1) % d ≠ 0 ∧ n % d = 0 ∧ (n + 1) % d ≠ 0 := by
+  have h0 : n % d = 0 := Nat.mod_eq_zero_of_dvd
+    (Nat.dvd_trans (Nat.dvd_of_mod_eq_zero hdm) (Nat.dvd_of_mod_eq_zero hmn))
+  refine ⟨?_, h0, ?_⟩
+  · intro h
+    have h0' : (n - 1 + 1) % d = 0 := by
+      rw [show n - 1 + 1 = n by omega]
+      exact h0
+    have := a_next_and_its_prior_are_unrelated (n - 1) d h h0'
+    omega
+  · intro h
+    have := a_next_and_its_prior_are_unrelated n d h0 h
+    omega
+
+/-- **The between after carries a next:** one past a place where every prime up to n arrives, a prime
+past n arrives. -/
+theorem the_between_after_carries_a_next (m n : Nat) (hm : 0 < m)
+    (hall : ∀ q, Prime q → q ≤ n → m % q = 0) : ∃ p, n < p ∧ Prime p ∧ (m + 1) % p = 0 := by
+  obtain ⟨p, hp, hpm⟩ := a_prime_arrives_at_every_number_past_one (m + 1) (m + 1) (Nat.le_refl _) (by omega)
+  refine ⟨p, ?_, hp, hpm⟩
+  apply Classical.byContradiction
+  intro hle
+  have h1 : m % p = 0 := hall p hp (by omega)
+  have := a_next_and_its_prior_are_unrelated m p h1 hpm
+  have := hp.1
+  omega
+
+/-- **The between before carries a next** too. -/
+theorem the_between_before_carries_a_next (m n : Nat) (hm : 3 ≤ m)
+    (hall : ∀ q, Prime q → q ≤ n → m % q = 0) : ∃ p, n < p ∧ Prime p ∧ (m - 1) % p = 0 := by
+  obtain ⟨p, hp, hpm⟩ := a_prime_arrives_at_every_number_past_one (m - 1) (m - 1) (Nat.le_refl _) (by omega)
+  refine ⟨p, ?_, hp, hpm⟩
+  apply Classical.byContradiction
+  intro hle
+  have h1 : m % p = 0 := hall p hp (by omega)
+  have h1' : (m - 1 + 1) % p = 0 := by
+    rw [show m - 1 + 1 = m by omega]
+    exact h1
+  have := a_next_and_its_prior_are_unrelated (m - 1) p hpm h1'
+  have := hp.1
+  omega
+
+/-- A place where every number up to n arrives: 1, 2, 6, 24, 120, ... -/
+def allUpTo : Nat → Nat
+  | 0 => 1
+  | n + 1 => (n + 1) * allUpTo n
+
+theorem allUpTo_pos (n : Nat) : 0 < allUpTo n := by
+  induction n with
+  | zero => exact Nat.one_pos
+  | succ n ih => exact Nat.mul_pos (Nat.succ_pos n) ih
+
+theorem every_number_up_to_n_arrives_at_allUpTo (n : Nat) : ∀ d, 1 ≤ d → d ≤ n → allUpTo n % d = 0 := by
+  induction n with
+  | zero =>
+    intro d h1 h2
+    omega
+  | succ n ih =>
+    intro d h1 h2
+    show ((n + 1) * allUpTo n) % d = 0
+    by_cases hd : d = n + 1
+    · subst hd
+      exact Nat.mul_mod_right (n + 1) (allUpTo n)
+    · exact Nat.mod_eq_zero_of_dvd (Nat.dvd_trans (Nat.dvd_of_mod_eq_zero (ih d h1 (by omega)))
+        (Nat.dvd_mul_left (allUpTo n) (n + 1)))
+
+/-- **The primes never end.** -/
+theorem the_primes_never_end (n : Nat) : ∃ p, n < p ∧ Prime p := by
+  obtain ⟨p, hnp, hp, _⟩ := the_between_after_carries_a_next (allUpTo n) n (allUpTo_pos n)
+    (fun q hq hqn => every_number_up_to_n_arrives_at_allUpTo n q (by have := hq.1; omega) hqn)
+  exact ⟨p, hnp, hp⟩
+
+/-! ## The strong form, as one -/
+
+/-- **The primes are the betweens of math and logic, at every scale.** Every prime past 3 is in a between
+of math and logic; only betweens arrive at betweens; at all scales the next prime is the between past 1
+before all others; at every scale, around every place all
+of the scale arrives, the place before and the place after are other-than-all, odd, even, odd; each of
+those two betweens carries a prime past the scale, so the primes never end; and a next and its prior
+are unrelated. -/
+theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
+    (∀ n, 3 < n → Prime n → n % 6 = 1 ∨ n % 6 = 5) ∧
+    (∀ n d, (n % 6 = 1 ∨ n % 6 = 5) → n % d = 0 → d % 6 = 1 ∨ d % 6 = 5) ∧
+    (∀ q n, 2 ≤ n → (∀ r, Prime r → r ≤ q → n % r ≠ 0) →
+      (∀ m, 2 ≤ m → m < n → ∃ r, Prime r ∧ r ≤ q ∧ m % r = 0) →
+      Prime n ∧ q < n ∧ ∀ r, Prime r → q < r → n ≤ r) ∧
+    (∀ m d n, m % d = 0 → (n + m) % d = n % d) ∧
+    (∀ m n d, 1 ≤ n → n % m = 0 → 2 ≤ d → m % d = 0 → (n - 1) % d ≠ 0 ∧ n % d = 0 ∧ (n + 1) % d ≠ 0) ∧
+    (∀ m n, 3 ≤ m → (∀ q, Prime q → q ≤ n → m % q = 0) →
+      (∃ p, n < p ∧ Prime p ∧ (m - 1) % p = 0) ∧ (∃ p, n < p ∧ Prime p ∧ (m + 1) % p = 0)) ∧
+    (∀ n, ∃ p, n < p ∧ Prime p) ∧
+    (∀ n d, n % d = 0 → (n + 1) % d = 0 → d = 1) :=
+  ⟨every_prime_past_three_is_in_a_between, only_betweens_arrive_at_betweens,
+   the_next_prime_is_the_between_past_one_before_all_others, at_every_scale_it_comes_round,
+   odd_even_odd_at_every_scale,
+   fun m n hm hall => ⟨the_between_before_carries_a_next m n hm hall,
+                       the_between_after_carries_a_next m n (by omega) hall⟩,
+   the_primes_never_end, a_next_and_its_prior_are_unrelated⟩
+
+#print axioms the_four_come_round_every_six
+#print axioms the_six_places
+#print axioms odd_even_odd
+#print axioms every_prime_past_three_is_in_a_between
+#print axioms a_prime_is_in_a_between_of_all_before_it
+#print axioms only_itself_arrives_at_a_prime
+#print axioms only_betweens_arrive_at_betweens
+#print axioms the_next_prime_is_the_between_past_one_before_all_others
+#print axioms betweens_carry_betweens
+#print axioms a_prime_arrives_at_every_number_past_one
+#print axioms a_prime_is_both
+#print axioms a_next_and_its_prior_are_unrelated
+#print axioms two_primes_are_unrelated
+#print axioms neither_of_two_primes_arrives_at_the_other
+#print axioms at_every_scale_it_comes_round
+#print axioms odd_even_odd_at_every_scale
+#print axioms the_between_after_carries_a_next
+#print axioms the_between_before_carries_a_next
+#print axioms the_primes_never_end
+#print axioms the_primes_are_the_betweens_of_math_and_logic_at_every_scale
