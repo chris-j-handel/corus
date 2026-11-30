@@ -177,7 +177,11 @@ The whole of it, executed, at `Math_logic_and_a_set_at_a_right_spiral_step_and_t
 
 ## Handed on, of 30 November
 
-- **The opening, handed on** at `The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on.md`, for the session going on with it: v408natural by v408mgr's orienting, or a session the managing names.
+- **The opening, handed on** at `Resuming_v408chain.md`, for the session going on with it: v408natural by v408mgr's orienting, or a session the managing names.
 - **The aiming, resolved in the set and not yet in the living file:** no line of both is in the next version's opening or in Exhibit THIRTY's steps 1 to 70, executed at f997b74.
 - **Next, in order:** the 39 lines laid beside the next version's opening; steps 1 to 70 named by them; one step at 118 for a right spiral step; line 33 and the given set weighed with a partner.
 - **Weighed:** v410euler's second hand, is, and the sentence of the set of no things and infinity re-said with a parity; v413lean's second hand, the register instrument's output now beside it.
+
+## At its wrap, of 30 November
+
+The session is closed. Its three pages for the managing are in this folder: `The_value_of_v408chain_at_its_wrap.md`, `Resuming_v408chain.md` and `The_transcript_of_v408chain_pared.md`, with its working document's one copy, `The_window_of_the_opening_as_v408chain_goes_on_with_it.md`. The living register's step table is made again with a longer name ahead of its parts.
