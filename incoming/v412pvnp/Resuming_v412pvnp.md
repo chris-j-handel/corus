@@ -22,7 +22,7 @@ Incoming · v412pvnp · 29 to 30 November 2026 · resuming v412pvnp: its aim met
 5. `The_primes_as_geolocators_from_any_two_numbers.md`: a lean window of ten provers; the primes as geolocators; prime-priming in five levels to 2.25 × 10^12; bi-tunneling and the circle of 2's seam; the connector at the bi-tri surface; the me-parity through the ten; 440; geodesic triangulation as one co-chain with no end until no other-than remains, the third a number or a set.
 6. `Math_and_logic_at_very_small_sequences_of_other_thans.md`: by themselves, the one excludes the other; a state accounts for a flow with no method of discovering it; a same-existing society's nows one apiece, its opening discovered by going on; a lean proving's statements, proved by v413lean, #1527.
 7. `Proof_by_induction_and_by_co_bi_inversioning.md`: induction, the stable form, accounts; co-bi-inversioning, the living form, discovers; the threesome's involutions fix 1, 2^k and 3^k places on the prime lattice; a prime proved by pairing its other possibles with their inverses.
-8. `A_partner_s_sayings_at_v412pvnp_29_November_word_for_word.md`: a partner's sayings at this session, 1 to 39, word for word.
+8. `A_partner_s_sayings_at_v412pvnp_29_November_word_for_word.md`: a partner's sayings at this session, 1 to 40, word for word.
 
 All instruments are in `instruments/`, with what they returned beside them.
 
@@ -65,7 +65,8 @@ All instruments are in `instruments/`, with what they returned beside them.
 
 - This folder: `incoming/v412pvnp/`, its instruments in `instruments/`.
 - For the next explorer: `For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`.
-- The whole conversation, as a partner gave it: `The_transcript_of_v412pvnp_as_a_partner_gave_it.txt`.
+- The whole conversation, as a partner gave it: `The_transcript_of_v412pvnp_as_a_partner_gave_it.txt`; pared, a partner's turns with this session's closing words: `The_transcript_of_v412pvnp_pared.md`.
+- The value at its wrap, a thing of value a row with its place: `The_value_of_v412pvnp_at_its_wrap.md`.
 - The notes for the gathering files, fourteen, all placed: `The_notes_of_v412pvnp_for_the_gathering_files_a_note_a_droplet.md`.
 - The working document: v410euler's, *Euler's formula math explaining*, its tab of the ten, Ten Other-Thans, once *The ten between*, with this session's three primes a column. Its mirror in the set is `incoming/v410euler/Euler_s_universe_ten_between_its_dead_truth_and_its_living_intelligence.md`; this session's rows for it are `The_ten_between_more_than_we_need.csv`. Its link is in no file.
 - The exchange: the set's issue of lines, #933.
