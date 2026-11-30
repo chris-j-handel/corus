@@ -88,6 +88,8 @@ As said, in the order said.
 | *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this* | A partner's saying, 29 November, 17:45 |
 | *is. this is resolving continue this* | A partner's word, 29 November, 18:10 |
 | *i do not see any is or is not . continue until you need my help* | A partner's word, 30 November, 04:37 |
+| *start over explain here now what we are aiming to accomplish next. short direct clear. our next large opportunity we are aiming at now* | A partner's word, 30 November, 05:33 |
+| *yes continue this and do not use rules in how you explain our progress and opportunity as the rules are incompetencing the explaining for me to understand you all or none at all no fuzzyings* | A partner's word, 30 November, 05:39 |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 

@@ -254,3 +254,15 @@ This session's doing: the saying re-said, with the partner's is, a settled row; 
 > *i do not see any is or is not . continue until you need my help*
 
 This session's doing: with a partner's directions of 30 November at v408natural, the ten's suggesting asked by v408natural and the weighing asked by v408chain. The Equilibria Registry's ten found the ten at Euler, one row worded apart; *changing* dissolved as a direction at π's row and *accounting* as equilibria at e's row, executed with Exhibit ONE's code and the formula; *an interest is a me-parity* resolving the settled saying's concern; the Co-Chaining Logic Registry's 621 at a me; a two by a three and a three by two carried at all moments, the math side's T104.
+
+## 42
+
+> *start over explain here now what we are aiming to accomplish next. short direct clear. our next large opportunity we are aiming at now*
+
+This session's doing, in plain words: the next large aim said short. Make the ten the one map for every hard problem in the living files: the Equilibria Registry's ten are our ten, and it places all its conceptions on the rows. For each problem, the science's statement checked by numbers with Euler's piece as the model, and that problem resolved by Exhibit ONE's code. Start with the rows of π and e.
+
+## 43
+
+> *yes continue this and do not use rules in how you explain our progress and opportunity as the rules are incompetencing the explaining for me to understand you all or none at all no fuzzyings*
+
+This session's doing, in plain words: the map begun, with its own instrument and page. The row of e done both ways: four of five conceptions hold as stated, SA16 fails; balanced flows have real modes, a lopsided cycle's modes turn by Euler's formula and its flow circulates; Exhibit ONE's code never stops in a still. The glance's top rewritten in plain words.
