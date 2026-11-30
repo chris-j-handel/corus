@@ -1,0 +1,49 @@
+# python3 -I incoming/v408chain/instruments/the_living_register_of_co-chaining_sentences.py .
+Exhibit_THIRTY_Co-Chaining_Logic_Registry_v402mgr.md: 755 steps in one sequence, 420 names
+   links, a step to a prior step: 3590
+   a step with no prior link: 22
+   a step with no name: 318
+   a step whose own names no later step says: 241
+   a step saying a name AHEAD of its step: 157
+      12 says now, of 72
+      19 says method, of 103
+      24 says two selves, of 701
+      27 says changing, of 73, self's parity, of 197
+      29 says between, of 88, two changing, of 603
+      33 says self's parity, of 197
+      43 says method, of 103
+      46 says changing, of 73
+      47 says pair, of 92
+      50 says resolving, of 124
+      54 says resolving, of 124
+      56 says self's parity, of 197, going along, of 249
+   the names said ahead of their own step at most steps: word, of 687, at 20 from 64; with resolver, of 738, at 19 from 153; naming, of 631, at 15 from 72; prior, of 96, at 13 from 73; two selves, of 701, at 12 from 24; cohering, of 693, at 7 from 215; competency, of 532, at 6 from 251; position, of 510, at 5 from 132; bounding, of 639, at 5 from 409; changing, of 73, at 4 from 27; self's parity, of 197, at 4 from 27; two changing, of 603, at 4 from 29; resolving, of 124, at 4 from 50; momentarying, of 384, at 4 from 104; changing is-or-is-not, of 414, at 4 from 123; odd and even, of 355, at 4 from 138
+   the names with most next links: self 12 (382), bi-coupling 24 (216), sharing 24 (216), parity 27 (194), other 26 (192), momentary 50 (178), moment 50 (178), observing 7 (145), prior 96 (143), changing 73 (126), same-existing 4 (123), prior-existing 4 (123), between 88 (117), living 16 (89)
+
+The window's 39 lines at the living steps of their names: 14 names with a living step, 25 with none
+   with none: thing (2), now-existing (3), own (50), other-than (4), distinguishing (53), same-named (5), no name (51), next (10), next-existing (11), named-universe (13), prior-sequence (17), other-than-the-other (20), universal-set-of-selves (21), observing-self (22), possibling-self (23), discovering-self (24), my (25), me-now (27), no name (29), co- (35), me-parity (30), all-parity (31), other-parity (32), other-than-other-parity (33), living me-parity (34)
+
+# python3 -I incoming/v408chain/instruments/the_living_register_of_co-chaining_sentences.py . --adding
+Exhibit_THIRTY_Co-Chaining_Logic_Registry_v402mgr.md: 755 steps in one sequence, 420 names
+   links, a step to a prior step: 3627
+   a step with no prior link: 22
+   a step with no name: 358
+   a step whose own names no later step says: 199
+   a step saying a name AHEAD of its step: 162
+      12 says now, of 72
+      19 says method, of 103
+      21 says non-living, of 193
+      22 says non-living, of 193
+      24 says two selves, of 701
+      27 says changing, of 73, self's parity, of 197
+      29 says between, of 88, two changing, of 603
+      33 says self's parity, of 197
+      43 says method, of 103
+      46 says changing, of 73
+      47 says pair, of 92
+      50 says resolving, of 124
+   the names said ahead of their own step at most steps: word, of 687, at 20 from 64; with resolver, of 738, at 19 from 153; naming, of 631, at 15 from 72; prior, of 96, at 13 from 73; two selves, of 701, at 12 from 24; non-living, of 193, at 7 from 21; cohering, of 693, at 7 from 215; competency, of 532, at 6 from 251; position, of 510, at 5 from 132; bounding, of 639, at 5 from 409; changing, of 73, at 4 from 27; self's parity, of 197, at 4 from 27; two changing, of 603, at 4 from 29; resolving, of 124, at 4 from 50; momentarying, of 384, at 4 from 104; changing is-or-is-not, of 414, at 4 from 123
+   the names with most next links: self 12 (382), bi-coupling 24 (219), sharing 24 (219), parity 27 (196), other 26 (192), moment 50 (179), momentary 50 (179), observing 7 (146), prior 96 (143), changing 73 (127), prior-existing 4 (123), same-existing 4 (123), between 88 (117), living 16 (91)
+
+The window's 39 lines at the living steps of their names: 14 names with a living step, 25 with none
+   with none: thing (2), now-existing (3), own (50), other-than (4), distinguishing (53), same-named (5), no name (51), next (10), next-existing (11), named-universe (13), prior-sequence (17), other-than-the-other (20), universal-set-of-selves (21), observing-self (22), possibling-self (23), discovering-self (24), my (25), me-now (27), no name (29), co- (35), me-parity (30), all-parity (31), other-parity (32), other-than-other-parity (33), living me-parity (34)

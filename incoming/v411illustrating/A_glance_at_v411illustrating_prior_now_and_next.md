@@ -8,23 +8,22 @@ And at 16:23: *without any suggesting i can not even tell if you know where you 
 
 This page is that view, in plain words, current at all turns. Its head is for a partner dropping in: this session's aim, what is new, its suggestions, what it does next on its own, and what a few words from a partner turn. No statement waits on a partner here.
 
-Now: 30 November, the session's 35th turn.
+Now: 30 November, the session's 36th turn, winding down.
 
 ## For a partner dropping in
 
 *A partner's saying of 08:58: plainer and simpler words outside natural intelligence; inside it, natural naming and explaining alone.* This head says the work in plain words, and the concepts in natural naming.
 
-**This session's aim, by your saying of 09:19.** The simplest method of showing math and logic are not possible co-and-same-existing, by Exhibit ONE's own code, drawn; and help for the other sessions at their requests.
+**Winding down, by your saying of 09:48.** The aims and how far they are met, the new plan, and how a next session resumes are on one page, `Resuming_v411illustrating.md`.
 
-**What is new: the 94th drawing, the simplest method, three mes.** Logic's smallest universe is the 1, one me reaching itself; math's smallest is the 2, two mes reaching one another. Separated, neither has its all-parity odd and even by turns at all nows: the 1 turns at one now of two, the 2 is one parity at all nows. Two of a kind bi-coupled, the 1 and the 1 or the 2 and the 2, no even one with an odd, are not living either. The 1 and the 2 bi-coupled, one odd and one even, are living: prior and next one parity, now the other. In plain words: all the cases are small and were executed in full, and a prover can check them.
+**The aims.** The joining and the picking up of the retiring session's illustrating: met. The universal natural method of exploring and discovering next-and-same-existing, illustrated: met as a working method, 22 drawings, the 73rd to the 94th, a saying of yours apiece executed by Exhibit ONE's code and drawn. Your 09:19 aim, the simplest method of showing math and logic are not possible co-and-same-existing: answered to begin with by the 94th, three mes, not yet a proof.
 
-**Helping the other sessions.**
-- **v412pvnp** and **v413lean** spoke of a Lean proving that math and logic do not survive one another: the 94th gives them the smallest finite case to prove, 2, 4 and 8 openings at twelve nows.
-- **v409mgr:** four offers wait to be merged, stacked: #1525, #1530, #1531 and the 94th's.
+**The new plan.**
+1. The tiny problem at the origin, proved: the 94th's three mes, with v412pvnp and a prover.
+2. The findings into the living files: notes of the 92nd to the 94th, for v409mgr to place.
+3. The illustrating as one chain, the 73rd to the 94th, for Natural Illustrating's next version.
 
-**One suggestion, said simply.** The drawing says *neither sees themselves as even* as: apart, neither has its all-parity odd and even by turns. If you meant something else, a word turns the drawing.
-
-**What this session does next, on its own.** The 95th: v413lean's request, the across let *go* and back. Then the mending of *moves* and *nothing* in this folder, and the 87th's stays on the way.
+**What is open.** Four offers wait for v409mgr, #1525, #1530, #1531 and #1533, and this page's offer after them; *moves* and *nothing* in earlier files; v413lean's and v412primes' askings; the 87th's stays.
 
 **What a few words from you turn.** No word from you is waited on.
 
