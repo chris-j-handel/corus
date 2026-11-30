@@ -15,7 +15,7 @@ A partner's sayings of 30 November, as said, each a check below:
 
 Along the numbers, 2 arriving and 3 arriving give a number one of four pairs, and the pairs come round in sixes.
 A naming names the four pairs as the four things. Two namings are set side by side: the page's of 13:30,
-and the one at 1, logic at neither 2 nor 3 arriving.
+and the one at 1, logic at neither 2 nor 3 arriving; then all 24 namings there are.
 """
 plus, minus = True, False
 origin = (plus, plus, None, None)
@@ -83,15 +83,16 @@ def primes_up_to(N):
 
 
 primes = primes_up_to(100000)
-all_is = True
-for name, names in NAMINGS.items():
-    thing = lambda n, names=names: names[pair(n)]
+
+
+def the_checks(names):
+    thing = lambda n: names[pair(n)]
     six = [thing(n) for n in range(6)]
     walked = [thing(k) for k in (0, 1, 2, 3, 5, 4)]
     form = origin
     for way in walked[1:]:
         form = a_moment(form, way)
-    checks = [
+    return six, [
         ("13:57, logic is at 1", six[1] == "logic"),
         ("13:57, other-than 0: the thing at 0 is not logic's", six[0] != "logic"),
         ("13:09, the four things all in the six", set(six) == {"nothing", "math", "logic", "both"}),
@@ -113,16 +114,29 @@ for name, names in NAMINGS.items():
          all(any(e[0] for e in r) and any(e[1] for e in r) and any(e[2] for e in r) and any(e[3] for e in r)
              for r in (the_numbers_as_moments(thing, s) for s in range(6)))),
     ]
+
+
+for name, names in NAMINGS.items():
+    six, checks = the_checks(names)
     print(f"Naming: {name}")
     print("  the six: " + ", ".join(f"{k} {t}" for k, t in enumerate(six)))
     for said, ok in checks:
         print(f"    {'is    ' if ok else 'is-not'}  {said}")
-    whole = all(ok for _, ok in checks)
-    print(f"  all or none: {'is' if whole else 'is-not'}, {sum(ok for _, ok in checks)} of {len(checks)}\n")
-    if name.startswith("logic at 1"):
-        all_is = all_is and whole
-    else:
-        all_is = all_is and not whole
+    print(f"  all or none: {'is' if all(ok for _, ok in checks) else 'is-not'}, "
+          f"{sum(ok for _, ok in checks)} of {len(checks)}\n")
 
+from itertools import permutations
+pairs = [(True, True), (False, False), (True, False), (False, True)]
+whole = []
+print("All 24 namings of the four pairs as the four things:")
+for names in permutations(["nothing", "logic", "math", "both"]):
+    naming = dict(zip(pairs, names))
+    six, checks = the_checks(naming)
+    score = sum(ok for _, ok in checks)
+    print(f"  {', '.join(six)}: {score} of {len(checks)}")
+    if score == len(checks):
+        whole.append(six)
+print(f"  co-chaining with all: {len(whole)} of 24")
+all_is = whole == [["nothing", "logic", "math", "both", "math", "logic"]]
 print("is" if all_is else "is-not")
 raise SystemExit(0 if all_is else 1)

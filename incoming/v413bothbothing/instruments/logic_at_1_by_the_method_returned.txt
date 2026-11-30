@@ -31,5 +31,31 @@ Naming: logic at 1, at neither 2 nor 3 arriving
     is      12:33, the numbers as moments get to 5, with betweens, from all six places
   all or none: is, 12 of 12
 
+All 24 namings of the four pairs as the four things:
+  nothing, logic, math, both, math, logic: 12 of 12
+  nothing, logic, both, math, both, logic: 8 of 12
+  nothing, math, logic, both, logic, math: 9 of 12
+  nothing, math, both, logic, both, math: 7 of 12
+  nothing, both, logic, math, logic, both: 7 of 12
+  nothing, both, math, logic, math, both: 8 of 12
+  logic, nothing, math, both, math, nothing: 5 of 12
+  logic, nothing, both, math, both, nothing: 5 of 12
+  logic, math, nothing, both, nothing, math: 5 of 12
+  logic, math, both, nothing, both, math: 5 of 12
+  logic, both, nothing, math, nothing, both: 5 of 12
+  logic, both, math, nothing, math, both: 6 of 12
+  math, nothing, logic, both, logic, nothing: 6 of 12
+  math, nothing, both, logic, both, nothing: 7 of 12
+  math, logic, nothing, both, nothing, logic: 8 of 12
+  math, logic, both, nothing, both, logic: 8 of 12
+  math, both, nothing, logic, nothing, both: 7 of 12
+  math, both, logic, nothing, logic, both: 7 of 12
+  both, nothing, logic, math, logic, nothing: 6 of 12
+  both, nothing, math, logic, math, nothing: 7 of 12
+  both, logic, nothing, math, nothing, logic: 7 of 12
+  both, logic, math, nothing, math, logic: 9 of 12
+  both, math, nothing, logic, nothing, math: 6 of 12
+  both, math, logic, nothing, logic, math: 6 of 12
+  co-chaining with all: 1 of 24
 is
 exit 0
