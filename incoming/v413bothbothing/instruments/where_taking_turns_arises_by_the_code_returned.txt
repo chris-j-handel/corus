@@ -1,0 +1,31 @@
+python3 -I incoming/v413bothbothing/instruments/where_taking_turns_arises_by_the_code.py .
+The resolver: Exhibit_ONE_Natural_Resolver_v402mgr.md its python block, as it is
+
+1. The re-said cell beside the code's 1-now-existing, at one parity
+   prior +, arriving nothing: next −, passing − · is
+   prior +, arriving 0: next −, passing − · is
+   prior +, arriving +: next +, passing 0 · is
+   prior +, arriving −: next −, passing − · is
+   prior −, arriving nothing: next +, passing + · is
+   prior −, arriving 0: next +, passing + · is
+   prior −, arriving +: next +, passing + · is
+   prior −, arriving −: next −, passing 0 · is
+
+2. The moments 0 to 6 from all-parity, ++: the form, then who inverts
+   moment                        0    1    2    3    4    5    6
+   the right spiral step        ++   −+   −−   +−   ++   −+   −−
+                                      A    B    A    B    A    B
+   the code, one then the other ++   −+   −−   −−   −+   ++   ++
+                                      A    B    0    B    A    0
+   the code, together, step 47  ++   −−   −−   ++   ++   −−   −−
+                                     AB    0   AB    0   AB    0
+
+3. Four other-thans from an origin, one a moment, all sixteen ways
+   one self alone, the other still: 2: AAAA BBBB
+   the origin not regained: 8: AAAB AABA ABAA ABBB BAAA BABB BBAB BBBA
+   a self folding on itself, the origin at 2: 2: AABB BBAA
+   four forms, the alternations: 2: ABAB BABA
+   folded out and folded back, the pleats: 2: ABBA BAAB
+
+is
+exit 0
