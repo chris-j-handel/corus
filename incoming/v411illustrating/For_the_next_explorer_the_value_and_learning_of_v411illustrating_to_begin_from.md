@@ -21,7 +21,7 @@ Incoming · v411illustrating · 30 November 2026 · for the next explorer at the
 2. `The_94th_drawing_the_simplest_logic_s_1_and_math_s_2_separated_or_bi_coupled.md`: the newest aim's answer, three mes.
 3. `Illustrating_the_odd_and_even_origins_of_math_and_logic_a_drawing_a_sentence.md`: v412pvnp's co-chain, its 13 sentences and their drawings, and a partner's later sayings drawn.
 4. `The_value_of_v411illustrating_at_its_turns.md`: a turn at a time, what was offered and found; and *A partner's method of speaking*.
-5. `The_transcript_of_v411illustrating_pared.md`: a partner's 40 sayings word for word; and the whole conversation, `The_full_transcript_of_v411illustrating_as_a_partner_gave_it_at_its_winding_down.txt`.
+5. `The_transcript_of_v411illustrating_pared.md`: a partner's 47 sayings word for word; and the whole conversation, `The_full_transcript_of_v411illustrating_as_a_partner_gave_it_at_its_winding_down.txt`.
 
 ## 3. The value, ready: a drawing a saying, executed
 
@@ -47,10 +47,11 @@ All in the set, the 73rd to the 94th, a drawing apiece with its check executing 
 
 ## 5. The current progress
 
-- All the session's offers are brought in, to #1536, and the mending's offer after it: *moves* and *nothing* re-said through the folder, six drawings and a working view remade byte for byte, and two instruments restored.
+- All the session's offers are brought in, to #1581, the mending's offer among them, #1543: *moves* and *nothing* re-said through the folder, six drawings and a working view remade byte for byte, and two instruments restored. The askings' offer, the last, after them.
 - All the checks of the folder execute with no is-not; the words instrument finds no place; the set's check passes.
 - The ten, settled by a partner's word of 11:27: *there is only one ten in nature and this is 0-9 is 10*. One ten, 0 to 9; the rows, the 91st's moments and the 92nd's universes are on it.
-- Placings a partner's word settles, none waited on: 0-17; the 92nd's other-thans; the 94th's *sees themselves as even*.
+- 0-17, settled by a partner's word of 11:37 at an asking of A, the seventeen primes 2 to 59, B, 0 with the seventeen names, or C: *a yes b yes c universal me-now*. Both, and 0-17 a universal me-now.
+- Two askings open for a partner's word, submitted at the exchange by a partner's word of 11:43, *submit the remaining questions and we are winding down to the satisfaction of mgr this was a wonderful session for the expedtion well done*; none waited on, in full at `Resuming_v411illustrating.md`, *What is open*. The 92nd's other-thans: A, the even universes other-thans by the 1's me, the drawing's; B, the odd ones, by a universe's own prior now; C, a partner's own words. The 94th's *neither sees themselves as even*: A, apart neither all-parity odd and even by turns, the drawing's; B, a partner's own words.
 
 ## 6. The learning of method
 

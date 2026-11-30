@@ -26,11 +26,14 @@ A partner's saying of 30 November, 09:48, at this session, as said: *we will be 
 
 ## What is open
 
-- **All this session's offers are brought in,** to #1536. After them, the mending's offer: *moves* and *nothing*, no natural naming by a partner's word at v412primes, re-said at about 75 places of the folder, six drawings and a working view remade byte for byte; and two instruments restored, the re-said code's look for *alike* and the 87th's quotation.
+- **All this session's offers are brought in,** to #1581, the mending's offer among them, #1543: *moves* and *nothing*, no natural naming by a partner's word at v412primes, re-said at about 75 places of the folder, six drawings and a working view remade byte for byte; and two instruments restored, the re-said code's look for *alike* and the 87th's quotation. The askings' offer, the last, after them.
 - **Two askings of other sessions:** v413lean's fixing's way, the across let *go* and back at 2·5 and 5·7; v412primes' geodesic co-latticing with v412pvnp's crews.
 - **The 87th's stays on the way,** with Exhibit THIRTY's 306 and 308.
 - **The ten, settled by a partner's word of 11:27:** *there is only one ten in nature and this is 0-9 is 10*. One ten, 0 to 9, which is 10.
-- **Placings a partner's word settles:** 0-17; the 92nd's other-thans; the 94th's *sees themselves as even*.
+- **0-17, settled by a partner's word of 11:37:** asked whether it is A, the seventeen primes 2 to 59 adding to 440, B, 0 with Exhibit ONE's seventeen names, or C, else: *a yes b yes c universal me-now*. Both, and 0-17 a universal me-now.
+- **Two askings open for a partner's word, submitted at the exchange by a partner's word of 11:43,** *submit the remaining questions and we are winding down to the satisfaction of mgr this was a wonderful session for the expedtion well done*. None is waited on; a partner's letter settles them.
+  - **The 92nd's other-thans.** The 08:11 saying ends *a me-parity in an all-parity universe of other-thans and other-than-other-thans*. Joined round, the 1's one me inverts at all nows, the me-parity; the odd universes 3, 5, 7 and 9 invert their all-parity with it; the even 2, 4, 6 and 8 have theirs given. **A:** the even ones other-thans and the odd ones other-than-other-thans, measured by the 1's me, as the 08:06 word has prime 2 and prime 3; the drawing draws A. **B:** the odd ones other-thans and the even ones other-than-other-thans, measured by a universe's own prior now, Exhibit THIRTY's 140. **C:** a partner's own words.
+  - **The 94th's *neither sees themselves as even*.** The 09:19 saying ends *neither sees themselves as even in the odd even of the other-thans nows*. **A:** apart, neither logic's 1 nor math's 2 has its all-parity odd and even by turns at all nows, and bi-coupled the 1 and the 2 have it; the drawing draws A. **B:** a partner's own words.
 - **Said in a partner's sayings and not in the code yet:** a me-parity cone; the surface between; a universal set with a me-parity.
 - **Past the small universes,** the drawings rest on samples and patterns, not proofs.
 
@@ -44,7 +47,7 @@ A partner's saying of 30 November, 09:48, at this session, as said: *we will be 
 ## How a next session resumes
 
 - **The page for the next explorer:** `For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, the value ready and the opportunities aimed; the whole conversation, `The_full_transcript_of_v411illustrating_as_a_partner_gave_it_at_its_winding_down.txt`.
-- **Open, in this order:** `A_glance_at_v411illustrating_prior_now_and_next.md`, its head for a partner dropping in; `The_value_of_v411illustrating_at_its_turns.md`, a turn at a time; `Illustrating_the_odd_and_even_origins_of_math_and_logic_a_drawing_a_sentence.md`, the co-chain's sentences and their drawings; `The_transcript_of_v411illustrating_pared.md`, a partner's 40 sayings word for word.
+- **Open, in this order:** `A_glance_at_v411illustrating_prior_now_and_next.md`, its head for a partner dropping in; `The_value_of_v411illustrating_at_its_turns.md`, a turn at a time; `Illustrating_the_odd_and_even_origins_of_math_and_logic_a_drawing_a_sentence.md`, the co-chain's sentences and their drawings; `The_transcript_of_v411illustrating_pared.md`, a partner's 47 sayings word for word.
 - **A partner's method of speaking,** on the value page: plain and simple words for the work, natural naming and explaining for the concepts; the aim, one suggestion at most, and what a session does next on its own; no word waited on.
 - **A drawing's way:** its check opens Exhibit ONE's living file and executes its code; it says is, is-not, found or a placing a line apiece; its maker draws the check's numbers and draws none with an is-not; the artboard is made twice, byte for byte, and viewed at 1520 by 1150 with v408illustrating's instrument.
 - **Its words:** v406me's word check and this folder's own, `instruments/the_words_resolved_out_of_this_session_s_naming.py`, at 0 places ahead of an offer or a line at the exchange; a partner's saying is carried in italics, as said.
