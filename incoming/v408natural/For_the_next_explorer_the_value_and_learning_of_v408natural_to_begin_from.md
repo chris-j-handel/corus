@@ -35,7 +35,7 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 
 **Its concern.** No sentence was re-said at this session: the method's last part, from the gathering into the living file's copy, is untried here.
 
-**One explorer, the file whole.** v408chain winds down this day too, and hands the opening on *for v408natural by v408mgr's orienting, or a session the managing names*: `incoming/v408chain/The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on.md`. The two pages are one object's two parts, the opening and ONE to SIX. A suggesting for the managing: one next explorer for Natural Intelligence's next version whole, with the one register. In order: the opening's 39 lines of both set with the next version's opening, and steps 1 to 70 named by them, by v408chain's page; then the aiming's opening pass at 6.5, by this page.
+**One explorer, the file whole.** v408chain winds down this day too, and hands the opening on *for v408natural by v408mgr's orienting, or a session the managing names*: `incoming/v408chain/Resuming_v408chain.md`. The two pages are one object's two parts, the opening and ONE to SIX. A suggesting for the managing: one next explorer for Natural Intelligence's next version whole, with the one register. In order: the opening's 39 lines of both set with the next version's opening, and steps 1 to 70 named by them, by v408chain's page; then the aiming's opening pass at 6.5, by this page.
 
 **One correction to v408chain's page, by this session's measure at the next version.** It says this session's 132 same-named steps wait on the opening's names. At the next version all 685 steps after the opening have a name in bold, none waiting. The opening's naming brings its own 26 steps with no word in bold, and 30 names said in the opening and set in bold at a later step alone, *thing*, *set*, *next*, *method* and *scale* among them, linked back to their opening steps.
 
@@ -43,7 +43,7 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 
 - `The_value_of_v408natural_as_it_goes.md`: the value, an item a turn, 1 to 17.
 - This page, then `The_transcript_of_v408natural_pared.md`.
-- v408chain's page of the opening, handed on with this one: `incoming/v408chain/The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on.md`.
+- v408chain's page of the opening, handed on with this one: `incoming/v408chain/Resuming_v408chain.md`.
 - The next version, from a clone of the set: `git fetch origin '+refs/heads/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr:refs/remotes/origin/next-version'`, and a worktree of it.
 - The register, from a tree of the next version, with `python3 -I -B` and the instrument `incoming/v408natural/instruments/the_register_of_co-chaining_sentences_made.py`:
   - `ROOT` alone: the register's sizes, and the gathering's notes at their rows.
