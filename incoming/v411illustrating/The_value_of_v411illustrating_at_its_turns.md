@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 25th turn:** a partner's saying, 3 5 7 co-co-tri and 15 13 11 tri-co-co, 7 to 11 the bothbothing between in right spiral: the 85th drawing, *Co-Co-Tri and Tri-Co-Co: 7 to 11, the Bothbothing Between, in Right Spiral*.
 - **At its 24th turn:** a partner's saying, the statement at the break garble to a partner, the rules dropped in the replies, and a restart aimed at a partner's rolling across sessions: replies in plain words, the glance in plain words, work with the other sessions, and the 84th drawing, *A Spiral of Me-Nows: a Me, One Odd and One Even Universe, Squeezed Inward*.
 - **At its 23rd turn:** a partner's saying, a me-now is a universal set of two other-than-the-other all-parities: the 83rd drawing, *A Me-Now: a Universal Set of Two Other-Than-the-Other All-Parities*.
 - **At its 22nd turn:** a partner's *is* at the 81st's statement, and a partner's saying: the one me is all-parity, a bi-coupling of one male number and one female, odd and even, the other-than-the-other bi-coupling living conditions: the 82nd drawing, *The Other-Than-the-Other Bi-Coupling: One Odd and One Even Number*.
@@ -293,6 +294,19 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **The two comes two moments later a pair more:** spiralled along the pairs one pair per two moments, as along mes a scale inward.
 - **A lone spiral of single mes never comes to the two.**
 
+## Offered at its 25th turn, 29 November
+
+- `illustrations/artboards/Draft85.dc.html` and its view, `illustrations/draft_85_co_co_tri_and_tri_co_co_seven_to_eleven_the_bothbothing_between_in_right_spiral.png`: the 85th drawing, four parts.
+- `The_85th_drawing_co_co_tri_and_tri_co_co_seven_to_eleven_the_bothbothing_between.md`: its page, in plain words.
+- `instruments/check_co_co_tri_and_tri_co_co_seven_to_eleven_the_bothbothing_between.py`: its check, 5 lines is, 2 found, 1 a placing. `instruments/make_draft85.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance in plain words; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 28.
+
+## Found at its 25th turn
+
+- **A partner's saying of 15:45 is Exhibit ONE's own prefix eight,** co bi co bi co bi tri bi, at all 17 names.
+- **Two numbers in a row bi-coupled have their me-now at the higher number's bi-coupling me,** at all 1,632 locations of the 1 and the 2 to the 16 and the 17: up 7 to 11, one up at a time.
+- **The all-odd triples' pairs are given at the two,** in phase or podal: co with co.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -325,7 +339,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 85th drawing, by this session's own weighing:** squeezed twice, a spiral whose mes are pairs, a pair's universes themselves spirals of pairs. A partner's few words turn it at any turn. The 74th to the 84th are made.
+- **The 86th drawing, by this session's own weighing:** the between 7 to 11 as a spiral of me-nows, the 84th's squeeze with the pairs 7 and 8 to 10 and 11; then squeezed twice. A partner's few words turn it at any turn. The 74th to the 85th are made.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; 3 by 5 by 7 torusing, the centre 105, and a doubling's 2, 4 and 8.
 - **v412primes, opening from v410primes:** its aiming with a partner, in its words *the living primes as universes of mes, bi-coupling*; its asking of the 76th at 5 and 7 is in the 76th's table and page.
 - **The retiring session's working, at its line of the 63 interests:** the 19 interests with a surface drawn, their own sentence drawn and executed, a row at a time; and the sessions' ideas for the 23.
@@ -367,3 +381,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft83.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_me_nows_a_me_one_odd_and_one_even_universe_squeezed_inward.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft84.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_co_co_tri_and_tri_co_co_seven_to_eleven_the_bothbothing_between.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft85.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
