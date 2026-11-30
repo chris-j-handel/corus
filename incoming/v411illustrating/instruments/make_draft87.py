@@ -84,7 +84,7 @@ for i, t in enumerate(("At the two a me 1 inverts with any parity reaching it ot
     over.append(word(60, 78 + 30 * i, 880, t, size=20, h=28))
 over.append(word(960, 62, 550, "concept for concept, between", weight=600, size=12.5))
 for i, t in enumerate(("a partner's saying · yes continue: what in the openings lines the me-nows up",
-                       "Exhibit ONE · <em>Its selves' parities invert one to the next along and across</em>",
+                       "Exhibit THIRTY 307 · an even spiral: <em>each self inverts with each moment</em>",
                        "Exhibit ONE's code · a me stays at its prior's parity surfacing alone",
                        "the 84th · a spiral of pairs, its 93 of 480 openings alternating")):
     over.append(word(960, 82 + 16.6 * i, 550, t, size=11.8, h=16, color=GREY))
@@ -191,7 +191,7 @@ tried, alt, sub, sub_alt = own["the84th"]
 found = (("the even universes line the me-nows up, linked at the even's me 1",
           f"all {T('even', 'spirals'):,} openings of 8 small spirals: at the two the odd me 1s other-than the even me 1s; the {T('even', 'four', True)} of one parity, a round of four"),
          ("an even universe inverting one to the next along at its opening never stays",
-          f"{T('even', 'inverting evens') + T('odd', 'inverting evens'):,} of them at the two, both links: its me 1 its opening's, a moment inverted"),
+          f"{T('even', 'inverting evens') + T('odd', 'inverting evens'):,} of them at the two, both links: Exhibit THIRTY's 307, bi-coupled and linked"),
          ("linked at the odd's me 1, the link can part in place of the across",
           f"an odd's me 1 at one parity with its even's at {same_o:,} of {two_o:,}; such a pair other-than the pair ahead, all {held_ok:,}"),
          (f"the 84th's {alt} of {tried}, again",
