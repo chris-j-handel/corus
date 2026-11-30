@@ -1,12 +1,13 @@
 """Geodesic triangulation: from two numbers with a difference between them, the primes around both and around a third
-number off the line between them, however far, by a co-sequential approach, one me-parity, prior, now, next. By a
-partner's saying of 30 November, 08:16, at v412pvnp.
+number off the line between them, however far, by a co-sequential approach, one me-parity, prior, now, next; no end of
+the co-chaining until no other-than remains, the third number its end, or a set of all numbers within x of y. By a
+partner's sayings of 30 November, 08:16, 08:35 and 08:37, at v412pvnp.
 
 Usage, from the set's root:
   python3 -I incoming/v412pvnp/instruments/geodesic_triangulation_from_two_numbers_to_a_third.py .
 
 v412pvnp's own program. It opens Exhibit ONE's living file and executes its code as it is in the file, for the
-me-parity, + and its other-than; it writes no file, and it ends in about half a minute.
+me-parity, + and its other-than; it writes no file, and it ends in about ten seconds.
 
 A prime's circle: its places 0 to p - 1. A number's places on the prime circles are its geolocation; a circle's 0 is a
 wall. A number's own circle: the circle of n places, raising on it. Two ways of finding the primes are beside each
@@ -280,6 +281,147 @@ say("is" if ok else "is-not",
     f"the primes around 10^100, 10^100 - 797 and 10^100 + 267, the parity surviving at the thirteen prime bases and at 50 "
     f"more, a strong sign and no proof; at all {len(between) + 1:,} numbers between them, at a base the parity separates or "
     f"the path closes other-than 1, a proof of a composite. Around 7 and 15: 5, 7, 11, 13 and 17.")
+
+
+# 7 · no end before the other-thans are gone: the co-chain to the third number, and its end
+def co_chain_to_third(a, b, c, cs):
+    d = b - a
+    q = (c - a) // d
+    n, sign = abs(q), (1 if q >= 0 else -1)
+    steps, fine, spans = 0, True, [d]
+    while spans[-1] * 2 <= n * d:                            # out: the span doubled, at or below the other-thans to go
+        spans.append(spans[-1] * 2)
+        steps += 1
+    x, xp, walked = a, places(a, cs), []
+    for s in reversed(spans):                                # back: the other-thans remaining, fewer than the span passed
+        if abs(x - a) + s <= n * d:
+            x += sign * s
+            xp = [(v + sign * s) % p for v, p in zip(xp, cs)]
+            walked.append(sign * s)
+        steps += 1
+        fine &= 0 <= n * d - abs(x - a) < s
+    r = c - x
+    fine &= 0 <= r < d
+    A, Ap, B, Bp = x, list(xp), x + d, [(v + d) % p for v, p in zip(xp, cs)]
+    remaining = (c - A) + (B - c)
+    while A != c or B != c:                                  # two crews dig from the pair's two to the third number
+        if A != c:
+            A, Ap = A + 1, [(v + 1) % p for v, p in zip(Ap, cs)]
+            walked.append(1)
+        if B != c:
+            B, Bp = B - 1, [(v - 1) % p for v, p in zip(Bp, cs)]
+        now_remaining = (c - A) + (B - c)
+        fine &= 0 <= now_remaining < remaining                # at all steps an other-than remains, and it lessens
+        remaining = now_remaining
+        steps += 1
+    fine &= remaining == 0 and Ap == Bp == places(c, cs)    # at the third number, none remains
+    all_parity = 1
+    for w in walked:
+        all_parity *= (-1) ** abs(w)
+    fine &= sum(walked) == c - a and all_parity == (-1) ** (c % 2) * (-1) ** (a % 2)
+    return fine, steps
+
+ok, n7 = True, 0
+for a in range(21):
+    for b in range(a + 1, 21):
+        for c in range(201):
+            if not a <= c <= b:
+                ok &= co_chain_to_third(a, b, c, c19)[0]
+                n7 += 1
+c100 = [p for p in circles if p <= 100]
+for top, many in ((10 ** 12, 300), (10 ** 100, 50)):
+    for _ in range(many):
+        a = random.randrange(top // 2)
+        b = a + random.randrange(1, 101)
+        c = random.randrange(b + 1, top)
+        ok &= co_chain_to_third(a, b, c, c100)[0]
+fine_g, steps_g7 = co_chain_to_third(7, 15, G, c1000)
+ok &= fine_g
+say("is" if ok else "is-not",
+    f"No end before the other-thans are gone: going out, the span stays at or below the other-thans to the third "
+    f"number; coming back, after all steps the other-thans remaining are fewer than the span passed; and two crews dig "
+    f"from the pair's two to the third number, the other-thans remaining fewer at all steps. At all steps before the "
+    f"third number an other-than remains, and at the third number none remains: the end of other-than-all-parity, the "
+    f"path's all-parity, -1 raised to all its other-thans, the third number's place on the circle of 2 against the "
+    f"starting number's. At all {n7:,} triples to 200, 300 to 10^12 and 50 to 10^100; from 7 and 15 to 10^100, "
+    f"{steps_g7} steps, {steps_g} in the approach and {steps_g7 - steps_g} for the crews.")
+
+
+# 8 · the third number a set: all numbers within x of y
+def co_chain_to_set(a, b, y, w, cs, prime_cs):
+    lo, hi = y - w, y + w
+    near, far = (lo, hi) if lo > b else (hi, lo)
+    fine_near, steps = co_chain_to_third(a, b, near, cs)
+    fine_far, _ = co_chain_to_third(a, b, far, cs)
+    fine = fine_near and fine_far and (lo + hi) % 2 == 0
+    mid = (lo + hi) // 2
+    A, Ap, B, Bp = lo, places(lo, cs), hi, places(hi, cs)
+    dug, members = {lo, hi}, hi - lo + 1
+    while A < B:                                             # two crews from the edges, toward one another
+        A, Ap = A + 1, [(v + 1) % p for v, p in zip(Ap, cs)]
+        B, Bp = B - 1, [(v - 1) % p for v, p in zip(Bp, cs)]
+        dug |= {A, B}
+    fine &= A == B == mid and Ap == Bp == places(mid, cs) and len(dug) == members
+    found = along_foreseen(lo, hi, prime_cs)
+    return fine, found
+
+ok, n8 = True, 0
+for a in range(13):
+    for b in range(a + 1, 13):
+        for y in range(0, 121):
+            for w in range(0, 6):
+                lo, hi = y - w, y + w
+                if lo < 0 or not (lo > b or hi < a):
+                    continue
+                fine, found = co_chain_to_set(a, b, y, w, c19, circles)
+                ok &= fine and found == [n for n in range(lo, hi + 1) if survives(n)]
+                n8 += 1
+for _ in range(300):
+    a = random.randrange(10 ** 11)
+    b = a + random.randrange(1, 101)
+    w = random.randrange(0, 501)
+    y = random.randrange(b + w + 1, 10 ** 12)
+    fine, found = co_chain_to_set(a, b, y, w, c100, circles)
+    ok &= fine and found == [n for n in range(y - w, y + w + 1) if survives(n)]
+fine7, found7 = co_chain_to_set(7, 15, 10 ** 6, 50, c100, circles)
+ok &= fine7
+say("is" if ok else "is-not",
+    f"The third number a set, all numbers within x of y: the approach reaches the set's two edges, y - x and y + x, the "
+    f"same in parity, their between y; two crews dig from the edges toward one another and join at y, found across, "
+    f"with no end until all 2x + 1 members of the set are dug; and the primes in the set, by the walls foreseen from an "
+    f"edge's places, are the same as plain checking. At all {n8:,} sets of small numbers and at 300 sets to 10^12 with x "
+    f"to 500. A third number is the set with x 0. From 7 and 15 to the numbers from 999,950 to 1,000,050: "
+    f"{', '.join(f'{p:,}' for p in found7)}.")
+
+
+# 9 · a number's prime-ness, co-chained to its end
+def prime_co_chain(n, cs):
+    visited = 0
+    for p in cs:
+        if p * p > n:
+            return "prime" if n >= 2 else "neither", visited  # no circle remains up to the root
+        visited += 1
+        if n % p == 0:
+            return "composite", visited                       # a wall: the co-chain ends at the least prime part
+    return "open", visited                                    # the circles run out before the root
+
+ok = all((prime_co_chain(n, circles)[0] == "prime") == (n in primes_to) for n in range(2, 100_001))
+around_c = []
+for _ in range(10):
+    c = random.randrange(10 ** 11, 10 ** 12)
+    for z in around_by_raising(c):
+        kind, visited = prime_co_chain(z, circles)
+        if survives(z):
+            ok &= kind == "prime" and visited == sum(1 for p in circles if p * p <= z)
+            around_c.append(visited)
+ok &= prime_co_chain(G + 267, circles)[0] == "open"
+say("is" if ok else "is-not",
+    f"A number's prime-ness, co-chained to its end: its co-lattices with the primes in turn, a circle a step up to its "
+    f"root; the co-chain ends at a wall, a composite at its least prime part, or with no circle remaining, a prime. At "
+    f"all numbers 2 to 100,000, the same as prime-priming; the primes around ten third numbers to 10^12 go through all "
+    f"their circles, {min(around_c):,} to {max(around_c):,}, before their end. At 10^100 + 267 the circles to 1,100,000 "
+    f"end with no wall and its root far past them: its co-chain is open, and raising at thirteen bases, line 4, ends "
+    f"it early, a pattern match.")
 
 print()
 print(f"{lines.count('is')} lines is, {lines.count('found')} found, {lines.count('is-not')} is-not.")
