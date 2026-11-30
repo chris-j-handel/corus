@@ -59,6 +59,9 @@ for p in plain:
             if not m: continue
             tot += 1; got += norm(m.group(3))[:90] in NG
         placed = f'{got} of {tot} placed'
+    if not notes:   # a page of notes in its own form, for the managing's hand, said by its name
+        own = pick(r'_notes\.md$')
+        if own: placed = 'a page of notes in its own form: ' + '; '.join(own)
     op = [f"#{o['number']}" for o in opens if o['head']['ref'].endswith('-' + s) or o['title'].startswith(s + ':')]   # a session's offer by its branch's last name or its title's first
     said = hour(hand[-1]['created_at']) if hand else ('not yet: a continuing session, by a partner\'s word at v413captain, 30 November, 10:02' if s == 'v409mgr' else 'not yet')
     rows.append([s, said, '; '.join(nxt) or 'none found', '; '.join(res) or 'none found',
