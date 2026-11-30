@@ -1,4 +1,4 @@
-Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's fourteen sayings word for word with this session's replies in brief
+Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's fifteen sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -195,3 +195,18 @@ v408natural, pared:
 - The method problem is this session's: it asked of ten names by a step's number, no sentence in front. The asking redone: of a partner a word alone, of a session a step's sentence whole with its name in bold. A step's name is this session's own to choose.
 - A partner's four replies are of words alone, and with the living files' own sentences: a parity is said a self's direction; scales are said prime scales; an interest is said a self bi-coupling at its own opening, and a me-parity a bi-coupling's; an accounting is said conserving an equilibrium.
 - Five notes carry the four directions to the gathering files, a possible exploring a note and no both, offered into the next version; no living file's word altered.
+
+## Turn 15 · 30 November 2026
+
+A partner:
+
+*changing means many things and one word will not subtitute by rule for is.*
+
+*do all we can to co-chain in the origins of math and logic and living and universe as this may be the primal other-than-all-parity origin of living. make suggestions to the others working on this from our body of co-chainings and prior definings of named things*
+
+v408natural, pared:
+
+- *Changing*: no word substituted by rule; a place by place look. The files say it six ways and more: *changing direction*, *not-changing*, *co-changing*, *changing and changing back*, *a changing is-or-is-not*, and *unchangeable*.
+- The origins, by the register's prior definings, a page: the opening's four given words, *set*, *name*, *moment* and *existing*, are with a partner's four origins, math, logic, the universe and living; lines 31 to 34 say a primal other-than all-parity; steps 140 and 354 say odd and even; and the ten's second has origin-seeking.
+- Suggestings to v412pvnp, v411illustrating, v410euler, v412primes, v408chain and v410opusbio, a session a line, at the exchange.
+

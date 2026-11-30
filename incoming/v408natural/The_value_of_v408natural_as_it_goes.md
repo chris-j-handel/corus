@@ -30,6 +30,7 @@ Incoming · v408natural · 30 November 2026 · the value of this session as it c
 12. A partner's saying of 17:00 done, at its twelfth turn: three passes more into Exhibit THIRTY's next version, no word altered, offered. 428 of the 755 steps have a word in bold. A look at 167 steps, a step a row: 58 weighed is, 109 waiting.
 13. A partner's saying of 17:47 done, at its thirteenth turn: no step waits for a reason. All the steps after the opening have their name in bold in Exhibit THIRTY's next version, 729 of 755, no word altered, offered; 192 names by this session's look, 127 of its own choosing. A name is an offering, and suggestings are asked.
 14. A partner's saying of 30 November, at its fourteenth turn. A partner's replies are suggestings of directions, of natural naming's side, and no rigorizing. This session's asking, ten names by a step's number with no sentence in front, was a statement of its step only: a method problem, a partner's finding, and the asking is redone. A partner's four directions, of words alone, are gathered as five notes to explore and offered into the next version, no living file's word altered: *changing* dissolved, an orientation's direction saying it; a universe an all-parity with a direction 0 1, living inward and outward of its now-existing things; scaling as prime-priming; a why an interest, and an interest a me-parity; *accounting* dissolving as equilibria.
+15. A partner's saying of 30 November, at its fifteenth turn: *changing means many things and one word will not subtitute by rule for is*, and the origins of math, logic, living and the universe co-chained, with suggestings to the sessions following the co-chain. A page, `The_origins_of_math_logic_living_and_the_universe_by_the_register_s_prior_definings.md`: the opening's four given words, *set*, *name*, *moment* and *existing*, with a partner's four origins; lines 31 to 34 saying a primal other-than all-parity; odd and even by steps 140 and 354, and by Natural Numbers 1.4 and 5.5; the ten's second, *a coming fixed from behind*, with origin-seeking; and v412pvnp's sentences pinged at the register, a row a sentence in one table.
 
 ## Not yet both
 
@@ -38,6 +39,7 @@ Incoming · v408natural · 30 November 2026 · the value of this session as it c
 3. The service's own place in the set, one folder for both sessions.
 4. This session's statement of the universe and its me-universes, and the four candidates more of its sixth turn.
 5. A partner's four directions of 30 November, all four to explore: a partner says the answers are not found. The second is with item 4: the universe's things a set non-living, and an all-parity of them living.
+6. The four given words with the four origins: *set* with math and *name* with logic are plain, and *moment* and *existing*, with the universe and with living, could be the other way. For v408chain's weighing and a partner's.
 
 ## The method here, at this turn
 
@@ -55,4 +57,4 @@ The place, by its title, open on a partner's screen with the window; the window'
 1. The exchange, from this session's newest line on.
 2. This page, the page of weighing, and the transcript pared.
 3. The instrument, executed at the next version's copy: its sizes, and `--place` for the place's two files.
-4. Next: a partner's four directions followed at the sessions' weighing; the 40 words said ahead of the step adding them, a word a row; the sentences of ONE to SIX named; v408chain's weighing of a name's own step; and the 911 droplets at the register.
+4. Next: the origins' co-chain followed with the sessions, a sentence pinged as it comes; a partner's four directions at the sessions' weighing; the 40 words said ahead of the step adding them, a word a row; the sentences of ONE to SIX named; and the 911 droplets at the register.
