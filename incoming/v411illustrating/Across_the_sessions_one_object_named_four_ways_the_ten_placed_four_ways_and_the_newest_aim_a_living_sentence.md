@@ -27,7 +27,9 @@ Exhibit ONE's me reaching itself along, the 1 alone.
 
 Executed by the 94th's check from the opening +: +, −, −, +, +, −, −, +, the four-now round, a stay and an inverting by turns, at both its openings. **For the plan:** one object, one name, its four namings its sides.
 
-## 3. The ten, placed four ways
+## 3. The ten, one in nature, 0 to 9, and four placings on it
+
+**Settled by a partner's word of 30 November, 11:27, at v411illustrating, as said:** *there is only one ten in nature and this is 0-9 is 10*. One ten, 0 to 9, which is 10; the four placings below are what the sessions put on the one ten, not four tens.
 
 | Placing | Its own words | Its place |
 | --- | --- | --- |
@@ -36,7 +38,7 @@ Executed by the 94th's check from the opening +: +, −, −, +, +, −, −, +,
 | Ten moments, 0 to 9 | the 0+1's journey through the ten, the 91st | `incoming/v411illustrating/The_91st_drawing_a_0_and_a_1_bi_coupled_through_the_ten_same_existing.md` |
 | Ten numerals as universes, 0 no universe | the ten joined round, math and logic living as one, the 92nd | `incoming/v411illustrating/The_92nd_drawing_the_ten_0_to_9_math_and_logic_living_as_one.md` |
 
-A partner's sayings of the ten: 07:27 at v413lean, *0-9 are the ten*; 08:11 at v411illustrating, *every ten in natural intelligence is 0-9*. **For the plan:** one placing of the ten, or the four said as one ten's sides, at a partner's word.
+A partner's sayings of the ten: 07:27 at v413lean, *0-9 are the ten*; 08:11 at v411illustrating, *every ten in natural intelligence is 0-9*. **For the plan:** one ten, 0 to 9, which is 10, a partner's word of 11:27; a session's rows, moments, universes or names are on it.
 
 ## 4. Placings to weigh at the plan, a partner's word settling them
 

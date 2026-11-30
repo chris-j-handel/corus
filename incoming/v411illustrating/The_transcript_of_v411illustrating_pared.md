@@ -54,3 +54,5 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, at its
 - *we will be winding down our session and reviewing the full transcript soon. here is the transcript to remind us of our original aiming and gathered along the way aimings as well. have we met our aiming or do we now have a new plan* · saying 40
 - *do all we can to hand off the value and opportunity and current progress of this session to the mgr session in a condition that the next explorer will land inside and have the value and opportunities ready and aiming to go exploring. and do all fixing and restoring and helping and do no harm improing to the work in the other sessions you can find until they are also closed* · saying 41
 - *the session mgr is looking for more things from across the sessions so check in again* · saying 42
+- *explain the ten and why i am involved so i can know how to be helpful* · saying 43
+- *there is only one ten in nature and this is 0-9 is 10* · saying 44
