@@ -31,9 +31,9 @@ def outcome(own, got):
 math_origin = outcome([], []) == (0, None) and all(outcome([], [("s", p)]) == (p, p) for p in (1, -1))
 logic_origin = all(outcome([("s", p)], []) == (-p, -p) for p in (1, -1))
 say("is" if math_origin and logic_origin else "is-not",
-    "The two origins are two cases of one cell. Math's: a self with no prior, no thing, stays no thing with nothing "
+    "The two origins are two cases of one cell. Math's: a self with no prior, no thing, stays no thing with no parity "
     "reaching it, and a parity reaching it is that parity next, other-than no thing. Logic's: a self with a prior, a named "
-    "thing, with nothing reaching it is its prior's other-than next, by itself.")
+    "thing, with no parity reaching it is its prior's other-than next, by itself.")
 
 # 2 · the code's comparing: 7-now-observing beside 15-next-observing, and no other name
 comparing = [l for l in code.splitlines() if re.search(r"==|!=|<|>", l)]
@@ -168,7 +168,7 @@ for p in (3, 5, 7):
             break
         soc = step(soc, routes)
 say("is" if none_stays and all_from == {3: 4, 5: 6, 7: 8} else "is-not",
-    "The snap before both origins: spirals of 3, 5 and 7 mes, no prior and nothing laid, are no thing at all 20 moments; "
+    "The snap before both origins: spirals of 3, 5 and 7 mes, no prior and no parity laid, are no thing at all 20 moments; "
     "from no thing, no thing. With one me given a parity, an opening laid from outside before the code executes, all are "
     "things from moment 4, 6 and 8, one me a moment. The code's origin, its opening, is after the snap.")
 
@@ -203,7 +203,7 @@ for v in (1, -1):
 say("is" if keys == ["_4_now_co_same_existing"] and same_name and other_name else "is-not",
     "Same-named: a parity is under a name, 4-now-co-same-existing in the code, and a prior is set beside what reaches it "
     "under its own name alone. An s reaching an s: the same, it stays; other, it turns. A t reaching an s passes it by: the s "
-    "turns by itself, nothing of its name reaching it, and the t is a thing next. A universe's all-parity is of its "
+    "turns by itself, no parity of its name reaching it, and the t is a thing next. A universe's all-parity is of its "
     "same-named parities.")
 
 print()
