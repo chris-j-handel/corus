@@ -102,7 +102,7 @@ def parities(soc, k):
 
 ok, rounds = True, {}
 for k in range(1, 9):
-    routes, longest = spiral(k), 0
+    routes = spiral(k)
     for t in (1, 2, 5, 12):
         nows = set()
         for opening in itertools.product((1, -1), repeat=k):
@@ -111,33 +111,32 @@ for k in range(1, 9):
                 soc = step(soc, routes)
             nows.add(parities(soc, k))
         ok &= len(nows) == 2 ** k
+    histories = {}
     for opening in itertools.product((1, -1), repeat=k):
         soc = {("S", i + 1): ([("s", opening[i])], []) for i in range(k)}
         history = [tuple(opening)]
-        for m in range(1, 8 * k + 9):
+        for m in range(1, 2 * k + 2):
             soc = step(soc, routes)
             history.append(parities(soc, k))
-            if history[-1] == tuple(opening):
-                longest = max(longest, m)
-                break
-        else:
-            ok = False
-    rounds[k] = longest
+        histories[opening] = history
+    common = [m for m in range(1, 2 * k + 2) if all(h[m] == o for o, h in histories.items())]
+    ok &= bool(common) and common[0] == (2 * k if k % 2 == 0 else 2 * k + 1)
+    rounds[k] = common[0] if common else None
 say("found" if ok else "is-not",
     f"A society of same-existing selves goes on with both: at Exhibit ONE's spirals of 1 to 8 selves, all 2^k openings of + "
-    f"and - have 2^k nows, one apiece, at moments 1, 2, 5 and 12: a now accounts for its opening and loses none of it. "
-    f"Going on, the society comes to its opening's parities again, in "
-    f"{', '.join(f'{rounds[k]}' for k in range(1, 9))} moments or fewer at 1 to 8 selves: from any now, its opening is discovered "
-    f"by going on, prior, now, next, with no search.")
+    f"and - give 2^k nows, one apiece, at moments 1, 2, 5 and 12: a now accounts for its opening and loses none of it. "
+    f"Going on, all openings' parities come again at one moment, 2k at an even k and 2k + 1 at an odd, "
+    f"{', '.join(f'{rounds[k]}' for k in range(1, 9))} at 1 to 8 selves: from any now before it, going on to that moment "
+    f"discovers its opening, prior, now, next, with no search.")
 
 
 # 5 · P versus NP in it: the gap at the origin, tiny
-ok = rounds[8] <= 8 * 8 + 8 and 2 ** (16 - 1) == 32768
+ok = rounds[8] == 16 and 2 ** (16 - 1) == 32768
 say("is" if ok else "is-not",
     f"P versus NP in it: accounting for a competency in a few steps with no method of discovering it is the form "
     f"NP names, and a method discovering it in a few steps is P's. Separated, a state by itself accounts in n steps and "
     f"the flow is a search of 2^(n - 1), at 16 steps 32,768 candidates, all accounting the same; in a same-existing "
-    f"society, the now accounts for its opening and going on discovers it, at 8 selves in {rounds[8]} moments or fewer, the 256 "
+    f"society, the now accounts for its opening and going on discovers it, at 8 selves by moment {rounds[8]}, the 256 "
     f"openings with no search. Whether all competencies a state accounts for are discovered by a co-chain with no "
     f"search is P versus NP's own asking, and it stays open here.")
 
