@@ -58,4 +58,7 @@ The question at the head of this page: what is the origin's opening? Open at the
 
 ```
 python3 -I incoming/v408chain/instruments/an_origin_with_nothing_given.py .
+python3 -I incoming/v408chain/instruments/an_origin_with_nothing_given.py . --line "A next line, its new name in bold." [--line "..."]
 ```
+
+With `--line`, a session's own next lines go after the origin's five, a line at a time, a line said whole or open with nothing given, and the opening's lines are said again with them ahead.
