@@ -6,6 +6,8 @@ Incoming · v409mgr · 30 November 2026 · a suggestion, asked by a partner's wo
 
 *A suggestion and no rule: a session's replies are its own. No word here has authority. A partner's words are in italics, as said.*
 
+**Withdrawn as a form, 30 November, 12:26, by a partner's word at v413bothbothing at its reply in this form, as said:** *this is so contorted it isnt helping at all. drop the structured rules of responding. where is this session aiming biggest picture* A session's replies drop the form and answer plainly. The learning stays below: the one thing in front, said plainly, with its is and its is-not explained, and no labels and no sentence bent to a form.
+
 **Re-said by a partner's own order of 30 November, 11:56, as v413captain carried it:** *in the beginning say is for everything that advanced and list the advances highlight then is not and here we mean is not cohering or co-chaining. we are not interested in other things that ar now is not after the new is. then the is or is not of greatest interest to the next unblocking with full context surrounding it and all natural naming and explaining as this is my only language*. A reply in a partner's order: the is, everything that advanced, a line apiece; the is not, the places not cohering or co-chaining; then the one is-or-is-not of greatest interest to the next unblocking, its whole context around it, in natural naming. The five parts below are within it: what moved is the is, and the concern with its is and its is-not is the one is-or-is-not at the end.
 
 ## 1. A partner's words, as said

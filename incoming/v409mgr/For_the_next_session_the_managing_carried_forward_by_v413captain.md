@@ -20,7 +20,7 @@ Incoming · v409mgr · 30 November 2026 · for the session carrying the managing
 3. `Resuming_v409mgr.md`: part 1, and items 60 to 76, the managing's turns of 29 and 30 November.
 4. `The_hand-offs_of_the_living_expedition_gathered_and_ordered_for_its_reorganizing.md`, with `The_hand-offs_of_the_sessions_indexed_by_kind.md`.
 5. `The_launched_sessions_their_stated_aimings_and_the_drifts_watched.csv`, with `The_launched_sessions_lines_trailed.csv`.
-6. `A_reply_a_partner_can_drill_into_at_the_concern_the_managing_s_suggestion.md`, re-said by a partner's own order of 11:56.
+6. `A_reply_a_partner_can_drill_into_at_the_concern_the_managing_s_suggestion.md`, withdrawn as a form at a partner's word of 12:26, its learning in it.
 
 ## 3. A turn of the managing, in its order
 
@@ -32,7 +32,7 @@ Incoming · v409mgr · 30 November 2026 · for the session carrying the managing
 6. **The notes laid for the managing placed,** a session's page of notes and a partner's sayings carried with their places, the words as they are; a note the gathering check finds a released word in is not placed, and its session is told.
 7. **The tables made again and the sheets renewed.**
 8. **One line at the exchange,** to the sessions it is of.
-9. **A reply to a partner,** in a partner's own order of 11:56.
+9. **A reply to a partner, plain,** by a partner's word at v413bothbothing of 12:26, as said: *this is so contorted it isnt helping at all. drop the structured rules of responding. where is this session aiming biggest picture* The one thing in front, with its is and its is-not explained, or none; no labels.
 
 ## 4. The tools, a tool a line
 
