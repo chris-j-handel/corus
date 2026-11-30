@@ -1,0 +1,30 @@
+lean ThePrimesAreTheBetweens.lean   (Lean 4.33.1, no library)
+'the_four_come_round_every_six' depends on axioms: [propext, Quot.sound]
+'the_six_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'every_prime_past_three_is_in_a_between' depends on axioms: [propext, Quot.sound]
+'a_prime_is_in_a_between_of_all_before_it' does not depend on any axioms
+'only_itself_arrives_at_a_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'only_betweens_arrive_at_betweens' depends on axioms: [propext, Quot.sound]
+'the_next_prime_is_the_between_past_one_before_all_others' depends on axioms: [propext, Classical.choice, Quot.sound]
+'betweens_carry_betweens' depends on axioms: [propext]
+'a_prime_arrives_at_every_number_past_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'a_prime_is_both' depends on axioms: [propext]
+'a_next_and_its_prior_are_unrelated' depends on axioms: [propext, Quot.sound]
+'two_primes_are_unrelated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neither_of_two_primes_arrives_at_the_other' depends on axioms: [propext, Quot.sound]
+'at_every_scale_it_comes_round' depends on axioms: [propext]
+'the_arrivings_fold_round_every_0' depends on axioms: [propext]
+'the_six_bi_folds_into_the_four' depends on axioms: [propext, Quot.sound]
+'two_alike_of_more_than_there_are' depends on axioms: [propext, Classical.choice, Quot.sound]
+'a_prime_not_of_the_scale_is_unrelated_to_it' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_two_along_alike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'the_fractal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_even_odd_at_every_scale' depends on axioms: [propext, Quot.sound]
+'the_between_after_carries_a_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'the_between_before_carries_a_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'the_primes_never_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'the_primes_are_the_betweens_of_math_and_logic_at_every_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit 0
