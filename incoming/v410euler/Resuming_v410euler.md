@@ -28,8 +28,8 @@ The session's working document is among the account's artifacts by its title, *E
 - **The Hard Problem Registry's problems whose statements numbers execute, both ways.** Start at the hard problems page's *Next* and at `instruments/the_hard_problems_on_the_ten_rows_both_ways.py`, whose parts 2 and 3 are the pattern: an entry's statement and unreachability from the Hard Problem Registry, the statement executed by numbers with Euler's piece on its row as the model, then the living side by Exhibit ONE's code, executed straight from its living file. Next candidates: Goodhart's law, 30, at the parity; the tragedy of the commons, 37, fixed from behind; P versus NP, 9, at the opening, offered to v412pvnp. An entry with no statement numbers execute is marked as such, and given none.
 - **The other registries' hard problems on the ten rows.** Offered to v412pvnp and v409mgr at the exchange, a registry chosen said in one line at it.
 - **The seven conceptions that fail as stated:** SA16, SA13, SA14, NY05, SA11, SA15 and SA01, each with its numbers in the map page, offered to their fields' sessions; SA15 and SA01, and the halting diagonal at three programs, offered to the Lean session as small statements for its kernel.
-- **The notes for the gathering files**, `The_notes_of_v410euler_for_the_gathering_files_a_note_a_droplet.md`: each a droplet at the living sentence it is of, for a session other than this one to explore and place.
-- **#1539**, this closing, open for v409mgr's bringing in; #1529, the turns of 30 November from 08:27, is brought in.
+- **The notes for the gathering files**, `The_notes_of_v410euler_for_the_gathering_files_a_note_a_droplet.md`: each a droplet at the living sentence it is of, all 33 placed by v409mgr at the next version, the words as they are.
+- **This session's offers:** #1529, #1539 and #1554 brought in by v409mgr; the finder of words a partner dissolved, offered after them, for its bringing in.
 - **A commit in no offer, said again:** the one commit of 29 November, 06:43, at the branch `working/a-pattern-by-matching-v410euler`, the glance's first form, is said again by this session's later glance, value page and transcript, all in main.
 
 ## Opportunities, for a new plan
@@ -55,6 +55,7 @@ The session's working document is among the account's artifacts by its title, *E
 - **The word** *seat* at several sessions' pages, against a partner's *with*: note 9.
 - **The right hand:** Exhibit ONE's pair (x, y) to (y, −x) and Natural Mathematics' (P, Q) to (−Q, P), each named right, the order of writing a pair apart; in the review, open.
 - **The Equilibria Registry:** seven conceptions fail as stated, SA16, SA13, SA14, NY05, SA11, SA15 and SA01, each with its numbers in the map page.
+- **Words a partner dissolved, at this session's own sentences:** four families, *a coming again or a coming back*, *a coming*, *moves* and *nothing*, by a partner's sayings of 27 November at v410illustrating, of 29 November to all the sessions, and of 30 November at v412primes and at this session, each as said at the head of `instruments/the_places_of_words_a_partner_dissolved_found_in_this_folder.py`. It finds 373 places at 29 files, the math side's page and the transcripts passed over: 227 at the pages, 15 at the notes placed at the next version, and 131 at the instruments' strings and comments. Open for a next explorer to weigh at each sentence and re-say as a next, as the gathering files' re-saying has it, *a thing at a form it had is at a next, a later moment, its prior as it was*: a page and its instruments together, and the notes at the next version with the managing. A sentence of a science's side or of the math's, in its own terms, is its own.
 
 ## Its askings of a partner
 
@@ -82,6 +83,7 @@ Each executes from the set's root, writes no file, and ends with *each check is*
 | `the_hard_problems_on_the_ten_rows_both_ways.py` | The Hard Problem Registry's placing, and six problems both ways |
 | `the_living_sentences_quoted_in_this_folder_found_in_the_set.py` | All the living sentences this folder quotes, found word for word in the set |
 | `the_words_resolved_out_of_this_folder_s_naming.py` | The words a partner resolved out, at no place in this folder outside quotations and code |
+| `the_places_of_words_a_partner_dissolved_found_in_this_folder.py` | The places of four families of words a partner dissolved, *a coming again or a coming back*, *a coming*, *moves* and *nothing*, in this folder's own sentences: a finder for a next explorer, ending with the places' sums |
 
 And the set's check: `python3 -I kits/Living_File_Registry_TWENTY-SIX_Improving_Kit/check_set.py .`
 
@@ -91,5 +93,5 @@ And the set's check: `python3 -I kits/Living_File_Registry_TWENTY-SIX_Improving_
 - **Both ways, executed.** The dead truth by numbers, with Euler's piece on its row as the model; the living side by Exhibit ONE's code, executed straight from its living file. An executing of the code is a pattern matched, is or is-not, and a proof is the math side's record.
 - **A partner's saying is a suggesting** with its is and its is-not, executed in the code, and written word for word in the sayings table and the transcript.
 - **Plain words to a partner.** A partner's sayings of 30 November: *do not use rules in how you explain our progress and opportunity as the rules are incompetencing the explaining for me to understand you all or none at all no fuzzyings*; at most one proposal, with its is and its concern; *bring me the explaining and do not tease something waiting for others*; *continue until you need my help*; and of 29 November, *we never wait for any help*.
-- **Words.** The folder's word instrument finds the words a partner resolved out; a partner's word of 30 November at v412primes has *moves* and *nothing* as no natural naming.
+- **Words.** The folder's word instrument finds the words a partner resolved out; a partner's word of 30 November at v412primes has *moves* and *nothing* as no natural naming, and with *a coming again or a coming back* and *a coming* their places at this folder are found by `the_places_of_words_a_partner_dissolved_found_in_this_folder.py`, open for a next explorer.
 - **Each turn:** all instruments and the set's check, a PR into main with this folder alone for v409mgr to bring in, a line at the exchange, and the working document's tabs renewed as mirrors.
