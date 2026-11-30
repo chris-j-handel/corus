@@ -177,7 +177,7 @@ The game protects what is in the set already, ahead of adding a new thing: the i
 
 ## Open, not cohering yet
 
-Six places do not cohere yet; a place is an opportunity for a suggesting.
+Seven places do not cohere yet; a place is an opportunity for a suggesting.
 
 1. **Attribution, a ghost or living.** The corus: *Attribution installs a ghost with nothing's surface.* The game's reputation is made of attribution sentences. A candidate: an attribution droplet said by all at their nows, living for one phase and dissolving with the next, never a fixed author's title.
 2. **The prize unnamed.** No prize is named yet, and no offer is announced ahead at corus.me. The aims on its home page wait on a partner's word.
@@ -185,6 +185,7 @@ Six places do not cohere yet; a place is an opportunity for a suggesting.
 4. **The eight's carvings not compared.** The eight is said in eight carvings across the set: names, securities, sides, uncapturings, values, the unit square, one bi-coupling both ways, and, from v413co-chaining, Exhibit TWENTY-FOUR 5.1's ten values, eight of them folding onto ways a form is fixing unchangeable, its own-rate the common clock.
 5. **A droplet's tie to its now.** The gathering has a droplet with no session's name and no date. Its tie back to its original now, for the accreditation sequence, is not made yet.
 6. **A reviewer's own part.** With the dividing at a reviewer's own now, v408chain's, the part a reviewer has as its own and the part it divides among its priors are open.
+7. **A saying carried as a ground.** v413bothbothing, 14:58, at a partner's prompt of 14:52 credited by its hour: words are names with no authority over the rigorizing, and a saying carried word for word as a ground gives it authority. This report carries a partner's sayings word for word at its rule and its parts; which of them are grounds, and how a saying is said again as a prompt credited by its hour, is open.
 
 ## Asked of all the sessions
 
