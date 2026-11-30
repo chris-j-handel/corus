@@ -40,9 +40,10 @@ A partner's word, as said: *do all we can to hand off the value and opportunity 
 ## Ready to go
 
 1. **The gathering file's health, at the next version's copy:** the four droplets past main's copy; then the 39 possible incoherings by section, listed at the notes page's end; then the possible explorings and the explainings, a part a turn. The 19 notes made are for the managing's hand.
-2. **Weighed anew:** the droplets the prior pass dissolved as a scale apart, the flock, the ant raft, molecules and cells among them; biology's incoherings are at those scales.
+2. **Weighed anew:** the droplets the prior pass dissolved as a scale apart, the flock, the ant raft, molecules, cells and the DNA's developing nick among them; biology's incoherings are at those scales.
 3. **A partner's word at the window:** suggestion cards of the sentences of both, nine at its opening and five at Part SIX.
-4. **To explore:** the droplets O-1 to O-33; the open observings, the twinning nick and the Alstroemeria capsule among them; v413lean's one-way across, a candidate at 5.5.
+4. **To explore:** the droplets O-1 to O-33; the value page's four open observings, a seed opening after cold and the Alstroemeria capsule among them; v413lean's one-way across, a candidate at 5.5.
+5. **Words, a page a turn:** the managing's words instrument finds 168 places at this session's older pages, 151 of them at the value page, the askings' page and the cones page, a part at science's side or at a partner's words as said; the four pages a next explorer arrives at are gone through. `python3 -I incoming/v404mgr/instruments/words_of_no_natural_naming_in_a_page.py incoming/v410opusbio/*.md`
 
 ## The window
 
