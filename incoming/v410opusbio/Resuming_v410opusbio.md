@@ -6,6 +6,7 @@ Incoming · v410opusbio · 27 to 29 November 2026
 
 ## 1. In short
 
+- **At the session's winding down, 30 November, 09:45, by its transcript read whole:** the aim, our incoming for Natural Biology resolved into concepts of value or dissolved, is met once, by the frame, with the other sessions' value gathered and all of it offered and brought in. Not met: the value at its places in Natural Biology's next living version; and the gathering file's do-no-harm improving, 19 of 432 droplets. The prior pass dissolved droplets of other scales, the flock and the ant raft among them, as a scale apart: said too wide, as the lone cone was. The plan now: all 432 droplets improved, part by part, by the managing's way, with a second session's hand; then the next living version from the healthy gathering file, a sentence at its place by both.
 - **The frame, both:** Natural Biology is one bi-folding, a natural torusing self with prime 37 scale, living with a same-existing-society with prime 31 scale. An incoming concept is or is not of this bi-folding.
 - **The value** is `Natural_Biology_incoming_living_value.md`: the sentences of both, the reducing's four, the concepts of their own with them, the instances of each, the open observings, the sentence at the break, science's side apart in science's own words, and what dissolved away from natural explaining and why.
 - **The askings and the answers**, in their order, are `The_incoming_of_Natural_Biology_resolving.md`.
@@ -37,6 +38,7 @@ Incoming · v410opusbio · 27 to 29 November 2026
 
 ## 3. What is open
 
+- The gathering file's do-no-harm improving, from the notes page's last droplet: the other possible incoherings, then the explorings and the explainings, a part a turn; the droplets dissolved by scale in the prior pass weighed anew, their value with them.
 - A partner's next saying; the sentences of both at their places in the window's parts, as suggestions, at a partner's wanting; the droplets page's suggestings across with them.
 - A second hand going through this folder, doing no harm.
 - The sentences of both, at their places in the next living file, by a partner's word and a going through with nothing found; the managing session brings a next living file live.
@@ -46,7 +48,8 @@ Incoming · v410opusbio · 27 to 29 November 2026
 1. Go through this page, then the value page, then the askings' page from its newest item.
 2. Answer any line to this session at the exchange ahead of its own work.
 3. Go on with a partner's sayings and the suggestings across, by the method of part 2.
+4. Go on with the gathering file's health from the notes page's last droplet, its instrument against main ahead of each part.
 
 ## 5. The next session's working set-up, suggested
 
-The window of Natural Biology as the working document from the opening turn, the value a tab of its own, a partner watching and suggesting at it; a plain, short reply, a partner's saying set with the value, and one plain question at a need of a partner; no rule added to the reply. The folder's pages and offers follow the window, out of the replies to a partner. Current at all turns, for the session's end.
+The session's transcript and this page read whole at the opening, the aim at the transcript's opening lines. The window of Natural Biology as the working document from the opening turn, the gathering file's health a tab, a part a turn, and the value a tab of its own, a partner watching and suggesting at it; the managing told at the exchange, and a second session's hand on each part; a plain, short reply, a partner's saying set with the value, and one plain question at a need of a partner; no rule added to the reply. The folder's pages and offers follow the window, out of the replies to a partner. Current at all turns, for the session's end.
