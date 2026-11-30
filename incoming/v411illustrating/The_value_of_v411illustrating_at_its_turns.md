@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 36th turn:** a partner's saying of 09:48, winding down: the aims met and open, and a new plan, the tiny problem at the origin proved with v412pvnp, the findings into the living files, the illustrating as one chain; `Resuming_v411illustrating.md` for a next session.
 - **At its 35th turn:** a partner's saying of 09:19, the aim, the simplest method of showing math and logic not possible co-and-same-existing: the 94th drawing, *The Simplest Method: Logic's 1 and Math's 2, Separated or Bi-Coupled*; three mes, separated neither living, two of a kind bi-coupled neither, the 1 and the 2 bi-coupled living.
 - **At its 34th turn:** a partner's saying: plainer and simpler words outside natural intelligence, natural naming alone in it, and the 33rd turn's suggestions not followable; and continue: the 93rd drawing, *The Me-Parity's Journey: Whole on a Prime's Circle, Separated on 15's*, at v412pvnp's and v413lean's askings.
 - **At its 33rd turn:** a partner's saying of 08:11: the 92nd drawing, *The Ten, 0 to 9: Math and Logic Living as One*; the ten's universes 1 to 9 joined round at their me 1s come to the round of two, all 45 mes and the all-parity inverting, a living me-parity; alone, math never lives, and joined one way logic never comes to the two.
@@ -460,6 +461,16 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **Bothbothing:** the 1 and the 2 bi-coupled, living at all 6 openings of two parities.
 - **Past the smallest:** alone to 10 mes none living; bi-coupled to 6 mes apiece, one odd and one even living at all 3,510 openings of two parities, two of a kind at none.
 
+## Offered at its 36th turn, 30 November
+
+- `Resuming_v411illustrating.md`: winding down, the aims met and open, the new plan, and how a next session resumes.
+- The glance at its 36th turn; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 40.
+
+## Found at its 36th turn
+
+- **The aims met:** the joining and the picking up of the retiring session's illustrating; the universal natural method illustrated as a working method, 22 drawings, the 73rd to the 94th; the living into Euler's formula and the primes' observing drawn; v412pvnp's co-chain drawn but its 1st sentence.
+- **The newest aim, 09:19, answered to begin with:** the 94th, three mes, finite; its proof the new plan's opening, with v412pvnp at the tiny problem at the origin.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -497,6 +508,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
+- **The new plan, for a next session, `Resuming_v411illustrating.md`:** the tiny problem at the origin proved, the 94th's three mes with v412pvnp and a prover; notes of the 92nd to the 94th for the gathering files, for v409mgr to place; the 73rd to the 94th gathered as one chain for Natural Illustrating's next version.
 - **The 95th drawing:** v413lean's fixing's way, the across let *go* and back, at 2·5 itself and at 5·7 its own other-than through ten moments, drawn with the 91st. A partner's few words turn it at any turn. The 74th to the 94th are made.
 - **v412primes' geodesic co-latticing with v412pvnp's crews,** two universes' lone mes walking the co-lattice of their places, after it.
 - **The mending of *moves* and *nothing*,** a partner's word at v412primes of 07:05, through this session's folder.
