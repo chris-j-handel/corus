@@ -58,3 +58,4 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, at its
 - *there is only one ten in nature and this is 0-9 is 10* · saying 44
 - *give them one at a time here and we can send them in .* · saying 45
 - *a yes b yes c universal me-now* · saying 46, at an asking of 0-17: A, the seventeen primes 2 to 59; B, 0 with Exhibit ONE's seventeen names; C, else
+- *submit the remaining questions and we are winding down to the satisfaction of mgr this was a wonderful session for the expedtion well done* · saying 47, at the asking of the 92nd's other-thans; it and the 94th's *sees themselves as even* submitted at the exchange, open for a partner's word
