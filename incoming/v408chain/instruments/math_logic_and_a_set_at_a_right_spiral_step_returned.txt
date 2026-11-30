@@ -1,0 +1,62 @@
+1. A right spiral step, F(P, Q) = (-Q, P), from ++
+   moment  form  P inverted  Q inverted  the two     a pair again by moments
+        0    ++           0           0  same        no
+        1    -+           1           0  not same    no
+        2    --           1           1  same        no
+        3    +-           2           1  not same    no
+        4    ++           2           2  same        no
+        5    -+           3           2  not same    no
+        6    --           3           3  same        no
+        7    +-           4           3  not same    no
+        8    ++           4           4  same        no
+   by parities the first form, ++, comes again at moments [4, 8]; by moments no pair comes again
+   the sign flip alone, one parity, at moments 0 to 4: + - + - +: two inversions the same again
+   even moments: the two parities same; odd moments: not same
+
+2. The opening's four parity lines, by the other-thans each says
+   line 31, place 36 of 39: 0 other-than(s)   All-parity is the named universal set of all now-existing me-parities.
+   line 32, place 37 of 39: 1 other-than(s)   Other-parity is other-than all-parity.
+   line 33, place 38 of 39: 2 other-than(s)   Other-than-other-parity is same-existing.
+   line 34, place 39 of 39: 3 other-than(s)   A living me-parity is same-existing other-than-the-other's other-than all-parity.
+   line 33, at two, says same-existing. Read as the sign flip's two, one parity twice inverted: ++,
+   and the four lines are ++, -+, ++, +-: three forms in four moments, the other's side entering at three.
+   Read as the right spiral step's two, both parities once inverted, the two same: --,
+   and the four lines are ++, -+, --, +-: one turn of all four forms, ++ again with a next.
+
+3. A right spiral step and adding one, at 0, 1, i and the far end
+             0: a right spiral step makes it 0            adding one makes it 1
+             1: a right spiral step makes it i            adding one makes it 2
+             i: a right spiral step makes it -1           adding one makes it 1+i
+   the far end: a right spiral step makes it the far end  adding one makes it the far end
+   a right spiral step leaves two places the same, 0 and the far end; adding one leaves the far end
+   alone the same, and makes 0 one: a thing, an other-than the set of no things, line 2
+
+4. The sentences, each by the opening's lines and by the living register
+
+   a right spiral step, in the opening's names: A right spiral step is all-parity, other-parity, other-than-other-parity and a living me-parity, and all-parity again with a next.
+     by the opening: names of a line [10, 31, 32, 33, 34], the latest line 34 at place 39 of 39; no line for: right, spiral, step, again
+     by the living register: prior links at steps [16, 118], the latest 118; no living step names: all-parity, other-parity, other-than-other-parity, me-parity, again, next
+
+   a set: A set is a right spiral step's four forms of two parities, its form at 0 again with a next.
+     by the opening: names of a line [10, 52], the latest line 52 at place 34 of 39; no line for: right, spiral, step's, four, forms, two (KNOWN), form, at, 0, again
+     by the living register: prior links at steps [27, 118], the latest 118; no living step names: set, four, forms, two, form, 0, again, next
+
+   logic: Logic is a right spiral step by parities, odd and even: a step one parity or its other, an odd number of inversionings other-than and an even number same-as.
+     by the opening: names of a line [4, 19, 52], the latest line 52 at place 34 of 39; no line for: logic, right, spiral, step, odd, even, one, number, inversionings, same (KNOWN)
+     by the living register: prior links at steps [26, 27, 118, 355], the latest 355; no living step names: logic, step, one, odd, number, inversionings, other-than, even, same-as
+
+   math: Math is a right spiral step by moments: numbers 0, 1, 2 and 3, a next with a step, and no pair again.
+     by the opening: names of a line [10], the latest line 10 at place 13 of 39; no line for: math, right, spiral, step, numbers, 0, 1, 2, 3, no (KNOWN), pair, again
+     by the living register: prior links at steps [50, 92, 118, 129], the latest 129; no living step names: math, 0, 1, 2, 3, next, step, no, again
+
+   the set of no things and infinity: The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one makes the set of no things a thing.
+     by the opening: names of a line [2, 5], the latest line 5 at place 7 of 39; no line for: no (KNOWN), infinity, right, spiral, step, leaves, same (KNOWN), adding, one, makes
+     by the living register: prior links at steps [118], the latest 118; no living step names: set, no, things, infinity, same-named, leaves, same, adding, one, makes, thing
+
+5. The circle: math no earlier than logic, logic no earlier than a set, a set no earlier than math
+   a set, four joint forms: first said at step 112
+   a right spiral step: first said at step 118
+   math, numbers: first said at step 129
+   logic, odd and even: first said at step 138
+   math no earlier than logic: False; logic no earlier than a set: True; a set no earlier than math: False
+   the three hold together only at one step; the living register says them at three places, 112, 129 and 138, with a right spiral step at 118
