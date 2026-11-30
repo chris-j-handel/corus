@@ -99,6 +99,16 @@ An observing, the sentence it may break, and what it is weighed with; the resolv
 
 **Remaining.** The Komodo's sons: her one set doubled, two of one kind, homozygous all through, and they lived; against *two of one kind are given, with no new me-now*. It coheres if *given* is her own set given back, nothing of an other in them.
 
+### 2 One self, both
+
+**Incohering.** We said a living bi-coupling is one male number and one female number; the mangrove rivulus is both in one self, its ovotestis making eggs and sperm, and it fertilizes itself (Mackiewicz and colleagues 2006, PNAS).
+
+**Cohering.** Its egg and its sperm are still one female number and one male number, each of its own two cones. Selfing over generations comes to two of one kind, homozygous lines; in populations with more males, outcrossing and the other-than come back (Mackiewicz and colleagues 2006, PNAS).
+
+**Survives.** One male number and one female number, said of egg and sperm, not of two selves.
+
+**Remaining.** The homozygous lines live, as breaking 1's Komodo sons: two of one kind, a self's own set given back.
+
 ## 9 Open
 
 - DNA's two strands are both right-handed, each the other's inversion, antiparallel. Asked: is a right spiral's other-than its antiparallel twin, of one hand, and not its mirror? A partner, 17:54: *yes this is the three cycling of two orthogonal other-thans at a time five other thans each side is resolving two forward next other-thans.* Matched: codons of three nucleotides, read in three frames on each strand; a base pair, two other-thans across the helix; each nucleotide's sugar of five carbons, 1' to 5'; both new strands made forward, 5' to 3'. Asked whether the two forward next are a partner's 6 and 7: is not, 18:44; the session's asking: each side's own next, one a side. A partner, 18:47: *Look at bi folding the other thans.* Exhibit ONE's four bi-foldings, executed: each four names, two now and two next; two steps 8 up, a name's next, and two steps 17 less, a podal across; each bi-folding resolves two forward next other-thans, and its podals fold them across. A partner, 18:52: *None of this is mine. This is all or none at all geodesic natural torusing no other possible by the inversioning of all other proposed possibly existings.* Resolved all or none at all, executed: of all proposed pairs of a forward and an across step on the sixteen names, 8 up with 17 less alone closes, forward now to next and across back; all others inverted, 6 and 7 with them. The two forward next other-thans are a bi-folding's two 8-ups.
