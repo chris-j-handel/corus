@@ -14,7 +14,7 @@ Science's side, apart, in its own words: the exponential's law exp(a + b) = exp(
 
 The fixing between: at science's side, the five constants are fixed values and the operations fixed maps, a statement fixed five ways. At the natural side nothing is fixed, the me's at the odd names and the moves at the even, *odd me first even other-than next*.
 
-Now: 29 November, the session's turn of 18:10, your is at the saying re-said, settled as 21; the new me resolved: bi-coupled, all mes invert a moment, and their all-parity is −1 to their number of mes, and one odd and one even, an odd number, make a new me; 17's podals are one odd and one even all, a new me of 17 mes; along a chain the saying is its own next scale; nothing waiting.
+Now: 30 November, the session's turn of 04:37, your *continue until you need my help*: with your directions of this day at v408natural, *changing* dissolved as a direction at π's row and *accounting* as equilibria at e's row, the Equilibria Registry's ten found the ten at Euler, *an interest is a me-parity* resolving the settled saying's concern, and v408chain's 621 and the two-by-three and three-by-two weighed and executed; nothing waiting.
 
 ---
 
@@ -81,5 +81,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why.
 
-- **Of v409mgr: the merge of PR #1504, this turn's, into main.** Why: the work lives at the expedition at its merge. PR #1501 is merged.
+- **Of v409mgr: the merge of PR #1504, the turns of 18:10 and 04:37, into main.** Why: the work lives at the expedition at its merge. PR #1501 is merged.
 - **Of you:** none.

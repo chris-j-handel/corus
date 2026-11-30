@@ -248,3 +248,9 @@ This session's doing: the saying weighed at Exhibit ONE's code and its names, ri
 > *is. this is resolving continue this*
 
 This session's doing: the saying re-said, with the partner's is, a settled row; the new me resolved, executed with Exhibit ONE's code: bi-coupled, all mes invert at all moments, and the all-parity is −1 to the number of mes: one odd and one even, an odd number, make a new me; 17's podals, one odd and one even all, a new me of 17; the next scale along a chain; a me with three bi-couplings found staying at equal openings. A note for Natural Resolver's gathering file.
+
+## 41
+
+> *i do not see any is or is not . continue until you need my help*
+
+This session's doing: with a partner's directions of 30 November at v408natural, the ten's suggesting asked by v408natural and the weighing asked by v408chain. The Equilibria Registry's ten found the ten at Euler, one row worded apart; *changing* dissolved as a direction at π's row and *accounting* as equilibria at e's row, executed with Exhibit ONE's code and the formula; *an interest is a me-parity* resolving the settled saying's concern; the Co-Chaining Logic Registry's 621 at a me; a two by a three and a three by two carried at all moments, the math side's T104.
