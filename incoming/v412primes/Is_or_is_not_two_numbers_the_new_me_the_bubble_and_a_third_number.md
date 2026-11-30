@@ -73,6 +73,22 @@ The co-chaining, a sentence a step:
 
 The co-chaining: two nows move a spiral's state one me along inverted, its lone me with it. Side by side, at k steps of the walk the one lone me is k along its n places and the other k along its m places: the walk comes through all n by m places if and only if n and m have no prime in common. A number with a prime part has its least one up to its root, a prime discovered before it, and their co-lattice is not whole; a prime's co-lattices with all smaller primes are whole. The primes discovered prime the next discovering.
 
+## Neither moves until they bi-couple, at a partner's word of 30 November, 06:24
+
+*neither can move inside its own universe until they bi-couple universes*
+
+| Of | The sentence | Is or is not | At |
+|---|---|---|---|
+| Neither moves until bi-coupled | A whole universe, all its mes one parity, alone or side by side, never moves in itself. | is | at all pairs 2 to 20 |
+| Neither moves until bi-coupled | Two whole universes of one parity, bi-coupled, never move. | is | at all pairs 2 to 20 |
+| Neither moves until bi-coupled | Two whole universes other-than one another, bi-coupled, both move, from their bi-coupling mes. | is | at all pairs 2 to 20 |
+| Neither moves until bi-coupled | Bi-coupled on, the moving goes through both universes one me in two nows, and they come to the two at twice the larger number. | is | at all pairs 2 to 20 |
+| Geodesic co-latticing, redone | Bi-coupled two nows and then parted, a universe from 3 mes has a lone me at its bi-coupling me, moving in its own universe one me in two nows; the other universe's lone me moves with it, from the same place and the same now. | is | at 3 to 168 |
+| Geodesic co-latticing, redone | The two lone mes walk the co-lattice of their places one diagonal step in two nows, a geodesic, through all their places if and only if the two numbers have no prime in common. | is | at all pairs 3 to 30, and at all pairs by co-chaining |
+| Geodesic co-latticing, redone | Walking the numbers up from 2, a number bi-couples with the primes discovered before it, up to its root, and is a prime discovered if and only if all their co-lattices are whole. | is | at 2 to 168, and at all numbers by co-chaining |
+
+The opening of a spiral with me 1 other-than the rest, used above, is this: a universe that has bi-coupled, its other-than received at its bi-coupling me.
+
 ## Science's side, apart
 
 - That all numbers from 3 on are middles of two primes is the symmetric form of Goldbach's conjecture: open.
@@ -86,3 +102,4 @@ From the repository's root, a few minutes:
 - `python3 -I incoming/v412primes/instruments/is_or_is_not_two_numbers_the_new_me_the_bubble_and_a_third_number.py .`: 11 is, 4 is-not.
 - `python3 -I incoming/v412primes/instruments/the_bubble_is_me-now_the_halving_and_the_odd_even_lattice_deciding_primes.py .`: 6 is.
 - `python3 -I incoming/v412primes/instruments/geodesic_co-latticing_the_method_of_discovering_primes.py .`: 3 is, under a minute.
+- `python3 -I incoming/v412primes/instruments/neither_moves_until_they_bi-couple_universes_the_geodesic_co-lattice.py .`: 7 is, under a minute.
