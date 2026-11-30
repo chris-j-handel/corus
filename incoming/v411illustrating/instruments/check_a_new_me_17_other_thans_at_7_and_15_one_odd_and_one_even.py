@@ -9,12 +9,15 @@ Exhibit ONE's living file, its words and its code, as the 85th's check opens it.
 of other-thans: at 7, the parities reaching it parting, a + and a −, its 14 a 0; and at 15, one surfacing parity
 other-than its prior's 7. At either the me inverts, its next by 17-next-existing new; at its
 prior's parity surfacing it stays. Two universes bi-couple me 1 with me 1, both observing; the pair's me-now is its
-all-parity. It says a line apiece of what the 86th drawing draws: is, is-not, found or a placing. The drawing's numbers
+all-parity. A partner's re-saying of 18:10: *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the
+odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.*, v410euler's
+proposal at the exchange of 18:00, word for word. Its words are the code's own: a me's 10-next-co-possibling, sent across me 1 to me 1, and the observing now and next its lines of 7 and
+15 compare. It says a line apiece of what the 86th drawing draws: is, is-not, found or a placing. The drawing's numbers
 are made here, and the maker draws what this check gives. It writes no file.
 
 A moment is one 17-next-existing, from 1, the opening.
 """
-import glob, importlib.util, itertools, math, os, re, sys
+import collections, glob, importlib.util, itertools, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("the_check_82", os.path.join(HERE, "check_the_other_than_the_other_bi_coupling_one_odd_and_one_even_number.py"))
@@ -70,24 +73,32 @@ def checks(root):
         "or with nothing reaching it, inverts, its next new; at its prior's parity surfacing it stays, the code's possibling 0")
 
     # 3 and 4 · at the two: the bi-coupling mes' other-thans, and the new me
-    by_pair, others, new = {}, set(), {}
-    pair_ok = True
+    by_pair, others, ahead = {}, set(), collections.Counter()
+    pair_ok, co_ok, across, again = True, True, True, True
+    allp = lambda s_, lo_, hi_: math.prod(t82.parities(s_, "A", lo_)) * math.prod(t82.parities(s_, "B", hi_))
     for lo, hi in itertools.combinations(range(1, UP_TO + 1), 2):
         kd = t82.kind(lo, hi)
         cells = set()
         for a in range(1, lo + 1):
             for b in range(1, hi + 1):
                 soc, routes = k.at(lo, hi, a, b)
+                across &= routes.get((("A", 1), 10)) == ("B", 1) and routes.get((("B", 1), 10)) == ("A", 1)
                 r, m = c.the_round(ns, soc, routes)
-                for _ in range(m - 1):
-                    soc = ns["_17_next_existing"](soc, routes)
-                rows = []
-                for _ in range(4):
+                rows, at_two = [], None
+                for t in range(1, m + 4):
                     ma, mb = other_thans(soc[("A", 1)]), other_thans(soc[("B", 1)])
-                    cells.add(tuple(sorted(((("odd " if lo % 2 else "even ") + ma), (("odd " if hi % 2 else "even ") + mb)))))
-                    others.update(other_thans(st) for key, st in soc.items() if key[1] != 1)
-                    rows.append(math.prod(t82.parities(soc, "A", lo)) * math.prod(t82.parities(soc, "B", hi)))
-                    soc = ns["_17_next_existing"](soc, routes)
+                    nxt = ns["_17_next_existing"](soc, routes)
+                    if t < m:
+                        ahead[({ma, mb} == {"7", "15"}, allp(soc, lo, hi) != allp(nxt, lo, hi))] += 1
+                    else:
+                        cells.add(tuple(sorted(((("odd " if lo % 2 else "even ") + ma), (("odd " if hi % 2 else "even ") + mb)))))
+                        others.update(other_thans(st) for key, st in soc.items() if key[1] != 1)
+                        rows.append(allp(soc, lo, hi))
+                        co_ok &= all(dict(ns["_1_now_existing"](*soc[key])[0]).get("s", 0) != 0 for key in (("A", 1), ("B", 1)))
+                        at_two = at_two or repr(sorted(soc.items()))
+                        if t == m + 2:
+                            again &= repr(sorted(soc.items())) == at_two
+                    soc = nxt
                 inverting = all(rows[t] != rows[t + 1] for t in range(3))
                 pair_ok &= inverting if kd == "one odd and one even" else len(set(rows)) == 1
         by_pair[(lo, hi)] = cells
@@ -95,9 +106,16 @@ def checks(root):
     ok = all(by_pair[p] == want[t82.kind(*p)] for p in by_pair) and others == {"15"}
     own["by_pair"] = {p: sorted(v)[0] for p, v in by_pair.items()}
     say("is" if ok else "is-not", f"at the two, from all locations of all {len(by_pair)} pairs of 1 to {UP_TO}: at one odd and one even the odd's "
-        "bi-coupling me has other-thans at 7 and the even's at 15, at all moments; at two odd both at 7; at two even both at 15; all other mes at 15")
+        "bi-coupling me has other-thans at 7 and the even's at 15, at all moments, the two's state a pair again in two moments; at two odd both at 7; "
+        "at two even both at 15; all other mes at 15")
     say("is" if pair_ok else "is-not", "the new me 17: at one odd and one even, one at 7 and one at 15, the pair's all-parity inverts at all moments of "
         "the two, a new me-now a moment; at two odd, both at 7, and at two even, both at 15, the pair's all-parity given, no new me")
+    say("is" if co_ok and across and again else "is-not", f"a partner's re-saying of 18:10, executed at the two from all locations of all {len(by_pair)} "
+        "pairs: both bi-coupling mes co-possible at all moments, their _10_next_co_possibling other than 0, me 1 to me 1 across at (me 1, 10) both ways; "
+        "at one odd and one even from other-thans at 7 and 15, the observing now and next parting at 7 and other-than its prior at 15")
+    own["ahead"] = dict(ahead)
+    say("found", f"the need is at the two: ahead of it, coming to it, the pair's all-parity inverts at {ahead[(False, True)]:,} moments with its "
+        f"bi-coupling mes other than at 7 and 15, and is given at {ahead[(True, False)]:,} with them at 7 and 15; at the two, a new me 17 with 7 and 15 alone")
 
     # 5 · the drawing's three pairs, a moment of the two
     pairs = {}
@@ -117,8 +135,16 @@ def checks(root):
         f"at {c.join([str(pairs[p][2]) for p, _ in THREE])}, and the pair's me-now a moment")
 
     # 6 · 7 and 15
-    say("found", "7 is a prime and 15 is 3 times 5: the two are Exhibit ONE's tri names, all-parity observing, and its code's 7 and 15, a me's two "
-        "places of other-thans; a partner's *prime 7 and 15* is said here as the tri names 7 and 15")
+    say("found", "7 is a prime and 15 is 3 times 5: the two are Exhibit ONE's tri names, 7-now-observing and 15-next-observing, all-parity "
+        "observing, and its code's 7 and 15, a me's two places of other-thans; a partner's re-saying of 18:10 has them as *observing now and next*")
+    ok = said("_10_next_co_possibling = list(_12_next_co_same_existing.items())", src)
+    ok &= said("((_13_next_discovering, 9), _10_next_co_possibling)", src) and said("((_13_next_discovering, 10), _10_next_co_possibling)", src)
+    ok &= said("((_13_next_discovering, 6), _6_now_co_possibling)", src)
+    ok &= said("Bi-coupling across, self 1 of each spiral sharing across with 10-next-co-possibling to self 1 of the other: moments to each self's "
+               "parities along again", src)
+    say("is" if ok else "is-not", "a partner's re-saying of 18:10 in Exhibit ONE's own names: a me's co-possibling its code's _10_next_co_possibling, "
+        "sent along at (me, 9) and across at (me, 10) and (me, 6), and its words *Bi-coupling across, self 1 of each spiral sharing across with "
+        "10-next-co-possibling to self 1 of the other*; the observing now and next its _7_now_observing and _15_next_observing, compared at 7 and 15")
 
     # 7 · the set's drawings, their words
     boards = sorted(glob.glob(os.path.join(root, "incoming", "*", "illustrations", "artboards", "*.dc.html")))
