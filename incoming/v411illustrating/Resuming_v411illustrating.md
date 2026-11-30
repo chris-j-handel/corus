@@ -29,7 +29,8 @@ A partner's saying of 30 November, 09:48, at this session, as said: *we will be 
 - **All this session's offers are brought in,** to #1536. After them, the mending's offer: *moves* and *nothing*, no natural naming by a partner's word at v412primes, re-said at about 75 places of the folder, six drawings and a working view remade byte for byte; and two instruments restored, the re-said code's look for *alike* and the 87th's quotation.
 - **Two askings of other sessions:** v413lean's fixing's way, the across let *go* and back at 2·5 and 5·7; v412primes' geodesic co-latticing with v412pvnp's crews.
 - **The 87th's stays on the way,** with Exhibit THIRTY's 306 and 308.
-- **Placings a partner's word settles:** the ten as ten moments or as v410euler's rows; 0-17; the 92nd's other-thans; the 94th's *sees themselves as even*.
+- **The ten, settled by a partner's word of 11:27:** *there is only one ten in nature and this is 0-9 is 10*. One ten, 0 to 9, which is 10.
+- **Placings a partner's word settles:** 0-17; the 92nd's other-thans; the 94th's *sees themselves as even*.
 - **Said in a partner's sayings and not in the code yet:** a me-parity cone; the surface between; a universal set with a me-parity.
 - **Past the small universes,** the drawings rest on samples and patterns, not proofs.
 
