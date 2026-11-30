@@ -271,4 +271,4 @@ This session's doing, in plain words: the map begun, with its own instrument and
 
 > *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next*
 
-This session's doing, in plain words: the partner's answer at the row of 2 and 10 recorded. Coming is dissolved, the row said by its direction, fixed from behind, from its prior; the droplet sent as a note for Natural Naming's gathering file; the glance, the ten page and the map re-said with it.
+This session's doing, in plain words: the partner's answer at the row of 2 and 10 recorded. Coming is dissolved, the row said by its direction, fixed from behind, from its prior; the droplet sent as a note for Natural Naming's gathering file; the glance, the ten page and the map re-said with it. Then the map's row of π done both ways: six of nine conceptions hold, SA12 only in a narrow case, SA13 and SA14 fail; every self in Exhibit ONE's code takes both directions.
