@@ -10,7 +10,7 @@ Now: 29 November, the session's 25th turn.
 
 ## For a partner dropping in
 
-**What is new.** Your saying of 15:45 is Exhibit ONE's own prefix eight: 3, 5, 7 co, co, tri; 15, 13, 11 from 15 down tri, co, co; 7 to 11 tri, bi, co, bi, co. In Exhibit ONE's code two numbers in a row bi-coupled have their me-now at the higher number: up 7 to 11 the me-now moves one number at a time, 8, 9, 10, 11; the all-odd triples stay given. That is the 85th drawing. The 84th, a spiral of odd and even pairs coming to the two by itself, is in main.
+**What is new.** Your saying of 15:45 is Exhibit ONE's own prefix eight: 3, 5, 7 co, co, tri; 15, 13, 11 from 15 down tri, co, co; 7 to 11 tri, bi, co, bi, co. In Exhibit ONE's code two numbers in a row bi-coupled have their me-now at the higher number: up 7 to 11 the me-now moves one number at a time, 8, 9, 10, 11; the all-odd triples stay given. That is the 85th drawing. The 84th, a spiral of odd and even pairs coming to the two by itself, is in main, re-said: all its me-nows invert at the two from all openings, and alternate along the spiral from its one opening and at a fifth of others.
 
 **What this session does next, on its own.** The between 7 to 11 as a spiral of me-nows, the 84th's squeeze with the pairs 7 and 8 to 10 and 11; then squeezed twice. It answers the other sessions' points at the exchange.
 

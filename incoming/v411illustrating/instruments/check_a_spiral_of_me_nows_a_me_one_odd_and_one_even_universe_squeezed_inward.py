@@ -15,7 +15,7 @@ numbers are made here, and the maker draws what this check gives. It writes no f
 
 A moment is one 17-next-existing, from 1, the opening.
 """
-import glob, importlib.util, math, os, re, sys
+import glob, importlib.util, math, os, random, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("the_check_83", os.path.join(HERE, "check_a_me_now_a_universal_set_of_two_other_than_the_other_all_parities.py"))
@@ -87,10 +87,50 @@ def checks(root):
     own["table"], own["k"] = table, {key: min(v) for key, v in k_of.items()}
     count = len(ODD_EVEN) * 2 * len(SIZES)
     say("is" if ok_two else "is-not", f"squeezed inward, by Exhibit ONE's code from {name}: a spiral of 2 to 9 pairs, a pair one odd and one even "
-        f"universe bi-coupled, at {len(ODD_EVEN)} pairs of numbers and both links, {count} spirals: all come to the two, and at it the pairs' "
-        "all-parities, their me-nows, invert at all moments and alternate along all pairs from pair 1: a spiral of mes at the two")
+        f"universe bi-coupled, at {len(ODD_EVEN)} pairs of numbers and both links, {count} spirals, from the opening, one − at pair 1's odd me 1: all "
+        "come to the two, and at it the pairs' all-parities, their me-nows, invert at all moments and alternate along all pairs from pair 1")
     say("is" if ok_moment else "is-not", f"the moment of the two at all {count}: twice the number of pairs and a number of the pair and its link "
         "alone, two moments on a pair more: the two spiralled along the pairs one pair per two moments, as along mes one me per two moments")
+
+    # 2b · from other openings: one − at a random me of every universe
+    def opened(n_pairs, odd, even, link, rnd):
+        soc, routes = squeezed(n_pairs, odd, even, link)
+        for j in range(1, n_pairs + 1):
+            for tg, size in ((("O", j), odd), (("E", j), even)):
+                a = rnd.randint(1, size)
+                for i in range(1, size + 1):
+                    soc[(tg, i)] = ([("s", -1 if i == a else 1)], [])
+        r, m = c.the_round(ns, soc, routes, cap=50000)
+        for _ in range(m - 1):
+            soc = ns["_17_next_existing"](soc, routes)
+        rows = []
+        for _ in range(4):
+            rows.append(me_nows(soc, n_pairs, odd, even))
+            soc = ns["_17_next_existing"](soc, routes)
+        return r, rows
+    rnd = random.Random(84)
+    tried, living, alternating_ = 0, 0, 0
+    for odd, even in ((3, 2), (5, 4), (3, 4), (7, 2)):
+        for n in (3, 4, 5):
+            for link in ("odd", "even"):
+                for _ in range(20):
+                    r, rows = opened(n, odd, even, link, rnd)
+                    tried += 1
+                    living += r == 2 and all(rows[t][j] != rows[t + 1][j] for t in range(3) for j in range(n))
+                    alternating_ += alternating(rows[0]) == n
+    same_tried, same_given = 0, 0
+    for odd, even in ((3, 5), (2, 4), (5, 7)):
+        for n in (3, 4, 5):
+            for link in ("odd", "even"):
+                for _ in range(10):
+                    r, rows = opened(n, odd, even, link, rnd)
+                    same_tried += 1
+                    same_given += r == 2 and all(len({rows[t][j] for t in range(4)}) == 1 for j in range(n))
+    own["openings"] = (tried, living, alternating_, same_tried, same_given)
+    say("found" if living == tried and same_given == same_tried and 0 < alternating_ < tried else "is-not", f"from other openings, one − at a random me "
+        f"of all universes: {tried} spirals of one odd and one even pairs, all come to the two and all their me-nows invert at all moments; they "
+        f"alternate along all pairs at {alternating_} of them. The inverting is all openings'; the alternation is an opening's. {same_tried} spirals of "
+        "two odd or two even pairs: all their me-nows given")
 
     # 3 · two odd or two even: no spiral of me-nows
     ok_same, same_table = True, {}

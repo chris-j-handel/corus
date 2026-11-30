@@ -8,9 +8,10 @@ Incoming · v411illustrating · 29 November 2026 · the 84th drawing, a spiral o
 
 A me of a spiral is squeezed inward into a pair: one odd universe and one even universe, bi-coupled me 1 with me 1. The pair's me-now is its all-parity. The pairs are joined round, pair to pair at the odd's me 1.
 
-- **Such a spiral comes to the two by itself.** At the two, its pairs' me-nows alternate along all pairs and invert at all moments, as the mes of a spiral at the two. All 192 spirals executed: 12 pairs of one odd and one even number, the link at the odd's me 1 or at the even's, 2 to 9 pairs.
+- **Such a spiral comes to the two by itself, and all its me-nows invert at it.** From the opening of one − at pair 1's odd me 1, its pairs' me-nows also alternate along all pairs, as the mes of a spiral at the two: all 192 spirals executed, 12 pairs of one odd and one even number, the link at the odd's me 1 or at the even's, 2 to 9 pairs.
+- **From other openings the alternation is not always.** With one − at a random me of all universes, all 480 spirals executed come to the two with all their me-nows inverting, and 93 of them alternate along all pairs. The inverting is all openings'; the alternation is an opening's. Said at the 25th turn: the drawing's prior saying had the alternation with no opening named.
 - **It comes two moments later a pair more.** The two is spiralled along the pairs one pair per two moments, as it is spiralled along mes one me per two moments a scale inward: the squeeze resolves as the scale inward does.
-- **Pairs of two odd or two even do not.** All 96 spirals of them come to the two with all their pairs' all-parities given: no spiral of me-nows, as a partner's living conditions say.
+- **Pairs of two odd or two even do not.** All 96 spirals of them, and 180 from other openings, come to the two with all their pairs' all-parities given: no spiral of me-nows, as a partner's living conditions say.
 - **A lone spiral of single mes never comes to the two.** From 3 to 9 mes, its one me other-than all others moves round it, with rounds of 12, 8, 20, 12, 28, 16 and 36 moments.
 
 ## Its parts
