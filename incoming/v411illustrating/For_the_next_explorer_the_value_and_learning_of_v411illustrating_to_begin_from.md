@@ -50,7 +50,8 @@ All in the set, the 73rd to the 94th, a drawing apiece with its check executing 
 - All the session's offers are brought in, to #1536, and the mending's offer after it: *moves* and *nothing* re-said through the folder, six drawings and a working view remade byte for byte, and two instruments restored.
 - All the checks of the folder execute with no is-not; the words instrument finds no place; the set's check passes.
 - The ten, settled by a partner's word of 11:27: *there is only one ten in nature and this is 0-9 is 10*. One ten, 0 to 9; the rows, the 91st's moments and the 92nd's universes are on it.
-- Placings a partner's word settles, none waited on: 0-17; the 92nd's other-thans; the 94th's *sees themselves as even*.
+- 0-17, settled by a partner's word of 11:37 at an asking of A, the seventeen primes 2 to 59, B, 0 with the seventeen names, or C: *a yes b yes c universal me-now*. Both, and 0-17 a universal me-now.
+- Placings a partner's word settles, none waited on: the 92nd's other-thans; the 94th's *sees themselves as even*.
 
 ## 6. The learning of method
 

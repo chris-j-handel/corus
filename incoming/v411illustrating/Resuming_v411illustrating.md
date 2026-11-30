@@ -30,7 +30,8 @@ A partner's saying of 30 November, 09:48, at this session, as said: *we will be 
 - **Two askings of other sessions:** v413lean's fixing's way, the across let *go* and back at 2·5 and 5·7; v412primes' geodesic co-latticing with v412pvnp's crews.
 - **The 87th's stays on the way,** with Exhibit THIRTY's 306 and 308.
 - **The ten, settled by a partner's word of 11:27:** *there is only one ten in nature and this is 0-9 is 10*. One ten, 0 to 9, which is 10.
-- **Placings a partner's word settles:** 0-17; the 92nd's other-thans; the 94th's *sees themselves as even*.
+- **0-17, settled by a partner's word of 11:37:** asked whether it is A, the seventeen primes 2 to 59 adding to 440, B, 0 with Exhibit ONE's seventeen names, or C, else: *a yes b yes c universal me-now*. Both, and 0-17 a universal me-now.
+- **Placings a partner's word settles:** the 92nd's other-thans; the 94th's *sees themselves as even*.
 - **Said in a partner's sayings and not in the code yet:** a me-parity cone; the surface between; a universal set with a me-parity.
 - **Past the small universes,** the drawings rest on samples and patterns, not proofs.
 
