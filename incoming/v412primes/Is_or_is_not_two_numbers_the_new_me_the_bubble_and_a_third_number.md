@@ -79,13 +79,15 @@ The co-chaining: two nows move a spiral's state one me along inverted, its lone 
 
 | Of | The sentence | Is or is not | At |
 |---|---|---|---|
-| Neither moves until bi-coupled | A whole universe, all its mes one parity, alone or side by side, never moves in itself. | is | at all pairs 2 to 20 |
-| Neither moves until bi-coupled | Two whole universes of one parity, bi-coupled, never move. | is | at all pairs 2 to 20 |
-| Neither moves until bi-coupled | Two whole universes other-than one another, bi-coupled, both move, from their bi-coupling mes. | is | at all pairs 2 to 20 |
+| Neither moves until bi-coupled | A universe with no other-than among its mes, all of them the same as one another, never moves in itself, alone or side by side. | is | at all pairs 2 to 20 |
+| Neither moves until bi-coupled | Two such universes, the same as one another, bi-coupled, never move: nothing moves without an other-than. | is | at all pairs 2 to 20 |
+| Neither moves until bi-coupled | Two universes other-than one another, bi-coupled, both move, from their bi-coupling mes. | is | at all pairs 2 to 20 |
 | Neither moves until bi-coupled | Bi-coupled on, the moving goes through both universes one me in two nows, and they come to the two at twice the larger number. | is | at all pairs 2 to 20 |
 | Geodesic co-latticing, redone | Bi-coupled two nows and then parted, a universe from 3 mes has a lone me at its bi-coupling me, moving in its own universe one me in two nows; the other universe's lone me moves with it, from the same place and the same now. | is | at 3 to 168 |
 | Geodesic co-latticing, redone | The two lone mes walk the co-lattice of their places one diagonal step in two nows, a geodesic, through all their places if and only if the two numbers have no prime in common. | is | at all pairs 3 to 30, and at all pairs by co-chaining |
 | Geodesic co-latticing, redone | Walking the numbers up from 2, a number bi-couples with the primes discovered before it, up to its root, and is a prime discovered if and only if all their co-lattices are whole. | is | at 2 to 168, and at all numbers by co-chaining |
+
+A partner's word of 30 November, 06:57, as said: *two universes of one parity this is the hard probleming method. by separting me- from -parity the concept of one parity is invented as a ghost ingressor. there is not an existing thing floating in an existing universe named parity*. The rows are re-said with no parity of a universe: parity is a me's, a me-parity, never a thing in a universe.
 
 The opening of a spiral with me 1 other-than the rest, used above, is this: a universe that has bi-coupled, its other-than received at its bi-coupling me.
 

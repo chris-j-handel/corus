@@ -5,9 +5,10 @@ co-latticing redone with it. All or none at all, at the numbers gone through, an
 Usage, from the repository's root, about a minute:
   python3 -I incoming/v412primes/instruments/neither_moves_until_they_bi-couple_universes_the_geodesic_co-lattice.py .
 
-Its names: a universe, a spiral of n mes, each me reaching the next me along. A whole universe: all its mes opening one parity, no
-other-than inside it. Other-than universes: one opening +, the other −. Bi-coupled: the two me 1s reaching each other across, both
-observing. Parted: no me across, side by side. Moving: a universe's mes not all one parity, a place among them other than the rest.
+Its names: a universe, a spiral of n mes, each me reaching the next me along. A whole universe: no other-than among its mes, all
+of them opening the same as one another; parity is a me's, never a thing of a universe, a partner's word of 06:57. Other-than
+universes: the mes of the one opening other-than the mes of the other. Bi-coupled: the two me 1s reaching each other across, both
+observing. Parted: no me across, side by side. Moving: a universe's mes not all the same, a place among them other than the rest.
 A lone me: the me whose parity is other than all the others'. The co-lattice: the places of two lone mes together, n by m; its walk,
 a geodesic. Python's own modules. It writes no file.
 """
@@ -53,11 +54,11 @@ def still(a, b, oa, ob, coupled, nows):
 
 pairs = [(a, b) for a in range(2, 21) for b in range(2, 21) if a != b]
 say("is" if all(still(a, b, 1, 1, False, 4 * (a + b)) and still(a, b, 1, -1, False, 4 * (a + b)) for a, b in pairs) else "is-not",
-    "a whole universe, alone or side by side, never moves inside itself: at all pairs 2 to 20")
+    "a universe with no other-than among its mes never moves in itself, alone or side by side: at all pairs 2 to 20")
 say("is" if all(still(a, b, 1, 1, True, 4 * (a + b)) for a, b in pairs) else "is-not",
-    "two whole universes of one parity, bi-coupled, never move: at all pairs 2 to 20")
+    "two such universes the same as one another, bi-coupled, never move: nothing moves without an other-than: at all pairs 2 to 20")
 say("is" if not any(still(a, b, 1, -1, True, 4 * (a + b)) for a, b in pairs) else "is-not",
-    "two whole universes other-than each other, bi-coupled, both move, from their bi-coupling mes: at all pairs 2 to 20")
+    "two universes other-than one another, bi-coupled, both move, from their bi-coupling mes: at all pairs 2 to 20")
 
 
 def two_from(a, b):
