@@ -1,0 +1,8 @@
+is      The two origins are two cases of one cell. Math's: a self with no prior, no thing, stays no thing with nothing reaching it, and a parity reaching it is that parity next, other-than no thing. Logic's: a self with a prior, a named thing, with nothing reaching it is its prior's other-than next, by itself.
+is      The code's comparing, all 6 of its lines: 7-now-observing beside 15-next-observing, and no other name is compared. Its one loop sets an observing beside an other observing, *of each other*; its other, a self's prior beside what reached it.
+is      Both observings jittering: a + and a - reaching together surface a 0 at 14-next-possibling, a 0 indifferencing. A self with no prior stays no thing at it; a self with a prior passes over it, its prior's other-than next.
+is      The connector in math's own words, Peano's: adding is a next repeated, multiplying an adding repeated, and raising to a power a multiplying repeated, at all numbers 0 to 6 by 0 to 5.
+is      The connector in logic's own words, Zhegalkin's: the other-than of two, their exclusive or, is adding by 2, and their both, the and, is multiplying by 2. All 16 ways two statements make one are 16 sums by 2, one apiece.
+found   Other-than as adding is multiplying as parities: two bits added by 2 are their two parities multiplied. The all-parity of all mes, a multiplying of all, is -1 raised to its number of other-thans, e^(iπn), at all 2,046 openings of 1 to 10 mes. Euler's formula turns the adding of other-thans into the multiplying of parities.
+
+5 lines is, 1 found, 0 is-not.

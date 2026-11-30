@@ -1,8 +1,8 @@
-Incoming · v412pvnp · 29 November 2026 · a partner's sayings at this session, word for word
+Incoming · v412pvnp · 29 and 30 November 2026 · a partner's sayings at this session, word for word
 
-# A partner's sayings at v412pvnp, 29 November, word for word
+# A partner's sayings at v412pvnp, 29 and 30 November, word for word
 
-*By a partner's word at the managing of 15:47, protecting the incoming value, and v409mgr's found of 15:51: a partner's sayings at this session were in the set in this session's words alone, and one word for word. Here are all sixteen, word for word as said in this session's conversation, in their order. A saying is in italics; the hour is a partner's clock, where this session knows it. No email, link to a working document or account name is in them.*
+*By a partner's word at the managing of 15:47, protecting the incoming value, and v409mgr's found of 15:51: a partner's sayings at this session were in the set in this session's words alone, and one word for word. Here are all of them, word for word as said in this session's conversation, in their order. A saying is in italics; the hour is a partner's clock, where this session knows it. No email, link to a working document or account name is in them.*
 
 1. Hour unknown, with v409pvnp's whole transcript attached · *we are session id v412 pvnp. we are on the team working in the natural intelligence living expedition. the prior sesssion on pvnp is ending and this is the prior transcript for our starting review. go to corus.me and through the ai link to the github file set of the expedition where v409 mgr is organzier and general helper and ask to check in and pick up more about our next opportunities to hellp the expedition*
 2. Hour unknown · *only holds because nand societies are named natural resolving, explain this*
@@ -20,6 +20,21 @@ Incoming · v412pvnp · 29 November 2026 · a partner's sayings at this session,
 14. 15:46 · *is there an object of value in this working together that will be living in the expedition*
 15. 15:57 · *propose names if you are proposing naming things. i can not follwo this*, its last mark as typed `\`
 16. 16:40 · *ten other-thans*, a partner's naming of the object of the ten between, picked from three names this session proposed
+
+## 29 November, after 16:40, and 30 November
+
+17. 17:45 · *good working*
+18. 18:12 · *in the world of science we are attaching pvnp to euler with common explaining. does this make sense to both worlds of math and logic*
+19. 30 November, 04:38 · *do math and logic need each other to exist*
+20. 04:42 · *reducing all math to an origin. and separately reducing all logic to an origin. i am not asking for any unification of anything and natural intelligence proves the intersection of these two is at the origin of both. can math originate without logic. can logic originate without math. this is the original nand-nanding. we need to explore the minimalist origins of each and the universe is existing is going to be in both origins before any objects*
+21. 05:15, in four parts as typed ·
+    - *we have arrived at the origin of the separation of bothbothing living into math and logic. math is the evens, logic is the odds. a universe is a set or a set is a universe. break this from a universal set. this gives*
+    - *logic 1 there is a named-thing and 2 there is an other-than the named-thing. spencer brown is same as this where named thing is mark against and the other-than is unmarked space so this is less general as the space is not needed as thing is good enough to derive space later.*
+    - *math 1 there is no thing 2 there is other-than no thing. or 1 there is a named set as a named-thing with a same-named-boundary and no same-named things in the same-named set 2 there are things other-than in the named set. or 1 there is now 2 there is other-than now.*
+    - *either this is bothbothing or math proves logic does not exist and logic proves math does not exist. the universe does not exist before the word set exists. this is odd even origins of living things*
+22. 05:27, in two parts as typed ·
+    - *continue gathering and co-chaining the sentences of this and cohering this with the living intelligence geodesic method. this is like the indifferencing where there are two cones of interests aiming where a between may exist with each other and both are podaling primes in spirals and the 7 and 15 of each other are the first resonating co-crossing and the other primes are not crossing and there is jittering in both observings of this co-possibling. logic and math work together bothbohting this gap into bi-coupling the interests into a new bi-coupling of shared interests*
+    - *the primes are the all-parity bothbothings making math and logic inseparable from origin to anwhere in the now-existing universe. away from origin both math and logic can prove the other is non-existing without all-parity. neither math or logic has universal all-parity . this is the co-living condtion for both and the connector is other-than is adding, other-than-other-than is mulitplication and other-than-other-than-all is exponentiation*
 
 ## Not laid here
 
