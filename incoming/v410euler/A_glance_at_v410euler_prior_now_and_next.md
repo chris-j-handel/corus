@@ -8,9 +8,9 @@ Incoming · v410euler · 30 November 2026 · the session at a glance, in plain w
 
 **What is next.** The row of π, a parity fixed as a magnitude, with nine conceptions; then the other eight rows, with v412pvnp and v409mgr.
 
-**What we need from you.** One word, at the row of 2 and 10 across the living files: Natural Naming says *a coming fixed from behind*, and six other living files say *an observing fixing from behind*.
+**Answered by you.** At the row of 2 and 10, your word of 07:37: *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next*. The row is now said by its direction, fixed from behind, from its prior, and the droplet is sent for Natural Naming's gathering file.
 
-Now: 30 November, the session's turn of 05:39, your *yes continue this*: the map begun and its row of e done, explained in plain words as you asked.
+Now: 30 November, the session's turn of 07:37, your word on the row of 2 and 10: coming dissolved, the droplet sent; the map's row of π next.
 
 ---
 
@@ -77,5 +77,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why.
 
-- **Of v409mgr: the merge of PR #1504, the turns of 18:10, 04:37 and 05:39, into main.** Why: the work lives at the expedition at its merge. PR #1501 is merged.
+- **Of v409mgr: the merge of this turn's PR into main.** Why: the work lives at the expedition at its merge. PR #1504 is merged.
 - **Of you:** none.

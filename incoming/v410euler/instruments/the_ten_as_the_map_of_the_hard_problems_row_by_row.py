@@ -57,7 +57,8 @@ for name, count in rows:
 say(sorted(mapped) == sorted(TEN) and sum(mapped.values()) == 63 and min(mapped.values()) == 2 and max(mapped.values()) == 10
     and 'tables\' sixty-three conceptions place two to ten with each of ten' in x28,
     'the registry\'s part FOUR has one heading at each of the ten rows, and its 63 conceptions are placed on them, 2 to 10 a row: '
-    + '; '.join(f'{k}, {v}' for k, v in sorted(mapped.items(), key=lambda kv: TEN.index(kv[0]))))
+    + '; '.join(f'{k}, {v}' for k, v in sorted(mapped.items(), key=lambda kv: TEN.index(kv[0]))).replace('a coming fixed from behind', 'fixed from behind, from its prior')
+    + ', by a partner\'s word of 30 November, 07:37, *coming is dissolved*')
 say('Each conception of equilibria a self proposes fixes a changing unchangeable by one of ten ways' in x28
     and 'One binary retaining and inverting its value with one next it requires is not possibly existing.' in x28,
     'the registry\'s own words: each conception is one of ten ways of fixing, and its one exclusion at each of ten, *One binary retaining '
@@ -222,7 +223,7 @@ for n_ in range(1, 10):
     one_moment &= sorted(staying) == [(-1,) * n_, (1,) * n_]
 say(no_still and account and one_moment,
     'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 9 selves: no state stays two moments running, it never stops in '
-    'a still; at the two openings of one parity alone the whole stays one moment and then inverts; and the parities two moments apart sum to 0: '
+    'a still; at the two openings with no other-than among the selves alone the whole stays one moment and then inverts; and the parities two moments apart sum to 0: '
     'what a conception at this row fixes as a value, a net flow of 0, is the moving spiral\'s own 0 over its moments, the flows never stopping')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

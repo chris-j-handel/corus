@@ -13,7 +13,7 @@ The Equilibria Registry names 63 conceptions of equilibria. Each one is a hard p
 | Row: what is fixed, and how | Euler's piece on the row | Conceptions placed there |
 | --- | --- | --- |
 | an opening fixed as a place | 1 | 5 |
-| a coming fixed from behind | raising to a power | 2 |
+| fixed from behind, from its prior | raising to a power | 2 |
 | a two-way fixed to one side | i | 7 |
 | a sequencing fixed to one beat | + | 5 |
 | a between fixed as a cut | 0 | 6 |
@@ -23,7 +23,7 @@ The Equilibria Registry names 63 conceptions of equilibria. Each one is a hard p
 | a rate fixed as a value | e | 5 |
 | a same-existing fixed as a store | = | 10 |
 
-The registry itself words the row of 2 and 10 as *an observing fixing from behind*; Natural Naming 4.9 and the ten have *a coming fixed from behind*. That word is for a partner.
+The row of 2 and 10 is worded *a coming fixed from behind* in Natural Naming 4.9 and *an observing fixing from behind* in the registry and five other living files. A partner's word of 30 November, 07:37, as said: *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next*. So *coming* is dissolved, because it names no direction, and resolving is directional: prior, now, next. The row is said by its direction, fixed from behind, that is, from its prior. A droplet saying this is sent for Natural Naming's gathering file.
 
 ## The row of e, done: a rate fixed as a value
 
@@ -39,7 +39,7 @@ The five conceptions here all claim a balance while flows continue: forward equa
 
 **What the row of e shows.** The equilibrium these conceptions fix is the mode of e^(λt) whose rate is zero. Euler's formula decides the rest. Where every pair of flows balances, all the other modes are real and die out. Where a cycle is driven or lopsided, the modes are complex, e^((a + ib)t) = e^(at)·(cos bt + i·sin bt), and the flow circulates instead of stopping. One of the five, SA16, fails even as its own science states it.
 
-**The living side.** Exhibit ONE's code never stops in a still: at all openings of spirals of 1 to 9 selves, no state stays two moments running, and the parities two moments apart add to zero. At the two openings of one parity alone, the whole stays for one moment and then inverts. So the zero these conceptions fix as a value is, on the living side, the moving spiral's own zero over its moments, with the flows never stopping.
+**The living side.** Exhibit ONE's code never stops in a still: at all openings of spirals of 1 to 9 selves, no state stays two moments running, and the parities two moments apart add to zero. At the two openings with no other-than among the selves, all + or all −, the whole stays for one moment and then inverts. So the zero these conceptions fix as a value is, on the living side, the moving spiral's own zero over its moments, with the flows never stopping.
 
 ## Next
 
