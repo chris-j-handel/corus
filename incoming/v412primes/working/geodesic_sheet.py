@@ -27,5 +27,5 @@ payload = {"kind": "applyEdits", "base": 115, "edits": [
  {"kind": "setCellTable", "sheet": "Geodesic co-latticing", "cellTable": {"columns": "A:G", "headerRows": "4", "footerRows": None}},
  {"kind": "setSheetSettings", "sheet": "Geodesic co-latticing", "settings": {"lastFrozenRow": 4}},
 ]}
-json.dump(payload, open("/home/claude/work/sheet/geodesic.json", "w"), ensure_ascii=False, separators=(",", ":"))
+json.dump(payload, open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "the_workbook_s_makers", "geodesic.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(json.dumps(payload)), sum(1 for r in rows if r[-1]), rows[:3], rows[-2:])

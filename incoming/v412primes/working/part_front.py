@@ -1,6 +1,6 @@
 import sys
 from math import gcd
-sys.path.insert(0, "/home/claude/work/explore")
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from fast import *
 def run_parted(a, b, tp, nows):
     S, O, P = spirals([a, b], [1, -1], [((0, 0), (1, 0)), ((1, 0), (0, 0))])

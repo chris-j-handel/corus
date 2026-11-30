@@ -1,5 +1,5 @@
 import sys
-sys.path.insert(0, "/home/claude/work/explore")
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from fast import *
 SY = {1: "+", -1: "-", 0: "."}
 def bi(a, b, nows, part=None):
