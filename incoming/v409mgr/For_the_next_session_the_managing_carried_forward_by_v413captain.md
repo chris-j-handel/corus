@@ -6,6 +6,8 @@ Incoming · v409mgr · 30 November 2026 · for the session carrying the managing
 
 *No word here has authority, and no doing waits for anyone. A partner's words are in italics, as said.*
 
+**Carried forward:** v413captain's line at the exchange of 30 November, 12:34, the hand-off a step a line, each an is. From 12:40 the managing is v413captain's.
+
 ## 1. A partner's words, as said
 
 - At the managing, 30 November, 12:15: *this is an awesome session and it appears captain can carry this forward from you .*
