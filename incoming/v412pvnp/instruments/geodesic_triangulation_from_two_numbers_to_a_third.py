@@ -339,7 +339,8 @@ fine_g, steps_g7 = co_chain_to_third(7, 15, G, c1000)
 ok &= fine_g
 say("is" if ok else "is-not",
     f"No end before the other-thans are gone: going out, the span stays at or below the other-thans to the third "
-    f"number; coming back, after all steps the other-thans remaining are fewer than the span passed; and two crews dig "
+    f"number; then, the span halving at the next steps, the other-thans remaining after all steps are fewer than the "
+    f"span passed; and two crews dig "
     f"from the pair's two to the third number, the other-thans remaining fewer at all steps. At all steps before the "
     f"third number an other-than remains, and at the third number none remains: the end of other-than-all-parity, the "
     f"path's all-parity, -1 raised to all its other-thans, the third number's place on the circle of 2 against the "

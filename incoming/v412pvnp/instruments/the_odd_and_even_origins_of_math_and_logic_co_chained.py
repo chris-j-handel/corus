@@ -191,7 +191,7 @@ for p in (3, 5, 7):
 say("is" if same_twice and changing else "is-not",
     "Non-living math and logic stable-forming the method of living: the code executed twice from one opening is the same "
     "history at all 4p moments, at all openings of spirals of 3, 5 and 7, a procedure repeating with the same outcome, its "
-    "stable form; and in it all mes turn and turn back, their priors beside their nexts, living.")
+    "stable form; and in it all mes turn, at both parities, their priors beside their nexts, living.")
 
 # 11 · same-named: a prior beside what reaches it under its own name alone
 keys = sorted(set(re.findall(r"_\d+_now_co_same_existing", code)))
