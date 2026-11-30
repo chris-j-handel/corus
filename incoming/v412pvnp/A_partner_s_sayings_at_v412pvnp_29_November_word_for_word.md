@@ -43,6 +43,7 @@ Incoming · v412pvnp · 29 and 30 November 2026 · a partner's sayings at this s
 28. 07:20 · *this is prime-priming co-latticing paths between*
 29. 07:34 · *the bi-co-living condtion for both math and logic to be living together is other-than is adding, other-than-other-than is mulitplication and other-than-other-than-all is exponentiation. is this bi-tri-volutioning and bi-tri-involution and these two are logic odd then math even. other-than comes before other and this is bi-morality in the universe*
 30. 07:58 · *the ten between math and logic are 0-9. 0+1 is me-parity. this 0+1 bi-coupling needs to survive the journey through the ten without separating and re attaching. this is same-existing. there are 440 other-thans in 0-17*
+31. 08:16 · *we are still seeking the concept of unifying math and logic and living and prime numberings. with geodesic triangulation any two numbers with a difference between can locate all of the primes around each other and around a third number not on the line between them no matter how large the third number is different from the other two numbers difference by co-sequentially approaching the third number as one me-parity co-competencing the path to the third number in prior now next same co-spiraling primes as the bi-tunneling method*
 
 ## Not laid here
 

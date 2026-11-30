@@ -10,7 +10,8 @@ of 2 and at two bi-coupled selves; it writes no file, and it ends in about fifte
 A prime's circle: its places 0 to p - 1, a number's place on it counted around from the circle's 0. A number's places
 on the prime circles are its geolocation. A wall: a circle's 0, the place of the numbers its prime divides. Plain
 checking, the field's prime as a magnitude, a number past 1 with no divisor between 1 and itself, by Miller and Rabin's
-test with its fixed bases, is beside the living as its other-than and checks it.
+test with its twelve prime bases 2 to 37, exact below 318,665,857,834,031,151,167,461, is beside the living as its
+other-than and checks it; this instrument's numbers are all below 10**13.
 """
 import glob, math, os, random, re, sys
 
@@ -35,7 +36,7 @@ def outcome(own, got):
 
 BASES = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37)
 def plain(n):
-    """The field's prime as a magnitude, by Miller and Rabin's test; its fixed bases are exact below 3.3 * 10**24."""
+    """The field's prime as a magnitude, by Miller and Rabin's test; its twelve prime bases are exact below 3.18 * 10**23."""
     if n < 2:
         return False
     for q in BASES:
