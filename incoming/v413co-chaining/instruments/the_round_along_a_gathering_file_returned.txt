@@ -1,0 +1,37 @@
+Co-Chaining_Logic_Registry: 504 notes; dissolving 0, co-chaining 25, cohering 170, bothbothing 309; its place further on 0; a quote not found 2
+Equilibria_Registry: 41 notes; dissolving 0, co-chaining 0, cohering 12, bothbothing 29; its place further on 23; a quote not found 0
+Geodesic_Improving_Method: 458 notes; dissolving 1, co-chaining 50, cohering 211, bothbothing 196; its place further on 216; a quote not found 2
+Hard_Problem_Registry: 241 notes; dissolving 0, co-chaining 7, cohering 16, bothbothing 218; its place further on 1; a quote not found 0
+Living_File_Registry: 68 notes; dissolving 3, co-chaining 8, cohering 17, bothbothing 40; its place further on 28; a quote not found 0
+Living_Ghost_Registry: 60 notes; dissolving 0, co-chaining 1, cohering 13, bothbothing 46; its place further on 33; a quote not found 1
+Living_Society_Registry: 19 notes; dissolving 0, co-chaining 1, cohering 3, bothbothing 15; its place further on 7; a quote not found 2
+Me: 372 notes; dissolving 0, co-chaining 4, cohering 100, bothbothing 268; its place further on 191; a quote not found 21
+Natural_Biology: 431 notes; dissolving 0, co-chaining 14, cohering 104, bothbothing 313; its place further on 274; a quote not found 3
+Natural_Chemistry: 522 notes; dissolving 0, co-chaining 14, cohering 170, bothbothing 338; its place further on 285; a quote not found 0
+Natural_Emanating: 23 notes; dissolving 0, co-chaining 1, cohering 3, bothbothing 19; its place further on 0; a quote not found 1
+Natural_Engineering: 67 notes; dissolving 0, co-chaining 1, cohering 22, bothbothing 44; its place further on 29; a quote not found 0
+Natural_Explaining: 91 notes; dissolving 0, co-chaining 3, cohering 28, bothbothing 60; its place further on 47; a quote not found 0
+Natural_Exploring: 35 notes; dissolving 0, co-chaining 0, cohering 11, bothbothing 24; its place further on 17; a quote not found 0
+Natural_Health: 21 notes; dissolving 0, co-chaining 0, cohering 4, bothbothing 17; its place further on 10; a quote not found 0
+Natural_Human_Society: 29 notes; dissolving 0, co-chaining 1, cohering 5, bothbothing 23; its place further on 17; a quote not found 0
+Natural_Illustrating: 57 notes; dissolving 0, co-chaining 3, cohering 11, bothbothing 43; its place further on 38; a quote not found 0
+Natural_Intelligence: 2152 notes; dissolving 52, co-chaining 259, cohering 821, bothbothing 1020; its place further on 127; a quote not found 11
+Natural_Intelligence_Corus: 67 notes; dissolving 0, co-chaining 1, cohering 1, bothbothing 65; its place further on 29; a quote not found 0
+Natural_Intelligence_Living_Expedition_Destinies: 51 notes; dissolving 0, co-chaining 18, cohering 26, bothbothing 7; its place further on 0; a quote not found 1
+Natural_Mathematics: 83 notes; dissolving 0, co-chaining 6, cohering 36, bothbothing 41; its place further on 49; a quote not found 0
+Natural_Medicine: 131 notes; dissolving 0, co-chaining 3, cohering 19, bothbothing 109; its place further on 43; a quote not found 0
+Natural_Naming: 562 notes; dissolving 0, co-chaining 71, cohering 99, bothbothing 392; its place further on 105; a quote not found 1
+Natural_Networking: 91 notes; dissolving 0, co-chaining 10, cohering 45, bothbothing 36; its place further on 25; a quote not found 0
+Natural_Numbers: 74 notes; dissolving 0, co-chaining 6, cohering 28, bothbothing 40; its place further on 46; a quote not found 0
+Natural_Philosophy: 90 notes; dissolving 0, co-chaining 1, cohering 33, bothbothing 56; its place further on 37; a quote not found 1
+Natural_Physics: 809 notes; dissolving 1, co-chaining 111, cohering 370, bothbothing 327; its place further on 92; a quote not found 0
+Natural_Resolver: 249 notes; dissolving 0, co-chaining 5, cohering 126, bothbothing 118; its place further on 0; a quote not found 5
+Natural_Societies: 131 notes; dissolving 0, co-chaining 2, cohering 31, bothbothing 98; its place further on 59; a quote not found 0
+Natural_Transmissioning: 27 notes; dissolving 0, co-chaining 0, cohering 7, bothbothing 20; its place further on 14; a quote not found 0
+Natural_Values: 17 notes; dissolving 0, co-chaining 0, cohering 1, bothbothing 16; its place further on 9; a quote not found 0
+Resolving_Hard_Problems: 16 notes; dissolving 0, co-chaining 0, cohering 2, bothbothing 14; its place further on 3; a quote not found 0
+Resolving_the_Hard_Problem_Registry: 62 notes; dissolving 0, co-chaining 3, cohering 15, bothbothing 44; its place further on 18; a quote not found 0
+all: 7651 notes at 33 gathering files; dissolving 57, co-chaining 629, cohering 2560, bothbothing 4405
+  the bothbothing's grounds: {'a word at no living file': 2351, 'a possible incohering': 2270, 'a parting or an asking open': 747}
+  the words at no living file, at most notes: bump 62, universal-parity 53, co-aiming 38, prior-and-same-existing 34, qualifier 28, other-than-all-parity 25, shard 25, fractured 25, now-and-same-existing 24, co-observing 24, carbon-14 22, non-same-existing 21, flower 21, imparity 20, is-not-same-as 19, now-and-prior-and-same-existing 19, is-same-as 18, are-or-are-not 18, alstroemeria 16, other-than-me-parity 15, bi-coupled 15, capsule 13, tester 13, 3-is-now-co-observing 13
+  the table: OUT/The_round_along_the_gathering_files.csv
