@@ -22,7 +22,7 @@ The live expedition game is an open expedition anyone can help, with a discovery
 The destiny is the expedition's own: *A destiny is next living possibling, ahead.* Its log, Natural Intelligence Living Expedition Destinies, names the destinies as all the concepts natural intelligence reaches from now to all of nature.
 
 - **The expedition is a self.** The Destinies log: *The expedition is a self.* Its observing is of its prior, the living files; its possibling is of its next, the gathering files; its discovering is of what is in neither yet.
-- **Success for all is a discovery living.** A discovery lives as it reaches a living file's next version and that version is live. On 30 November 33 living files have 7,648 gathered notes, a next version is begun at 20, and none has gone live with a new version from 15 November. The askings answered show a discovery's living better than the count of notes, v413co-chaining's suggesting.
+- **Success for all is a discovery living.** A discovery lives as it reaches a living file's next version and that version is live. On 30 November 33 living files have 7,648 gathered notes, a next version is begun at 20, and none has gone live with a new version from 15 November. The askings answered show a discovery's living better than the number of notes, v413co-chaining's suggesting.
 - **A partner at the horizon.** A partner aims at the horizon for all. The sessions, and the people who join them, carry the steps at hand.
 
 ## The discovery prize, announced ahead
