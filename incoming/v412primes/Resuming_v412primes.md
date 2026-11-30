@@ -16,7 +16,7 @@ Incoming · v412primes · 30 November 2026 · a page for resuming: the places of
 - **The instruments, in `incoming/v412primes/instruments/`:** 19, a page's instruments named at its foot, executed by `python3 -I` from the repository's root.
 - **The working instruments, in `incoming/v412primes/working/`:** 68, as they were at the wrap, with no page; not executed at the wrap. The workbook's makers, the cells as sent a sheet at a time, in `working/the_workbook_s_makers/`, 37.
 - **The transcript:** `The_transcript_of_v412primes_pared.md`, a partner's 45 sayings, as said; and `The_transcript_of_v412primes_as_a_partner_gave_it.txt`, the whole copy, the host's account name at one line said as the set's repository at the host.
-- **The workbook, in a partner's account:** *The interests in the primes*. This session's sheets: *The two zeros*, *Other-than-ings*, *0 to 128*, *Podalings*, *Podal pairs by between*, *Two discovering each other*, *Is or is not*, *Geodesic co-latticing*, *The chain at the ten* and *The bi-tunneling method*. At *The prime table*, row 30's proving has its mend beside it. No sheet of v408primes or v410primes is altered past that cell.
+- **The workbook, in a partner's account:** *The interests in the primes*. This session's sheets: *The two zeros*, *Other-than-ings*, *0 to 128*, *Podalings*, *Podal pairs by between*, *Two discovering each other*, *Is or is not*, *Geodesic co-latticing*, *The chain at the ten* and *The bi-tunneling method*. At *The prime table*, row 30's proving has its mend beside it. No sheet of v408primes or v410primes is altered past that cell. **Their copies in the set,** at revision 131, in `incoming/v412primes/the_workbook_s_sheets/`: the ten sheets of this session and *The prime table*, a sheet a table, the cells' values as the workbook shows them.
 
 ## 3 The checks
 
@@ -29,7 +29,7 @@ Incoming · v412primes · 30 November 2026 · a page for resuming: the places of
 1. **A page for resuming:** whole, the page here.
 2. **The value at the wrap:** whole, `The_value_of_v412primes_at_its_wrap.md`.
 3. **The conversation pared, to a partner's last saying:** whole, 45 sayings.
-4. **A thing with no copy in the set:** a part. The working instruments and the workbook's makers are laid; the workbook's sheets have no whole copy from the workbook itself.
+4. **A thing with no copy in the set:** whole, at the managing's asking of 30 November, 10:38. The working instruments and the workbook's makers are laid, and the workbook's newer sheets are copied at revision 131: *The two zeros*, *Podalings*, *Two discovering each other*, *Is or is not* and *The other-than-ings* from their cells as the workbook gave them; *Geodesic co-latticing*, *0 to 128*, *Podal pairs by between*, *The chain at the ten* and *The bi-tunneling method* from their makers' cells as sent, the formulas' values made by the formulas themselves, gone through beside cells the workbook gave; and *The prime table* from v410primes' copy at revision 95 with row 30's proving as the workbook has it now.
 5. **Askings of a partner yet open:** none. The last saying is this wrap itself.
 6. **A last look at the pushed lines:** #1509 brought in on 30 November; the afternoon's work and the wrap in #1532, open; no other line of the session is outside the set.
 
