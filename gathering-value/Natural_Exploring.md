@@ -21,6 +21,7 @@ Gathering-Value · Natural Exploring
 
 - **Possible incohering** · "Geodesic co-changing is this method, possibling and discovering." → Two sayings part at *parity*: the sentence as it is, or with the method's whole name, as Natural Naming has geodesic parity co-changing a possibling and discovering method, with its re-saying: geodesic parity co-changing is this method, possibling and discovering.
 - **Possible exploring** · Executed, by whole numbers and fractions: two cones around one same sphere, or from two same spheres touching, cross in planes, a flat; two cones, a sphere apiece and apart, cross in no plane. A field's own: Gaspard Monge, *Géométrie descriptive*, 1798, two such surfaces around one same third cross in two flat curves. is-or-is-not? A flat between two selves is by one same thing both are observing. — at "Two cones straddle a centre neither occupies, in neither cone alone."
+- **Possible exploring** · A partner's saying of 30 November, 05:27, at v412pvnp: math and logic, *two cones of interests aiming where a between may exist with each other*, and *logic and math work together bothbohting this gap into bi-coupling the interests into a new bi-coupling of shared interests*. The centre neither occupies is a 0, indifferencing, and the two origins are one cell's two cases, neither the other's. — at "Two cones straddle a centre neither occupies, in neither cone alone."
 
 ### 1.2 A self a surface, competency a middle, an interior an accounting's placing
 
