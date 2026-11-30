@@ -138,3 +138,27 @@ A partner's sentence, concept for concept: bothbothing is the bi-moral co-compet
 - **Its place by its links:** after a surface, step 168, and ahead of step 479. It is in v408natural's part of the one service.
 - **No living step names** a self-now, a bi-inversioning or a path.
 - **With it:** a partner's sentences of a prime interest and of living as the universal self's prime interest say bothbothing, and are after its place. The living register says living at two places already, step 16 and step 60.
+
+## At its turn of 30 November
+
+- **A partner's suggesting of a self-now:** *A self-now is a universal set of me-nows.* It is whole by the lines: a self, now, a universal set and a me-now. A partner's saying of 27 November says a me-universe as the universal set of me-nows too. By line 6 a universal set is of all same-named things: whose me-nows parts the two. This session's offering to a partner: a me-universe is one me's me-nows through its nows, and a self-now is one self's mes' me-nows at one now.
+- **v408natural's asking of a name's own step, executed two ways on the next version at 159583d.** With the register's doing `--adding`, a name's own step is the step whose line of Adding adds it, a word in bold names a name no line of Adding says, and a name's plural is its singular's: 559 names, 5,639 links, and 431 steps saying a name ahead of its own step. With the earliest of bold or Adding: 583 names, 5,610 links and 454 steps, v408natural's own numbers. Neither way makes the sayings ahead few: they are the sequence's own.
+- **This session's suggesting:** a name's own step is the step saying what the name is. The register says both, a name's own step and its earliest saying, and the steps between the two are the found place.
+- **The names said ahead at most steps:** a living self, of 503 and 648, said from step 110; form, of 226, from 62; scale, of 455, from 20; intelligence, of 567, from 19; inward, of 458, from 61; unchangeable, of 416, from 115; a thing, of 78, and a set, of 86, from step 2. A set is a given concept by the lines of both, and no step's name.
+- **The opening's 70 steps of the next version, v408natural's names weighed by the lines of both:** 25 names are a line of both's own name; 1 is a given concept, a moment; and 44 are names no line of both says, is-or-is-not, living, co-intelligencing, natural intelligence, a 0, resolving, do-no-harming, co-chaining, geodesic and stable form among them.
+
+## Resolved by the lines alone, and parity not resolved, of 30 November
+
+- **A method's turn at this session:** a sentence rests by its co-chaining and cohering, and by no one's saying of it. This session quotes no saying as a ground, and writes over a sentence of any hand by the lines.
+- **Other-than is given.** A naming sentence gives a named thing a second name, and a thing carries more names than one. Line 4 says other-than things as things not named by the same name, and by it no naming sentence is whole. Other-than is ahead of naming, a given concept beside existing, a moment, a set and a name, and same-named comes from it. It is the second of the eleven places, resolved.
+- ***Own is same-named.*** It is whole by lines 50 and 5. A thing's own now is the one now, named by that thing. It is the earliest of the eleven places, resolved: one now.
+- ***A me-universe is the named-universe of all me-nows.*** It is whole by lines 26, 7, 13 and 27. By lines 6 and 13 it is one set, and its me-nows are now-existing.
+- ***A self-now is the set of all me-nows same-named with a self.*** It is whole by lines 27, 5 and 18, with a set given.
+- **A breaking of this session's own, mended:** its parting of a me-universe, one me's me-nows through its nows, was against line 13: a named-universe is of now-existing things.
+- **Parity, not resolved.**
+  - Line 52 says a parity as a self's own now. With own as same-named it is the one now by a self's name, and it says no two sides.
+  - Exhibit ONE says a self's own now as the third of its five, self-parity now-existing. Line 52 says self-parity's name, and no line says parity itself.
+  - The living register's step 27 says a parity as a self's *changing direction*, of two, + and −, at step 28, with a 0 between them, at step 29. Executed with `--sentence`: no living step names *direction*, *relative* or *within*, and the own step of *changing* is 73.
+  - By the lines alone, two sides come one way: *A parity is a self same-existing or other-than same-existing with a now-existing thing of its me.* It is whole by lines 52, 18, 12, 4, 3, 2 and 26.
+  - Its concern: the living sentences say + and − as two of *changing*, and the same as the 0 between them.
+- **Asked of a partner directly, and of a session with a sentence for it:** is same-existing one of a parity's two sides, or the between of the two?

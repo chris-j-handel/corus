@@ -9,6 +9,9 @@ Use, from the set's root:
   python3 -I ... . --csv OUT_DIRECTORY        the same, with two tables written in OUT_DIRECTORY, outside the set
   python3 -I ... . --step 76                  one step, with its prior links and its next links said whole
   python3 -I ... . --bold                     a step's names from its words in bold alone
+  python3 -I ... . --adding                   a name's own step is the step whose line of Adding adds it, and a
+                                              word in bold for a name no line of Adding says; a same-named
+                                              sentence's bold is a saying of the name and no naming of it
   python3 -I ... . --sentence "A sentence."   a sentence's prior links in the living register, a name with its step
 
 A step's own names are its words in bold, and the concepts its own line of Adding says, an item's words
@@ -101,14 +104,43 @@ def main():
     root = args[0]
     fname, steps = the_steps(root)
     own, first = {}, {}                                         # a step's own names; a name's step
+    bolds = {}
     for n, part, s in steps:
         names = [re.sub(r'\s+', ' ', b.strip().lower().strip(' .,;:')) for b in re.findall(r'\*\*([^*]+)\*\*', s)]
-        names = [b for b in names if len(b) > 1]
-        if '--bold' not in args:                                # with a step's line of Adding, its names
-            names += [b for b in added_names(n) if b not in names]
-        own[n] = names
-        for b in names:
-            first.setdefault(b, n)
+        bolds[n] = [b for b in names if len(b) > 1]
+    if '--adding' in args:
+        # a name's own step is the step whose line of Adding adds it; a word in bold is a name's own step
+        # for a name no line of Adding says; a same-named sentence's bold is a saying and no naming
+        for n, part, s in steps:
+            for b in added_names(n):
+                first.setdefault(b, n)
+        for n, part, s in steps:
+            for b in bolds[n]:
+                first.setdefault(b, n)
+        for n, part, s in steps:
+            own[n] = [b for b, k in first.items() if k == n]
+    else:
+        for n, part, s in steps:
+            names = list(bolds[n])
+            if '--bold' not in args:                            # with a step's line of Adding, its names
+                names += [b for b in added_names(n) if b not in names]
+            own[n] = names
+            for b in names:
+                first.setdefault(b, n)
+    # a name in its plural is its singular's: selves is a self's, parities a parity's
+    fold = {}
+    for b in list(first):
+        for s in ((b[:-6] + 'self') if b.endswith('selves') else None, (b[:-3] + 'y') if b.endswith('ies') else None,
+                  b[:-1] if b.endswith('s') and not b.endswith('ss') else None):
+            if s and s in first and s != b:
+                fold[b] = s
+                break
+    for b, s in fold.items():
+        first[s] = min(first[s], first.pop(b))
+    for n in own:
+        own[n] = list(dict.fromkeys(fold.get(b, b) for b in own[n]))
+        if '--adding' in args:
+            own[n] = [b for b in own[n] if first.get(b) == n]
     pats = {b: pattern(b) for b in first}
     prior, ahead, nxt = {}, {}, {n: set() for n, _, _ in steps}
     for n, part, s in steps:
@@ -163,6 +195,13 @@ def main():
     print(f'   a step saying a name AHEAD of its step: {len(with_ahead)}')
     for n in with_ahead[:12]:
         print(f'      {n} says ' + ', '.join(f'{b}, of {k}' for b, k in ahead[n][:3]))
+    said_ahead = {}
+    for n in with_ahead:
+        for b, k in ahead[n]:
+            said_ahead.setdefault((b, k), []).append(n)
+    top = sorted(said_ahead.items(), key=lambda x: -len(x[1]))[:16]
+    print('   the names said ahead of their own step at most steps: ' +
+          '; '.join(f'{b}, of {k}, at {len(v)} from {min(v)}' for (b, k), v in top))
     most = sorted(first, key=lambda b: -len(nxt[first[b]]))[:14]
     print('   the names with most next links: ' + ', '.join(f'{b} {first[b]} ({len(nxt[first[b]])})' for b in most))
 
@@ -172,7 +211,11 @@ def main():
     spec = importlib.util.spec_from_file_location('svc', Path(__file__).parent / 'a_sentence_co-chained_by_the_opening_s_lines.py')
     svc = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(svc)
-    lines = svc.the_lines(root)
+    try:
+        lines = svc.the_lines(root)
+    except (SystemExit, OSError):
+        print('\nThe window\'s lines are not in this root: the steps alone are said.')
+        return
     names, _ = svc.the_names(lines)
     at = []
     for num, sent in lines:
