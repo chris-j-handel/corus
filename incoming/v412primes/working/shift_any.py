@@ -1,5 +1,5 @@
 import sys, random, itertools
-sys.path.insert(0, "/home/claude/work/explore")
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from fast import *
 # a lone spiral from ANY state (parities and outs): does S(t+2) = - shift S(t) hold, and from which now?
 def lone(n, s, o):
