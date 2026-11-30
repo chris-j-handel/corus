@@ -61,11 +61,23 @@ The co-chaining, a sentence a step:
 5. An odd number from 3 with a prime part p, short of itself, has 2p below it, an even number in common with it at p. A prime has none in common with all even numbers below it. The lattice is whole with all even numbers below an odd number if and only if it is a prime.
 
 
+## Geodesic co-latticing, at a partner's saying of 30 November, 06:18
+
+*The lattice decides primes. redo and consider this. geodesic co-latticing is the method of discovering primes*
+
+| Of | The sentence | Is or is not | At |
+|---|---|---|---|
+| Geodesic co-latticing | A spiral alone has a lone me from its second now, and it moves one me along in two nows. | is | at all numbers from 3, by co-chaining; executed in the code at 3 to 168 |
+| Geodesic co-latticing | Side by side, the two lone mes walk the co-lattice of their places one diagonal step in two nows, a geodesic, through all their places if and only if the two numbers have no prime in common, and otherwise through the least common of the two. | is | at all pairs from 3, by co-chaining; executed in the code at 3 to 30 |
+| Geodesic co-latticing | Walking the numbers up from 2, a number is a prime discovered if and only if its co-lattices with the primes discovered before it, up to its root, are all whole, the 2's line going through all even numbers past 2. | is | at all numbers, by co-chaining; executed at 2 to 168 |
+
+The co-chaining: two nows move a spiral's state one me along inverted, its lone me with it. Side by side, at k steps of the walk the one lone me is k along its n places and the other k along its m places: the walk comes through all n by m places if and only if n and m have no prime in common. A number with a prime part has its least one up to its root, a prime discovered before it, and their co-lattice is not whole; a prime's co-lattices with all smaller primes are whole. The primes discovered prime the next discovering.
+
 ## Science's side, apart
 
 - That all numbers from 3 on are middles of two primes is the symmetric form of Goldbach's conjecture: open.
 - Deciding a prime by the primes up to its square root is trial division; past the square of the next prime, the primes a number has do not decide.
-- Side by side, the period of two spirals is the least common multiple of their own periods, 4n at odd n and 2n at even n from 3, by the Chinese remainder theorem; for an odd n and an even m it is 2nm if and only if gcd(n, m) = 1, and an odd composite n has its least prime p in common with the even 2p below it: a primality test by gcd with the even numbers below n.
+- Side by side, the period of two spirals is the least common multiple of their own periods, 4n at odd n and 2n at even n from 3, by the Chinese remainder theorem; for an odd n and an even m it is 2nm if and only if gcd(n, m) = 1, and an odd composite n has its least prime p in common with the even 2p below it: a primality test by gcd with the even numbers below n. Geodesic co-latticing: the walk (k mod n, k mod m) on the n × m torus is the diagonal geodesic, covering all nm cells if and only if gcd(n, m) = 1 (Chinese remainder theorem); discovering primes by it is the sieve of Eratosthenes.
 
 ## To execute
 
@@ -73,3 +85,4 @@ From the repository's root, a few minutes:
 
 - `python3 -I incoming/v412primes/instruments/is_or_is_not_two_numbers_the_new_me_the_bubble_and_a_third_number.py .`: 11 is, 4 is-not.
 - `python3 -I incoming/v412primes/instruments/the_bubble_is_me-now_the_halving_and_the_odd_even_lattice_deciding_primes.py .`: 6 is.
+- `python3 -I incoming/v412primes/instruments/geodesic_co-latticing_the_method_of_discovering_primes.py .`: 3 is, under a minute.
