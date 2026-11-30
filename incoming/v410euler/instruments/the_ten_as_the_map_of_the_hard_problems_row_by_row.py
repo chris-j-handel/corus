@@ -26,6 +26,9 @@ Reads Exhibit ONE's code and the living files from ROOT; writes no file; decides
   6  The row of 1, an opening fixed as a place, its five conceptions, each both ways: Euler's piece, 1 = e^(i 0), a
      place mapped to itself; the living side: a spiral's pattern, two moments on, is one me along, inverted, so no
      opening keeps its place. With each row's two names in the resolver, now and 8 up, Natural Naming 4.9.
+  7  The row of i, a two-way fixed to one side, its seven conceptions, each both ways: Euler's piece, i, one of the two
+     roots of -1, with e^(i theta) and e^(-i theta) each the other's reversal; the living side: Exhibit ONE's code
+     treats + and - as one, an opening reversed reversing its whole history, so no side is fixed in the living.
 """
 import cmath, glob, itertools, math, os, random, re, sys
 
@@ -953,5 +956,148 @@ say(carried and named,
     'inverted, so no opening keeps its place, each self\'s parity carried to the next. And with Natural Naming 4.9, *Each of ten is with its name, now, '
     'and its name 8 up, next*: the rows of e and π at 7 · 15, the row of = at 8 · 16, the row of 0 at 5 · 13 and the row of 1 at 1 · 9, a fixing '
     'keeping the now and leaving out the 8 up')
+
+# ---- 7 ------------------------------------------------------------------------------------------------------------
+print('7 · The row of i, a two-way fixed to one side: its seven conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.11 A two-way fixing to one side'):x28_raw.index('## 4.12 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY02', 'NY03', 'NY07', 'NY20', 'NY38', 'SA18', 'SA19'], 'the seven, as the registry has them: ' + ', '.join(sorted(claims)))
+
+# NY38, stationary composition in the dominant-A replicator x′ = x(1 − x)
+xs38 = [k / 1000 for k in range(1001)]
+stationary38 = [x0 for x0 in xs38 if x0 * (1 - x0) == 0.0]
+rate_at = {x0: (x0 + 1e-6) * (1 - (x0 + 1e-6)) / 1e-6 if x0 == 0.0 else (x0 - 1e-6) * (1 - (x0 - 1e-6)) / -1e-6 for x0 in (0.0, 1.0)}
+ok38 = stationary38 == [0.0, 1.0] and abs(rate_at[0.0] - 1) < 1e-5 and abs(rate_at[1.0] + 1) < 1e-5
+say(ok38 and claims['NY38'].startswith('Stationary composition in the dominant-A two-strategy replicator account, x′=x(1−x), 0≤x≤1.'),
+    'NY38, *Stationary composition in the dominant-A two-strategy replicator account, x′=x(1−x), 0≤x≤1.* Dead truth: it holds, with two: x′ is 0 '
+    'exactly at x = 0 and x = 1 on a grid of 1001 places. Euler\'s piece: the rates there are +1 and −1, e^(t) leaving 0 and e^(−t) approaching 1, '
+    'the real exponential\'s two sides; *Stationary composition* names one. What it leaves out: the other stationary side, x = 0, and the approach '
+    'to x = 1 that never arrives')
+
+# SA19, equal outcomes under two accounts, taken as one equilibrium on the stated domain
+ok19b = all(x0 ** 3 == x0 for x0 in (-1, 0, 1)) and 2 ** 3 != 2
+ok19b &= all(abs(cmath.exp(1j * th).real - cmath.exp(-1j * th).real) < 1e-15 and abs(cmath.exp(1j * th).imag + cmath.exp(-1j * th).imag) < 1e-15
+             for th in [k * PI / 7 for k in range(15)])
+say(ok19b and claims['SA19'].startswith('Equal outcomes under two accounts, taken as the same equilibrium on the stated domain.'),
+    'SA19, *Equal outcomes under two accounts, taken as the same equilibrium on the stated domain.* Dead truth: it holds on its domain: x and x³ give '
+    'equal outcomes at −1, 0 and 1, one equilibrium there, and part at 2, 2 and 8. Euler\'s piece: e^(iθ) and e^(−iθ) give equal real parts, cos θ, at '
+    'all θ tried, while their turnings are opposite: two accounts, one outcome, a two-way fixed to one side. What it leaves out: what the two accounts '
+    'do off the domain, and the direction each turns')
+
+# NY07, opposition under sequential best response: both preferring to differ, and, for contrast, matching pennies
+
+
+def sequential(pair, prefers, moves=8):
+    out, p_ = [pair], list(pair)
+    for k in range(moves):
+        who = k % 2
+        p_[who] = p_[1 - who] * prefers[who]          # +1 prefers to match the other, −1 to differ
+        out.append(tuple(p_))
+    return out
+
+
+differ = sequential((1, -1), (-1, -1))
+pennies = sequential((1, -1), (1, -1))
+ok07 = all(a_ == -b_ for a_, b_ in differ) and all(a_ * b_ == (-1 if k % 2 == 0 else 1) for k, (a_, b_) in enumerate(pennies))
+ok07 &= all(pennies[k + 1] == (pennies[k][1], -pennies[k][0]) for k in range(len(pennies) - 1))
+ok07 &= all(abs(complex(*pennies[k + 1]) - (-1j) * complex(*pennies[k])) < 1e-15 for k in range(len(pennies) - 1))
+say(ok07 and claims['NY07'].startswith('Opposition continues under sequential best response at the specified choice pair.'),
+    'NY07, *Opposition continues under sequential best response at the specified choice pair.* Read in a game where both prefer to differ. Dead '
+    'truth: it holds: at an opposite pair each best response keeps its choice, at all moves tried. Euler\'s piece: in matching pennies, one preferring '
+    'to match and one to differ, sequential best response carries the pair (P, Q) to (Q, −P) at each move, P + iQ multiplied by −i, a quarter turn, '
+    'opposition at every second move. What it leaves out: the other opposite pair, an equilibrium as well, and the turning a game of one matching and '
+    'one differing has')
+
+# NY02, opposition of a sign pair under joint reversal; NY03 and SA18 with Exhibit ONE's resolver
+
+
+def opposition_kept(s_, o_, reverse_self, reverse_other):
+    return ((-s_ if reverse_self else s_) * (-o_ if reverse_other else o_)) == s_ * o_
+
+
+ok02b = all(opposition_kept(s_, -s_, True, True) for s_ in (1, -1)) and not any(opposition_kept(s_, -s_, True, False) for s_ in (1, -1))
+ok02b &= all(pr[0] == -pr[1] and rows_[t_ + 1][0] == [-pr[0], -pr[1]] for rows_ in (pair_moments((1, -1)), pair_moments((-1, 1)))
+             for t_, (pr, _, _) in enumerate(rows_[:-1]))
+ok02b &= 'Opposition under one side\'s reversal fails, while opposition under joint reversal goes on' in x28
+say(ok02b and claims['NY02'].startswith('Opposition of the same sign pair continues under joint reversal.'),
+    'NY02, *Opposition of the same sign pair continues under joint reversal.* Dead truth: it holds: both signs reversed, their product is kept, and in '
+    'Exhibit ONE\'s code two selves sharing with each other from an opposite opening reverse together at every moment, opposite at all of them; with '
+    'one side alone reversed, opposition fails, as the registry\'s *Opposition under one side\'s reversal fails, while opposition under joint reversal '
+    'goes on*. Euler\'s piece: joint reversal multiplies both by e^(iπ), and (e^(iπ)s)(e^(iπ)o) = e^(2πi)·so = so. What it leaves out: each sign '
+    'inverting at every moment')
+
+ok03b = all(sh[0] == pr[1] and sh[1] == pr[0] and sh[0] != 0 for o in ((1, -1), (-1, 1)) for pr, sh, _ in pair_moments(o))
+say(ok03b and claims['NY03'].startswith('Opposed carried signs with matching nonzero surface and fresh carrying continue under the stated receiving.'),
+    'NY03, *Opposed carried signs with matching nonzero surface and fresh carrying continue under the stated receiving.* Read with Exhibit ONE\'s '
+    'resolver, two selves sharing with each other across. Dead truth: it holds, from an opposite opening: at every moment each self\'s surface, its '
+    'sharing, is nonzero and matches the other\'s carried sign, and each is reached afresh by the other. Euler\'s piece: each surface is its own sign '
+    'turned by π, e^(iπ)s, which is the other\'s sign. What it leaves out: both signs inverting at every moment, the match carried, never held')
+
+# NY20, q = ct = −1 under empty receiving: a self's sharing c and its prior t, by Exhibit ONE's resolver
+ok20b = True
+for t0 in (1, -1):
+    pr = [('t', t0)]
+    prev = None
+    for _ in range(8):
+        sharing, nxt_pr = _1_now_existing(pr, [])
+        c_, t_now = dict(sharing)['t'], dict(pr)['t']
+        ok20b &= c_ * t_now == -1 and (prev is None or (c_, t_now) == (-prev[0], -prev[1]))
+        prev, pr = (c_, t_now), nxt_pr
+say(ok20b and claims['NY20'].startswith('On the resolver\'s reached fresh domain, q=ct=−1 continues under empty receiving'),
+    'NY20, *On the resolver\'s reached fresh domain, q=ct=−1 continues under empty receiving; simultaneous reversal of c, t and the surfaced sign is the '
+    'specified discrete symmetry.* Read with Exhibit ONE\'s resolver, c a self\'s sharing and t its prior. Dead truth: it holds: with no parity reaching '
+    'it, ct = −1 at every moment, c and t reversing together at every moment. Euler\'s piece: c = e^(iπ)t at every moment, and the joint reversal '
+    'multiplies both by e^(iπ), keeping q. What it leaves out: c and t each inverting at every moment')
+
+# SA18, self and other opposite, continuing reversing both: other all that is not self, in societies in their two-moment turn
+even_kept, odd_flips = True, True
+for p, q in ((2, 3), (2, 5), (3, 5), (3, 7)):
+    mes = [('a', s_) for s_ in range(1, p + 1)] + [('b', s_) for s_ in range(1, q + 1)]
+    full = two_prime_universes(p, q)
+    for o in [tuple(rng.choice((1, -1)) for _ in mes) for _ in range(6)]:
+        st = {m_: ([('t', v_)], []) for m_, v_ in zip(mes, o)}
+        for _ in range(6 * (p + q) + 10):
+            st = _17_next_existing(st, full)
+        a1 = _17_next_existing(st, full)
+        a2 = _17_next_existing(a1, full)
+        if parities(a1, mes) != tuple(-v_ for v_ in parities(st, mes)) or parities(a2, mes) != parities(st, mes):
+            continue
+        rel = []
+        for _ in range(6):
+            pv = parities(st, mes)
+            rel.append((pv[0], math.prod(pv[1:])))
+            st = _17_next_existing(st, full)
+        if (p + q) % 2 == 0:
+            even_kept &= all(r_[0] * r_[1] == rel[0][0] * rel[0][1] and r2[1] == -r_[1] for r_, r2 in zip(rel, rel[1:]))
+        else:
+            odd_flips &= all(r2[0] * r2[1] == -(r_[0] * r_[1]) and r2[1] == r_[1] for r_, r2 in zip(rel, rel[1:]))
+say(even_kept and odd_flips and claims['SA18'].startswith('Self and other each take −1 or +1, other is all that is not self in the defined society'),
+    'SA18, *Self and other each take −1 or +1, other is all that is not self in the defined society, and continuing reverses both signs: equilibrium '
+    'conserves the relation "self and other have opposite signs".* Dead truth: it holds, by its stipulation, both signs reversing. Read with Exhibit '
+    'ONE\'s code, two prime universes in their two-moment turn, every me inverting at every moment, the other the product of all that is not self: '
+    'at 3·5 and 3·7, an even number of mes, the other reverses and the relation is kept; at 2·3 and 2·5, an odd number, the other does not reverse, '
+    'and the relation inverts at every moment, −1 to the number of mes, the registry\'s 140. Euler\'s piece: self times other is the all-parity, '
+    'e^(iπn) at each moment. What it leaves out: the like relation, kept by joint reversal as well; and at an odd society, the other that does not '
+    'reverse')
+
+# the living side at the row of i: Exhibit ONE's code treats + and − as one
+symmetric = True
+for n_ in range(1, 10):
+    route = {(s_, 9): s_ % n_ + 1 for s_ in range(1, n_ + 1)}
+    for o in itertools.product((1, -1), repeat=n_):
+        if o[0] == -1:
+            continue
+        st = {s_: ([('t', o[s_ - 1])], []) for s_ in range(1, n_ + 1)}
+        sr = {s_: ([('t', -o[s_ - 1])], []) for s_ in range(1, n_ + 1)}
+        for _ in range(4 * n_ + 4):
+            symmetric &= all(dict(st[s_][0])['t'] == -dict(sr[s_][0])['t'] and
+                             [v_ for _, v_ in st[s_][1]] == [-v_ for _, v_ in sr[s_][1]] for s_ in st)
+            st, sr = _17_next_existing(st, route), _17_next_existing(sr, route)
+three_eleven = names_of('a two-way fixed to one side') == (3, 11) and '_11_next_co_observing = dict(_3_now_co_observing)' in code_names
+say(symmetric and three_eleven,
+    'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 9 selves: an opening reversed reverses every prior and every parity in '
+    'transit at every moment after, so + and − are one to the code and no side is fixed in the living, each the other\'s reversal, as e^(−iθ) is '
+    'e^(iθ)\'s. With Natural Naming 4.9 the row is 3 · 11, 3-now-co-observing and 11-next-co-observing: in the code a self\'s next priors open as '
+    'its now priors, `_11_next_co_observing = dict(_3_now_co_observing)`, and take the other side where a parity turns them')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
