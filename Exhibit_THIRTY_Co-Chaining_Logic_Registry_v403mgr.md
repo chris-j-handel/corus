@@ -549,11 +549,11 @@ Exhibit THIRTY Co-Chaining Logic Registry v403mgr
 
         *Adding: sixteen ways.*
 
-114. Twelve of sixteen lose prior, and four have their prior going on whole.
+114. **Twelve** of sixteen lose prior, and four have their prior going on whole.
 
         *Adding: twelve losing prior, four with it going on.*
 
-115. Three of four with prior going on leave a joint form still, each still an unchangeable form.
+115. **Three** of four with prior going on leave a joint form still, each still an unchangeable form.
 
         *Adding: three leaving a joint form still.*
 
