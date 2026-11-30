@@ -1,0 +1,8 @@
+'math_does_not_survive_the_existing_of_logic' does not depend on any axioms
+'logic_does_not_survive_the_existing_of_math' does not depend on any axioms
+'after_not' does not depend on any axioms
+'one_of_a_pair_apiece' depends on axioms: [propext]
+'seqs_length' depends on axioms: [propext, Quot.sound]
+'with_no_method_of_discovering_it' depends on axioms: [propext, Quot.sound]
+'by_deciding_all_sequences' does not depend on any axioms
+exit 0

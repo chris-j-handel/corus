@@ -3,4 +3,7 @@
 'two_inversions_and_none_are_one' depends on axioms: [Quot.sound]
 'logic_does_not_survive_the_existing_of_math' depends on axioms: [Quot.sound]
 'the_round_of_four_steps_and_no_step_are_one' depends on axioms: [Quot.sound]
+'the_round_of_four_F_steps_and_no_step_are_one' depends on axioms: [Quot.sound]
+'the_two_hands_one_after_the_other_are_no_step' does not depend on any axioms
+'the_two_hands_are_other_than' does not depend on any axioms
 exit 0
