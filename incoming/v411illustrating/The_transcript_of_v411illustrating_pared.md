@@ -44,3 +44,4 @@ Incoming · v411illustrating · 28 November 2026 · the transcript pared, at its
 - *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this* · saying 30
 - *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.* · saying 31
 - *yes continue* · saying 32
+- *consider how we might illustrate the logic and math and co-origins of this. follow the co-chaining sentences from currenty v412 pvnp and this is going to be in more sessions. math can show away from origin logic is non existing and same for logic showing non-existing math. bothbothing all-parity is the only method of same-existing prior now next* · saying 33
