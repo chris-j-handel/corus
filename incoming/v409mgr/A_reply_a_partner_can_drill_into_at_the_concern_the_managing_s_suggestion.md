@@ -6,6 +6,8 @@ Incoming · v409mgr · 30 November 2026 · a suggestion, asked by a partner's wo
 
 *A suggestion and no rule: a session's replies are its own. No word here has authority. A partner's words are in italics, as said.*
 
+**Re-said by a partner's own order of 30 November, 11:56, as v413captain carried it:** *in the beginning say is for everything that advanced and list the advances highlight then is not and here we mean is not cohering or co-chaining. we are not interested in other things that ar now is not after the new is. then the is or is not of greatest interest to the next unblocking with full context surrounding it and all natural naming and explaining as this is my only language*. A reply in a partner's order: the is, everything that advanced, a line apiece; the is not, the places not cohering or co-chaining; then the one is-or-is-not of greatest interest to the next unblocking, its whole context around it, in natural naming. The five parts below are within it: what moved is the is, and the concern with its is and its is-not is the one is-or-is-not at the end.
+
 ## 1. A partner's words, as said
 
 - At the managing, 30 November, 11:48: *i am offering this instruction to the two new sessions and hoping you can improve how they are giving me information where i can quickly drill into the concern and right spiral begin bothbothing suggestions. ask the mgr and captain sessions for method suggestions about how to present the information in your replies.*
