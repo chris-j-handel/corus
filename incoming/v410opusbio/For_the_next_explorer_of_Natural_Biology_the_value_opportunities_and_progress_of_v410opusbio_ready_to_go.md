@@ -6,7 +6,7 @@ A partner's word, as said: *do all we can to hand off the value and opportunity 
 
 ## Arriving here
 
-1. Read this page whole. Then `Resuming_v410opusbio.md`, and the session's transcript if a partner gives it: the aim is in its opening lines.
+1. Go through this page whole. Then `Resuming_v410opusbio.md`, and the session's transcript if a partner gives it: the aim is in its opening lines.
 2. Ask the health instrument of the next version's copy of the gathering files, the branch `working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr`; it writes nothing: `python3 -I incoming/v410opusbio/instruments/natural_biology_gathering_file_health.py <its root>`. Its lines: 436 droplets, 58 possible incoherings, the same four sentences quoted twice.
 3. Begin at *Ready to go*, 1, a part a turn, with a partner, plainly.
 
@@ -14,7 +14,7 @@ A partner's word, as said: *do all we can to hand off the value and opportunity 
 
 - **The session's, a partner's words of 27 November:** our incoming for Natural Biology resolved into concepts of value, one concept a sentence, cohering and co-chaining, or dissolved away; the valuable incoming ahead, and Natural Biology's next living version going on from it.
 - **Met once,** by the frame: the sentences of both, with their instances; the other sessions' value gathered as droplets; all of it offered and brought in.
-- **The plan now:** the gathering file's 436 droplets improved, do no harm, by the managing's way of 15 November, a part a turn, with a second session's hand; then the next living version from the healthy gathering file, a sentence at its place, by both.
+- **The plan now:** the gathering file's 436 droplets made healthy, do no harm, by the managing's way of 15 November, a part a turn, with a second session's hand; then the next living version from the healthy gathering file, a sentence at its place, by both.
 
 ## The method, as it works with a partner
 
@@ -33,9 +33,9 @@ A partner's word, as said: *do all we can to hand off the value and opportunity 
 - **The other sessions' value for Natural Biology, a droplet apiece:** `Natural_Biology_incoming_value_from_the_other_sessions_a_droplet_apiece.md`, D-1 to D-56.
 - **Two right spiraling cones,** gathered and matched with living, its possible breakings said simply: `Two_right_spiraling_cones_bi-coupling_into_a_between_new_me-now_gathered_and_matched_with_living.md`.
 - **Droplets to the expedition,** O-1 to O-33, neither breaking nor resolving yet: `Natural_Biology_droplets_to_the_expedition_narrow_observings_neither_breaking_nor_resolving_yet.md`.
-- **Biology's five incoherings,** each found in Natural Biology's living and gathering files and co-chained: `Biology_s_remaining_incoherings_with_natural_intelligence.md`.
+- **Biology's five incoherings,** all five found in Natural Biology's living and gathering files and co-chained: `Biology_s_remaining_incoherings_with_natural_intelligence.md`.
 - **The gathering file's health notes,** 19 droplets gone through and 39 possible incoherings listed ready: `Natural_Biology_s_gathering_file_made_healthy_droplet_by_droplet_v410opusbio_s_notes.md`.
-- **Instruments:** `instruments/`, each writing nothing, each a line of is or is-not.
+- **Instruments:** `instruments/`, all writing nothing, a line of is or is-not apiece.
 
 ## Ready to go
 
@@ -50,4 +50,4 @@ A partner's working document, *The window of Natural Biology, as v410 opus bio g
 
 ## Offers
 
-Each turn of this session is offered, #1386 to #1521 brought in, and #1528 with this hand-off. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.
+This session's turns are offered, #1386 to #1521 brought in, and #1528 with this hand-off. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.

@@ -2,14 +2,14 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's word of 09:25
 
 # Natural Biology's gathering file, made healthy droplet by droplet: v410opusbio's notes, do no harm
 
-*A partner's word of 30 November, 09:25, as said:* yes do no harm improving to all the value droplets in the natural biology gathering file is valuable aiming now for us
+A partner's word of 30 November, 09:25, as said: *yes do no harm improving to all the value droplets in the natural biology gathering file is valuable aiming now for us*
 
 *For v409mgr and a session at Natural Biology's next version. No gathering file and no living file is written by this page: a note enters the gathering file by the managing's hand, gone through by a session other than this one.*
 
 ## In one minute
 
-- **The way, the managing's of 15 November:** each value once, in natural naming, at the living sentence it is of, each concern by its two sides; a repetition dissolves into the droplet having its value; a droplet's words leave the file only as an other droplet has its value.
-- **Read by** `instruments/natural_biology_gathering_file_health.py`, against main: 432 droplets, 149 explainings, 227 possible explorings, 56 possible incoherings; the 47 sentences the possible incoherings quote are each in the living file now; no droplet whole in a longer; four sentences quoted twice, at 1.4, 4.1, 4.5 and 10.4.
+- **The way, the managing's of 15 November, as written:** *A healthy gathering file has each value once, in natural naming, at the living sentence it meets, and each concern by its two sides.* A repetition dissolves into the droplet having its value; a droplet's words leave the file only as an other droplet has its value.
+- **By** `instruments/natural_biology_gathering_file_health.py`, against main: 432 droplets, 149 explainings, 227 possible explorings, 56 possible incoherings; the 47 sentences the possible incoherings quote are all in the living file now; no droplet whole in a longer; four sentences quoted twice, at 1.4, 4.1, 4.5 and 10.4.
 - **Gone through to this turn, 19 droplets:** the four quoted twice, the open incoherings at 1.3, 5.3, 5.5, 6.5 and 8.1, and v404networking's at the back. Next: the other possible incoherings, then the explorings and the explainings, part by part.
 
 ## The notes
@@ -20,7 +20,7 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's word of 09:25
 
 ### 1.4, *No self touches another directly*, and the Droplets pile
 
-- **At** *A nothing between two selves is a living set: a self, sharing only parity.*, two droplets at 1.4 and v404networking's at the back: **One value: three droplets into one.** By the partner's own words with them, *a gap is a nothing between* and *the pair is the third living self*. Re-said: *A nothing between two selves is no set; the pair, us, is the third living self, sharing only parity.* Matrix and junction proteins at a between, each a self at its own scale bi-coupling with each side, stay with it as an observing.
+- **At** *A nothing between two selves is a living set: a self, sharing only parity.*, two droplets at 1.4 and v404networking's at the back: **One value: three droplets into one.** By the partner's own words with them, *a gap is a nothing between* and *the pair is the third living self*. Re-said: *A nothing between two selves is no set; the pair, us, is the third living self, sharing only parity.* Matrix and junction proteins at a between, a self apiece at its own scale bi-coupling with both sides, stay with it as an observing.
 
 ### 4.1, *Living and non-living — a virus and a prion*
 
@@ -28,7 +28,7 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's word of 09:25
 
 ### 4.5, *Circadian clock — changing and changing back, making a beat*
 
-- **At** *Living clock is self-sequencing…*, two droplets: **One value: two droplets into one.** *Clock* is set down by Natural Naming, a clock lying over changing. Re-said, with the partner's words at the second droplet: *A living self's changing and changing back goes on with its own delay, entraining to day and day not driving it: an internal consumption of what reached it, or an external adapting to what reaches it now; the source of parity changing is always external.*
+- **At** *Living clock is self-sequencing…*, two droplets: **One value: two droplets into one.** *Clock* is set down by Natural Naming: *a clock lying over changing*. Re-said, with the partner's words at the second droplet: *A living self's changing and changing back goes on with its own delay, entraining to day and day not driving it: an internal consumption of what reached it, or an external adapting to what reaches it now; the source of parity changing is always external.*
 
 ### 5.3, *Morphogenesis — form as the coupling resolving*
 
@@ -48,11 +48,11 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's word of 09:25
 
 ### 8.1, *Hard problems at biology*: the worm
 
-- **At** *Competency spreads and is local…*, *It regrows its entire brain…*, *When head goes…*, *A body goes on with its learning…*, four droplets: **Each coheres, ready.** The observing under contest said with each; in natural naming, *holding form* said *with its form*, and *its outward selves form further or birth* said *the worm re-forms its whole, or divides*.
+- **At** *Competency spreads and is local…*, *It regrows its entire brain…*, *When head goes…*, *A body goes on with its learning…*, four droplets: **All four cohere, ready.** The observing under contest said with them; in natural naming, *holding form* said *with its form*, and *its outward selves form further or birth* said *the worm re-forms its whole, or divides*.
 
 ### 10.4, *Deep-math yield, toward the prime ladder*
 
-- **At** *The prime-ladder of holds-still…*, two droplets: **One concern by its two sides; to the Droplets pile as still-possibling, until each rung's selves are numbered.** Its word *fixed-still* for *holds-still*, by Natural Naming 2.4; its rungs name substrates and number no selves, and *a number alone joins nothing*, the file's own saying.
+- **At** *The prime-ladder of holds-still…*, two droplets: **One concern by its two sides; to the Droplets pile as still-possibling, until the rungs' selves are numbered.** Its word *fixed-still* for *holds-still*, by Natural Naming 2.4; its rungs name substrates and number no selves, and *a number alone joins nothing*, the file's own saying.
 
 ## Weighed with the second hands, 30 November
 
@@ -63,7 +63,7 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's word of 09:25
 
 ## Ready next, at the next version's copy
 
-The managing places notes into the next version's copy, the branch `working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr`: 436 droplets, 150 explainings, 228 possible explorings, 58 possible incoherings; the 48 quoted sentences each in the living file now; the same four sentences quoted twice. Four droplets past main's copy, to go through, found by v412pvnp: at the head, *Nothing comes again in nature…*; at 5.1, *Co and bi are terms relative to a self alone…*; at 8.1, *Knife stays honest…*; at 10.5, *DNA as stable form…*; and 5.5's species exploring re-said.
+The managing places notes into the next version's copy, the branch `working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr`: 436 droplets, 150 explainings, 228 possible explorings, 58 possible incoherings; the 48 quoted sentences all in the living file now; the same four sentences quoted twice. Four droplets past main's copy, to go through, found by v412pvnp: at the head, *Nothing comes again in nature…*; at 5.1, *Co and bi are terms relative to a self alone…*; at 8.1, *Knife stays honest…*; at 10.5, *DNA as stable form…*; and 5.5's species exploring re-said.
 
 The 39 possible incoherings still to go through, by section, at their opening words:
 

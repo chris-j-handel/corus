@@ -6,7 +6,7 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's askings of 07:44 a
 
 1. **What a self's form is of.** *Observed:* planaria made two-headed by a brief block of gap junctions regenerate two heads anew, cut in plain water, their genome unchanged; the altered body plan is stored in patterns of cellular resting potential, and resetting them restores one head (Durant, Levin and colleagues 2017, Biophysical Journal). *Incohering:* a genome sets proteins, not form; a self's target form is of something more than its genes.
 2. **What passes to the young beyond genes.** *Observed:* transgenerational epigenetic inheritance is well evidenced in plants and invertebrates; in mammals, engineered methylation of CpG islands passed over several generations of mice with its phenotype (Takahashi and colleagues 2023, Cell), and others answer that a genetic basis cannot be ruled out (Sapozhnikov and Szyf 2024, Epigenetics). *Incohering:* whether a self's acquired state passes to its young in mammals, and how.
-3. **What makes a species one.** *Observed:* at least 16, maybe 32, species definitions circulate, none without exception, and a widely accepted definition of what species are continues to elude biology. *Incohering:* species named and numbered, with no agreed what-it-is.
+3. **What makes a species one.** *Observed:* at least 16, maybe 32, species definitions circulate, none without exception, and a widely accepted definition of what species are continues to elude biology. *Incohering:* species named and numbered, no what-it-is cohering across their definings.
 4. **Whose is a swarm's knowing.** *Observed:* a starling flock's turn begins at one place and passes bird to bird, its distance growing linearly with time, like a sound wave, with negligible damping (Attanasi and colleagues 2014, Nature Physics); a change in one bird's behaviour affects and is affected by all others, however large the flock (Cavagna and colleagues 2010, PNAS); a bee swarm chooses its nest by stop signals that cross-inhibit rival dancers, as neurons do (Seeley and colleagues 2012, Science); uninformed members return the choice to the majority against an opinionated minority (Couzin and colleagues 2011, Science). *Incohering:* the swarm knows and chooses, and no member has the knowing.
 5. **How selves become one self.** *Observed:* genes cooperated to form genomes, archaea and bacteria formed eukaryotic cells, cells formed multicellular organisms (West and colleagues 2015, PNAS); how groups become individuals is the central question of the major transitions (Michod 2007, PNAS). *Incohering:* what makes selves one self, a self of its own.
 
@@ -22,7 +22,7 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's askings of 07:44 a
 
 ### 2. What passes to the young beyond genes
 
-**Found.** living file 6.5, the generational chain: *what goes across goes thinning toward parity*, and *vault stands empty: germline is one unbroken living same-existing*; 5.5, Weismann's barrier as bounding-zeroing. Gathering file at 6.5: epigenetic age falling to its lowest close to gastrulation; cold-silenced FLC reset with each generation; a possible incohering at the vault, re-said as a bothbothing, the vault with nothing a self forms and stores, and carrying what it inherits.
+**Found.** living file 6.5, the generational chain: *what goes across goes thinning toward parity*, and *vault stands empty: germline is one unbroken living same-existing*; 5.5, Weismann's barrier as bounding-zeroing. Gathering file at 6.5: epigenetic age falling to its lowest close to gastrulation; cold-silenced FLC reactivated before seed, a next generation needing the cold anew; a possible incohering at the vault, re-said as a bothbothing, the vault with nothing a self forms and stores, and carrying what it inherits.
 
 **Co-chained.** what passes beyond genes thins toward parity across the germline's between; inheriting is prior to conceiving; a smallness under contest, as Takahashi's mice and their critics, is a between working.
 
@@ -34,9 +34,9 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's askings of 07:44 a
 
 ### 4. Whose is a swarm's knowing
 
-**Found.** living file 8.14, *a flock that turns as one with no one turning it*: each bird coupling with seven others by order and not by distance, and scale-free correlation as relational coupling, not a tuned source; 8.5, a colony whose queen does not rule, no rule executed and no store; 4.3, the slime mould; 6.3, a magnitude across a society is its members' agreement. Gathering file at 1.3, a slime mould, an ant colony and a lichen both at two scales; at its head, Ballerini's six to seven birds by order; at 8.1, 24 starling flocks, and a possible incohering at the colony.
+**Found.** living file 8.14, *a flock that turns as one with no one turning it*: its birds coupling with seven others apiece, by order and not by distance, and scale-free correlation as relational coupling, not a tuned source; 8.5, a colony whose queen does not rule, no rule executed and no store; 4.3, the slime mould; 6.3, *Observing a magnitude across a same-existing-society is observing agreement among its members*. Gathering file at 1.3, a slime mould, an ant colony and a lichen both at two scales; at its head, Ballerini's six to seven birds by order; at 8.1, 24 starling flocks, and a possible incohering at the colony.
 
-**Co-chained.** the knowing is no member's and no source's: a +1 of local couplings, abundancing, in no one alone. Collective intelligence is bi-tunneling across and co-chaining along a shared surface.
+**Co-chained.** the knowing is no member's and no source's: a +1 of local couplings, abundancing, in no one alone. *Collective intelligence is bi-tunneling across and co-chaining along a shared surface.*
 
 ### 5. How selves become one self
 
