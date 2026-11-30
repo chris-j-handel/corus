@@ -1,0 +1,12 @@
+python3 -I incoming/v413bothbothing/instruments/turn_taking_into_betweens_at_all_ways_of_entering.py
+36 forms, 108 edges
+parts of the whole graph letting both selves and their relation live: 1
+with no between: parts letting them live as two: 0
+   a part with no between: 2 forms, letters AB | A inverting True | B inverting True | relation inverting False
+   a part with no between: 2 forms, letters A | A inverting True | B inverting False | relation inverting True
+   a part with no between: 2 forms, letters B | A inverting False | B inverting True | relation inverting True
+   a part with no between: 2 forms, letters A | A inverting True | B inverting False | relation inverting True
+   a part with no between: 2 forms, letters B | A inverting False | B inverting True | relation inverting True
+both always together: parts letting them live as two: 0
+is
+exit 0
