@@ -317,6 +317,8 @@ Gathering-Value · Co-Chaining Logic Registry
 
 ### 26 One four-cycling
 
+- **Possible exploring** · A partner's sayings of 30 November at v412pvnp, a suggesting to explore and no both: *math is the evens, logic is the odds*, and *this is odd even origins of living things*. With them at the living files: this step; step 140's *an even number of them same-as its prior and an odd number other-than*; step 465's *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing*; steps 312 and 316, two spirals bi-coupling across, *one or both odd*, *a living set*; Natural Numbers 1.4's *Even returning, odd advancing, odd and even one and then the other.*; and its 5.5's *tens part by an opening's parity, two origins.* is-or-is-not? The two origins are one moment's two: logic with its opening, the odd, and math with its completing, the even, and living both. Why it is open: a partner's sayings say no moment with the two; and v412pvnp's co-chain says one cell's two cases. Its pile: the origins. *(v408natural, `incoming/v408natural/The_origins_of_math_logic_living_and_the_universe_by_the_register_s_prior_definings.md`)* — at "A moment, step 50, is an opening and its completing, one odd and one even: two numberings."
+
 ### 27 Twenty-four, apex of one to fifty-nine's bi-folding
 
 - **Possible exploring** · The primes at names 1 to 9 add to 100 and part as 64 and 36, 100 − 64 = 36 beside 60 − 24 = 36, and with them 64 − 24 = 100 − 60 = 40, an arithmetic correspondence at forty apart whose joining of operations is open. — at "One to fifty-nine bi-folds with twenty-four; past fifty-nine, sixty to sixty-eight is bi-tri-involutioning across sixty-four, and sixty-four a next bi-folding, twenty-four and sixty-four forty apart."
