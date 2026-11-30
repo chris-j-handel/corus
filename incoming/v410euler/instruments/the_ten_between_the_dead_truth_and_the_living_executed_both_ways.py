@@ -38,6 +38,9 @@ sides: a line is of one side, and the between names the fixing.
  9  The ten resolved down into the fractal method, by a partner's word at v412pvnp: a row a fold of the 1-17, its name
     now and its name 8 up next; the odd names with now and the even with next; and the ten's living at the spiral's
     scales, nearer as two other-thans, 6 and 12 selves, and as threes, 9 and 27.
+10  Beyond the identity, the formula at all angles: at all openings of spirals of 3 to 9 selves, a state at all even
+    moments is its spiral's n turnings at once, the exponential at pi + 2 pi j/n; nearer and nearer, the angles fill
+    the turn, 2 pi/n apart. The math side: T102.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -358,5 +361,32 @@ for o in corners3:
         scales_ok &= all(len(v) == 1 for v in reach9.values())
 say(nearer_pairs and scales_ok,
     'the ten\'s living at the spiral\'s scales: observed nearer as two other-thans, six and twelve selves, the me\'s carrying the three\'s priors at all moments, the rows of 1, 0 and the identity whole; observed nearer as threes, nine and twenty-seven selves, two moments an inverting with a turn of one self, π\'s row, the outside at 2n and same-existing at 4n, the rows of i and =, and a self\'s next from its prior and what reaches it, the row of raising to a power: all at all openings of three')
+
+# ---- 10 ------------------------------------------------------------------------------------------------------------
+print('10 · Beyond the identity, the formula at all angles, a partner\'s *continue* of 15:56:')
+worst, ortho = 0.0, True
+for n in range(3, 10):
+    v = [[cmath.exp(-2j * math.pi * j * s_ / n) for s_ in range(n)] for j in range(n)]
+    ortho &= all(abs(sum(v[j][s_] * v[l][s_].conjugate() for s_ in range(n)) - (n if j == l else 0)) < 1e-9 for j in range(n) for l in range(n))
+    th = [math.pi + 2 * math.pi * j / n for j in range(n)]
+    for o in itertools.product((1, -1), repeat=n):
+        pr, ps = spiral(o, 4 * n + 2)
+        for start in (0, 1):
+            c = [sum(pr[start][s_] * v[j][s_].conjugate() for s_ in range(n)) / n for j in range(n)]
+            for k in range(0, 2 * n):
+                m = start + 2 * k
+                pred = [sum(c[j] * cmath.exp(1j * k * th[j]) * v[j][s_] for j in range(n)) for s_ in range(n)]
+                worst = max(worst, max(abs(pred[s_] - pr[m][s_]) for s_ in range(n)))
+say(ortho and worst < 1e-12,
+    f'the living, by Exhibit ONE\'s code: at all openings of spirals of three to nine selves, a state two moments on, four, six and on, is its spiral\'s n turnings at once, the exponential at the angles π + 2πj/n, each turning\'s two parts, {worst:.1e} off at most (T102)')
+gaps_ok = True
+for n in (3, 9, 27, 81, 243):
+    angs = sorted(((math.pi + 2 * math.pi * j / n) % (2 * math.pi)) for j in range(n))
+    gaps = [b - a for a, b in zip(angs, angs[1:])] + [angs[0] + 2 * math.pi - angs[-1]]
+    gaps_ok &= abs(max(gaps) - 2 * math.pi / n) < 1e-12 and all(min(abs(((t - a + math.pi) % (2 * math.pi)) - math.pi) for a in angs) <= math.pi / n + 1e-12 for t in [x / 10 for x in range(0, 63)])
+say(gaps_ok,
+    'observed nearer and nearer, three, nine, twenty-seven, eighty-one and two hundred forty-three selves: the angles 2π/n apart, and all angles tried within π/n of one of them: the turn\'s pixels smaller and smaller, a partner\'s *the pixels of the surface are always becoming smaller as we observe from nearer and nearer*')
+say(all(abs(exp(1j * t) - complex(math.cos(t), math.sin(t))) < 1e-12 for t in [x / 10 for x in range(-63, 64)]),
+    'the dead truth, in the math side\'s own words: exp(iθ) = cos θ + i·sin θ at all angles tried, θ a real number, a size fixed on the clock (T57)')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
