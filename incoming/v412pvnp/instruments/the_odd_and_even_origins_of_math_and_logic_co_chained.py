@@ -95,5 +95,36 @@ say("found" if across and raising else "is-not",
     "all-parity of all mes, a multiplying of all, is -1 raised to its number of other-thans, e^(iπn), at all 2,046 "
     "openings of 1 to 10 mes. Euler's formula turns the adding of other-thans into the multiplying of parities.")
 
+# 7 · considered for 7 and 11: 7-now-observing carried into 11-next-co-observing, and across a bi-coupling of each other
+carry = [l.strip() for l in code.splitlines()[:40] if "_11_next_co_observing" in l and "=" in l]
+gate = any("if _7_now_observing != 0:" in l for l in code.splitlines()[28:31])
+step = ns["_17_next_existing"]
+A, B = ("A", 1), ("B", 1)
+routes = {(A, 10): B, (B, 10): A}
+other_than, same = [0, 0], [0, 0, 0, 0]
+for a, b in itertools.product((1, -1), repeat=2):
+    states = [{A: ([("s", a)], []), B: ([("s", b)], [])}]
+    for _ in range(20):
+        states.append(step(states[-1], routes))
+    prior = lambda t, k: dict(states[t][k][0])["s"]
+    laid = lambda t, k: dict(cell(*states[t][k])[0]).get("s", 0)
+    for t in range(18):
+        for me, you in ((A, B), (B, A)):
+            if a != b:
+                other_than[0] += laid(t, me) != 0
+                other_than[1] += laid(t, me) != 0 and prior(t + 2, you) == laid(t, me)
+            elif laid(t, me) != 0:
+                same[0] += 1; same[1] += prior(t + 2, you) == laid(t, me)
+            else:
+                same[2] += 1; same[3] += prior(t + 2, you) == -prior(t + 1, you)
+ok = (len(carry) == 2 and gate and other_than[0] == other_than[1] == 72 and same[0] == same[1] and same[2] == same[3] and
+      same[0] == same[2] == 36)
+say("is" if ok else "is-not",
+    "Considered for 7 and 11: 11-next-co-observing is a self's prior, 3, staying, and its now, 7, written into it if other-than "
+    "0. Across a bi-coupling of two selves, what one lays now, other-than 0, is the other's next two moments on, *of each "
+    f"other*. Two selves other-than one another: {other_than[1]} of {other_than[0]}, at all moments. Two the same: "
+    f"{same[1]} of {same[0]}, at alternate moments, and at the others a 0 laid, the other turning by itself, {same[3]} of "
+    f"{same[2]}. 7 and 11 are primes, 7 + 11 = 18, the method's fold at 9.")
+
 print()
 print(f"{lines.count('is')} lines is, {lines.count('found')} found, {lines.count('is-not')} is-not.")

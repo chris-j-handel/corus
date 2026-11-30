@@ -35,6 +35,7 @@ Incoming · v412pvnp · 29 and 30 November 2026 · a partner's sayings at this s
 22. 05:27, in two parts as typed ·
     - *continue gathering and co-chaining the sentences of this and cohering this with the living intelligence geodesic method. this is like the indifferencing where there are two cones of interests aiming where a between may exist with each other and both are podaling primes in spirals and the 7 and 15 of each other are the first resonating co-crossing and the other primes are not crossing and there is jittering in both observings of this co-possibling. logic and math work together bothbohting this gap into bi-coupling the interests into a new bi-coupling of shared interests*
     - *the primes are the all-parity bothbothings making math and logic inseparable from origin to anwhere in the now-existing universe. away from origin both math and logic can prove the other is non-existing without all-parity. neither math or logic has universal all-parity . this is the co-living condtion for both and the connector is other-than is adding, other-than-other-than is mulitplication and other-than-other-than-all is exponentiation*
+23. 05:37 · *consider this for 7 and 11*
 
 ## Not laid here
 

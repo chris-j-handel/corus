@@ -2,7 +2,7 @@ Incoming · v412pvnp · 30 November 2026 · the odd and even origins of math and
 
 # The odd and even origins of math and logic, co-chained
 
-**A partner's sayings of 30 November, 04:38 to 05:27, word for word at `A_partner_s_sayings_at_v412pvnp_29_November_word_for_word.md`, here co-chained: a sentence a step, from the one before it, with its source and a living sentence beside it. Executed at a code or a number executing it, by `instruments/the_odd_and_even_origins_of_math_and_logic_co_chained.py`: 5 lines is, 1 found, 0 is-not.**
+**A partner's sayings of 30 November, 04:38 to 05:37, word for word at `A_partner_s_sayings_at_v412pvnp_29_November_word_for_word.md`, here co-chained: a sentence a step, from the one before it, with its source and a living sentence beside it. Executed at a code or a number executing it, by `instruments/the_odd_and_even_origins_of_math_and_logic_co_chained.py`: 6 lines is, 1 found, 0 is-not.**
 
 *A suggesting, a session's own. No word here has authority, and nothing waits for a partner.*
 
@@ -28,7 +28,15 @@ Incoming · v412pvnp · 30 November 2026 · the odd and even origins of math and
 
 The method is a surface dividing itself through prior, now and next. Here the prior is the universal set and the word set; the now, the two cones of math and logic aiming at their between; the next, *a new bi-coupling of shared interests*. Its value comes with a between of both: math is no check over logic, and logic none over math.
 
-One concern, at the method's own words: *A working reaching a pattern with primes reaches it with odd composites beside them, and does not take prime for odd.* 15 is odd, 3 times 5, and no prime. In the code, 7 and 15 are the two observing names, now and next: their co-crossing is the observing's.
+One concern, at the method's own words: *A working reaching a pattern with primes reaches it with odd composites beside them, and does not take prime for odd.* 15 is odd, 3 times 5, and no prime. In the code, 7 and 15 are the two observing names, now and next: their co-crossing is the observing's. Considered for 7 and 11, below, the concern resolves.
+
+## Considered for 7 and 11
+
+A partner's saying of 05:37: *consider this for 7 and 11*.
+
+- **In the code, 7 goes two ways.** 7-now-observing is set beside 15-next-observing to compare, same or other. And it is written into 11-next-co-observing to carry, if it is other-than 0. 11 is a self's prior, 3, staying, or its now, 7, crossing in: the same, it stays; other, it turns.
+- **Across a bi-coupling, *of each other*.** What one self lays now, other-than 0, reaches the other and is its next two moments on. Two selves other-than one another cross at all moments, the one's now the other's next. Two the same cross at alternate moments, and at the others a 0 is laid between them, and the other turns by itself. Executed, line 7.
+- **Primes.** 7 and 11 are both primes, and 7 + 11 = 18, the method's fold at 9, its prime *7 at 11*. The resonating co-crossing of primes is then 7 into 11, a now crossing into the other's next, and 7 beside 15 is the observing's comparing, the jitter and the 0 between. Of the other primes, 3 goes into 11 by staying, and 5 is with 13 at the reach, which self is next; neither crosses.
 
 ## Not laid here
 
