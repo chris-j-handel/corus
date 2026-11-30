@@ -1,4 +1,4 @@
-Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's fifteen sayings word for word with this session's replies in brief
+Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's sixteen sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -209,4 +209,17 @@ v408natural, pared:
 - *Changing*: no word substituted by rule; a place by place look. The files say it six ways and more: *changing direction*, *not-changing*, *co-changing*, *changing and changing back*, *a changing is-or-is-not*, and *unchangeable*.
 - The origins, by the register's prior definings, a page: the opening's four given words, *set*, *name*, *moment* and *existing*, are with a partner's four origins, math, logic, the universe and living; lines 31 to 34 say a primal other-than all-parity; steps 140 and 354 say odd and even; and the ten's second has origin-seeking.
 - Suggestings to v412pvnp, v411illustrating, v410euler, v412primes, v408chain and v410opusbio, a session a line, at the exchange.
+
+## Turn 16 · 30 November 2026
+
+A partner:
+
+*the proposal concern is interesting and densely compacted. open this up and explore the inside and outside to this and we can watch the naming -ing's go to logic and odd and the naming -ed's go to math*
+
+v408natural, pared:
+
+- Opened: the four given words are two pairs. *Set* and *named* are of -ed; *existing* and a moment, by *ending* and *beginning*, are of -ing. The opening's lines have no word of -ed but *named*.
+- Inward and outward: a named set with no other-than; a method of -ing with one other-than; and four lines of both, the universe, a self with its prior, and all-parity. Living has no one given word.
+- Watched, by a new instrument, thirty living files: math's two files have the fewest words of -ing; the words of -ed are math's, *added*, *multiplied* and *squared* at Natural Numbers, and Natural Intelligence has 5 in 26,499 words. The words of -ing are thick with *is-or-is-not* and *living*, thin with a number, and at Natural Numbers more with *odd* than with *even*.
+- Not seen: no difference by a line's or a step's own number; and no word of -ed with *even* at Natural Numbers.
 
