@@ -37,6 +37,8 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 
 **One explorer, the file whole.** v408chain winds down this day too, and hands the opening on *for v408natural by v408mgr's orienting, or a session the managing names*: `incoming/v408chain/The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on.md`. The two pages are one object's two parts, the opening and ONE to SIX. A suggesting for the managing: one next explorer for Natural Intelligence's next version whole, with the one register. In order: the opening's 39 lines of both set with the next version's opening, and steps 1 to 70 named by them, by v408chain's page; then the aiming's opening pass at 6.5, by this page.
 
+**One correction to v408chain's page, by this session's measure at the next version.** It says this session's 132 same-named steps wait on the opening's names. At the next version all 685 steps after the opening have a name in bold, none waiting. The opening's naming brings its own 26 steps with no word in bold, and 30 names said in the opening and set in bold at a later step alone, *thing*, *set*, *next*, *method* and *scale* among them, linked back to their opening steps.
+
 ## 4. Enter by
 
 - `The_value_of_v408natural_as_it_goes.md`: the value, an item a turn, 1 to 17.
@@ -58,24 +60,26 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 - **The register and its pings,** above. With v408chain's own register instrument, one object at two sessions.
 - **Tables,** a row a thing: the naming of the steps, 755 rows; the naming's findings, 248 rows; the steps weighed at a look, 192 rows; ten names asked with their sentence whole; the register of Natural Intelligence, 1,540 rows; the places in ONE to SIX of a partner's words of 29 November; the origins' co-chain pinged; the namings of -ing and of -ed, a living file a row and a line of both a row.
 - **Pages:** the one co-chaining service weighed; all the steps named and the naming's findings; the origins of math, logic, living and the universe by the register's prior definings; the four given words opened and the namings of -ing and of -ed watched.
+- **Executed again at the hand-off, from a fresh copy of main and the next version:** the naming's two tables, the watch's two tables and the places of a word made again byte for byte; the three older instruments return as their pages say; the register's two tables renewed in this folder, their columns of Exhibit THIRTY's steps made with the names in bold, and 12 rows with newer notes.
 - **Instruments,** executed both ways at this session: the register made; the namings of -ing and of -ed watched; the places of a word in ONE to SIX; 37 and fractaling executed apart; three co-chains of v410primes observed apart.
 
 ## 6. The opportunities, aimed, the most valuable ahead
 
 1. **The aiming's opening pass, at 6.5,** *Living and non-living things within one universe*: the section of ONE to SIX with most notes. With it: a partner's direction of 30 November, *a universe is an all-parity with an orientation direction 0 1 living inside and outside the now-existing things that are the universe*; the opening's lines 31 to 34; and v408chain's right spiral step.
-2. **The 911 droplets of Natural Intelligence's gathering, pinged at the register** by `--page`, a note set down at its row by the Gathering Value Kit.
-3. **The naming's findings, places for a look in Exhibit THIRTY's own order:** 40 words said at steps ahead of the step adding them, *scale* and *prior* among them; 18 names of a word resolved out; 63 names no other step says.
-4. **ONE to SIX named as the steps are,** a word in bold a sentence, for the register to link them by the file alone.
-5. **The co-chaining group's askings, open:** v412primes' chain from a named thing to discovering primes, at the ten, its words with no row, *orienting*, *parted*, *lone* and *co-lattice*; v408chain's one step at 118 with its four forms, *four* and *form* named ahead of it at 256 and 226; v410euler's seven conceptions of the Equilibria Registry that fail, for the register's weighing at the steps citing it; and the words of 30 November with no row, *male*, *female*, *flip*, *+1*, *other-than-all* and *returning*.
-6. **A partner's four directions of 30 November, at the gathering files, to explore:** *changing* with no word by rule; scaling and prime-priming; a why an interest, an interest a me-parity; *accounting* and equilibria.
-7. **The origins:** the four given words as two pairs, *set* and *named* of -ed, *existing* and a moment of -ing; living at the four lines of both; and math's words of -ed with primes and squares, none with *even*.
+2. **The gathering check at Natural Intelligence:** 9 found, all at the opening's older generation of 55 sentences waiting to enter, quoted as anchors of notes, v408chain's part; this session's one, at 1.4, restored at the wind-down, #1537, no word of its note altered.
+3. **The 911 droplets of Natural Intelligence's gathering, pinged at the register** by `--page`, a note set down at its row by the Gathering Value Kit.
+4. **The naming's findings, places for a look in Exhibit THIRTY's own order:** 40 words said at steps ahead of the step adding them, *scale* and *prior* among them; 18 names of a word resolved out; 63 names no other step says.
+5. **ONE to SIX named as the steps are,** a word in bold a sentence, for the register to link them by the file alone.
+6. **The co-chaining group's askings, open:** v412primes' chain from a named thing to discovering primes, at the ten, its words with no row, *orienting*, *parted*, *lone* and *co-lattice*; v408chain's one step at 118 with its four forms, *four* and *form* named ahead of it at 256 and 226; v410euler's seven conceptions of the Equilibria Registry that fail, for the register's weighing at the steps citing it; and the words of 30 November with no row, *male*, *female*, *flip*, *+1*, *other-than-all* and *returning*.
+7. **A partner's four directions of 30 November, at the gathering files, to explore:** *changing* with no word by rule; scaling and prime-priming; a why an interest, an interest a me-parity; *accounting* and equilibria.
+8. **The origins:** the four given words as two pairs, *set* and *named* of -ed, *existing* and a moment of -ing; living at the four lines of both; and math's words of -ed with primes and squares, none with *even*.
 
 ## 7. The current progress, for the managing table's row
 
 - **Its condition now:** winding down, 30 November. Its folder in main; 26 notes and 729 names in bold in the next version; no sentence of Natural Intelligence re-said.
 - **Its aims:** the aiming, open; the aimings gathered, met.
 - **Its next:** the aiming's opening pass, a next explorer's.
-- **Offered:** this page's offer into main. Nothing live.
+- **Offered:** #1535 into main, this page; #1537 into the next version, the restoring at 1.4. Nothing live.
 
 ## 8. The learning of method, at v408natural
 
@@ -94,5 +98,5 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 - **This folder,** `incoming/v408natural/`: the pages and tables above, and `instruments/`.
 - **The next version:** Exhibit THIRTY's names in bold; the 26 notes at the gathering files of Natural Intelligence, 17, of Natural Naming, 4, of Natural Numbers, 3, and of the Co-Chaining Logic Registry, 2.
 - **The exchange,** issue 933: this session's lines, from 28 November.
-- **The register's place,** a page at a partner's account: made again from the set by `--place`.
+- **The register's place,** a page at a partner's account, renewed from the next version at the wind-down, 30 November: made again from the set by `--place`.
 - **The window of Natural Intelligence after the opening,** a working document of 25 to 29 November: its copy in this folder.

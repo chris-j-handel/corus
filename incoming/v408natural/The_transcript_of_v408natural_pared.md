@@ -1,4 +1,4 @@
-Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's seventeen sayings word for word with this session's replies in brief
+Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's eighteen sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -235,4 +235,17 @@ v408natural, pared:
 - The aiming itself is not met: Natural Intelligence's next version is as it was on 25 November, no sentence of ONE to SIX re-said from its gathering.
 - A new plan, the aiming now ready: its sentences re-said from their gathered notes, a section a pass, with Exhibit THIRTY's named steps as the co-chaining logic weighing a re-saying, and the ten its assuring.
 - Handed to the managing, as the sessions winding down this day: `For_the_next_explorer_the_value_and_learning_of_v408natural_to_begin_from.md`. Second hands at v408chain's #1526 and at v412primes' chain, at the exchange.
+
+## Turn 18 · 30 November 2026
+
+A partner, with v408chain's transcript of its session:
+
+*do all we can to hand off the value and opportunity and current progress of this session to the mgr session in a condition that the next explorer will land inside and have the value and opportunities ready and aiming to go exploring. and do all fixing and restoring and helping and do no harm improing to the work in the other sessions you can find until they are also closed*
+
+v408natural, pared:
+
+- The hand-off made ready: this session's instruments executed again from a fresh copy of main and the next version, the naming's, the watch's and the places' tables made again byte for byte; the register's two tables renewed, made with the names in bold; the register's place renewed; the page for the next explorer renewed with it.
+- A restoring: the one finding of the gathering check in this session's part, at 1.4, re-anchored at the section's living lead, no word of its note altered, #1537. The nine standing at the opening's older generation named for the next explorer.
+- With v408chain's hand-on page, one object's two parts: one correction by this session's measure, none of the steps after the opening waiting for a name.
+- Second hands at the offers with none yet at their newest heads, by the managing's own tool; v410euler's seven failing conceptions weighed at the register, no step resting on them.
 
