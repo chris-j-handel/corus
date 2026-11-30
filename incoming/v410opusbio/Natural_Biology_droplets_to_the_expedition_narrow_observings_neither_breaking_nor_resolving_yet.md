@@ -12,7 +12,7 @@ O-5. **Two of one kind, given.** Mammalian development needs a mother's and a fa
 O-6. **The body's two sides, from one turning.** Nodal cilia turning one way make the flow; with no cilia, sidedness comes either way (part 3, 11).
 O-7. **Twining toward light.** 92 in 100 twining stems right-handed, in both hemispheres (part 3, 12).
 O-8. **Light's own hand.** Mantis shrimp see circular polarization; jewel beetles give back light of one hand (part 3, 13).
-O-9. **Ancient DNA.** A prior living world of two million years read from its soil; mammoths of more than a million (part 4, 5).
+O-9. **Ancient DNA.** A prior living world of two million years found in its soil; mammoths of more than a million (part 4, 5).
 O-10. **Enamel proteins.** Gigantopithecus placed by its enamel past its DNA (part 4, 6).
 O-11. **Periodical cicadas.** A society's next at 13 or 17; stragglers by four (part 4, 7).
 O-12. **Living resumed after long dormancy.** Nematodes of about 46,000 years, Silene of about 30,000, a rotifer of about 24,000, a date palm of about 2,000 (part 4, 8).
@@ -36,4 +36,4 @@ O-29. **Birthing, not wholly unrelationed.** Fetal cells in a mother for decades
 O-30. **The moment seen.** The zinc spark of an egg's activation (part 6, 15).
 O-31. **A death of one's own scale, ingested.** Kuru, BSE, prions (part 7, 1).
 O-32. **Maturing, learning the self's is and is-not.** Thymic selection; tolerance acquired before birth (part 7, 2).
-O-33. **Co-chaining along a shared surface.** Fire-ant rafts, army-ant bridges, a slime mould's paths (part 7, 3).
+O-33. *Co-chaining along a shared surface*, the sentence of both. Fire-ant rafts, army-ant bridges, a slime mould's paths (part 7, 3).
