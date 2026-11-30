@@ -38,6 +38,7 @@ Incoming · v412pvnp · 29 and 30 November 2026 · a partner's sayings at this s
 23. 05:37 · *consider this for 7 and 11*
 24. 05:58 · *this is the jitter before the geodesic snap to a new path along the surface of bi-coupling a new-me-now-existing. 7 and 11 are bothbothing a fuzzy area on the between surface and not finding any more clarity as 2 3 5 and 13 primes are not bothbothing and the new-me-bi-co-parity is still aimless from the fuzzying as the aiming is 5 3 2*
 25. 06:05 · *this is the snap that math and logic can both prove they have prevented from their origin yet both of the origins are after the snap*
+26. 06:11 · *living is math and logic bothbothing. non-living math and non-living logic stable-form the method of living. all-parity universes are the bothbothing sets of same-named living things*
 
 ## Not laid here
 

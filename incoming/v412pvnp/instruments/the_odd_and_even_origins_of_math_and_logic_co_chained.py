@@ -172,5 +172,39 @@ say("is" if none_stays and all_from == {3: 4, 5: 6, 7: 8} else "is-not",
     "from no thing, no thing. With one me given a parity, an opening laid from outside before the code executes, all are "
     "things from moment 4, 6 and 8, one me a moment. The code's origin, its opening, is after the snap.")
 
+# 10 · non-living math and logic stable-forming the method of living: the code's executing, the same twice, its mes changing
+def history(opening):
+    p = len(opening)
+    routes = {(("A", i), 9): ("A", i % p + 1) for i in range(1, p + 1)}
+    soc = {("A", i): ([("s", opening[i - 1])], []) for i in range(1, p + 1)}
+    rows = []
+    for _ in range(4 * p):
+        rows.append(tuple(dict(soc[("A", i)][0])["s"] for i in range(1, p + 1)))
+        soc = step(soc, routes)
+    return rows
+same_twice = changing = True
+for p in (3, 5, 7):
+    for opening in itertools.product((1, -1), repeat=p):
+        one, two = history(opening), history(opening)
+        same_twice &= one == two
+        changing &= all(len({row[i] for row in one}) == 2 for i in range(p))
+say("is" if same_twice and changing else "is-not",
+    "Non-living math and logic stable-forming the method of living: the code executed twice from one opening is the same "
+    "history at all 4p moments, at all openings of spirals of 3, 5 and 7, a procedure repeating with the same outcome, its "
+    "stable form; and in it all mes turn and turn back, their priors beside their nexts, living.")
+
+# 11 · same-named: a prior beside what reaches it under its own name alone
+keys = sorted(set(re.findall(r"_\d+_now_co_same_existing", code)))
+same_name = outcome([("s", 1)], [("s", -1)]) == (-1, -1) and outcome([("s", 1)], [("s", 1)]) == (0, 1)
+other_name = True
+for v in (1, -1):
+    laid, nxt = cell([("s", 1)], [("t", v)])
+    other_name &= dict(nxt)["s"] == -1 and dict(nxt)["t"] == v and dict(laid)["s"] == -1
+say("is" if keys == ["_4_now_co_same_existing"] and same_name and other_name else "is-not",
+    "Same-named: a parity is under a name, 4-now-co-same-existing in the code, and a prior is set beside what reaches it "
+    "under its own name alone. An s reaching an s: the same, it stays; other, it turns. A t reaching an s passes it by: the s "
+    "turns by itself, nothing of its name reaching it, and the t is a thing next. A universe's all-parity is of its "
+    "same-named parities.")
+
 print()
 print(f"{lines.count('is')} lines is, {lines.count('found')} found, {lines.count('is-not')} is-not.")
