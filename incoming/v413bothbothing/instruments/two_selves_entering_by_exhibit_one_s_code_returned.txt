@@ -1,0 +1,24 @@
+python3 -I incoming/v413bothbothing/instruments/two_selves_entering_by_exhibit_one_s_code.py .
+The resolver: Exhibit_ONE_Natural_Resolver_v402mgr.md its python block, as it is
+
+Code's stepping, both entering with one moment, by 17-next-existing, A along to B and B along to A
+  opening A+ B+: inverting, moment by moment: AB · AB · AB · AB · · relation same-existing
+  opening A+ B−: inverting, moment by moment: AB AB AB AB AB AB AB AB · relation same-existing
+  opening A− B+: inverting, moment by moment: AB AB AB AB AB AB AB AB · relation same-existing
+  opening A− B−: inverting, moment by moment: AB · AB · AB · AB · · relation same-existing
+
+Entering one and then the other, A·B, by 1-now-existing
+  opening A+ B+, A entering ahead: A B · B A · A B · B A ·
+  opening A+ B−, A entering ahead: A · A B · B A · A B · B
+  opening A− B+, A entering ahead: A · A B · B A · A B · B
+  opening A− B−, A entering ahead: A B · B A · A B · B A ·
+
+Every way of entering, 196 repeating words of 1 to 6 letters, every phase, all four openings
+  both selves and their relation living: 154; among them A·B: True
+    for instance: A·B, A·A·AB, A·AB·AB, AB·AB·B, AB·B·B, A·A·A·B, A·A·AB·AB, A·A·B·AB, A·AB·A·B, A·AB·AB·AB
+  both selves living, their relation still at some phase or opening: 1: AB
+  a self going still at some phase or opening: 41; for instance: A, B, A·AB, AB·B, A·A·B, A·AB·B, A·B·AB, A·B·B, A·A·A·AB, A·A·AB·B
+  of the living, with no AB and no self entering twice running: A·B
+
+is
+exit 0
