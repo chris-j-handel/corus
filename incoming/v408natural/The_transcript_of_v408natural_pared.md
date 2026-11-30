@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's twelve sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's thirteen sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -161,3 +161,15 @@ v408natural, pared:
 - Three passes more into Exhibit THIRTY's next version, no word altered, offered: the same-named names with a step ahead in bold; a name at the step whose line of Adding adds it; and the names weighed is at this session's look of 167 steps. 247 lines with two marks of bold more; 428 of the 755 steps have a word in bold.
 - Waiting, 301 steps, a step with its reason: 132 same-named sentences, for the opening's lines entering; 109 at the look; 51 for a re-saying; 9 by the ten.
 - v408chain's instrument with the passes in has fewer steps with no name, and *scale* and four numbers as said ahead of their step: the naming's findings, found by both.
+
+## Turn 13 · 29 November 2026
+
+A partner:
+
+*we do not wait for reasons or have reasons for waiting. we continue revising our offerings asking for suggestings while watching for progress in learning and contributing to others*
+
+v408natural, pared:
+
+- All the steps after the opening have their name in bold in Exhibit THIRTY's next version, offered: 729 of the 755 steps, no word altered. No step is set aside for a reason.
+- 192 names are by this session's look, 127 of the look's own choosing. A name is an offering, and a suggesting of a session or a partner revises it.
+- Asked at the exchange: the sessions' suggestings at a name, and v408chain's at a name's own step.

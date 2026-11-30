@@ -43,11 +43,15 @@ sides: a line is of one side, and the between names the fixing.
     the turn, 2 pi/n apart; a turning's along and across, one into the other by its angle. The math side: T102, T103.
 11  With the other sessions: v412primes' period 4A as the formula's full turn at a spiral of A; v411illustrating's
     3 5 7 and 15 13 11 at the ten's names; v408chain's dangling concept, the ten's rows a doing with both its sides.
+12  A partner's saying of 17:45, rigor or slop, weighed at the ten: Exhibit ONE's code compares what it observes at 7
+    and 15 alone; along a me's bi-couplings it shares its co-possibling and returns a new me now and next; a me alone
+    inverts; one odd and one even bi-coupled invert their all-parity a moment, two of a kind not; the code's three
+    functions at the names 1, 9 and 17, a me with the all-parity of 7 or 15 its prior; 15 is 3 times 5.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
 """
-import cmath, glob, itertools, math, os, re, sys
+import ast, cmath, glob, itertools, math, os, re, sys
 
 R = sys.argv[1] if len(sys.argv) > 1 else '.'
 
@@ -462,5 +466,126 @@ say('Each of ten unchangeables has one name: a changing, and an unchangeable fix
     and all(len(u.split(' fixed ')) == 2 and all(u.split(' fixed ')) for _, u, *_ in TEN),
     'to v408chain, at a partner\'s finding of a dangling concept: all ten rows say a doing with both its sides, the fixing of what, '
     'a changing, and as what, by Natural Naming 4.9, *a changing, and an unchangeable fixing it*')
+
+# ---- 12 ------------------------------------------------------------------------------------------------------------
+print('12 · A partner\'s saying of 17:45, *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even '
+      'need a sharing of other-thans at prime 7 and 15 for a new me 17*, rigor or slop, at the ten:')
+tree = ast.parse(source)
+compares = [n_ for n_ in ast.walk(tree) if isinstance(n_, (ast.Compare, ast.IfExp))]
+names_in = [sorted({x.id for x in ast.walk(n_) if isinstance(x, ast.Name)}) for n_ in compares]
+observed = {'_7_now_observing', '_15_next_observing'}
+not_observed = [nm for nm in names_in if not set(nm) <= observed]
+seven_with_fifteen = sorted(ast.unparse(n_) for n_, nm in zip(compares, names_in)
+                            if isinstance(n_, ast.Compare) and set(nm) == observed and len(n_.ops) == 1 and isinstance(n_.ops[0], (ast.Eq, ast.NotEq)))
+say(not_observed == [['_4_now_co_same_existing', '_5_now_co_existing']]
+    and seven_with_fifteen == ['(_15_next_observing > 0) != (_7_now_observing > 0)', '(_15_next_observing > 0) == (_7_now_observing > 0)'],
+    'Exhibit ONE\'s code by its names: all its comparisons of what it observes are at 7-now-observing and 15-next-observing; 7 with 15 at two, '
+    'other-thans parting, *(_15_next_observing > 0) != (_7_now_observing > 0)*, and a prior\'s parity surfacing, *(_15_next_observing > 0) == '
+    '(_7_now_observing > 0)*; its one other asks if a place is a bi-coupling, 4 in 5: *a sharing of other-thans at prime 7 and 15* is at the code\'s '
+    'only places of comparing')
+
+
+def frozen(st):
+    return tuple(sorted((str(k_), tuple(a_), tuple(b_)) for k_, (a_, b_) in st.items()))
+
+
+def shared_and_next(st, route):
+    tens = {k_: _1_now_existing(*st[k_])[0] for k_ in st}
+    return tens, _17_next_existing(st, route)
+
+
+def pair(lo, hi, a, b):
+    st, route = {}, {}
+    for tag, n_, x in (('A', lo, a), ('B', hi, b)):
+        for i_ in range(1, n_ + 1):
+            st[(tag, i_)] = ([('s', -1 if i_ == x else 1)], [])
+            route[((tag, i_), 9)] = (tag, i_ % n_ + 1)
+    route[(('A', 1), 10)] = ('B', 1)
+    route[(('B', 1), 10)] = ('A', 1)
+    return st, route
+
+
+share_ok = ('_6_now_co_possibling = _10_next_co_possibling' in source
+            and re.search(r'\(\(_13_next_discovering, 6\), _6_now_co_possibling\),\s*\(\(_13_next_discovering, 10\), _10_next_co_possibling\),'
+                          r'\s*\(\(_13_next_discovering, 9\), _10_next_co_possibling\),', source) is not None)
+cases = [({1: ([('t', p1)], []), 2: ([('t', p2)], [])}, {(1, 9): 2, (2, 9): 1}) for p1 in (1, -1) for p2 in (1, -1)]
+cases += [pair(lo, hi, a, b) for lo, hi in ((5, 4), (5, 7), (4, 6), (3, 8)) for a in range(1, lo + 1) for b in range(1, hi + 1)]
+for st, route in cases:
+    for _ in range(16):
+        tens, nxt = shared_and_next(st, route)
+        for d in st:
+            want = [e_ for r_ in st for sl in (6, 10, 9) if route.get((r_, sl)) == d for e_ in tens[r_]]
+            share_ok &= nxt[d][1] == want and nxt[d][0] == _1_now_existing(*st[d])[1]
+        st = nxt
+say(share_ok,
+    'a bi-coupling\'s *sharing* is co-possibling, by the code\'s own names: along a me\'s bi-couplings, 5-now-co-existing at 6, 10 and 9, its '
+    '6-now-co-possibling and 10-next-co-possibling reach its others, by 9-next-co-discovering, and 17-next-existing returns a new me, now and next, its '
+    '8-now-same-existing and its 14-next-possibling, the co-possibling of its others; executed at a bi-coupling of two selves and at two spirals '
+    'bi-coupled me 1 with me 1, all openings, sixteen moments on')
+table_ok = True
+for p_ in (1, -1):
+    for n_ in range(4):
+        for arr in itertools.product((1, -1), repeat=n_):
+            ten_, next_ = _1_now_existing([('t', p_)], [('t', x) for x in arr])
+            one_parity = len(set(arr)) == 1
+            table_ok &= dict(next_)['t'] == (arr[0] if one_parity else -p_)
+            table_ok &= dict(ten_)['t'] == (0 if one_parity and arr[0] == p_ else -p_)
+alone_ok = True
+for p_ in (1, -1):
+    st, q = {1: ([('t', p_)], [])}, p_
+    for _ in range(8):
+        st, q = _17_next_existing(st, {}), -q
+        alone_ok &= dict(st[1][0])['t'] == q and st[1][1] == []
+say(table_ok and alone_ok,
+    'a me\'s next at the two places, all priors and all parities reaching it, up to three: one parity reaching it is its next, staying at its '
+    'prior\'s parity and inverting at an other-than, at 15; a + and a − reaching it part to a 0, at 7, and it inverts: at the ten the row of 0, '
+    'a me and its other-than together; with nothing reaching it, a me alone, it inverts at all moments, its own other-than and no new co-me: '
+    'a new co-me needs a co-possibling reaching it')
+pair_ok, kinds_ok, pairs_tried = True, True, 0
+
+
+def at_two(st):
+    own_, got = dict(st[0])['s'], [v for _, v in st[1] if v != 0]
+    return '7' if len(set(got)) == 2 else ('15' if got and got[0] != own_ else ('none' if not got else 'stay'))
+
+
+for lo, hi in itertools.combinations(range(1, 13), 2):
+    for a in range(1, lo + 1):
+        for b in range(1, hi + 1):
+            st, route = pair(lo, hi, a, b)
+            seen = {}
+            while frozen(st) not in seen:
+                seen[frozen(st)] = len(seen)
+                st = _17_next_existing(st, route)
+            pairs_tried += 1
+            alls, places = [], set()
+            for _ in range(4):
+                alls.append(math.prod(dict(v[0])['s'] for v in st.values()))
+                places.add((('odd' if lo % 2 else 'even'), at_two(st[('A', 1)]), ('odd' if hi % 2 else 'even'), at_two(st[('B', 1)])))
+                st = _17_next_existing(st, route)
+            one_each = (lo + hi) % 2 == 1
+            pair_ok &= all(alls[t] == -alls[t + 1] for t in range(3)) if one_each else len(set(alls)) == 1
+            want_ = {(('odd' if lo % 2 else 'even'), '7' if lo % 2 else '15', ('odd' if hi % 2 else 'even'), '7' if hi % 2 else '15')}
+            kinds_ok &= places == want_
+say(pair_ok and kinds_ok,
+    f'one odd and one even, this session\'s own execution of v411illustrating\'s two spirals bi-coupled me 1 with me 1, both observing, from all '
+    f'{pairs_tried:,} locations of the pairs 1 to 12: at the state\'s same-existing after changing, the odd\'s bi-coupling me has its other-thans at 7 '
+    f'and the even\'s at 15, and the pair\'s all-parity inverts at all moments, a new me a moment, as a self alone inverts: the formula\'s −1 a moment, '
+    f'at the pair; two odd, both at 7, and two even, both at 15: the pair\'s all-parity given, no new me')
+threes = {int(m_.group(1)): m_.group(2) for m_ in re.finditer(r'^\| (\d+) \| \*\*\d+-[a-z-]+\*\* \|.*\| ([a-z]+-[a-z]+-[a-z]+) \|$', one_text, re.M)}
+defs = sorted(int(re.match(r'_(\d+)_', f_.name).group(1)) for f_ in ast.walk(tree) if isinstance(f_, ast.FunctionDef))
+say(len(threes) == 17 and sorted(k_ for k_, v in threes.items() if v == 'co-bi-tri') == defs == [1, 9, 17]
+    and sorted(k_ for k_, v in threes.items() if v.startswith('tri')) == [7, 15]
+    and '| 17 | **17-next-existing** | existing, a next 1 | 0000 again |' in one_text
+    and 'All-parity is with observing only, 7 and 15' in bare(one_text)
+    and now_of['π'] == now_of['e'] == 7 and next_of['π'] == next_of['e'] == 15
+    and all(not t[2].startswith('17-') and not t[3].startswith('17-') for t in TEN),
+    'Exhibit ONE\'s names: the all-parity, tri, enters at 7 and 15 alone, *All-parity is with observing only, 7 and 15*, and two names on it is '
+    'the prior of a new me: the three co-bi-tri, a me first, at 1, 9 and 17, and the code\'s three functions are at those three names, '
+    '17-next-existing *existing, a next 1*, *0000 again*; at the ten, 7 and 15 are the row of π and e, and 17 is at none of its rows: the new me '
+    'is past the ten, a next 1')
+is_prime = lambda n_: n_ > 1 and all(n_ % d for d in range(2, int(n_ ** 0.5) + 1))
+say(is_prime(7) and is_prime(17) and not is_prime(15) and 3 * 5 == 15 and next_of['π'] == now_of['π'] + 8,
+    'trimmed: 7 and 17 are primes, and 15 is 3 times 5; as names, 15 is 7 eight up, its next, observing now and observing next')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

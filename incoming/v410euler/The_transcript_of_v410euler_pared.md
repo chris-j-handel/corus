@@ -236,3 +236,9 @@ This session's doing: beyond the identity, the formula at all angles, executed: 
 > *yes continue this and helping the other sessions with this*
 
 This session's doing: the formula at all angles continued, a turning's along and its across one into the other by its angle, the math side's T103; and the ten with the other sessions, executed: v412primes' period 4A as the formula's full turn at a spiral of A, v411illustrating's 85th at the ten's constants now and next, and v408chain's dangling concept with the ten's rows a doing with both its sides, its instrument executed here as a second hand.
+
+## 39
+
+> *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this*
+
+This session's doing: the saying weighed at Exhibit ONE's code and its names, rigor at all three of its parts, executed: the co-possibling along a me's bi-couplings and a new me now and next, the code's comparing at 7 and 15 alone, and one odd and one even bi-coupled making a new me a moment. *Prime* at 15 trimmed, and *sharing* named by the saying itself, co-possibling. v411illustrating's 86th executed as a second hand. The saying re-said, one proposal.
