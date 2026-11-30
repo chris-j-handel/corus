@@ -120,3 +120,11 @@ A partner's sentence for the window: *A self's prime interest is bothbothing its
 - **Living's sentences, in the order they link:** after a bi-coupling, 28, bothbothing; then a self's prime interest; then living, the universal self's prime interest; then a me, a same-named living self; and after all-parity, 31, living as the me-universal all-parity. In this order no sentence says a name ahead of that name's own sentence.
 - **Proposed to a partner for bothbothing, a sentence to weigh:** *Bothbothing is a bi-coupling's distinguishing.* Line 28 says a bi-coupling as both of two selves distinguishing, and this names that doing. Its concern: a partner says bothbothing of all me-universes and all me-parities too, and of a partner and a session at a sentence; of all and not of two, a bi-coupling is narrower than it.
 - **A partner's saying of this session's replies, concept for concept:** a form at a reply's end is no help. Plain natural naming and explaining, and the place of a partner's help as the reply's last lines: one thing, a proposal with its is and its concern, both explained.
+
+## Bothbothing, bound by a partner's explaining of 29 November
+
+- **A breaking of this session's own.** Its sentence for bothbothing, a bi-coupling's distinguishing, was a dangling concept, a partner's finding: a distinguishing saying no what. A sentence of a doing says both its sides.
+- **A partner's explaining, concept for concept:** both sides of a bi-coupling are observing, possibling and discovering, and all of it is a six-way distinguishing, an is-or-is-not of other-thans and of other-than-other-thans.
+- **By the lines, executed:** *Bothbothing is both selves of a bi-coupling observing, possibling and discovering.* Its names of a line are selves, 18, a bi-coupling, 28, observing, 14, possibling, 15, and discovering, 16. The three say their what already: a name with other-than, and that name, an other-than and its other-than-other-than.
+- **Found with it, two places:** distinguishing's own line, 53, says no two sides, the same dangling. And is-or-is-not is the living opening's step 6, with 32 next links in the living register, and is no line of the newest opening.
+- **Not yet both:** a partner's last saying of it, the one and then the second a sequence of three, and the bothboth of the two.
