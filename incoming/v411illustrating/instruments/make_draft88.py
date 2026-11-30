@@ -145,7 +145,7 @@ for x0, lab, col, prior, got, nxt, t1, t2 in FIG:
         over.append(word(cx, cy - 52, 20, pm(got), "center", 700, 11, 13, "#ffffff" if got < 0 else INK))
         arrow(cx, cy - 42, cx, cy - 21, ACC, 1.3)
     else:
-        over.append(word(cx, cy - 52, 120, "nothing reaching", "center", 500, 10, 12, GREY))
+        over.append(word(cx, cy - 52, 120, "none reaching", "center", 500, 10, 12, GREY))
     arrow(cx, cy + 21, cx, cy + 48, col if col != INK else GREY, 1.4)
     square(cy + 70, nxt, nxt is None)
     over.append(word(cx - 30, cy + 70, 30, "next", "right", 500, 10, 12, GREY))

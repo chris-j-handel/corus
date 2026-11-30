@@ -14,7 +14,7 @@ A location is the mes of their two other-than mes, one − apiece at the opening
 drawing draws: is, is-not, found or a placing. The drawing's numbers are made here, and the maker draws what this check
 gives. It writes no file.
 
-A moment is one 17-next-existing, counted from 1, the opening. A dot's move at a moment is its quarters of a round on
+A moment is one 17-next-existing, counted from 1, the opening. A dot at a moment is its quarters of a round on
 the 74th's circle from its prior moment, 0 to 3.
 """
 import glob, importlib.util, itertools, os, re, sys
@@ -43,7 +43,7 @@ def dots(ns, soc, routes, p, q, count):
     return [(t + 1, AT[(rows[t - 1][0], rows[t][0])], AT[(rows[t - 1][1], rows[t][1])]) for t in range(1, len(rows))]
 
 
-def moves(pts):
+def quarters_on(pts):
     return [(pts[i + 1][0], (pts[i + 1][1] - pts[i][1]) % 4, (pts[i + 1][2] - pts[i][2]) % 4) for i in range(len(pts) - 1)]
 
 
@@ -60,10 +60,10 @@ def checks(root):
         for a in range(1, p + 1):
             for b in range(1, q + 1):
                 count += 1
-                straight &= all((dp, dq) == (1, 1) for _, dp, dq in moves(dots(ns, *side_at(p, q, a, b), p, q, 4 * q + 2)))
+                straight &= all((dp, dq) == (1, 1) for _, dp, dq in quarters_on(dots(ns, *side_at(p, q, a, b), p, q, 4 * q + 2)))
     own["count"] = count
     say("is" if straight else "is-not", f"alone, side by side, at all {count:,} locations of {len(pairs)} pairs of odd newborns {k.ODD[0]} to "
-        f"{k.ODD[-1]}, by Exhibit ONE's code from {name}: both dots move a quarter of a round a moment, a straight line of the torusing surface of the "
+        f"{k.ODD[-1]}, by Exhibit ONE's code from {name}: both dots are a quarter of a round on a moment, a straight line of the torusing surface of the "
         "74th's circle by its circle, its geodesic, closed at four moments")
 
     # 2 · bi-coupling by me 1 with me 1: from all locations one straight line of two points, set by the sum
@@ -74,29 +74,29 @@ def checks(root):
                 r, m = c.the_round(ns, *k.at(p, q, a, b))
                 pts = dots(ns, *k.at(p, q, a, b), p, q, m + 6)
                 late = [x for x in pts if x[0] >= m]
-                one_line &= all((dp, dq) == (2, 2) for t, dp, dq in moves(late))
+                one_line &= all((dp, dq) == (2, 2) for t, dp, dq in quarters_on(late))
                 offs = {(x - y) % 4 for _, x, y in late}
                 one_line &= len(offs) == 1
                 offsets.setdefault((p + q) % 4, set()).update(offs)
                 if (p, q) == (P, Q):
-                    bends[(k.spacing(p, a), k.spacing(q, b))] = sum(1 for t, dp, dq in moves(pts) if t < m and (dp, dq) != (1, 1))
+                    bends[(k.spacing(p, a), k.spacing(q, b))] = sum(1 for t, dp, dq in quarters_on(pts) if t < m and (dp, dq) != (1, 1))
     ok = one_line and offsets == {0: {0}, 2: {2}}
     own["offsets"], own["bends"] = {s: sorted(v) for s, v in offsets.items()}, bends
     own["by_pair"] = {pq: (pq[0] + pq[1], 0 if (pq[0] + pq[1]) % 4 == 0 else 2) for pq in pairs}
-    say("is" if ok else "is-not", f"bi-coupling by me 1 with me 1, both observing, at all {count:,} locations: from the two both dots move "
-        "two quarters of a round a moment, the podal, on one straight line of two points; the dots in phase at sums of four times a number, and podal to "
+    say("is" if ok else "is-not", f"bi-coupling by me 1 with me 1, both observing, at all {count:,} locations: from the two both dots are "
+        "two quarters of a round on a moment, the podal, on one straight line of two points; the dots in phase at sums of four times a number, and podal to "
         "one another at sums two more, at all locations")
     lo, hi = min(bends.values()), max(bends.values())
     say("is" if lo > 0 else "is-not", f"before the two the co-sequencing bends: at all {P * Q} locations of the {P} and the {Q}, at {lo} to {hi} "
-        "moments a move other-than a quarter both: a stay, two quarters, or one quarter and two")
+        "moments with quarters on other-than one apiece: a stay, two quarters, or one quarter and two")
 
-    # 3 · the 5 and the 7 from spacings 0 and 0: the cells, the moves
+    # 3 · the 5 and the 7 from spacings 0 and 0: the cells, the quarters
     r, m = c.the_round(ns, *k.at(P, Q, 1, 1))
     pts = dots(ns, *k.at(P, Q, 1, 1), P, Q, 31)
     cells = {}
     for t, x, y in pts:
         cells.setdefault((x, y), []).append(t)
-    own["path"] = {"from": m, "cells": cells, "moves": moves(pts)}
+    own["path"] = {"from": m, "cells": cells, "quarters": quarters_on(pts)}
 
     # 4 · the 76th's rounds torusing, side by side: a straight line
     lines76, own76 = c.checks(root)
@@ -132,7 +132,7 @@ def checks(root):
                 crossed_ok &= {(x - y) % 4 for _, x, y in late} == {0 if (p + q) % 4 == 0 else 2}
     own["crossed"] = (crossed_count, len(crossed_pairs))
     say("is" if other_mes and crossed_ok else "is-not", f"v412primes' asking: a coupling at other mes, me i of the {P} with me j of the {Q}, one − "
-        f"at me 1 apiece, is a location of the 77th, the spacings the moves from me 1 to the coupling mes: at all {P * Q}, the two at the moment "
+        f"at me 1 apiece, is a location of the 77th, the spacings the mes along from me 1 to the coupling mes: at all {P * Q}, the two at the moment "
         f"the spacings set. At a crossed number too: at all {crossed_count:,} locations of {len(crossed_pairs)} pairs with 9 or 15, the two, its "
         "moment by the spacings, and the dots' line by the sum, as at newborns")
 
@@ -156,7 +156,7 @@ def checks(root):
     say("found" if not named else "is-not", f"the words of the set's {len(ahead)} artboards ahead of this one: two dots on the 74th's circle by its "
         "circle, a straight line of it their co-sequencing, in none")
 
-    say("placing", "the torusing surface of two dots as four by four cells, its edges folded twice; the moves a moment as quarters; a table of sums; the 76th's "
+    say("placing", "the torusing surface of two dots as four by four cells, its edges folded twice; the quarters on a moment; a table of sums; the 76th's "
         "rounds torusing, small: the drawing's own")
     return lines, own
 

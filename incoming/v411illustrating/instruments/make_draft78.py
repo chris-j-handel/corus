@@ -177,12 +177,12 @@ for i, t in enumerate((f"● before moment {m2}, bending: a stay, two quarters, 
                        f"● at all {P * Q} locations, bending at {lo} to {hi} moments, then one line")):
     over.append(word(MX, YN2 + 18 * i, 430, t, size=11.5, h=16, color=GREY))
 
-# ================= 3 · the moves a moment =================
+# ================= 3 · the quarters on a moment =================
 Y3 = YN2 + 18 * 3 + 24
-over.append(word(MX, Y3, 430, "3 · the moves a moment, in quarters of a round", weight=600, size=15))
-over.append(word(MX, Y3 + 22, 430, f"the {P} and the {Q} from spacings 0 and 0, moments 3 to {PATH['moves'][-1][0]}", size=12, color=GREY))
+over.append(word(MX, Y3, 430, "3 · the quarters on a moment, of a round", weight=600, size=15))
+over.append(word(MX, Y3 + 22, 430, f"the {P} and the {Q} from spacings 0 and 0, moments 3 to {PATH['quarters'][-1][0]}", size=12, color=GREY))
 SX, SY, SC = MX + 70, Y3 + 52, 12
-for kk, (t, dp, dq) in enumerate(PATH["moves"]):
+for kk, (t, dp, dq) in enumerate(PATH["quarters"]):
     if t > m2:
         s.append(box(SX + SC * kk, SY - 4, SC, 2 * (SC + 4) + 4, TINT, TINT, 0, 0))
     if (t % 4 == 3 and t != m2) or t == m2 + 1:
@@ -218,7 +218,7 @@ for i, pq in enumerate(show):
 YT = 256 + 19 * len(show) + 4
 over.append(word(TR, YT, 506, "in phase at sums of four times a number; podal at sums two more", size=11.5, h=15, color=GREY))
 CR = own["crossed"]
-over.append(word(TR, YT + 18, 506, f"a coupling at other mes, me i with me j: a location, the moves from me 1, at all {P * Q}", size=11.5, h=15, color=GREY))
+over.append(word(TR, YT + 18, 506, f"a coupling at other mes, me i with me j: a location, the mes along from me 1, at all {P * Q}", size=11.5, h=15, color=GREY))
 over.append(word(TR, YT + 36, 506, f"at a crossed number too: {CR[0]:,} locations of {CR[1]} pairs with 9 or 15, one line", size=11.5, h=15, weight=600, color=ACC))
 YT += 36
 for j, (off, lab) in enumerate(((0, "in phase"), (2, "podal to one another"))):

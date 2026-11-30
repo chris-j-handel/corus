@@ -29,7 +29,7 @@ THREE = (((5, 4), "one odd and one even"), ((5, 7), "two odd"), ((4, 6), "two ev
 
 def other_thans(state):
     """A me's now at the code's two places of other-thans: '7', the parities reaching it parting; '15', one surfacing parity other-than its
-    prior; 'stay', its prior's parity surfacing; 'none', nothing reaching it."""
+    prior; 'stay', its prior's parity surfacing; 'none', no parity reaching it."""
     own = dict(state[0])["s"]
     got = [v for _, v in state[1] if v != 0]
     if len(set(got)) == 2:
@@ -70,7 +70,7 @@ def checks(root):
                         other += (other_thans(st) == "stay") != (poss == 0)
                     soc = ns["_17_next_existing"](soc, routes)
     say("is" if other == 0 else "is-not", f"executed at all {counted:,} me-nows of the pairs 1 to 8 from all locations: a me with other-thans at 7 or at 15, "
-        "or with nothing reaching it, inverts, its next new; at its prior's parity surfacing it stays, the code's possibling 0")
+        "or with no parity reaching it, inverts, its next new; at its prior's parity surfacing it stays, the code's possibling 0")
 
     # 3 and 4 · at the two: the bi-coupling mes' other-thans, and the new me
     by_pair, others, ahead = {}, set(), collections.Counter()

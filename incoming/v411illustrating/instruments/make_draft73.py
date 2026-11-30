@@ -220,7 +220,7 @@ title = (f'<div style="position: absolute; left: 0px; top: 916px; width: {W}px; 
 subtitle = (f'<div style="position: absolute; left: 0px; top: 962px; width: {W}px; height: 30px; line-height: 30px; text-align: center; {SANS}; font-weight: 600; '
             f'font-size: 21px; color: {ACC}">Resolving by Exhibit ONE\'s Own Code, Its 0 One Me On at Two Moments On, a Spiral of Nexts</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1002px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
-           "Exhibit ONE's code, opened from its living file, resolves a spiral of mes: a moment a row, a me's parity or a 0, and nothing in store but a me's own prior.<br>"
+           "Exhibit ONE's code, opened from its living file, resolves a spiral of mes: a moment a row, a me's parity or a 0, and no store but a me's own prior.<br>"
            "A me with the parity of its prior reaching it possibles a 0, its prior same-existing; two moments on, the 0 is one me on, a spiral of nexts through the moments.<br>"
            "A spiral of a newborn number of mes is at a next of its parities at 4 by its number, the newborns living as numbers of mes; odd mes are whole at 4 by them.<br>"
            "A candidate with the twelve figures, gathering no drawing and writing in none: the code draws, and the drawing shows its moments.</div>")

@@ -151,7 +151,7 @@ def main(work):
     say("is" if ok else "is-not", "a name a row: the 5th's prime 11, its round 10, all, 4 pairs, and 5 its prior's largest prime; the 14th's 43, its round 14, 1 of 3, 20 pairs and 7; "
         "the 17th's 59, 58, all, 28 and 29: the drawing's table, made anew")
 
-    say("found", "the drawing's numbers, made anew here in eleven lines by the arithmetic alone, are as the drawing says them: nothing found that harms. "
+    say("found", "the drawing's numbers, made anew here in eleven lines by the arithmetic alone, are as the drawing says them: no harm found. "
         "The 17 mes of its third part are the field's own, and not executed here")
     say("placing", "a line a part of the drawing, and its table a line, are this instrument's own placings")
     return lines

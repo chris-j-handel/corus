@@ -4,7 +4,7 @@ Usage, from the repository's root:
   python3 -I incoming/v411illustrating/instruments/check_a_spiral_of_mes_a_moment_a_row.py .
 
 Natural Illustrating names a reverse no drawing of the set makes yet: the code executes, and a drawing shows each me with
-its parity or a 0, once a moment, nothing in store between moments but a me's own prior. This check opens Exhibit ONE's
+its parity or a 0, once a moment, no store between moments but a me's own prior. This check opens Exhibit ONE's
 living file, executes its code as the file has it, and says a line apiece of what the 73rd drawing draws: is, is-not,
 found, judged or a placing. A number of the drawing is made here, and the maker draws what this check gives.
 It writes no file.

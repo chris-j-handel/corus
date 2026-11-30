@@ -64,7 +64,7 @@ def checks(root):
     vertex_other = [locs for locs, m in other_way.items() if m == vertex]
     own["other_way"] = {"vertex_mes": list(vertex_other[0]) if len(vertex_other) == 1 else []}
     say("is" if same and len(vertex_other) == 1 else "is-not", f"the other way, me i reaching me i less 1 by its 9: from all {len(other_way)} locations "
-        "the two, at all of them the moment of its spacings the other way, the moves from me 1 to the other-than me; the vertex, "
+        "the two, at all of them the moment of its spacings the other way, the mes along from me 1 to the other-than me; the vertex, "
         f"{vertex}, at the 3's, the 5's and the 7's me {c.join([str(a) for a in vertex_other[0]])}")
 
     # 3 · bi-folding in the universe of 128: 64 up and 128 less, alternating; and Exhibit ONE's at 16
@@ -76,7 +76,7 @@ def checks(root):
     ok = cycle[-1] == vertex and len(set(cycle[:4])) == 4 and len(grid) in cycle
     ok &= said("*Bi-folding*: 1-9-8-16, going 8 up first from 1-now-existing", src) and said("Cycles of moves of four steps are bi-foldings.", src)
     own["cycle"] = cycle
-    say("is" if ok else "is-not", f"in the universe of 128, two folds alternating, 64 up and 128 less: {c.join([str(x) for x in cycle])}, four moves "
+    say("is" if ok else "is-not", f"in the universe of 128, two folds alternating, 64 up and 128 less: {c.join([str(x) for x in cycle])}, a cycle of four "
         f"to the vertex again, the {len(grid)} locations one of its four; as Exhibit ONE's *1-9-8-16, going 8 up first from 1-now-existing* at 16, "
         "8 up and 17 less")
 

@@ -18,7 +18,7 @@ Incoming · v411illustrating · 29 November 2026 · a natural naming droplet, tw
 - **Executed, all is:**
   - Exhibit ONE's code compares its observing names, 7-now-observing and 15-next-observing, at 12 comparisons, all re-said by one question, `other_than(a, b)`, with a `not` for its is-not.
   - Its same-existing names, 4, 8, 12 and 16, are in no comparison of the observing: a parity is under its name and found by it. Its one comparison of a name, 4 in 5, asks if a same-named route is of the society.
-  - 16-next-same-existing, the society's next, is all the mes' other-than-ings at a moment, along the society's routes, and nothing else.
+  - 16-next-same-existing, the society's next, is all the mes' other-than-ings at a moment, along the society's routes, and no other.
   - The re-said code, executed with the living code at 2,046 openings of spirals of 1 to 10 mes and 90 ways of two spirals of mes observing one another, 100,028 moments, has the two codes' moments other-than at no moment.
 - **At an is-not the code possibles a 0, a between; at an is, the prior's other-than, an inverting.** It possibles no *alike*.
 - **An again is of the moment dropped.** A spiral of one's pair of priors with its moment is other-than at all moments. With the moment dropped, a pair four moments on is other-than, is-not: a round's again is a fixing's.
@@ -44,7 +44,7 @@ Exhibit ONE's code has 13 comparisons, all of two sides. Twelve are of its obser
 | `a is None` | `not other_than(a, None)` | observing: a parity reaching a me other-than none, is-not |
 | `_4 in _5` | as it is | a same-named route of the society |
 
-Its same-existing names are compared by no other-than. 4-now-co-same-existing is a parity's name: a key at 6 places, a parity found by it at 2, and with its parity at 6. 8-now-same-existing and 12-next-co-same-existing are a me's next prior and its possiblings, by name. 16-next-same-existing is the society, all the mes' parities by their names. 17 makes a next 16 from all the mes' 1-now-existing, their other-than-ings, along the society's routes, and from nothing else.
+Its same-existing names are compared by no other-than. 4-now-co-same-existing is a parity's name: a key at 6 places, a parity found by it at 2, and with its parity at 6. 8-now-same-existing and 12-next-co-same-existing are a me's next prior and its possiblings, by name. 16-next-same-existing is the society, all the mes' parities by their names. 17 makes a next 16 from all the mes' 1-now-existing, their other-than-ings, along the society's routes, and from no other.
 
 A parity in the code is +1, 0 or −1, as the code has it. The lines of 1-now-existing at a me's prior and a parity reaching it, re-said by the instrument, as it shows them with `--say`:
 
@@ -66,7 +66,7 @@ The instrument's lines, all is:
 1. 13 comparisons, all of two sides: 12 of the observing names 7 and 15 alone, 4 other-than, 1 is-not other-than, 6 a parity's +, 1 a parity reaching a me to now; and 1 of a name, 4 in 5, a same-named route of the society.
 2. The code re-said: its observing compared by one question, `other_than`, at 12 places, its is-not by a `not`; its one comparison of a name, same-named, as it is.
 3. The re-said code with the living code: spirals of 1 to 10 mes at all 2,046 openings, 81,920 moments; two spirals of mes observing one another, the newborns 2 to 13, 90 ways, 18,108 moments; the two codes' moments other-than at no moment.
-4. Its same-existing names: 4, 8, 12 and 16 in no comparison of the observing; 4 a parity's name, a key at 6 places, a parity found by it at 2, with its parity at 6, and once a route's name in the society. 16-next-same-existing is all the mes' 1-now-existing along the routes and nothing else: 17's own and one made by hand other-than at no moment, 300 moments of five societies.
+4. Its same-existing names: 4, 8, 12 and 16 in no comparison of the observing; 4 a parity's name, a key at 6 places, a parity found by it at 2, with its parity at 6, and once a route's name in the society. 16-next-same-existing is all the mes' 1-now-existing along the routes and no other: 17's own and one made by hand other-than at no moment, 300 moments of five societies.
 5. The living code and the re-said code: a prior and a parity of one name reaching it other-than, is-not, its possibling a 0; is, or none reaching it, its possibling the prior's other-than.
 6. A spiral of one: its pair with its moment other-than at all moments, sixteen moments; with the moment dropped, a pair four moments on is-not other-than, and one, two or three on is.
 7. The places of *alike*: 254 in 27 living files, as Natural Naming's gathering file says them, and 277 in 24 gathering files; in this session's own folder none, past a quotation in italics and the instrument's own lines.

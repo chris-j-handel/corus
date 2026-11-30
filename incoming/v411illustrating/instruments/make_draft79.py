@@ -78,7 +78,7 @@ for i, t in enumerate(("a partner's is · two zeros emanating prime universes, t
 
 # ================= 1 · the between surface of three: 105 locations =================
 over.append(word(60, 196, 940, f"1 · the between surface of the 3's, the 5's and the 7's mes: {len(GRID)} locations", weight=600, size=15))
-over.append(word(60, 218, 940, "a panel the 5's spacing, a row the 3's, a column the 7's: moves along from its other-than me to me 1 · a cell, the moment of the two",
+over.append(word(60, 218, 940, "a panel the 5's spacing, a row the 3's, a column the 7's: mes along from its other-than me to me 1 · a cell, the moment of the two",
                  size=12, color=GREY))
 PX, PY, CW, CH, GAP = 84, 268, 23, 22, 24
 for b in range(5):

@@ -211,7 +211,7 @@ found = (("transmissioning, with the living file", "a parity across and a carry 
           "are one cell: the opener by itself"),
          ("a +1 in neither alone, with a seam's +1", "a seam's +1 is the cell 1's copy one seam on, on no line of its own:",
           "one saying with an other, not executed as an abundancing"),
-         ("nothing new to the field's mathematics", "two rounds torusing, the remainder theorem; open cells, Euler's totient;",
+         ("none of it new to the field's mathematics", "two rounds torusing, the remainder theorem; open cells, Euler's totient;",
           "a seam, a primorial; its +1, Euclid's number"),
          ("with the 71st as it was", "a working view, no drawing of the set: the 71st, the twelve and all 56",
           "drawings as they were, and no record of an other session written in"))
