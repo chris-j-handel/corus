@@ -41,6 +41,8 @@ Gathering-Value · Natural Emanating
 
 ### Better, faster, cheaper — three absences, one per side
 
+- **An explaining** · a partner's aim of 29 November at v413lean, *1-17 should be faster better cheaper than the np method of a lean proof*, met by it, executed both ways at the ten rows. Drag absent in the living, a parity laid, beside a prime fixed as a size at Lean's kernel. Schedule absent, two co-same-existings at one spiral a beat apiece, beside one beat over all numbers. Failure absent, two prime universes bi-coupled at one round of their own from all openings, and the kernel's refusal across a bi-coupling the living self's next, beside a statement fixed as a place before its proof. A measured contest is let go by the same part, *Two are unmeasurable for one same reason the third is measurable*. v413lean's page of value, its part *The aim at the wind-down*. — at "So better-faster-cheaper is three third terms absent, one per side, and not three improvements."
+
 ### Two emptyings
 
 ### The incompetencing an observing lays on what it observes
