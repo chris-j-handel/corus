@@ -1,0 +1,9 @@
+'at_primes_together_at_all_bases' does not depend on any axioms
+'crossings_separated_and_re_attached_at_a_base' does not depend on any axioms
+'crossings_not_back_at_all_failing_bases' does not depend on any axioms
+'crossings_together_at_all_bases' does not depend on any axioms
+
+real	1m57.171s
+user	1m49.074s
+sys	0m6.740s
+exit 0

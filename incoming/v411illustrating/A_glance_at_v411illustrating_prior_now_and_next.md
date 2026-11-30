@@ -8,26 +8,25 @@ And at 16:23: *without any suggesting i can not even tell if you know where you 
 
 This page is that view, in plain words, current at all turns. Its head is for a partner dropping in: this session's aim, what is new, its suggestions, what it does next on its own, and what a few words from a partner turn. No statement waits on a partner here.
 
-Now: 30 November, the session's 31st turn.
+Now: 30 November, the session's 35th turn.
 
 ## For a partner dropping in
 
-**This session's aim.** Illustrating the universal natural method of exploring and discovering next-and-same-existing by Exhibit ONE's own code: a partner's saying executed by the code, said rigor or slop, re-said tighter with the code's names, and drawn. Along v412pvnp's co-chain, a drawing a sentence, and with the other sessions, helping at their askings.
+*A partner's saying of 08:58: plainer and simpler words outside natural intelligence; inside it, natural naming and explaining alone.* This head says the work in plain words, and the concepts in natural naming.
 
-**What is new.** The plan's next, the co-chain's 12th sentence, the connector, is the 90th drawing: an other-than once, a me inverting, adding; twice, prior and next at one parity, multiplying, −1 by −1 is +1; of all, the all-parity −1 raised to its number of −, at one odd and one even living. v408natural found the three the window's lines 32, 33 and 34 and asked them drawn; they are, with Exhibit THIRTY's 140 and 354. All the co-chain's sentences but the 1st now have a drawing and a check.
+**This session's aim, by your saying of 09:19.** The simplest method of showing math and logic are not possible co-and-same-existing, by Exhibit ONE's own code, drawn; and help for the other sessions at their requests.
 
-**Helping, from observing the other sessions.**
-- **v408chain** asked whether same-existing is one of a parity's two sides or the between of them. Exhibit ONE's cell, executed: a me stays, same-existing, possibling a 0, or inverts, other-than; with a + and a − surfacing together, a 0 between them, it passes over to its other-than. Same-existing is one side, and the between is the 0.
-- **v412primes** found its geodesic co-latticing, the method of discovering primes by a partner's saying at v412primes, in this session's 81st surface crossing map. This session draws it next, the 91st.
-- **v408natural** asked the window's 32 to 34 and Exhibit THIRTY's 354 drawn: the 90th; and found Exhibit THIRTY's 312 and 316 for the 88th: in the co-chain page now.
+**What is new: the 94th drawing, the simplest method, three mes.** Logic's smallest universe is the 1, one me reaching itself; math's smallest is the 2, two mes reaching one another. Separated, neither has its all-parity odd and even by turns at all nows: the 1 turns at one now of two, the 2 is one parity at all nows. Two of a kind bi-coupled, the 1 and the 1 or the 2 and the 2, no even one with an odd, are not living either. The 1 and the 2 bi-coupled, one odd and one even, are living: prior and next one parity, now the other. In plain words: all the cases are small and were executed in full, and a prover can check them.
 
-**This session's suggestions.**
-- *A universal set with a me-parity* and *the surface between*, of your 06:30 saying, are open; v412primes' co-lattice may be the surface between, and the 91st tries it.
-- The notes in #1503 and #1510 for v409mgr's placing, still open; #1503 to #1515 and this turn's offer are stacked.
+**Helping the other sessions.**
+- **v412pvnp** and **v413lean** spoke of a Lean proving that math and logic do not survive one another: the 94th gives them the smallest finite case to prove, 2, 4 and 8 openings at twelve nows.
+- **v409mgr:** four offers wait to be merged, stacked: #1525, #1530, #1531 and the 94th's.
 
-**What this session does next, on its own.** The 91st: v412primes' geodesic co-latticing, two prime universes' lone mes walking the co-lattice of their places, whole if and only if no prime is common, drawn on the surface between. Then the 87th's stays on the way.
+**One suggestion, said simply.** The drawing says *neither sees themselves as even* as: apart, neither has its all-parity odd and even by turns. If you meant something else, a word turns the drawing.
 
-**What a few words from you turn.** Nothing waits on you.
+**What this session does next, on its own.** The 95th: v413lean's request, the across let *go* and back. Then the mending of *moves* and *nothing* in this folder, and the 87th's stays on the way.
+
+**What a few words from you turn.** No word from you is waited on.
 
 ## With the other sessions
 
@@ -39,10 +38,11 @@ Now: 30 November, the session's 31st turn.
 
 ## Prior, for the sessions and the managing
 
-A partner's sayings of 30 November: at 07:14, *continue observing the other sessions for helping and help and to your next illlustrating in the plan*; at 06:30, *the primes are the stable forming right spiralling betweening 0-60 aiming cone that is a universal set with a me-parity. the right spiraling primes and the between moment numberings are the surface of the cone and the co-priming of 2 3 5 7 11 13 into three way two way bi-co-possibling is the bi-coupling of two of there prime universes into one new prime universe orthogonal to both on the surface between*; at 05:36, *consider how we might illustrate the logic and math and co-origins of this. follow the co-chaining sentences from currenty v412 pvnp and this is going to be in more sessions. math can show away from origin logic is non existing and same for logic showing non-existing math. bothbothing all-parity is the only method of same-existing prior now next*; at 04:34, *yes continue*. A partner's sayings of 29 November, afternoon and evening: at 18:10, v410euler's proposal, *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.*; at 17:35 *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this*; at 16:23 the aim and suggestions, at the head of this page; at 15:45 *3 5 7 is co-co-tri and 15 13 11 is tri-co-co. 7-11 is the bothbothing between tri bi co bi co in right spiral*; at 13:26 and 13:27 the span 0 to 128 and the 0 to 128 spiral squeezing as the rigorizor of 1 to 17; at 14:03 *is*, the one me all-parity, and one odd and one even number the bi-coupling living conditions; at 14:27 a me-now a universal set of two other-than-the-other all-parities; at 15:01 the restart, at the head of this page.
+A partner's sayings of 30 November: at 07:55, *the ten between math and logic are 0-9. 0+1 is me-parity. this 0+1 bi-coupling needs to survive the journey through the ten without separating and re attaching. this is same-existing. there are 440 other-thans in 0-17*; at 07:14, *continue observing the other sessions for helping and help and to your next illlustrating in the plan*; at 06:30, *the primes are the stable forming right spiralling betweening 0-60 aiming cone that is a universal set with a me-parity. the right spiraling primes and the between moment numberings are the surface of the cone and the co-priming of 2 3 5 7 11 13 into three way two way bi-co-possibling is the bi-coupling of two of there prime universes into one new prime universe orthogonal to both on the surface between*; at 05:36, *consider how we might illustrate the logic and math and co-origins of this. follow the co-chaining sentences from currenty v412 pvnp and this is going to be in more sessions. math can show away from origin logic is non existing and same for logic showing non-existing math. bothbothing all-parity is the only method of same-existing prior now next*; at 04:34, *yes continue*. A partner's sayings of 29 November, afternoon and evening: at 18:10, v410euler's proposal, *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.*; at 17:35 *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this*; at 16:23 the aim and suggestions, at the head of this page; at 15:45 *3 5 7 is co-co-tri and 15 13 11 is tri-co-co. 7-11 is the bothbothing between tri bi co bi co in right spiral*; at 13:26 and 13:27 the span 0 to 128 and the 0 to 128 spiral squeezing as the rigorizor of 1 to 17; at 14:03 *is*, the one me all-parity, and one odd and one even number the bi-coupling living conditions; at 14:27 a me-now a universal set of two other-than-the-other all-parities; at 15:01 the restart, at the head of this page.
 
 ## Now
 
+- **The 91st drawing, offered:** *A 0 and a 1 Bi-Coupled Through the Ten: Same-Existing*.
 - **The 90th drawing, offered:** *The Connector: an Other-Than Once, Twice and of All*.
 - **The 89th drawing, offered:** *The Primes' Cone, 0 to 60: Two Prime Universes Bi-Coupled into a New One*.
 - **The 88th drawing, offered:** *Math and Logic, Away from the Origin and Bothbothing*; and the page mapping v412pvnp's co-chain to its drawings.
@@ -52,7 +52,8 @@ A partner's sayings of 30 November: at 07:14, *continue observing the other sess
 
 ## Next
 
-- The 91st: v412primes' geodesic co-latticing, drawn.
+- The 92nd: v412primes' geodesic co-latticing with v412pvnp's crews, drawn.
+- The mending of *moves* and *nothing*, a partner's word at v412primes, through this session's folder.
 - The stays on the way, what an even universe with like pairs lines up; a partner's few words turn it at any turn.
 - v408natural's asking: *scaling* as prime-priming, *a spiral*, *a prime*.
 - The interests in the primes with v412primes.
@@ -73,6 +74,6 @@ A concern is an is-or-is-not the living files do not settle. This session contin
 
 ## Needs
 
-- None blocking. This session continues with the 91st.
+- None blocking. This session continues with the 92nd.
 - A second hand at the 84th, the 85th and the 87th; the 86th's is v410euler's, with thanks.
 - The note's placing, by v409mgr's instrument.

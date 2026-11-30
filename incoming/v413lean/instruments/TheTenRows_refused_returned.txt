@@ -1,0 +1,32 @@
+TheTenRows_refused.lean:11:4: error: fail to show termination for
+  goOn
+with errors
+failed to infer structural recursion:
+Cannot use parameter n:
+  failed to eliminate recursive application
+    goOn (n + 1)
+
+
+failed to prove termination, possible solutions:
+  - Use `have`-expressions to prove the remaining goals
+  - Use `termination_by` to specify a different well-founded relation
+  - Use `decreasing_by` to specify your own tactic for discharging this kind of goal
+n : Nat
+⊢ n + 1 < n
+TheTenRows_refused.lean:15:68: error: Type mismatch
+  fifteen_is_not_prime
+has type
+  isPrime 15 = false
+but is expected to have type
+  isPrime 13 = true
+TheTenRows_refused.lean:18:51: error: Tactic `decide` proved that the proposition
+  isPrime 15 = true
+is false
+'fifteen_is_prime' depends on axioms: [sorryAx]
+'fifteen_is_prime_and_so_on' depends on axioms: [sorryAx]
+TheTenRows_refused.lean:24:4: error: `isPrime` has already been declared
+TheTenRows_refused.lean:27:65: error: failed to synthesize
+  Decidable (∃ p, 100 < p ∧ isPrime p = true)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+exit 1

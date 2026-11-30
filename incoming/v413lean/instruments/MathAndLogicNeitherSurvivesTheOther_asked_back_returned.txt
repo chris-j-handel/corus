@@ -1,0 +1,13 @@
+MathAndLogicNeitherSurvivesTheOther_asked_back.lean:6:2: error(nested.lean.propRecLargeElim): Tactic `cases` failed with a nested error:
+Tactic `induction` failed: recursor `Exists.casesOn` can only eliminate into `Prop`
+
+motive : (∃ x, True) → Sort ?u.8
+h_1 : (b : Bool) → (h : True) → motive ⋯
+x✝ : ∃ x, True
+⊢ motive x✝ after processing
+  _
+the dependent pattern matcher can solve the following kinds of equations
+- <var> = <term> and <term> = <var>
+- <term> = <term> where the terms are definitionally equal
+- <constructor> = <constructor>, examples: List.cons x xs = List.cons y ys, and List.cons x xs = List.nil
+exit 1

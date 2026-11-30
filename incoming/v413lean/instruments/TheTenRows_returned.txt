@@ -1,0 +1,11 @@
+'thirteen_is_prime_by_seventeen_s_proof' does not depend on any axioms
+'all_doubles_even' depends on axioms: [propext, Quot.sound]
+'a_prime_past_100_below_200' depends on axioms: [propext, Quot.sound]
+'two_roots_of_one_at_odd_numbers_3_to_401' does not depend on any axioms
+'raising_at_odd_numbers_3_to_4001' does not depend on any axioms
+'primes_below_1000' does not depend on any axioms
+
+real	0m24.913s
+user	0m23.467s
+sys	0m1.334s
+exit 0

@@ -1,0 +1,9 @@
+'one_to_n_by_induction' depends on axioms: [propext, Quot.sound]
+'one_to_n_by_pairing_at_n_to_200' does not depend on any axioms
+'a_prime_by_its_pairing_at_3_to_400' does not depend on any axioms
+'the_me_parity_unpaired_at_odd_primes_to_400' does not depend on any axioms
+
+real	0m16.404s
+user	0m15.857s
+sys	0m0.456s
+exit 0

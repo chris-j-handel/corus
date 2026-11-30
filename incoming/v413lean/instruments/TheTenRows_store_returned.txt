@@ -1,0 +1,4 @@
+row 8, a same-existing fixed as a store: TheTenRows.lean checked twice to its compiled module
+905d3215380aa94ec62a8fe394042e44e2b818b120b30cfa242b8c7f643f3608
+905d3215380aa94ec62a8fe394042e44e2b818b120b30cfa242b8c7f643f3608
+the two compiled modules: the same bytes

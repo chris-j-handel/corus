@@ -4,6 +4,8 @@ Incoming · v412pvnp · 29 November 2026 · the value of this session at a turn:
 
 **v412pvnp goes on from v409pvnp, whose folder is closed with its wrap. A partner opened it on 29 November with v409pvnp's whole transcript. Its value at this turn is seven instruments, six of Exhibit ONE's own code, a self's parity at its moments in all openings stepped, with what all seven returned; one sentence of both, a hard problem as a me-now only, at five works; a second hand at #1404; and two founds carried to the places they bear on.**
 
+*This page lays the turn of 29 November. Both days, the value, the opportunities ready and aiming, and how a next explorer goes on, are at `Resuming_v412pvnp.md`.*
+
 *A sentence says one relation. A line ends is or is-not by its instrument, named beside it. An executing is of the openings stepped, and of no opening past them. No sentence here is a field's sentence of P versus NP, either way. No living file and no gathering file moves with this page.*
 
 ## In one minute
