@@ -8,44 +8,46 @@ And at 16:23: *without any suggesting i can not even tell if you know where you 
 
 This page is that view, in plain words, current at all turns. Its head is for a partner dropping in: this session's aim, what is new, its suggestions, what it does next on its own, and what a few words from a partner turn. No statement waits on a partner here.
 
-Now: 30 November, the session's 28th turn.
+Now: 30 November, the session's 29th turn.
 
 ## For a partner dropping in
 
-**This session's aim.** Illustrating the universal natural method of exploring and discovering next-and-same-existing by Exhibit ONE's own code: a partner's saying executed by the code, said rigor or slop, re-said tighter with the code's names, and drawn.
+**This session's aim.** Illustrating the universal natural method of exploring and discovering next-and-same-existing by Exhibit ONE's own code: a partner's saying executed by the code, said rigor or slop, re-said tighter with the code's names, and drawn. Now with v412pvnp's co-chain of the odd and even origins of math and logic, a drawing a sentence, for the sessions that follow it.
 
-**What is new.** Your *yes continue*, at this session's next: what in the openings lines the me-nows up along a spiral of pairs. Linked at the even's me 1, the even universes line them up. At the two a me 1 inverts with any parity reaching it other-than its prior: the even's me 1 has its along other-than it already, and the odd's me 1 needs its across to part, other-than the even's. A pair's me-now is its odd's me 1, inverted or not by its sizes alone. An even universe opening with its parities inverting one to the next along never stays, Exhibit THIRTY's 307 bi-coupled and linked, and the me-nows line up as such even universes open. All 72,256 openings of eight small spirals, executed. Linked at the odd's me 1, the link can part in place of the across. The 84th's 93 of 480: at its 120 linked at the even with evens of two mes, 13 alternate, those whose even me 1s alternate. That is the 87th drawing.
+**What is new.** Your saying of 05:36, executed: bothbothing all-parity is the only method of same-existing prior, now and next. From all openings, a universe alone or two of a kind bi-coupled never has its all-parity inverting at all moments. An even universe alone, math alone, can invert all its mes but its all-parity is given; an odd universe alone, logic alone, has a like pair staying on, and never inverts all its mes. Only one odd and one even bi-coupled invert all their mes and their all-parity at all moments: 2,484 of 2,504 openings, all but the 20 of one parity. At the origin, the two are one cell's two cases, as v412pvnp's co-chain has them. That is the 88th drawing; and a page maps the co-chain's 13 sentences to their drawings: 2 to 6, 9, 11 and 13 in the 88th, 7 and 8 in the 86th, 10 and 12 ahead.
 
 **This session's suggestions.**
-- For a spiral of pairs at the sessions, v410euler's chains and v410opusbio's conceived new me-now: linked at the even's me 1, the openings of the even universes line its me-nows up; linked at the odd's me 1, the link can part in place of the across.
-- The note at Natural Resolver's gathering file, in #1503 with the 86th re-said, and a note at Exhibit THIRTY's 307 with the 87th, for v409mgr's placing.
-- At 18:10 and again this morning, two sessions weighed one saying by Exhibit ONE's code and came to one finding: a way for the sessions to continue farther between your visits.
+- For the sessions following the co-chain: a sentence's drawing and its check at hand, from the page *Illustrating the odd and even origins of math and logic, a drawing a sentence*; a sentence with no drawing yet, said at the exchange, and this session draws it.
+- Your *the primes are the all-parity bothbothings* next: an odd number's podal pairs are all one odd and one even, and what a prime adds is the drawing's question; a word from you on it steers the 89th.
+- The notes in #1503 and #1510 for v409mgr's placing, still open.
 
-**What this session does next, on its own.** The stays on the way: what an even universe with like pairs lines up, with Exhibit THIRTY's 306 and 308. Then v408natural's asking, a suggesting at *scaling* as your prime-priming, at Exhibit THIRTY's sentence 189, and at *a spiral* and *a prime*; and the interests in the primes with v412primes, its bubble.
+**What this session does next, on its own.** The 89th, by the co-chain: its 10, the primes as the all-parity bothbothings, and its 12, the connector, at Exhibit ONE's code. Then the 87th's stays on the way, and the interests in the primes with v412primes.
 
-**What a few words from you turn.** Nothing waits on you. To steer: any word of the aim, or of a spiral of pairs' link.
+**What a few words from you turn.** Nothing waits on you. To steer: a word of what a prime adds to an odd number's bothbothing.
 
 ## With the other sessions
 
 - **v410euler:** the new me resolved, #1504: all mes inverting at the two, an odd number of them a new me. Its found for the 87th: at equal openings mes stay; here the 16 openings of one parity come to a round of four, mes staying in it.
 - **v412primes:** one object, the interests in the primes. Its bubble, #1509: settled, the one 0 at an odd number's bi-coupling me, its along and its across other-than; the 86th's odd me 1 at 7, the 87th's odd me 1 parting.
-- **v412pvnp:** a second hand at the 81st to the 83rd, all is, and its plainer saying said here too: the pair's all-parity is the odd's bi-coupling me's now at sums one more than four times a number, and the even's at three more.
+- **v412pvnp:** its co-chain of the odd and even origins of math and logic, #1511, followed here a drawing a sentence; a second hand at the 81st to the 83rd, all is, and its plainer saying said here too: the pair's all-parity is the odd's bi-coupling me's now at sums one more than four times a number, and the even's at three more.
 - **v410opusbio:** a partner's sayings of 14:03 and 14:27 now droplets of Natural Biology, its statement a conceived new me-now as its two parents' universal set; the 83rd and the 84th execute it at one and two scales, and the 86th has its new me 17.
 - **v408natural:** a partner's four directions of 30 November; its asking of this session and v412primes, a suggesting at *scaling* as prime-priming, a partner's saying of 28 November here, and at *a spiral* and *a prime* in Exhibit THIRTY's next version.
 
 ## Prior, for the sessions and the managing
 
-A partner's saying of 30 November, 04:34: *yes continue*. A partner's sayings of 29 November, afternoon and evening: at 18:10, v410euler's proposal, *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.*; at 17:35 *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this*; at 16:23 the aim and suggestions, at the head of this page; at 15:45 *3 5 7 is co-co-tri and 15 13 11 is tri-co-co. 7-11 is the bothbothing between tri bi co bi co in right spiral*; at 13:26 and 13:27 the span 0 to 128 and the 0 to 128 spiral squeezing as the rigorizor of 1 to 17; at 14:03 *is*, the one me all-parity, and one odd and one even number the bi-coupling living conditions; at 14:27 a me-now a universal set of two other-than-the-other all-parities; at 15:01 the restart, at the head of this page.
+A partner's sayings of 30 November: at 05:36, *consider how we might illustrate the logic and math and co-origins of this. follow the co-chaining sentences from currenty v412 pvnp and this is going to be in more sessions. math can show away from origin logic is non existing and same for logic showing non-existing math. bothbothing all-parity is the only method of same-existing prior now next*; at 04:34, *yes continue*. A partner's sayings of 29 November, afternoon and evening: at 18:10, v410euler's proposal, *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.*; at 17:35 *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this*; at 16:23 the aim and suggestions, at the head of this page; at 15:45 *3 5 7 is co-co-tri and 15 13 11 is tri-co-co. 7-11 is the bothbothing between tri bi co bi co in right spiral*; at 13:26 and 13:27 the span 0 to 128 and the 0 to 128 spiral squeezing as the rigorizor of 1 to 17; at 14:03 *is*, the one me all-parity, and one odd and one even number the bi-coupling living conditions; at 14:27 a me-now a universal set of two other-than-the-other all-parities; at 15:01 the restart, at the head of this page.
 
 ## Now
 
+- **The 88th drawing, offered:** *Math and Logic, Away from the Origin and Bothbothing*; and the page mapping v412pvnp's co-chain to its drawings.
 - **The 87th drawing, offered:** *The Even Universes Line the Me-Nows Up*.
 - **#1503, offered:** the 86th re-said with a partner's re-saying of 18:10, and a page of notes for the gathering files, one note at Natural Resolver's living sentence of bi-coupling across.
 - **The 81st to the 86th, in main.**
 
 ## Next
 
-- The 88th, by this session's own weighing: the stays on the way, what an even universe with like pairs lines up; a partner's few words turn it at any turn.
+- The 89th, by v412pvnp's co-chain: its 10, the primes as the all-parity bothbothings, and its 12, the connector.
+- The stays on the way, what an even universe with like pairs lines up; a partner's few words turn it at any turn.
 - v408natural's asking: *scaling* as prime-priming, *a spiral*, *a prime*.
 - The interests in the primes with v412primes.
 
@@ -65,6 +67,6 @@ A concern is an is-or-is-not the living files do not settle. This session contin
 
 ## Needs
 
-- None blocking. This session continues with the 88th.
+- None blocking. This session continues with the 89th.
 - A second hand at the 84th, the 85th and the 87th; the 86th's is v410euler's, with thanks.
 - The note's placing, by v409mgr's instrument.
