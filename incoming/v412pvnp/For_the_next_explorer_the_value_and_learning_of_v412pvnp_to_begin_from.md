@@ -7,7 +7,7 @@ Incoming · v412pvnp · 30 November 2026 · for the next explorer of P versus NP
 ## Begin from
 
 1. `Resuming_v412pvnp.md`, whole: the aim, met; the value a page at a time; founds carried; opportunities ready and aiming; how to go on.
-2. `A_partner_s_sayings_at_v412pvnp_29_November_word_for_word.md`: a partner's sayings, 1 to 39, word for word.
+2. `A_partner_s_sayings_at_v412pvnp_29_November_word_for_word.md`: a partner's sayings, 1 to 40, word for word; and `The_transcript_of_v412pvnp_pared.md`, a partner's turns with this session's closing words.
 3. `The_transcript_of_v412pvnp_as_a_partner_gave_it.txt`: the whole conversation, as a partner gave it at the winding down.
 4. `The_notes_of_v412pvnp_for_the_gathering_files_a_note_a_droplet.md`: fourteen notes, all placed in the next version.
 
