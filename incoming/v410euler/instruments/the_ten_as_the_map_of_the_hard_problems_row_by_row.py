@@ -15,8 +15,13 @@ Reads Exhibit ONE's code and the living files from ROOT; writes no file; decides
   3  The row of pi, a parity fixed as a magnitude, its nine conceptions, each both ways: the dead truth by numbers;
      Euler's piece, pi, the half turn that inverts a direction, e^(i pi) = -1; and the living side: in Exhibit ONE's
      code every self takes both directions, none fixed.
+  4  The row of =, a same-existing fixed as a store, its ten conceptions, each both ways: the dead truth by numbers;
+     Euler's piece, =, the store as the mode equal to itself after each moment, e^(i 0) = 1, the other modes turning,
+     inverting by e^(i pi) or fading; and the living side: in Exhibit ONE's code a self is same-existing only by its own
+     parity reaching it at each moment, and two prime universes, their across released for a time and back, return as
+     the society itself or its own other-than, a partner's word of 30 November, 08:02, at v413lean, weighed.
 """
-import cmath, glob, itertools, math, os, re, sys
+import cmath, glob, itertools, math, os, random, re, sys
 
 R = sys.argv[1] if len(sys.argv) > 1 else '.'
 bad = 0
@@ -363,5 +368,330 @@ for n_ in range(1, 10):
 say(both_dirs,
     'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 9 selves: every self takes both directions, + and −, its other-than its '
     'direction turned by π: no direction is fixed, and what a conception at this row fixes as a size, the living side keeps turning')
+
+# ---- 4 ------------------------------------------------------------------------------------------------------------
+print('4 · The row of =, a same-existing fixed as a store: its ten conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.6 A same-existing fixing as a store'):x28_raw.index('## 4.7 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY05', 'NY15', 'NY16', 'NY17', 'NY19', 'NY28', 'NY31', 'SA08', 'SA09', 'SA10'],
+    'the ten, as the registry has them: ' + ', '.join(sorted(claims)))
+
+
+def apply(m, x):
+    return [sum(m[i][j] * x[j] for j in range(len(x))) for i in range(len(m))]
+
+
+def det3(m):
+    return (m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
+            + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]))
+
+
+def close(a, b, tol=1e-12):
+    return max(abs(x_ - y_) for x_, y_ in zip(a, b)) < tol
+
+
+# NY19, the current-occupant law (1/2, 1/2) after each completed transition and a replacement drawn from that law
+half = [0.5, 0.5]
+replacement = [[0.5, 0.5], [0.5, 0.5]]
+ok19, equal_flows_alone = True, True
+for p_ in [i / 10 for i in range(11)]:
+    for q_ in [i / 10 for i in range(11)]:
+        tr = [[1 - p_, q_], [p_, 1 - q_]]          # columns from the two occupants: p_ the flow from the first to the second, q_ back
+        equal_flows_alone &= close(apply(tr, half), half) == (abs(p_ - q_) < 1e-12)
+        for x0 in ([1.0, 0.0], [0.0, 1.0], [0.3, 0.7]):
+            ok19 &= close(apply(replacement, apply(tr, x0)), half)
+flip = [[0.0, 1.0], [1.0, 0.0]]
+l1, l2 = eig2(flip)
+seq = [[1.0, 0.0]]
+for _ in range(6):
+    seq.append(apply(flip, seq[-1]))
+ok19 &= equal_flows_alone and {round(l1.real, 12), round(l2.real, 12)} == {1.0, -1.0} and abs(l1.imag) + abs(l2.imag) < 1e-15
+ok19 &= all(seq[t] == ([1.0, 0.0] if t % 2 == 0 else [0.0, 1.0]) for t in range(7)) and abs(cmath.exp(1j * PI) + 1) < 1e-15
+say(ok19 and claims['NY19'].startswith('The unconditional current-occupant law (1/2,1/2) continues after each completed transition and stipulated replacement from that law.'),
+    'NY19, *The unconditional current-occupant law (1/2,1/2) continues after each completed transition and stipulated replacement from that law.* '
+    'Dead truth: it holds, by its replacement: after any transition of two occupants tried and a replacement drawn from (1/2, 1/2), the law is '
+    '(1/2, 1/2) from all starts tried; the transition alone keeps (1/2, 1/2) only where its two flows are equal. Euler\'s piece: a completed '
+    'transition carrying each occupant to its other has the modes 1 and −1 = e^(iπ); (1/2, 1/2) is the mode of 1, and from one occupant the law '
+    'alternates (1, 0), (0, 1), (1, 0) with no end, the mode e^(iπ) undamped, which the replacement removes. What it leaves out: each occupant '
+    'inverted at each completed transition, and its tie to its prior, cut by the replacement')
+
+# SA08, the uniform Maxwellian on a periodic domain, its transport and collision terms
+nx, nv, v_max = 32, 401, 10.0
+xs = [2 * PI * i / nx for i in range(nx)]
+vs = [-v_max + 2 * v_max * j / (nv - 1) for j in range(nv)]
+dv = vs[1] - vs[0]
+
+
+def maxwellian(n_, u_, T_, v_):
+    return n_ / math.sqrt(2 * PI * T_) * math.exp(-(v_ - u_) ** 2 / (2 * T_))
+
+
+def moments_of(col):
+    n_ = sum(col) * dv
+    u_ = sum(c * v_ for c, v_ in zip(col, vs)) * dv / n_
+    return n_, u_, sum(c * (v_ - u_) ** 2 for c, v_ in zip(col, vs)) * dv / n_
+
+
+def largest_terms(f):
+    """the largest transport term v ∂f/∂x, by the periodic central difference, and the largest collision term M[f] − f, BGK's"""
+    t_max, c_max, h = 0.0, 0.0, xs[1] - xs[0]
+    for i in range(nx):
+        n_, u_, T_ = moments_of(f[i])
+        for j, v_ in enumerate(vs):
+            t_max = max(t_max, abs(v_ * (f[(i + 1) % nx][j] - f[i - 1][j]) / (2 * h)))
+            c_max = max(c_max, abs(maxwellian(n_, u_, T_, v_) - f[i][j]))
+    return t_max, c_max
+
+
+n0, u0, T0 = 1.0, 0.5, 1.0
+uniform = [[maxwellian(n0, u0, T0, v_) for v_ in vs] for _ in xs]
+wave = [[maxwellian(n0 * (1 + 0.1 * math.cos(x_)), u0, T0, v_) for v_ in vs] for x_ in xs]
+beams = [[0.5 * maxwellian(n0, -1.5, 0.25, v_) + 0.5 * maxwellian(n0, 1.5, 0.25, v_) for v_ in vs] for _ in xs]
+(t_u, c_u), (t_w, c_w), (t_b, c_b) = largest_terms(uniform), largest_terms(wave), largest_terms(beams)
+n_m, u_m, T_m = moments_of(uniform[0])
+mean_speed = sum(c * abs(v_) for c, v_ in zip(uniform[0], vs)) * dv / n_m
+k_, t_ = 1.0, 2.0
+turning = sum(c * cmath.exp(-1j * k_ * v_ * t_) for c, v_ in zip(uniform[0], vs)) * dv / n_m
+ok08 = t_u < 1e-12 and c_u < 1e-6 and t_w > 1e-2 and c_w < 1e-6 and t_b < 1e-12 and c_b > 1e-2
+ok08 &= close([n_m, u_m, T_m], [n0, u0, T0], 1e-6) and n_m * u_m > 0.4 and mean_speed > 0.8
+ok08 &= abs(turning - cmath.exp(-1j * k_ * u0 * t_) * math.exp(-k_ ** 2 * T0 * t_ ** 2 / 2)) < 1e-9
+say(ok08 and claims['SA08'].startswith('The uniform Maxwellian: constant density, temperature and mean velocity throughout the periodic spatial domain'),
+    'SA08, *The uniform Maxwellian: constant density, temperature and mean velocity throughout the periodic spatial domain, both collision and '
+    'transport terms vanishing.* Dead truth: it holds: on a periodic domain of 32 places and 401 velocities, the transport term v·∂f/∂x is 0 and the '
+    'collision term, BGK\'s M[f] − f, below 10⁻⁶; a density wave keeps the collision term at 0 and has a transport term, and two beams keep the '
+    'transport term at 0 and have a collision term, so both are 0 together only at the uniform Maxwellian. Euler\'s piece: a spatial wave e^(ikx) '
+    'streams as e^(ik(x − vt)), and over the Maxwellian its density turns and fades as e^(−ikut)·e^(−k²Tt²/2): only k = 0, the uniform, stays equal '
+    f'to itself. What it leaves out: each molecule streaming at its own velocity, a flux n·u = {n_m * u_m:.3f} through the domain and a mean speed '
+    f'of {mean_speed:.3f}')
+
+# SA09, Planck-family membership through expansion: U_r f(ν) = f(rν) and U_r P_T = P_(T/r)
+def planck(T_, nu):            # the occupation, h/k = 1
+    return 1 / math.expm1(nu / T_)
+
+
+nus = [0.05 * k for k in range(1, 401)]
+ok09 = all(max(abs(planck(T_, r_ * nu) - planck(T_ / r_, nu)) / planck(T_ / r_, nu) for nu in nus) < 1e-12
+           for T_ in (0.5, 1.0, 3.0) for r_ in (1.1, 2.0, 10.0))
+fine = [0.005 * k for k in range(1, 16001)]
+
+
+def energy(T_):
+    return sum(nu ** 3 * planck(T_, nu) for nu in fine) * 0.005
+
+
+ok09 &= abs(energy(2.0) / energy(1.0) - 16) < 1e-3 and abs(energy(1.0) - PI ** 4 / 15) < 1e-4
+say(ok09 and claims['SA09'].startswith('Planck-family membership of a spectrum through expansion, its temperature changing'),
+    'SA09, *Planck-family membership of a spectrum through expansion, its temperature changing: Ur f(ν) = f(rν) and Ur PT = P(T/r).* Dead truth: '
+    'it holds: P_T(rν) = P_(T/r)(ν) to 10⁻¹² at all temperatures and expansions tried. Euler\'s piece: the occupation 1/(e^(hν/kT) − 1) has ν and T '
+    'only as their ratio in the exponent, and an expansion scales both by 1/r: the family is equal to itself, its member changing. What it leaves '
+    'out: the temperature falling as T/r, each frequency lowered by r, and the energy density falling as r⁻⁴, 16-fold at r = 2')
+
+# SA10, the scattering family n_α(x) = 1/(e^(x+α) − 1), stationary under number-conserving scattering: the flux x⁴(n′ + n + n²) is 0
+def n_al(al, x_):
+    return 1 / math.expm1(x_ + al)
+
+
+xg = [0.1 * k for k in range(1, 101)]
+ok10, h_ = True, 1e-5
+for al in (0.0, 0.1, 1.0, 3.0):
+    for x_ in xg:
+        d_ = (n_al(al, x_ + h_) - n_al(al, x_ - h_)) / (2 * h_)
+        diffusion, recoil_induced = x_ ** 4 * d_, x_ ** 4 * (n_al(al, x_) + n_al(al, x_) ** 2)
+        ok10 &= abs(diffusion + recoil_induced) < 1e-6 * recoil_induced and diffusion < 0 < recoil_induced
+ok10 &= all(abs(-math.exp(-x_) + math.exp(-x_) + math.exp(-2 * x_)) > 1e-9 for x_ in xg)          # Wien's e^(−x): not stationary
+ok10 &= all(abs(-1 / x_ ** 2 + 1 / x_ + 1 / x_ ** 2) > 1e-9 for x_ in xg)                          # Rayleigh–Jeans's 1/x: not stationary
+ok10 &= n_al(-1.0, 0.5) < 0                                                                       # α below 0: a negative occupation
+say(ok10 and claims['SA10'].startswith('The scattering family nα(x) = 1/(exp(x + α) − 1), α ≥ 0, stationary under number-conserving scattering'),
+    'SA10, *The scattering family nα(x) = 1/(exp(x + α) − 1), α ≥ 0, stationary under number-conserving scattering, the Planck member at α = 0.* '
+    'Dead truth: it holds: by numbers the Kompaneets flux x⁴(n′ + n + n²) is 0 at all x tried and α 0, 0.1, 1 and 3; Wien\'s e^(−x) and '
+    'Rayleigh–Jeans\'s 1/x are not stationary, and an α below 0 gives a negative occupation. Euler\'s piece: the family is the exponential shifted, '
+    'e^(x + α), its own n′ = −n(1 + n). What it leaves out: the photons scattering on, the flux\'s two parts, diffusion x⁴n′ and recoil with induced '
+    'x⁴(n + n²), each not 0 at all x tried, cancelling')
+
+# NY28, the maintained chain F ⇌ X ⇌ W with equal rate constants: dx/dt = (f − x) + (w − x)
+ok28 = True
+for f_, w_ in ((1.0, 1.0), (2.0, 1.0), (0.5, 3.0)):
+    x_star = (f_ + w_) / 2
+    for x0 in (0.0, 1.0, 5.0):
+        t_, steps = 6.0, 60000
+        x_, h = x0, t_ / steps
+        for _ in range(steps):
+            x_ += h * ((f_ - x_) + (w_ - x_))
+        ok28 &= abs(x_ - (x_star + (x0 - x_star) * math.exp(-2 * t_))) < 1e-4
+ok28 &= abs((2.0 - 1.5) - 0.5) < 1e-15 and abs((1.5 - 1.0) - 0.5) < 1e-15
+say(ok28 and claims['NY28'].startswith('Constant internal X composition in the maintained chain F ⇌ X ⇌ W: x=(f+w)/2'),
+    'NY28, *Constant internal X composition in the maintained chain F ⇌ X ⇌ W: x=(f+w)/2 with f,w>0 fixed by the stated receiving.* Dead truth: '
+    'it holds, with the four rate constants equal: x reaches (f + w)/2 from all starts tried. Euler\'s piece: the approach is e^(−2t), real, no '
+    'turning. What it leaves out: with f other than w a current (f − w)/2 passing through X from F to W, 0.5 at f = 2, w = 1, from F to X and from X to W')
+
+# NY31, two molecules A ⇌ B with equal per-molecule constants: the counts of B, 0, 1 and 2
+kk = 1.0
+q31 = [[-2 * kk, kk, 0.0], [2 * kk, -2 * kk, 2 * kk], [0.0, kk, -2 * kk]]      # columns: from the counts 0, 1, 2
+s31 = stationary(q31)
+e31 = nonzero_eigs(q31)
+ok31 = close(s31, [0.25, 0.5, 0.25]) and abs(s31[0] * 2 * kk - s31[1] * kk) < 1e-12 and abs(s31[1] * kk - s31[2] * 2 * kk) < 1e-12
+ok31 &= all(abs(l.imag) < 1e-12 for l in e31) and sorted(round(l.real, 12) for l in e31) == [-4 * kk, -2 * kk]
+propensities = {0: (2 * kk, 0.0), 1: (kk, kk), 2: (0.0, 2 * kk)}                  # a count's forward and reverse propensities
+ok31 &= [c for c, (fw, rv) in propensities.items() if fw == rv] == [1]
+ok31 &= 'forward and reverse propensities are equal only when a count is 1, and each conversion takes 1 to 0 or 2' in x28
+say(ok31 and claims['NY31'].startswith('The law (1/4,1/2,1/4) on B-counts (0,1,2) in the two-molecule A ⇌ B account'),
+    'NY31, *The law (1/4,1/2,1/4) on B-counts (0,1,2) in the two-molecule A ⇌ B account, with equal positive per-molecule constants, remains '
+    'stationary and detailed-balanced.* Dead truth: it holds: the law is (1/4, 1/2, 1/4), balanced at both edges. Euler\'s piece: its modes are '
+    'e^(0t), e^(−2kt) and e^(−4kt), real; the law is the mode e^0 = 1. What it leaves out: each molecule converting both ways, 1/2 per unit time '
+    'each way between the counts 0 and 1 at k = 1; and, as the registry says, *forward and reverse propensities are equal only when a count is 1, and '
+    'each conversion takes 1 to 0 or 2*')
+
+# NY15, the uniform law on the five returned values A → B → C → D → E → A
+cyc5 = [[1.0 if i == (j + 1) % 5 else 0.0 for j in range(5)] for i in range(5)]
+u5 = [0.2] * 5
+traj = [[1.0, 0.0, 0.0, 0.0, 0.0]]
+for _ in range(10):
+    traj.append(apply(cyc5, traj[-1]))
+w5 = cmath.exp(2j * PI / 5)
+ok15 = close(apply(cyc5, u5), u5) and traj[5] == traj[0] and all(not close(traj[t], u5, 0.1) for t in range(11))
+for j in range(5):
+    vec = [w5 ** (-i * j) for i in range(5)]
+    ok15 &= max(abs(a - w5 ** j * b) for a, b in zip(apply(cyc5, vec), vec)) < 1e-12 and abs(abs(w5 ** j) - 1) < 1e-15
+phi = (1 + math.sqrt(5)) / 2
+ok15 &= abs(2 * math.cos(2 * PI / 5) - 1 / phi) < 1e-15 and abs(2 * math.cos(4 * PI / 5) + phi) < 1e-15
+say(ok15 and claims['NY15'].startswith('The uniform stationary law on the five complete returned values A→B→C→D→E→A'),
+    'NY15, *The uniform stationary law on the five complete returned values A→B→C→D→E→A, with the fixed receiving specified at the resolver.* '
+    'Dead truth: it holds: the uniform law is carried to itself. Euler\'s piece: the cycle\'s modes are the five turnings e^(2πij/5), all of size 1: '
+    'the uniform law is the turning of angle 0, and the other four turn with no end, their traces 2cos 72° = 1/φ and 2cos 144° = −φ; from one '
+    'value the law returns after five moments and never reaches the uniform law. What it leaves out: the circulation, each value carried to the '
+    'next at every moment, a current of 1/5 per moment around the cycle with no return flow')
+
+# NY16, two opposed-sign values exchanged, + to − and − to +
+two_values = True
+for p_ in [i / 10 for i in range(1, 11)]:
+    for q_ in [i / 10 for i in range(1, 11)]:
+        pi_ = [q_ / (p_ + q_), p_ / (p_ + q_)]
+        two_values &= close(apply([[1 - p_, q_], [p_, 1 - q_]], pi_), pi_) and abs(pi_[0] * p_ - pi_[1] * q_) < 1e-12
+ok16 = apply(flip, half) == half and two_values and math.cos(PI) == -1.0
+say(ok16 and claims['NY16'].startswith('Equal weights on the two exchanged opposed-sign values under empty receiving.'),
+    'NY16, *Equal weights on the two exchanged opposed-sign values under empty receiving. Stationarity and detailed balance select the same law on '
+    'this domain.* Dead truth: it holds: (1/2, 1/2) is carried to itself by the exchange, and on two values a stationary law is detailed-balanced at '
+    'all chains tried, so the two select one law. Euler\'s piece: the exchange is a sign times e^(iπ) = −1. What it leaves out: each value\'s sign '
+    'inverted at every moment')
+
+# NY17, A → B, B → A, X → B: the law (1/2, 1/2, 0)
+m17 = [[0.0, 1.0, 0.0], [1.0, 0.0, 1.0], [0.0, 0.0, 0.0]]             # columns: from A, B and X
+traj = [[0.0, 0.0, 1.0]]
+for _ in range(6):
+    traj.append(apply(m17, traj[-1]))
+ok17 = apply(m17, [0.5, 0.5, 0.0]) == [0.5, 0.5, 0.0]
+ok17 &= all(abs(det3([[m17[i][j] - (lam_ if i == j else 0.0) for j in range(3)] for i in range(3)])) < 1e-15 for lam_ in (1.0, -1.0, 0.0))
+ok17 &= abs(det3([[m17[i][j] - (1.0 if i == j else 0.0) for j in range(3)] for i in range(2)] + [[1.0, 1.0, 1.0]])) > 0.5     # one law alone
+ok17 &= traj[1] == [0.0, 1.0, 0.0] and all(traj[t] == ([1.0, 0.0, 0.0] if t % 2 == 0 else [0.0, 1.0, 0.0]) for t in range(2, 7))
+say(ok17 and claims['NY17'].startswith('Equal weights on the exchanged values A and B, zero on X'),
+    'NY17, *Equal weights on the exchanged values A and B, zero on X, with A→B, B→A and X→B under empty receiving.* Dead truth: it holds: '
+    '(1/2, 1/2, 0) is carried to itself, the one law so. Euler\'s piece: the modes are 1, −1 = e^(iπ) and 0. What it leaves out: A and B '
+    'exchanged at every moment, the law from X alternating (1, 0, 0) and (0, 1, 0) with no end and never reaching (1/2, 1/2, 0); X emptied '
+    'into B at once')
+
+# NY05, mutual recorded-surface agreement with a repeated common offering through a single noise, with Exhibit ONE's resolver
+def two_records(c, noise_at, noised, moments=8):
+    pa, pb = [('t', c)], [('t', c)]
+    records, surfaces = [], []
+    for m in range(moments):
+        arr = {'a': [('t', c)], 'b': [('t', c)]}
+        if m == noise_at:
+            arr[noised].append(('t', -c))
+        sa, pa = _1_now_existing(pa, arr['a'])
+        sb, pb = _1_now_existing(pb, arr['b'])
+        records.append(dict(pa)['t'] == dict(pb)['t'])
+        surfaces.append(dict(sa)['t'] == dict(sb)['t'])
+    return records, surfaces
+
+
+ok05 = True
+for c in (1, -1):
+    for noised in ('a', 'b'):
+        for at in range(1, 5):
+            rec, sur = two_records(c, at, noised)
+            ok05 &= rec == [m != at for m in range(8)] and sur == [m not in (at, at + 1) for m in range(8)]
+say(ok05 and claims['NY05'].startswith('Mutual recorded-surface agreement continues with the repeated common offering through every admitted single-noise arrival.'),
+    'NY05, *Mutual recorded-surface agreement continues with the repeated common offering through every admitted single-noise arrival.* Read with '
+    'Exhibit ONE\'s resolver: the records two selves\' priors, the surfaces their sharings, the common offering their own parity reaching both at '
+    'each moment, and a noise the other parity reaching one of them with it. Dead truth: it fails as stated: at the noise\'s own moment the noised '
+    'self inverts and the records disagree, agreeing again at the next moment by the common offering; the surfaces disagree for two moments. '
+    'Euler\'s piece: the noised self\'s parity turned by π, e^(iπ), and turned back by the next offering, e^(iπ)·e^(iπ) = 1. What it leaves out: '
+    'the renewal, each self staying only by its own parity reaching it at each moment')
+
+# the living side at the row of =, by Exhibit ONE's code: a same-existing only by renewal
+renewal = True
+for prior in (1, -1):
+    for k in range(4):
+        for arrivals in itertools.product((1, -1), repeat=k):
+            sharing, nxt_prior = _1_now_existing([('t', prior)], [('t', a_) for a_ in arrivals])
+            stays = k > 0 and all(a_ == prior for a_ in arrivals)
+            renewal &= (dict(nxt_prior)['t'], dict(sharing)['t']) == ((prior, 0) if stays else (-prior, -prior))
+say(renewal,
+    'the living side, Exhibit ONE\'s code, a self\'s moment at all its inputs, a prior + or − and up to three parities reaching it: it is '
+    'same-existing, its prior kept and its sharing 0, exactly when parities reach it and all are its own; otherwise it inverts, and a self no parity '
+    'reaches inverts at every moment. A same-existing is a renewal at each moment, its own parity reaching it, and the code keeps no store')
+
+
+def two_prime_universes(p, q, across=True):
+    r = {(('a', s_), 9): ('a', s_ % p + 1) for s_ in range(1, p + 1)}
+    r.update({(('b', s_), 9): ('b', s_ % q + 1) for s_ in range(1, q + 1)})
+    if across:
+        r[(('a', 1), 10)], r[(('b', 1), 10)] = ('b', 1), ('a', 1)
+    return r
+
+
+def parities(st, mes):
+    return tuple(dict(st[m_][0])['t'] for m_ in mes)
+
+
+rng = random.Random(17)
+pairs = [(2, 3), (2, 5), (2, 7), (2, 11), (3, 5), (3, 7), (3, 11), (3, 13), (5, 7), (5, 11)]
+only_two, by_length, with_2_itself, relation_kept, lengths_seen = True, True, True, True, 0
+kinds_at = {}
+for p, q in pairs:
+    mes = [('a', s_) for s_ in range(1, p + 1)] + [('b', s_) for s_ in range(1, q + 1)]
+    full, cut = two_prime_universes(p, q), two_prime_universes(p, q, False)
+    kinds = {}
+    for o in [tuple(rng.choice((1, -1)) for _ in mes) for _ in range(8)]:
+        st = {m_: ([('t', v_)], []) for m_, v_ in zip(mes, o)}
+        for _ in range(6 * (p + q) + 10):
+            st = _17_next_existing(st, full)
+        a1 = _17_next_existing(st, full)
+        a2 = _17_next_existing(a1, full)
+        if parities(a1, mes) != tuple(-v_ for v_ in parities(st, mes)) or parities(a2, mes) != parities(st, mes):
+            continue                                                      # an opening of one parity, with no two-moment turn
+        for start in (st, a1):
+            s0 = parities(start, mes)
+            for L in range(1, 2 * (p + q) + 1):
+                x_ = start
+                for _ in range(L):
+                    x_ = _17_next_existing(x_, cut)
+                hist = []
+                for t_ in range(L + 1, L + 10 * (p + q) + 1):
+                    x_ = _17_next_existing(x_, full)
+                    hist.append((t_, parities(x_, mes)))
+                tail = hist[-2 * (p + q):]
+                if all(tail[i_ + 1][1] == tuple(-v_ for v_ in tail[i_][1]) for i_ in range(len(tail) - 1)):
+                    t_, px = tail[-1]
+                    own = tuple(v_ * (-1) ** t_ for v_ in s0)
+                    kind = 'itself' if px == own else 'its own other-than' if px == tuple(-v_ for v_ in own) else 'other'
+                    relation_kept &= (px[0] == px[p]) == (s0[0] == s0[p])
+                else:
+                    kind = 'not back in its turn'
+                kinds.setdefault(L, set()).add(kind)
+                lengths_seen += 1
+    only_two &= all(v_ <= {'itself', 'its own other-than'} for v_ in kinds.values())
+    by_length &= all(len(v_) == 1 for v_ in kinds.values())
+    if p == 2:
+        with_2_itself &= all(v_ == {'itself'} for v_ in kinds.values())
+    kinds_at[(p, q)] = ''.join('i' if v_ == {'itself'} else 'o' if v_ == {'its own other-than'} else '?' for _, v_ in sorted(kinds.items()))
+ok_odd = all('o' in kinds_at[pq] and 'i' in kinds_at[pq] for pq in pairs if pq[0] > 2)
+say(only_two and by_length and with_2_itself and relation_kept and ok_odd and lengths_seen > 1000,
+    'the living side, Exhibit ONE\'s code, two prime universes bi-coupled me 1 with me 1, a partner\'s word of 30 November, 08:02, at v413lean, '
+    'weighed: from both moments of their two-moment turn, at openings tried of ' + ', '.join(f'{p}·{q}' for p, q in pairs) + ', the across released for 1 '
+    'to twice their number of mes moments and back: once back in its turn the society is itself or its own other-than, e^(iπ) times itself, and no '
+    'other; the length of the release alone decides which; with 2 in the pair it is itself at all lengths; and the relation of the two me 1s, the '
+    '0 and the 1, is kept either way. At 3·5: ' + kinds_at[(3, 5)].replace('i', '=').replace('o', '−') + ', lengths 1 to 16, = itself and − '
+    'its own other-than')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
