@@ -728,11 +728,17 @@ for _, b_ in blocks:
             seated.append((fixing.replace(' fixing ', ' fixed '), int(m_.group(2)), int(m_.group(3))))
 ours = [(u, int(a_.split('-')[0]), int(b2.split('-')[0])) for _, u, a_, b2, _ in TEN]
 differ = [(x, y) for x, y in zip(seated, ours) if x != y]
+older = sorted(re.sub(r'^Exhibit_[A-Z-]+_|_v\d+\w*\.md$', '', os.path.basename(f_)).replace('_', ' ')
+               for f_ in glob.glob(os.path.join(R, '*_v*.md')) if 'an observing fixing from behind' in bare(open(f_, encoding='utf-8').read()))
 say('Each conception of equilibria a self proposes fixes a changing unchangeable by one of ten ways' in x28
-    and len(seated) == 10 and differ == [(('an observing fixed from behind', 2, 10), ('a coming fixed from behind', 2, 10))],
+    and len(seated) == 10 and differ == [(('an observing fixed from behind', 2, 10), ('a coming fixed from behind', 2, 10))]
+    and 'a coming fixed from behind' in nn and 'an observing fixing from behind' not in nn
+    and older == ['Co-Chaining Logic Registry', 'Equilibria Registry', 'Natural Illustrating', 'Natural Philosophy', 'Natural Physics',
+                  'Resolving the Hard Problem Registry'],
     'the Equilibria Registry\'s ten are the ten at Euler, by Natural Naming 4.9\'s one seating, *Each conception of equilibria a self proposes '
     'fixes a changing unchangeable by one of ten ways*: nine word for word at their names, fixing for fixed; at 2 and 10 the registry\'s *an '
-    'observing fixing from behind*, where Natural Naming 4.9 has *a coming fixed from behind*, found for the managing')
+    'observing fixing from behind*, where Natural Naming 4.9 alone has *a coming fixed from behind*, v412pvnp\'s found; the older wording is '
+    f'at {len(older)} living files: ' + ', '.join(older))
 dirs_ok = ('A self\'s parity is the self\'s changing direction relative to a now-existing thing within the self\'s me.' in ni
            and '+ and − are two changing directions, and a 0 is a between of them.' in ni)
 grid = [k_ * 2 * PI / 96 for k_ in range(97)]
