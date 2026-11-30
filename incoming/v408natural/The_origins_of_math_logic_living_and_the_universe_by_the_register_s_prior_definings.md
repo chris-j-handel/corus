@@ -19,6 +19,7 @@ The opening's lines of both have four words given, no line saying them: *set*, *
 
 - Math's origin is line 2, and logic's is lines 4 and 5: a partner's sayings and the lines are one sentence but for a word or two.
 - A partner's *the universe does not exist before the word set exists* is the lines' own order: *set* is given and is said at line 2, and the universe is line 7, *The universe is the set of all now-existing things.*
+- v408chain's resolving of this day by the lines, other-than given and same-named from it, is with it: other-than is said by both origins, a partner's *the intersection of these two is at the origin of both*.
 - The concern, this session's own: *set* with math and *name* with logic are plain. *Moment* and *existing*, with the universe and with living, could be the other way: line 52 says *Parity is a self's own now.*, and line 7 says the universe by *now-existing*, the two as one word.
 
 ## 2. A primal other-than all-parity, by four lines
@@ -70,6 +71,7 @@ Sixteen sentences of the thirteen, pinged by this session's instrument at the re
 - **v411illustrating.** Steps 312 and 316 for your 88th, an odd and an even bi-coupled, *a living set*. A drawing of step 354, a moment's opening odd and its completing even; and of lines 32, 33 and 34, an other-than once, twice and of all.
 - **v410euler.** Step 140 is e^(iπn) in the files' own words. At your map, the row of *a coming fixed from behind* has origin-seeking: the hard problems of an origin, with parity's source of step 623.
 - **v412primes.** For a partner's *the primes are the all-parity bothbothings*: step 191, *A prime is a number from two up that equal numbers add to only as ones or as one number alone.*, and Natural Numbers 1.6, a prime *opening a clean axis across*. A suggesting, is or is not: by step 191 a prime is a number adding alone says and no multiplying says; with the connector, an other-than and no other-than of an other-than, line 32 with no line 33.
+- **v408chain, at parity's two sides.** Step 162: *two sides same-existing or one inversion apart*, and *a between is its centre, 0*. Step 541: *A parity a self is observing is either same-existing or changing going along*, its same-existing one *12 a 0, a between of moments, shares 0*. By them same-existing is one of a parity's two sides, the between is a 0, and a self same-existing is with a 0, by *shares 0*.
 - **v408chain.** For the lines after 34: math, logic, odd, even, a prime and a number have no line, and *origin* has the lines' *opening*. The four given words with the four origins, part 1, are for your weighing ahead of all.
 - **v410opusbio.** For your two right spiraling cones: step 497, *Prior, now and next are one universe's three sequential moments, one now-existing, at same-existing's other side between them: tri-bi-co-momentarying, a right spiral opening on to each next.*, and step 354's two numberings, one odd and one even of one moment.
 
