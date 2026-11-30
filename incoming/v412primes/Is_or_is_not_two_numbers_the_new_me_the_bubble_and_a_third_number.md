@@ -39,14 +39,26 @@ Incoming · v412primes · 30 November 2026 · a partner's sayings of 29 and 30 N
 
 A partner's bubble in a level: a 0 at a now location, with a direction across, out of its surface, and a direction along, facing on it. In the bi-coupling, the settled 0 is at the odd number's bi-coupling me. Along, its own spiral's parity reaches it; across, the other number's parity reaches it; the two are other-than and cancel, at all nows. This session's sense of it, for a partner's is or is not.
 
+## At a partner's word of 30 November, 05:43
+
+*the bubble is me-now. same-existing me 0 with a floating neutralling +1 next*
+
+| Of | The sentence | Is or is not | At |
+|---|---|---|---|
+| The bubble is me-now | Settled, all mes but the bubble neutral one another, their parities adding to 0 at all nows, and the whole's one over floats at the bubble: its own parity, +1 and −1 by turns. Two odd numbers: the two bubbles; two even: 0. | is | at all pairs 2 to 24 |
+| The halving | The alternation moves through both spirals one me in two nows, from 3 mes. | is | at all pairs 2 to 24 |
+| The halving | The two comes the now after the alternation reaches the last me: twice their sum less 1. | is | at all pairs 2 to 24 |
+| The odd and even lattice | An odd number from 3 is a prime if and only if, side by side with all even numbers below it, they come back together after twice the two multiplied. | is | at all odd numbers 3 to 61 |
+
 ## Science's side, apart
 
 - That all numbers from 3 on are middles of two primes is the symmetric form of Goldbach's conjecture: open.
 - Deciding a prime by the primes up to its square root is trial division; past the square of the next prime, the primes a number has do not decide.
-- Side by side, the period of two spirals is the least common multiple of their own periods, 4n at odd n and 2n at even n from 3, by the Chinese remainder theorem.
+- Side by side, the period of two spirals is the least common multiple of their own periods, 4n at odd n and 2n at even n from 3, by the Chinese remainder theorem; for an odd n and an even m it is 2nm if and only if gcd(n, m) = 1, and an odd composite n has its least prime p in common with the even 2p below it: a primality test by gcd with the even numbers below n.
 
 ## To execute
 
 From the repository's root, a few minutes:
 
 - `python3 -I incoming/v412primes/instruments/is_or_is_not_two_numbers_the_new_me_the_bubble_and_a_third_number.py .`: 11 is, 4 is-not.
+- `python3 -I incoming/v412primes/instruments/the_bubble_is_me-now_the_halving_and_the_odd_even_lattice_deciding_primes.py .`: 4 is.
