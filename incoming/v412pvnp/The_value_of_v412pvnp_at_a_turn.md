@@ -114,5 +114,5 @@ At a partner's asking of 29 November, through the managing: this session's metho
 
 ## Not laid
 
-- This session's transcript, pared.
+- This session's transcript, pared: its whole is in the set as a partner gave it, `The_transcript_of_v412pvnp_as_a_partner_gave_it.txt`, and a partner's sayings word for word.
 - The drawn search at 4 by 4 selves.
