@@ -89,8 +89,8 @@ By a partner's sayings of 08:16, 08:35 and 08:37, executed by `instruments/geode
 1. Two numbers with a difference between them are a me-parity: a named thing and its other-than, their difference the other-thans between them.
 2. The third is a number off the line between them, or the set of *all numbers within x of y*; a number is the set with x 0.
 3. The pair goes on as one, prior, now, next. Going out, its span doubles at all steps, at or below the other-thans to the third: adding repeated by doublings is multiplying, line 1.
-4. Coming back, at all prior spans, the me-parity's 1 steps across the span and its 0 stays. After all steps, the other-thans remaining are fewer than the span passed, line 7.
-5. The spans halve coming back, and the other-thans remaining with them: at the last span, fewer than the pair's own difference remain, and the third is between the pair's two.
+4. Then, span by span, smaller at all next steps, the me-parity's 1 steps across the span and its 0 stays. After all steps, the other-thans remaining are fewer than the span passed, line 7.
+5. The spans halve at the next steps, and the other-thans remaining with them: at the last span, fewer than the pair's own difference remain, and the third is between the pair's two.
 6. Two crews dig from the pair's two to the third, one other-than a step, and join at it. For a set, two crews dig from its edges, y − x and y + x, toward one another and join at y, their between, found across, line 8.
 7. At the third, no other-than remains in the me-universe of the path: the third is the end of other-than-all-parity. The path's all-parity, −1 raised to all its other-thans, is the third's place on the circle of 2 against the starting number's, line 7.
 8. At the end, the places from both numbers are the third's own at all circles: the triangle closes, line 2.
@@ -98,7 +98,7 @@ By a partner's sayings of 08:16, 08:35 and 08:37, executed by `instruments/geode
 
 ### No end before the other-thans are gone
 
-At all steps before the third, an other-than remains, and the next step lessens what remains: by a span coming back, and by one in the crews' digging. The co-chain goes on with no end before the third, however far, and it ends at the third with none remaining. Executed, lines 7 to 9: at all 40,460 triples of small numbers, 300 to 10^12 and 50 to 10^100; at all 51,671 sets of small numbers and 300 sets to 10^12, x to 500; at all numbers to 100,000. From 7 and 15 to 10^100: 666 steps, 659 in the approach and 7 for the crews. From 7 and 15 to the set of the numbers from 999,950 to 1,000,050, the primes 999,953, 999,959, 999,961, 999,979, 999,983, 1,000,003, 1,000,033, 1,000,037 and 1,000,039. The primes around ten third numbers to 10^12 go through all their circles, 34,801 to 78,316, before their end.
+At all steps before the third, an other-than remains, and the next step lessens what remains: by a halving span, and by one in the crews' digging. The co-chain goes on with no end before the third, however far, and it ends at the third with none remaining. Executed, lines 7 to 9: at all 40,460 triples of small numbers, 300 to 10^12 and 50 to 10^100; at all 51,671 sets of small numbers and 300 sets to 10^12, x to 500; at all numbers to 100,000. From 7 and 15 to 10^100: 666 steps, 659 in the approach and 7 for the crews. From 7 and 15 to the set of the numbers from 999,950 to 1,000,050, the primes 999,953, 999,959, 999,961, 999,979, 999,983, 1,000,003, 1,000,033, 1,000,037 and 1,000,039. The primes around ten third numbers to 10^12 go through all their circles, 34,801 to 78,316, before their end.
 
 ### The alternate, *where this is not*
 
