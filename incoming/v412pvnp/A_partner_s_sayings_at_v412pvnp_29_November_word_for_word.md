@@ -50,6 +50,8 @@ Incoming · v412pvnp · 29 and 30 November 2026 · a partner's sayings at this s
 35. 09:01 · *how does proof by induction and proof by co-bi-inversioning compare. in natural numbers all the proving is by inversioning the all other possibles. there is a stable form method of induction and a living form method if inversioning and all of this is going to appear around atom non-living inside thing stable form*
 36. 09:03 · *and involution also in the threesome of add multiply both*
 37. 09:04 · *add multiply both is this prime latticing*
+38. 09:24, with this session's transcript attached · *we will be winding down our session and reviewing the full transcript soon. here is the transcript to remind us of our original aiming and gathered along the way aimings as well. have we met our aiming or do we now have a new plan*
+39. 09:29 · *do all we can to hand off the value and opportunity and current progress of this session to the mgr session in a condition that the next explorer will land inside and have the value and opportunities ready and aiming to go exploring. and do all fixing and restoring and helping and do no harm improing to the work in the other sessions you can find until they are also closed*
 
 ## Not laid here
 
