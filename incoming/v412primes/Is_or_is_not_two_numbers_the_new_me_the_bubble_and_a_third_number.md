@@ -91,6 +91,8 @@ A partner's word of 30 November, 06:57, as said: *two universes of one parity th
 
 A partner's words of 07:05, as said: *moves is not natural naming. nothing is not natural naming. start with a naemd-now-existing-thing in a now-existing-universe of now-existing things. this is a named-thing and its own other-than-named-thing universe. answering the question asked is without an other-than-other-than-named thing the named thing has no orienting in its own universe*. The rows are re-said with orienting and spiralling.
 
+A partner's word of 07:13, as said: *13-next-discovering is the other-than-other-than-named thing. nothing reaches across the bi-coupling inside the bi-coupling universe*. Exhibit ONE's code, with it: bi-coupled, the two spirals are one society, one bi-coupling universe, all its selves going on together, 13-next-discovering, Exhibit ONE's *of one, each self going on*, a self's nexts discovered by 5-now-co-existing at its slots 6, 10 and 9. No me is across another in it. The bi-coupling me has two priors going on to it, one in its own spiral and one in the other, other-than one another: at it the orienting begins.
+
 The opening of a spiral with me 1 other-than the rest, used above, is this: a universe that has bi-coupled, its other-than received at its bi-coupling me.
 
 ## Science's side, apart
