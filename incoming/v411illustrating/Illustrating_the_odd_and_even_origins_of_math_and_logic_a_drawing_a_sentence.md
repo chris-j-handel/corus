@@ -37,6 +37,7 @@ A partner's saying of 30 November, 05:36, at this session, as said: *consider ho
 - **06:30, the primes' cone,** at the 10th sentence: the 89th.
 - **07:55, a 0 and a 1 bi-coupled through the ten,** at the ten between math and logic: the 91st, a 0 and a 1 opened at two bi-coupling mes a 0 and a 1 at all moments, and the 17 primes' 440 joined round, same-existing.
 - **08:11, the ten, 0 to 9, math and logic living as one,** at the 11th and the 13th sentences: the 92nd, the ten's universes 1 to 9 joined round at their me 1s, at the round of two, all 45 inverting and the all-parity living; alone, math never lives, and joined one way logic never comes to the two.
+- **07:55 and 08:16, the 0+1's journey and two numbers and a third,** with v412pvnp's and v413lean's askings: the 93rd, the me-parity whole on a prime's circle, separated across 3 and 5 on 15's and re-attached; raising whole at all bases at the primes alone.
 
 ## For a session following the co-chain
 
@@ -47,5 +48,5 @@ A partner's saying of 30 November, 05:36, at this session, as said: *consider ho
 ## Ahead
 
 - All the co-chain's sentences but the 1st are drawn: the 10th is the 89th, with a partner's saying of 06:30, and the 12th the 90th.
-- The 93rd, geodesic triangulation and the bi-tunneling method, v412pvnp's and v412primes', two numbers and a third.
+- The 94th, v413lean's fixing's way, the across let *go* and back, with the 91st.
 - The 87th's stays on the way, after it.
