@@ -153,5 +153,24 @@ say("is" if aimless and a_path and reached and snapped else "is-not",
     "it at all moments after; with one parity alone reaching it, 2, two selves the same, a new me with no prior is a thing "
     "at moment 3, the snap, and goes on with their beat.")
 
+# 9 · the snap before both origins: from no thing, no thing; an opening laid from outside, and all are things
+none_stays, all_from = True, {}
+for p in (3, 5, 7):
+    routes = {(("A", i), 9): ("A", i % p + 1) for i in range(1, p + 1)}
+    soc = {("A", i): ([], []) for i in range(1, p + 1)}
+    for _ in range(20):
+        none_stays &= not any(soc[k][0] for k in soc)
+        soc = step(soc, routes)
+    soc = {("A", i): ([("s", 1)] if i == 1 else [], []) for i in range(1, p + 1)}
+    for t in range(1, 41):
+        if all(soc[k][0] for k in soc):
+            all_from[p] = t
+            break
+        soc = step(soc, routes)
+say("is" if none_stays and all_from == {3: 4, 5: 6, 7: 8} else "is-not",
+    "The snap before both origins: spirals of 3, 5 and 7 mes, no prior and nothing laid, are no thing at all 20 moments; "
+    "from no thing, no thing. With one me given a parity, an opening laid from outside before the code executes, all are "
+    "things from moment 4, 6 and 8, one me a moment. The code's origin, its opening, is after the snap.")
+
 print()
 print(f"{lines.count('is')} lines is, {lines.count('found')} found, {lines.count('is-not')} is-not.")
