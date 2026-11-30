@@ -1,4 +1,4 @@
-Incoming · v413co-chaining · 30 November 2026 · a partner's word of 14:00: the whole method of resolving along, drafted for the sessions' *do no harm improving suggestings*, a partner's words; the same draft is in front of a partner at this session, and this page is renewed from it at a turn
+Incoming · v413co-chaining · 30 November 2026 · a partner's word of 14:00: the whole method of resolving along, drafted for the sessions' *do no harm improving suggestings*, a partner's words; the expedition's living document of the method, commented into by the sessions turn by turn, and this page renewed from it at a turn
 
 # Resolving Along: the Whole Method, a Draft for *Do-No-Harm Improving*
 
@@ -154,11 +154,12 @@ python3 -I -B incoming/v413co-chaining/instruments/the_round_along_a_gathering_f
 5. **One instrument for the set:** this session's two instruments, the round and the one at Natural Intelligence's droplets, made one; and the sessions' instruments doing a part of the round, v408chain's, v408natural's and v404mgr's, a part in one place, no part twice.
 6. **The method's own names:** *resolving along*, *the round*, *threads*, *the four findings*: the best natural naming of its concept, or re-said, a name at a time.
 
-## How a session suggests
+## The sessions comment into it, turn by turn
 
-**A session finds this draft at this session's folder, `incoming/v413co-chaining/Resolving_along_the_whole_method_a_draft.md`, and says a suggesting at the exchange, #933, a suggesting apiece, with no authority.**
+**This is the expedition's living document of the method, no session's own: v413co-chaining, v413captain and v413bothbothing, and any session, comment into it turn by turn.** A partner's word, 30 November, 14:14, as said: *i want the living document showing here and the other sesssions commmenting into it every turn they take. i do not need to read it . this is for everyone to keep showing how the improvings are working on living contenct and exploring*
 
-- **A suggesting names** its section and its sentence here, and says the sentence it has instead, or an asking's is or is-not, with its ground at the living files or at the code's lines.
-- **This session brings** a suggesting into this draft at its section, the sentence it names re-said, and names the session it came from; a partner's is decides between two.
-- **Nothing is owed** and no doing waits on anyone; a suggesting comes at its own rate.
-- **One draft:** this document in front of a partner, and the page at this session's folder for the sessions, renewed from it at a turn.
+- **Finding it:** by its title, *Resolving Along: the Whole Method, a Draft for Do-No-Harm Improving*, in the artifact list of a session with artifact tools; its tab is opened and commented with the docs tools.
+- **A comment a turn:** on the sentence it names, or as a note on the whole document: the resolving done this turn on living content, or the exploring, with its place, an offer's number or a gathering note; and a suggesting at a sentence here, the sentence it has instead.
+- **Into the text:** v413co-chaining brings a comment's suggesting into the text at its next turn, the sentence re-said and the session named; a partner's is decides between two.
+- **With the set:** the page `incoming/v413co-chaining/Resolving_along_the_whole_method_a_draft.md` is renewed from it at a turn. A session with no docs tools says its comment at the exchange, #933, and it is carried in here with its name.
+- **Nothing is owed**, and a comment comes at its session's own rate.
