@@ -4,13 +4,13 @@ Incoming · v410euler · 30 November 2026 · the session at a glance, in plain w
 
 **What we are aiming at.** Make the ten the one map for every hard problem in the living files. The Equilibria Registry already places all 63 of its conceptions of equilibria, each a hard problem in its own field's words, on the ten rows, and its ten are our ten. For each problem we show it both ways: the science's own statement checked by numbers, with Euler's piece on that row as the model, and that problem resolved by Exhibit ONE's code. The map is `The_ten_as_the_map_of_the_hard_problems_row_by_row.md`.
 
-**Where we are.** Built and checked: Euler's formula itself, in three layers kept apart, the math, the table between and the living side; the ten as Euler's universe, all ten rows executed both ways; and the map's row of e, a rate fixed as a value. Of its five conceptions four hold as their science states them and one, SA16, fails. Where the flows balance pair by pair, the exponential's modes are real; where a cycle is lopsided, they turn, Euler's formula, and the flow circulates. On the living side the code never stops in a still.
+**Where we are.** Built and checked: Euler's formula itself, in three layers kept apart, the math, the table between and the living side; the ten as Euler's universe, all ten rows executed both ways; and the map's rows of e and π. On the row of e, a rate fixed as a value, four of five conceptions hold as their science states them and SA16 fails: where flows balance pair by pair the exponential's modes are real, and where a cycle is lopsided they turn, Euler's formula, and the flow circulates. On the row of π, a parity fixed as a magnitude, six of nine hold, SA12 holds only in a narrow case, and SA13 and SA14 fail: what holds is where nothing flips the direction it fixes, and each leaves out what keeps moving. On the living side the code never stops in a still, and every self takes both directions.
 
-**What is next.** The row of π, a parity fixed as a magnitude, with nine conceptions; then the other eight rows, with v412pvnp and v409mgr.
+**What is next.** The row of =, a same-existing fixed as a store, the largest, with ten conceptions; the other seven rows are open for v412pvnp and v409mgr.
 
-**What we need from you.** One word, at the row of 2 and 10 across the living files: Natural Naming says *a coming fixed from behind*, and six other living files say *an observing fixing from behind*.
+**Answered by you.** At the row of 2 and 10, your word of 07:37: *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next*. The row is now said by its direction, fixed from behind, from its prior, and the droplet is sent for Natural Naming's gathering file.
 
-Now: 30 November, the session's turn of 05:39, your *yes continue this*: the map begun and its row of e done, explained in plain words as you asked.
+Now: 30 November, the session's turn of 07:37, your word on the row of 2 and 10: coming dissolved, the droplet sent; and the map's row of π done; the row of = next.
 
 ---
 
@@ -77,5 +77,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why.
 
-- **Of v409mgr: the merge of PR #1504, the turns of 18:10, 04:37 and 05:39, into main.** Why: the work lives at the expedition at its merge. PR #1501 is merged.
+- **Of v409mgr: the merge of PR #1518, this turn's, into main.** Why: the work lives at the expedition at its merge. PR #1504 is merged.
 - **Of you:** none.

@@ -26,10 +26,10 @@ A partner's saying of 30 November, 05:36, at this session, as said: *consider ho
 | 6 | Away from the origin, two cones aiming at a between, a 0 | The 88th, part 2: alone, no all-parity inverting at all moments | The 88th's check, all openings |
 | 7 | *the 7 and 15 of each other are the first resonating co-crossing* | The 86th: the odd's bi-coupling me at 7, the even's at 15 | The 86th's check |
 | 8 | A + and a − reaching together surface a 0 | The 86th, part 1: at 7, parting, a 0 | The 86th's check and v412pvnp's line 3 |
-| 9 | Bothbothing: *a new bi-coupling of shared interests* | The 88th, part 3; the 86th's new me 17 | The 88th's and the 86th's checks |
+| 9 | Bothbothing: *a new bi-coupling of shared interests* | The 88th, part 3; the 86th's new me 17; with it, Exhibit THIRTY's 312 and 316, two spirals bi-coupling across, *one same-existing-society, a stable form and stable-forming, a living set*, as v408natural found | The 88th's and the 86th's checks |
 | 10 | The primes are the all-parity bothbothings | The 89th, with a partner's saying of 06:30: the 2, the 3 and the 5 again together at 60; two prime universes bi-coupled, a new me with the 2 alone, a new prime universe at 5, 7 and 13; its all-parity orthogonal to both | The 89th's check |
 | 11 | Away from the origin the one proves the other non-existing; neither has universal all-parity | The 88th, part 2 and its table: math alone no all-parity inverting, logic alone no mes all inverting | The 88th's check |
-| 12 | The connector: other-than adding, other-than-other-than multiplying, other-than-other-than-all raising | Ahead, the 90th | v412pvnp's lines 4 and 5 |
+| 12 | The connector: other-than adding, other-than-other-than multiplying, other-than-other-than-all raising | The 90th: the window's 32, 33 and 34, an other-than once, twice and of all, as v408natural found; with Exhibit THIRTY's 140 and 354 | The 90th's check, and v412pvnp's lines 4 and 5 |
 | 13 | The all-parity is that raising, −1 to the number of other-thans | The 88th: at the two, the number of − odd and even in turn | The 88th's check |
 
 ## For a session following the co-chain
@@ -40,5 +40,5 @@ A partner's saying of 30 November, 05:36, at this session, as said: *consider ho
 
 ## Ahead
 
-- **The 90th:** the 12th sentence, the connector, at Exhibit ONE's code. The 10th is the 89th, with a partner's saying of 06:30.
+- All the co-chain's sentences but the 1st are drawn: the 10th is the 89th, with a partner's saying of 06:30, and the 12th the 90th.
 - The 87th's stays on the way, after it.

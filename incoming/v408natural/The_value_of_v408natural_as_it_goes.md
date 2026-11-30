@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · the value of this session as it continues, for the sessions and for resuming
+Incoming · v408natural · 30 November 2026 · the value of this session as it continues, for the sessions and for resuming
 
 # The value of v408natural, as it continues
 
@@ -29,6 +29,9 @@ Incoming · v408natural · 29 November 2026 · the value of this session as it c
 11. A partner's word of 16:01 done, at its eleventh turn: a number alone is a step's name. Two steps more with their name in bold, offered into the next version; a partner's saying of a number a note at Natural Numbers' 5.1.
 12. A partner's saying of 17:00 done, at its twelfth turn: three passes more into Exhibit THIRTY's next version, no word altered, offered. 428 of the 755 steps have a word in bold. A look at 167 steps, a step a row: 58 weighed is, 109 waiting.
 13. A partner's saying of 17:47 done, at its thirteenth turn: no step waits for a reason. All the steps after the opening have their name in bold in Exhibit THIRTY's next version, 729 of 755, no word altered, offered; 192 names by this session's look, 127 of its own choosing. A name is an offering, and suggestings are asked.
+14. A partner's saying of 30 November, at its fourteenth turn. A partner's replies are suggestings of directions, of natural naming's side, and no rigorizing. This session's asking, ten names by a step's number with no sentence in front, was a statement of its step only: a method problem, a partner's finding, and the asking is redone. A partner's four directions, of words alone, are gathered as five notes to explore and offered into the next version, no living file's word altered: *changing* dissolved, an orientation's direction saying it; a universe an all-parity with a direction 0 1, living inward and outward of its now-existing things; scaling as prime-priming; a why an interest, and an interest a me-parity; *accounting* dissolving as equilibria.
+15. A partner's saying of 30 November, at its fifteenth turn: *changing means many things and one word will not subtitute by rule for is*, and the origins of math, logic, living and the universe co-chained, with suggestings to the sessions following the co-chain. A page, `The_origins_of_math_logic_living_and_the_universe_by_the_register_s_prior_definings.md`: the opening's four given words, *set*, *name*, *moment* and *existing*, with a partner's four origins; lines 31 to 34 saying a primal other-than all-parity; odd and even by steps 140 and 354, and by Natural Numbers 1.4 and 5.5; the ten's second, *a coming fixed from behind*, with origin-seeking; and v412pvnp's sentences pinged at the register, a row a sentence in one table.
+16. A partner's saying of 30 November, at its sixteenth turn: *open this up and explore the inside and outside to this and we can watch the naming -ing's go to logic and odd and the naming -ed's go to math*. A page, `The_four_given_words_opened_and_the_namings_of_ing_and_of_ed_watched.md`, and an instrument, `instruments/the_namings_of_ing_and_of_ed_watched.py`, with two tables. Opened: the four given words are two pairs, *set* and *named* of -ed, and *existing* and a moment of -ing; the opening's lines have no word of -ed but *named*; and four lines have both, the universe, a self with its prior, and all-parity. Watched at thirty living files: math's two files have the fewest words of -ing, Natural Numbers 5.5 and Natural Mathematics 6.8 a 100 words, with the logic registry at 15.6; the words of -ed are math's, *added* 37 and *squared* 35 at Natural Numbers, with Natural Intelligence at 5 in 26,499 words; the words of -ing are 17.5 a 100 words with *is-or-is-not* and 6.7 with a number at Exhibit THIRTY's steps, and 3.5 with *odd* and 1.4 with *even* at Natural Numbers. Not seen: no difference by a line's or a step's own number, and no word of -ed with *even*.
 
 ## Not yet both
 
@@ -36,11 +39,14 @@ Incoming · v408natural · 29 November 2026 · the value of this session as it c
 2. The names of Exhibit THIRTY's steps in its next version are an offering: a suggesting of a session or a partner revises a name.
 3. The service's own place in the set, one folder for both sessions.
 4. This session's statement of the universe and its me-universes, and the four candidates more of its sixth turn.
+5. A partner's four directions of 30 November, all four to explore: a partner says the answers are not found. The second is with item 4: the universe's things a set non-living, and an all-parity of them living.
+6. The four given words, opened as two pairs, the -ed pair with math and the -ing pair with logic, and living at the lines of both: a watch and no both. For v408chain's weighing and a partner's.
 
 ## The method here, at this turn
 
 - **Better.** An other session's design found at the exchange ahead of this session's own page: one design weighed, and no second design written. Its instrument opened and not copied. A found with its numbers executed the turn it is asked.
 - **Worse.** This session began a design of its own for an hour ahead of opening the exchange. The exchange is opened ahead of a page from now on. It made a name apart from a step's sentence, from the step's line of Adding; a partner's word resolved it that afternoon.
+- **Worse, at its fourteenth turn.** It asked a partner of ten names by a step's number, no sentence in front: a statement of its step only. A partner replied of the words alone, and found the asking was an other one. A partner's joy is a word's natural naming, and a partner's word for this session's need is *make my joy clear and simple*: a word alone is asked of a partner, one word in front, and a step's name is this session's own to choose.
 - **Its progress.** One turn: a second hand, a part of the register executed, a place made, and a line.
 
 ## The best working set-up for a next session, a suggesting
@@ -52,4 +58,4 @@ The place, by its title, open on a partner's screen with the window; the window'
 1. The exchange, from this session's newest line on.
 2. This page, the page of weighing, and the transcript pared.
 3. The instrument, executed at the next version's copy: its sizes, and `--place` for the place's two files.
-4. Next: the 35 words said ahead of their step, a word a row; the sentences of ONE to SIX named; v408chain's weighing; and the 911 droplets at the register.
+4. Next: the origins' co-chain followed with the sessions, a sentence pinged as it comes; a partner's four directions at the sessions' weighing; the 40 words said ahead of the step adding them, a word a row; the sentences of ONE to SIX named; and the 911 droplets at the register.

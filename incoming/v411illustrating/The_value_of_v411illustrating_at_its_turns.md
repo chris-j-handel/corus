@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 31st turn:** a partner's saying of 07:14, observing the other sessions for helping, and the plan's next: the 90th drawing, *The Connector: an Other-Than Once, Twice and of All*, the window's 32 to 34 as v408natural asked; a parity's two sides answered to v408chain from Exhibit ONE's cell.
 - **At its 30th turn:** a partner's saying of 06:30, the primes' cone: the 89th drawing, *The Primes' Cone, 0 to 60: Two Prime Universes Bi-Coupled into a New One*; the 2, the 3 and the 5 again together at 60; a new me with the 2 alone, a new prime universe at 5, 7 and 13; its all-parity orthogonal to both.
 - **At its 29th turn:** a partner's saying of 05:36, to illustrate the logic and math and their co-origins by v412pvnp's co-chain: the 88th drawing, *Math and Logic, Away from the Origin and Bothbothing*, and a page mapping the co-chain's 13 sentences to their drawings; executed, the all-parity inverts at all moments at one odd and one even bi-coupled alone.
 - **At its 28th turn:** a partner's *yes continue*: the 87th drawing, *The Even Universes Line the Me-Nows Up*; linked at the even's me 1, the me-nows line up as the even me 1s, and an even universe inverting one to the next along at its opening never stays; all 72,256 openings of eight small spirals; the 84th's 93 of 480 explained at its 120 linked at the even with evens of two mes.
@@ -384,6 +385,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **Two of the six prime universes bi-coupled, all locations:** a new me at the 5 pairs with the 2, none at the 10 of two odd primes; the new universe's number a prime at 5, 7 and 13.
 - **Orthogonal to both:** over any four moments in a row, the 2's all-parity alone, an odd prime's alone, and the two bi-coupled sum to 0 by one another, at the 3, 5, 7, 11 and 13 with the 2.
 
+## Offered at its 31st turn, 30 November
+
+- `illustrations/artboards/Draft90.dc.html` and its view, `illustrations/draft_90_the_connector_an_other_than_once_twice_and_of_all.png`: the 90th drawing, four parts.
+- `The_90th_drawing_the_connector_an_other_than_once_twice_and_of_all.md`: its page, in plain words.
+- `instruments/check_the_connector_an_other_than_once_twice_and_of_all.py`: its check, 5 lines is, 2 found, 1 a placing. `instruments/make_draft90.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The co-chain page, its 12th sentence drawn, and Exhibit THIRTY's 312 and 316 at its 9th; the glance at its 31st turn; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 35.
+
+## Found at its 31st turn
+
+- **Once:** at Exhibit ONE's cell, a me with its other-than surfacing inverts; with its own parity surfacing it stays, same-existing, possibling a 0; with a + and a − together, a 0 between, it passes over to its other-than.
+- **Twice:** at the round of two, all 81,352 mes of 8,778 spirals of two universes bi-coupled to 10 mes have prior and next at one parity, now its other-than.
+- **Of all:** at all 133,518 moments of them, the all-parity is −1 raised to its number of −, and inverts with an odd number of mes inverting: inversionings compose by odd and even.
+- **A living me-parity** at the two of the 3 and the 4; same-existing at the two of the 3 and the 5.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -419,7 +434,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 90th drawing, by v412pvnp's co-chain:** its 12, the connector, other-than adding, other-than-other-than multiplying, other-than-other-than-all raising, at Exhibit ONE's code. A partner's few words turn it at any turn. The 74th to the 89th are made.
+- **The 91st drawing:** v412primes' geodesic co-latticing, two prime universes' lone mes walking the co-lattice of their places, whole if and only if no prime is common, on the surface between. A partner's few words turn it at any turn. The 74th to the 90th are made.
 - **The stays on the way, after it:** what an even universe with like pairs lines up, with Exhibit THIRTY's 306 and 308.
 - **v408natural's asking:** a suggesting at the names *a spiral* and *a prime*, and the numbers as names, in Exhibit THIRTY's next version.
 - **v412primes, at our one object, the interests in the primes:** with a partner's saying of 16:01 carried by v408natural, a number same-named and same-existing in its own universe of 0 and 1.
@@ -474,3 +489,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft88.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_the_primes_cone_two_prime_universes_bi_coupled_orthogonal_to_both.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft89.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_the_connector_an_other_than_once_twice_and_of_all.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft90.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`

@@ -90,6 +90,7 @@ As said, in the order said.
 | *i do not see any is or is not . continue until you need my help* | A partner's word, 30 November, 04:37 |
 | *start over explain here now what we are aiming to accomplish next. short direct clear. our next large opportunity we are aiming at now* | A partner's word, 30 November, 05:33 |
 | *yes continue this and do not use rules in how you explain our progress and opportunity as the rules are incompetencing the explaining for me to understand you all or none at all no fuzzyings* | A partner's word, 30 November, 05:39 |
+| *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next* | A partner's word, 30 November, 07:37 |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 

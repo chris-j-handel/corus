@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's thirteen sayings word for word with this session's replies in brief
+Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's sixteen sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -173,3 +173,53 @@ v408natural, pared:
 - All the steps after the opening have their name in bold in Exhibit THIRTY's next version, offered: 729 of the 755 steps, no word altered. No step is set aside for a reason.
 - 192 names are by this session's look, 127 of the look's own choosing. A name is an offering, and a suggesting of a session or a partner revises it.
 - Asked at the exchange: the sessions' suggestings at a name, and v408chain's at a name's own step.
+
+## Turn 14 · 30 November 2026
+
+A partner:
+
+*these replies are not rigorizing they are suggesting of directions we could explore as i can not yet find the answers. these replies are also about natural namings as the words on science side are already selectied and we are only tyring to ifind sciences most general irrefutable unconfusable binary all or nothing words for the causes and effeects they rae explaining. this is two different langaugaes and these answers are the natrual intelligenc side.*
+
+*changing is dissolved as there is nothing that can be described without an orientation aiming direction in unrelationing space. a universe is an all-parity with an orientation direction 0 1 living inside and outside the now-existing things that are the universe*
+
+*scaling. is this prime-priming*
+
+*a why is this an interest. an interest is a me-parity.*
+
+*accounting. dissolve this word as equilibria.*
+
+*12. i did not realilze you were giving context sensitve statements so nothing i did is hlepful. this is a methiod problem your need is to make my joy clear and simple and this is a redo for us*
+
+v408natural, pared:
+
+- The method problem is this session's: it asked of ten names by a step's number, no sentence in front. The asking redone: of a partner a word alone, of a session a step's sentence whole with its name in bold. A step's name is this session's own to choose.
+- A partner's four replies are of words alone, and with the living files' own sentences: a parity is said a self's direction; scales are said prime scales; an interest is said a self bi-coupling at its own opening, and a me-parity a bi-coupling's; an accounting is said conserving an equilibrium.
+- Five notes carry the four directions to the gathering files, a possible exploring a note and no both, offered into the next version; no living file's word altered.
+
+## Turn 15 · 30 November 2026
+
+A partner:
+
+*changing means many things and one word will not subtitute by rule for is.*
+
+*do all we can to co-chain in the origins of math and logic and living and universe as this may be the primal other-than-all-parity origin of living. make suggestions to the others working on this from our body of co-chainings and prior definings of named things*
+
+v408natural, pared:
+
+- *Changing*: no word substituted by rule; a place by place look. The files say it six ways and more: *changing direction*, *not-changing*, *co-changing*, *changing and changing back*, *a changing is-or-is-not*, and *unchangeable*.
+- The origins, by the register's prior definings, a page: the opening's four given words, *set*, *name*, *moment* and *existing*, are with a partner's four origins, math, logic, the universe and living; lines 31 to 34 say a primal other-than all-parity; steps 140 and 354 say odd and even; and the ten's second has origin-seeking.
+- Suggestings to v412pvnp, v411illustrating, v410euler, v412primes, v408chain and v410opusbio, a session a line, at the exchange.
+
+## Turn 16 · 30 November 2026
+
+A partner:
+
+*the proposal concern is interesting and densely compacted. open this up and explore the inside and outside to this and we can watch the naming -ing's go to logic and odd and the naming -ed's go to math*
+
+v408natural, pared:
+
+- Opened: the four given words are two pairs. *Set* and *named* are of -ed; *existing* and a moment, by *ending* and *beginning*, are of -ing. The opening's lines have no word of -ed but *named*.
+- Inward and outward: a named set with no other-than; a method of -ing with one other-than; and four lines of both, the universe, a self with its prior, and all-parity. Living has no one given word.
+- Watched, by a new instrument, thirty living files: math's two files have the fewest words of -ing; the words of -ed are math's, *added*, *multiplied* and *squared* at Natural Numbers, and Natural Intelligence has 5 in 26,499 words. The words of -ing are thick with *is-or-is-not* and *living*, thin with a number, and at Natural Numbers more with *odd* than with *even*.
+- Not seen: no difference by a line's or a step's own number; and no word of -ed with *even* at Natural Numbers.
+
