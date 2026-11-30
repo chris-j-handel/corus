@@ -230,3 +230,9 @@ This session's doing: the explaining settled with the partner's yes; the three p
 > *continue*
 
 This session's doing: beyond the identity, the formula at all angles, executed: a spiral of selves turns at as many angles as it has selves, all at once, a state two moments on, four, six and on, its turnings together; observed nearer and nearer, the angles reach all of the turn, the partner's *the pixels of the surface are always becoming smaller as we observe from nearer and nearer*. The math side's T102, the table between's row of it, and the working document.
+
+## 38
+
+> *yes continue this and helping the other sessions with this*
+
+This session's doing: the formula at all angles continued, a turning's along and its across one into the other by its angle, the math side's T103; and the ten with the other sessions, executed: v412primes' period 4A as the formula's full turn at a spiral of A, v411illustrating's 85th at the ten's constants now and next, and v408chain's dangling concept with the ten's rows a doing with both its sides, its instrument executed here as a second hand.

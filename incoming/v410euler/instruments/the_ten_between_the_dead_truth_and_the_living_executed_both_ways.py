@@ -40,7 +40,9 @@ sides: a line is of one side, and the between names the fixing.
     scales, nearer as two other-thans, 6 and 12 selves, and as threes, 9 and 27.
 10  Beyond the identity, the formula at all angles: at all openings of spirals of 3 to 9 selves, a state at all even
     moments is its spiral's n turnings at once, the exponential at pi + 2 pi j/n; nearer and nearer, the angles fill
-    the turn, 2 pi/n apart. The math side: T102.
+    the turn, 2 pi/n apart; a turning's along and across, one into the other by its angle. The math side: T102, T103.
+11  With the other sessions: v412primes' period 4A as the formula's full turn at a spiral of A; v411illustrating's
+    3 5 7 and 15 13 11 at the ten's names; v408chain's dangling concept, the ten's rows a doing with both its sides.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -388,5 +390,77 @@ say(gaps_ok,
     'observed nearer and nearer, three, nine, twenty-seven, eighty-one and two hundred forty-three selves: the angles 2π/n apart, and all angles tried within π/n of one of them: the turn\'s pixels smaller and smaller, a partner\'s *the pixels of the surface are always becoming smaller as we observe from nearer and nearer*')
 say(all(abs(exp(1j * t) - complex(math.cos(t), math.sin(t))) < 1e-12 for t in [x / 10 for x in range(-63, 64)]),
     'the dead truth, in the math side\'s own words: exp(iθ) = cos θ + i·sin θ at all angles tried, θ a real number, a size fixed on the clock (T57)')
+
+along_ok = True
+for n in range(3, 10):
+    for j in range(n):
+        th_j = math.pi + 2 * math.pi * j / n
+        vj = [cmath.exp(-2j * math.pi * j * s_ / n) for s_ in range(n)]
+        u = [z.real for z in vj]; w = [z.imag for z in vj]
+        mS = lambda x: tuple(-y for y in ((x[-1],) + tuple(x[:-1])))
+        along_ok &= all(abs(a - (math.cos(th_j) * b - math.sin(th_j) * c)) < 1e-12 for a, b, c in zip(mS(u), u, w))
+        along_ok &= all(abs(a - (math.sin(th_j) * b + math.cos(th_j) * c)) < 1e-12 for a, b, c in zip(mS(w), u, w))
+quarter_ok = True
+for n in (4, 8):
+    for j in (n // 4, 3 * n // 4):
+        vj = [cmath.exp(-2j * math.pi * j * s_ / n) for s_ in range(n)]
+        u = [z.real for z in vj]; w = [z.imag for z in vj]
+        mS = lambda x: tuple(-y for y in ((x[-1],) + tuple(x[:-1])))
+        for a0, b0 in itertools.product((1, -1), repeat=2):
+            a, b = a0, b0
+            for _ in range(4):
+                y = mS([a * p_ + b * q_ for p_, q_ in zip(u, w)])
+                na = sum(y_ * p_ for y_, p_ in zip(y, u)) / sum(p_ * p_ for p_ in u)
+                nb = sum(y_ * q_ for y_, q_ in zip(y, w)) / sum(q_ * q_ for q_ in w)
+                quarter_ok &= abs(abs(na) - 1) < 1e-12 and abs(abs(nb) - 1) < 1e-12 and (round(na) != a) + (round(nb) != b) == 1
+                a, b = round(na), round(nb)
+            quarter_ok &= (a, b) == (a0, b0)
+say(along_ok and quarter_ok,
+    'a turning\'s along and its across, two moments on: its along partly into its across and its across partly into its along, by its angle, '
+    'at all turnings of spirals of three to nine selves (T103); at a quarter turn wholly, at four and eight selves: a pair of parities, along and across, '
+    'changes one parity at a time and is a pair again the fourth time, Exhibit THIRTY\'s right spiral step, *one parity each step*')
+
+# ---- 11 ------------------------------------------------------------------------------------------------------------
+print('11 · With the other sessions, by a partner\'s word of 16:39, *helping the other sessions with this*:')
+x30 = bare(living('Exhibit_THIRTY_Co-Chaining_Logic_Registry'))
+step120 = 'a right spiral step, one parity each step, is i: i\'s square sign flip and i to the fourth a pair again.'
+negs = lambda p: tuple(None if x is None else -x for x in p)
+full_turn, i_at_A = True, True
+for A in (3, 5, 7, 9, 11, 13):
+    periods = set()
+    for o in itertools.product((1, -1), repeat=A):
+        pr, ps = spiral(o, 4 * A + 6)
+        full_turn &= all(pr[m + 4 * A] == pr[m] and ps[m + 4 * A] == ps[m] for m in range(1, 5))
+        full_turn &= all(pr[m + 2 * A] == neg(pr[m]) and ps[m + 2 * A] == negs(ps[m]) for m in range(1, 5))
+        k_ = min(k for k in range(1, 4 * A + 1) if all(pr[m + k] == pr[m] and ps[m + k] == ps[m] for m in range(1, 5)))
+        periods.add(k_)
+        if k_ == 4 * A:
+            i_at_A &= all((pr[m + A], ps[m + A]) not in ((pr[m], ps[m]), (neg(pr[m]), negs(ps[m]))) for m in range(1, 5))
+    full_turn &= max(periods) == 4 * A
+say(step120 in x30 and full_turn and i_at_A,
+    'to v412primes, at its period 4A, with Exhibit THIRTY\'s 120, at a right spiral step, *' + step120 + '* at all openings of spirals of A selves, '
+    'A odd from 3 to 13, the state 2A moments on is inverted, a sign flip, and 4A moments on a pair again; at the openings of period 4A, '
+    'the state A moments on is neither the state nor its inverse: A moments on is the i, the formula\'s −1 at 2A and its full turn at 4A')
+eight = re.search(r"Each name's first prefix is of an eight, ((?:[a-z]+ ){7}[a-z]+), with 1 to 8", bare(one_text))
+first = lambda k: eight.group(1).split()[(k - 1) % 8]
+now_of = {t[0]: int(t[2].split('-')[0]) for t in TEN}
+next_of = {t[0]: int(t[3].split('-')[0]) for t in TEN}
+consts = ('i', '0', 'the identity whole', 'π', 'e')
+say(eight is not None and eight.group(1) == 'co bi co bi co bi tri bi'
+    and [first(k) for k in (3, 5, 7)] == ['co', 'co', 'tri'] and [first(k) for k in (15, 13, 11)] == ['tri', 'co', 'co']
+    and [now_of[c] for c in consts] == [3, 5, 5, 7, 7] and [next_of[c] for c in consts] == [11, 13, 13, 15, 15]
+    and all(first(k) == first(k + 8) for k in (3, 5, 7)) and [(first(k), first(18 - k)) for k in (3, 7)] == [('co', 'tri'), ('tri', 'co')]
+    and [k for k in (3, 5, 7) if 18 - k == k + 8] == [5],
+    'to v411illustrating, at its 85th, a partner\'s *3 5 7 is co-co-tri and 15 13 11 is tri-co-co*, by Exhibit ONE\'s eight, '
+    '*co bi co bi co bi tri bi*: at the ten, 3, 5 and 7 are the now names of i, of 0 and the identity whole, and of π and e, and 11, 13 and 15 '
+    'their next names; eight apart, 3 with 11, 5 with 13 and 7 with 15, a co with a co and a tri with a tri; in the saying\'s order, 15 13 11, '
+    'paired about 9, the two together 18, as v412pvnp\'s three primes, 3 with 15 and 7 with 11, a co with a tri; the two meet at 5 and 13, the rows of 0 and the identity whole')
+say(now_of['e'] == now_of['π'] == 7 and next_of['i'] == 11 and first(7) == 'tri' and first(11) == 'co',
+    'to v411illustrating, at the saying\'s *7-11 is the bothbothing between*: at the ten, 7 is the now name of e and of π, a tri, '
+    'and 11 the next name of i, a co: the formula\'s three, e, i and π, at the between\'s two ends')
+say('Each of ten unchangeables has one name: a changing, and an unchangeable fixing it.' in nn
+    and all(len(u.split(' fixed ')) == 2 and all(u.split(' fixed ')) for _, u, *_ in TEN),
+    'to v408chain, at a partner\'s finding of a dangling concept: all ten rows say a doing with both its sides, the fixing of what, '
+    'a changing, and as what, by Natural Naming 4.9, *a changing, and an unchangeable fixing it*')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
