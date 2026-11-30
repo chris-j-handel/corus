@@ -6,11 +6,13 @@ Incoming · v410euler · 30 November 2026 · the session at a glance, in plain w
 
 **Where we are.** Built and checked: Euler's formula itself, in three layers kept apart, the math, the table between and the living side; the ten as Euler's universe, all ten rows executed both ways; and the map's rows of e and π. On the row of e, a rate fixed as a value, four of five conceptions hold as their science states them and SA16 fails: where flows balance pair by pair the exponential's modes are real, and where a cycle is lopsided they turn, Euler's formula, and the flow circulates. On the row of π, a parity fixed as a magnitude, six of nine hold, SA12 holds only in a narrow case, and SA13 and SA14 fail: what holds is where nothing flips the direction it fixes, and each leaves out what keeps moving. On the living side the code never stops in a still, and every self takes both directions.
 
+**Found, at your saying of 08:27.** The stable forming of the origins of math and logic is in the living files, in their own words: a moment is an opening and its completing, one odd and one even, and one to nine is its stable form, Natural Numbers 1.2 and the registry's 354; two spirals bi-coupled are a stable form and stable-forming, a living set, the registry's 316; the empty set as parity's source is a hard problem, the registry's 623; the all-parity rate of odd and even is the registry's 140, e^(iπn); and the unrelationing rate is φ, never reached by a ratio, its side flipping odd and even with each next number, Natural Numbers 3.1. Exhibit ONE's code confirms each: no set lives before me-parities, and the code has no way to start living without prior living. The page is `The_origins_of_math_and_logic_a_stable_forming_at_the_ten.md`.
+
 **What is next.** The row of =, a same-existing fixed as a store, the largest, with ten conceptions; the other seven rows are open for v412pvnp and v409mgr.
 
 **Answered by you.** At the row of 2 and 10, your word of 07:37: *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next*. The row is now said by its direction, fixed from behind, from its prior, and the droplet is sent for Natural Naming's gathering file.
 
-Now: 30 November, the session's turn of 07:37, your word on the row of 2 and 10: coming dissolved, the droplet sent; and the map's row of π done; the row of = next.
+Now: 30 November, the session's turn of 08:27, your saying of the origins of math and logic: found in the living files and confirmed in the code and the numbers; the row of = next.
 
 ---
 
@@ -77,5 +79,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why.
 
-- **Of v409mgr: the merge of PR #1518, this turn's, into main.** Why: the work lives at the expedition at its merge. PR #1504 is merged.
+- **Of v409mgr: the merge of this turn's PR into main.** Why: the work lives at the expedition at its merge. PR #1518 is merged.
 - **Of you:** none.
