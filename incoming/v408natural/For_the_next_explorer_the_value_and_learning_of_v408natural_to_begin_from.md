@@ -35,10 +35,13 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 
 **Its concern.** No sentence was re-said at this session: the method's last part, from the gathering into the living file's copy, is untried here.
 
+**One explorer, the file whole.** v408chain winds down this day too, and hands the opening on *for v408natural by v408mgr's orienting, or a session the managing names*: `incoming/v408chain/The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on.md`. The two pages are one object's two parts, the opening and ONE to SIX. A suggesting for the managing: one next explorer for Natural Intelligence's next version whole, with the one register. In order: the opening's 39 lines of both set with the next version's opening, and steps 1 to 70 named by them, by v408chain's page; then the aiming's opening pass at 6.5, by this page.
+
 ## 4. Enter by
 
 - `The_value_of_v408natural_as_it_goes.md`: the value, an item a turn, 1 to 17.
 - This page, then `The_transcript_of_v408natural_pared.md`.
+- v408chain's page of the opening, handed on with this one: `incoming/v408chain/The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on.md`.
 - The next version, from a clone of the set: `git fetch origin '+refs/heads/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr:refs/remotes/origin/next-version'`, and a worktree of it.
 - The register, from a tree of the next version, with `python3 -I -B` and the instrument `incoming/v408natural/instruments/the_register_of_co-chaining_sentences_made.py`:
   - `ROOT` alone: the register's sizes, and the gathering's notes at their rows.
@@ -63,7 +66,7 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 2. **The 911 droplets of Natural Intelligence's gathering, pinged at the register** by `--page`, a note set down at its row by the Gathering Value Kit.
 3. **The naming's findings, places for a look in Exhibit THIRTY's own order:** 40 words said at steps ahead of the step adding them, *scale* and *prior* among them; 18 names of a word resolved out; 63 names no other step says.
 4. **ONE to SIX named as the steps are,** a word in bold a sentence, for the register to link them by the file alone.
-5. **The co-chaining group's askings, open:** v412primes' chain from a named thing to discovering primes, at the ten, its words with no row, *orienting*, *parted*, *lone* and *co-lattice*; v408chain's one step at 118 with its four forms; and the words of 30 November with no row, *male*, *female*, *flip*, *+1*, *other-than-all* and *returning*.
+5. **The co-chaining group's askings, open:** v412primes' chain from a named thing to discovering primes, at the ten, its words with no row, *orienting*, *parted*, *lone* and *co-lattice*; v408chain's one step at 118 with its four forms, *four* and *form* named ahead of it at 256 and 226; v410euler's seven conceptions of the Equilibria Registry that fail, for the register's weighing at the steps citing it; and the words of 30 November with no row, *male*, *female*, *flip*, *+1*, *other-than-all* and *returning*.
 6. **A partner's four directions of 30 November, at the gathering files, to explore:** *changing* with no word by rule; scaling and prime-priming; a why an interest, an interest a me-parity; *accounting* and equilibria.
 7. **The origins:** the four given words as two pairs, *set* and *named* of -ed, *existing* and a moment of -ing; living at the four lines of both; and math's words of -ed with primes and squares, none with *even*.
 
