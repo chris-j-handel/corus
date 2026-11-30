@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""The sessions' hand-offs indexed by kind: the parts of a session's pages for a next session, for resuming, of value at
+its wrap and at a glance, by their headings word for word, gathered under the kinds a partner named at the winding down
+(the aim; the plans and next; opportunities; concerns; incoherings and what is open) and the kinds a next explorer reads
+by (to enter by; the value; the method). A heading is under all the kinds its words have; a heading with none is under
+Other parts. A heading is a session's own words, and its place is its file and line.
+usage: python3 the_hand-offs_indexed_by_kind_made.py SET OUT_MD
+SET: a copy of the set at origin/main. The sessions are the living ones of The_sessions_now_in_plain_words.csv, the
+managing apart."""
+import subprocess, re, sys, os, csv
+R, OUT = sys.argv[1], sys.argv[2]
+HERE = os.path.dirname(os.path.abspath(__file__))
+def git(*a): return subprocess.run(['git', '-C', R] + list(a), capture_output=True, text=True).stdout
+KINDS = [
+ ('The aim, met or not', r'\baims?\b|aiming'),
+ ('The plans and next', r'new plan|\bnext\b|continue|resum|goes on|ready to go|to execute'),
+ ('Opportunities', r'opportunit'),
+ ('Concerns, askings and needs', r'concern|asking|\bneeds?\b'),
+ ('Incoherings and what is open', r'incoher|\bopen\b|not done|not met'),
+ ('To enter by, the current progress, and places', r'enter|places|land|arriving|in short|for a partner dropping in|progress|^now$|^prior|at a turn|last look|its prior to its break|twentieth turn'),
+ ('The value', r'value|\bdone\b|\bfound|things of value|settled'),
+ ('The method, its learning and a working set-up', r'method|learning|set-up|\bchecks\b|instruments|executing|workspace|the window'),
+ ("Science's side, apart", r'science'),
+ ('With the other sessions and the managing', r'other sessions|the sessions|managing|^offers$'),
+]
+PAGES = r'/(For_the_next|For_a_next|Resuming_|The_value_of_.*_at_its_wrap|A_glance_at_|The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on)'
+plain = [r['session'] for r in csv.DictReader(open(os.path.join(HERE, '..', 'The_sessions_now_in_plain_words.csv'), encoding='utf-8'))
+         if r['living or prior'] == 'living' and r['session'] != 'v409mgr']
+found = {k: [] for k, _ in KINDS}; other = []; pages = {}
+for s in plain:
+    fs = [f for f in git('ls-tree', '--name-only', 'origin/main', f'incoming/{s}/').split('\n') if re.search(PAGES, f)]
+    pages[s] = fs
+    for f in fs:
+        for i, l in enumerate(git('show', f'origin/main:{f}').split('\n'), 1):
+            m = re.match(r'^#{2,3} (.+)$', l)
+            if not m: continue
+            h = m.group(1).strip(); hit = False
+            for k, pat in KINDS:
+                if re.search(pat, h, re.I): found[k].append((s, h, f, i)); hit = True
+            if not hit: other.append((s, h, f, i))
+L = ['Incoming · v409mgr · 30 November 2026 · the sessions\' hand-offs indexed by kind, made by an instrument', '',
+     '# The sessions\' hand-offs, indexed by kind', '',
+     '*Made by `instruments/the_hand-offs_indexed_by_kind_made.py` from the set. A heading is a session\'s own words, in italics, with its file and line; a heading is under all the kinds its words have. No word here has authority.*', '',
+     '## The pages indexed', '']
+for s in plain:
+    L.append(f'- **{s}**: ' + ('; '.join(f'`{f}`' for f in pages[s]) if pages[s] else 'none yet'))
+for k, _ in KINDS + [('Other parts', None)]:
+    rows = found[k] if k != 'Other parts' else other
+    L += ['', f'## {k}', '']
+    for s, h, f, i in rows:
+        L.append(f'- **{s}** · *{h}* · `{f}`, line {i}')
+    if not rows: L.append('- none')
+open(OUT, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+print(sum(len(v) for v in found.values()), 'places under the kinds,', len(other), 'other parts,', sum(len(v) for v in pages.values()), 'pages')
