@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's eleven sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's twelve sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -149,3 +149,15 @@ v408natural, pared:
 - A number alone is a step's name: is. Two steps more, 114 and 115, have their number in bold, offered into the next version. 46 number-named steps are same-named sentences, with the same-named draw.
 - A partner's saying is a note at Natural Numbers' 5.1, at its sentence of all twos one two.
 - The same-named sentences wait for v408chain's weighing of a same-named step: with a bold at them its instrument has their name as their own, with no link to the step naming it.
+
+## Turn 12 · 29 November 2026
+
+A partner:
+
+*advance our learning into the next version in any bi folding order that is do no harm improving in passes of improving you can choose and others can continue suggesting and the path and next will be same-existing*
+
+v408natural, pared:
+
+- Three passes more into Exhibit THIRTY's next version, no word altered, offered: the same-named names with a step ahead in bold; a name at the step whose line of Adding adds it; and the names weighed is at this session's look of 167 steps. 247 lines with two marks of bold more; 428 of the 755 steps have a word in bold.
+- Waiting, 301 steps, a step with its reason: 132 same-named sentences, for the opening's lines entering; 109 at the look; 51 for a re-saying; 9 by the ten.
+- v408chain's instrument with the passes in has fewer steps with no name, and *scale* and four numbers as said ahead of their step: the naming's findings, found by both.
