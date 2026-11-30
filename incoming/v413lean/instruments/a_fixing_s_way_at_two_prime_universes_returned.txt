@@ -1,0 +1,23 @@
+1. One round, all openings:
+   2·3: 32 openings; 1 round of two moments for all but 2, the 2 of one parity, all + and all −
+   2·5: 128 openings; 1 round of two moments for all but 2, the 2 of one parity, all + and all −
+   2·7: 512 openings; 1 round of two moments for all but 2, the 2 of one parity, all + and all −
+   3·5: 256 openings; 1 round of two moments for all but 2, the 2 of one parity, all + and all −
+   3·7: 1024 openings; 1 round of two moments for all but 2, the 2 of one parity, all + and all −
+   5·7: 4096 openings; 1 round of two moments for all but 2, the 2 of one parity, all + and all −
+2. Let go for k moments, k = 1 to 60, and back together:
+   2·3: the 0 and the 1 back together at all lengths: is | itself at lengths 1 to 60 | its own other-than at lengths none | neither: none | the new me missing in the let-go at lengths 2 to 60
+   2·5: the 0 and the 1 back together at all lengths: is | itself at lengths 1 to 60 | its own other-than at lengths none | neither: none | the new me missing in the let-go at lengths 2 to 60
+   2·7: the 0 and the 1 back together at all lengths: is | itself at lengths 1 to 60 | its own other-than at lengths none | neither: none | the new me missing in the let-go at lengths 2 to 60
+   2·11: the 0 and the 1 back together at all lengths: is | itself at lengths 1 to 60 | its own other-than at lengths none | neither: none | the new me missing in the let-go at lengths 2 to 60
+   2·13: the 0 and the 1 back together at all lengths: is | itself at lengths 1 to 60 | its own other-than at lengths none | neither: none | the new me missing in the let-go at lengths 2 to 60
+   3·5: the 0 and the 1 back together at all lengths: is | itself at lengths 7 to 20, 31 to 36, 51 to 60 | its own other-than at lengths 1 to 6, 21 to 30, 37 to 50 | neither: none
+   3·7: the 0 and the 1 back together at all lengths: is | itself at lengths 15 to 24, 43 to 56 | its own other-than at lengths 1 to 14, 25 to 42, 57 to 60 | neither: none
+   3·11: the 0 and the 1 back together at all lengths: is | itself at lengths 19 to 44 | its own other-than at lengths 1 to 18, 45 to 60 | neither: none
+   3·13: the 0 and the 1 back together at all lengths: is | itself at lengths 27 to 48 | its own other-than at lengths 1 to 26, 49 to 60 | neither: none
+   5·7: the 0 and the 1 back together at all lengths: is | itself at lengths 11 to 20, 43 to 56 | its own other-than at lengths 1 to 10, 21 to 42, 57 to 60 | neither: none
+   5·11: the 0 and the 1 back together at all lengths: is | itself at lengths 23 to 40 | its own other-than at lengths 1 to 22, 41 to 60 | neither: none
+   5·13: the 0 and the 1 back together at all lengths: is | itself at lengths 27 to 52 | its own other-than at lengths 1 to 26, 53 to 60 | neither: none
+   7·11: the 0 and the 1 back together at all lengths: is | itself at lengths 15 to 44 | its own other-than at lengths 1 to 14, 45 to 60 | neither: none
+   7·13: the 0 and the 1 back together at all lengths: is | itself at lengths 15 to 52 | its own other-than at lengths 1 to 14, 53 to 60 | neither: none
+   11·13: the 0 and the 1 back together at all lengths: is | itself at lengths 23 to 44 | its own other-than at lengths 1 to 22, 45 to 60 | neither: none

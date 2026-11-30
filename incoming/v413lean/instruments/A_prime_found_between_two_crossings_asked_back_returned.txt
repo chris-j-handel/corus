@@ -1,0 +1,14 @@
+A_prime_found_between_two_crossings_asked_back.lean:15:2: error(nested.lean.propRecLargeElim): Tactic `cases` failed with a nested error:
+Tactic `induction` failed: recursor `Exists.casesOn` can only eliminate into `Prop`
+
+motive : (∃ p, 10 < p ∧ p < 15 ∧ isPrime p = true) → Sort ?u.4
+h_1 : (p : Nat) → (h : 10 < p ∧ p < 15 ∧ isPrime p = true) → motive ⋯
+x✝ : ∃ p, 10 < p ∧ p < 15 ∧ isPrime p = true
+⊢ motive x✝ after processing
+  _
+the dependent pattern matcher can solve the following kinds of equations
+- <var> = <term> and <term> = <var>
+- <term> = <term> where the terms are definitionally equal
+- <constructor> = <constructor>, examples: List.cons x xs = List.cons y ys, and List.cons x xs = List.nil
+A_prime_found_between_two_crossings_asked_back.lean:19:0: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Classical.choose', which is 'noncomputable'
+exit 1
