@@ -44,6 +44,7 @@ Pared of a site's name. A partner's local times.
 - 08:53: *consider how to contribute to the success of this plan in pvnp session. still keeping pvnp inside this . consider a lean proving that math does not survive the existing of logic and logic does not survive the existing of math. this is flow state flow and state flow state accouning for the competency without any method of discovering the competency. bothbothing math and logic is the only method of a universe existing where both math stable form and logical progressing are possible in same-existing things. this may be very small sequences of other-thans showing all of this as a tiny problem at the origin of science that emanates all the other-thans as hard prolbems rather than more orthogonal co-intelligencing sources for the collectively inteligent surface of now*
 - 09:09: *the now-existing universe of all now-existing things contains no intelligence or comptency or method of same-existing inside it.* (said as this session's reply was stopped, and given again with the transcript)
 - 09:14: *we will be winding down our session and reviewing the full transcript soon. here is the transcript to remind us of our original aiming and gathered along the way aimings as well. have we met our aiming or do we now have a new plan*
+- 09:29: *do all we can to hand off the value and opportunity and current progress of this session to the mgr session in a condition that the next explorer will land inside and have the value and opportunities ready and aiming to go exploring. and do all fixing and restoring and helping and do no harm improing to the work in the other sessions you can find until they are also closed*
 
 ## What this session takes from them for its replies
 
@@ -204,4 +205,4 @@ The aim, a partner's of 29 November, 12:59: *we are aiming the natural 1-17 reso
 
 ## Next
 
-The new plan above, carried by `Resuming_v413lean.md` for a next session, and offered to the pvnp session at the exchange.
+The new plan above, carried by `Resuming_v413lean.md` and by `For_the_next_explorer_the_value_and_learning_of_v413lean_to_begin_from.md` for the session after this one, handed to the managing, and offered to the pvnp session at the exchange. A second hand at the sessions' open offers, by a partner's word of 09:29: `A_second_hand_at_the_sessions_open_offers_at_v413lean_s_wind_down.md`.

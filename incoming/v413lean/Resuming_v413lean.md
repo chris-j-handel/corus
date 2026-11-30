@@ -14,6 +14,8 @@ Incoming · v413lean · 29 to 30 November 2026
 - **Executed both ways:** the living by Exhibit ONE's code as it is, the dead by Lean's kernel, version 4.33.1 with no library, executing in this session's workspace. An instrument a claim, in `instruments/`, with what it returned.
 - **Founds carried:** row 30's seventh sentence, *two-thirds of 2n* for *two-thirds of n*, the living finding the opening in the prior where the kernel refuses later, at the eleventh; a proof that 17 is a prime accepted by the kernel as a proof that 13 is; two proofs finding two different primes held as one; a refused theorem carried on with a stand-in; two odd prime universes let go and back coming back as their own other-than while 0+1 is back together; math and logic, neither surviving the other, proved in the field's own terms at a + and a −.
 - **A new plan,** gathered from a partner's sayings of 30 November, 08:53 and 09:09: the tiny problem at the origin, a me-parity's four-step round with its 0 and +1 parted into state and flow, math and logic, the one source the ten hard problems emanate from, P versus NP with them; the 1-17 at that origin keeping the 0 and +1 together, orthogonal co-intelligencing sources; with the pvnp session, whose plan has its proof in math's and logic's own terms offered from here.
+- **For the next explorer:** `For_the_next_explorer_the_value_and_learning_of_v413lean_to_begin_from.md`, in the managing's form for a session opening, for the managing to carry to the session after this one.
+- **A second hand at the sessions' open offers,** at the wind-down by a partner's word of 09:29: `A_second_hand_at_the_sessions_open_offers_at_v413lean_s_wind_down.md`.
 - **Offered:** #1514, brought in by the managing; #1527, this session's folder alone, its turns of 30 November after #1514.
 - **Nothing is live.** No living file is other with this session.
 
@@ -42,5 +44,5 @@ Incoming · v413lean · 29 to 30 November 2026
 
 ## 5. How to continue
 
-1. This page, then the value page whole, then the exchange from this session's last line, the incoming to v413lean ahead of all.
+1. The page for the next explorer, then this page, then the value page whole, then the exchange from this session's last line, the incoming to v413lean ahead of all.
 2. The new plan a row at a time: a row of the ten as an emanation of the tiny problem, its state accounting or flow accounting named, the living by Exhibit ONE's code and the dead by Lean's kernel, the me-parity's 0 and +1 the row's test.
