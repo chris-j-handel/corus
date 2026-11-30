@@ -1,0 +1,36 @@
+python3 -I incoming/v413bothbothing/instruments/the_subtitles_of_a_page_executed.py incoming/v413bothbothing/From_nothing_math_and_logic_alternating_and_bi-folding_scientific_explaining_and_equilibria_breaking.md
+The page: From_nothing_math_and_logic_alternating_and_bi-folding_scientific_explaining_and_equilibria_breaking.md
+  0. Nothing arriving, before 1.
+      nand is · python naming is
+  1. Math arriving alone.
+      nand is · python naming is
+  2. Logic arriving alone.
+      nand is · python naming is
+  3. Math and logic arriving together.
+      nand is · python naming is
+  A moment is one of these four: math arriving or not, and logic arriving or not.
+      nand is · python naming is
+  Not one of the four, alone, gets to 5.
+      nand is · python naming is
+  Alternating and bi-folding gets to 5: 0, 1, 2, 3, then folding back, 5 and 4, to the origin again, and again.
+      nand is · python naming is
+  Scientific explaining holds true and false as the only two different things.
+      nand is · python naming is
+  True and false fix a moment as one of the four: math true or false, and logic true or false.
+      nand is · python naming is
+  Fixed, not one of the four gets to 5.
+      nand is · python naming is
+  So scientific explaining, fixing a moment, holds no getting to 5.
+      nand is · python naming is
+  An equilibrium is one of the four held, unchanging.
+      nand is · python naming is
+  Nothing held is a still; math or logic held alone is one turning and the other still; math and logic held together is one relation, unchanging.
+      nand is · python naming is
+  Held, not one of the four gets to 5.
+      nand is · python naming is
+  So equilibria break as existing: existing goes on, alternating and bi-folding, to 5 and again.
+      nand is · python naming is
+  the python naming's self entering beside Exhibit ONE's 1-now-existing, all eight inputs: is
+15 lines
+is
+exit 0
