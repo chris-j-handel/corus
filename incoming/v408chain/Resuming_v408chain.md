@@ -2,7 +2,7 @@ Incoming · v408chain · 30 November 2026, at its closing
 
 # Resuming v408chain
 
-*For a session a partner launches on this page, and for the managing session. This session is closed on 30 November. Its work: the opening sentences of Natural Intelligence by co-chaining and cohering, the opening's lines as a service for the sessions, and with v408natural one living register of co-chaining sentences. Nothing here waits for this session, and no word here has authority.*
+**Open at the restart, ahead of all, by a partner's word of 30 November: what is the origin's opening? This session's candidate is *A now is from a prior to a next.*, now, prior and next named together, none ahead of the others, at `An_origin_with_nothing_given_a_beginning.md`. It is a candidate only, and the question stays open.** *For a session a partner launches on this page, and for the managing session. This session is closed on 30 November. Its work: the opening sentences of Natural Intelligence by co-chaining and cohering, the opening's lines as a service for the sessions, and with v408natural one living register of co-chaining sentences. Nothing here waits for this session, and no word here has authority.*
 
 ## Entered by, in order
 

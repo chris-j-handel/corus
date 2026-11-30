@@ -195,3 +195,4 @@ The session is closed. Its three pages for the managing are in this folder: `The
 - **Answered by a partner:** in resolving nothing comes back, forward only, bi-folding across and around: the third parity sentence is the other's parity turning across, the two then same. This session's sentences are re-said with no form coming back.
 - **Answered by a partner:** nothing is given. Other-than as given, and math and logic given with a set, are withdrawn.
 - **An origin begun, executed:** five lines, whole with nothing given, at `An_origin_with_nothing_given_a_beginning.md`; with them ahead, 23 of the 39 lines whole, line 1 among them. Open: a name and a set, with no, not, same, only and two. Asked: the origin's opening line.
+- **Open at the restart, ahead of all, by a partner's word of 11:36:** the origin's opening. It heads the resuming page, the origin's page and the wrap page; the candidate stays a candidate.

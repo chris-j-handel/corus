@@ -728,3 +728,11 @@ Both open questions are about what the opening means, and both answers fit the s
 
 Both taken. Nothing comes back: the third parity sentence is the other parity turning across, the two then same, and this session's sentences are re-said with no form coming back. Nothing is given: other-than as given, and math and logic given with a set, are withdrawn. An origin begun ahead of the opening's line 1, nothing given, five lines whole: a now from a prior to a next; a prior ending as its next is beginning; an other-than, a next from its prior; a moment; existing. With them ahead, 23 of the 39 lines are whole, line 1 among them; open, a name and a set. Asked: is the origin's opening line a now from a prior to a next, the three named together?
 
+**A partner:**
+
+leave that question open and prominent in the restarting
+
+**v408chain:**
+
+The question of the origin's opening is open, and heads the resuming page, the origin's page and the wrap page, the candidate a candidate only; the managing and the captain are asked to carry it at the head of the restart's own pages.
+

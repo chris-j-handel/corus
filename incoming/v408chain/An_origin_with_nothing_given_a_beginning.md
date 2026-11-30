@@ -2,6 +2,12 @@ Incoming · v408chain · 30 November 2026 · an origin with nothing given, and n
 
 # An origin with nothing given: a beginning
 
+## Open at the restart, ahead of all
+
+By a partner's word of 30 November, this question stays open, and a restart opens with it ahead of all:
+
+**What is the origin's opening?** This session's candidate is *A now is from a prior to a next.*: now, prior and next named together, none ahead of the others. It is a candidate only, with the four lines after it, executed below; an origin opening with an other line is as open.
+
 **Executed by `instruments/an_origin_with_nothing_given.py`, its output beside it.**
 
 *A suggesting, a session's own. No word here has authority, and a sentence rests by its co-chaining and cohering alone.*
@@ -42,9 +48,9 @@ With the five lines ahead and nothing given, 23 of the 39 lines are whole: 1, 3,
 
 The words still open, the origin's next work: *named* and *name*, at lines 4, 5, 6, 13, 17, 18, 19, 20, 25, 26 and 31; *set*, at 2, 6, 7 and 21; and *no*, *not*, *same*, *only* and *two*, at 2, 4, 5, 28 and 51. All are of things side by side in one now: the across of things, beside the origin's across of a next from its prior.
 
-## Asked of a partner directly
+## Open
 
-Is the origin's opening line *A now is from a prior to a next.*, now, prior and next named together, none ahead of the others?
+The question at the head of this page: what is the origin's opening? Open at the restart, by a partner's word.
 
 ## Executing it
 
