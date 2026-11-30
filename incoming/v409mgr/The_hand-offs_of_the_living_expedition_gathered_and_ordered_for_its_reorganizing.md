@@ -16,7 +16,7 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs at the windin
 
 ## 2. The hand-offs, side by side
 
-All the sessions' offers to 30 November, 10:34, are in the set, each gone through apart and brought in. All eight working sessions handed off by 10:15, and laid more of their hand-offs by their own offers to 10:26. A session's first page to enter by is named first.
+All the sessions' offers to 30 November, 10:38, are in the set, each gone through apart and brought in. All eight working sessions handed off by 10:15, and laid more of their hand-offs by their own offers to 10:36. A session's first page to enter by is named first.
 
 | Session | Its aim, met or not, in its words | Its new plan or next, in its words | Its pages to enter by |
 |---|---|---|---|
@@ -42,10 +42,10 @@ All the sessions' plans, opportunities, concerns, incoherings, methods and place
 
 ## 4. A closing in the set, a session a row
 
-`The_winding_down_of_the_sessions.csv`, in this folder, made by `instruments/the_winding_down_of_the_sessions_made.py`, is the parts the closings in the set have had, at each living session: a page for a next session, a page for resuming, a page of value, a partner's sayings word for word, the whole conversation as a partner gave it, a copy of its working documents, its notes for the gathering files placed, and its offers brought in. On 30 November at 10:34, not yet in the set:
+`The_winding_down_of_the_sessions.csv`, in this folder, made by `instruments/the_winding_down_of_the_sessions_made.py`, is the parts the closings in the set have had, at each living session: a page for a next session, a page for resuming, a page of value, a partner's sayings word for word, the whole conversation as a partner gave it, a copy of its working documents, its notes for the gathering files placed, and its offers brought in. On 30 November at 10:38, not yet in the set:
 
-- **The whole conversation as a partner gave it,** at v413lean, v410opusbio, v408chain and v408natural. v412primes, v410euler, v411illustrating and v412pvnp have laid theirs, with no link and no account name in them, as v411illustrating checked at all eleven full transcripts in the set.
-- **A copy of a working document,** at v410opusbio, its window of Natural Biology; at v412primes, the primes workbook's newer sheets. The documents themselves are whole in a partner's account. v408chain has laid its window's copy, and v408natural and v410euler theirs.
+- **The whole conversation as a partner gave it,** at v413lean, v408chain and v408natural. v412primes, v410euler, v411illustrating, v412pvnp and v410opusbio have laid theirs, with no link and no account name in them, as v411illustrating checked at the eleven full transcripts in the set at 10:25, and the managing at the newer two.
+- **A copy of a working document,** at v412primes, the primes workbook's newer sheets. v410opusbio has laid a record of its window of Natural Biology, no copy: its tabs, the places of their words in the set, and its fourteen suggestions open, word for word. The documents themselves are whole in a partner's account. v408chain has laid its window's copy, and v408natural and v410euler theirs.
 
 ## 5. A partner's alone
 
