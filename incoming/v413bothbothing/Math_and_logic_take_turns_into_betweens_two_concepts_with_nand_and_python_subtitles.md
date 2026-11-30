@@ -1,5 +1,7 @@
 Incoming · v413bothbothing · 30 November 2026 · a partner's two consecutive concepts, other-than science, said simply, with nand and python subtitles
 
+*Withdrawn by a partner's word of 30 November, 13:01, as said: none of that is natural naming and explaining from nothing to something existing now. Brought in at 13:00, a minute before the word. Said again from nothing at `From_nothing_math_and_logic_alternating_and_bi-folding_scientific_explaining_and_equilibria_breaking.md`, in this folder.*
+
 # Math and logic take turns into betweens
 
 **Two concepts, one and then the other: math and logic co-exist only by taking turns into betweens; and an explaining with true and false alone holds no living. A sentence is one concept. Under it, hidden until opened, the sentence in nand alone, and under that the sentence in python naming. Every subtitle executes.**
