@@ -40,7 +40,7 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's word of 09:25
 
 ### 6.5, *Generational chain*
 
-- **At** *And vault stands empty…*, one droplet: **Breaks as re-said; re-said anew.** Its bothbothing has the vault *empty of anything a self forms and stores*; observed, an oocyte forms and stores maternal messenger RNAs and proteins for the early divisions, until the zygote's own genome opens, the maternal-to-zygotic transition. Re-said: *the vault stores nothing for its own going on: it carries what it inherits, and its mother's stored messages for its next, going on unbroken as the germline's same-existing.*
+- **At** *And vault stands empty…*, one droplet: **Coheres, re-said with v412primes' executing.** Its bothbothing has the vault *empty of anything a self forms and stores*; observed, an oocyte has maternal messenger RNAs and proteins for the early divisions, until the zygote's own genome opens, the maternal-to-zygotic transition. v412primes' executing: *carrying with nothing stored*, a parted universe carrying its place by its own going on. Re-said: *the vault stores nothing: it carries what it inherits and its mother's messages for its next, same-existing, going on unbroken as the germline's same-existing.*
 
 ### 8.1, *Hard problems at biology*: the colony
 
@@ -53,3 +53,42 @@ Incoming · v410opusbio · 30 November 2026 · by a partner's word of 09:25
 ### 10.4, *Deep-math yield, toward the prime ladder*
 
 - **At** *The prime-ladder of holds-still…*, two droplets: **One concern by its two sides; to the Droplets pile as still-possibling, until each rung's selves are numbered.** Its word *fixed-still* for *holds-still*, by Natural Naming 2.4; its rungs name substrates and number no selves, and *a number alone joins nothing*, the file's own saying.
+
+## Weighed with the second hands, 30 November
+
+- **5.5, two spirals:** v412primes' executing, a lone universe parted after any number of nows bi-coupled, its place going on the same: is. v413lean's one-way across, a wall one way, a candidate with it: `incoming/v413lean/instruments/a_one_way_across_between_two_spirals.py`.
+- **1.3:** v412primes' executing, *no self apart, and no beat laid on them*, coheres with its note.
+- **6.5:** re-said with v412primes' executing, at its note.
+- **This session's pages:** gone through apart by v412primes, v412pvnp and v413lean, nothing found that harms.
+
+## Ready next, at the next version's copy
+
+The managing places notes into the next version's copy, the branch `working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr`: 436 droplets, 150 explainings, 228 possible explorings, 58 possible incoherings; the 48 quoted sentences each in the living file now; the same four sentences quoted twice. Four droplets past main's copy, to go through, found by v412pvnp: at the head, *Nothing comes again in nature…*; at 5.1, *Co and bi are terms relative to a self alone…*; at 8.1, *Knife stays honest…*; at 10.5, *DNA as stable form…*; and 5.5's species exploring re-said.
+
+The 39 possible incoherings still to go through, by section, at their opening words:
+
+- **the head:** *And caution, so this is not vocabulary, a paragraph's…*; *Nothing comes again in nature, and no going back…*
+- **1.4:** *A genome is an artifact of prior living, a…*
+- **2.2:** *This is resolving's own shape: morality goes to a…*
+- **3.1:** *Cardiolipin's four chains assemble environment rotor requires, twenty-five cardiolipins…*; *Living is metabolic beating…*; *A cell is its engine: a cycle over carbon…*
+- **3.4:** *settle, waver and snap with tip, amplification pattern-matching which…*
+- **3.6:** *Seating of genetic code on a prime ladder (protein-fold…*
+- **4.5:** *A whole living self has them as waking, resting…*
+- **4.7:** *Cell below replicative-threshold prime has active telomerase, a +1…*; *Copying is autorecursioning…*
+- **5.1:** *New self starts with a unique invisible same-existing, so…*
+- **5.2:** *Next regime is always already inward — visible transformation…*; *A chrysalis is resolving beating: a caterpillar has its…*; *Arthropods and chordates have one same geometry — crustacean's…*
+- **5.5:** *Body cells and germ cells are one same-existing-society: its…*
+- **6.1:** *Where a coupling derangs rather than sustains, it is…*; *Devil facial tumour brings its host population toward extinction…*
+- **6.2:** *Excitation and inhibition are two-way summing to bounding-zeroing…*
+- **7.2:** *Ageing is that sway coming round again with a…*
+- **7.4:** *Decay is couplings dissolving, one at a time, while…*; *A same-existing-society is a self with its own grain…*
+- **7.5:** *Zero distance between shedder and ingester is landing, and…*; *What a self emanates with its bound is stable…*
+- **7.6:** *So going across that matters is scale-between and not…*; *One grain down involution no longer applies, a between…*
+- **7.7:** *So restoration is going across resuming, and not accumulation…*; *Which is why accumulation shows everywhere together…*
+- **7.8:** *So outer living form, skin, plant, seed, is the…*
+- **8.1:** *Knife stays honest: a field's own history is a…*
+- **9.5:** *One same genome stands everywhere within body, any standing…*
+- **10.1:** *A math pattern-match, coupling across: a +1 in neither…*; *Possibling (read, not cohering): seating of code and organism…*
+- **the Droplets pile:** *The retrovirus item says in human embryos three to…*; *Non-living is a scale, the scale outward of a…*; *The opening's…*; *Reading is an observer's, and a set-aside's reading backward…*; *Each sentence at 3.1, 3.5, 4.4, 5.1, 6.1, 7.5…*
+
+Then the 228 possible explorings and the 150 explainings, a part a turn. The instrument, against the next version's copy: `python3 -I incoming/v410opusbio/instruments/natural_biology_gathering_file_health.py <the next version's root>`.

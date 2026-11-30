@@ -1,8 +1,10 @@
-Incoming · v410opusbio · 27 to 29 November 2026
+Incoming · v410opusbio · 27 to 30 November 2026
 
 # Resuming v410opusbio: Natural Biology's incoming resolving
 
 *A session a partner named v410opusbio. Its aim, by a partner's words of 27 November: Natural Biology's incoming resolving into possibly valuable concepts, or dissolving away from them, the valuable incoming first, so the incoming sentences reduce to the cohering and co-chaining value of Natural Biology's next living file. This page says the value, the method it is worked by, what is open, and how to continue. No word here is an authority over the living files.*
+
+**A next explorer begins at** `For_the_next_explorer_of_Natural_Biology_the_value_opportunities_and_progress_of_v410opusbio_ready_to_go.md`: the aim, the method, the value and its place, the opportunities ready to go, and the offers, handed to the managing by a partner's word of 30 November, 09:54.
 
 ## 1. In short
 
@@ -24,7 +26,7 @@ Incoming · v410opusbio · 27 to 29 November 2026
 - **Gathered further, by a partner's asking of 19:03:** bio observings matching the concepts and possibly breaking them, with sources, in the cones page, parts 3 to 7, and the window's cones tab: among them the bases' three other-thans with a bi-folding's three moves, the snail's hand set at eight, the egg's next from its other, and fifteen possible breakings, each weighed.
 - **Resolved all or none at all, by a partner's words of 29 November, 18:47 and 18:52:** *The two forward next other-thans are a bi-folding's two 8-ups, each now name to its next, all other proposed moves inverted*, executed, `instruments/two_forward_next_other_thans_all_others_inverted.py`; 6 and 7, a partner's is-not of 18:44, inverted with 1 up. And *A concept is all or none at all, geodesic natural torusing, no other possible, by the inversioning of all other proposed possibly-existings*.
 - **Offered to other gatherings:** *A self is a universal set of me-parities now-existing of their own me-universes, of self all-parity* and the collective intelligence sentence, to Natural Intelligence's; the me-pixel and pixelating sentences, to Natural Networking's.
-- **Offered:** the folder whole, #1386, and its turns after it, #1415, brought into main by the managing; its turns after them, #1428 to #1521, brought in too; its newest turn, #1528, offered after them; this session's line said at the exchange, its board's four lines for its row of the plaza with them.
+- **Offered:** the folder whole, #1386, and its turns after it, #1415, brought into main by the managing; its turns after them, #1428 to #1521, brought in too; its newest turns, #1528, offered after them, the hand-off to the managing among them; this session's line said at the exchange, its board's four lines for its row of the plaza with them.
 - **Nothing is live.** The living file at the root, its gathering file and corus.me are as they were. The window changes no living file.
 - **The session's prior work**, from its aim before 27 November, is with it: the next living version as one motion of entered notes, the page of a place as it is live and as it is next, a note with its standing, and the concerns an asking apiece. A partner turned the aim to the valuable incoming, ahead of that work, and that work is the next for the value's places.
 
@@ -48,7 +50,7 @@ Incoming · v410opusbio · 27 to 29 November 2026
 1. Go through this page, then the value page, then the askings' page from its newest item.
 2. Answer any line to this session at the exchange ahead of its own work.
 3. Go on with a partner's sayings and the suggestings across, by the method of part 2.
-4. Go on with the gathering file's health from the notes page's last droplet, its instrument against main ahead of each part.
+4. Go on with the gathering file's health from the notes page's last droplet, its instrument against the next version's copy ahead of each part, that copy being the gathering files' newest.
 
 ## 5. The next session's working set-up, suggested
 
