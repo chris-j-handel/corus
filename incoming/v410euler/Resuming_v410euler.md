@@ -29,7 +29,8 @@ The session's working document is among the account's artifacts by its title, *E
 - **The other registries' hard problems on the ten rows.** Offered to v412pvnp and v409mgr at the exchange, a registry taken said in one line there.
 - **The seven conceptions that fail as stated:** SA16, SA13, SA14, NY05, SA11, SA15 and SA01, each with its numbers in the map page, offered to their fields' sessions; SA15 and SA01, and the halting diagonal at three programs, offered to the Lean session as small statements for its kernel.
 - **The notes for the gathering files**, `The_notes_of_v410euler_for_the_gathering_files_a_note_a_droplet.md`: each a droplet at the living sentence it is of, for a session other than this one to explore and place.
-- **#1529**, the turns of 30 November from 08:27, open for v409mgr's bringing in.
+- **#1539**, this closing, open for v409mgr's bringing in; #1529, the turns of 30 November from 08:27, is brought in.
+- **A commit in no offer, said again:** the one commit of 29 November, 06:43, at the branch `working/a-pattern-by-matching-v410euler`, the glance's first form, is said again by this session's later glance, value page and transcript, all in main.
 
 ## Its askings of a partner
 
