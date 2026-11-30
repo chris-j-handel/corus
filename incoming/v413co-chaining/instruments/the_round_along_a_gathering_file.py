@@ -6,8 +6,9 @@ Use, from the set's root, at a tree of the next version:
     python3 -I -B incoming/v413co-chaining/instruments/the_round_along_a_gathering_file.py ROOT TITLE --sentence "A sentence." [--at N.N]
 TITLE is a gathering file's name, as gathering-value/TITLE.md: Natural_Physics for one.
 
-A note's round ahead of its living file's surface is the ten values at writing scale, Exhibit TWENTY-FOUR's
-5.1, a note passing through all ten. Its pieces as executed here are rules, a rule dissolving to its value:
+A note's round ahead of its living file's surface passes it through ten; which ten is open for both partners' is,
+this folder's draft of the method. One ten is the values at writing scale, Exhibit TWENTY-FOUR's 5.1, and this
+instrument's pieces are rules, a rule dissolving to its value at it:
   the stay        co-chaining: its words given by sentences ahead of its place: its living file's own rows, a
                   section's sentences a row apiece, and the opening's lines of both, v408chain's; a note word for
                   word a living sentence is the same thing once.
