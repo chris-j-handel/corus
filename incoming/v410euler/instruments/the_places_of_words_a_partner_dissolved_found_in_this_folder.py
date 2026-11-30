@@ -8,6 +8,7 @@ A partner's sayings, as said, each found at the session that carries it:
   29 November, 12:01, to all the sessions, as v412primes carries it: *is a round 1-17. there are no rounds in resolving as now never returns*
   30 November, 07:14, at v412primes, its first two sentences: *moves is not natural naming. nothing is not natural naming.*
   30 November, 07:37, at this session: *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next*
+  30 November, 11:25, at v408chain, its first part, as v408chain's pared transcript has it: *1 in resolving nothing ever comes back. prior now next forward only bi-folding across and around*
 With them, a cohering re-saying placed at the gathering files, as v412pvnp carries it: *a thing at a form it had is at a next, a later moment, its prior as it was*.
 
 Four families of words, a family a row: a coming again or a coming back, *again*, *back* and *return* with its forms; a
