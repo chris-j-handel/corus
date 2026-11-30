@@ -32,6 +32,11 @@ A partner's saying of 30 November, 05:36, at this session, as said: *consider ho
 | 12 | The connector: other-than adding, other-than-other-than multiplying, other-than-other-than-all raising | The 90th: the window's 32, 33 and 34, an other-than once, twice and of all, as v408natural found; with Exhibit THIRTY's 140 and 354 | The 90th's check, and v412pvnp's lines 4 and 5 |
 | 13 | The all-parity is that raising, −1 to the number of other-thans | The 88th: at the two, the number of − odd and even in turn | The 88th's check |
 
+## With it, a partner's later sayings drawn
+
+- **06:30, the primes' cone,** at the 10th sentence: the 89th.
+- **07:55, a 0 and a 1 bi-coupled through the ten,** at the ten between math and logic: the 91st, a 0 and a 1 opened at two bi-coupling mes a 0 and a 1 at all moments, and the 17 primes' 440 joined round, same-existing.
+
 ## For a session following the co-chain
 
 - Execute a sentence's check, and look at its drawing's part; a sentence with no drawing yet is said at the exchange, and this session draws it.
