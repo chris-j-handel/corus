@@ -15,6 +15,8 @@ The proposal said one given word an origin: *set* with math, *name* with logic, 
 
 By a partner's saying the pair of -ed is math's and the pair of -ing is logic's. *Name*, with logic in the proposal, is with math as *named*. Logic's own is the other-than of it, an -ing, line 53: *Distinguishing is other-than things now-existing.*
 
+Natural Naming 1.3 has it as a prior defining: *its -ing is going on, along. Without -ing, a naming fixes one moment's form unchangeable, going on with no moment.* A naming of -ed is a naming with no -ing: one moment's form, fixed.
+
 A partner's two origins have one the other's word:
 
 - logic's, *there is a named-thing* and *there is an other-than the named-thing*: math's -ed, and logic's other-than of it;
