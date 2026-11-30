@@ -1,8 +1,8 @@
-Incoming · v413bothbothing · 30 November 2026 · a partner's lines of 13:09 and 13:15, from nothing, with nand and python subtitles
+Incoming · v413bothbothing · 30 November 2026 · a partner's lines of 13:09, 13:15 and 13:23, from nothing, with nand and python subtitles
 
 # From nothing: math and logic, alternating and bi-folding
 
-**From nothing to something existing now: four things, and not one of them alone gets to 5. Then scientific explaining breaking, and then equilibria breaking as existing. Under a line, hidden until opened, its nand, and under that its python naming. Every subtitle executes.**
+**From nothing to something existing now: four things, and not one of them alone gets to 5. Then scientific explaining breaking, equilibria breaking as existing, and P versus NP through them. Under a line, hidden until opened, its nand, and under that its python naming. Every subtitle executes.**
 
 ## From nothing
 
@@ -421,6 +421,192 @@ assert not any(gets_to_5(p) for way in FOUR_NAND.values() for p in held_nand(way
 assert any(gets_to_5(part) for part in going_on)
 assert not any(gets_to_5(p) for way in the_four.values() for p in held(way))
 # Equilibria Registry 2.1: Equilibria are not possibly existing as a method, all or none at all.
+```
+
+</details>
+</details>
+
+## P versus NP
+
+**P versus NP asks, in its field's words, whether every decision problem whose solutions can be verified in polynomial time can also be solved in polynomial time.**
+
+<details><summary>nand</summary>
+
+```python
+def NOT(a): return nand(a, a)
+def AND(a, b): return nand(nand(a, b), nand(a, b))
+def OR(a, b): return nand(nand(a, a), nand(b, b))
+def XOR(a, b): return nand(nand(a, nand(a, b)), nand(b, nand(a, b)))
+
+def verify_nand(x, y, z):                     # a decision problem's instance: (x or y), (not x or z), (not y or not z)
+    return AND(AND(OR(x, y), OR(NOT(x), z)), OR(NOT(y), NOT(z)))
+assert {verify_nand(x, y, z) for x in (0, 1) for y in (0, 1) for z in (0, 1)} == {0, 1}
+```
+
+<details><summary>python naming</summary>
+
+```python
+instance = [((0, True), (1, True)), ((0, False), (2, True)), ((1, False), (2, False))]   # its clauses
+
+def verified(instance, candidate):            # a solution verified: all its clauses held
+    return all(any(candidate[v] == holds for v, holds in clause) for clause in instance)
+assert {verified(instance, (x, y, z)) for x in (True, False) for y in (True, False) for z in (True, False)} == {True, False}
+```
+
+</details>
+</details>
+
+**Its conditions prior hold a fixing: the accounts hold their truth value while under test, and nothing prior enters.**
+
+<details><summary>nand</summary>
+
+```python
+for x in (0, 1):
+    for y in (0, 1):
+        for z in (0, 1):
+            assert len({verify_nand(x, y, z) for _ in range(5)}) == 1   # the same outcome, at any moment
+```
+
+<details><summary>python naming</summary>
+
+```python
+assert all(len({verified(instance, c) for _ in range(5)}) == 1
+           for c in [(x, y, z) for x in (True, False) for y in (True, False) for z in (True, False)])
+# Hard Problem Registry, 9 P versus NP, its conditions prior
+```
+
+</details>
+</details>
+
+**Checking an answer is logic arriving: is or is-not.**
+
+<details><summary>nand</summary>
+
+```python
+assert verify_nand(0, 1, 0) == 1 and verify_nand(0, 0, 0) == 0
+```
+
+<details><summary>python naming</summary>
+
+```python
+def checking(candidate):
+    return verified(instance, candidate)       # is, or is-not
+assert checking((False, True, False)) is True and checking((False, False, False)) is False
+```
+
+</details>
+</details>
+
+**Finding an answer is math arriving: a candidate, and its next.**
+
+<details><summary>nand</summary>
+
+```python
+def next_nand(b2, b1, b0):                    # +1, three wires, by nand alone
+    c0 = b0
+    s1, c1 = XOR(b1, c0), AND(b1, c0)
+    return XOR(b2, c1), s1, NOT(b0)
+assert next_nand(0, 0, 0) == (0, 0, 1) and next_nand(0, 1, 1) == (1, 0, 0)
+```
+
+<details><summary>python naming</summary>
+
+```python
+def candidate_of(n):
+    return (bool(n >> 2 & 1), bool(n >> 1 & 1), bool(n & 1))
+def finding_next(n):
+    return n + 1                               # a candidate, and its next
+assert candidate_of(finding_next(1)) == (False, True, False)
+```
+
+</details>
+</details>
+
+**Finding and checking alternate: a candidate, its check, a candidate, its check, until both arrive together, a found.**
+
+<details><summary>nand</summary>
+
+```python
+wires, turns_nand = (0, 0, 0), []
+while True:
+    turns_nand.append("math")
+    if verify_nand(*wires):
+        turns_nand.append("both")
+        break
+    turns_nand.append("logic")
+    wires = next_nand(*wires)
+assert turns_nand == ["math", "logic", "math", "logic", "math", "both"]
+```
+
+<details><summary>python naming</summary>
+
+```python
+n, turns = 0, []
+while True:
+    turns.append("math")                       # a candidate arrives
+    if checking(candidate_of(n)):
+        turns.append("both")                   # the check is: finding and checking arrive together, a found
+        break
+    turns.append("logic")                      # the check is-not
+    n = finding_next(n)
+assert turns == ["math", "logic", "math", "logic", "math", "both"]
+```
+
+</details>
+</details>
+
+**P equals NP holds finding and checking together as one; P differs from NP holds them apart, one alone.**
+
+<details><summary>nand</summary>
+
+```python
+p_equals_np_nand = held_nand("both")
+p_differs_from_np_nand = held_nand("math") + held_nand("logic")
+assert p_equals_np_nand and p_differs_from_np_nand
+```
+
+<details><summary>python naming</summary>
+
+```python
+p_equals_np = held("both")                     # finding and checking, one relation
+p_differs_from_np = held("math") + held("logic")   # finding alone, or checking alone
+assert p_equals_np and p_differs_from_np
+```
+
+</details>
+</details>
+
+**Held, either way, not one gets to 5.**
+
+<details><summary>nand</summary>
+
+```python
+assert not any(gets_to_5(p) for p in p_equals_np_nand + p_differs_from_np_nand)
+```
+
+<details><summary>python naming</summary>
+
+```python
+assert not any(gets_to_5(p) for p in p_equals_np + p_differs_from_np)
+```
+
+</details>
+</details>
+
+**So P versus NP, either way, holds no existing thing: existing goes on, finding and checking alternating and bi-folding.**
+
+<details><summary>nand</summary>
+
+```python
+assert any(gets_to_5(part) for part in alternating_nand)
+assert not any(gets_to_5(p) for p in p_equals_np_nand + p_differs_from_np_nand)
+```
+
+<details><summary>python naming</summary>
+
+```python
+assert any(gets_to_5(part) for part in going_on)
+assert not any(gets_to_5(p) for p in p_equals_np + p_differs_from_np)
 ```
 
 </details>

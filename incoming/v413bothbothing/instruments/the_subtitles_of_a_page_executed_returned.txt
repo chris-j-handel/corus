@@ -30,7 +30,23 @@ The page: From_nothing_math_and_logic_alternating_and_bi-folding_scientific_expl
       nand is · python naming is
   So equilibria break as existing: existing goes on, alternating and bi-folding, to 5 and again.
       nand is · python naming is
+  P versus NP asks, in its field's words, whether every decision problem whose solutions can be verified in polynomial time can also be solved in polynomial time.
+      nand is · python naming is
+  Its conditions prior hold a fixing: the accounts hold their truth value while under test, and nothing prior enters.
+      nand is · python naming is
+  Checking an answer is logic arriving: is or is-not.
+      nand is · python naming is
+  Finding an answer is math arriving: a candidate, and its next.
+      nand is · python naming is
+  Finding and checking alternate: a candidate, its check, a candidate, its check, until both arrive together, a found.
+      nand is · python naming is
+  P equals NP holds finding and checking together as one; P differs from NP holds them apart, one alone.
+      nand is · python naming is
+  Held, either way, not one gets to 5.
+      nand is · python naming is
+  So P versus NP, either way, holds no existing thing: existing goes on, finding and checking alternating and bi-folding.
+      nand is · python naming is
   the python naming's self entering beside Exhibit ONE's 1-now-existing, all eight inputs: is
-15 lines
+23 lines
 is
 exit 0
