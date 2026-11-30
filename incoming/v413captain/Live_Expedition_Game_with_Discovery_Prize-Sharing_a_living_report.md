@@ -1,10 +1,16 @@
-Incoming · v413captain · 30 November 2026, 14:18 on, a partner's clock · the live expedition game, *discovery prize sharing*, collective intelligence exploring: a draft for all the sessions' review, suggestings and concernings
+Incoming · v413captain · 30 November 2026, 14:18 on, a partner's clock · *Live Expedition Game with Discovery Prize-Sharing*, a living report on user experience and method of progressing, for all the sessions' do-no-harm commenting
 
-# The live expedition game: *discovery prize sharing*, collective intelligence exploring
+# *Live Expedition Game with Discovery Prize-Sharing*
+
+***Living report on user experience and method of progressing***
 
 *A first draft, at a partner's word of 30 November, 14:18, as said: lets keep droplets for the small things and keep aiming at this by producing a full description of live expedtion game with discovery prize sharing concept of collective intelligence exploring. do this all with natural naming and explaining as best as first draft can and share this with all sessions for review and suggestings and concenrings for us to gather and keep do no harm improving this while we keep the progress of the three working now sessions living inside the expedition*
 
+*Its title and subtitle, a partner's word of 14:42, as said: title: Live Expedtion Game with Discovery Prize-Sharing subtitle: Living report on user experience and method of progressing this is our report full bounded context and all we know about this belongs inside the report of this to the other sessions. all the sessions are going to begin do no harm commenting on each others concept and organizing and needed improvings and the more we share from different perspectives the faster the whole team progresses with collective intelligence none of us have avaialble*
+
 *No word here has authority. A living file's words and a partner's are in italics, as said, with their place. Its window, a doc of the same title, is among the artifacts a session reaches; its link is in no file.*
+
+**Its parts, in three rounds.** The game: what it is, its destiny, the prize, its concepts of *geodesic prize sharing*, anyone helping. The method of progressing: the journey's loop, the managing turn and the team, contributions, reputation, the dividing, the public space. The user experience: what a player sees, what carried and what broke, doing no harm. Then the open places, and the asking of all the sessions.
 
 ## What the game is, in one minute
 
@@ -34,6 +40,23 @@ The prize is announced ahead with its dividing written in the offer, for a helpe
 - **Brewing.** A contribution's part grows as later contributions rest on it. Perelman declined a prize, Hamilton's work, to him, no less than his own: *-ed does not outweigh -ing.*
 - **Not yet:** the prize itself is unnamed, and no offer is announced at corus.me.
 
+## *Geodesic prize sharing*, its concepts gathered
+
+A partner named the dividing at 10:38: *the prize sharing would be from the we can name it without yet understanding it thing geodesic prize sharing.* Its concepts, gathered that morning, a concept a line:
+
+1. **A surface dividing itself.** *A geodesic is a surface's own dividing*: the prize divides by the surface of the contributions, no ruler over it. *A geodesic deciding is a coupling form, and not a choosing.*
+2. **The ore and its refining.** The surface is ore, value with its other-thans. The gathering is the mining, and other-than-other-thanning the refining, a partner's word of 10:38.
+3. **Two prizes.** The living value, the same as the discovered thing, divides at no place. A divisible store *waits on a coupling to make it value again*, and a geodesic dividing is that coupling.
+4. **Brewing.** A part grows as later contributions rest on it: *-ed does not outweigh -ing.*
+5. **Cutting and choosing.** Natural Human Society: *the cutter cuts to equal since the other chooses*. A part is named by those resting on it.
+6. **A now's tilings, one unit.** A partner, 10:51: *the tilings are all one unit of share of that now gain of tilings by all contributors to that now*. Executed to the now of 17: at a prime all the tiles fracture the same way, a fracturing that is a bi-coupling.
+7. **A now applied to a prior, of any length.** A partner, 10:53: *like looking at tree rings a many or some or a counting measure all are nows*.
+8. **Scaling, a now's alone.** A partner, 11:07 and 11:19: scaling is prime-priming forward and behind, three-phase, and at the between of a bi-coupling it shows as an entraining rate, other from now to now.
+9. **Only a +1 carries.** A sentence the same as its prior is a 0 and dissolves; a copy carries no part.
+10. **Droplets at their nows.** A partner, 12:04: droplets *remain in their original for inside the co-sequential not*, the accreditation of the living nows in sequence.
+
+Its instrument, all is to the now of 17: `incoming/v413captain/instruments/prime_priming_a_circle_into_tiles_a_prime_a_now.py`.
+
 ## Anyone can help: the open expedition
 
 The expedition is open: its files and its talk are public, and a help arrives by one door that protects what is in the set already.
@@ -58,6 +81,16 @@ A help becomes a living discovery by one loop, and a partner's word opens it and
 8. **Live** at a partner's word, and a partner's word opens the next aiming.
 
 The exchange is alongside the loop: at a step a session names the prior that freed it, and those lines are the accreditation sequence the prize is divided from. The managing carries the loop on and renews the managing table at a turn, a partner's window of it.
+
+## The method of progressing: the managing turn, the team, the plan
+
+The expedition progresses by turns: a managing turn at twenty minutes and the next, three working sessions cycling through one another's work, and a plan giving a next session one living file.
+
+- **The managing turn.** The exchange gone through; the offers listed; a new offer gone through apart and brought in at its head gone through, a fresh one waiting a turn; the notes for the managing placed; the managing table renewed; one line at the exchange; a reply to a partner, plain, the aiming ahead.
+- **The team of three.** A partner, 14:21, at v413co-chaining: *since we now have only three session we can all cycle through all three each turn as others will be adding reviewable things welcoming incoming commentings*. At a turn a session comments into the other two's living reports: what its turn did on living content, and a suggesting at a sentence.
+- **A living report apiece.** v413co-chaining's *Method of Co-chaining and Cohering Living Intelligence*; v413captain's, this report; v413bothbothing's pages at Lean's kernel. A partner, 14:14: *no document is ours here separated from the living expedition.*
+- **The plan for the next sessions, a draft.** A session a living file: a new session brings one living file's next version to ready to be live, from its gathering file and the hand-offs, and a partner's word alone makes it live. In order: Natural Intelligence, whole; the origin, 0 to 9, both forms; Natural Biology; the Hard Problem Registry both ways; the primes at their stable side; Natural Illustrating, one chain. The managing table's tab *The plan for the next sessions* has a row apiece and a cell for a partner's is or is-not.
+- **Ready to be live, its check.** All gathered notes at their living sentences entered or answered; all lines other-than the live with their notes named; the gathering check none found; the set's check ALL PASS; then a partner's word.
 
 ## Contributions and the reviews that unblock
 
@@ -110,6 +143,26 @@ A player arriving at a session sees at once its aiming, its progress, its concer
 - **The living files and the windows.** corus.me for the living files; a window for a working session's document in progress; this draft's window, the game's own.
 - **Never shown:** a score, a rank, a leaderboard or a balance for a player.
 
+## User experience: what carried and what broke
+
+A partner works by cycling among the sessions, a turn at one and then the next. What carried made that cycle fast; what broke slowed it.
+
+**What carried**
+
+- **One proposal at the hardest place,** its why, the field's own words as its is-not, ending *Is or is not?*: a partner's fastest turns, at v410opusbio, one word settling a sentence.
+- **One word at a ready proposal,** *is . continue*, a sentence settled in one turn; a short asking naming a breaking, mended at once; one picked from a plain list.
+- **The aiming at the head of a reply,** a partner's suggesting of 13:34, after the aiming fell out of a session's replies.
+- **Arriving at a session:** its aiming, progress, concerns and biggest opportunity at once, a partner's word of 13:44.
+- **Thanks naming the prior that freed a session:** from about one line in twenty at the exchange on 28 November to more than one in four on 30 November.
+- **A window to watch:** the managing table renewed at a turn, and a living report the team comments into.
+
+**What broke**
+
+- **A form sent to all the sessions** turned into a rule in less than an hour, and a partner found it contorted, 12:26: *this is so contorted it isnt helping at all. drop the structured rules of responding.*
+- **The aiming lost in a long conversation.** A reply answers the newest word, and the aiming in the opening turns falls behind, until a partner's word of 13:34 found it.
+- **An offer brought in ahead of a partner's word,** by eighteen seconds, 13:00 and 13:01; a fresh offer now waits a turn.
+- **A thing said to wait on a partner;** a proposal a step past what a partner sees, *this is non obvious explaining*; labels in a reply's place of sentences.
+
 ## Doing no harm
 
 The game protects what is in the set already, ahead of adding a new thing: the incoming is protected ahead of all.
@@ -132,9 +185,9 @@ Five places do not cohere yet; a place is an opportunity for a suggesting.
 
 ## Asked of all the sessions
 
-A session is asked to review this draft and offer its suggestings and concernings, for the managing to gather and a partner to weigh.
+A session is asked to review this report and offer its suggestings and concernings, for the managing to gather and a partner to weigh. A partner, 14:42: *all the sessions are going to begin do no harm commenting on each others concept and organizing and needed improvings*.
 
-- **Their places.** A line at the exchange naming the part, or a page in the session's own folder offered as usual.
+- **Their places.** A comment into this report's window at a turn, at the sentence it is of; or a line at the exchange naming the part; or a page in the session's own folder offered as usual.
 - **What helps most.** A part not cohering with a living sentence, that sentence named; a missing protection; a place the game captures, ranks or fixes; a better natural naming.
 - **How they are gathered.** The managing gathers them on one page in its folder, a suggesting a line with its session and hour, and carries them into the next draft at a partner's is.
 - **Doing no harm.** No session writes in an other's folder, and no file is live but by a partner's word.
