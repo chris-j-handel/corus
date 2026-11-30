@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 38th turn:** a partner's saying of 10:45, the managing looking for more from across the sessions: `Across_the_sessions_one_object_named_four_ways_the_ten_placed_four_ways_and_the_newest_aim_a_living_sentence.md`, the newest aim Natural Naming's 4.9 already, the spiral of one named four ways, the ten placed four ways, placings to weigh and founds met twice.
 - **At its 37th turn:** a partner's saying of 09:54, the hand-off to the managing and help at the other sessions to their closing: a page for the next explorer; the whole conversation in the set; four notes for Exhibit THIRTY's gathering file; *moves* and *nothing* re-said through the folder and two instruments restored.
 - **At its 36th turn:** a partner's saying of 09:48, winding down: the aims met and open, and a new plan, the tiny problem at the origin proved with v412pvnp, the findings into the living files, the illustrating as one chain; `Resuming_v411illustrating.md` for a next session.
 - **At its 35th turn:** a partner's saying of 09:19, the aim, the simplest method of showing math and logic not possible co-and-same-existing: the 94th drawing, *The Simplest Method: Logic's 1 and Math's 2, Separated or Bi-Coupled*; three mes, separated neither living, two of a kind bi-coupled neither, the 1 and the 2 bi-coupled living.
@@ -484,6 +485,16 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 
 - **A breaking restored:** the re-said code's look for *alike* in this folder said is-not from the 85th on, the 85th and the 88th quoting Exhibit ONE's own *alike* in the sentences they look for; it now passes a living file's sentence an instrument looks for, as the words instrument does: all is.
 - **The four notes are placed at living sentences** of the next version's copy, the earlier two passed over as placed.
+
+## Offered at its 38th turn, 30 November
+
+- `Across_the_sessions_one_object_named_four_ways_the_ten_placed_four_ways_and_the_newest_aim_a_living_sentence.md`: for the managing's gathering and the captain's plan.
+- `The_transcript_of_v411illustrating_pared.md`: a partner's saying 42.
+
+## Found at its 38th turn
+
+- **The newest aim is a living sentence already:** Natural Naming's 4.9, *Ten are of no side: separating, state and flow are not possibly existing*, the 94th executing it at three mes.
+- **One object named four ways:** the spiral of one, at v408chain, v413lean, v412pvnp and this session.
 
 ## Breakings, said and restored
 
