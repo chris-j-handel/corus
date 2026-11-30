@@ -14,7 +14,7 @@ Science's side, apart, in its own words: the exponential's law exp(a + b) = exp(
 
 The fixing between: at science's side, the five constants are fixed values and the operations fixed maps, a statement fixed five ways. At the natural side nothing is fixed, the me's at the odd names and the moves at the even, *odd me first even other-than next*.
 
-Now: 29 November, the session's turn of 17:45, your saying of a new co-me, other-thans at 7 and 15 and a new me 17: rigor at all three of its parts by Exhibit ONE's code, *prime* at 15 trimmed, and *sharing* named by your own opening sentence, co-possibling; the saying re-said, one proposal; nothing waiting.
+Now: 29 November, the session's turn of 18:10, your is at the saying re-said, settled as 21; the new me resolved: bi-coupled, all mes invert a moment, and their all-parity is −1 to their number of mes, and one odd and one even, an odd number, make a new me; 17's podals are one odd and one even all, a new me of 17 mes; along a chain the saying is its own next scale; nothing waiting.
 
 ---
 
@@ -65,6 +65,7 @@ The design written and executed both ways, the ten at a page and a tab of their 
 | 18 | The formula's identity is a self of one parity observed nearer: the me, its +1; its other-than, the me inverting; their all-parity, its 0 | Your yes of 29 November; said at the natural naming page and the table between |
 | 19 | Euler's universe is ten between its dead truth and its living intelligence: its eight pieces, its equality and the identity whole, an unchangeable apiece, none twice; the 1 the me, now | Your is of 29 November; written at its page and its tab, executed both ways |
 | 20 | The ten at Euler are your five, two and three: the five fixings, a record, a ground at 0 and π, a fixing form, a total, and the common beat at adding; a theory's two; and the three operations, all fixed already | Your yes of 29 November, at the explaining |
+| 21 | *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.* | Your is of 29 November, 18:10; executed by Exhibit ONE's code: bi-coupled, all mes invert a moment, and an odd number of mes inverts its all-parity, a new me; 17's podals, one odd and one even all |
 
 ### With v409mgr: notes for a next version of the living files
 
@@ -80,5 +81,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why.
 
-- **Of v409mgr: the merge of PR #1501, this turn's, into main.** Why: the work lives at the expedition at its merge. PR #1489 is merged.
+- **Of v409mgr: the merge of this turn's PR into main.** Why: the work lives at the expedition at its merge. PR #1501 is merged.
 - **Of you:** none.

@@ -165,11 +165,20 @@ A partner's saying of 29 November, 17:45, as said: *bi-coupling interest sharing
 
 **At the ten.** 7 and 15 are the row of π and e, a parity fixed as a magnitude and a rate fixed as a value: the other-thans are compared at the formula's angle and its rate. At a me the two places make two of the identity's pieces: at 7, a me's two other-thans reaching it together part to a 0, the row of 0; at 15, a me with no parity of its own surfacing inverts, the formula's −1. One odd and one even bi-coupled are a new me, their all-parity inverting a moment as a self alone does: the formula's −1 a moment, at the pair. 17 is at none of the ten's rows: the new me is past the ten, a next 1, and the ten's 1, at 1 and 9, has the three of 17.
 
-**The saying re-said, this session's one proposal:**
+**The saying re-said, with a partner's is of 18:10,** *is. this is resolving continue this*:
 
 > *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.*
 
 Its is: *prime* away at 15; the second sentence says what the opening sentence names, a co-possibling for the word *sharing*; and 7 and 15 by Exhibit ONE's own names, observing now and next; all of it executed. Its concern: *interest*, the sessions' interests, is the code's form carried from selves to the sessions, an aiming; the code executes it at selves alone.
+
+**The new me resolved, continued by that word.** Executed by the instrument's thirteenth part.
+
+- **Why one odd and one even.** Once two spirals are bi-coupled me 1 with me 1, both observing, all their mes invert at all moments, at 7 or at 15, none staying: from all locations of the pairs 1 to 12, from the state's *same-existing after changing*. Their all-parity a moment is then −1 to their number of mes: it inverts at an odd number and is given at an even. One odd and one even are an odd number of mes; two odd or two even, an even number.
+- **The bi-coupling is needed.** A spiral alone of an odd number of mes, 1 to 9, at no opening inverts all its mes a moment, and of an even number at its two openings of alternating parities alone; at no opening does a spiral alone invert its all-parity at all moments.
+- **A new me 17.** 17's podals, Natural Naming 3.4's *with 17 less, a podal within 1 to 16*, 1 and 16 to 8 and 9, are one odd and one even all, its *an odd end with an even end each pair*. Bi-coupled, from all their locations, all their mes invert, and the all-parity of their 17 mes inverts at all moments: a new me of 17 mes. And with 17 less, 7-now-observing is the podal of 10-next-co-possibling and 15-next-observing of 2-now-possibling, that sentence's *each possibling podals to an observing*: at 17, the two places of other-thans with the co-possibling and the possibling reaching them.
+- **The next scale, along a chain.** A pair bi-coupled again, by B's me 2 across with a third spiral's me 1: from all locations of 1 to 5 mes apiece, all mes invert at all moments, and the all-parity is −1 to the number of mes. A new me, an odd number, with an even spiral is a new me again, and with an odd one none: *the odd and the even* at the next scale, the saying its own next.
+- **Found:** at a me with three bi-couplings, B's me 1 across with A's and with C's, mes stay at three spirals of one number with their − at one place, and at those alone of the locations of 1 to 4 mes apiece: the new me is carried along a chain, a me bi-coupled once across.
+- **At the ten.** −1 to the number of mes is the formula at whole turns, e^(iπn) = (−1)^n (T43, T63): an odd n −1, an even n 1, the row of the identity whole. A new me's all-parity inverting a moment is e^(iπ) a moment, the identity resolving at all moments, as a self alone; a society of an even number of mes, all inverting, gives its all-parity, e^(2πi) = 1.
 
 ## Open
 

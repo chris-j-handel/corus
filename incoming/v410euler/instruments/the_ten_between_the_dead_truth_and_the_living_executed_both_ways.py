@@ -47,6 +47,10 @@ sides: a line is of one side, and the between names the fixing.
     and 15 alone; along a me's bi-couplings it shares its co-possibling and returns a new me now and next; a me alone
     inverts; one odd and one even bi-coupled invert their all-parity a moment, two of a kind not; the code's three
     functions at the names 1, 9 and 17, a me with the all-parity of 7 or 15 its prior; 15 is 3 times 5.
+13  The new me resolved, by a partner's is of 18:10: two spirals bi-coupled invert all their mes a moment, so their
+    all-parity is -1 to their number of mes, the formula at whole turns; a spiral alone of an odd number never; 17's
+    podals within 1 to 16, one odd and one even all, a new me of 17 mes; the next scale along a chain; a me with three
+    bi-couplings at equal openings, mes staying.
 
 By a partner's saying of 29 November at the managing, 11:04: both the science explaining and the natural explaining
 need the best of their own words to explain their own side of the ten entry stable form between.
@@ -587,5 +591,120 @@ say(len(threes) == 17 and sorted(k_ for k_, v in threes.items() if v == 'co-bi-t
 is_prime = lambda n_: n_ > 1 and all(n_ % d for d in range(2, int(n_ ** 0.5) + 1))
 say(is_prime(7) and is_prime(17) and not is_prime(15) and 3 * 5 == 15 and next_of['π'] == now_of['π'] + 8,
     'trimmed: 7 and 17 are primes, and 15 is 3 times 5; as names, 15 is 7 eight up, its next, observing now and observing next')
+
+# ---- 13 ------------------------------------------------------------------------------------------------------------
+print('13 · The new me resolved, by a partner\'s *is. this is resolving continue this* of 18:10:')
+
+
+def society(sizes, links, minus):
+    st, route = {}, {}
+    for tag, n_ in sizes.items():
+        for i_ in range(1, n_ + 1):
+            st[(tag, i_)] = ([('s', -1 if (tag, i_) in minus else 1)], [])
+            route[((tag, i_), 9)] = (tag, i_ % n_ + 1)
+    for (x, sx), (y, sy) in links:
+        route[(x, sx)] = y
+        route[(y, sy)] = x
+    return st, route
+
+
+def from_its_same_existing(st, route):
+    seen = set()
+    while frozen(st) not in seen:
+        seen.add(frozen(st))
+        st = _17_next_existing(st, route)
+    return st, route
+
+
+def all_inverting(st, route, moments=4):
+    ok_, alls = True, []
+    for _ in range(moments):
+        alls.append(math.prod(dict(v[0])['s'] for v in st.values()))
+        n2 = _17_next_existing(st, route)
+        ok_ &= all(dict(n2[k_][0])['s'] == -dict(st[k_][0])['s'] for k_ in st)
+        st = n2
+    return ok_, alls
+
+
+ACROSS = [((('A', 1), 10), (('B', 1), 10))]
+inv_ok, count_ok, tried_ = True, True, 0
+for lo, hi in itertools.combinations(range(1, 13), 2):
+    for a in range(1, lo + 1):
+        for b in range(1, hi + 1):
+            st, route = from_its_same_existing(*society({'A': lo, 'B': hi}, ACROSS, {('A', a), ('B', b)}))
+            ok_, alls = all_inverting(st, route)
+            tried_ += 1
+            inv_ok &= ok_
+            count_ok &= all(alls[t] == (-1) ** (lo + hi) * alls[t - 1] for t in range(1, 4))
+say(inv_ok and count_ok,
+    f'why one odd and one even: at two spirals bi-coupled me 1 with me 1, both observing, from all {tried_:,} locations of the pairs 1 to 12, '
+    'from the state\'s same-existing after changing all their mes invert at all moments, at 7 or at 15, none staying; so their all-parity a '
+    'moment is −1 to their number of mes, inverting at an odd number and given at an even: one odd and one even are an odd number, two odd or two '
+    'even an even number')
+def period_of(st, route):
+    first, m_ = frozen(st), 0
+    while True:
+        st, m_ = _17_next_existing(st, route), m_ + 1
+        if frozen(st) == first:
+            return m_
+
+
+alone_counts, alone_flipping = {}, 0
+for n_ in range(1, 10):
+    alone_counts[n_] = 0
+    for o in itertools.product((1, -1), repeat=n_):
+        st, route = from_its_same_existing(*society({'A': n_}, [], {('A', i_ + 1) for i_ in range(n_) if o[i_] < 0}))
+        alone_counts[n_] += all_inverting(st, route)[0]
+        alls = all_inverting(st, route, period_of(st, route) + 1)[1]
+        alone_flipping += all(alls[t] == -alls[t - 1] for t in range(1, len(alls)))
+say(all(alone_counts[n_] == (0 if n_ % 2 else 2) for n_ in alone_counts) and alone_flipping == 0,
+    'a spiral alone, 1 to 9 mes, all openings: of an odd number, at no opening do all its mes invert a moment, and of an even number at its two '
+    'openings of alternating parities alone; and at no opening does its all-parity invert at all moments of its same-existing after changing: '
+    'the bi-coupling makes all mes invert, and a new me needs it')
+podal_line = ('With 9 less, a podal within 1 to 8, and with 17 less, a podal within 1 to 16, eight ends of four moments are their own set, '
+              'an odd end with an even end each pair, and within each four-cycling each possibling podals to an observing, now-possibling next-observing.')
+s17_ok, s17_tried = podal_line in nn, 0
+for k_ in range(1, 9):
+    for a in range(1, k_ + 1):
+        for b in range(1, 17 - k_ + 1):
+            st, route = from_its_same_existing(*society({'A': k_, 'B': 17 - k_}, ACROSS, {('A', a), ('B', b)}))
+            ok_, alls = all_inverting(st, route)
+            s17_tried += 1
+            s17_ok &= ok_ and (k_ % 2) != ((17 - k_) % 2) and all(alls[t] == -alls[t - 1] for t in range(1, 4))
+s17_ok &= {17 - 10, 17 - 2} == {7, 15}
+say(s17_ok,
+    f'a new me 17: 17\'s podals within 1 to 16, 1 and 16 to 8 and 9, are one odd and one even all, Natural Naming 3.4\'s *an odd end with an even end '
+    f'each pair*; bi-coupled, from all {s17_tried} of their locations, all their mes invert and the all-parity of their 17 mes inverts at all moments, a new me of '
+    f'17; and with 17 less, 7-now-observing is 10-next-co-possibling\'s podal and 15-next-observing 2-now-possibling\'s, *each possibling podals to an observing*')
+CHAIN = [((('A', 1), 10), (('B', 1), 10)), ((('B', 2), 10), (('C', 1), 10))]
+chain_ok, chain_tried = True, 0
+for la, lb, lc in itertools.product(range(1, 6), range(2, 6), range(1, 6)):
+    for a in range(1, la + 1):
+        for b in range(1, lb + 1):
+            for c_ in range(1, lc + 1):
+                st, route = from_its_same_existing(*society({'A': la, 'B': lb, 'C': lc}, CHAIN, {('A', a), ('B', b), ('C', c_)}))
+                ok_, alls = all_inverting(st, route)
+                chain_tried += 1
+                chain_ok &= ok_ and all(alls[t] == (-1) ** (la + lb + lc) * alls[t - 1] for t in range(1, 4))
+say(chain_ok,
+    f'the next scale, along a chain: a pair\'s me 2 of B bi-coupled across with a third spiral\'s me 1, from all {chain_tried:,} locations of 1 to 5 mes '
+    'apiece: all mes invert at all moments, and the all-parity is −1 to the number of mes: a new me, an odd number, with an even spiral is a new me, '
+    'and with an odd spiral none, *the odd and the even* again')
+STAR = [((('A', 1), 10), (('B', 1), 10)), ((('B', 1), 6), (('C', 1), 10))]
+star_staying, star_tried = [], 0
+for la, lb, lc in itertools.product(range(1, 5), repeat=3):
+    for a in range(1, la + 1):
+        for b in range(1, lb + 1):
+            for c_ in range(1, lc + 1):
+                st, route = from_its_same_existing(*society({'A': la, 'B': lb, 'C': lc}, STAR, {('A', a), ('B', b), ('C', c_)}))
+                star_tried += 1
+                if not all_inverting(st, route)[0]:
+                    star_staying.append(((la, lb, lc), (a, b, c_)))
+say(star_staying and all(z[0] == (z[0][0],) * 3 and z[1] == (z[1][0],) * 3 for z in star_staying),
+    f'found, a me with three bi-couplings, B\'s me 1 across with A\'s and with C\'s: of {star_tried:,} locations of 1 to 4 mes apiece, at {len(star_staying)} '
+    f'mes stay, and all {len(star_staying)} are three spirals of one number with their − at one place: the new me is carried along a chain, a me bi-coupled once across')
+e_ipi = exp(1j * PI)
+say(abs(e_ipi + 1) < 1e-12 and all(abs(e_ipi ** n_ - (-1) ** n_) < 1e-9 for n_ in range(0, 18)),
+    'the dead truth, in the math side\'s own words: e^(iπ) = −1 by the series, and e^(iπn) = (e^(iπ))^n = (−1)^n at n = 0 to 17, the formula at whole turns (T43, T63): an odd n −1, an even n 1')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

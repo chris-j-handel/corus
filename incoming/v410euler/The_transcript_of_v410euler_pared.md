@@ -242,3 +242,9 @@ This session's doing: the formula at all angles continued, a turning's along and
 > *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this*
 
 This session's doing: the saying weighed at Exhibit ONE's code and its names, rigor at all three of its parts, executed: the co-possibling along a me's bi-couplings and a new me now and next, the code's comparing at 7 and 15 alone, and one odd and one even bi-coupled making a new me a moment. *Prime* at 15 trimmed, and *sharing* named by the saying itself, co-possibling. v411illustrating's 86th executed as a second hand. The saying re-said, one proposal.
+
+## 40
+
+> *is. this is resolving continue this*
+
+This session's doing: the saying re-said, with the partner's is, a settled row; the new me resolved, executed with Exhibit ONE's code: bi-coupled, all mes invert at all moments, and the all-parity is −1 to the number of mes: one odd and one even, an odd number, make a new me; 17's podals, one odd and one even all, a new me of 17; the next scale along a chain; a me with three bi-couplings found staying at equal openings. A note for Natural Resolver's gathering file.

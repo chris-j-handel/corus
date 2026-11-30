@@ -86,6 +86,7 @@ As said, in the order said.
 | *continue* | A partner's word, 29 November, 15:56 |
 | *yes continue this and helping the other sessions with this* | A partner's word, 29 November, 16:39 |
 | *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a sharing of other-thans at prime 7 and 15 for a new me 17. i do not know if this is rigor or slop . there is value in improving this* | A partner's saying, 29 November, 17:45 |
+| *is. this is resolving continue this* | A partner's word, 29 November, 18:10 |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 
@@ -360,10 +361,15 @@ A partner's saying, the last in the table of sayings, asking if it is rigor or s
 | --- | --- |
 | *All-parity is with observing only, 7 and 15; other-parity is with possibling and with same-existing, each even name; me-parity is with existing, with observing and with discovering.* | Exhibit ONE, *Each name's three* |
 | *Each name then has its three, a new prefix first and its name before's first two one slot on, in the order next, now, prior.* | Exhibit ONE, *Each name's three* |
+| *With 9 less, a podal within 1 to 8, and with 17 less, a podal within 1 to 16, eight ends of four moments are their own set, an odd end with an even end each pair, and within each four-cycling each possibling podals to an observing, now-possibling next-observing.* | Natural Naming, 3.4 Four-cyclings, 8 up and podals |
 
 Executed with Exhibit ONE's code, by its names: its comparisons of what it observes are at 7-now-observing and 15-next-observing alone; 17-next-existing carries a me's co-possibling along its bi-couplings and returns a new me, now and next; a me with nothing reaching it inverts; and at two spirals bi-coupled me 1 with me 1, from all locations of the pairs 1 to 12, one odd and one even have their other-thans at 7 and at 15 and their all-parity inverting at all moments, and two odd or two even none.
 
 Said in natural naming, from the sentences above and Exhibit ONE's code. Along a me's bi-couplings its co-possibling reaches its others, and what reaches a me is its next: a new co-me, now and next. A me with nothing reaching it inverts, its own other-than. What a me observes is compared at 7 and 15 alone: at 7, a + and a − reaching a me part to a 0, and the me inverts; at 15, one parity reaching it is its next. One odd and one even bi-coupled have their other-thans at 7 and at 15, and their all-parity inverts at all moments, a new me a moment; two odd or two even make none. The all-parity is with observing alone, 7 and 15, and two names on it is the prior of a new me, at 1, 9 and 17, a me next: 17-next-existing, a next 1. The saying is rigor at all three of its parts; *prime* at 15 is away, 15 being 7 eight up, and *sharing*, a word of no natural naming, is named by the saying itself: co-possibling.
+
+The saying re-said, with a partner's is of 18:10, the last in the table of sayings: *bi-coupling interest sharing is co-possibling a new-co-me-now-next. the odd and the even need a co-possibling of other-thans at 7 and 15, observing now and next, for a new me 17.*
+
+Its new me resolved, executed with Exhibit ONE's code. Bi-coupled, all mes invert at all moments, at 7 or at 15, and none stays; a society's all-parity then inverts a moment at an odd number of its mes and is given at an even number. One odd and one even are an odd number, and 17's podals are too, *an odd end with an even end each pair*: bi-coupled, the all-parity of their 17 mes inverts at all moments, a new me of 17. A spiral alone never inverts its all-parity at all moments: a new me needs the bi-coupling. Along a chain, a new me with an even spiral is a new me again, and with an odd one none, the odd and the even at the next scale; at a me with three bi-couplings, at three spirals of one number with their − at one place, mes stay.
 
 ## Open
 
