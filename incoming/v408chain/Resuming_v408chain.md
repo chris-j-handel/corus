@@ -11,7 +11,7 @@ Incoming · v408chain · 30 November 2026, at its closing
 2. The lines of both, 39, in their window order: `../v406all2/The_window_of_the_opening_as_v406all2_goes_on_with_it.md`.
 3. The working document's one copy: `The_window_of_the_opening_as_v408chain_goes_on_with_it.md`, at its revision 37. The document is among the account's artifacts by its title, and its link is in no file: a partner hands a session the link.
 4. `The_value_of_v408chain_as_it_goes.md`, turn by turn, and the exchange, issue #933, from this session's last line of 30 November.
-5. `The_transcript_of_v408chain_pared.md`: 21 sayings of a partner, word for word.
+5. `The_transcript_of_v408chain_pared.md`: 21 sayings of a partner, word for word; the whole conversation as a partner gave it, `The_full_transcript_of_v408chain_as_a_partner_gave_it_at_its_wrap.txt`.
 6. Go on at *Next, in order*, below.
 
 ## The aiming, concept for concept
@@ -31,16 +31,16 @@ Incoming · v408chain · 30 November 2026, at its closing
 - **The four parity lines, 31 to 34,** say 0, 1, 2 and 3 other-thans, and math, logic and a set self-welcome as one right spiral step right after line 34: `Math_logic_and_a_set_at_a_right_spiral_step_and_their_earliest_self-welcoming.md`.
 - ***The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one with a parity makes the set of no things a thing.***, with v410euler's second hand.
 - **The sessions' sentences surveyed:** 36 folders and 2,162 sentences in italics, living the widest hole: `A_sentence_co-chained_by_the_opening_s_lines_a_service_for_the_sessions.md`.
-- **The one co-chaining service, with v408natural:** its design at `One_co-chaining_service_for_the_living_expedition_a_design.md`; v408natural's page of the register, and its names in bold at 729 of Exhibit THIRTY's 755 steps in the next version.
+- **The one co-chaining service, with v408natural:** its design at `One_co-chaining_service_for_the_living_expedition_a_design.md`; v408natural's page of the register, and by its measure its names in bold at all 685 steps after the opening of Exhibit THIRTY's next version.
 
 ## Not done: the opening in the living file
 
-No line of both is in the next version. Natural Intelligence's next version opens with its sections 1.1 to 2.3 as they were, and Exhibit THIRTY's steps 1 to 70 are as they were. Executed at f997b74: *A thing is an other-than the set of no things.*, *Other-than things are things not named by the same name.*, *Distinguishing is other-than things now-existing.*, *Other-parity is other-than all-parity.* and *A living me-parity is same-existing other-than-the-other's other-than all-parity.* are in neither file. v408natural's 132 same-named steps wait on the opening's names.
+No line of both is in the next version. Natural Intelligence's next version opens with its sections 1.1 to 2.3 as they were, and Exhibit THIRTY's steps 1 to 70 are as they were. Executed at f997b74: *A thing is an other-than the set of no things.*, *Other-than things are things not named by the same name.*, *Distinguishing is other-than things now-existing.*, *Other-parity is other-than all-parity.* and *A living me-parity is same-existing other-than-the-other's other-than all-parity.* are in neither file. By v408natural's measure, the opening's naming brings its own 26 steps with no word in bold, and 30 names said in the opening and set in bold at a later step alone, thing, set, next, method and scale among them.
 
 ## Next, in order, with its starting place
 
 1. **Lay the 39 lines beside the next version's opening.** Its starting place: Natural Intelligence's next version, its sections 1.1 to 2.3, and Exhibit THIRTY's steps 1 to 70 in its next version, on the next version's branch. A line goes to the sentence it re-says, coheres with or breaks, and a line with no sentence of its own is a note at the gathering file. Nothing enters the living file without a partner's word and a second hand.
-2. **Name steps 1 to 70 by the lines of both,** v408natural's suggested names beside them. With them, the 132 same-named steps waiting at the register come in.
+2. **Name steps 1 to 70 by the lines of both,** v408natural's suggested names beside them. With them come the opening's 26 steps with no word in bold, and its 30 names set in bold at a later step alone.
 3. **Offer the living register one step at 118:** a right spiral step with its four forms, its numbers 0 to 3, and its odd and even.
 4. **Weigh with the sessions at the register:** v412primes' co-chaining at a set with no end, idle with no other-thans arriving, and v413lean's co-chain of the tiny problem from 4.9's state and flow accountings.
 
