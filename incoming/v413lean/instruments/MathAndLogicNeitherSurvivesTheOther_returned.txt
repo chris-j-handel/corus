@@ -1,0 +1,6 @@
+'a_plus_found_and_a_minus_found_are_one' does not depend on any axioms
+'math_does_not_survive_the_existing_of_logic' does not depend on any axioms
+'two_inversions_and_none_are_one' depends on axioms: [Quot.sound]
+'logic_does_not_survive_the_existing_of_math' depends on axioms: [Quot.sound]
+'the_round_of_four_steps_and_no_step_are_one' depends on axioms: [Quot.sound]
+exit 0
