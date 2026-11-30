@@ -1,0 +1,8 @@
+now of  2:      1 tiles fracture into      2; one unit: is; a new tile a prior tile with a place on 2's circle: is; uncrossed 1 to 1: is
+now of  3:      2 tiles fracture into      6; one unit: is; a new tile a prior tile with a place on 3's circle: is; uncrossed 1 to 2: is
+now of  5:      6 tiles fracture into     30; one unit: is; a new tile a prior tile with a place on 5's circle: is; uncrossed 2 to 8: is
+now of  7:     30 tiles fracture into    210; one unit: is; a new tile a prior tile with a place on 7's circle: is; uncrossed 8 to 48: is
+now of 11:    210 tiles fracture into   2310; one unit: is; a new tile a prior tile with a place on 11's circle: is; uncrossed 48 to 480: is
+now of 13:   2310 tiles fracture into  30030; one unit: is; a new tile a prior tile with a place on 13's circle: is; uncrossed 480 to 5760: is
+now of 17:  30030 tiles fracture into 510510; one unit: is; a new tile a prior tile with a place on 17's circle: is; uncrossed 5760 to 92160: is
+all is
