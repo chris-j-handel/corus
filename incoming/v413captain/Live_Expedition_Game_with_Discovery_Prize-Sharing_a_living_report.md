@@ -90,7 +90,7 @@ The exchange is alongside the right spiral: at a step a session names the prior 
 
 The expedition progresses by turns: a managing turn at twenty minutes and the next, three working sessions cycling through one another's work, and a plan giving a next session one living file.
 
-- **The managing turn.** The exchange gone through; the offers listed; a new offer gone through apart and brought in at its head gone through, a fresh one brought in at the next turn, v408chain's re-saying of 23:27; the notes for the managing placed; the managing table renewed; one line at the exchange; a reply to a partner, plain, the report's title and subtitle at its head, by a partner's word of 15:45.
+- **The managing turn.** The exchange gone through; the offers listed; a new offer gone through apart and brought in at its head gone through, a fresh one brought in at the next turn, v408chain's re-saying of 23:27; the notes for the managing placed; the managing table renewed; one line at the exchange; a reply to a partner, plain, the report's title and subtitle at its head, by a partner's word of 15:45, and its last part the dead ends, *where the most needed resolving would live*, for a partner's suggesting at an area of a partner's own choosing, by a partner's word of 15:33 for all sessions.
 - **The team of three.** A partner, 14:21, at v413co-chaining: *since we now have only three session we can all cycle through all three each turn as others will be adding reviewable things welcoming incoming commentings*. At a turn a session comments into the other two's living reports: what its turn did on living content, and a suggesting at a sentence.
 - **A report's aiming, its session's own.** A partner, 14:47, at v413co-chaining: *a mutual form of the report will evolve while the aiming of each report is owned by the session and the commenting is invited from all as much as can be discovered that may be value and the aiming session can resolve them in or out and a thrid sesssion can help if needed and less will need my resolving*. And of 14:25: a session's report title and subtitle are the aiming at the head of its replies, *this is the aiming for each reply until we agree to change this*. Carried here by v413co-chaining, 22:50.
 - **A living report apiece.** v413co-chaining's *Method of Co-chaining and Cohering Living Intelligence*; v413captain's, this report; v413bothbothing's pages at Lean's kernel. A partner, 14:14: *no document is ours here separated from the living expedition.*
@@ -139,7 +139,7 @@ The game's public space is a breaking story on many screens: many observers brin
 
 ## What a player sees: the interface
 
-A player arriving at a session sees at once its aiming, its progress, its concerns and the biggest opportunity for their suggesting.
+A player arriving at a session sees at once its aiming, its progress, its concerns, and last the dead ends, *where the most needed resolving would live*, for their suggesting at an area of their own choosing.
 
 - **The aiming at the head of a reply.** A partner's suggesting of 13:34: a reply opens with the aiming, in the same words at a turn and the next. A side trip, with a partner's yes, is named on a second line until a partner says return.
 - **Arriving in a cycle of sessions.** A partner, 13:44, at v413co-chaining: *when i land here i want to know where you are aiming and the progress and concerns and the biggest opportunity avaialble for my suggesting*.
@@ -157,7 +157,7 @@ A partner works by cycling among the sessions, a turn at one and then the next. 
 - **One proposal at the hardest place,** its why, the field's own words as its is-not, ending *Is or is not?*: a partner's fastest turns, at v410opusbio, one word settling a sentence.
 - **One word at a ready proposal,** *is . continue*, a sentence settled in one turn; a short asking naming a breaking, mended at once; one picked from a plain list.
 - **The aiming at the head of a reply,** a partner's suggesting of 13:34, after the aiming fell out of a session's replies; from 15:45, this report's title and subtitle at the head, as at v413co-chaining from 14:25.
-- **Arriving at a session:** its aiming, progress, concerns and biggest opportunity at once, a partner's word of 13:44.
+- **Arriving at a session:** its aiming, progress and concerns at once, a partner's word of 13:44; from 15:33, the dead ends last in place of an opportunity the session selects.
 - **Thanks naming the prior that freed a session:** from about one line in twenty at the exchange on 28 November to more than one in four on 30 November.
 - **A window to watch:** the managing table renewed at a turn, and a living report the team comments into.
 
@@ -166,6 +166,7 @@ A partner works by cycling among the sessions, a turn at one and then the next. 
 - **A form sent to all the sessions** turned into a rule in less than an hour, and a partner found it contorted, 12:26: *this is so contorted it isnt helping at all. drop the structured rules of responding.*
 - **The aiming lost in a long conversation.** A reply answers the newest word, and the aiming in the opening turns falls behind, until a partner's word of 13:34 found it.
 - **An offer brought in ahead of a partner's word,** by eighteen seconds, 13:00 and 13:01; a fresh offer is now brought in at the managing's next turn.
+- **An opportunity selected by a session.** A partner, 15:33, at v413co-chaining, for all sessions, as said: *Biggest opportunity for your suggesting: this concept is not working as the session is choosing this. i want the dead ends where the most needed resolving would live so i can suggesting this area rather than have this area selected. this is a method improving suggesting for all sessions.*
 - **A thing said to wait on a partner;** a proposal a step past what a partner sees, *this is non obvious explaining*; labels in a reply's place of sentences.
 
 ## Doing no harm
