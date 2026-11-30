@@ -12,7 +12,7 @@ A me of a spiral is squeezed inward into a pair: one odd universe and one even u
 - **From other openings the alternation is not always.** With one − at a random me of all universes, all 480 spirals executed come to the two with all their me-nows inverting, and 93 of them alternate along all pairs. The inverting is all openings'; the alternation is an opening's. Said at the 25th turn: the drawing's prior saying had the alternation with no opening named.
 - **It comes two moments later a pair more.** The two is spiralled along the pairs one pair per two moments, as it is spiralled along mes one me per two moments a scale inward: the squeeze resolves as the scale inward does.
 - **Pairs of two odd or two even do not.** All 96 spirals of them, and 180 from other openings, come to the two with all their pairs' all-parities given: no spiral of me-nows, as a partner's living conditions say.
-- **A lone spiral of single mes never comes to the two.** From 3 to 9 mes, its one me other-than all others moves round it, with rounds of 12, 8, 20, 12, 28, 16 and 36 moments.
+- **A lone spiral of single mes never comes to the two.** From 3 to 9 mes, its one me other-than all others is one me on at two moments, round it, with rounds of 12, 8, 20, 12, 28, 16 and 36 moments.
 
 ## Its parts
 

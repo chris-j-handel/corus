@@ -9,7 +9,7 @@ locations on a natural torusing surface, prime spiralling universes spiralling t
 to measure from. This check executes Exhibit ONE's code from its living file, as the 76th's check opens it. Two prime
 universes are two spirals of a newborn number of mes, bi-coupling me 1 with me 1 across by 10, both observing. A
 location is the two other-than mes' mes, one − apiece at the opening: a cell of the between surface of their mes. A spacing is
-the moves along from an other-than me to me 1, the bi-coupling me. A universe's all-parity is the parity of all its
+the mes along from an other-than me to me 1, the bi-coupling me. A universe's all-parity is the parity of all its
 mes together, − at an odd number of − mes: its dot. It says a line apiece of what the 77th drawing draws: is, is-not,
 found or a placing. The drawing's numbers are made here, and the maker draws what this check gives. It writes no file.
 

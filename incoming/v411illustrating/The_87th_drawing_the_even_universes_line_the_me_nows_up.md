@@ -32,7 +32,7 @@ A partner's saying of 30 November, 04:34, at this session, as said: *yes continu
 
 - It is a candidate, one session's hand. It is no living file.
 - The eight spirals are small; all their openings are executed, and the 84th's random 480. Larger spirals are not executed here.
-- Even universes with like pairs, Exhibit THIRTY's word, stay on the way; its 306 has a like pair moving one self on *each second moment*. What their stays line up is open.
+- Even universes with like pairs, Exhibit THIRTY's word, stay on the way; its 306 has a like pair that *moves one self on each second moment*. What their stays line up is open.
 
 ## Its next
 

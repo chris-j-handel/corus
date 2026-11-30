@@ -189,7 +189,7 @@ def main(root, work):
     say("found", f"the drawing marks two names more, its own saying by a name's root: {', '.join(f'the {n}th {s}' for n, s in sorted(extra.items()))}. "
         "Exhibit ONE says along with 9-next-co-discovering and 17-next-existing, their roots discovering and existing; the drawing's foot says along of the two roots, "
         "and marks 13 along by its root and not 1 and 5 at the root existing. One saying with an other, not one yet, for the drawing's own hand "
-        "and a session at the seventeen names; nothing that harms")
+        "and a session at the seventeen names; no harm found")
     say("found", "the drawing's numbers, made anew here by the figures alone, are as the drawing says them; its three lines for one opening and its two torusing surfaces of patches "
         "are its own found, as they are")
     say("placing", "a line a part of the drawing are this instrument's own placings")

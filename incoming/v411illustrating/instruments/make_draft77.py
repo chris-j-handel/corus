@@ -87,7 +87,7 @@ for i, t in enumerate((f"A {P} and a {Q}, bi-coupling me 1 with me 1, come to th
     over.append(word(60, 78 + 30 * i, 860, t, size=20, h=28))
 over.append(word(930, 62, 580, "concept for concept, between", weight=600, size=12.5))
 for i, t in enumerate(("a partner's saying · living spacing betweens of prime spiralling universes",
-                       "Exhibit ONE · a bi-folding: four moves, two folds alternating; the podal, 9 less and 17 less",
+                       "Exhibit ONE · a bi-folding: a cycle of four, two folds alternating; the podal, 9 less and 17 less",
                        "Exhibit ONE · across with 10-next-co-possibling, the bi-coupling, me 1 with me 1",
                        "the 74th · one me, its four points of one circle",
                        "the 76th · two spirals both observing, the two, −1 a moment",
@@ -96,7 +96,7 @@ for i, t in enumerate(("a partner's saying · living spacing betweens of prime s
 
 # ================= 1 · the between surface of the 5's and the 7's mes =================
 over.append(word(60, 196, 470, f"1 · the between surface of the {P}'s and the {Q}'s mes", weight=600, size=15))
-over.append(word(60, 218, 470, f"a row the {P}'s spacing, a column the {Q}'s: moves along to me 1", size=12, color=GREY))
+over.append(word(60, 218, 470, f"a row the {P}'s spacing, a column the {Q}'s: mes along to me 1", size=12, color=GREY))
 over.append(word(60, 236, 470, "from its other-than me · a cell, the moment of the two from it", size=12, color=GREY))
 GX, GY, CW, CH = 126, 284, 54, 44
 over.append(word(GX, 256, CW * Q, f"the {Q}'s spacing →", "left", 600, 11, 14, GREY))
@@ -185,8 +185,8 @@ for r_, lab in enumerate((f"the {P}'s all-parity", f"the {Q}'s all-parity", f"th
 YD = SY + 4 * (SC + 3) + 18
 for i, t in enumerate((f"● from moment {DOT['from']} both all-parities invert at all moments: both podal",
                        "● me 1 with me 1 inverse at all moments: bi-inversioning",
-                       "● Exhibit ONE's bi-folding: four moves, two folds alternating",
-                       "● two moves on, across its bi-folding, the podal: 9 less, 17 less")):
+                       "● Exhibit ONE's bi-folding: a cycle of four, two folds alternating",
+                       "● two on, across its bi-folding, the podal: 9 less, 17 less")):
     over.append(word(MX, YD + 18 * i, 430, t, size=11.5, h=16, color=GREY))
 
 # ================= 5 · the 3 and the 5: the between surface of 15 mes =================

@@ -21,7 +21,6 @@ t84 = importlib.util.module_from_spec(spec); spec.loader.exec_module(t84)
 c = t84.c
 S307 = ("With an even spiral, from an opening of each self with a parity inverting one to the next along, each self inverts with each moment, "
         "its parities again each second moment, a spiral of two in its own inverting")
-S306 = "With an odd spiral a 0 a self shares with 10 sits with one like pair and moves one self on each second moment"
 FAMILIES = ((1, 2, 2), (1, 2, 3), (1, 2, 4), (3, 2, 2), (3, 2, 3), (1, 4, 2), (5, 2, 2), (3, 4, 2))   # the odd, the even, the pairs
 SHOWN = (3, 2, 4)                                                                                     # the drawing's spirals: four pairs of the 3 and the 2
 PANEL1 = (3, 4, ((1, 1, -1), (1, -1, 1, -1)), ((1, 1, -1), (1, -1, 1, 1)), 14)                         # a pair of the 3 and the 4 from two openings
@@ -75,9 +74,9 @@ def checks(root):
                       key=lambda p: int(re.search(r"_v(\d+)", p).group(1)))
     thirty = open(versions[-1], encoding="utf-8").read() if versions else ""
     own["thirty"] = os.path.basename(versions[-1]) if versions else ""
-    ok = said(S307, thirty) and said(S306, thirty)
+    ok = said(S307, thirty) and said("With an odd spiral a 0 a self shares with 10 sits with one like pair and moves one self on each second moment", thirty)
     say("is" if ok else "is-not", f"Exhibit THIRTY's own, in {own['thirty']}: its 307 of an even spiral alone, *{S307}*; and its 306 of a like pair, "
-        f"*{S306}*")
+        + "*With an odd spiral a 0 a self shares with 10 sits with one like pair and moves one self on each second moment*")
 
     # 2, 3 and 4 · all openings of eight small spirals, at both links
     tally = collections.Counter()

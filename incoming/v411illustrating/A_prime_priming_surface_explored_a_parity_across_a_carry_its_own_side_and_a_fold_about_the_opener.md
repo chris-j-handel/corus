@@ -6,7 +6,7 @@ Incoming · v411illustrating · 28 November 2026 · a partner's saying of a prim
 
 ## In one minute
 
-- **The drawing asked for is the 71st,** drawn by v410illustrating: *A Newborn Priming a Surface* · *Opening at Its Square, a Cell in Its Copies, One Crossed and the Others Open*. A second hand at it here: its artboard made a next time by its maker is the offered one, byte for byte, and its view other-than at no pixel; its check 21 lines is; the plan's lines at all fifteen drawings 135 is. Nothing found that harms.
+- **The drawing asked for is the 71st,** drawn by v410illustrating: *A Newborn Priming a Surface* · *Opening at Its Square, a Cell in Its Copies, One Crossed and the Others Open*. A second hand at it here: its artboard made a next time by its maker is the offered one, byte for byte, and its view other-than at no pixel; its check 21 lines is; the plan's lines at all fifteen drawings 135 is. No harm found.
 - **A partner's saying, a word a row, co-chained from the origin:** a local 0, a me-now; priming; a surface; transmissioning; pixelation; open spaces; a prime universing. All seven are executed by their numbers.
 - **Transmissioning, by its cells:** two rounds stay, the seam's and the newborn's, and a cell is across between them, one cell of both. Its line or no line is at all its copies, other-than at none; one copy alone is at the newborn's 0, crossed. With Natural Transmissioning's parity across and carry its own side, a candidate.
 - **In small numbers, 6 by 5 is the round of 30:** its two open columns are the cells 1 and 5 of 6 in their copies, and the row at 5's 0 crosses 5, its own 0, and 25, its opening. The open cells are the eight of 30.
@@ -58,7 +58,7 @@ Natural Transmissioning says an abundancing, *a +1 in neither alone*, arising wi
 - Its check: 21 lines is, 4 found, 1 a placing, the checks of the 63rd, the 64th and the 65th executed in it whole.
 - The plan's lines at all fifteen drawings, the 57th to the 71st: 135 is and 43 found.
 - v410illustrating's line of offers to the 71st with a universe not ending, with the managing's harm check: merging whole with the main line, no living file among its files, the set's check passing, no released word, and no partner's saying as a line of its own.
-- **Found, for its writer's hand or the managing's:** the 71st's page and the value page say the 71st with 1436 words, of its offering; with a universe not ending carried in, the plan's lines say it with 1445. Nothing that harms.
+- **Found, for its writer's hand or the managing's:** the 71st's page and the value page say the 71st with 1436 words, of its offering; with a universe not ending carried in, the plan's lines say it with 1445. No harm.
 
 ## What it is not
 
@@ -67,7 +67,7 @@ Natural Transmissioning says an abundancing, *a +1 in neither alone*, arising wi
 - No sentence of it is new to the field's mathematics: two rounds torusing is the remainder theorem; open cells by the newborn less 1, Euler's totient multiplying; a seam, a primorial; a seam's +1, Euclid's number.
 - Transmissioning with Natural Transmissioning is this session's saying, a candidate. A partner's saying is as said, and this page is no explaining of a partner's meaning.
 
-## A sentence for a partner's is or is-not, nothing waiting at it
+## A sentence for a partner's is or is-not, no doing waiting at it
 
 Transmissioning a surface is a cell across at the next round in as many copies as the newborn, its line or no line at all of them, and one copy alone crossed at the newborn's 0. ( is-or-is-not? )
 

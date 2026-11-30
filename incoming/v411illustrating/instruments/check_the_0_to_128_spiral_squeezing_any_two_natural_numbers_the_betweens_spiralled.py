@@ -10,7 +10,7 @@ and this 0 to 128 spiral squeezing the rigorizor of 1 to 17 resolving as a unive
 living file, its words and its code, as the 80th's check opens it. Two universes are two spirals of a natural number of
 mes, bi-coupling me 1 with me 1, both observing; in a round of three, me 1 of a universe reaches the next's me 1 by its
 10 and the prior's by its 6. A location is the mes of the other-than mes, one − apiece at the opening; a spacing the
-moves along from an other-than me to me 1. A universe's alternation is its mes from me 1 along, all other-than their
+mes along from an other-than me to me 1. A universe's alternation is its mes from me 1 along, all other-than their
 prior me. The crossing is the earliest moment the bi-coupling mes are other-than one another. It says a line apiece of
 what the 81st drawing draws: is, is-not, found or a placing. The drawing's numbers are made here, and the maker draws
 what this check gives. It writes no file.
@@ -66,7 +66,7 @@ def explained(r, m, crossing, yet, two, grows):
 
 
 def squeezed(lo, hi, x):
-    """0 on the one and 128 on the other: a natural number's at, by its moves from the one."""
+    """0 on the one and 128 on the other: a natural number's at, by its numbers from the one."""
     return ALL * (x - lo) / (hi - lo)
 
 
@@ -233,7 +233,7 @@ def checks(root):
 
     # 11 · the drawing's own
     own["squeezed"] = {x: {b: squeezed(x[0], x[1], b) for b in range(x[0], x[1] + 1)} for x in SQUEEZED}
-    say("placing", "0 on one natural number and 128 on the other, a between at 128 times its moves from the one over the moves from the one to "
+    say("placing", "0 on one natural number and 128 on the other, a between at 128 times its numbers from the one over the numbers from the one to "
         "the other: the 3 and the 7's 4, 5 and 6 at 32, 64 and 96; the band between 23 and 105 a partner's prime interest universe; the "
         "vertices as a triangle, the crossings as a map and the moments as rows: the drawing's own")
     return lines, own
