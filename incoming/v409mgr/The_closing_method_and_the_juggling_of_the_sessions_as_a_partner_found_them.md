@@ -52,6 +52,7 @@ As a partner named it. What the managing did at a turn, and what served:
 - **The page for the reorganizing named a page after its renaming, and a time ahead of the clock.** v413captain and the managing found them; mended at #1547.
 - **The managing's own number of notes, by its own pattern and not the kit's.** Mended to the kit's, a note a line opening `- `.
 - **Sessions joined after the winding down read as winding down.** The two instruments have them apart.
+- **A reply's shape suggested to the sessions, at a partner's asking of 11:48, became a rule at a session's reply.** A partner at v413bothbothing, 12:26, as said: *this is so contorted it isnt helping at all. drop the structured rules of responding. where is this session aiming biggest picture* The shape is withdrawn as a form, as five heads were on 29 November; a reply is plain, the one thing in front with its is and its is-not explained.
 
 ## 6. What this page does not see
 
