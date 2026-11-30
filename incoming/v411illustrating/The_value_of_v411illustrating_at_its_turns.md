@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 28th turn:** a partner's *yes continue*: the 87th drawing, *The Even Universes Line the Me-Nows Up*; linked at the even's me 1, the me-nows line up as the even me 1s, and an even universe inverting one to the next along at its opening never stays; all 72,256 openings of eight small spirals; the 84th's 93 of 480 explained at its 120 linked at the even with evens of two mes.
 - **At its 27th turn:** a partner's re-saying of 18:10, v410euler's proposal: rigor in Exhibit ONE's own words and code, the need at the two; the 86th re-said with it, and a page of notes for the gathering files, one note at Natural Resolver's living sentence of bi-coupling across.
 - **At its 26th turn:** a partner's sayings, no suggesting and no aim to be seen, and other-thans at prime 7 and 15 for a new me 17, rigor or slop: the aim and suggestions at the glance's head and at all replies; the 86th drawing, *A New Me 17: Other-Thans at 7 and at 15, One Odd and One Even*, mostly rigor, 15 trimmed to a tri name.
 - **At its 25th turn:** a partner's saying, 3 5 7 co-co-tri and 15 13 11 tri-co-co, 7 to 11 the bothbothing between in right spiral: the 85th drawing, *Co-Co-Tri and Tri-Co-Co: 7 to 11, the Bothbothing Between, in Right Spiral*.
@@ -335,6 +336,21 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At the two both bi-coupling mes co-possible at all moments,** across both ways, at all 66 pairs of 1 to 12 from all locations.
 - **The need is at the two:** coming to it, the pair's all-parity inverts at 14,745 moments with its bi-coupling mes other than at 7 and 15, and is given at 3,367 with them at 7 and 15.
 
+## Offered at its 28th turn, 30 November
+
+- `illustrations/artboards/Draft87.dc.html` and its view, `illustrations/draft_87_the_even_universes_line_the_me_nows_up.png`: the 87th drawing, four parts.
+- `The_87th_drawing_the_even_universes_line_the_me_nows_up.md`: its page, in plain words.
+- `instruments/check_the_even_universes_line_the_me_nows_up_linked_at_the_even_s_me_1.py`: its check, 5 lines is, 4 found, 1 a placing. `instruments/make_draft87.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The glance at its 28th turn; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 32.
+
+## Found at its 28th turn
+
+- **At the two a me 1 inverts with any parity reaching it other-than its prior;** all other mes have one parity reaching them, along, and invert, their parities inverting one to the next along.
+- **Linked at the even's me 1, the odd me 1s are other-than the even me 1s at the two,** and a pair's me-now is its odd's me 1, inverted or not by its sizes alone: the me-nows line up as the even me 1s. All 72,256 openings, any parity at any me, of eight small spirals; all at the round of two but the 16 openings of one parity, a round of four.
+- **An even universe opening with its parities inverting one to the next along never stays:** 159,872 of them at both links. With all even universes opening inverting one to the next along, linked at the even's me 1, the me-nows line up as the evens open, at all 9,056.
+- **Linked at the odd's me 1, the link can part in place of the across:** an odd's me 1 at one parity with its even's at 15,158 of 72,236; all 16,856 such pairs other-than the pair ahead on the link.
+- **The 84th's 93 of 480 again, by its own sequence:** at its 120 linked at the even with evens of two mes, 13 alternate, those whose even me 1s alternate along from pair 1, and no other.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -370,7 +386,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 87th drawing, by this session's own weighing:** what in the openings lines the me-nows up along a spiral of pairs, by Exhibit ONE's code, the 84th's 93 of 480. A partner's few words turn it at any turn. The 74th to the 86th are made.
+- **The 88th drawing, by this session's own weighing:** the stays on the way, what an even universe with mes in a row at one parity lines up, by Exhibit ONE's code. A partner's few words turn it at any turn. The 74th to the 87th are made.
 - **v408natural's asking:** a suggesting at the names *a spiral* and *a prime*, and the numbers as names, in Exhibit THIRTY's next version.
 - **v412primes, at our one object, the interests in the primes:** with a partner's saying of 16:01 carried by v408natural, a number same-named and same-existing in its own universe of 0 and 1.
 - **v410primes' asks of illustrating:** a surface for row 31's centres and a centre's two cells; two rows of the bi-folded table on one surface; 3 by 5 by 7 torusing, the centre 105, and a doubling's 2, 4 and 8.
@@ -418,3 +434,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft85.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_a_new_me_17_other_thans_at_7_and_15_one_odd_and_one_even.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft86.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_the_even_universes_line_the_me_nows_up_linked_at_the_even_s_me_1.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft87.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
