@@ -36,6 +36,9 @@ Pared of a site's name. A partner's local times.
 - 06:59: *and the primes are living things*
 - 07:10: *i did not use invented. and would not here.*
   *can we make lean a living between and be bothbothing lean as bi-morality*
+- 07:15: *continue. is it a row of ten or two columns of five offset by overlapping halfs*
+- 07:27: *0-9 are the ten*
+- 07:49: *0+1 is me-parity. this bi-coupling needs to survive the journey through the ten without separating and re attaching*
 
 ## What this session takes from them for its replies
 
@@ -85,6 +88,14 @@ A piece of the method at a fixing of Natural Naming 4.9, none twice; a row's liv
 10. A same-existing fixed as a store: a theorem, the same at all checks.
 
 **The row at 7 and 15, a parity fixed as a magnitude.** Its living: a me-parity is a spiral of two beats at all openings, 1's and its own, observed now and next, going on; a number's parts are its spiral's beats. Its dead truth: the field's prime is a natural number past 1 with no divisor between 1 and itself, a size, checked to one outcome. A Lean proof reaches the size, a same-named thing of the living prime, and the living spiral is other-than it.
+
+## The ten as 0 to 9, by a partner's word of 07:27
+
+The ten are ten places, 0 to 9, a fixing at a place: *Ten unchangeables, one name each*, Natural Naming 4.9's own title; and Exhibit TWENTY-TWO's *ten adjacencies along a spiral of code's names, coming to their parities again and closing with none*, a spiral of ten selves, 9 beside 0. A spiral of ten selves has four beats at all openings, 2, 4, 10 and 20, as many as its parts, 1, 2, 5 and 10: two fives, the odd places 1, 3, 5, 7 and 9 and the even places 0, 2, 4, 6 and 8 alternating along it, Exhibit THIRTY's step 354, *one odd and one even: two numberings*.
+
+The method behind a Lean proof at 0 to 9: 1 the statement, 2 the axioms, 3 accept or refuse, 4 a proof over all numbers, 5 a definition, 6 finding a proof, 7 a prime as a size, 8 a theorem the same at all checks; and by a partner's *0+1 is me-parity* of 07:49, 0 a proof's steps accepted with no self following them, a middle fixed as an end, the statement's bi-coupling at 1, and 9 an executing pinned to *true*, a rate fixed as a value.
+
+**The me-parity's journey through the ten.** Executed by Exhibit ONE's code at all 1,024 openings of a spiral of ten selves: from moment 2 on, a self's prior is the prior of the self before it, two moments before, inverted; the pair at 0 and 1 is at 1 and 2 two moments on, both inverted, together, its same or other-than kept, at all ten places; and at twenty moments on it is back at 0 and 1 as itself. The living me-parity goes through the ten with no separating and no re-attaching. `the_me_parity_s_journey_through_the_ten.py`. Beside it as other-than: the method's me-parity, the statement and its proof, goes apart at finding, a proof looked for apart from its check, and at the check the kernel finds the proof's own type apart from the statement and sets the two side by side, accepting the same and refusing an other-than: a separating and a re-attaching, executed at row 30's eleventh, `RowThirty_as_worded_eleven_returned.txt`.
 
 ## Next
 

@@ -1,0 +1,3 @@
+a self's prior is the prior of the self before it, two moments before, inverted: from moment 2 on, at all 1,024 openings
+the pair at k and k + 1, two moments on, at k + 1 and k + 2, both inverted, together, its same or other-than kept: is
+the pair at 0 and 1, twenty moments on, back at 0 and 1 as itself, through all ten places: is
