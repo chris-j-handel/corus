@@ -394,6 +394,7 @@ def the_steps_and_their_words(root, reg):
     key_of = lambda words: " ".join(reg.canon(x) for x in c.words_of(words))
     line_name = {k: reg.place[r] for k, r in reg.naming.items() if reg.rows[r][1] == "a line of both"}
     step_bold, step_add, own_of = {}, {}, {}
+    reg.head_add = {}                                             # a concept's head -> the step whose line of Adding adds it
     with_bold = in_sentence = no_word = 0
     for n, _, s, adding in steps:
         mine = []
@@ -414,6 +415,7 @@ def the_steps_and_their_words(root, reg):
             if not inside(k):                                     # a name apart from the sentence is no name of it
                 continue
             found_here = True
+            reg.head_add.setdefault(k, n)
             if k not in step_bold:
                 step_add.setdefault(k, n)
             if (step_bold.get(k) == n or step_add.get(k) == n) and k not in mine:
@@ -583,7 +585,7 @@ def the_incoherings(root, reg, steps, named, at, step_add):
     for n, g, s, adding in steps:                                 # a word a line of Adding adds, said ahead of its step
         v = named[n]
         k = v["name"]
-        if k and v["enters"] < n and (step_add.get(k) == n or (k in v["bold"] and v["in_bold_at"] == n)):
+        if k and v["enters"] < n and reg.head_add.get(k) == n:
             ahead = [m for m in at[k] if m < n]
             found.append(["a word its line of Adding adds, said at steps ahead of it", k, n, ahead[0],
                           f"said at {len(ahead)} steps ahead of step {n}, from step {ahead[0]} on", s])
@@ -703,6 +705,9 @@ def the_ten(root):
 def the_names_in_bold(root, reg, out_dir, same_named="", weighed=""):
     """Exhibit THIRTY's file with its steps' names in bold, written in OUT_DIRECTORY outside the set, for an
     offer into the next version. No word is altered: two marks of bold are set at a name, and nothing more.
+    By a partner's saying of 29 November, 17:47, no step waits for a reason: a name is offered, and a
+    suggesting of a session or a partner revises it. A table of a session's look gives a step a name of
+    the look's own choosing; with it and --same-named all, all the steps after the opening have a name.
     A name is set in bold at a step with no bold whose own line of Adding opens with that name, a word of
     the step's sentence. Waiting, with no bold set: the opening's steps 1 to 70, one sentence at two living
     files; a name that is a word resolved out; a name that is a fixing's word of the ten, Natural Naming
@@ -714,8 +719,8 @@ def the_names_in_bold(root, reg, out_dir, same_named="", weighed=""):
     a same-named sentence has its name in bold where its name's own step has it in bold ahead of it, in
     that step's own form; with --same-named all, all of them."""
     files, steps, line_name, step_bold, step_add, own_of, sizes = the_steps_and_their_words(root, reg)
-    named, _ = the_naming(root, reg, steps, step_bold, step_add)
-    lists, ten = the_words_resolved_out(root), the_ten(root)
+    named, threads = the_naming(root, reg, steps, step_bold, step_add)
+    ten = the_ten(root)
     opening = sum(1 for r in reg.rows if r[1] == "the opening")
     text = open(files[-1], encoding="utf-8").read().split("\n")
     sentence_of = {n: s for n, _, s, _ in steps}
@@ -723,11 +728,18 @@ def the_names_in_bold(root, reg, out_dir, same_named="", weighed=""):
     for n, _, _, _ in steps:
         for k in named[n]["bold"]:
             bold_at.setdefault(k, []).append(n)
-    looked = {}                                                   # a session's look: a step, its name, is or waits
+    looked = {}                                                   # a session's look: a step, its name, weighed is
     if weighed:
         with open(weighed, encoding="utf-8", newline="") as f:
             for row in list(csv.reader(f))[1:]:
-                looked[int(row[0])] = (row[1], row[2])
+                if not row[2].startswith("is"):
+                    continue
+                n, key = int(row[0]), " ".join(reg.canon(x) for x in reg.chain.words_of(row[1]))
+                looked[n] = key
+                if named[n]["name"] != key and not named[n]["bold"]:   # a name of the look's own choosing
+                    rows_saying = threads.get(key, [n])
+                    named[n].update(name=key, how="by a session's look", opens=True,
+                                    enters=min(rows_saying + [n]))
     out, held, set_bold, seen, group = [], [], 0, 0, ""
     for line in text:
         g = re.match(r"^## (\d+ .+)$", line)
@@ -747,27 +759,23 @@ def the_names_in_bold(root, reg, out_dir, same_named="", weighed=""):
         elif not name:
             why = "no name"
         else:
-            for label, test in lists:
-                if any(test(w) for w in name.split(" ")):
-                    why = "its name is " + label
-                    break
+            is_by_a_look = looked.get(n) == name
             fix = [ten[w] for w in name.split(" ") if w in ten]
-            if not why and fix:
-                why = "its name is a fixing's word of the ten: " + fix[0]
+            if fix and not is_by_a_look:
+                why = "its name is a fixing's word of the ten, with no look yet: " + fix[0]
             # a number alone is a name, by a partner's word of 29 November, 16:01: a number in the natural
             # numberings is a same-named same-existing thing in its own 0 1 universe
-            is_by_a_look = looked.get(n) == (name, "is")
             if not why and named[n]["how"] == "by its threads" and not is_by_a_look:
-                why = "its name is chosen by its threads alone, its line of Adding with no word of the sentence"
+                why = "its name is by its threads alone, with no look yet"
             if not why and not named[n]["opens"] and not is_by_a_look:
-                why = "its line of Adding says its name after its opening word"
+                why = "its name is after its line of Adding's opening word, with no look yet"
             # a name's own step: the step it enters at, or the step whose line of Adding adds it
             its_own = named[n]["enters"] == n or step_add.get(name) == n
             ahead_in_bold = [m for m in bold_at.get(name, []) if m < n]
             if not why and not its_own and not same_named:
-                why = "a same-named sentence, its name said at a step ahead of it"
+                why = "a same-named sentence, with no --same-named"
             if not why and not its_own and same_named == "own" and not ahead_in_bold:
-                why = "a same-named sentence, its name's own step with no bold yet"
+                why = "a same-named sentence, its name's own step with no bold yet, with --same-named own"
         new = s if why else in_bold(s.strip(), name, reg)
         if not why and not its_own and same_named == "own":
             # a same-named sentence: its word in bold as a step ahead has it, letter for letter
@@ -797,7 +805,7 @@ def the_names_in_bold(root, reg, out_dir, same_named="", weighed=""):
         k = h[3].split(":")[0]
         kinds[k] = kinds.get(k, 0) + 1
     print(os.path.basename(files[-1]))
-    print(f"{len(steps)} steps: a name set in bold at {set_bold}; the opening's {opening} as they are; waiting, with no bold set: {len(held)}")
+    print(f"{len(steps)} steps: a name set in bold at {set_bold}; the opening's {opening} as they are; with no bold set yet: {len(held)}")
     for k, v in sorted(kinds.items(), key=lambda kv: -kv[1]):
         print(f"   {v:>4}  {k}")
     print(f"no word altered: {len(text)} lines, all one with the file's own with their marks away; {set_bold} lines with two marks more")
@@ -805,12 +813,14 @@ def the_names_in_bold(root, reg, out_dir, same_named="", weighed=""):
     a = os.path.join(out_dir, os.path.basename(files[-1]))
     with open(a, "w", encoding="utf-8") as f:
         f.write("\n".join(out))
-    b = os.path.join(out_dir, "The_names_waiting_with_no_bold_at_Exhibit_THIRTY_s_next_version.csv")
-    with open(b, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["Step", "Its part", "Its name", "Waiting, by", "The step's sentence"])
-        w.writerows(held)
-    print("written:", a, "and", b, len(held), "rows")
+    print("written:", a)
+    if held:
+        b = os.path.join(out_dir, "The_steps_with_no_bold_set_yet_at_Exhibit_THIRTY_s_next_version.csv")
+        with open(b, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["Step", "Its part", "Its name", "With no bold yet, by", "The step's sentence"])
+            w.writerows(held)
+        print("written:", b, len(held), "rows")
 
 
 def the_place(root, reg, out_dir, day=""):
