@@ -50,6 +50,8 @@ With the five lines ahead and nothing given, 23 of the 39 lines are whole: 1, 3,
 
 The words still open, the origin's next work: *named* and *name*, at lines 4, 5, 6, 13, 17, 18, 19, 20, 25, 26 and 31; *set*, at 2, 6, 7 and 21; and *no*, *not*, *same*, *only* and *two*, at 2, 4, 5, 28 and 51. All are of things side by side in one now: the across of things, beside the origin's across of a next from its prior.
 
+Beside it, at v413bothbothing's #1606, from a partner's lines at that session: the four things, nothing arriving, math arriving alone, logic arriving alone, and both arriving together, are this across, math arriving or not and logic arriving or not, side by side in one now. For the next explorer's weighing; the origin's opening stays open.
+
 ## Open
 
 The question at the head of this page: what is the origin's opening? Open at the restart, by a partner's word.
