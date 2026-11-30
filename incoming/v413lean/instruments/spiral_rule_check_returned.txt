@@ -1,0 +1,19 @@
+the reading and the resolver, 1 to 64 selves, 400 moments: same
+selves, first moment again, moments to again
+      1  1      4      0.014 ms
+      2  1      2      0.006 ms
+      3  1     12      0.016 ms
+      4  1      2      0.005 ms
+      5  1     20      0.028 ms
+      6  1      2      0.006 ms
+      7  1     28      0.090 ms
+      8  1      2      0.007 ms
+      9  1     36      0.070 ms
+     10  1      2      0.007 ms
+     11  1     44      0.098 ms
+     17  1     68      0.198 ms
+     59  1    236      2.074 ms
+     61  1    244      2.089 ms
+    101  1    404      6.465 ms
+    257  1   1028     51.771 ms
+   1001  1   4004    754.823 ms

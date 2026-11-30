@@ -1,0 +1,3 @@
+SpiralOfSelves_a_wrong_row.lean:56:55: error: Tactic `decide` proved that the proposition
+  againWith 17 34 = true
+is false

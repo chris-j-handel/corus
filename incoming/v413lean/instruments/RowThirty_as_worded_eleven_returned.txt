@@ -1,0 +1,6 @@
+RowThirty_as_worded_eleven.lean:43:56: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (sentence11old 495 = true) = true → decide (sentence11old 495 = true) = true

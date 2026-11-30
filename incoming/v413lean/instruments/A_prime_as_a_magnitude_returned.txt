@@ -1,0 +1,4 @@
+'thirteen_is_prime' does not depend on any axioms
+A_prime_as_a_magnitude.lean:15:51: error: Tactic `decide` proved that the proposition
+  isPrime 15 = true
+is false

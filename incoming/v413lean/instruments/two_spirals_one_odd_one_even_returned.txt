@@ -1,0 +1,12 @@
+p = 3: spiral of 2 alone, again with [2, 4]; spiral of 3 alone, again with [4, 12]
+        apart in one society: again with [4, 12]; every self's priors the same as alone, 24 moments, all openings: is
+        bi-coupling across, 2 along and 3 across: all 64 openings again with [2, 3, 4]; Exhibit ONE's opening again with 2
+        bi-coupling across, 3 along and 2 across: all 64 openings again with [2, 3, 4]; Exhibit ONE's opening again with 2
+p = 5: spiral of 2 alone, again with [2, 4]; spiral of 5 alone, again with [4, 20]
+        apart in one society: again with [4, 20]; every self's priors the same as alone, 40 moments, all openings: is
+        bi-coupling across, 2 along and 5 across: all 1024 openings again with [2, 4, 5]; Exhibit ONE's opening again with 2
+        bi-coupling across, 5 along and 2 across: all 1024 openings again with [2, 4, 5]; Exhibit ONE's opening again with 2
+p = 7: spiral of 2 alone, again with [2, 4]; spiral of 7 alone, again with [4, 28]
+        apart in one society: again with [4, 28]; every self's priors the same as alone, 56 moments, all openings: is
+        bi-coupling across, 2 along and 7 across: all 16384 openings again with [2, 4, 7]; Exhibit ONE's opening again with 2
+        bi-coupling across, 7 along and 2 across: all 16384 openings again with [2, 4, 7]; Exhibit ONE's opening again with 2
