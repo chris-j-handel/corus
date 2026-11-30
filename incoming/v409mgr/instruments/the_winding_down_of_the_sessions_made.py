@@ -26,6 +26,7 @@ DOCS = {
  'v409mgr': [('The managing table of the living expedition', r'managing_table')],
  'v412pvnp': [("Euler's formula math explaining, its tab of the ten, v410euler's", 'incoming/v410euler/Euler_s_universe_ten_between_its_dead_truth_and_its_living_intelligence.md')],   # its mirror at an other session's folder, by v412pvnp's line of 30 November, 11:03
 }
+ALL = [f for f in git('ls-tree', '-r', '--name-only', 'origin/main', 'incoming/').split('\n') if f]
 plain = [r for r in csv.DictReader(open(os.path.join(HERE, '..', 'The_sessions_now_in_plain_words.csv'), encoding='utf-8')) if r['living or prior'] == 'living' and not r['doing now in plain words'].startswith('Joined')]
 lines = json.load(open(COMMENTS, encoding='utf-8'))
 opens = json.loads(gh(f'repos/{REPO}/pulls?state=open&per_page=100') or '[]')
@@ -47,6 +48,8 @@ for p in plain:
         for v in val:
             if 'word for word' in git('show', f'origin/main:incoming/{s}/{v}'): pared = [v + ', its sayings word for word']; break
     whole = pick(r'as_a_partner_gave_it|full_transcript|whole_transcript')
+    if not whole:   # a session's whole conversation as a partner gave it to an other session, at that session's folder
+        whole = [f for f in ALL if re.search(r'/given_to_this_session/.*_of_' + re.escape(s) + r'_as_a_partner_gave_it', f)]
     docs = []
     for title, pat in DOCS.get(s, []):
         c = [pat] if pat.startswith('incoming/') and git('ls-tree', '--name-only', 'origin/main', pat).strip() else ([] if pat.startswith('incoming/') else pick(pat))
