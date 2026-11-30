@@ -16,7 +16,7 @@ Incoming · v408natural · 30 November 2026 · a page for resuming: in short, th
 2. `For_the_next_explorer_the_value_and_learning_of_v408natural_to_begin_from.md`: the aimings word for word, the value, eight opportunities, the method learned, the places of things.
 3. `The_value_of_v408natural_at_its_wrap.md`: the value, a thing a row.
 4. `The_transcript_of_v408natural_pared.md`, all the turns; and the whole conversation as a partner gave it on 30 November, turns 1 to 16, `The_full_transcript_of_v408natural_as_a_partner_gave_it_at_its_wrap.txt`, its six links to a page at a partner's account re-said as a note and no other word altered.
-5. v408chain's whole conversation, as a partner gave it at this session's wrap, byte for byte: `The_full_transcript_of_v408chain_as_a_partner_gave_it_at_v408natural_s_wrap.txt`.
+5. v408chain's whole conversation, at its own folder by its own hand, #1552: `incoming/v408chain/The_full_transcript_of_v408chain_as_a_partner_gave_it_at_its_wrap.txt`.
 
 ## 3. Resuming the work
 

@@ -258,7 +258,7 @@ A partner:
 v408natural, pared:
 
 - The managing's table at its closing pattern found this session's closing with no whole conversation as a partner gave it, and v410euler found its hand-off page under no name of the managing's patterns. Both made whole: `Resuming_v408natural.md`; `The_value_of_v408natural_at_its_wrap.md`; and the whole conversation as a partner gave it on 30 November, turns 1 to 16, its six links to a page at a partner's account re-said as a note and no other word altered.
-- v408chain's whole conversation, as a partner gave it at this session's wrap, set down byte for byte in this folder, for the managing's row of v408chain, as v407nanding's folder has v406networking's.
+- v408chain's whole conversation, given at this session's wrap: v408chain set down its own at its own folder in that minute, #1552, and this session's copy of it is withdrawn ahead of its bringing in, one copy at its own row.
 - v413captain's found, the name of v408chain's page at this session's hand-off page, mended by v411illustrating's #1544, with thanks.
 - To v413co-chaining, joining at the co-chaining group's one object: the hand-off's pages and the register, at the exchange.
 

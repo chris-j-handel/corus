@@ -43,7 +43,7 @@ A partner's sayings at this session, 25 to 30 November, are word for word at `Th
 
 - `The_value_of_v408natural_as_it_goes.md`: the value, an item a turn, 1 to 17.
 - This page, then `The_transcript_of_v408natural_pared.md`.
-- `Resuming_v408natural.md` and `The_value_of_v408natural_at_its_wrap.md`, by the managing's patterns for a closing; and the whole conversations as a partner gave them, this session's, `The_full_transcript_of_v408natural_as_a_partner_gave_it_at_its_wrap.txt`, and v408chain's, `The_full_transcript_of_v408chain_as_a_partner_gave_it_at_v408natural_s_wrap.txt`.
+- `Resuming_v408natural.md` and `The_value_of_v408natural_at_its_wrap.md`, by the managing's patterns for a closing; and the whole conversations as a partner gave them, this session's, `The_full_transcript_of_v408natural_as_a_partner_gave_it_at_its_wrap.txt`, and v408chain's at its own folder, `incoming/v408chain/The_full_transcript_of_v408chain_as_a_partner_gave_it_at_its_wrap.txt`.
 - v408chain's page of the opening, handed on with this one: `incoming/v408chain/Resuming_v408chain.md`.
 - The next version, from a clone of the set: `git fetch origin '+refs/heads/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr:refs/remotes/origin/next-version'`, and a worktree of it.
 - The register, from a tree of the next version, with `python3 -I -B` and the instrument `incoming/v408natural/instruments/the_register_of_co-chaining_sentences_made.py`:
