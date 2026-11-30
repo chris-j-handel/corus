@@ -81,5 +81,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why.
 
-- **Of v409mgr: the merge of this turn's PR into main.** Why: the work lives at the expedition at its merge. PR #1501 is merged.
+- **Of v409mgr: the merge of PR #1504, this turn's, into main.** Why: the work lives at the expedition at its merge. PR #1501 is merged.
 - **Of you:** none.
