@@ -1,0 +1,15 @@
+lean TakingTurns.lean   (Lean 4.33.1, no library)
+'Run.still_stays' depends on axioms: [propext, Quot.sound]
+'Run.math_does_not_survive_logic_going_still' depends on axioms: [propext, Quot.sound]
+'Run.logic_does_not_survive_math_going_still' depends on axioms: [propext, Quot.sound]
+'Run.no_moment_still' depends on axioms: [propext, Quot.sound]
+'Run.the_turn_passes' depends on axioms: [propext, Quot.sound]
+'Run.taking_turns_once_parted' depends on axioms: [propext, Quot.sound]
+'Run.taking_turns_is_the_only_way' depends on axioms: [propext, Quot.sound]
+'Run.together_while_not_parted' depends on axioms: [propext, Quot.sound]
+'Run.together_forever_or_turns_from_the_parting' depends on axioms: [propext, Quot.sound]
+'Run.turns_are_waiting_living_and_parting' does not depend on any axioms
+'Run.relation_next' does not depend on any axioms
+'Run.taking_turns_the_relation_inverts_with_each_moment' does not depend on any axioms
+'Run.together_the_relation_is_same_existing' does not depend on any axioms
+exit 0

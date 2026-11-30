@@ -1,0 +1,15 @@
+python3 -I incoming/v413bothbothing/instruments/all_rules_of_two_parities.py
+256 rules, 4 openings apiece
+both living, no two inversions at one moment: 2
+    00→01 01→11 10→00 11→10 · its mirror, (Q, −P)
+    00→10 01→00 10→11 11→01 · the right spiral step, (−Q, P)
+both living, each waiting for the other, parting again and again: 2
+    00→01 01→11 10→00 11→10 · its mirror, (Q, −P)
+    00→10 01→00 10→11 11→01 · the right spiral step, (−Q, P)
+both living, each waiting for the other: 3
+    00→01 01→11 10→00 11→10 · its mirror, (Q, −P)
+    00→10 01→00 10→11 11→01 · the right spiral step, (−Q, P)
+    00→11 01→10 10→01 11→00 · the sign flip, (−P, −Q)
+both living, nothing else asked: 47
+is
+exit 0
