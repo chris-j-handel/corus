@@ -1,0 +1,11 @@
+lean TurnTakingIntoBetweens.lean   (Lean 4.33.1, no library)
+'inverting_A_is_A_entering' does not depend on any axioms
+'no_between_keeps_A' does not depend on any axioms
+'alike_enters_into_a_between' does not depend on any axioms
+'betweens_again_and_again' depends on axioms: [propext, Quot.sound]
+'together_round' does not depend on any axioms
+'together_still' depends on axioms: [propext, Quot.sound]
+'single_enterings_again_and_again' depends on axioms: [propext, Quot.sound]
+'co_existing_as_two_is_turn_taking_into_betweens' depends on axioms: [propext, Quot.sound]
+'turn_taking_into_betweens_lives' depends on axioms: [propext, Quot.sound]
+exit 0

@@ -1,0 +1,7 @@
+python3 -I incoming/v413bothbothing/instruments/a_spiral_of_one_self_by_the_code.py .
+prior −: priors − + + − − + + − − + +
+   (prior, now): −+ ++ +− −− −+ ++ +− −− −+ · one inverting a step: True · four forms round: True
+prior +: priors + − − + + − − + + − −
+   (prior, now): +− −− −+ ++ +− −− −+ ++ +− · one inverting a step: True · four forms round: True
+is
+exit 0
