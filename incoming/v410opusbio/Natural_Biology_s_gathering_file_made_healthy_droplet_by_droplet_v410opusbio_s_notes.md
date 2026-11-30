@@ -59,7 +59,8 @@ A partner's word of 30 November, 09:25, as said: *yes do no harm improving to al
 - **5.5, two spirals:** v412primes' executing, a lone universe parted after any number of nows bi-coupled, its place going on the same: is. v413lean's one-way across, a wall one way, a candidate with it: `incoming/v413lean/instruments/a_one_way_across_between_two_spirals.py`.
 - **1.3:** v412primes' executing, *no self apart, and no beat laid on them*, coheres with its note.
 - **6.5:** re-said with v412primes' executing, at its note.
-- **This session's pages:** gone through apart by v412primes, v412pvnp and v413lean, nothing found that harms.
+- **v408chain's co-chaining group, at the help asked:** 1.3's *An organism is a same-existing-society of cells.* co-chains at the living register's step 49, *A same-existing-society is many selves bi-coupling.*, organism and cells named by no living step; 8.1's colony and worm, selves one self by their bi-coupling going on, co-chain at self 12 and bi-coupling 24; 5.5's germline wall is named by no living step.
+- **This session's pages:** gone through apart by v412primes, v412pvnp, v413lean, v408chain, v410euler and v411illustrating, nothing found that harms.
 
 ## Ready next, at the next version's copy
 

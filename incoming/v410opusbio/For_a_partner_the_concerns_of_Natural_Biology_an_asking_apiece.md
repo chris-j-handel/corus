@@ -78,7 +78,7 @@ Notes at 7.6 say *plants alone resolve light*, and the same notes name a sea slu
 
 ## 9. A nucleosome's hand
 
-About 146 base pairs of DNA wind 1.65 turns about a histone octamer as a left-handed superhelix, a genome's own spooling. 3.3 has *left hand with core is on emanating side of pattern-matching and not with pattern-matching*.
+About 146 base pairs of DNA wind 1.65 turns about a histone octamer as a *left-handed* superhelix, a genome's own spooling. 3.3 has *left hand with core is on emanating side of pattern-matching and not with pattern-matching*.
 
 *A nucleosome's left-handed superhelix is a right strand's winding about a spool, a body hand at a molecule's scale, and no pattern-matching of the other hand.* ( is-or-is-not? )
 
