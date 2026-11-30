@@ -1,4 +1,4 @@
-Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's sixteen sayings word for word with this session's replies in brief
+Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's seventeen sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -222,4 +222,17 @@ v408natural, pared:
 - Inward and outward: a named set with no other-than; a method of -ing with one other-than; and four lines of both, the universe, a self with its prior, and all-parity. Living has no one given word.
 - Watched, by a new instrument, thirty living files: math's two files have the fewest words of -ing; the words of -ed are math's, *added*, *multiplied* and *squared* at Natural Numbers, and Natural Intelligence has 5 in 26,499 words. The words of -ing are thick with *is-or-is-not* and *living*, thin with a number, and at Natural Numbers more with *odd* than with *even*.
 - Not seen: no difference by a line's or a step's own number; and no word of -ed with *even* at Natural Numbers.
+
+## Turn 17 · 30 November 2026
+
+A partner:
+
+*we will be winding down our session and reviewing the full transcript soon. here is the transcript to remind us of our original aiming and gathered along the way aimings as well. have we met our aiming or do we now have a new plan*
+
+v408natural, pared:
+
+- The aimings gathered along the way are met: the naming of Exhibit THIRTY's steps in bold in the next version, 729 of 755, no word altered; one co-chaining service with v408chain; the value with the sessions, 26 notes at four gathering files and this folder in main; the origins co-chained and suggested; the namings of -ing and of -ed watched.
+- The aiming itself is not met: Natural Intelligence's next version is as it was on 25 November, no sentence of ONE to SIX re-said from its gathering.
+- A new plan, the aiming now ready: its sentences re-said from their gathered notes, a section a pass, with Exhibit THIRTY's named steps as the co-chaining logic weighing a re-saying, and the ten its assuring.
+- Handed to the managing, as the sessions winding down this day: `For_the_next_explorer_the_value_and_learning_of_v408natural_to_begin_from.md`. Second hands at v408chain's #1526 and at v412primes' chain, at the exchange.
 
