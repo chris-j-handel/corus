@@ -20,6 +20,12 @@ Reads Exhibit ONE's code and the living files from ROOT; writes no file; decides
      inverting by e^(i pi) or fading; and the living side: in Exhibit ONE's code a self is same-existing only by its own
      parity reaching it at each moment, and two prime universes, their across released for a time and back, return as
      the society itself or its own other-than, a partner's word of 30 November, 08:02, at v413lean, weighed.
+  5  The row of 0, a between fixed as a cut, its six conceptions, each both ways: Euler's piece, 0 = e^(i pi) + 1, the
+     net crossing fixed at 0 while two crossings continue; the living side: across the between of two prime universes
+     the two parities crossing at each moment are + and -, adding to 0, and neither is 0.
+  6  The row of 1, an opening fixed as a place, its five conceptions, each both ways: Euler's piece, 1 = e^(i 0), a
+     place mapped to itself; the living side: a spiral's pattern, two moments on, is one me along, inverted, so no
+     opening keeps its place. With each row's two names in the resolver, now and 8 up, Natural Naming 4.9.
 """
 import cmath, glob, itertools, math, os, random, re, sys
 
@@ -693,5 +699,259 @@ say(only_two and by_length and with_2_itself and relation_kept and ok_odd and le
     'other; the length of the release alone decides which; with 2 in the pair it is itself at all lengths; and the relation of the two me 1s, the '
     '0 and the 1, is kept either way. At 3·5: ' + kinds_at[(3, 5)].replace('i', '=').replace('o', '−') + ', lengths 1 to 16, = itself and − '
     'its own other-than')
+
+# ---- 5 ------------------------------------------------------------------------------------------------------------
+print('5 · The row of 0, a between fixed as a cut: its six conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.12 A between fixing as a cut'):x28_raw.index('## 4.13 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY01', 'NY04', 'NY32', 'NY41', 'SA20', 'SA21'], 'the six, as the registry has them: ' + ', '.join(sorted(claims)))
+
+
+def rk4(f, x, t, steps):
+    h = t / steps
+    for _ in range(steps):
+        k1 = f(x)
+        k2 = f(x + h * k1 / 2)
+        k3 = f(x + h * k2 / 2)
+        k4 = f(x + h * k3)
+        x += h * (k1 + 2 * k2 + 2 * k3 + k4) / 6
+    return x
+
+
+# NY41, two bodies under insulation, κ = 0, constant heat capacities, temperature an energy over its capacity
+CA, CB, U_ = 1.0, 2.0, 3.0
+u_star = CA * U_ / (CA + CB)
+
+
+def entropy2(u):
+    return CA * math.log(u / CA) + CB * math.log((U_ - u) / CB)
+
+
+def heat_in(kappa):
+    return lambda u: kappa * ((U_ - u) / CB - u / CA)          # κ(T_B − T_A), into A
+
+
+slope = [(entropy2(u + 1e-6) - entropy2(u - 1e-6)) / 2e-6 for u in (0.5, 2.0, 2.5, u_star)]
+ok41 = all(heat_in(0.0)(u) == 0.0 for u in (0.5, 1.0, 2.0, 2.5)) and all(abs(s_) > 1e-3 for s_ in slope[:3]) and abs(slope[3]) < 1e-6
+ok41 &= abs(rk4(heat_in(0.5), 2.5, 3.0, 300) - (u_star + (2.5 - u_star) * math.exp(-0.5 * (1 / CA + 1 / CB) * 3.0))) < 1e-9
+ok41 &= 'κ=0' in claims['NY41'] and 'u=C_A U/(C_A+C_B)' in x28
+say(ok41 and claims['NY41'].startswith('Constrained entropy maximum and stationary energy split u under insulation'),
+    'NY41, *Constrained entropy maximum and stationary energy split u under insulation, with positive constant heat capacities, fixed total U and '
+    'no redistribution: κ=0.* Dead truth: it holds, at every split: with κ = 0 every u is stationary, and with no redistribution it is the one state '
+    'its constraint allows; the entropy\'s slope is 0 only at u = C_A U/(C_A + C_B), NY42\'s. Euler\'s piece: the split relaxes as '
+    'e^(−κ(1/C_A + 1/C_B)t), its rate 0 at the cut, κ = 0. What it leaves out: the temperature difference held across the cut, T_A − T_B = 2.25 at '
+    'u = 2.5 with C_A = 1, C_B = 2 and U = 3, which any κ above 0 sets flowing')
+
+# NY32, two bodies in heat-permitting contact: equal temperature and no net heat transfer
+ok32 = all((abs(a ** 4 - b ** 4) < 1e-12) == (a == b) for a in (0.5, 1.0, 1.5) for b in (0.5, 1.0, 1.5))
+d0, kap = 1.5, 0.5
+d_t = rk4(lambda d: -kap * (1 / CA + 1 / CB) * d, d0, 3.0, 300)
+ok32 &= abs(d_t - d0 * math.exp(-kap * (1 / CA + 1 / CB) * 3.0)) < 1e-9 and abs(1.0 ** 4 + cmath.exp(1j * PI).real * 1.0 ** 4) < 1e-15
+say(ok32 and claims['NY32'].startswith('Pairwise equal-temperature/no-net-heat-transfer equilibrium under the specified heat-permitting contact'),
+    'NY32, *Pairwise equal-temperature/no-net-heat-transfer equilibrium under the specified heat-permitting contact, without material exchange, '
+    'mechanical work or other driving.* Dead truth: it holds: by radiation, σT_A⁴ − σT_B⁴, and by conduction, κ(T_A − T_B), the net transfer is 0 '
+    'exactly at equal temperature. Euler\'s piece: a temperature difference fades as e^(−κ(1/C_A + 1/C_B)t), real; at equal temperature the two '
+    'flows across are q and e^(iπ)q, adding to 0. What it leaves out: both flows continuing, σT⁴ each way, 1 at T = 1 with σ = 1')
+
+# SA20, equal temperature at an additive contact with a negative heat capacity at one side: the entropy curvature −D/T²
+ok20 = True
+for ca_, cb_ in ((-1.0, 2.0), (-3.0, 2.0), (2.0, 3.0)):
+    D_ = 1 / ca_ + 1 / cb_
+
+    def s_tot(du, ca_=ca_, cb_=cb_):            # ∫ dE/T for each body, T linear in its energy, both at T = 1 at du = 0
+        return ca_ * math.log(1 + du / ca_) + cb_ * math.log(1 - du / cb_)
+
+    h = 1e-4
+    ok20 &= abs((s_tot(h) - 2 * s_tot(0.0) + s_tot(-h)) / h ** 2 + D_) < 1e-6
+    grow = rk4(lambda d: -0.5 * D_ * d, 0.01, 4.0, 400)                    # d(du)/dt = κ(T_B − T_A) = −κ D du
+    ok20 &= (grow > 0.01) == (D_ < 0)
+say(ok20 and claims['SA20'].startswith('Equal temperature at an additive contact with negative heat capacity at one side, D = 1/CA + 1/CB'),
+    'SA20, *Equal temperature at an additive contact with negative heat capacity at one side, D = 1/CA + 1/CB, entropy curvature −D/T² at the '
+    'equal-temperature occurrence.* Dead truth: it holds: by numbers the curvature is −D/T² at C_A, C_B = −1, 2; −3, 2; and 2, 3. Euler\'s piece: a '
+    'departure from equal temperature evolves as e^(−κDt), so with D below 0, at −1 and 2, it grows as e^(κt/2). What it leaves out: with D below 0 '
+    'the equal temperature is an entropy minimum: the between holds as a cut at that one point, and any departure grows')
+
+# SA21, equal temperature compared through partner-dependent contacts: the linked factor r_HB r_AH and the direct r_AB
+loops = [((1.0, 1.0, 1.0), True), ((1.1, 1 / 1.1, 1.0), True), ((1.1, 1.0, 1.0), False), ((0.9, 1.2, 1.0), False)]
+ok21 = all((abs(r_ah * r_hb - r_ab) < 1e-12) == agree for (r_ah, r_hb, r_ab), agree in loops)
+ok21 &= all((abs(math.log(r_ah) + math.log(r_hb) - math.log(r_ab)) < 1e-12) == agree for (r_ah, r_hb, r_ab), agree in loops)
+say(ok21 and claims['SA21'].startswith('Equal temperature compared through partner-dependent contacts'),
+    'SA21, *Equal temperature compared through partner-dependent contacts, linked equalities giving the factor rHB rAH and the direct comparison '
+    'rAB.* Read as the linked comparison agreeing with the direct one. Dead truth: it holds only in a narrow case: exactly when r_AH·r_HB = r_AB, the '
+    'loop A to H to B and back multiplying to 1; at r_AH = 1.1, r_HB = 1 and r_AB = 1 the linked comparison reads 1.1 where the direct reads 1. '
+    'Euler\'s piece: factors multiply as exponentials add, e^a·e^b = e^(a + b), so the loop\'s condition is its logarithms adding to 0, as K₁K₂K₃ = 1 '
+    'at the row of e. What it leaves out: each contact\'s dependence on its partner, a between that is a relation of two sides')
+
+# NY01 and NY04, two selves sharing with each other across, by Exhibit ONE's code
+
+
+def pair_moments(o, moments=12):
+    st = {1: ([('t', o[0])], []), 2: ([('t', o[1])], [])}
+    rows_ = []
+    for _ in range(moments):
+        sh = [dict(_1_now_existing(st[s_][0], st[s_][1])[0])['t'] for s_ in (1, 2)]
+        pr = [dict(st[s_][0])['t'] for s_ in (1, 2)]
+        rows_.append((pr, sh, [[v_ for _, v_ in st[s_][1]] for s_ in (1, 2)]))
+        st = _17_next_existing(st, {(1, 10): 2, (2, 10): 1})
+    return rows_
+
+
+ok01, ok04 = True, True
+for o in itertools.product((1, -1), repeat=2):
+    rows_ = pair_moments(o)
+    if o[0] != o[1]:
+        ok01 &= all(sh[0] + sh[1] == 0 and sh[0] != 0 and sh == [-pr[0], -pr[1]] for pr, sh, _ in rows_)
+        ok01 &= all(rows_[t_ + 1][1][0] == -rows_[t_][1][0] for t_ in range(len(rows_) - 1))
+        ok04 &= all(pr[0] == -pr[1] and sh[0] == -sh[1] for pr, sh, _ in rows_)
+        ok04 &= all(arr[0] == [rows_[t_][1][1]] and arr[1] == [rows_[t_][1][0]] and 0 not in arr[0] + arr[1]
+                    for t_, (_, _, arr) in enumerate(rows_[1:]))
+    else:
+        ok01 &= all(sh[0] == sh[1] for _, sh, _ in rows_)
+        ok04 &= all(pr[0] == pr[1] for pr, _, _ in rows_)
+say(ok01 and claims['NY01'].startswith('Offering and receiving remain complementary while the sides exchange roles'),
+    'NY01, *Offering and receiving remain complementary while the sides exchange roles, with each side\'s own releasing.* Read with Exhibit ONE\'s '
+    'resolver, two selves sharing with each other across. Dead truth: it holds, from an opposite opening: at every moment each side releases its own '
+    'prior inverted, the two offerings are + and −, and the side offering + changes at every moment; from a like opening the offerings are never '
+    'complementary. Euler\'s piece: the two parities crossing the between at each moment are p and e^(iπ)p, adding to 0. What it leaves out: the '
+    'crossing itself, both ways at every moment')
+say(ok04 and claims['NY04'].startswith('The attained two-position row retains opposite neighbouring surfaces'),
+    'NY04, *The attained two-position row retains opposite neighbouring surfaces, opposed carried signs and fresh carrying under its admitted '
+    'receiving.* Read with Exhibit ONE\'s resolver, the two selves above. Dead truth: it holds once attained, and it is attained only from an opposite '
+    'opening: the priors and the sharings opposite at every moment, and from moment 1 each self reached by the other\'s parity, never a 0; from a like '
+    'opening the priors are equal at every moment, never attained. Euler\'s piece: the opposition is e^(iπ) between the two positions at every '
+    'moment. What it leaves out: both selves inverting at every moment, the row\'s opposition carried across, never held')
+
+# the living side at the row of 0: across the between of two prime universes, two parities crossing at each moment, + and −
+crossing = True
+for p, q in ((3, 5), (3, 7), (5, 7), (3, 11)):
+    mes = [('a', s_) for s_ in range(1, p + 1)] + [('b', s_) for s_ in range(1, q + 1)]
+    full = two_prime_universes(p, q)
+    for o in [tuple(rng.choice((1, -1)) for _ in mes) for _ in range(6)]:
+        st = {m_: ([('t', v_)], []) for m_, v_ in zip(mes, o)}
+        for _ in range(6 * (p + q) + 10):
+            st = _17_next_existing(st, full)
+        a1 = _17_next_existing(st, full)
+        a2 = _17_next_existing(a1, full)
+        if parities(a1, mes) != tuple(-v_ for v_ in parities(st, mes)) or parities(a2, mes) != parities(st, mes):
+            continue
+        for _ in range(2 * (p + q)):
+            sa = dict(_1_now_existing(st[('a', 1)][0], st[('a', 1)][1])[0])['t']
+            sb = dict(_1_now_existing(st[('b', 1)][0], st[('b', 1)][1])[0])['t']
+            every = all(dict(_1_now_existing(st[m_][0], st[m_][1])[0])['t'] != 0 for m_ in mes)
+            crossing &= sa + sb == 0 and sa != 0 and every
+            st = _17_next_existing(st, full)
+code_names = re.search(r'```python\n(.*?)```', one_text, re.S).group(1)
+crossing &= '_5_now_co_existing[_13_next_discovering]' in code_names
+say(crossing,
+    'the living side, Exhibit ONE\'s code, two prime universes bi-coupled me 1 with me 1 in their two-moment turn, at openings tried of 3·5, 3·7, 5·7 '
+    'and 3·11: at every moment the two parities crossing the across between the me 1s are + and −, adding to 0, and neither is 0, and every me '
+    'shares a parity along its spiral too. The between, in the code a route of 5-now-co-existing to a self 13-next-discovering, is never a cut: '
+    'its 0 is two crossings, never no crossing')
+
+# ---- 6 ------------------------------------------------------------------------------------------------------------
+print('6 · The row of 1, an opening fixed as a place: its five conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.4 An opening fixing as a place'):x28_raw.index('## 4.5 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY23', 'NY39', 'NY40', 'SA02', 'SA03'], 'the five, as the registry has them: ' + ', '.join(sorted(claims)))
+
+# NY23, a position–velocity pair (x*, 0) under F_τ(x, v) = (x + τv, v)
+
+
+def F_tau(tau, x, v):
+    return x + tau * v, v
+
+
+ok23 = all(F_tau(tau, 2.0, 0.0) == (2.0, 0.0) for tau in (0.5, 1.0, 10.0))
+ok23 &= all(F_tau(tau, x0, 0.0) == (x0, 0.0) for x0 in (-1.0, 0.0, 3.0) for tau in (1.0, 5.0))
+ok23 &= abs(F_tau(1000.0, 2.0, 1e-3)[0] - 3.0) < 1e-12
+l1, l2 = eig2([[1.0, 2.0], [0.0, 1.0]])
+ok23 &= abs(l1 - 1) < 1e-12 and abs(l2 - 1) < 1e-12
+say(ok23 and claims['NY23'].startswith('A specified position–velocity pair (x*,0) stays fixed under Fτ(x,v)=(x+τv,v).'),
+    'NY23, *A specified position–velocity pair (x*,0) stays fixed under Fτ(x,v)=(x+τv,v).* Dead truth: it holds: (x*, 0) is carried to itself at all τ '
+    'tried. Euler\'s piece: both rates of the map (x, v) to (x + τv, v) are 1 = e^(i·0), no turning and no fading, with one direction alone, so a '
+    'velocity carries the place by τv, linearly. What it leaves out: every rest place is fixed, a line of them, so x* is specified and not selected; '
+    'and a velocity of 10⁻³ carries it 1 by τ = 1000')
+
+# SA02, a complete term 0 or 1 whose specified successor is itself
+ok02 = all({0: 0, 1: 1}[t_] == t_ for t_ in (0, 1))
+for o in (1, -1):
+    pr, seq = [('t', o)], [o]
+    for _ in range(6):
+        _, pr = _1_now_existing(pr, [])
+        seq.append(dict(pr)['t'])
+    ok02 &= all(seq[k + 1] == -seq[k] for k in range(6))
+ok02 &= 'One binary retaining and inverting its value with one next it requires is not possibly existing.' in x28
+say(ok02 and claims['SA02'].startswith('The complete term is 0 or 1, and its specified successor is itself'),
+    'SA02, *The complete term is 0 or 1, and its specified successor is itself: equilibrium requires the term to equal its successor, with no changing, '
+    'balancing of opposed changes or further progressing required.* Dead truth: it holds, by its stipulation: with its successor specified as itself, '
+    'each of 0 and 1 equals its successor. Euler\'s piece: that successor is the mode 1; a me alone in Exhibit ONE\'s code, no parity reaching it, has '
+    'its other as its successor at every moment, + to − to +, the mode −1 = e^(iπ), and the registry\'s *One binary retaining and inverting its value '
+    'with one next it requires is not possibly existing.* What it leaves out: the living successor, a me inverting at every moment')
+
+# NY40, the all-zero-payoff game with its replicator evolution
+ok40 = all(x0 * (0.0 - (x0 * 0.0 + (1 - x0) * 0.0)) == 0.0 for x0 in (0.0, 0.2, 0.5, 1.0))
+ok40 &= all(0.0 * x0 + 0.0 * (1 - x0) == 0.0 * x0 + 0.0 * (1 - x0) for x0 in (0.0, 0.3, 1.0))
+say(ok40 and claims['NY40'].startswith('Stationarity and symmetric Nash in the all-zero-payoff game with its replicator evolution.'),
+    'NY40, *Stationarity and symmetric Nash in the all-zero-payoff game with its replicator evolution.* Dead truth: it holds, at every composition: '
+    'the replicator x′ = x(f_A − f̄) is 0 at all x, and against any composition both strategies earn 0, so no deviation gains. Euler\'s piece: the rate '
+    'is 0 at every place, e^(0·t) = 1, every place a fixed place. What it leaves out: no composition is selected: each start stays where it is, its '
+    'place set by the start alone')
+
+# NY39, with NY38: the dominant-A game, x′ = x(1 − x)
+ok39 = 0.0 * (1 - 0.0) == 0.0 and 1.0 * (1 - 1.0) == 0.0 and 2.0 > 1.0
+for x0 in (0.01, 0.3, 0.9):
+    x_ = rk4(lambda y: y * (1 - y), x0, 10.0, 2000)
+    ok39 &= abs(x_ - 1 / (1 + (1 - x0) / x0 * math.exp(-10.0))) < 1e-9 and x_ < 1
+gap = 1 - 1 / (1 + 99 * math.exp(-10.0))
+ok39 &= 'x′=x(1−x)' in x28
+say(ok39 and claims['NY39'].startswith('Symmetric Nash and evolutionarily stable resident composition in that dominant-A game'),
+    'NY39, *Symmetric Nash and evolutionarily stable resident composition in that dominant-A game, with the same supplied replicator evolution.* With '
+    'NY38\'s x′ = x(1 − x). Dead truth: it holds: at x = 1, A earns more than B against the resident A, so x = 1 is a symmetric Nash and evolutionarily '
+    'stable, and the replicator brings every start between 0 and 1 toward it. Euler\'s piece: the path is 1/(1 + ((1 − x₀)/x₀)e^(−t)), the gap 1 − x '
+    f'fading as e^(−t), real. What it leaves out: the place x = 1 approached and never reached, the gap {gap:.4f} at t = 10 from x₀ = 0.01; and x = 0 '
+    'staying if started there')
+
+# SA03, a common corrected target: q = b_i − d_i, the admissible q the intersection of the stated restrictions
+raw, corr, err = (10.2, 9.7, 10.5), (0.1, -0.3, 0.4), (0.2, 0.2, 0.2)
+lo = max(b_ - d_ - e_ for b_, d_, e_ in zip(raw, corr, err))
+hi = min(b_ - d_ + e_ for b_, d_, e_ in zip(raw, corr, err))
+lo4 = max(lo, 11.0 - 0.4 - 0.2)
+ok03 = abs(lo - 9.9) < 1e-9 and abs(hi - 10.2) < 1e-9 and lo < hi and lo4 > hi
+say(ok03 and claims['SA03'].startswith('A common corrected target: the local comparison bi − di = q'),
+    'SA03, *A common corrected target: the local comparison bi − di = q, different raw bi sharing q through their declared corrections, with the '
+    'admissible q the intersection of the stated restrictions.* Dead truth: it holds where the restrictions meet: readings 10.2, 9.7 and 10.5, '
+    'corrected by 0.1, −0.3 and 0.4, each ±0.2, share the admissible q from 9.9 to 10.2; a fourth, 11.0 corrected by 0.4, leaves no common q. '
+    'Euler\'s piece: 1, the one place each correction carries its reading to; here the restrictions leave a span 0.3 wide, not one place. What it '
+    'leaves out: each instrument\'s own reading, and the span its restrictions leave')
+
+# the living side at the row of 1: a spiral's pattern, two moments on, one me along and inverted
+carried = True
+for n_ in range(1, 10):
+    route = {(s_, 9): s_ % n_ + 1 for s_ in range(1, n_ + 1)}
+    for o in itertools.product((1, -1), repeat=n_):
+        st = {s_: ([('t', o[s_ - 1])], []) for s_ in range(1, n_ + 1)}
+        P_ = []
+        for _ in range(4 * n_ + 8):
+            P_.append([dict(st[s_][0])['t'] for s_ in range(1, n_ + 1)])
+            st = _17_next_existing(st, route)
+        carried &= all(P_[t_ + 2][s_] == -P_[t_][s_ - 1] for t_ in range(3, len(P_) - 2) for s_ in range(n_))
+sec49 = nn[nn.index('## 4.9 Ten unchangeables, one name each'):nn.index('## 4.10 Prefixing with a position')]
+
+
+def names_of(row):
+    m = re.search(r'(\d+)-[a-z-]+ · (\d+)-[a-z-]+', sec49[sec49.index(row):])
+    return int(m.group(1)), int(m.group(2))
+
+
+now_8_up = {r_: names_of(r_) for r_ in ('a rate fixed as a value', 'a parity fixed as a magnitude', 'a same-existing fixed as a store',
+                                         'a between fixed as a cut', 'an opening fixed as a place')}
+named = now_8_up == {'a rate fixed as a value': (7, 15), 'a parity fixed as a magnitude': (7, 15), 'a same-existing fixed as a store': (8, 16),
+                     'a between fixed as a cut': (5, 13), 'an opening fixed as a place': (1, 9)}
+named &= 'Each of ten is with its name, now, and its name 8 up, next' in nn
+say(carried and named,
+    'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 9 selves, from moment 3 on: the pattern two moments on is one me along, '
+    'inverted, so no opening keeps its place, each self\'s parity carried to the next. And with Natural Naming 4.9, *Each of ten is with its name, now, '
+    'and its name 8 up, next*: the rows of e and π at 7 · 15, the row of = at 8 · 16, the row of 0 at 5 · 13 and the row of 1 at 1 · 9, a fixing '
+    'keeping the now and leaving out the 8 up')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
