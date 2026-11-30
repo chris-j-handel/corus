@@ -12,6 +12,7 @@ pages = [p for p in git('diff', '--name-only', '--diff-filter=AM', d0, 'origin/m
          if p.endswith('.md') and not re.search(r'transcript|Resuming|as_a_partner_gave', p)]
 PING = 'incoming/v408natural/instruments/the_register_of_co-chaining_sentences_made.py'
 one = {}
+NOISE = re.compile(r'authority|no doing is|a session.s own tally|named with no folder|in this folder|this page|word for word in the transcript', re.I)   # a page's own head line, and no sentence of its work
 for p in pages:
     L = subprocess.run(['python3', '-I', PING, '.', '--page', p], capture_output=True, text=True, cwd=R).stdout.split('\n')
     i = 0
@@ -23,7 +24,8 @@ for p in pages:
                 m = re.match(r'\s+names (\d+)(?:, open (\d+): (.*))?', L[j])
                 if m: op = [w.strip() for w in (m.group(3) or '').split(',') if w.strip()]
                 j += 1
-            one.setdefault(l.strip(), (p.split('/')[1], op)); i = j
+            if not NOISE.search(l): one.setdefault(l.strip(), (p.split('/')[1], op))
+            i = j
         else: i += 1
 words, by, whole, at = collections.Counter(), collections.Counter(), collections.Counter(), {}
 for s, (sess, op) in one.items():
