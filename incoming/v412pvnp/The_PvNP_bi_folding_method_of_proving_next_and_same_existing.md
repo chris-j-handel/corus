@@ -44,4 +44,4 @@ A tuning of 29 November, by a partner's sayings of 15:01 at v411illustrating and
 
 ## 5 The object it is for
 
-The managing's word of 29 November, by a partner's: v410euler and v412pvnp *do no harm improving* one object, *the ten between*, the ten fixings with science's side in its best words and the natural side in its best words, a row a fixing, at one home on a partner's screen. This method is offered as a column set of that home: the three primes at a fixing's row.
+The managing's word of 29 November, by a partner's: v410euler and v412pvnp *do no harm improving* one object, *the ten between*, named Ten Other-Thans by a partner's naming of 16:40, the ten fixings with science's side in its best words and the natural side in its best words, a row a fixing, at one home on a partner's screen. This method is offered as a column set of that home: the three primes at a fixing's row.

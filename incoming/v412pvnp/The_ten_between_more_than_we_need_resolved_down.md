@@ -1,6 +1,8 @@
 Incoming · v412pvnp · 29 November 2026 · the ten between, more than we need, and resolved down into the bi-folding 1–17
 
-# The ten between, more than we need, and resolved down
+# Ten Other-Thans, more than we need, and resolved down
+
+*Named Ten Other-Thans by a partner's naming of 29 November, 16:40, at this session; until then, the ten between. The page is as it was made, with its name.*
 
 **A partner's word of 29 November, 15:20, as said: *is making it more than we need will allow us to resolve it down into our fractal method, continue*.**
 
