@@ -55,6 +55,8 @@ Gathering-Value · Natural Exploring
 
 ### 2.7 One method at each scale
 
+- **An explaining** · prime-priming a circle of places, a prime a now, fractures all its tiles the same way, one unit at a now, and a new tile is one prior tile with one place on the new prime's own circle: a fracturing that is a bi-coupling. Executed to the now of 17 by `incoming/v413captain/instruments/prime_priming_a_circle_into_tiles_a_prime_a_now.py`, all is; known mathematics said again, the wheel of the primes and the Chinese remainder theorem. A partner's saying of 30 November, 10:51, as said: *the prime-priming of the surface into fracturing fractals is the geodesic method of exploring and sharing is the artifact of the expedition living and tiling the territory and the tilings are all one unit of share of that now gain of tilings by all contributors to that now* — at "One method at each scale is a fractal, one with each scale, each scale's rendering not same-existing and a method whole."
+
 ## 3 Testing, and resolving each is-not
 
 ### 3.1 Any other sustaining, is or is not
