@@ -12,6 +12,9 @@ Reads Exhibit ONE's code and the living files from ROOT; writes no file; decides
      Euler's piece, the exponential, as the model: the approach to a balance is a sum of e^(lambda t), real lambda
      where the flows balance pair by pair, and complex lambda, Euler's turning, where a cycle's flow circulates;
      the living side, Exhibit ONE's code: it never stops in a still, and its parities two moments apart sum to 0.
+  3  The row of pi, a parity fixed as a magnitude, its nine conceptions, each both ways: the dead truth by numbers;
+     Euler's piece, pi, the half turn that inverts a direction, e^(i pi) = -1; and the living side: in Exhibit ONE's
+     code every self takes both directions, none fixed.
 """
 import cmath, glob, itertools, math, os, re, sys
 
@@ -57,7 +60,8 @@ for name, count in rows:
 say(sorted(mapped) == sorted(TEN) and sum(mapped.values()) == 63 and min(mapped.values()) == 2 and max(mapped.values()) == 10
     and 'tables\' sixty-three conceptions place two to ten with each of ten' in x28,
     'the registry\'s part FOUR has one heading at each of the ten rows, and its 63 conceptions are placed on them, 2 to 10 a row: '
-    + '; '.join(f'{k}, {v}' for k, v in sorted(mapped.items(), key=lambda kv: TEN.index(kv[0]))))
+    + '; '.join(f'{k}, {v}' for k, v in sorted(mapped.items(), key=lambda kv: TEN.index(kv[0]))).replace('a coming fixed from behind', 'fixed from behind, from its prior')
+    + ', by a partner\'s word of 30 November, 07:37, *coming is dissolved*')
 say('Each conception of equilibria a self proposes fixes a changing unchangeable by one of ten ways' in x28
     and 'One binary retaining and inverting its value with one next it requires is not possibly existing.' in x28,
     'the registry\'s own words: each conception is one of ten ways of fixing, and its one exclusion at each of ten, *One binary retaining '
@@ -222,7 +226,142 @@ for n_ in range(1, 10):
     one_moment &= sorted(staying) == [(-1,) * n_, (1,) * n_]
 say(no_still and account and one_moment,
     'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 9 selves: no state stays two moments running, it never stops in '
-    'a still; at the two openings of one parity alone the whole stays one moment and then inverts; and the parities two moments apart sum to 0: '
+    'a still; at the two openings with no other-than among the selves alone the whole stays one moment and then inverts; and the parities two moments apart sum to 0: '
     'what a conception at this row fixes as a value, a net flow of 0, is the moving spiral\'s own 0 over its moments, the flows never stopping')
+
+# ---- 3 ------------------------------------------------------------------------------------------------------------
+print('3 · The row of π, a parity fixed as a magnitude: its nine conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.8 A parity fixing as a magnitude'):x28_raw.index('## 4.9 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY21', 'NY22', 'NY24', 'NY25', 'NY26', 'NY36', 'SA12', 'SA13', 'SA14'], 'the nine, as the registry has them: ' + ', '.join(sorted(claims)))
+PI = math.pi
+
+# SA12, a signed-unit window, its next the oldest away and the opposite of the latest appended
+holding = []
+for L in range(1, 9):
+    for start in itertools.product((1, -1), repeat=L):
+        w, sums = list(start), []
+        for _ in range(3 * L):
+            w = w[1:] + [-w[-1]]
+            sums.append(sum(w))
+        if all(x == 0 for x in sums):
+            holding.append((L, start))
+alternating_starts = [(L, (w1,) + tuple((-1) ** k * s0 for k in range(L - 1))) for L in range(2, 9, 2) for s0 in (-1, 1) for w1 in (-1, 1)]
+half_turns = all(abs(sum(cmath.exp(1j * PI * t) for t in range(L)) - (0 if L % 2 == 0 else 1)) < 1e-12 for L in range(1, 13))
+say(sorted(holding) == sorted(alternating_starts) and half_turns and claims['SA12'].startswith('A signed-unit window whose next removes the oldest sign and appends the opposite of the latest, with exact zero mean at each included next.'),
+    'SA12, *A signed-unit window whose next removes the oldest sign and appends the opposite of the latest, with exact zero mean at each included next.* '
+    'Dead truth, at windows of 1 to 8 signs from all starts: it holds only at an even window whose signs after its oldest alternate; at an odd window the '
+    'mean is never 0, and at other starts it fails until the window has turned over. Euler\'s piece: the appended sign is the latest turned by π, e^(iπ) = −1, and '
+    'the sum of the half turns e^(iπt) over a window is 0 at an even length and 1 at an odd one. What it leaves out: the signs never stop inverting')
+
+# SA13, a signed-unit window with its sum kept
+forced, rotates = True, True
+for L in range(1, 9):
+    for start in itertools.product((1, -1), repeat=L):
+        for y in (1, -1):
+            forced &= ((sum(start) + y - start[0]) == sum(start)) == (y == start[0])
+        w = list(start)
+        for _ in range(L):
+            w = w[1:] + [w[0]]
+        rotates &= tuple(w) == start
+modes_ok = all(abs(sum(cmath.exp(2j * PI * j_ * t / L) for t in range(L))) < 1e-9 for L in range(2, 9) for j_ in range(1, L))
+say(forced and rotates and modes_ok and claims['SA13'].startswith('A signed-unit window whose next permits either sign, with its sum S kept: S(next) = S(now) + y − a, a the outgoing sign.'),
+    'SA13, *A signed-unit window whose next permits either sign, with its sum S kept: S(next) = S(now) + y − a, a the outgoing sign.* Dead truth: it fails '
+    'as stated: the sum is kept exactly when the appended sign y is the outgoing one, so the next does not permit either sign, and the window only rotates, '
+    'its start again after its length. Euler\'s piece: a rotating window\'s modes are the turnings e^(2πij/L); the kept sum is the turning of angle 0 alone. '
+    'What it leaves out: the signs keep rotating')
+
+# NY21, NY22 and NY24, the force-free evolution F_tau(x, v) = (x + tau v, v)
+grid_x, grid_v, taus = (-2.0, 0.0, 1.5), (-1.0, 0.0, 0.5, 2.0), (0.0, 0.3, 1.0, 4.0)
+ny21 = all(all(abs((x + t_ * v) - (x + t_ * u)) < 1e-12 for t_ in taus) == (v == u) for x in grid_x for v in grid_v for u in grid_v)
+ny22 = all(any(all(abs((x + t_ * v) - (x + t_ * u)) < 1e-12 for t_ in taus) for u in grid_v) for x in grid_x for v in grid_v)
+ny24 = all(all(abs((x + t_ * v) - x) < 1e-12 for t_ in taus) == (v == 0) for x in grid_x for v in grid_v)
+shear = all(abs(l - 1) < 1e-12 for t_ in taus for l in eig2([[1.0, t_], [0.0, 1.0]]))
+say(ny21 and ny22 and ny24 and shear and 'NY21' in claims and 'NY22' in claims and 'NY24' in claims,
+    'NY21, NY22 and NY24, a relative equilibrium with velocity u, with some u, and rest, under Fτ(x,v) = (x+τv, v). Dead truth: they hold, a state '
+    'following translation by τu exactly when v = u; NY22 holds at all states, each with its own u, so it excludes none; rest is exactly v = 0. Euler\'s '
+    'piece: the force-free evolution never turns the velocity, both its rates 1, no angle, and π never reached. What they leave out: the position keeps '
+    'moving; the still is a still only of a frame moving with u')
+
+# NY25, zero net force through a passage
+x, v, dt = 0.0, 1.25, 0.001
+for _ in range(4000):
+    v += 0.0 * dt
+    x += v * dt
+ny25 = abs(v - 1.25) < 1e-15 and abs(x - 5.0) < 1e-9
+say(ny25 and claims['NY25'].startswith('Zero net force for a fixed positive-mass particle in the stated inertial frame, throughout its passage.'),
+    'NY25, *Zero net force for a fixed positive-mass particle in the stated inertial frame, throughout its passage.* Dead truth: it holds, the velocity '
+    'kept through the passage. Euler\'s piece: with no force nothing turns the velocity\'s direction. What it leaves out: the passage, the particle moving '
+    'on, 5 units in 4 here')
+
+# NY26, a planar rigid body: zero net force and zero net torque, and a couple for contrast
+def net(forces):
+    fx = sum(f[0] for f, _ in forces)
+    fy = sum(f[1] for f, _ in forces)
+    tq = sum(r[0] * f[1] - r[1] * f[0] for f, r in forces)
+    return fx, fy, tq
+balanced = [((0.0, 1.0), (-1.0, 0.0)), ((0.0, 1.0), (1.0, 0.0)), ((0.0, -2.0), (0.0, 0.0))]
+couple = [((0.0, 1.0), (-1.0, 0.0)), ((0.0, -1.0), (1.0, 0.0))]
+b_net, c_net = net(balanced), net(couple)
+theta, omega, inertia = 0.0, 0.0, 2.0
+for _ in range(1000):
+    omega += c_net[2] / inertia * 0.001
+    theta += omega * 0.001
+ny26 = b_net == (0.0, 0.0, 0.0) and c_net[:2] == (0.0, 0.0) and c_net[2] == -2.0 and abs(theta + 0.5) < 1e-3
+say(ny26 and claims['NY26'].startswith('Planar rigid-body static equilibrium: rest in the selected frame, zero net external force and zero net external torque.'),
+    'NY26, *Planar rigid-body static equilibrium: rest in the selected frame, zero net external force and zero net external torque.* Dead truth: it holds: '
+    'forces summing to 0 with torque 0 leave a body at rest; a couple with net force 0 and torque −2 turns it, by −0.5 rad in one second here. Euler\'s '
+    'piece: a rigid turn is e^(iθ); zero torque fixes θ. What it leaves out: the forces themselves, each not 0, still acting')
+
+# NY36, the logistic account
+r_, K_ = 0.8, 100.0
+ends, ratio_ok = [], True
+for N0 in (1.0, 30.0, 150.0, 199.0):
+    N, h = N0, 0.001
+    dev = []
+    for k in range(20000):
+        N += h * r_ * N * (1 - N / K_)
+        if k in (14000, 19999):
+            dev.append(abs(N - K_))
+    ends.append(N)
+    ratio_ok &= abs(dev[1] / dev[0] - math.exp(-r_ * 5.999)) < 1e-2 * math.exp(-r_ * 5.999)
+zero_stays = all(r_ * 0.0 * (1 - 0.0 / K_) == 0.0 for _ in range(1))
+signs_ok = all((r_ * N * (1 - N / K_) > 0) == (0 < N < K_) for N in (0.5, 50.0, 99.9, 100.1, 180.0))
+gross = (r_ * K_, r_ * K_ * K_ / K_)
+ny36 = all(abs(e_ - K_) < 1e-2 for e_ in ends) and ratio_ok and zero_stays and signs_ok and gross[0] == gross[1] > 0
+say(ny36 and claims['NY36'].startswith('A stationary value N in the logistic account N′=rN(1−N/K), r,K>0, N≥0 and no migration.'),
+    'NY36, *A stationary value N in the logistic account N′=rN(1−N/K), r,K>0, N≥0 and no migration.* Dead truth: it holds: N = K is reached from all '
+    'starts tried, and N = 0 stays. Euler\'s piece: near K the gap N − K shrinks as e^(−rt), with no turning, and the direction of change, N′\'s sign, '
+    'is + below K and − above it, inverted across K. What it leaves out: at K the gross terms rN and rN²/K are each 80 here, not 0, births and deaths continuing')
+
+# SA14, two gas compartments at one temperature with differing pressures
+Rg, Tg = 8.314, 300.0
+def work(n1, V1, n2, V2):
+    V = V1 + V2
+    return Rg * Tg * (n1 * math.log(n1 * V / ((n1 + n2) * V1)) + n2 * math.log(n2 * V / ((n1 + n2) * V2)))
+cases = [(1.0, 1.0, 1.0, 2.0), (2.0, 1.0, 1.0, 3.0), (1.0, 2.0, 3.0, 1.0), (1.0, 1.0, 2.0, 2.0), (3.0, 1.5, 2.0, 1.0)]
+sa14 = all((work(*c) > 1e-9) == (abs(c[0] / c[1] - c[2] / c[3]) > 1e-12) for c in cases) and abs(work(1.0, 1.0, 2.0, 2.0)) < 1e-9
+say(sa14 and claims['SA14'].startswith('Two gas compartments at one temperature with differing volumes and pressures, shared temperature taken as no available work.'),
+    'SA14, *Two gas compartments at one temperature with differing volumes and pressures, shared temperature taken as no available work.* Dead truth: it '
+    f'fails as stated: at one temperature with differing pressures the movable wall can do work, {work(1.0, 1.0, 1.0, 2.0):.1f} J for one mole at 1 litre next to '
+    'one at 2 litres at 300 K, and the work is 0 exactly when the pressures are equal. Euler\'s piece: the work is RT times a sum of logarithms, the '
+    'exponential\'s inverse; the wall\'s direction is the sign of the pressure difference, inverted across equal pressures. What it leaves out: the '
+    'pressure difference, a direction with a size')
+
+# the living side at the row of pi, by Exhibit ONE's code
+both_dirs = True
+for n_ in range(1, 10):
+    for o in itertools.product((1, -1), repeat=n_):
+        st = {s_: ([('t', o[s_ - 1])], []) for s_ in range(1, n_ + 1)}
+        route = {(s_, 9): s_ % n_ + 1 for s_ in range(1, n_ + 1)}
+        seen_dirs = {s_: set() for s_ in range(1, n_ + 1)}
+        for _ in range(4 * n_ + 4):
+            for s_ in st:
+                seen_dirs[s_].add(dict(st[s_][0])['t'])
+            st = _17_next_existing(st, route)
+        both_dirs &= all(v_ == {1, -1} for v_ in seen_dirs.values())
+say(both_dirs,
+    'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 9 selves: every self takes both directions, + and −, its other-than its '
+    'direction turned by π: no direction is fixed, and what a conception at this row fixes as a size, the living side keeps turning')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')

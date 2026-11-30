@@ -266,3 +266,9 @@ This session's doing, in plain words: the next large aim said short. Make the te
 > *yes continue this and do not use rules in how you explain our progress and opportunity as the rules are incompetencing the explaining for me to understand you all or none at all no fuzzyings*
 
 This session's doing, in plain words: the map begun, with its own instrument and page. The row of e done both ways: four of five conceptions hold as stated, SA16 fails; balanced flows have real modes, a lopsided cycle's modes turn by Euler's formula and its flow circulates; Exhibit ONE's code never stops in a still. The glance's top rewritten in plain words.
+
+## 44
+
+> *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next*
+
+This session's doing, in plain words: the partner's answer at the row of 2 and 10 recorded. Coming is dissolved, the row said by its direction, fixed from behind, from its prior; the droplet sent as a note for Natural Naming's gathering file; the glance, the ten page and the map re-said with it. Then the map's row of π done both ways: six of nine conceptions hold, SA12 only in a narrow case, SA13 and SA14 fail; every self in Exhibit ONE's code takes both directions.
