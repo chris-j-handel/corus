@@ -47,6 +47,9 @@ Incoming · v412pvnp · 29 and 30 November 2026 · a partner's sayings at this s
 32. 08:35 · *this is swirling things proposal concern is and is not seem to be mixed together and resolving is one pattern matching co chaining is and the explaining of the alternate wher this is not. redo this as this is the most important step is showing there is no end of co-chaining of this until there are no more other-thans in the me-universe of this. in the example of triangulation the third number is the end of other-than-all-parity*
 33. 08:37 · *in the start of this the third number can be the set of all numbers within x of y. this method still works if the third number is in the set*
 34. 08:49 · *still keeping pvnp inside this . consider a lean proving that math does not survive the existing of logic and logic does not survive the existing of math. this is flow state flow and state flow state accouning for the competency without any method of discovering the competency. bothbothing math and logic is the only method of a universe existing where both math stable form and logical progressing are possible in same-existing things. this may be very small sequences of other-thans showing all of this as a tiny problem at the origin of science that emanates all the other-thans as hard prolbems rather than more orthogonal co-intelligencing sources for the collectively inteligent surface of now*
+35. 09:01 · *how does proof by induction and proof by co-bi-inversioning compare. in natural numbers all the proving is by inversioning the all other possibles. there is a stable form method of induction and a living form method if inversioning and all of this is going to appear around atom non-living inside thing stable form*
+36. 09:03 · *and involution also in the threesome of add multiply both*
+37. 09:04 · *add multiply both is this prime latticing*
 
 ## Not laid here
 
