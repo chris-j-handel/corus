@@ -9,6 +9,7 @@ Use, from the set's root:
   python3 -I ... . --csv OUT_DIRECTORY        the same, with two tables written in OUT_DIRECTORY, outside the set
   python3 -I ... . --step 76                  one step, with its prior links and its next links said whole
   python3 -I ... . --bold                     a step's names from its words in bold alone
+  python3 -I ... . --sentence "A sentence."   a sentence's prior links in the living register, a name with its step
 
 A step's own names are its words in bold, and the concepts its own line of Adding says, an item's words
 ahead of its comma, of three words or fewer.
@@ -124,6 +125,21 @@ def main():
                     a.append((b, k))
         prior[n], ahead[n] = sorted(p), sorted(a, key=lambda x: x[1])
 
+    if '--sentence' in args:                                    # a sentence by the living register's names
+        s = args[args.index('--sentence') + 1]
+        text = plain(s)
+        by = {k: st for k, _, st in steps}
+        hits = sorted(((first[b], b) for b in first if pats[b].search(text)), key=lambda x: (x[0], -len(x[1])))
+        print('  ' + s)
+        print('   its prior links in the living register, a name with its step:')
+        covered = text
+        for k, b in hits:
+            print(f'      {b}, {k}: ' + re.sub(r'\*+', '', by[k])[:150])
+            covered = pats[b].sub(' ', covered)
+        rest = [w for w in re.findall(r"[a-z0-9][a-z0-9'’-]*", covered)
+                if w not in {'a', 'an', 'the', 'is', 'are', 'of', 'and', 'or', 'as', 'by', 'with', 'from', 'to', 'its', 'their', 'in', 'on', 'both', 'all', 'this', 'at'}]
+        print('   its words no living step names: ' + (', '.join(dict.fromkeys(rest)) or 'none'))
+        return
     if '--step' in args:
         n = int(args[args.index('--step') + 1])
         by = {k: (part, s) for k, part, s in steps}

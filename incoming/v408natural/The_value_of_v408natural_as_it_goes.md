@@ -27,11 +27,12 @@ Incoming · v408natural · 29 November 2026 · the value of this session as it c
 9. By a partner's saying of 15:04 at the managing, this session's replies to a partner are in plain words, with no board and no statement to answer: one proposal at most, its is and its concern explained.
 10. A partner's yes of 15:24 done, at its tenth turn, an opening draw: Exhibit THIRTY's next version with a name in bold at 135 steps, the step its name enters at, no word altered, offered into the next version. 550 steps wait, a step with its reason.
 11. A partner's word of 16:01 done, at its eleventh turn: a number alone is a step's name. Two steps more with their name in bold, offered into the next version; a partner's saying of a number a note at Natural Numbers' 5.1.
+12. A partner's saying of 17:00 done, at its twelfth turn: three passes more into Exhibit THIRTY's next version, no word altered, offered. 428 of the 755 steps have a word in bold. A look at 167 steps, a step a row: 58 weighed is, 109 waiting.
 
 ## Not yet both
 
 1. v408chain's statement at the break, with ONE to SIX's sentences rows too: the living register is Exhibit THIRTY's own steps, with the lines of both, the sentences of ONE to SIX and the incoming sentences as rows at their places, in one sequence.
-2. The next draws into Exhibit THIRTY's next version: 321 same-named sentences, with v408chain's weighing of a same-named step; 167 for a look; 51 for a re-saying; 9 by the ten.
+2. The next passes into Exhibit THIRTY's next version: 132 same-named sentences, with the opening's lines entering; 109 waiting at a look; 51 for a re-saying; 9 by the ten.
 3. The service's own place in the set, one folder for both sessions.
 4. This session's statement of the universe and its me-universes, and the four candidates more of its sixth turn.
 

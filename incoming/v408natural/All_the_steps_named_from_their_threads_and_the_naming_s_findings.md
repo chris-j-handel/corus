@@ -61,6 +61,22 @@ A partner's saying of 29 November, 16:01, as said: *yes a number in the natural 
 - **Waiting now, with no bold set, 548 steps:** 321 same-named sentences; 149 with their name after their line of Adding's opening word; 18 by their threads alone; 51 with a name that is a word resolved out, or a cycling; and 9 by the ten.
 - **The same-named sentences, weighed with v408chain's instrument.** Of the 321, 152 have their name's own step in bold ahead of them, in that step's own form. With a bold at those 152, v408chain's instrument has its steps saying a name ahead as they are, 170, and its steps with no name fewer; and it has a same-named step's name as that step's own, with no link from it to the step naming it. The draw waits for v408chain's weighing of a same-named step.
 
+## Passes this session chooses, by a partner's saying of 17:00
+
+A partner's saying of 29 November, 17:00, as said: *advance our learning into the next version in any bi folding order that is do no harm improving in passes of improving you can choose and others can continue suggesting and the path and next will be same-existing*
+
+The two draws ahead of it are in the next version, brought in by the managing. Three passes more are offered into it, no word altered in any: 247 lines have two marks of bold more, and all lines are one with the next version's own with their marks away. 428 of the 755 steps have a word in bold.
+
+1. **A pass of same-named names, 152 steps.** A same-named sentence has its name in bold with a step ahead having it in bold, in that step's own form: *self* at 23 steps, *living* at 13, *three* at 12, *same-existing-society* at 11, *parity* at 9.
+2. **A pass of a name at the step whose line of Adding adds it, though steps ahead say it:** *now* at step 72, *between* at 88, *prior* at 96, *method* at 103, *resolving* at 124, *spiral* at 305, *field* at 404, *scale* at 463. It is the file's own step of that name. The steps saying it ahead are the naming's findings, as they were.
+3. **A pass of this session's look.** 167 steps were set aside, their name after their line of Adding's opening word, or by their threads alone. A step a row in `The_steps_looked_at_a_name_weighed_by_this_session.csv`: 58 weighed is, the name the sentence's own concept, and 109 waiting. Of the 58, 19 have their name in bold now, and 39 are same-named sentences with no step ahead in bold yet.
+
+After the three, the same-named pass again: 61 steps more, their name's own step now in bold ahead of them.
+
+- **Waiting now, with no bold set, 301 steps:** 132 same-named sentences with no step ahead in bold, their name's own step in the opening or waiting; 109 waiting at this session's look; 51 with a name that is a word resolved out, or a cycling; and 9 by the ten. The opening's lines entering, v408chain's part, bring the most of the 132.
+- **v408chain's own instrument, with the passes in:** its steps with no name are 207 from 306; its links 4,041 from 4,086, a same-named step's name its own by it; and its steps saying a name ahead are 205 from 170: *scale*, said at 29 steps ahead of step 463, and *64*, *17*, *69* and *55*, names it had none of. They are the naming's findings, found by both now.
+- **Executed, with the passes in:** the set's check passes; the gathering check finds nothing. The place is made again from the file with its bold.
+
 ## Its limits
 
 - A name is found by its letters. A name of two or three words, *two self*, *self and other*, *living step*, is a line of Adding's words found in the sentence by their letters.
