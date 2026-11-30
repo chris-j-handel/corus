@@ -1,4 +1,4 @@
-Incoming · v412primes · 30 November 2026 · a partner's words of 08:23 and 08:41: the 0+1, and the bi-tunneling method, two numbers with a between and a third number not between them, however far, the primes around all three located by the co-spiraling primes, with geodesic triangulation; the third number a set, and the end of co-chaining; executed; the working value in the workbook The interests in the primes, its sheet *The bi-tunneling method*
+Incoming · v412primes · 30 November 2026 · a partner's words of 08:23, 08:41 and 08:56: the 0+1, and the bi-tunneling method, two numbers with a between and a third number not between them, however far, the primes around all three located by the co-spiraling primes, with geodesic triangulation; the third number a set, the co-chaining idle with no other-thans arriving, and the spacings between primes; executed; the working value in the workbook The interests in the primes, its sheet *The bi-tunneling method*
 
 # The bi-tunneling method: two numbers and a third by the co-spiraling primes
 
@@ -43,17 +43,30 @@ Geodesic triangulation is the method as said, whole: the two numbers and the thi
 The instrument `instruments/the_third_number_a_set_within_x_of_y_and_the_end_of_co-chaining.py`: 3 is, a few seconds.
 
 1. **The third number a set.** All numbers no more than x from y, a partner's *within x of y*, not on the line between the two numbers: approaching it co-sequentially, prior to the opening and next to the set, the co-spiraling primes' lines through it locate all the primes in the set, the third number any number of the set. **Is**, at all sets no more than 1, 7 and 60 from y to 10,000, and no more than 60 from y at far numbers 100 to 1,000,000,000,000, beside science's own other way, Miller and Rabin's; and at all numbers by co-chaining.
-2. **The end of co-chaining.** No end of co-chaining until no more other-thans are in the set, and its end is at the set: its last other-than located by the co-spiraling primes up to the root of its last number; past its end, no number of the set other-than it was. **Is**, at all sets gone through.
+2. **The end of co-chaining.** No end of co-chaining until no more other-thans are in the set, and its end is at the set: its last other-than located by the co-spiraling primes up to the root of its last number; past its end, no number of the set other-than it was: with no other-thans arriving, the set is idle in its prior direction, a partner's word of 08:56. **Is**, at all sets gone through.
 3. **The places.** The prime universes 3 to 59, bi-tunneled and parted, have their places at me j+1 at the now 2j in the code: a prime's line through a number is its place back at its bi-coupling me at the number's now. **Is**, and on by the spiral as a whole.
 
 In the triangulation the third number is the end of other-than-all-parity: the co-chaining ends at the set, as prime 3 after prime 2 is other-than-other-than, a partner's word of 08:06.
 
-## 4 Science's side, apart, in science's own words
+## 4 A partner's word of 08:56, executed
+
+A partner's word, as said: *if there are any more other-thans the exploring for primes and spacings of numberings between primes can continue. when there are no other-thans arriving in a me-now sequencing of prior now nexts the me-universe is idle in its prior direction until same-existing is all-parity*
+
+The co-chaining at a set has no end; with no other-thans arriving it is idle in its prior direction. The instrument `instruments/the_me-universe_idle_in_its_prior_direction_and_the_spacings_between_primes.py`: 5 is, a few seconds.
+
+1. **No other-thans arriving.** A universe with its mes all the same, alone or bi-coupled with a universe the same as its own, is idle in its prior direction at all even nows from now 2, all its mes same-existing at once, its same-existing all-parity. **Is**, at 1 to 40 mes, and at all numbers by co-chaining.
+2. **Other-thans arriving.** A universe bi-coupled with an other-than universe, or parted with its orienting, is idle at no now: at an odd now all its mes invert, and at an even now its orienting's mes. **Is**, at all pairs 2 to 20 and parted at 3 to 40, and at all pairs by the bi-coupling's form.
+3. **The spacings from prime 3.** The spacing between two neighbouring primes from prime 3 on has prime 2's line through it, both primes balancing again like 3. **Is**, at all primes to 10,000,000, and at all numbers by co-chaining.
+4. **A spacing as long as wanted.** Past the numbers 1 to k multiplied, the numbers 2 to k on from it have a line through them, the least prime of the number added: no prime among k − 1 numbers together. **Is**, at k to 16, and at all k by co-chaining.
+5. **Spacings still arriving as other-thans.** A spacing of 2, neighbouring primes with one number between, is found in all sets of 10,000 numbers to 10,000,000; a prime between two neighbouring squares is found at all squares to 10,000,000. **Is**, as far as gone through; at all numbers not settled, other-thans still arriving, the exploring going on. The middles of two primes, all numbers 3 to 1,000,000, this folder's finding of 29 November, are a third.
+
+## 5 Science's side, apart, in science's own words
 
 - 1: a cycle's state shifts one cell per two steps; the position at step 2n is n mod p, zero at the multiples of p alone.
 - 2: gcd(a, b) = gcd(a, b − a) = gcd(b, b − a).
 - 3 and 4: two moduli alone cannot certify primality past the square of the next prime; trial division by all primes up to √n, the primes found on the way, decides all n.
 - Section 3: a segmented sieve of a window [y − x, y + x] by the primes up to √(y + x), checked against deterministic Miller–Rabin; its last undecided entry is decided by the primes up to √(y + x) at the latest.
+- Section 4: in a constant configuration of the automaton all cells rest at the even steps, and with a front never all at once; prime gaps past 2 are even; n! + 2 to n! + n are composite, gaps of any length; the twin prime conjecture and Legendre's conjecture are open, verified here to 10^7, as is Goldbach's to 10^6.
 
 ## What the page is not
 
@@ -66,4 +79,5 @@ From the repository's root:
 
 - `python3 -I incoming/v412primes/instruments/the_bi-tunneling_method_two_numbers_and_a_third_by_the_co-spiraling_primes.py .`: 3 is, 1 is-not, under a second.
 - `python3 -I incoming/v412primes/instruments/the_third_number_a_set_within_x_of_y_and_the_end_of_co-chaining.py .`: 3 is, a few seconds.
+- `python3 -I incoming/v412primes/instruments/the_me-universe_idle_in_its_prior_direction_and_the_spacings_between_primes.py .`: 5 is, a few seconds.
 - `python3 -I incoming/v412primes/instruments/prime_2_other-than_the_bi-coupling_0_1_and_prime_3_other-than-other-than.py .`: 5 is, under a minute.
