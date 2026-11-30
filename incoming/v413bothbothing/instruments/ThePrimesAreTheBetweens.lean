@@ -9,8 +9,14 @@ A partner's saying of 30 November, 13:30, as said:
   other-than-all parity odd even odd. the strong form way of giving the primes the connectings between
   math and logic as bothbothing things
 
-A number d arrives at n when n is a count of d: n % d = 0. Math arriving is 2 and logic arriving is 3:
-the first two to arrive, a prior and its next. A between is a place where neither arrives.
+A partner's saying of 30 November, 13:57, as said:
+  logic is me at 1 other-than 0 aiming
+
+A number d arrives at n when d goes into n with nothing over: n % d = 0. Along the numbers 2 and 3 arrive in
+sixes, and the six bi-folds into four things round its 0: at 0 both arrive, the all, and nothing turns; at 1
+and 5 neither arrives, logic, a me at 1 other-than 0, aiming, a between; at 2 and 4 the 2 arrives alone, math;
+at 3 the 3 arrives alone, both. The naming is the one of two co-chaining with all the partner's sayings,
+executed by logic_at_1_by_the_method.py beside this file; these theorems are of the arrivings it names.
 -/
 
 /-- A prime: past 1, and no number before it, past 1, arrives at it: other-than-all. -/
@@ -96,6 +102,105 @@ theorem a_prime_arrives_at_every_number_past_one (N : Nat) :
       obtain ⟨p, hpp, hpd⟩ := ih d (by omega) hd2
       exact ⟨p, hpp, Nat.mod_eq_zero_of_dvd
         (Nat.dvd_trans (Nat.dvd_of_mod_eq_zero hpd) (Nat.dvd_of_mod_eq_zero hmod))⟩
+
+/-- **The arrivings fold round every 0, at all scales.** Round a number all of a scale arrives at, a number
+and its mirror have the same arrivings. -/
+theorem the_arrivings_fold_round_every_0 (m d n j : Nat) (hd : m % d = 0) (hn : n ≤ m * j) :
+    n % d = 0 ↔ (m * j - n) % d = 0 := by
+  have hN : d ∣ m * j := Nat.dvd_trans (Nat.dvd_of_mod_eq_zero hd) (Nat.dvd_mul_right m j)
+  constructor
+  · intro h
+    exact Nat.mod_eq_zero_of_dvd (Nat.dvd_sub hN (Nat.dvd_of_mod_eq_zero h))
+  · intro h
+    have := Nat.dvd_sub hN (Nat.dvd_of_mod_eq_zero h)
+    rw [Nat.sub_sub_self hn] at this
+    exact Nat.mod_eq_zero_of_dvd this
+
+/-- **The six bi-folds into the four.** Round every 0 of the six, 1 and 5 alike, 2 and 4 alike, and 0 and 3
+each its own: whether 2 arrives and whether 3 arrives is the same at a number and at its mirror. -/
+theorem the_six_bi_folds_into_the_four (n k : Nat) (hn : n ≤ 6 * k) :
+    (n % 2 = 0 ↔ (6 * k - n) % 2 = 0) ∧ (n % 3 = 0 ↔ (6 * k - n) % 3 = 0) := by
+  constructor <;> constructor <;> intro h <;> omega
+
+/-- More places than there are values for them: two of them alike. -/
+theorem two_alike_of_more_than_there_are (n : Nat) : ∀ f : Nat → Nat, (∀ i, i < n + 1 → f i < n) →
+    ∃ i j, i < j ∧ j < n + 1 ∧ f i = f j := by
+  induction n with
+  | zero =>
+    intro f hf
+    have := hf 0 (by omega)
+    omega
+  | succ n ih =>
+    intro f hf
+    by_cases h : ∃ i, i < n + 1 ∧ f i = f (n + 1)
+    · obtain ⟨i, hi, heq⟩ := h
+      exact ⟨i, n + 1, hi, by omega, heq⟩
+    · have hne : ∀ i, i < n + 1 → f i ≠ f (n + 1) := fun i hi heq => h ⟨i, hi, heq⟩
+      have hg : ∀ i, i < n + 1 → (if f i < f (n + 1) then f i else f i - 1) < n := by
+        intro i hi
+        have h1 := hf i (by omega)
+        have h2 := hne i hi
+        have h3 := hf (n + 1) (by omega)
+        split <;> omega
+      obtain ⟨i, j, hij, hj, hgij⟩ := ih (fun i => if f i < f (n + 1) then f i else f i - 1) hg
+      refine ⟨i, j, hij, by omega, ?_⟩
+      have hi' := hne i (by omega)
+      have hj' := hne j hj
+      split at hgij <;> split at hgij <;> omega
+
+/-- A prime not arriving at a scale is unrelated to it: no number past 1 arrives at both. -/
+theorem a_prime_not_of_the_scale_is_unrelated_to_it (m p : Nat) (hp : Prime p) (hm : m % p ≠ 0) :
+    Nat.Coprime p m := by
+  show Nat.gcd p m = 1
+  have g1 : Nat.gcd p m ∣ p := Nat.gcd_dvd_left p m
+  have g2 : Nat.gcd p m ∣ m := Nat.gcd_dvd_right p m
+  have gpos : 0 < Nat.gcd p m := Nat.gcd_pos_of_pos_left m (by have := hp.1; omega)
+  apply Classical.byContradiction
+  intro hne
+  have hg2 : 2 ≤ Nat.gcd p m := by omega
+  have := only_itself_arrives_at_a_prime p (Nat.gcd p m) hp hg2 (Nat.mod_eq_zero_of_dvd g1)
+  rw [this] at g2
+  exact hm (Nat.mod_eq_zero_of_dvd g2)
+
+/-- Along the next scale, no two of p places alike for p. -/
+theorem no_two_along_alike (m p b i j : Nat) (hp : Prime p) (hm : m % p ≠ 0) (hij : i < j) (hjp : j < p)
+    (h : (b + m * i) % p = (b + m * j) % p) : False := by
+  have hcop := a_prime_not_of_the_scale_is_unrelated_to_it m p hp hm
+  obtain ⟨t, rfl⟩ : ∃ t, j = i + t := ⟨j - i, by omega⟩
+  have e : b + m * (i + t) = (b + m * i) + m * t := by rw [Nat.mul_add, Nat.add_assoc]
+  rw [e] at h
+  have h2 : ((b + m * i + m * t) - (b + m * i)) % p = 0 := Nat.sub_mod_eq_zero_of_mod_eq h.symm
+  rw [Nat.add_sub_cancel_left] at h2
+  have h3 : p ∣ t := Nat.Coprime.dvd_of_dvd_mul_left hcop (Nat.dvd_of_mod_eq_zero h2)
+  have h4 : p ≤ t := Nat.le_of_dvd (by omega) h3
+  omega
+
+/-- **The fractal step, at all scales.** A number b of a scale m, laid along the next scale p times, b, b + m,
+... b + (p - 1)m: the next prime p, not of the scale, arrives at one of them and one alone. A between of
+scale m comes p times along the scale m times p, and p - 1 of them are its betweens. -/
+theorem the_fractal_step (m p b : Nat) (hp : Prime p) (hm : m % p ≠ 0) :
+    (∃ j, j < p ∧ (b + m * j) % p = 0) ∧
+    (∀ i j, i < p → j < p → (b + m * i) % p = 0 → (b + m * j) % p = 0 → i = j) := by
+  have hp2 := hp.1
+  constructor
+  · apply Classical.byContradiction
+    intro hno
+    have hall : ∀ j, j < p → (b + m * j) % p ≠ 0 := fun j hj h0 => hno ⟨j, hj, h0⟩
+    obtain ⟨i, j, hij, hjp, heq⟩ := two_alike_of_more_than_there_are (p - 1) (fun j => (b + m * j) % p - 1) (by
+      intro j hj
+      have h1 := hall j (by omega)
+      have h2 : (b + m * j) % p < p := Nat.mod_lt _ (by omega)
+      show (b + m * j) % p - 1 < p - 1
+      omega)
+    have hi0 := hall i (by omega)
+    have hj0 := hall j (by omega)
+    exact no_two_along_alike m p b i j hp hm hij (by omega) (by omega)
+  · intro i j hi hj h1 h2
+    apply Classical.byContradiction
+    intro hne
+    rcases Nat.lt_or_gt_of_ne hne with hlt | hgt
+    · exact no_two_along_alike m p b i j hp hm hlt hj (by rw [h1, h2])
+    · exact no_two_along_alike m p b j i hp hm hgt hi (by rw [h1, h2])
 
 /-- **At all scales, the next prime is the between past 1 before all others.** Where no prime up to q
 arrives at n, and at every number from 2 to before n a prime up to q arrives, n is a prime past q,
@@ -240,7 +345,8 @@ theorem the_primes_never_end (n : Nat) : ∃ p, n < p ∧ Prime p := by
 
 /-- **The primes are the betweens of math and logic, at every scale.** Every prime past 3 is in a between
 of math and logic; only betweens arrive at betweens; at all scales the next prime is the between past 1
-before all others; at every scale, around every place all
+before all others; at every scale the arrivings come round and fold round every 0, and a between laid along
+the next scale meets the next prime at one place in p alone; at every scale, around every place all
 of the scale arrives, the place before and the place after are other-than-all, odd, even, odd; each of
 those two betweens carries a prime past the scale, so the primes never end; and a next and its prior
 are unrelated. -/
@@ -251,6 +357,9 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
       (∀ m, 2 ≤ m → m < n → ∃ r, Prime r ∧ r ≤ q ∧ m % r = 0) →
       Prime n ∧ q < n ∧ ∀ r, Prime r → q < r → n ≤ r) ∧
     (∀ m d n, m % d = 0 → (n + m) % d = n % d) ∧
+    (∀ m d n j, m % d = 0 → n ≤ m * j → (n % d = 0 ↔ (m * j - n) % d = 0)) ∧
+    (∀ m p b, Prime p → m % p ≠ 0 → (∃ j, j < p ∧ (b + m * j) % p = 0) ∧
+      (∀ i j, i < p → j < p → (b + m * i) % p = 0 → (b + m * j) % p = 0 → i = j)) ∧
     (∀ m n d, 1 ≤ n → n % m = 0 → 2 ≤ d → m % d = 0 → (n - 1) % d ≠ 0 ∧ n % d = 0 ∧ (n + 1) % d ≠ 0) ∧
     (∀ m n, 3 ≤ m → (∀ q, Prime q → q ≤ n → m % q = 0) →
       (∃ p, n < p ∧ Prime p ∧ (m - 1) % p = 0) ∧ (∃ p, n < p ∧ Prime p ∧ (m + 1) % p = 0)) ∧
@@ -258,6 +367,7 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
     (∀ n d, n % d = 0 → (n + 1) % d = 0 → d = 1) :=
   ⟨every_prime_past_three_is_in_a_between, only_betweens_arrive_at_betweens,
    the_next_prime_is_the_between_past_one_before_all_others, at_every_scale_it_comes_round,
+   the_arrivings_fold_round_every_0, the_fractal_step,
    odd_even_odd_at_every_scale,
    fun m n hm hall => ⟨the_between_before_carries_a_next m n hm hall,
                        the_between_after_carries_a_next m n (by omega) hall⟩,
@@ -278,6 +388,12 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
 #print axioms two_primes_are_unrelated
 #print axioms neither_of_two_primes_arrives_at_the_other
 #print axioms at_every_scale_it_comes_round
+#print axioms the_arrivings_fold_round_every_0
+#print axioms the_six_bi_folds_into_the_four
+#print axioms two_alike_of_more_than_there_are
+#print axioms a_prime_not_of_the_scale_is_unrelated_to_it
+#print axioms no_two_along_alike
+#print axioms the_fractal_step
 #print axioms odd_even_odd_at_every_scale
 #print axioms the_between_after_carries_a_next
 #print axioms the_between_before_carries_a_next

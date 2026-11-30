@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a partner's lines of 13:09, 13:15, 13:23 and 13:30, from nothing, with nand and python subtitles
+Incoming · v413bothbothing · 30 November 2026 · a partner's lines of 13:09, 13:15, 13:23, 13:30 and 13:57, from nothing, with nand and python subtitles
 
 # From nothing: math and logic, alternating and bi-folding
 
@@ -28,7 +28,7 @@ origin = (plus, plus, None, None)            # math +, logic +, and nothing pass
 </details>
 </details>
 
-**1. Math arriving alone.**
+**1. Logic alone: a me at 1, other-than 0, aiming.**
 
 <details><summary>nand</summary>
 
@@ -60,8 +60,8 @@ def moment_nand(form, way):                  # way: nothing, math, logic, or bot
     return (next_m, next_l, m_passes, l_passes)
 
 assert moment_nand(origin_nand, "nothing") == origin_nand   # nothing arriving: nothing turns
-one_nand = moment_nand(origin_nand, "math")
-assert one_nand[0] != origin_nand[0] and one_nand[1] == origin_nand[1]
+one_nand = moment_nand(origin_nand, "logic")
+assert one_nand[1] != origin_nand[1] and one_nand[0] == origin_nand[0]
 ```
 
 <details><summary>python naming</summary>
@@ -88,27 +88,27 @@ def a_moment(form, way):                     # way: nothing, math, logic, or bot
     return (next_math, next_logic, math_passes, logic_passes)
 
 assert a_moment(origin, "nothing") == origin
-one = a_moment(origin, "math")
-assert one[0] != origin[0] and one[1] == origin[1]           # math turns, logic as it was
+one = a_moment(origin, "logic")
+assert one[1] != origin[1] and one[0] == origin[0]           # logic turns, math as it was
 ```
 
 </details>
 </details>
 
-**2. Logic arriving alone.**
+**2. Math arriving alone.**
 
 <details><summary>nand</summary>
 
 ```python
-two_nand = moment_nand(one_nand, "logic")
-assert two_nand[1] != one_nand[1] and two_nand[0] == one_nand[0]
+two_nand = moment_nand(one_nand, "math")
+assert two_nand[0] != one_nand[0] and two_nand[1] == one_nand[1]
 ```
 
 <details><summary>python naming</summary>
 
 ```python
-two = a_moment(one, "logic")
-assert two[1] != one[1] and two[0] == one[0]                 # logic turns, math as it was
+two = a_moment(one, "math")
+assert two[0] != one[0] and two[1] == one[1]                 # math turns, logic as it was
 ```
 
 </details>
@@ -251,8 +251,8 @@ assert five[1] != three[1] and five[0] == three[0]
 assert four[0] != five[0] and four[:2] == origin[:2]         # the origin again
 
 form, seen = origin, []
-for k in range(60):                          # and again: math and then logic, alternating
-    way = "math" if k % 2 == 0 else "logic"
+for k in range(60):                          # and again: logic and then math, alternating
+    way = "logic" if k % 2 == 0 else "math"
     g = a_moment(form, way)
     seen.append((g[0] != form[0], g[1] != form[1], (g[0] == g[1]) != (form[0] == form[1])))
     form = g
@@ -478,7 +478,7 @@ assert all(len({verified(instance, c) for _ in range(5)}) == 1
 </details>
 </details>
 
-**Checking an answer is logic arriving: is or is-not.**
+**Checking an answer is logic aiming: is or is-not.**
 
 <details><summary>nand</summary>
 
@@ -663,58 +663,27 @@ assert [n for n in range(1, 13) if arrives_at(3, n)] == [3, 6, 9, 12]
 </details>
 </details>
 
-**2 arriving is math arriving, and 3 arriving is logic arriving: the two arriving before all others, a prior and its next.**
+**Along the numbers 2 and 3 arrive in sixes: at 0 both, at 1 neither, at 2 the 2, at 3 the 3, at 4 the 2, at 5 neither, and again from 6.**
 
 <details><summary>nand</summary>
 
 ```python
-def math_nand(n):
-    return arrives_nand(2, n)
+def pair_nand(n):                             # whether 2 arrives, and whether 3 arrives
+    return (arrives_nand(2, n), arrives_nand(3, n))
 
-def logic_nand(n):
-    return arrives_nand(3, n)
-
-assert all(math_nand(n) == NOT(wires_of(n)[-1]) for n in range(64))          # math arriving: the last wire 0
-assert [n for n in range(2, 4) if not any(arrives_nand(d, n) for d in range(2, n))] == [2, 3]
-assert not any(AND(arrives_nand(d, 2), arrives_nand(d, 3)) for d in range(2, 4))
+assert [pair_nand(n) for n in range(6)] == [(1, 1), (0, 0), (1, 0), (0, 1), (1, 0), (0, 0)]
+assert all(pair_nand(n) == pair_nand(n + 6) for n in range(60))
 ```
 
 <details><summary>python naming</summary>
 
 ```python
-def math_arriving(n):
-    return arrives_at(2, n)
+def pair_at(n):                               # whether 2 arrives, and whether 3 arrives
+    return (arrives_at(2, n), arrives_at(3, n))
 
-def logic_arriving(n):
-    return arrives_at(3, n)
-
-assert [n for n in range(2, 4) if not any(arrives_at(d, n) for d in range(2, n))] == [2, 3]   # before all others
-assert not any(arrives_at(d, 2) and arrives_at(d, 3) for d in range(2, 4))   # a prior and its next, unrelated
-```
-
-</details>
-</details>
-
-**Along the numbers the four come round in sixes: 0 both, 1 nothing, 2 math, 3 logic, 4 math, 5 nothing, and again from 6.**
-
-<details><summary>nand</summary>
-
-```python
-def thing_nand(n):
-    return FOUR_NAND[(math_nand(n), logic_nand(n))]
-
-assert [thing_nand(n) for n in range(6)] == ["both", "nothing", "math", "logic", "math", "nothing"]
-assert all(thing_nand(n) == thing_nand(n + 6) for n in range(60))
-```
-
-<details><summary>python naming</summary>
-
-```python
-def thing_at(n):
-    return the_four[(math_arriving(n), logic_arriving(n))]
-
-assert [thing_at(n) for n in range(6)] == ["both", "nothing", "math", "logic", "math", "nothing"]
-assert all(thing_at(n) == thing_at(n + 6) for n in range(100000))
+assert [pair_at(n) for n in range(6)] == [(True, True), (False, False), (True, False),
+                                          (False, True), (True, False), (False, False)]
+assert all(pair_at(n) == pair_at(n + 6) for n in range(100000))
 # Lean's kernel, for all numbers: the_four_come_round_every_six, the_six_places,
 # incoming/v413bothbothing/instruments/ThePrimesAreTheBetweens.lean
 ```
@@ -722,18 +691,119 @@ assert all(thing_at(n) == thing_at(n + 6) for n in range(100000))
 </details>
 </details>
 
-**Along the numbers, math and logic are turn-taking into betweens: math, logic, math, a between, both together, a between, and again.**
+**The six bi-folds round its 0 into four things: 1 and 5 alike, 2 and 4 alike, 0 alone and 3 alone.**
 
 <details><summary>nand</summary>
 
 ```python
-assert [thing_nand(n) for n in range(2, 14)] == ["math", "logic", "math", "nothing", "both", "nothing"] * 2
+assert all(pair_nand(n) == pair_nand(6 * k - n) for k in range(1, 4) for n in range(6 * k + 1))
+assert len({pair_nand(n) for n in range(6)}) == 4
 ```
 
 <details><summary>python naming</summary>
 
 ```python
-assert [thing_at(n) for n in range(2, 14)] == ["math", "logic", "math", "nothing", "both", "nothing"] * 2
+assert all(pair_at(n) == pair_at(6 * k - n) for k in range(1, 300) for n in range(6 * k + 1))
+assert len({pair_at(n) for n in range(6)}) == 4
+# Lean's kernel, for all numbers: the_six_bi_folds_into_the_four
+```
+
+</details>
+</details>
+
+**At 0, 2 and 3 arrive together: the all, and nothing turns, nothing arriving before 1.**
+
+<details><summary>nand</summary>
+
+```python
+THING_NAND = {(1, 1): "nothing", (0, 0): "logic", (1, 0): "math", (0, 1): "both"}
+
+def thing_nand(n):
+    return THING_NAND[pair_nand(n)]
+
+assert all(arrives_nand(d, 0) for d in range(1, 20))                       # all arrive at 0
+assert thing_nand(0) == thing_nand(6) == "nothing" and moment_nand(origin_nand, "nothing") == origin_nand
+```
+
+<details><summary>python naming</summary>
+
+```python
+THING_AT = {(True, True): "nothing", (False, False): "logic", (True, False): "math", (False, True): "both"}
+
+def thing_at(n):
+    return THING_AT[pair_at(n)]
+
+assert all(arrives_at(d, 0) for d in range(1, 1000))                      # all arrive at 0: the all
+assert thing_at(0) == thing_at(6) == "nothing" and a_moment(origin, thing_at(0)) == origin   # nothing turns
+```
+
+</details>
+</details>
+
+**At 1 neither arrives: logic, a me at 1, other-than 0, aiming, a between. At 5, its fold, logic again.**
+
+<details><summary>nand</summary>
+
+```python
+assert thing_nand(1) == thing_nand(5) == "logic"
+assert [d for d in range(1, 10) if arrives_nand(d, 1)] == [1]               # the me at 1 alone goes in
+assert moment_nand(origin_nand, thing_nand(1)) == one_nand                  # the opening's 1, logic alone
+```
+
+<details><summary>python naming</summary>
+
+```python
+assert thing_at(1) == thing_at(5) == "logic"
+assert [d for d in range(1, 1000) if arrives_at(d, 1)] == [1]              # the me at 1 alone goes in
+assert a_moment(origin, thing_at(1)) == one                                 # the opening's 1: logic turns, aiming
+```
+
+</details>
+</details>
+
+**At 2 the 2 arrives alone: math, and at 4, its fold, math again. At 3 the 3 arrives alone: both, logic's 1 and math's 2 together.**
+
+<details><summary>nand</summary>
+
+```python
+assert [thing_nand(n) for n in (2, 3, 4)] == ["math", "both", "math"]
+assert moment_nand(one_nand, thing_nand(2)) == two_nand and moment_nand(two_nand, thing_nand(3)) == three_nand
+```
+
+<details><summary>python naming</summary>
+
+```python
+assert [thing_at(n) for n in (2, 3, 4)] == ["math", "both", "math"]
+assert a_moment(one, thing_at(2)) == two and a_moment(two, thing_at(3)) == three   # the opening's 2 and 3
+```
+
+</details>
+</details>
+
+**Walked 0 1 2 3 5 4, the six is the pleat from nothing: the 0, logic, math, both, logic, math, and the origin again.**
+
+<details><summary>nand</summary>
+
+```python
+walked_nand = [thing_nand(k) for k in (0, 1, 2, 3, 5, 4)]
+assert walked_nand == ["nothing", "logic", "math", "both", "logic", "math"]
+form = origin_nand
+for way in walked_nand:
+    form = moment_nand(form, way)
+assert form == four_nand and form[:2] == origin_nand[:2]
+```
+
+<details><summary>python naming</summary>
+
+```python
+walked = [thing_at(k) for k in (0, 1, 2, 3, 5, 4)]
+assert walked == ["nothing", "logic", "math", "both", "logic", "math"]
+form = origin
+for way in walked:
+    form = a_moment(form, way)
+assert form == four and form[:2] == origin[:2]                # the pleat from nothing, the origin again
+# Of two namings of the six set side by side, this one alone co-chains with all the partner's
+# sayings it is with: incoming/v413bothbothing/instruments/logic_at_1_by_the_method.py, 12 of 12 against 7 of 12.
 ```
 
 </details>
@@ -746,16 +816,16 @@ assert [thing_at(n) for n in range(2, 14)] == ["math", "logic", "math", "nothing
 ```python
 def the_numbers_as_moments(start, form, moment, waits, the_thing):
     """Moment by moment along the numbers from start. A form coming again at the same place in the
-    six goes round the same way for ever after, as the four come round in sixes."""
+    six goes round the same way for ever after, as the six comes round."""
     seen, went, n = {}, [], start
     while (form, n % 6) not in seen:
         seen[(form, n % 6)] = len(went)
         way = the_thing(n)
         g = moment(form, way)
         went.append(dict(math_turns=g[0] != form[0], logic_turns=g[1] != form[1],
-                        relation_turns=(g[0] == g[1]) != (form[0] == form[1]),
-                        between=bool((way in ("math", "both") and waits(form, "math")) or
-                                     (way in ("logic", "both") and waits(form, "logic")))))
+                         relation_turns=(g[0] == g[1]) != (form[0] == form[1]),
+                         between=bool((way in ("math", "both") and waits(form, "math")) or
+                                      (way in ("logic", "both") and waits(form, "logic")))))
         form, n = g, n + 1
     return went[seen[(form, n % 6)]:]
 
@@ -775,13 +845,13 @@ for start in range(6):                        # from the origin, at all six plac
 </details>
 </details>
 
-**Around a number both arrive at together, the number before it and the number after it are betweens: odd, even, odd.**
+**Around a 0, logic before it and logic after it: odd, even, odd, other-than-all, all, other-than-all.**
 
 <details><summary>nand</summary>
 
 ```python
 for k in range(1, 10):
-    assert [thing_nand(6 * k + j) for j in (-1, 0, 1)] == ["nothing", "both", "nothing"]
+    assert [thing_nand(6 * k + j) for j in (-1, 0, 1)] == ["logic", "nothing", "logic"]
     assert [wires_of(6 * k + j)[-1] for j in (-1, 0, 1)] == [1, 0, 1]       # odd, even, odd
 ```
 
@@ -789,7 +859,7 @@ for k in range(1, 10):
 
 ```python
 for k in range(1, 100000):
-    assert [thing_at(6 * k + j) for j in (-1, 0, 1)] == ["nothing", "both", "nothing"]
+    assert [thing_at(6 * k + j) for j in (-1, 0, 1)] == ["logic", "nothing", "logic"]
     assert [(6 * k + j) % 2 for j in (-1, 0, 1)] == [1, 0, 1]               # odd, even, odd
 # Lean's kernel, for all numbers: odd_even_odd
 ```
@@ -821,12 +891,12 @@ assert [n for n in range(40) if a_prime(n)] == [2, 3, 5, 7, 11, 13, 17, 19, 23, 
 </details>
 </details>
 
-**All primes past 3 are in betweens.**
+**All primes past 3 are at logic, in betweens.**
 
 <details><summary>nand</summary>
 
 ```python
-assert all(thing_nand(p) == "nothing" for p in primes_nand if p > 3)
+assert all(thing_nand(p) == "logic" for p in primes_nand if p > 3)
 ```
 
 <details><summary>python naming</summary>
@@ -843,7 +913,7 @@ def the_primes_up_to(N):
 
 primes = the_primes_up_to(200000)
 assert primes[:25] == [n for n in range(100) if a_prime(n)]
-assert all(thing_at(p) == "nothing" for p in primes if p > 3)
+assert all(thing_at(p) == "logic" for p in primes if p > 3)
 # Lean's kernel, for all primes: every_prime_past_three_is_in_a_between
 ```
 
@@ -856,10 +926,10 @@ assert all(thing_at(p) == "nothing" for p in primes if p > 3)
 
 ```python
 for n, arriving in ((25, [5]), (35, [5, 7]), (49, [7])):
-    assert thing_nand(n) == "nothing" and not prime_nand(n)
+    assert thing_nand(n) == "logic" and not prime_nand(n)
     assert [p for p in primes_nand if arrives_nand(p, n)] == arriving
-    assert all(thing_nand(p) == "nothing" for p in arriving)
-assert all(thing_nand(d) == "nothing" for d in range(1, 50) if arrives_nand(d, 49) or arrives_nand(d, 35))
+    assert all(thing_nand(p) == "logic" for p in arriving)
+assert all(thing_nand(d) == "logic" for d in range(1, 50) if arrives_nand(d, 49) or arrives_nand(d, 35))
 ```
 
 <details><summary>python naming</summary>
@@ -877,9 +947,9 @@ def primes_arriving(n):                       # the primes arriving at n, tried 
     return out + ([n] if n > 1 else [])
 
 assert primes_arriving(25) == [5] and primes_arriving(35) == [5, 7] and primes_arriving(49) == [7]
-assert all(primes_arriving(n) and thing_at(p) == "nothing"
-           for n in range(2, 100000) if thing_at(n) == "nothing" for p in primes_arriving(n))
-assert all(thing_at(d) == "nothing" for n in range(1, 2000) if thing_at(n) == "nothing"
+assert all(primes_arriving(n) and thing_at(p) == "logic"
+           for n in range(2, 100000) if thing_at(n) == "logic" for p in primes_arriving(n))
+assert all(thing_at(d) == "logic" for n in range(1, 2000) if thing_at(n) == "logic"
            for d in range(1, n + 1) if arrives_at(d, n))            # all that arrive at a between are betweens
 # Lean's kernel, for all betweens: only_betweens_arrive_at_betweens, betweens_carry_betweens,
 # a_prime_arrives_at_every_number_past_one
@@ -900,7 +970,6 @@ assert betweens_nand(6, [2, 3]) == [1, 5]
 assert betweens_nand(30, [2, 3, 5]) == [1, 7, 11, 13, 17, 19, 23, 29]
 for b in betweens_nand(6, [2, 3]):
     along = [b + 6 * j for j in range(5)]                  # a between of 6, along 30
-    assert sum(arrives_nand(5, n) for n in along) == 1      # 5 arrives at one of them
     assert [n for n in along if not arrives_nand(5, n)] == [n for n in betweens_nand(30, [2, 3, 5]) if n in along]
 ```
 
@@ -919,10 +988,32 @@ for scale, of_it, p in zip(scales, of_scale, (5, 7, 11)):
     this_scale_s, next_scale_s = betweens_of(scale, of_it), set(betweens_of(scale * p, of_it + [p]))
     for b in this_scale_s:
         along = [b + scale * j for j in range(p)]          # a between of this scale, along the next
-        assert sum(arrives_at(p, n) for n in along) == 1    # the next prime arrives at one of them
         assert {n for n in along if not arrives_at(p, n)} == {n for n in next_scale_s if n % scale == b}
     assert len(next_scale_s) == len(this_scale_s) * (p - 1)
-# executed at the scales 6, 30, 210 and 2310
+```
+
+</details>
+</details>
+
+**Laid along the next scale, a between comes p times, and the next prime p arrives at one of them alone: 1, 7, 13, 19, 25 along 30, and 5 at 25 alone. At all scales the same: fractal.**
+
+<details><summary>nand</summary>
+
+```python
+assert [n for n in [1 + 6 * j for j in range(5)] if arrives_nand(5, n)] == [25]
+assert [n for n in [5 + 6 * j for j in range(5)] if arrives_nand(5, n)] == [5]
+assert [n for n in [1 + 30 * j for j in range(7)] if arrives_nand(7, n)] == [91]
+```
+
+<details><summary>python naming</summary>
+
+```python
+for scale, of_it, p in zip(scales, of_scale, (5, 7, 11)):
+    for b in range(scale):                                 # all of the scale, betweens and not
+        assert sum(arrives_at(p, b + scale * j) for j in range(p)) == 1
+assert all(sum(arrives_at(p, b + m * j) for j in range(p)) == 1
+           for p in primes[:30] for m in range(1, 60) if not arrives_at(p, m) for b in range(60))
+# Lean's kernel, at all scales: the_fractal_step
 ```
 
 </details>
@@ -957,12 +1048,13 @@ for k in range(2, 10):                        # the scales of 2 and 3, of 2, 3 a
 </details>
 </details>
 
-**At all scales the same: the arrivings come round with the scale, and around a number all of the scale arrives at, the number before it and the number after it are other-than-all: odd, even, odd.**
+**At all scales the same: the arrivings come round with the scale and fold round its 0s, and around a 0 of a scale the number before it and the number after it are other-than-all: odd, even, odd.**
 
 <details><summary>nand</summary>
 
 ```python
 assert all(arrives_nand(q, n) == arrives_nand(q, n + 30) for q in (2, 3, 5) for n in range(60))
+assert all(arrives_nand(q, n) == arrives_nand(q, 60 - n) for q in (2, 3, 5) for n in range(61))
 for k in range(1, 4):
     n = 30 * k
     assert all(arrives_nand(q, n) for q in (2, 3, 5))                                    # all
@@ -975,12 +1067,15 @@ for k in range(1, 4):
 ```python
 for scale, of_it in zip(scales, of_scale):
     assert all(arrives_at(q, n) == arrives_at(q, n + scale) for q in of_it for n in range(2 * scale))
+    assert all(arrives_at(q, n) == arrives_at(q, scale * k - n)
+               for q in of_it for k in (1, 2, 3) for n in range(scale * k + 1))
     for k in range(1, 200):
         n = scale * k
         assert all(arrives_at(q, n) for q in of_it)                                        # all
         assert not any(arrives_at(q, n - 1) or arrives_at(q, n + 1) for q in of_it)       # other-than-all
         assert [(n + j) % 2 for j in (-1, 0, 1)] == [1, 0, 1]                             # odd, even, odd
-# Lean's kernel, at all scales: at_every_scale_it_comes_round, odd_even_odd_at_every_scale
+# Lean's kernel, at all scales: at_every_scale_it_comes_round, the_arrivings_fold_round_every_0,
+# odd_even_odd_at_every_scale
 ```
 
 </details>
@@ -1038,14 +1133,15 @@ assert all(gcd(p, q) == 1 for p in primes[:300] for q in primes[:300] if p < q)
 </details>
 </details>
 
-**The primes are the betweens of math and logic at all scales, a prime both a between of all before it and an arriving after it: bothbothing.**
+**The primes are the betweens of math and logic at all scales: a prime is logic before it, a me at 1 other-than all before it, aiming, and math after it, arriving. Bothbothing.**
 
 <details><summary>nand</summary>
 
 ```python
 for p in primes_nand[:10]:
-    assert not any(arrives_nand(d, p) for d in range(2, p))       # a between of all before it
-    assert all(arrives_nand(p, p * k) for k in range(1, 6))      # an arriving after it: p, 2p, 3p and on
+    assert not any(arrives_nand(d, p) for d in range(2, p))       # logic before it: other-than all before it
+    assert all(arrives_nand(p, p * k) for k in range(1, 6))      # math after it: p, 2p, 3p and on
+assert all(thing_nand(p) == "logic" for p in primes_nand[2:10])
 ```
 
 <details><summary>python naming</summary>
@@ -1053,6 +1149,7 @@ for p in primes_nand[:10]:
 ```python
 assert all(not any(arrives_at(d, p) for d in range(2, p)) and all(arrives_at(p, p * k) for k in range(1, 100))
            for p in primes[:100])
+assert all(thing_at(p) == "logic" for p in primes[2:100])
 # Lean's kernel, as one: the_primes_are_the_betweens_of_math_and_logic_at_every_scale, with a_prime_is_both
 ```
 

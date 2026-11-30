@@ -2,9 +2,9 @@ python3 -I incoming/v413bothbothing/instruments/the_subtitles_of_a_page_executed
 The page: From_nothing_math_and_logic_alternating_and_bi-folding_scientific_explaining_and_equilibria_breaking.md
   0. Nothing arriving, before 1.
       nand is · python naming is
-  1. Math arriving alone.
+  1. Logic alone: a me at 1, other-than 0, aiming.
       nand is · python naming is
-  2. Logic arriving alone.
+  2. Math arriving alone.
       nand is · python naming is
   3. Math and logic arriving together.
       nand is · python naming is
@@ -34,7 +34,7 @@ The page: From_nothing_math_and_logic_alternating_and_bi-folding_scientific_expl
       nand is · python naming is
   Its conditions prior hold a fixing: the accounts hold their truth value while under test, and nothing prior enters.
       nand is · python naming is
-  Checking an answer is logic arriving: is or is-not.
+  Checking an answer is logic aiming: is or is-not.
       nand is · python naming is
   Finding an answer is math arriving: a candidate, and its next.
       nand is · python naming is
@@ -48,35 +48,43 @@ The page: From_nothing_math_and_logic_alternating_and_bi-folding_scientific_expl
       nand is · python naming is
   A number arrives at the numbers it goes into with nothing over: 2 at 2, 4, 6, 8 and on, and 3 at 3, 6, 9, 12 and on.
       nand is · python naming is
-  2 arriving is math arriving, and 3 arriving is logic arriving: the two arriving before all others, a prior and its next.
+  Along the numbers 2 and 3 arrive in sixes: at 0 both, at 1 neither, at 2 the 2, at 3 the 3, at 4 the 2, at 5 neither, and again from 6.
       nand is · python naming is
-  Along the numbers the four come round in sixes: 0 both, 1 nothing, 2 math, 3 logic, 4 math, 5 nothing, and again from 6.
+  The six bi-folds round its 0 into four things: 1 and 5 alike, 2 and 4 alike, 0 alone and 3 alone.
       nand is · python naming is
-  Along the numbers, math and logic are turn-taking into betweens: math, logic, math, a between, both together, a between, and again.
+  At 0, 2 and 3 arrive together: the all, and nothing turns, nothing arriving before 1.
+      nand is · python naming is
+  At 1 neither arrives: logic, a me at 1, other-than 0, aiming, a between. At 5, its fold, logic again.
+      nand is · python naming is
+  At 2 the 2 arrives alone: math, and at 4, its fold, math again. At 3 the 3 arrives alone: both, logic's 1 and math's 2 together.
+      nand is · python naming is
+  Walked 0 1 2 3 5 4, the six is the pleat from nothing: the 0, logic, math, both, logic, math, and the origin again.
       nand is · python naming is
   With the numbers as moments, they get to 5: math turning, logic turning, and their relation turning, again and again.
       nand is · python naming is
-  Around a number both arrive at together, the number before it and the number after it are betweens: odd, even, odd.
+  Around a 0, logic before it and logic after it: odd, even, odd, other-than-all, all, other-than-all.
       nand is · python naming is
   A prime is a number past 1 that no number before it, past 1, arrives at: other-than-all.
       nand is · python naming is
-  All primes past 3 are in betweens.
+  All primes past 3 are at logic, in betweens.
       nand is · python naming is
   A between past 1 that is not a prime has primes from betweens arriving at it: 5 at 25, 5 and 7 at 35, 7 at 49. Only betweens arrive at betweens.
       nand is · python naming is
   A prime found in a between arrives, in turn, at the numbers after it that it goes into, and the betweens it leaves are the next scale's: 6 times 5 is 30, 30 times 7 is 210. Transmissioning.
       nand is · python naming is
+  Laid along the next scale, a between comes p times, and the next prime p arrives at one of them alone: 1, 7, 13, 19, 25 along 30, and 5 at 25 alone. At all scales the same: fractal.
+      nand is · python naming is
   The next prime is the between past 1 before all others, at all scales: 5 at 6, 7 at 30, 11 at 210.
       nand is · python naming is
-  At all scales the same: the arrivings come round with the scale, and around a number all of the scale arrives at, the number before it and the number after it are other-than-all: odd, even, odd.
+  At all scales the same: the arrivings come round with the scale and fold round its 0s, and around a 0 of a scale the number before it and the number after it are other-than-all: odd, even, odd.
       nand is · python naming is
   Both of those betweens carry a next prime, past all the primes of the scale: around 6, 5 and 7; around 30, 29 and 31; around 210, 11 times 19, and 211. The primes never end.
       nand is · python naming is
   A now and its prior are unrelated, at all nows: no number past 1 arrives at both. Two primes are unrelated the same way.
       nand is · python naming is
-  The primes are the betweens of math and logic at all scales, a prime both a between of all before it and an arriving after it: bothbothing.
+  The primes are the betweens of math and logic at all scales: a prime is logic before it, a me at 1 other-than all before it, aiming, and math after it, arriving. Bothbothing.
       nand is · python naming is
   the python naming's self entering beside Exhibit ONE's 1-now-existing, all eight inputs: is
-38 lines
+42 lines
 is
 exit 0

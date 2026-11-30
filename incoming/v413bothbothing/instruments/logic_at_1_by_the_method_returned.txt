@@ -1,0 +1,35 @@
+python3 -I incoming/v413bothbothing/instruments/logic_at_1_by_the_method.py
+Naming: the page's of 13:30, logic at 3 arriving alone
+  the six: 0 both, 1 nothing, 2 math, 3 logic, 4 math, 5 nothing
+    is-not  13:57, logic is at 1
+    is      13:57, other-than 0: the thing at 0 is not logic's
+    is      13:09, the four things all in the six
+    is-not  13:09, 0 is nothing
+    is-not  13:09, the six walked 0 1 2 3 5 4 is the pleat, 1 and 2 alone, 3 both
+    is-not  13:09, the pleat walked from the origin comes to the origin's selves
+    is-not  13:15, 5 then 4 is logic then math
+    is      13:15, the fold back mirrors: 5 is 1's, 4 is 2's
+    is      05:15, logic alone the odds, math alone the evens
+    is      13:30, odd even odd around the all, other-than-all both sides, one and the same thing
+    is      13:30, the primes past 3 are at one thing alone, the betweens
+    is      12:33, the numbers as moments get to 5, with betweens, from all six places
+  all or none: is-not, 7 of 12
+
+Naming: logic at 1, at neither 2 nor 3 arriving
+  the six: 0 nothing, 1 logic, 2 math, 3 both, 4 math, 5 logic
+    is      13:57, logic is at 1
+    is      13:57, other-than 0: the thing at 0 is not logic's
+    is      13:09, the four things all in the six
+    is      13:09, 0 is nothing
+    is      13:09, the six walked 0 1 2 3 5 4 is the pleat, 1 and 2 alone, 3 both
+    is      13:09, the pleat walked from the origin comes to the origin's selves
+    is      13:15, 5 then 4 is logic then math
+    is      13:15, the fold back mirrors: 5 is 1's, 4 is 2's
+    is      05:15, logic alone the odds, math alone the evens
+    is      13:30, odd even odd around the all, other-than-all both sides, one and the same thing
+    is      13:30, the primes past 3 are at one thing alone, the betweens
+    is      12:33, the numbers as moments get to 5, with betweens, from all six places
+  all or none: is, 12 of 12
+
+is
+exit 0
