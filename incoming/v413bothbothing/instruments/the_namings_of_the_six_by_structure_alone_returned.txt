@@ -1,0 +1,36 @@
+python3 -I incoming/v413bothbothing/instruments/the_namings_of_the_six_by_structure_alone.py
+All 24 namings of the four pairs as the four ways, by structure alone:
+  nothing, logic, math, both, math, logic       round is     pleat is     to 5 is      coheres
+  nothing, logic, both, math, both, logic       round is-not pleat is-not to 5 is    
+  nothing, math, logic, both, logic, math       round is     pleat is     to 5 is      coheres
+  nothing, math, both, logic, both, math        round is-not pleat is-not to 5 is    
+  nothing, both, logic, math, logic, both       round is     pleat is-not to 5 is    
+  nothing, both, math, logic, math, both        round is     pleat is-not to 5 is    
+  logic, nothing, math, both, math, nothing     round is-not pleat is-not to 5 is    
+  logic, nothing, both, math, both, nothing     round is     pleat is     to 5 is      coheres
+  logic, math, nothing, both, nothing, math     round is-not pleat is-not to 5 is    
+  logic, math, both, nothing, both, math        round is     pleat is-not to 5 is    
+  logic, both, nothing, math, nothing, both     round is     pleat is     to 5 is      coheres
+  logic, both, math, nothing, math, both        round is-not pleat is-not to 5 is    
+  math, nothing, logic, both, logic, nothing    round is-not pleat is-not to 5 is    
+  math, nothing, both, logic, both, nothing     round is     pleat is     to 5 is      coheres
+  math, logic, nothing, both, nothing, logic    round is-not pleat is-not to 5 is    
+  math, logic, both, nothing, both, logic       round is     pleat is-not to 5 is    
+  math, both, nothing, logic, nothing, both     round is     pleat is     to 5 is      coheres
+  math, both, logic, nothing, logic, both       round is-not pleat is-not to 5 is    
+  both, nothing, logic, math, logic, nothing    round is     pleat is     to 5 is      coheres
+  both, nothing, math, logic, math, nothing     round is     pleat is     to 5 is      coheres
+  both, logic, nothing, math, nothing, logic    round is     pleat is     to 5 is      coheres
+  both, logic, math, nothing, math, logic       round is-not pleat is     to 5 is    
+  both, math, nothing, logic, nothing, math     round is     pleat is     to 5 is      coheres
+  both, math, logic, nothing, logic, math       round is-not pleat is     to 5 is    
+  cohering by structure alone: 10 of 24
+The cell's two selves alike under their names swapped, at all 36 forms and all four ways: is
+The cohering namings come in pairs, math and logic swapped: is
+Walked from a still 0, nothing turning at 0, the cohering namings:
+  0 nothing, 1 logic, 2 math, 3 both, 4 math, 5 logic
+  0 nothing, 1 math, 2 logic, 3 both, 4 logic, 5 math
+  two, 3 both and the two selves at 1 and 5 and at 2 and 4, their names swapped: is
+Which self is named logic is a name: the structure is the same either way.
+is
+exit 0

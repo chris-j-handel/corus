@@ -802,8 +802,9 @@ form = origin
 for way in walked:
     form = a_moment(form, way)
 assert form == four and form[:2] == origin[:2]                # the pleat from nothing, the origin again
-# Of the 24 namings of the six's four pairs as the four things, this one alone co-chains with all twelve
-# of the partner's sayings set against it: incoming/v413bothbothing/instruments/logic_at_1_by_the_method.py, 1 of 24.
+# A naming, a name with no authority: by structure alone 10 of the 24 namings of the six's four pairs make
+# it a round and a pleat and get to 5, and two walked from a still 0, the cell's two selves' names swapped:
+# incoming/v413bothbothing/instruments/the_namings_of_the_six_by_structure_alone.py
 ```
 
 </details>
