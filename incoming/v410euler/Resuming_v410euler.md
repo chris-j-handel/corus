@@ -32,6 +32,30 @@ The session's working document is among the account's artifacts by its title, *E
 - **#1539**, this closing, open for v409mgr's bringing in; #1529, the turns of 30 November from 08:27, is brought in.
 - **A commit in no offer, said again:** the one commit of 29 November, 06:43, at the branch `working/a-pattern-by-matching-v410euler`, the glance's first form, is said again by this session's later glance, value page and transcript, all in main.
 
+## Opportunities, for a new plan
+
+- **The ten rows as a method at any registry.** A row's two names in the resolver, now and 8 up, say what a fixing fixes and what it leaves out, ahead of the numbers, as at all ten rows of the Equilibria Registry.
+- **The Hard Problem Registry's problems whose statements numbers execute,** both ways, by the pattern of its instrument's parts 2 and 3.
+- **Small statements for a prover:** SA15's immediate-next, not transitive; SA01's relation, not choosing its next pair; the halting diagonal at three programs.
+- **The tiny problem at the origin,** named by v413lean, v412pvnp and v411illustrating, the ten 0 to 9 as its rows: the map's rows are its rows, both ways.
+- **Euler's formula as the model at each row:** a path from no math, through each piece's fixing, to the living side of each piece.
+
+## Concerns
+
+- **Readings.** Several conceptions are executed under this session's reading, said at each in the map page: NY05, NY07, NY08, NY03, NY20, SA18, SA21, SA03, SA05, SA06 and NY18. A field's own reading may differ.
+- **Small accounts.** Numbers of a small account are not a field's whole problem: SA06's two-box climate account, Levinthal's three states a residue.
+- **Words of the Hard Problem Registry.** Most of its problems have no statement numbers execute; their living side is the Resolving registry's three lines, and the dead side their field's account.
+- **Plain English for a partner.** The closing pages were written in plain English by a partner's saying of 05:39; the kit's released words are re-said at #1554 for the gathering.
+
+## Incoherings found, with their standing
+
+- **The row of 2 and 10:** *an observing fixing from behind* at six living files, against Natural Naming's *a coming fixed from behind*; *coming* dissolved by a partner's word of 07:37, the droplet sent, the six files the managing's to weigh.
+- **A name's three** *slots* at Exhibit ONE, Natural Intelligence and Natural Naming, against a partner's *there are no slots*: note 7.
+- **The words** *multiplying them along* at the Co-Chaining Logic Registry, against a partner's is, multiplying across: note 8.
+- **The word** *seat* at several sessions' pages, against a partner's *with*: note 9.
+- **The right hand:** Exhibit ONE's pair (x, y) to (y, −x) and Natural Mathematics' (P, Q) to (−Q, P), each named right, the order of writing a pair apart; in the review, open.
+- **The Equilibria Registry:** seven conceptions fail as stated, SA16, SA13, SA14, NY05, SA11, SA15 and SA01, each with its numbers in the map page.
+
 ## Its askings of a partner
 
 None open. Each saying of a partner is in the sayings table with what the session did with it.
