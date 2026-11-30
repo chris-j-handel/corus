@@ -16,7 +16,7 @@ for c in json.load(open(src, encoding='utf-8')):
     head = c['body'].split('\n')[0].strip('*').strip()
     subject = head.split(': ', 1)[1] if ': ' in head else head   # its line's subject, after whom it is to
     carried = []
-    for h, said in re.findall(r"^- \*\*A partner's (?:word|saying|asking|sayings)[^*]*?(\d{1,2}:\d{2})[^*]*\*\*\s*\*(.+?)\*\s*$", c['body'], re.M):
+    for h, said in re.findall(r"^- \*\*A partner's (?:word|saying|asking|sayings)[^*]*?(\d{1,2}:\d{2})[^*]*\*\*\s*\*(.+?)\*(?=[\s.,;]|$)", c['body'], re.M):   # the first saying in italics after the line's bold head
         carried.append(f'{h}: {said}')
     now = re.search(r"\*\*This session's line now\.\*\*\s*(.+)", c['body'])
     rows.append([m.group(1), t.strftime('%d %B, %H:%M').lstrip('0'), subject, ' · '.join(carried), now.group(1).strip() if now else ''])
