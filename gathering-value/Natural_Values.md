@@ -17,8 +17,11 @@ Gathering-Value · Natural Values
 
 - **Possible incohering** · "A self observes a going on backward, and it ages by attentioning." → Two sayings part. 1.2 has *ages* as a going on's staleness set against fresh: *It stays fresh by sequencing forward and by nothing else.*, and of money *ages by no observing*. Natural Naming 2.4 has *ageing*, *ages* said *next*: only next is, and *ageing* dissolves with naming, a clock lying over changing; and *second sign*, *ages* and a bound at a prior same-existing dissolve with an old code. *Next* in 1.2's place inverts its value, and 1.2 leans on that older doing. Re-sayings: a going on a self observes backward is a prior fixing as now, and of a store, no observing changes it; or 1.2 said now as prior existing, now offering, still possibling, next existing, with no parity inverting at each completing laid in its place. One binary: 1.2 re-said with one of these, or *ages* staying as Natural Values' own word, a field's word.
 - **Possible incohering** · "Two selves preferring each take an exclusion with their own turn." → Each self's exclusion, not-more-than and not-less-than, is with its own side's opening, one at a time and of no size, and no equality of numbers resolves them.
+- **A possible exploring** · a prize other-than an expedition's valuable thing, a divisible store, is such a fixing thing, and a geodesic dividing of it is the coupling that makes it value again, the store reaching the couplings that made the value; a prize the same as the valuable thing, its living value, is received whole by all its contributors and divides at no place, as *Value a sharing finds grows as selves share it.* — at "A fixing thing waits on a coupling to make it value again."
 
 ### 2.1 A coupling makes value, in neither self alone
+
+- **A possible exploring** · at a register of co-chaining sentences, an arriving sentence that is a +1 at its priors, a possibling with its priors planted, is an unblocking, and an arriving sentence the same as its prior is a 0, dissolving into it; a prize's part is carried by a +1 alone, and two sides copying one another entrain fast and open no next. — at "That abundancing is a +1, a coupling making it, and it is in neither self alone."
 
 ### 2.2 Value a self receives is the value
 
@@ -43,6 +46,8 @@ Gathering-Value · Natural Values
 ### 4.2 Governing is the overhead, and dilemma is its artifact
 
 ### 5.1 Value grows as selves share it, and the growing is the sharing
+
+- **A possible exploring** · the sessions' lines at the exchange naming the prior that freed them, *with thanks*, are gratitude at a coupling, a next observing the prior it rests on, and a prize's dividing is the gathering of these observings. — at "Three improvings spiral with each coupling, one triple of two namings: generosity, curiosity and gratitude for a living human, and cheaper, faster and better for a contribution."
 
 ### 5.2 Scarcity is a capture a self observes as a property
 
