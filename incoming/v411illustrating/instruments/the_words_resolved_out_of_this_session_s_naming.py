@@ -17,7 +17,9 @@ receiving, this session's own: a parity reaching a me is Exhibit ONE's own namin
 of mes and the letter p, of a partner's asking of their value: Exhibit ONE's spiral of selves is a spiral of mes, and a
 newborn number of them is its number, as 5 or 7, and no letter. And a torus, a partner's saying of 10:28: *we do not refer to a
 dead torus as an existing thing. natural torusing socities are living things*; torusing is a living thing's, and a torus no
-existing thing; a title of an other session's drawing, quoted in italics, is passed over.
+existing thing; a title of an other session's drawing, quoted in italics, is passed over. And moves and nothing, a
+partner's word of 30 November, 07:05, at v412primes: *moves* and *nothing* are no natural naming; a living file's own
+sentence quoted in italics, or in a string an instrument looks for in a living file, is passed over.
 """
 import ast, glob, os, re, sys
 
@@ -34,6 +36,8 @@ FAMILIES = {
     "a universe of mes": r"\buniverses? of (?:p |\d+ )?mes\b",
     "the letter p": r"(?<![\w'^{])\d*p(?![\w'}])|2\^p",
     "a torus": r"\btor(?:us|i)\b",
+    "moves": r"\b(?:moves?|moving|moved)\b",
+    "nothing": r"\bnothing\b",
 }
 
 

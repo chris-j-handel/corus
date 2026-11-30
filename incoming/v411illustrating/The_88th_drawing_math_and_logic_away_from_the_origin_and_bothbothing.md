@@ -10,7 +10,7 @@ v412pvnp's co-chain, `incoming/v412pvnp/The_odd_and_even_origins_of_math_and_log
 
 ## In plain words
 
-- **At the origin, one cell's two cases.** Exhibit ONE's cell alone: a self with a prior and nothing reaching it is its prior's other-than next, logic's origin, a named thing and its other-than. A self with no prior stays no thing, and a parity reaching it is that parity next, math's origin, no thing and its other-than.
+- **At the origin, one cell's two cases.** Exhibit ONE's cell alone: a self with a prior and no parity reaching it is its prior's other-than next, logic's origin, a named thing and its other-than. A self with no prior stays no thing, and a parity reaching it is that parity next, math's origin, no thing and its other-than.
 - **Away from the origin, alone, neither has an all-parity inverting at all moments.** An even universe alone, math alone, can invert all its mes at all moments, its parities inverting one to the next along, but its all-parity is given at all moments: an even number of inversions. An odd universe alone, logic alone, has a like pair, two mes in a row at one parity, staying on: its mes never all invert, and its all-parity inverts at one moment of two. Math alone shows no all-parity inverting; logic alone shows no mes all inverting.
 - **Two of a kind bi-coupled** invert all their mes at all moments, an even number of them: the all-parity given.
 - **One odd and one even bi-coupled, bothbothing,** invert all their mes and their all-parity at all moments: prior and next at one parity, now its other-than. Of all executed, it is the only one.
@@ -28,7 +28,7 @@ v412pvnp's co-chain, `incoming/v412pvnp/The_odd_and_even_origins_of_math_and_log
 
 ## Its parts
 
-1. **The origin, one cell's two cases:** logic's, a prior + with nothing reaching it, − next; math's, no thing with nothing reaching it, no thing next; and a + reaching no thing, + next.
+1. **The origin, one cell's two cases:** logic's, a prior + with no parity reaching it, − next; math's, no thing with no parity reaching it, no thing next; and a + reaching no thing, + next.
 2. **Away from the origin, alone:** the 4 opening +, −, +, −, all its mes inverting, its all-parity given at all sixteen moments; the 5 opening +, −, +, −, +, a like pair staying on, its all-parity inverting at one moment of two.
 3. **Bothbothing:** the 3 and the 4 bi-coupled me 1 with me 1, opening +, −, + and +, −, +, −. The 3's like pair stays on, a moment of two, to me 1; the 4's me 1 across parts it, and from the two at 8 all mes and the all-parity invert at all moments.
 4. **A partner's saying, and the table.**

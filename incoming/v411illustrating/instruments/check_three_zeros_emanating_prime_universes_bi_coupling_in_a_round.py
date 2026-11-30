@@ -10,7 +10,7 @@ Exhibit ONE's code from its living file, as the 76th's to the 78th's checks open
 spirals of a newborn number of mes. Alone, side by side, no me across. Bi-coupling in a round, me 1 of a universe
 reaches the next universe's me 1 across by its 10 and the prior universe's by its 6, Exhibit ONE's two names across: all
 three pairs bi-couple. A universe's now is its all-parity, the parity of all its mes together. A location is the mes of
-the three other-than mes, one − apiece at the opening, and a spacing the moves along from an other-than me to me 1. It
+the three other-than mes, one − apiece at the opening, and a spacing the mes along from an other-than me to me 1. It
 says a line apiece of what the 79th drawing draws: is, is-not, found or a placing. The drawing's numbers are made here,
 and the maker draws what this check gives. It writes no file.
 

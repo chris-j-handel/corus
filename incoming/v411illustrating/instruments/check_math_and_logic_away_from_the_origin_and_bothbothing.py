@@ -73,7 +73,7 @@ def checks(root):
     logic = all(outcome([("s", p)], []) == (-p, -p) for p in (1, -1))
     maths = outcome([], []) == (0, None) and all(outcome([], [("s", p)]) == (p, p) for p in (1, -1))
     say("is" if logic and maths else "is-not", "the origin, one cell's two cases, executed at Exhibit ONE's cell alone as v412pvnp's co-chain has it: "
-        "logic's, a self with a prior and nothing reaching it, its prior's other-than next; math's, a self with no prior, no thing, staying no "
+        "logic's, a self with a prior and no parity reaching it, its prior's other-than next; math's, a self with no prior, no thing, staying no "
         "thing, and a parity reaching it that parity next, other-than no thing")
 
     # 3 · away from the origin, alone

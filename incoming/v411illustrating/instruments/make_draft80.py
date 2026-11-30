@@ -131,14 +131,14 @@ YN2 = GY + 3 * CH + 18
 mes, mo = own["mes"], own["other_way"]["vertex_mes"]
 for i, t in enumerate((f"● the vertex's other-than mes: the 3's me {mes[0]}, the 5's me {mes[1]}, the 7's me {mes[2]}",
                        f"● the other way, me i to me i less 1 by 9: at all 105 the two, its moments",
-                       f"  by the moves from me 1 to its other-than me; the vertex at me {mo[0]} of all three",
+                       f"  by the mes along from me 1 to its other-than me; the vertex at me {mo[0]} of all three",
                        "● the second other-than, this drawing's own concept: the round the other way")):
     over.append(word(60, YN2 + 18 * i, 470, t, size=11.5, h=16, color=GREY))
 
 # ================= 3 · the vertex's bi-folding =================
 MX = 560
 over.append(word(MX, Y2, 430, "3 · the vertex's bi-folding in the universe of 128", weight=600, size=15))
-over.append(word(MX, Y2 + 22, 430, "two folds alternating, 64 up and 128 less, four moves", size=12, color=GREY))
+over.append(word(MX, Y2 + 22, 430, "two folds alternating, 64 up and 128 less, a cycle of four", size=12, color=GREY))
 SQ = {0: (640, Y2 + 82), 1: (850, Y2 + 82), 2: (850, Y2 + 222), 3: (640, Y2 + 222)}
 for j in range(4):
     x, y = SQ[j]

@@ -41,7 +41,7 @@ Incoming · v411illustrating · 28 November 2026 · the 73rd drawing, Exhibit ON
 - A sentence of the drawing, of its check and of this page rested on a partner's word, *nothing comes again in nature*. Re-said by executing, the check's line now an is: a spiral's parities with their moment other-than at all moments, and an again of the moment dropped. The drawing is remade with the two lines re-said, its artboard a next time byte for byte and its view pixel for pixel.
 - A sentence measured the drawing's numbers by a proof. Re-said: its is is of the universe executed.
 
-## A sentence for a partner's is or is-not, nothing waiting at it
+## A sentence for a partner's is or is-not, no doing waiting at it
 
 Exhibit ONE's code resolves a spiral of mes a moment at a time, and a me with its prior's parity reaching it possibles a 0, the 0 one me on two moments on: a spiral of nexts. ( is-or-is-not? )
 

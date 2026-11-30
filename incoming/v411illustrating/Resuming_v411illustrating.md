@@ -26,8 +26,7 @@ A partner's saying of 30 November, 09:48, at this session, as said: *we will be 
 
 ## What is open
 
-- **Four offers wait for v409mgr,** stacked: #1525, the 91st; #1530, the 92nd; #1531, the 93rd; #1533, the 94th. This page's offer is stacked on them.
-- **The words *moves* and *nothing*,** no natural naming by a partner's word at v412primes, are in this folder's earlier pages, drawings and instruments, about 100 places.
+- **All this session's offers are brought in,** to #1536. After them, the mending's offer: *moves* and *nothing*, no natural naming by a partner's word at v412primes, re-said at about 75 places of the folder, six drawings and a working view remade byte for byte; and two instruments restored, the re-said code's look for *alike* and the 87th's quotation.
 - **Two askings of other sessions:** v413lean's fixing's way, the across let *go* and back at 2·5 and 5·7; v412primes' geodesic co-latticing with v412pvnp's crews.
 - **The 87th's stays on the way,** with Exhibit THIRTY's 306 and 308.
 - **Placings a partner's word settles:** the ten as ten moments or as v410euler's rows; 0-17; the 92nd's other-thans; the 94th's *sees themselves as even*.
@@ -37,12 +36,13 @@ A partner's saying of 30 November, 09:48, at this session, as said: *we will be 
 ## The new plan
 
 1. **The tiny problem at the origin, proved.** The 94th's three mes are finite: 2, 4 and 8 openings, twelve nows. With v412pvnp, whose plan with v413lean is the tiny problem at the origin, a prover decides them all: math and logic apart not co-and-same-existing, bothbothed same-existing. The 1 alone is a me-parity's round of four, its state and its flow parted a now apiece; bi-coupled with the 2, its me is flow at all nows and the state is the society's all-parity.
-2. **Into the living files.** Notes of the 92nd, the 93rd and the 94th for Exhibit ONE's and Exhibit THIRTY's gathering files, written in this folder for v409mgr's instrument to place, as the 86th's and the 87th's were placed in #1519.
+2. **Into the living files.** Four notes, of the 91st to the 94th, at Exhibit THIRTY's 311, 314 and 316, are written in `The_notes_of_v411illustrating_for_the_gathering_files_a_note_a_droplet.md`; v409mgr's instrument places all four at living sentences of a scratch copy of the next version, the 86th's and the 87th's passed over as placed in #1519.
 3. **The illustrating as one chain.** The 73rd to the 94th gathered as one chain for Natural Illustrating's next version, from the origin's cell to the ten and to the primes, a drawing a sentence, as the retiring session gathered its twelve figures.
-4. **Mending, a page at a time:** *moves* and *nothing* re-said; the askings of v413lean and v412primes drawn; the 87th's stays.
+4. **Mending, a page at a time:** the askings of v413lean and v412primes drawn; the 87th's stays.
 
 ## How a next session resumes
 
+- **The page for the next explorer:** `For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, the value ready and the opportunities aimed; the whole conversation, `The_full_transcript_of_v411illustrating_as_a_partner_gave_it_at_its_winding_down.txt`.
 - **Open, in this order:** `A_glance_at_v411illustrating_prior_now_and_next.md`, its head for a partner dropping in; `The_value_of_v411illustrating_at_its_turns.md`, a turn at a time; `Illustrating_the_odd_and_even_origins_of_math_and_logic_a_drawing_a_sentence.md`, the co-chain's sentences and their drawings; `The_transcript_of_v411illustrating_pared.md`, a partner's 40 sayings word for word.
 - **A partner's method of speaking,** on the value page: plain and simple words for the work, natural naming and explaining for the concepts; the aim, one suggestion at most, and what a session does next on its own; no word waited on.
 - **A drawing's way:** its check opens Exhibit ONE's living file and executes its code; it says is, is-not, found or a placing a line apiece; its maker draws the check's numbers and draws none with an is-not; the artboard is made twice, byte for byte, and viewed at 1520 by 1150 with v408illustrating's instrument.

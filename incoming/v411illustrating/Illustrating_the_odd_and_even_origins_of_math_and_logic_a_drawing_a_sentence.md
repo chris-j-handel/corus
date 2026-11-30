@@ -20,7 +20,7 @@ A partner's saying of 30 November, 05:36, at this session, as said: *consider ho
 | --- | --- | --- | --- |
 | 1 | A universe is a set and a set a universe | Not drawn: a word's own; the drawings open at universes, a spiral of mes apiece | — |
 | 2 | Its origin is two: logic the odds, math the evens | The 88th: odd and even universes | The 88th's check |
-| 3 | Logic's origin: a named thing and its other-than | The 88th, part 1: a prior with nothing reaching it, its other-than next | The cell, the 88th's check and v412pvnp's line 1 |
+| 3 | Logic's origin: a named thing and its other-than | The 88th, part 1: a prior with no parity reaching it, its other-than next | The cell, the 88th's check and v412pvnp's line 1 |
 | 4 | Math's origin: no thing and other-than no thing | The 88th, part 1: no thing staying no thing; a parity reaching it, that parity next | As the 3rd |
 | 5 | The two origins are one cell's two cases | The 88th, part 1, side by side | As the 3rd |
 | 6 | Away from the origin, two cones aiming at a between, a 0 | The 88th, part 2: alone, no all-parity inverting at all moments | The 88th's check, all openings |

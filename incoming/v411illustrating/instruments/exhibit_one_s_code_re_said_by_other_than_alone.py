@@ -20,7 +20,7 @@ What is executed here, a line apiece:
      observing one another, at newborns 2 to 13, three ways; the two codes' moments other-than at no moment.
   4  Its same-existing names, same-named: in no comparison of the observing; 4 a parity's name, by which a parity is
      under its name and found; and 16-next-same-existing, the society's next, from all the mes' other-than-ings at a
-     moment along the society's routes, and from nothing else.
+     moment along the society's routes, and from no other.
   5  At a comparison's is-not the code possibles a 0, a between; at its is, an inverting, the prior's other-than.
   6  A spiral of one, its pair of priors with its moment: other-than at all moments. With the moment dropped, a pair
      four moments on is-not other-than: a round's again is of the moment dropped, a fixing.
@@ -215,7 +215,7 @@ for soc, routes in [spiral(5, (-1, 1, -1, 1, -1), "A"), spiral(7, (-1, 1, 1, 1, 
         laid += 1
         soc = nxt
 say(other3 == 0, f"16-next-same-existing, the society's next, is all the mes' 1-now-existing, their other-than-ings, along the society's routes, "
-    f"and nothing else: 17's own and one made by hand other-than at no moment, {laid} moments of five societies")
+    f"and no other: 17's own and one made by hand other-than at no moment, {laid} moments of five societies")
 
 # ---- 5 ---------------------------------------------------------------------------------------------------------------
 print("5 · A comparison's is-not possibles a 0, and its is an inverting:")
@@ -264,8 +264,19 @@ def outside_italics(t):
 
 HERE = os.path.join(ROOT, "incoming", "v411illustrating")
 pages = [p for p in glob.glob(os.path.join(HERE, "*.md")) if re.search(r"(?i)\balike\b", outside_italics(open(p, encoding="utf-8").read()))]
+
+
+def tool_words(p):
+    """An instrument's strings, past a quotation in italics and past a living file's sentence it looks for, said(...)."""
+    import ast
+    tree = ast.parse(open(p, encoding="utf-8").read())
+    looked_for = {id(a) for n in ast.walk(tree) if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id == "said" for a in n.args}
+    return " ".join(outside_italics(n.value) for n in ast.walk(tree) if isinstance(n, ast.Constant) and isinstance(n.value, str) and id(n) not in looked_for)
+
+
 tools = [p for p in glob.glob(os.path.join(HERE, "instruments", "*.py"))
-         if os.path.basename(p) not in (os.path.basename(__file__), "the_words_resolved_out_of_this_session_s_naming.py") and re.search(r"(?i)\balike\b", open(p, encoding="utf-8").read())]
-say(not pages and not tools, "this session's own folder has it at no place, past a quotation in italics, this instrument's own lines and the words resolved out")
+         if os.path.basename(p) not in (os.path.basename(__file__), "the_words_resolved_out_of_this_session_s_naming.py") and re.search(r"(?i)\balike\b", tool_words(p))]
+say(not pages and not tools, "this session's own folder has it at no place, past a quotation in italics, a living file's sentence an instrument looks for, "
+    "this instrument's own lines and the words resolved out")
 
 print(f"\n{'all is' if not bad else f'{bad} is-not'}")
