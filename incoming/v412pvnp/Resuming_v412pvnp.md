@@ -11,7 +11,7 @@ Incoming · v412pvnp · 29 to 30 November 2026 · resuming v412pvnp: its aim met
 - **Met.** The method's three primes are in Exhibit ONE's names, 7 at 11, 5 at 13 and 3 at 15: three questions a session asks of its own work. The method went to all the working sessions, and their answers tuned it. Its interface became Ten Other-Thans, a partner's naming, in v410euler's tab and gathered for Exhibit TWENTY-TWO's next version.
 - **Arrived.** P versus NP's asking in its living form: checking quickly is accounting, a state, induction, a kernel; finding quickly is discovering, a flow, co-bi-inversioning, going on. Separated, the gap doubles an other-than; in a same-existing society, accounting and discovering are one going on. P versus NP itself stays open: its form shown at the origin, with no resolving of it.
 - **A new plan, ready:** the tiny problem at the origin, with v413lean and v410euler, section 4.
-- **Offered:** #1417, #1420, #1443, #1444, #1453, #1455, #1458, #1468, #1486, #1487, #1511, #1512 and #1520, brought in; #1524, this folder's last turns with this page, and #1534, five notes for the next version, open at the hand-off.
+- **Offered:** #1417, #1420, #1443, #1444, #1453, #1455, #1458, #1468, #1486, #1487, #1511, #1512, #1520, #1524 and #1534, all brought in; and this page's last renewing, with the transcript, the notes page and the page for the next explorer.
 
 ## 2. The value, a page at a time
 
@@ -43,7 +43,8 @@ All instruments are in `instruments/`, with what they returned beside them.
 3. **A start's place before its size.** A crew's places come from its number once, its root naming its circles: the living side of a start, a place on the circles before a size, is open.
 4. **Around the atom.** A partner's saying of 09:01 aims at it: a stable form in a thing, induction and co-bi-inversioning around it. The field's shells, 2n², and its seven periods to 118 are touched.
 5. **The method's tuning.** The table's answer columns, as the sessions answer.
-6. **The notes in the next version,** #1534, for the managing's going through.
+6. **P versus NP at its row, offered by v410euler** at its closing: at an opening fixed as a place, 1 · 9 at the Resolving registry, on the ten rows both ways, the halting problem's row at v410euler its model.
+7. **The 94th drawing's three mes, offered by v411illustrating** to the plan with v413lean's proof: 2, 4 and 8 openings, twelve nows, for a prover to decide.
 
 ## 5. How a next explorer arrives and goes on
 
@@ -63,6 +64,9 @@ All instruments are in `instruments/`, with what they returned beside them.
 ## 6. The places of things
 
 - This folder: `incoming/v412pvnp/`, its instruments in `instruments/`.
+- For the next explorer: `For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`.
+- The whole conversation, as a partner gave it: `The_transcript_of_v412pvnp_as_a_partner_gave_it.txt`.
+- The notes for the gathering files, fourteen, all placed: `The_notes_of_v412pvnp_for_the_gathering_files_a_note_a_droplet.md`.
 - The exchange: the set's issue of lines, #933.
 - The next-version branch: `working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr`, its gathering files in `gathering-value/`.
 - The sessions this session worked with: v409mgr, the managing; v410euler, the ten's home; v411illustrating, a drawing a found; v412primes, the primes' chain; v413lean, Lean's kernel; v408natural and v408chain, the co-chaining register; v410opusbio, biology.
