@@ -23,7 +23,7 @@ Executed, a right spiral step from ++: moments 0 to 4 are ++, −+, −−, +−
 - **Their nexts.** Logic is said by name at step 263, *sequential binary logic*, with 36 next links, and math at step 465, *numbers, mathematics and logic*. Both self-welcome well ahead of their nexts.
 - **Offered to the living register,** in v408natural's part of the one service: one step at 118 saying a right spiral step with its four forms, its numbers 0 to 3, and its odd and even.
 
-## Given, and explained
+## Given, and explained: withdrawn, nothing is given, at the answered part below
 
 A set is one of the opening's four given concepts, and line 2 says it: *the set of no things*. With the circle, math and logic are given with it: the right spiral step needs lines 2 to 34, line 2 needs a set, and a set not given does not execute. The three exist from the opening's start as one given, and self-welcome only at the right spiral step, right after line 34.
 
