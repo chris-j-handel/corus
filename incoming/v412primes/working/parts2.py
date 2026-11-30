@@ -1,5 +1,5 @@
 import importlib.util, os
-root = "/home/claude/corus"
+root = __import__("os").path.abspath(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "..", "..", ".."))
 p = os.path.join(root, "incoming/v411illustrating/instruments/check_two_spirals_of_mes_observing_one_another.py")
 spec = importlib.util.spec_from_file_location("the_76th_check", p)
 m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
