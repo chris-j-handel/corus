@@ -1,11 +1,11 @@
 """The primes as geolocators, from any two numbers: prime-priming co-latticing paths between, executed. By a partner's
-sayings of 30 November, 07:19, 07:20 and 07:34, at v412pvnp.
+sayings of 30 November, 07:19, 07:20, 07:34 and 07:58, at v412pvnp.
 
 Usage, from the set's root:
   python3 -I incoming/v412pvnp/instruments/the_primes_as_geolocators_from_any_two_numbers.py .
 
 v412pvnp's own program. It opens Exhibit ONE's living file and executes its code as it is in the file, at the circle
-of 2; it writes no file, and it ends in about fifteen seconds.
+of 2 and at two bi-coupled selves; it writes no file, and it ends in about fifteen seconds.
 
 A prime's circle: its places 0 to p - 1, a number's place on it counted around from the circle's 0. A number's places
 on the prime circles are its geolocation. A wall: a circle's 0, the place of the numbers its prime divides. Plain
@@ -385,6 +385,84 @@ say("is" if ok else "is-not",
     f"same again, logic odd and then math even, as Exhibit ONE's lone me of line 1 is other-than its start at all odd "
     f"moments and the same at all even ones. The inverting is bi-tri-involutioning and the round returning "
     f"bi-tri-volutioning, by Exhibit TWENTY's namings.")
+
+
+# 11 · the me-parity through the ten: 0 and 1 bi-coupled, with no separating and re-attaching
+step = ns["_17_next_existing"]
+routes = {(("A", 1), 10): ("B", 1), (("B", 1), 10): ("A", 1)}
+def through_the_ten(a, b):
+    soc = {("A", 1): ([("s", a)], []), ("B", 1): ([("s", b)], [])}
+    rows, zero_moments = [], 0
+    for t in range(10):
+        laid = {k: dict(cell(*soc[k])[0]).get("s", 0) for k in soc}
+        zero_moments += any(v == 0 for v in laid.values())
+        rows.append((dict(soc[("A", 1)][0])["s"], dict(soc[("B", 1)][0])["s"]))
+        soc = step(soc, routes)
+    return rows, zero_moments
+
+ok = True
+for a, b in ((1, -1), (-1, 1)):                              # 0 and 1, + as 0 and - as 1
+    rows, z = through_the_ten(a, b)
+    ok &= z == 0 and all(x == -y for x, y in rows)
+    ok &= all(rows[t + 1] == (-rows[t][0], -rows[t][1]) for t in range(9))
+same_zeros = []
+for a in (1, -1):                                            # 0 and 0, or 1 and 1
+    rows, z = through_the_ten(a, a)
+    ok &= all(x == y for x, y in rows)
+    same_zeros.append(z)
+ok &= same_zeros == [5, 5]
+
+def carries(n, base):
+    c = 0
+    while n % base == base - 1:
+        c, n = c + 1, n // base
+    return c
+
+tens = [n for n in range(17) if carries(n, 10)]
+twos = [n for n in range(17) if carries(n, 2)]
+c235, pl, turned = [2, 3, 5], [0, 0, 0], []
+for n in range(17):
+    nxt = [(x + 1) % p for x, p in zip(pl, c235)]
+    ok &= nxt == places(n + 1, c235)
+    turned.append(nxt[0] != pl[0])
+    pl = nxt
+ok &= all(turned) and tens == [9] and len(twos) == 8
+c17 = [2, 3, 5, 7, 11, 13, 17]
+for a in range(18):
+    for b in range(18):
+        pa, pb = places(a, c17), places(b, c17)
+        ok &= places(a + b, c17) == [(x + y) % p for x, y, p in zip(pa, pb, c17)]
+        ok &= places(a * b, c17) == [(x * y) % p for x, y, p in zip(pa, pb, c17)]
+        ok &= places(a ** b, c17) == [pow(x, b, p) for x, p in zip(pa, c17)]
+say("is" if ok else "is-not",
+    f"The me-parity through the ten: two selves of Exhibit ONE's code bi-coupled across, a + and a -, 0 and 1, are "
+    f"other-than one another at all ten moments 0 to 9, both turning at all moments, with no 0 laid between them; two "
+    f"the same, 0 and 0 or 1 and 1, lay a 0 at {same_zeros[0]} of the 10 moments, separating and re-attaching. "
+    f"Geolocated, the journey goes with no carry: from 0 to 17, a number's places on the circles of 2, 3 and 5 step on one "
+    f"place at all circles, a circle's round to its 0 its own, and its place on the circle of 2, 0 or 1, turns at all "
+    f"17 steps. Written in tens, the journey carries once, at 9 to 10, a 1 separating to a new place and a 0 "
+    f"re-attached; written in twos, 0 and 1 the only digits, a carry comes at {len(twos)} of its 17 steps. Adding, "
+    f"multiplying and raising go circle by circle on the circles of 2 to 17, with no carry, at all pairs to 17.")
+
+
+# 12 · 440 other-thans in 0 to 17: the seventeen primes, a name apiece
+seventeen = circles[:17]
+P17 = math.prod(seventeen)
+ok = seventeen[-1] == 59 and sum(seventeen) == 440
+ok &= all(geolocate(places(n, seventeen), seventeen) == n for n in (random.randrange(P17) for _ in range(10000)))
+pos, stays, turns440 = 0, 0, 0
+for p in seventeen:
+    nxt = (pos + p) % 440
+    stays += nxt % 2 == pos % 2
+    turns440 += nxt % 2 != pos % 2
+    pos = nxt
+ok &= pos == 0 and stays == 1 and turns440 == 16
+say("is" if ok else "is-not",
+    f"440 other-thans in 0 to 17: the seventeen primes, 2 to 59, a name apiece of 1 to 17, are 440 added, Exhibit THREE's "
+    f"own. Their 17 circles have 440 places in all, and on them numbers to their product, {P17:,}, have places of their "
+    f"own, found again from their places at 10,000 numbers. Walked from 0 around a circle of 440 places, adding the 17 "
+    f"primes in turn, the circle closes at 440, its 0; the walk's place on the circle of 2 stays at the step of 2, the even prime, "
+    f"and turns at all 16 odd primes after it, an even number of inversions, the same again at the close.")
 
 print()
 for a, b in ((7, 15), (2, 3), (0, 1), (1130, 2026), (123_456_789, 987_654_321_012), (999_999_999_989, 1_000_000_000_039)):
