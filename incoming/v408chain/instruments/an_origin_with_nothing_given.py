@@ -1,6 +1,11 @@
 """An origin with nothing given, ahead of the opening's 39 lines, executed.
 
   python3 -I incoming/v408chain/instruments/an_origin_with_nothing_given.py .
+  python3 -I incoming/v408chain/instruments/an_origin_with_nothing_given.py . --line "A **name** is ..." [--line "..."]
+
+With --line, a session's own next lines go after the origin's five, a line at a time, its new names
+in bold; each is said whole or open with nothing given, and the opening's lines are said again with
+them ahead.
 
 Nothing is given: existing, moment, set and name, given until 30 November, are words of no line
 until a line names them. The origin's lines go ahead of the opening's 39 lines of both, in the
@@ -92,8 +97,12 @@ def judge(chain, i):
 
 
 def main():
-    root = sys.argv[1] if len(sys.argv) > 1 else '.'
+    args = sys.argv[1:]
+    given_lines = [args[i + 1] for i, a in enumerate(args) if a == '--line' and i + 1 < len(args)]
+    rest = [a for i, a in enumerate(args) if a != '--line' and (i == 0 or args[i - 1] != '--line')]
+    root = rest[0] if rest else '.'
     lines = svc.the_lines(root)
+    origin = ORIGIN + given_lines
 
     def own_names(n, s):
         b = names_of(s)
@@ -113,15 +122,15 @@ def main():
             lean.append(n)
     print(f'   {len(lean)} of {len(lines)}: lines ' + ', '.join(map(str, lean)))
 
-    chain = [(f'O{i + 1}', s, names_of(s)) for i, s in enumerate(ORIGIN)] + [(str(n), s, own_names(n, s)) for n, s in lines]
-    print('\n2. The origin, nothing given')
-    for i in range(len(ORIGIN)):
+    chain = [(f'O{i + 1}', s, names_of(s)) for i, s in enumerate(origin)] + [(str(n), s, own_names(n, s)) for n, s in lines]
+    print('\n2. The origin, nothing given' + (f', with {len(given_lines)} line(s) given after its five' if given_lines else ''))
+    for i in range(len(origin)):
         o = judge(chain, i)
         print(f'   {chain[i][0]}: {"whole" if not o else "open: " + ", ".join(o)}   {re.sub(r"[*]", "", chain[i][1])}')
 
     print('\n3. The opening\'s lines with the origin ahead of them, nothing given')
     whole, still = [], {}
-    for i in range(len(ORIGIN), len(chain)):
+    for i in range(len(origin), len(chain)):
         o = judge(chain, i)
         if o:
             still[chain[i][0]] = o
