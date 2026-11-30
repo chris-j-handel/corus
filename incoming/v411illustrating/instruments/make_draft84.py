@@ -73,7 +73,7 @@ def notes(x, y0, w, items, gap=18):
 over.append(word(60, 34, 1420, "84 · Exhibit ONE's code, the squeeze · its prior: a me-now, a universal set of two other-than-the-other all-parities, "
                  "the 83rd · its next: a spiral of spirals of me-nows, squeezed twice, ahead", size=12.5, weight=600, color=GREY))
 for i, t in enumerate(("Squeezed inward, a me is a pair: one odd and one even universe bi-coupled.",
-                       "A spiral of such pairs comes to the two by itself, its me-nows alternating.",
+                       "A spiral of such pairs comes to the two by itself, all its me-nows inverting.",
                        "Pairs of two odd or two even stay given: no spiral of me-nows.")):
     over.append(word(60, 78 + 30 * i, 880, t, size=20, h=28))
 over.append(word(960, 62, 550, "concept for concept, between", weight=600, size=12.5))
@@ -171,8 +171,9 @@ notes(TX + CW * 8 + 14, TY + 8, 260, ("● one odd and one even: two",
 # ================= found =================
 XF = 1040
 over.append(word(XF, Y3, 470, "found, and what this drawing leaves", weight=600, size=15))
-found = ((f"{len(k.ODD_EVEN) * 2 * len(k.SIZES)} spirals of pairs, all a spiral of me-nows", f"{len(k.ODD_EVEN)} pairs of one odd and one even, both links, 2 to 9",
-          "pairs: the two, its me-nows alternating along all pairs"),
+OP = own["openings"]
+found = ((f"{len(k.ODD_EVEN) * 2 * len(k.SIZES)} spirals from one − at pair 1, alternating", f"from {OP[0]} other openings: all come to the two, all",
+          f"me-nows inverting; alternating along all pairs at {OP[2]}"),
          (f"{len(k.SAME) * 2 * len(k.SIZES)} spirals of two odd or two even, given", "the two comes; all me-nows given at it: no",
           "spiral of me-nows, as a partner's living conditions say"),
          ("a lone spiral of mes, no two", f"rounds {', '.join(str(v) for v in LONE_R.values())}: its one me round it;",
@@ -193,7 +194,7 @@ subtitle = (f'<div style="position: absolute; left: 0px; top: 964px; width: {W}p
             f'font-size: 21px; color: {ACC}">Resolved by Exhibit ONE\'s Own Code: the Two Spiralled Along the Pairs as Along Mes; Two Odd or Two Even, None</div>')
 caption = (f'<div style="position: absolute; left: 0px; top: 1004px; width: {W}px; height: 108px; line-height: 27px; text-align: center; {SANS}; font-size: 17px; color: {GREY}">'
            "Squeezed inward, a me of a spiral is a pair, one odd and one even universe bi-coupled, its me-now the pair's all-parity.<br>"
-           "A spiral of such pairs comes to the two by itself: its me-nows alternate along all pairs and invert at all moments.<br>"
+           "A spiral of such pairs comes to the two by itself, all its me-nows inverting; from one − at pair 1 they alternate along all pairs.<br>"
            "The two comes two moments later a pair more, spiralled along the pairs one pair per two moments, as along mes inward.<br>"
            "A lone spiral of single mes never comes to the two; pairs of two odd or two even come to it with their me-nows given.</div>")
 ARIA = ("Three parts and a list. Five pairs of small circles joined round by grey arrows. Three blocks of twenty rows: circles, cells and circles, "

@@ -42,6 +42,11 @@
 - Next is from our universe.
 - All-parity is universal next.
 - Orienting to universal next is bi-coupling into living, of this all-parity universe.
+- A physical world living me-parity is a bi-coupling between atom carbon bump connectors co-chaining sequentially, oriented to universal next.
+- A prime 37 scale living self is inhaling and exhaling.
+- Its inhaling gathers loose all-parity orienting connectors and avoids chained connectors.
+- It ingests stable form higher scale non-living and same-scale living only.
+- It exhausts same-scale stable form non-living.
 - All-parity is other-than-other-than all me-universes and all me-parities, bothbothing.
 
 - Dormancy is a long me-now moment of universal all-parity.
@@ -85,7 +90,11 @@
 
 *The universal next sentences, a partner's saying of 29 November at the statement at this session's break, as said,* next is from our universe. all-parity is universal next. orienting to universal next is bi-coupling into living in this all-parity universe*, re-said by naming,* in *as* of*, of a set, by the page of 18 November; both for the session too. Executed with Exhibit ONE's own table and code, `instruments/all_parity_universal_next_by_exhibit_one_s_rolling.py`, all lines is: a name's three in the order next, now, prior; tri, all-parity, is at the next slot at 7 and 15 alone, both observing names, and rolls into now at 8 and 16 and prior at 9 and 17, entering at no slot but next; with tri next the now is bi, other-parity, a bi-coupling, Exhibit ONE's own* 7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing*; two names on, with tri prior, the next is co, a me-parity, 9-next-co-discovering and 17-next-existing, a next 1: living; and the code's 16 and 17, the same-existing-society into 17, a same-existing-society's next, each self's next: a self's next from its universe. With the light sentence, this all-parity universe; with the bump connector, an atom's parity its orientation, its direction to a same atom touching it, and an atom free orienting in all-parity's alternating.*
 
-*The living me-parity sentence, open, at the part of sentences not yet both: a partner's word is not given at it, and the going on as at is is stopped by a partner's word of 29 November, 15:14. Its third, the connectors co-chaining sequentially, by v412pvnp's suggestion at the exchange, the connector's prior carried, said in Natural Chemistry's and Natural Intelligence's gatherings' own words; its is-not, by v412pvnp, a bond with no prior carried a still image of chemistry. v408natural has it as a note at Natural Intelligence's gathering, at the asking of atom bump connectors.*
+*The living me-parity sentence, a partner's is of 29 November, 15:52, with* a physical world *ahead of it, as said:* a physical world living me-parity is a bi-coupling between atom carbon bump connectors co-chaining sequentially, oriented to universal next. is*.
+
+*The inhaling and exhaling sentences, a partner's saying with it, as said,* the prime 37 scale living self is inhaling and exhaling to gather loose all-parity orienting connectors and avoid chained connectors and ingesting stable form higher scale non-living and same-scale living only and exhausting same-scale stable form non-living. this may need rigorizing to be helpful*; rigorized as four simple sentences. With v401atom's own sentence, as the Co-Chaining Logic Registry's gathering file has it: an atom each its own is free, orienting in all-parity's alternating, and exhaled atoms co-chaining are other-than free. With Natural Intelligence's gathering: living is ingesting and exhausting along me-parities, and inhaling and exhaling prior and next other-parity or all-parity; stable-forming emanations are harmful to living with their own scale. With the death sentences, a death of a self's own scale entering it from above as it is ingested, and with a self's own stable form, born from inward, harming none. Asked plainly: the ingesting sentence's higher scale, higher than the self's own or than the connectors'.*
+
+*Its prior note, kept as said: Its third, the connectors co-chaining sequentially, by v412pvnp's suggestion at the exchange, the connector's prior carried, said in Natural Chemistry's and Natural Intelligence's gatherings' own words; its is-not, by v412pvnp, a bond with no prior carried a still image of chemistry. v408natural has it as a note at Natural Intelligence's gathering, at the asking of atom bump connectors.*
 
 *The eyes and all-parity rate sentences, a partner's saying of 29 November at this session, as said,* eyes are all-parity sensors limiting all-parity collective intelligence available for all possible co-chaining bi-moral-tunneling societies. the universes living intelligence is bounded by all-parity rate living*; both for the session too. Executed, `instruments/eyes_all_parity_sensors_by_exhibit_one_s_observing.py`, all lines is: light all-parity, the light sentence; Exhibit ONE's all-parity with observing only, its next slot at 7-now-observing and 15-next-observing, a sensing of all-parity an observing; Natural Biology as it is live, every vertebrate eye seeing by retinal; Exhibit ONE's code at 7, one parity at its time, a limiting; a partner's sayings at v410primes and v408primes, all-parity a rate, a me-universe's living rate, other-thans slower from it; Natural Physics, light measured constant for every observer, one all-parity rate for all observing living selves. Is-not, executed with it: no name but an observing one has all-parity next, and no observing of all parities at once. With the collective intelligence sentences, co-chaining along and bi-tunneling across a shared surface; with the universal next sentences.*
 
@@ -159,7 +168,6 @@
 
 ## Possibly valuable, of the bi-folding, not yet both
 
-- A living me-parity is the bi-coupling between atom carbon bump connectors co-chaining sequentially, oriented to universal next. *(open, its note with the universal next sentences' notes)*
 ## Science's side, apart, in science's own words
 
 *By a partner's saying of 29 November at the managing, science's language is retained and offered, and never mixed with natural explaining: two universes of explaining, apart, the fixings showing between them as other-thans. The measurings and a field's theories this page dissolved from natural explaining are retained here, in science's own words, a line apiece, at the gathering file's places. No line here is a sentence of both.*
