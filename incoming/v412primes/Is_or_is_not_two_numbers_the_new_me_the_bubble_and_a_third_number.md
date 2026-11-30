@@ -49,6 +49,17 @@ A partner's bubble in a level: a 0 at a now location, with a direction across, o
 | The halving | The alternation moves through both spirals one me in two nows, from 3 mes. | is | at all pairs 2 to 24 |
 | The halving | The two comes the now after the alternation reaches the last me: twice their sum less 1. | is | at all pairs 2 to 24 |
 | The odd and even lattice | An odd number from 3 is a prime if and only if, side by side with all even numbers below it, they come back together after twice the two multiplied. | is | at all odd numbers 3 to 61 |
+| The halving, at all numbers | A spiral alone: two nows move its whole state one me along, inverted; it comes back after four times its mes at an odd number of mes and twice at an even, and no sooner. | is | at all numbers from 3, by co-chaining; executed at 3 to 29 |
+| The odd and even lattice, at all numbers | An odd number from 3 is a prime if and only if, side by side with all even numbers below it, they come back together after twice the two multiplied. | is | at all odd numbers, by co-chaining |
+
+The co-chaining, a sentence a step:
+
+1. Exhibit ONE's code is the same at all mes of a spiral, and the same with all parities inverted. If two nows move a spiral's state one me along inverted at a now, they do at the next now too, and at all nows on.
+2. The opening reaches one me a now. Past 6 mes, the second now's check is the same at all numbers, and it is executed at 3 to 29: two nows move the state one me along inverted, from the second now on, at all numbers from 3.
+3. Its second now has one +1 among −1s, at me 1, and its third now one +1 at me 2 with its reaching other than a turning of the second's. A sooner coming back turns the lone +1 onto itself, or the second now onto the third: none does. A spiral of n mes comes back after 2n nows at an even n and 4n at an odd n, and no sooner.
+4. Side by side, no me across: a spiral's own coming back is its own alone, and together they come back at the least common of the two. For an odd n and an even m, 4n with 2m: 2nm over the part n and m have in common.
+5. An odd number from 3 with a prime part p, short of itself, has 2p below it, an even number in common with it at p. A prime has none in common with all even numbers below it. The lattice is whole with all even numbers below an odd number if and only if it is a prime.
+
 
 ## Science's side, apart
 
@@ -61,4 +72,4 @@ A partner's bubble in a level: a 0 at a now location, with a direction across, o
 From the repository's root, a few minutes:
 
 - `python3 -I incoming/v412primes/instruments/is_or_is_not_two_numbers_the_new_me_the_bubble_and_a_third_number.py .`: 11 is, 4 is-not.
-- `python3 -I incoming/v412primes/instruments/the_bubble_is_me-now_the_halving_and_the_odd_even_lattice_deciding_primes.py .`: 4 is.
+- `python3 -I incoming/v412primes/instruments/the_bubble_is_me-now_the_halving_and_the_odd_even_lattice_deciding_primes.py .`: 6 is.
