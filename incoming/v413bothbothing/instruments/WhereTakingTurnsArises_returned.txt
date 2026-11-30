@@ -1,0 +1,22 @@
+lean WhereTakingTurnsArises.lean   (Lean 4.33.1, no library)
+'origin_regained_iff_even' does not depend on any axioms
+'both_inverting_origin_regained_iff_two_and_two' does not depend on any axioms
+'four_forms_are_the_alternations' does not depend on any axioms
+'fold_out_and_back_are_the_pleats' does not depend on any axioms
+'a_self_folding_on_itself' does not depend on any axioms
+'the_turn_passes_at_two_iff_no_fold_at_two' does not depend on any axioms
+'bi_folding_sequentially_four_other_thans' does not depend on any axioms
+'the_moments_0_to_5' does not depend on any axioms
+'who_inverts_1_to_5' does not depend on any axioms
+'the_relation_0_to_5' does not depend on any axioms
+'origin_at_four_and_no_sooner' does not depend on any axioms
+'line_33_two_other_thans_are_both_parities_inverted' depends on axioms: [propext, Quot.sound]
+'line_33_one_parity_back_stills_the_other' does not depend on any axioms
+'step_47_together_in_turn' does not depend on any axioms
+'step_47_one_relation' does not depend on any axioms
+'entering_one_and_then_the_other' does not depend on any axioms
+'at_three_a_passes_a_0' does not depend on any axioms
+'the_forms_0_to_5_folded_out_and_back' does not depend on any axioms
+'origin_at_five_by_four_other_thans' does not depend on any axioms
+'whole_again_with_each_sixth_entry' does not depend on any axioms
+exit 0
