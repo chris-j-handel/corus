@@ -10,13 +10,14 @@ A partner's word of 30 November, 09:25, as said: *yes do no harm improving to al
 
 - **The way, the managing's of 15 November, as written:** *A healthy gathering file has each value once, in natural naming, at the living sentence it meets, and each concern by its two sides.* A repetition dissolves into the droplet having its value; a droplet's words leave the file only as an other droplet has its value.
 - **By** `instruments/natural_biology_gathering_file_health.py`, against main: 432 droplets, 149 explainings, 227 possible explorings, 56 possible incoherings; the 47 sentences the possible incoherings quote are all in the living file now; no droplet whole in a longer; four sentences quoted twice, at 1.4, 4.1, 4.5 and 10.4.
+- **Ready for the managing's placing, the words as they are:** `Natural_Biology_s_nineteen_re-sayings_ready_for_the_managing_s_placing.md`, its two lists for the gathering kit, gone through at a scratch copy of the next version, nothing found.
 - **Gone through to this turn, 19 droplets:** the four quoted twice, the open incoherings at 1.3, 5.3, 5.5, 6.5 and 8.1, and v404networking's at the back. Next: the other possible incoherings, then the explorings and the explainings, part by part.
 
 ## The notes
 
 ### 1.3, *Every self is a same-existing-society of selves*
 
-- **At** *An organism is a same-existing-society of cells…* and *No self of any grain sits apart…*, two droplets: **One concern by its two sides, both.** Selves open at the molecule, at seven as Natural Chemistry's living sentence has it, a same-existing-society of its living parities, an atom a non-living stable form; all-parities cascade inward with no floor, as the value has it. Re-said: *No self of a grain above the molecule sits apart from a same-existing-society of selves inward; the molecule, the first self, at seven, is a same-existing-society of its living parities, and an atom a non-living stable form, in a society, in a self, or loose.* *Free*, a released word, said *loose*.
+- **At** *An organism is a same-existing-society of cells…* and *No self of any grain sits apart…*, two droplets: **One concern by its two sides, both.** Selves open at the molecule, at seven as Natural Chemistry's living sentence has it, a same-existing-society of its living parities, an atom a non-living stable form; all-parities cascade inward with no floor, as the value has it. Re-said: *No self of a grain above the molecule sits apart from a same-existing-society of selves inward; the molecule, the opening self, at seven, is a same-existing-society of its living parities, and an atom a non-living stable form, in a society, in a self, or loose.* *Free*, a released word, said *loose*.
 
 ### 1.4, *No self touches another directly*, and the Droplets pile
 
@@ -28,11 +29,11 @@ A partner's word of 30 November, 09:25, as said: *yes do no harm improving to al
 
 ### 4.5, *Circadian clock — changing and changing back, making a beat*
 
-- **At** *Living clock is self-sequencing…*, two droplets: **One value: two droplets into one.** *Clock* is set down by Natural Naming: *a clock lying over changing*. Re-said, with the partner's words at the second droplet: *A living self's changing and changing back goes on with its own delay, entraining to day and day not driving it: an internal consumption of what reached it, or an external adapting to what reaches it now; the source of parity changing is always external.*
+- **At** *Living clock is self-sequencing…*, two droplets: **One value: two droplets into one.** *Clock* is set down by Natural Naming: *a clock lying over changing*. Re-said, with the partner's words at the second droplet: *A living self's changing and changing back is with its own delay, entraining to day and day not driving it: an internal consumption of what reached it, or an external adapting to what reaches it now; the source of parity changing is always external.*
 
 ### 5.3, *Morphogenesis — form as the coupling resolving*
 
-- **At** *A planarian's neoblast goes on resolving…*, one droplet: **Re-said, its value whole; its release not needed.** *Reading*, *weights in store* and *training* are an observer's words. Re-said: *A planarian's neoblast goes on resolving with the organism's prime: each cut fragment a self entering anew at 1-now-existing, its whole body re-forming from its couplings with its membrane, no blueprint re-executing.*
+- **At** *A planarian's neoblast goes on resolving…*, one droplet: **Re-said, its value whole; its release not needed.** *Reading*, *weights in store* and *training* are an observer's words. Re-said: *A planarian's neoblast goes on resolving with the organism's prime: a cut fragment a self entering anew at 1-now-existing with no prior in it, its whole body re-forming from its couplings with its membrane, no blueprint re-executing.*
 
 ### 5.5, *Multicellularity and the germ-soma split*
 
@@ -52,7 +53,7 @@ A partner's word of 30 November, 09:25, as said: *yes do no harm improving to al
 
 ### 10.4, *Deep-math yield, toward the prime ladder*
 
-- **At** *The prime-ladder of holds-still…*, two droplets: **One concern by its two sides; to the Droplets pile as still-possibling, until the rungs' selves are numbered.** Its word *fixed-still* for *holds-still*, by Natural Naming 2.4; its rungs name substrates and number no selves, and *a number alone joins nothing*, the file's own saying.
+- **At** *The prime-ladder of holds-still…*, two droplets: **One concern by its two sides, still-possibling until the rungs' selves are numbered; its two droplets stay as they are at 10.4, its living sentence's inner quotation found by the gathering check as an added word at a re-said line.** Its word *fixed-still* for *holds-still*, by Natural Naming 2.4; its rungs name substrates and number no selves, and *a number alone joins nothing*, the file's own saying.
 
 ## Weighed with the second hands, 30 November
 
