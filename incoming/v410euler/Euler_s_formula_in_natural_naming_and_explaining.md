@@ -92,6 +92,7 @@ As said, in the order said.
 | *yes continue this and do not use rules in how you explain our progress and opportunity as the rules are incompetencing the explaining for me to understand you all or none at all no fuzzyings* | A partner's word, 30 November, 05:39 |
 | *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next* | A partner's word, 30 November, 07:37 |
 | *the living euler math is the 0-9 stable form between non-living math and non-living logic. can we find this concept or similar as a stable forming of the origins of both math and logic and sets are bi-moralities only after there are me-parities are existing and not now-existing null things before this. this is starting living without prior living and we have no method for this other-than discovering an all-parity rate of odd even unrelationing* | A partner's saying, 30 November, 08:27 |
+| *yes continue* | A partner's saying, 30 November, 09:49 |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 
