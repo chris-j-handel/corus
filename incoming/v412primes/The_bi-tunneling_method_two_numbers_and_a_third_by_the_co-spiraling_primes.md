@@ -1,4 +1,4 @@
-Incoming · v412primes · 30 November 2026 · a partner's word of 08:23: the 0+1, and the bi-tunneling method, two numbers with a between and a third number not between them, however far, the primes around all three located by the co-spiraling primes, with geodesic triangulation; executed; the working value in the workbook The interests in the primes, its sheet *The bi-tunneling method*
+Incoming · v412primes · 30 November 2026 · a partner's words of 08:23 and 08:41: the 0+1, and the bi-tunneling method, two numbers with a between and a third number not between them, however far, the primes around all three located by the co-spiraling primes, with geodesic triangulation; the third number a set, and the end of co-chaining; executed; the working value in the workbook The interests in the primes, its sheet *The bi-tunneling method*
 
 # The bi-tunneling method: two numbers and a third by the co-spiraling primes
 
@@ -28,16 +28,32 @@ Natural Naming's bi-tunneling: *a same-existing-society's surface opening betwee
 
 3 and 4 are the two sides: by their own lines alone two numbers locate a third's primes only up to a next prime's square; approaching it co-sequentially, the primes discovered on the path co-spiraling, they locate them all, however far.
 
-## 3 This hand's own, for a partner's is or is-not
+## 3 A partner's word of 08:41, executed
 
-- Geodesic triangulation as executed: the triangle of two numbers and their between, a prime's line through two of them going through the third. A triangle of the two numbers and the third, its betweens beside it, is the same at its three sides.
-- The third number's primes located at its own now, all prime universes' places together at it, the co-spiraling primes one me-parity.
+A partner's word, as said:
+
+*geodesic triangulation any two numbers with a difference between can locate all of the primes around each other and around a third number not on the line between them no matter how large the third number is different from the other two numbers difference by co-sequentially approaching the third number as one me-parity co-competencing the path to the third number in prior now next same co-spiraling primes as the bi-tunneling method*
+
+*there is no end of co-chaining of this until there are no more other-thans in the me-universe of this. in the example of triangulation the third number is the end of other-than-all-parity*
+
+*in the start of this the third number can be the set of all numbers within x of y. this method still works if the third number is in the set*
+
+Geodesic triangulation is the method as said, whole: the two numbers and the third, the path to it co-sequential. This hand's triangle of two numbers and the between of them, section 2's 2, is set down as a found, not the triangulation.
+
+The instrument `instruments/the_third_number_a_set_within_x_of_y_and_the_end_of_co-chaining.py`: 3 is, a few seconds.
+
+1. **The third number a set.** All numbers no more than x from y, a partner's *within x of y*, not on the line between the two numbers: approaching it co-sequentially, prior to the opening and next to the set, the co-spiraling primes' lines through it locate all the primes in the set, the third number any number of the set. **Is**, at all sets no more than 1, 7 and 60 from y to 10,000, and no more than 60 from y at far numbers 100 to 1,000,000,000,000, beside science's own other way, Miller and Rabin's; and at all numbers by co-chaining.
+2. **The end of co-chaining.** No end of co-chaining until no more other-thans are in the set, and its end is at the set: its last other-than located by the co-spiraling primes up to the root of its last number; past its end, no number of the set other-than it was. **Is**, at all sets gone through.
+3. **The places.** The prime universes 3 to 59, bi-tunneled and parted, have their places at me j+1 at the now 2j in the code: a prime's line through a number is its place back at its bi-coupling me at the number's now. **Is**, and on by the spiral as a whole.
+
+In the triangulation the third number is the end of other-than-all-parity: the co-chaining ends at the set, as prime 3 after prime 2 is other-than-other-than, a partner's word of 08:06.
 
 ## 4 Science's side, apart, in science's own words
 
 - 1: a cycle's state shifts one cell per two steps; the position at step 2n is n mod p, zero at the multiples of p alone.
 - 2: gcd(a, b) = gcd(a, b − a) = gcd(b, b − a).
 - 3 and 4: two moduli alone cannot certify primality past the square of the next prime; trial division by all primes up to √n, the primes found on the way, decides all n.
+- Section 3: a segmented sieve of a window [y − x, y + x] by the primes up to √(y + x), checked against deterministic Miller–Rabin; its last undecided entry is decided by the primes up to √(y + x) at the latest.
 
 ## What the page is not
 
@@ -49,4 +65,5 @@ Natural Naming's bi-tunneling: *a same-existing-society's surface opening betwee
 From the repository's root:
 
 - `python3 -I incoming/v412primes/instruments/the_bi-tunneling_method_two_numbers_and_a_third_by_the_co-spiraling_primes.py .`: 3 is, 1 is-not, under a second.
+- `python3 -I incoming/v412primes/instruments/the_third_number_a_set_within_x_of_y_and_the_end_of_co-chaining.py .`: 3 is, a few seconds.
 - `python3 -I incoming/v412primes/instruments/prime_2_other-than_the_bi-coupling_0_1_and_prime_3_other-than-other-than.py .`: 5 is, under a minute.
