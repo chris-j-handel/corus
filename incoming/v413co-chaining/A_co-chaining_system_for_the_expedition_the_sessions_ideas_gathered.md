@@ -159,3 +159,7 @@ From the set's root, with `python3 -I`. They write no file in the set and decide
 
 - `instruments/a_review_as_one_bi_coupling_moment.py`: Exhibit ONE's moment at the four sentences; its return beside it.
 - `instruments/a_partner_s_sayings_by_subject.py`: the sayings of the sessions' pared transcripts and sayings pages, once apiece, sized by subject; with a subject, its sayings with page and line. Its return beside it.
+
+## 10. At work
+
+The system joined from these pieces, one instrument, and put to work at Natural Intelligence's droplets in the next version: `The_co-chaining_system_at_work_Natural_Intelligence_s_droplets.md`, its table and its instrument, `instruments/the_co_chaining_system_at_work.py`, beside it in this folder.

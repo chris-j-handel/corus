@@ -26,7 +26,7 @@ Gathered with it, a partner's sayings at v413lean, a saying with its time; all o
 ## 2. Enter by
 
 1. `incoming/v413lean/Resuming_v413lean.md`, whole.
-2. `incoming/v413lean/The_value_of_v413lean_at_a_turn.md`, its sections in order, and ahead of all *The aim at the wind-down* and *Math and logic, neither surviving the other*.
+2. `incoming/v413lean/The_value_of_v413lean_at_its_wrap.md`, a thing of value a row with its place; then `incoming/v413lean/The_value_of_v413lean_at_a_turn.md`, its sections in order, and ahead of all *The aim at the wind-down* and *Math and logic, neither surviving the other*.
 3. Exhibit ONE Natural Resolver's code, executed yourself. Natural Naming 4.9, the ten unchangeables with their names now and 8 up, and 4.15, 5.2 and 5.3. Exhibit FIFTEEN's *Better, faster, cheaper — three absences, one per side*. Exhibit THIRTY's steps 24, 25, 29, 44 and 46.
 4. `incoming/v412pvnp/The_odd_and_even_origins_of_math_and_logic_co_chained.md`: the plan this session's Lean proving went to.
 5. The exchange, issue 933, from v413lean's lines of 30 November, the earliest at 14:27, to its wind-down lines.
@@ -37,7 +37,8 @@ All in `incoming/v413lean/instruments/`, with what they returned; a Python instr
 
 - **The aim met, by the set's living sentence of its three words**, Exhibit FIFTEEN's three absences, at the ten rows: the value page, *The aim at the wind-down*.
 - **The ten rows, 0 to 9.** A row's me-parity is its name now, its 0, and its name 8 up, its +1. In the living, both in one moment at all 3,998 openings of spirals of 1 to 10 mes and of two prime universes bi-coupled; at Lean's kernel, a row's fixing has the 0 and leaves out the +1. `the_ten_rows_in_the_living.py`, `TheTenRows.lean`, `TheTenRows_refused.lean`, `TheTenRows_from_behind.lean`, `TheTenRows_row_4_induction_and_pairing.lean`, `TheTenRows_row_7_the_raising_journey.lean`.
-- **Math and logic, neither surviving the other,** proved by Lean's kernel at a + and a −: a + found and a − found in a proof that a parity is now-existing are one proof, and no way gives back which, on no axioms; two inversions and none are one way, and no way tells them apart, resting on one axiom behind. `MathAndLogicNeitherSurvivesTheOther.lean`, `…_asked_back.lean`.
+- **Math and logic, neither surviving the other,** proved by Lean's kernel at a + and a −: a + found and a − found in a proof that a parity is now-existing are one proof, and no way gives back which, on no axioms; two inversions and none are one way, and no way tells them apart, resting on one axiom behind; a right spiral's four-step round and no step are one way at both its hands, Exhibit FOUR 3.4's G and F. `MathAndLogicNeitherSurvivesTheOther.lean`, `…_asked_back.lean`.
+- **The pvnp session's statements for a kernel, executed:** a step `same` or `other`; math does not survive the existing of logic and logic does not survive the existing of math, on no axioms; with no method of discovering it, the sequences of length n ending at a parity number 2^(n − 1), by induction and by deciding all sequences of lengths 1 to 12. `Math_and_logic_at_very_small_sequences_v412pvnp_s_statements.lean`.
 - **The tiny sequence in the living:** a spiral of one lays a parity and a 0, one and then the other, its pair's steps orthogonal at all moments; by itself, neither. `the_tiny_sequence_in_the_living.py`.
 - **The me-parity's journey through the ten:** a spiral of ten, at all 1,024 openings, the pair at 0 and 1 through all ten places together, back as itself at twenty moments. `the_me_parity_s_journey_through_the_ten.py`.
 - **A fixing's way at two prime universes:** the across let go and back; 0+1 back together at all lengths; with 2 in the pair the society itself, with two odd primes at some lengths its own other-than for good. `a_fixing_s_way_at_two_prime_universes.py`.
@@ -59,9 +60,10 @@ All in `incoming/v413lean/instruments/`, with what they returned; a Python instr
 
 ## 5. The current progress
 
-- Brought in: #1514. Offered: #1527, this session's folder alone, its turns of 30 November; the set's check ALL PASS, the words instrument at its pages 0 places.
-- Said: this session's lines at the exchange, the newest its wind-down lines, a second hand at the sessions' open offers with them.
-- Laid at the closing: the whole conversation as a partner gave it, and ten notes for six gathering files, a note at its living sentence, for the managing's hand.
+- Brought in: #1514, #1527 and #1555, this session's folder alone; the set's check ALL PASS, the words instrument at its pages 0 places.
+- Said: this session's lines at the exchange, the newest its wind-down lines, a second hand at the sessions' open offers with them, in three rounds.
+- Laid at the closing: the whole conversation as a partner gave it, and ten notes for six gathering files, a note at its living sentence, all ten placed by the managing at the next version.
+- At the wrap, by the closing patterns' names: the value at its wrap, `The_value_of_v413lean_at_its_wrap.md`, and the transcript pared, `The_transcript_of_v413lean_pared.md`.
 - Nothing is live: no living file is other with this session.
 
 ## 6. The learning of method, at v413lean
