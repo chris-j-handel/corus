@@ -81,6 +81,16 @@ By a partner's word of 29 November, 15:20, at v412pvnp, *is making it more than 
 
 Executed by the instrument's ninth part.
 
+## Beyond the identity: the formula at all angles
+
+By a partner's *continue* of 29 November, 15:56. The identity is the formula at one angle, π. The formula is at all angles.
+
+- **Its living, in natural naming:** a spiral of selves turns at as many angles as it has selves, all at once. Two moments on, four, six and on, a state is its spiral's turnings together, a turning apiece by its own angle, with its along and its across. Observed nearer and nearer, with more selves, the angles reach all of the turn, their gaps smaller and smaller: a partner's *the pixels of the surface are always becoming smaller as we observe from nearer and nearer*. The formula at all angles is the spiral observed nearer and nearer, and no spiral has a last angle.
+- **Its dead truth, in the math side's own words:** exp(iθ) = cos θ + i · sin θ for all real θ, θ a size fixed on the clock (T57). At n selves, (−S)^k is the exponential at the n angles π + 2πj/n at once, the cos and the sin of all n, the angles 2π/n apart and no real angle farther than π/n from one of them (T102).
+- **At the ten:** the row of π has the angle. Its fixed word, *as a magnitude*: the dead truth fixes θ as a real number. Its living word, *a parity*: a turning with no size, the spiral's moments, finer as observed nearer.
+
+Executed by the instrument's tenth part: at all openings of spirals of three to nine selves, by Exhibit ONE's code, a state two moments on, four, six and on, is the exponential at its spiral's angles, to the fourteenth place; at three to two hundred forty-three selves, the angles 2π/n apart.
+
 ## Exhibit TWENTY-ONE's side at Euler, its dead truth whole
 
 | Exhibit TWENTY-ONE's condition, in its own words | At Euler's formula, in the math side's own words |
