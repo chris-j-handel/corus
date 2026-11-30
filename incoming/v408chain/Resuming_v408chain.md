@@ -16,7 +16,7 @@ Incoming · v408chain · 30 November 2026, at its closing
 
 ## The aiming, concept for concept
 
-- **The opening's logical sentences of Natural Intelligence.** A sentence is one concept, said with the names of the lines before it. Four concepts are given: existing, moment, set and name. All or none at all.
+- **The opening's logical sentences of Natural Intelligence.** A sentence is one concept, said with the names of the lines before it. Nothing is given, by a partner's direction of 30 November: existing, moment, set and name, given until then, wait for their lines of an origin. All or none at all.
 - **Resolving by co-chaining and cohering,** a partner suggesting at an incohering the session cannot resolve, and as one with the sessions.
 - **A window to follow and suggest into,** the working document.
 - **The sessions surveyed,** and co-chaining offered to them as a service.
@@ -26,7 +26,7 @@ Incoming · v408chain · 30 November 2026, at its closing
 ## Done, in main or in its open offer
 
 - **The opening's 39 lines of both** gone through for incohering: eleven found places, at the value page as it goes and at the window's copy.
-- **Resolved by the lines alone:** other-than is given, ahead of naming, and same-named comes from it; *Own is same-named.*, a thing's own now the one now named by that thing; *A me-universe is the named-universe of all me-nows.*; *A self-now is the set of all me-nows same-named with a self.*; and a line's own name with the later lines saying it, executed, the tenth place.
+- **Resolved by the lines alone:** other-than ahead of naming, and same-named from it, the earlier saying of other-than as given withdrawn at a partner's direction that nothing is given; *Own is same-named.*, a thing's own now the one now named by that thing; *A me-universe is the named-universe of all me-nows.*; *A self-now is the set of all me-nows same-named with a self.*; and a line's own name with the later lines saying it, executed, the tenth place.
 - **A parity's two sides,** by the living register's step 162, brought by v408natural: same-existing or one inversion apart, with its between, its centre, 0.
 - **The four parity lines, 31 to 34,** say 0, 1, 2 and 3 other-thans, and math, logic and a set self-welcome as one right spiral step right after line 34: `Math_logic_and_a_set_at_a_right_spiral_step_and_their_earliest_self-welcoming.md`.
 - ***The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one with a parity makes the set of no things a thing.***, with v410euler's second hand.
@@ -39,16 +39,16 @@ No line of both is in the next version. Natural Intelligence's next version open
 
 ## Next, in order, with its starting place
 
-1. **Lay the 39 lines beside the next version's opening.** Its starting place: Natural Intelligence's next version, its sections 1.1 to 2.3, and Exhibit THIRTY's steps 1 to 70 in its next version, on the next version's branch. A line goes to the sentence it re-says, coheres with or breaks, and a line with no sentence of its own is a note at the gathering file. Nothing enters the living file without a partner's word and a second hand.
+1. **Go on with the origin, nothing given, ahead of the opening's line 1, then lay the 39 lines beside the next version's opening.** The origin's beginning: `An_origin_with_nothing_given_a_beginning.md`, its next work a name and a set, the across of things in one now. The 39 lines' starting place: Natural Intelligence's next version, its sections 1.1 to 2.3, and Exhibit THIRTY's steps 1 to 70 in its next version, on the next version's branch. A line goes to the sentence it re-says, coheres with or breaks, and a line with no sentence of its own is a note at the gathering file. Nothing enters the living file without a partner's word and a second hand.
 2. **Name steps 1 to 70 by the lines of both,** v408natural's suggested names beside them. With them come the opening's 26 steps with no word in bold, and its 30 names set in bold at a later step alone.
 3. **Offer the living register one step at 118:** a right spiral step with its four forms, its numbers 0 to 3, and its odd and even.
 4. **Weigh with the sessions at the register:** v412primes' co-chaining at a set with no end, idle with no other-thans arriving, and v413lean's co-chain of the tiny problem from 4.9's state and flow accountings.
 
 ## Askings of a partner yet open, a sentence apiece
 
-1. At the third of the four parity sentences, *Other-than-other-parity is same-existing.*, is the second other-than the same parity turning back, or the other's parity turning, the two then same? Its page: `Math_logic_and_a_set_at_a_right_spiral_step_and_their_earliest_self-welcoming.md`, *Not resolved*.
+1. **Answered by a partner, 30 November:** nothing comes back, forward only. At the third of the four parity sentences, *Other-than-other-parity is same-existing.*, the second other-than is the other's parity turning across, the two then same. Its page: `Math_logic_and_a_set_at_a_right_spiral_step_and_their_earliest_self-welcoming.md`, *Answered by a partner*.
    - **A ground found at the closing, with v413lean's tiny sequence:** its spiral of one, +, −, −, +, +, −, −, +, is a right spiral step's parity, and the step's other parity is that parity at its prior moment, executed from ++ at moments 0 to 8. With the two parities as a parity's now and its prior, the two parities same at the third sentence is the parity the same at now and at its prior: same-existing in line 12's own sentence. The other side, the same parity turning back, has no such ground. The asking stays a partner's, with this ground beside it.
-2. Are math and logic given with a set, with no, not, same, two and only, the eleventh place's words of math and logic? Its page: the same, *Given, and explained*.
+2. **Answered by a partner, 30 November:** nothing is given. Existing, moment, set and name, and other-than with them, wait for their lines of an origin ahead of the opening. Open now, a partner's: the origin's opening line, at `An_origin_with_nothing_given_a_beginning.md`.
 
 ## Its opportunities, for a next explorer
 

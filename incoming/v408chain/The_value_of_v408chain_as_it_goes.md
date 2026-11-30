@@ -189,3 +189,9 @@ The session is closed. Its three pages for the managing are in this folder: `The
 - **A ground for the third parity sentence's asking, found after the wrap:** v413lean's spiral of one, +, −, −, +, is a right spiral step's parity, and the step's other parity is that parity at its prior moment. With the two parities as a parity's now and its prior, the two parities same is same-existing in line 12's own sentence. At `Resuming_v408chain.md`, beside the asking.
 - **At the managing's gathering, of 30 November, 18:39:** this session's whole conversation as a partner gave it, `The_full_transcript_of_v408chain_as_a_partner_gave_it_at_its_wrap.txt`; and v408natural's, given to this session by a partner, in `given_to_this_session/`, its six addresses of a published artifact said with none. The resuming page's number of v408natural's steps is re-said by v408natural's own measure, no line of it moved.
 - **v408natural's conversation, once at its own row:** v408natural laid its own whole conversation at its own folder, #1556, with all the lines of this session's copy of it, 380 of 380, and no address. This session's copy is dissolved: the same thing once.
+
+## Answered, and an origin begun, of 30 November
+
+- **Answered by a partner:** in resolving nothing comes back, forward only, bi-folding across and around: the third parity sentence is the other's parity turning across, the two then same. This session's sentences are re-said with no form coming back.
+- **Answered by a partner:** nothing is given. Other-than as given, and math and logic given with a set, are withdrawn.
+- **An origin begun, executed:** five lines, whole with nothing given, at `An_origin_with_nothing_given_a_beginning.md`; with them ahead, 23 of the 39 lines whole, line 1 among them. Open: a name and a set, with no, not, same, only and two. Asked: the origin's opening line.
