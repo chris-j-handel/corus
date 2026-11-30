@@ -16,10 +16,10 @@ def gh(*a): return subprocess.run(['gh', 'api'] + list(a), capture_output=True, 
 REPO = '/'.join(re.sub(r'\.git$', '', git('remote', 'get-url', 'origin').strip()).split('/')[-2:])
 # a session's working documents, by the managing's knowing of them, and a file name a copy of it has in the set
 DOCS = {
- 'v408chain': [('The window of the opening', r'window.*copy|copy.*window')],
+ 'v408chain': [('The window of the opening', r'window.*copy|copy.*window|^The_window_of_the_opening_as_v408chain')],
  'v408natural': [('The window of Natural Intelligence after the opening', r'window.*copy|copy.*window'),
                  ('The register of co-chaining sentences', r'^The_register_of_co-chaining_sentences.*\.csv$')],
- 'v410opusbio': [('The window of Natural Biology', r'window.*copy|copy.*window')],
+ 'v410opusbio': [('The window of Natural Biology', r'window.*copy|copy.*window|^The_window_of_Natural_Biology')],
  'v410euler': [("Euler's formula math explaining", r'math_explaining'), ('Exhibit ONE in Natural Intelligence: a review', r'Exhibit_ONE_in_Natural_Intelligence_a_review')],
  'v412primes': [('The interests in the primes, its newer sheets', r'_sheet_|workbook')],
  'v409mgr': [('The managing table of the living expedition', r'managing_table')],
@@ -44,7 +44,7 @@ for p in plain:
     if not pared:
         for v in val:
             if 'word for word' in git('show', f'origin/main:incoming/{s}/{v}'): pared = [v + ', its sayings word for word']; break
-    whole = pick(r'as_a_partner_gave_it|full_transcript')
+    whole = pick(r'as_a_partner_gave_it|full_transcript|whole_transcript')
     docs = []
     for title, pat in DOCS.get(s, []):
         c = pick(pat)
@@ -58,7 +58,7 @@ for p in plain:
             if not m: continue
             tot += 1; got += norm(m.group(3))[:90] in NG
         placed = f'{got} of {tot} placed'
-    op = [f"#{o['number']}" for o in opens if s in o['head']['ref'] or o['title'].startswith(s + ':')]
+    op = [f"#{o['number']}" for o in opens if o['head']['ref'].endswith('-' + s) or o['title'].startswith(s + ':')]   # a session's offer by its branch's last name or its title's first
     rows.append([s, hour(hand[-1]['created_at']) if hand else 'not yet', '; '.join(nxt) or 'none found', '; '.join(res) or 'none found',
                  '; '.join(val) or 'none found', '; '.join(pared) or 'none found', '; '.join(whole) or 'not in the set', ' · '.join(docs) or 'none known',
                  placed or 'no page of notes', ', '.join(op) or 'none'])
