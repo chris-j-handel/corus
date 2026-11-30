@@ -1,6 +1,6 @@
 """v412primes · the chain from a named thing to discovering primes fortified at the ten, a partner's word of 30 November, 07:16:
 the code's own steps laid at all its inputs; the bi-coupling at all pairs; the parting at any number of nows; a me at its own
-nows; and the two parities' two. Executed in Exhibit ONE's code by the 76th drawing's own check of v411illustrating, its functions as they
+nows; and the walk with prime 2. Executed in Exhibit ONE's code by the 76th drawing's own check of v411illustrating, its functions as they
 are. All or none at all, at the numbers gone through, and at all numbers by co-chaining where said.
 
 Usage, from the repository's root, about a minute:
@@ -293,7 +293,7 @@ say("is" if ok else "is-not",
     "on its own now and the parities of its priors' now alone")
 
 
-# 7 · the two parities' two, and discovering primes
+# 7 · the walk with prime 2, and discovering primes
 def lone_walk(n):
     soc, routes = build(n, 3 if n != 3 else 4)
     for _ in range(2):
@@ -319,8 +319,8 @@ rounds, walks = {}, {}
 for n in range(3, 169):
     rounds[n], walks[n] = lone_walk(n)
 say("is" if all(rounds[n] == (4 * n if n % 2 else 2 * n) for n in rounds) else "is-not",
-    "a universe's place and its two parities, + and -: it comes back after four times its number in nows, its walk with the two "
-    "parities whole, if and only if its number is odd, and after twice its number, the walk partial, if and only if even: at 3 to 168, "
+    "a universe's place and prime 2, its parity + and - by turns: it comes back after four times its number in nows, its walk with "
+    "prime 2 whole, if and only if its number is odd, and after twice its number, the walk partial, if and only if even: at 3 to 168, "
     "and at all numbers by co-chaining, two nows a me along inverted")
 
 
@@ -340,7 +340,8 @@ for up_to_root in (True, False):
         found += [n] if new else []
         ok &= new == isp(n)
 say("is" if ok else "is-not",
-    "walking the numbers up from 2, the two parities' own two the opening prime: a number is a prime discovered if and only if its walk "
-    "with the two parities is whole and its co-lattices with the primes discovered before it are whole; with those up to its root "
+    "walking the numbers up from 2, prime 2 the opening, other-than the bi-coupling 0+1, a partner's word of 08:06: a number is a "
+    "prime discovered if and only if its walk with prime 2 is whole and its co-lattices with the primes discovered before it are "
+    "whole; with those up to its root "
     "alone, the same: at 3 to 168, and at all numbers by co-chaining")
 print(f"\n{said.count('is')} is" + (f", {said.count('is-not')} is-not" if "is-not" in said else ""))
