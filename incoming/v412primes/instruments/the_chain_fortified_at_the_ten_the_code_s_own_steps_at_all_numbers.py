@@ -319,8 +319,8 @@ rounds, walks = {}, {}
 for n in range(3, 169):
     rounds[n], walks[n] = lone_walk(n)
 say("is" if all(rounds[n] == (4 * n if n % 2 else 2 * n) for n in rounds) else "is-not",
-    "a universe's place and its two parities, + and -: its round is four times its number, its walk with the two parities whole, if "
-    "and only if its number is odd, and twice its number, the walk with the two parities partial, if and only if even: at 3 to 168, "
+    "a universe's place and its two parities, + and -: it comes back after four times its number in nows, its walk with the two "
+    "parities whole, if and only if its number is odd, and after twice its number, the walk partial, if and only if even: at 3 to 168, "
     "and at all numbers by co-chaining, two nows a me along inverted")
 
 
