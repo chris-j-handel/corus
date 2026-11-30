@@ -32,6 +32,12 @@ Reads Exhibit ONE's code and the living files from ROOT; writes no file; decides
   8  The row of ×, a completing fixed as a last, its eight conceptions, each both ways: Euler's piece, ×, the gap to a
      last multiplied by e^(-lambda h) at each moment, approached and never reached; the living side: a society comes to
      a turn of more than one moment, never a last, its parities' product two moments on (-1)^n times itself.
+  9  The row of the identity whole, a middle fixed as an end, its six conceptions: Euler's piece, e^(i pi) + 1 = 0, a
+     sign and its next adding to 0; the living side: at every me and moment of a turn, s + e^(i pi)s = 0.
+ 10  The row of +, a sequencing fixed to one beat, its five conceptions: Euler's piece, +, a beat composed with itself is
+     two beats; the living side: each society has its own beat, and two bi-coupled come to one of two moments.
+ 11  The row of raising, fixed from behind, from its prior, its two conceptions: Euler's piece, raising, (-1)^n =
+     e^(i pi n); the living side: a me alone n moments on is its opening times (-1)^n, its next from its prior.
 """
 import cmath, glob, itertools, math, os, random, re, sys
 
@@ -1264,5 +1270,208 @@ say(no_last,
     'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 8 selves: each society comes to a turn of more than one moment, never a '
     'last state, and the product of its parities two moments on is (−1)^n times itself, e^(iπn). The row\'s two names are 6 · 14: in the code a '
     'self\'s sharing now, 6-now-co-possibling, is the parities reaching the next self, 14-next-possibling: what completes at one self opens the next')
+
+# ---- 9 ------------------------------------------------------------------------------------------------------------
+print('9 · The row of the identity whole, a middle fixed as an end: its six conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.7 A middle fixing as an end'):x28_raw.index('## 4.8 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY09', 'NY10', 'NY11', 'NY12', 'NY13', 'SA11'], 'the six, as the registry has them: ' + ', '.join(sorted(claims)))
+
+
+def orbit(factor, p0, r0, n=12):
+    out = [(p0, r0)]
+    for _ in range(n):
+        p_, r_ = out[-1]
+        out.append((1 - p_, factor * r_))
+    return out
+
+
+ok_T = {}
+for name_, factor in (('NY09', -0.5), ('NY11', -1.0), ('NY12', -2.0)):
+    inv = all(all(r_ == 0.0 for _, r_ in orbit(factor, p0, 0.0)) for p0 in (0, 1))
+    flips = all(o_[k][0] + o_[k + 1][0] == 1 for o_ in (orbit(factor, 0, 0.3),) for k in range(12))
+    sizes = [abs(r_) for _, r_ in orbit(factor, 0, 0.3)]
+    signs = [r_ > 0 for _, r_ in orbit(factor, 0, 0.3)]
+    ok_T[name_] = inv and flips and all(signs[k] != signs[k + 1] for k in range(12)) and \
+        all(abs(sizes[k + 1] - abs(factor) * sizes[k]) < 1e-12 for k in range(12))
+ok_T['NY10'] = ok_T['NY09'] and abs(orbit(-0.5, 0, 0.3, 40)[-1][1]) < 1e-12
+ok_T['NY11'] &= all(abs(abs(r_) - 0.3) < 1e-15 for _, r_ in orbit(-1.0, 0, 0.3))
+ok_T['NY12'] &= abs(orbit(-2.0, 0, 1e-6, 30)[-1][1]) > 1000
+say(all(ok_T.values()) and 'T(p,r)=(1−p,−r/2)' in claims['NY09'] and 'T(p,r)=(1−p,−2r)' in claims['NY12'] and 'T(p,r)=(1−p,−r)' in claims['NY11'],
+    'NY09, *E: r=0 on (p,r), with p binary and T(p,r)=(1−p,−r/2); every successive occurrence included.*; NY10, *The same E and T, with asymptotic '
+    'stability in the usual real neighbourhoods of r=0 added to the claim.*; NY11, *E: r=0 under T(p,r)=(1−p,−r), with stability in those '
+    'neighbourhoods.*; NY12, *E: r=0 under T(p,r)=(1−p,−2r), without adding stability.* Dead truth: all four hold: r = 0 is carried to itself at '
+    'every occurrence; under −r/2 a departure halves at each one, asymptotically stable; under −r it keeps its size, stable and not asymptotically; '
+    'under −2r it doubles, 10⁻⁶ above 1000 in 30, and no stability is claimed. Euler\'s piece: r is multiplied by a size times e^(iπ), 1/2, 1 or 2, '
+    'its sign inverting at every occurrence, and p and its next add to 1 at every one, in signs s + e^(iπ)s = 0, the identity whole. What they leave '
+    'out: p, inverting at every occurrence, never at an end')
+
+ok13 = abs(U13(-1.0) + 5 / 12) < 1e-12 and U13(-1.0) > U13(2.0) and 3 * (-1.0) ** 2 - 2 * (-1.0) - 2 == 3
+ok13 &= all(abs(ends[x0] + 1.0) < 1e-9 for x0 in (-2.0, -0.5))
+say(ok13 and claims['NY13'].startswith('Local but not global minimality of U(x)=x⁴/4−x³/3−x² under dx/dτ=−U′(x)'),
+    'NY13, *Local but not global minimality of U(x)=x⁴/4−x³/3−x² under dx/dτ=−U′(x), with no added fluctuations.* Dead truth: it holds: x = −1 is a '
+    'minimum, U″ = 3, with U = −5/12 above the global −8/3 at 2, and the starts below 0 end there. Euler\'s piece: near −1 the gap is multiplied by '
+    'e^(−3h) at each interval h. What it leaves out: the global minimum at 2, never reached from below 0 with no fluctuation')
+
+local_T = [[maxwellian(n0, 0.0, T0 * (1 + 0.1 * math.cos(x_)), v_) for v_ in vs] for x_ in xs]
+t_l, c_l = largest_terms(local_T)
+ok11 = c_l < 1e-6 and t_l > 1e-2
+say(ok11 and claims['SA11'].startswith('A local Maxwellian cancelling its elastic collision term, kept under the full operation with spatial transport'),
+    'SA11, *A local Maxwellian cancelling its elastic collision term, kept under the full operation with spatial transport, at constant density, zero '
+    'mean velocity and a nonzero temperature gradient.* Dead truth: it fails as stated: with the temperature varying by 10% across the domain, the '
+    f'collision term is below 10⁻⁶, and the transport term v·∂f/∂x is {t_l:.3f}, so the full operation does not keep it. Euler\'s piece: each '
+    'velocity\'s share of the temperature wave streams as e^(ik(x − vt)), so the profile cannot stay. What it leaves out: the heat carried down the '
+    'gradient, the middle held as an end while the transport carries it on')
+
+identity_lived = True
+for p, q in ((3, 5), (2, 7)):
+    mes = [('a', s_) for s_ in range(1, p + 1)] + [('b', s_) for s_ in range(1, q + 1)]
+    full = two_prime_universes(p, q)
+    for o in [tuple(rng.choice((1, -1)) for _ in mes) for _ in range(5)]:
+        st = {m_: ([('t', v_)], []) for m_, v_ in zip(mes, o)}
+        for _ in range(6 * (p + q) + 10):
+            st = _17_next_existing(st, full)
+        seq_ = []
+        for _ in range(2 * (p + q) + 2):
+            seq_.append(parities(st, mes))
+            st = _17_next_existing(st, full)
+        if any(seq_[k + 1] != tuple(-v_ for v_ in seq_[k]) for k in range(2)):
+            continue
+        identity_lived &= all(a_ + b_ == 0 for k in range(len(seq_) - 1) for a_, b_ in zip(seq_[k], seq_[k + 1]))
+say(identity_lived and names_of('a middle fixed as an end') == (5, 13),
+    'the living side, Exhibit ONE\'s code, two prime universes in their two-moment turn, at openings tried of 3·5 and 2·7: at every me and every moment '
+    'a parity and its next add to 0, s + e^(iπ)s = 0, the identity whole lived at each me, so the middle, 0, is never a state, always a sum. The row\'s '
+    'two names are 5 · 13, with the row of 0')
+
+# ---- 10 -----------------------------------------------------------------------------------------------------------
+print('10 · The row of +, a sequencing fixed to one beat: its five conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.9 A sequencing fixing to one beat'):x28_raw.index('## 4.10 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY08', 'NY33', 'NY34', 'NY35', 'SA15'], 'the five, as the registry has them: ' + ', '.join(sorted(claims)))
+
+
+def exchange(q_):
+    """best bundles at prices (q, 1): the first agent, endowment (1, 0), wants good 2 alone; the second, endowment (0, 1), good 1 alone"""
+    return (0.0, q_ / 1.0), (1.0 / q_, 0.0)
+
+
+def clears(q_):
+    b1, b2 = exchange(q_)
+    return abs(b1[0] + b2[0] - 1) < 1e-12 and abs(b1[1] + b2[1] - 1) < 1e-12
+
+
+ok34 = clears(1.0) and not any(clears(q_) for q_ in (0.5, 2.0, 3.0))
+seq35 = [2.0]
+for _ in range(6):
+    seq35.append(1 / seq35[-1])
+ok35 = all(not clears(q_) for q_ in seq35) and seq35[2] == seq35[0] and all(abs(math.log(seq35[k + 1]) + math.log(seq35[k])) < 1e-12 for k in range(6))
+say(ok34 and claims['NY34'].startswith('The two-good exchange record at prices (q,1)'),
+    'NY34, *The two-good exchange record at prices (q,1), original endowments (1,0) and (0,1), and respective utilities x₂ and x₁ satisfies both '
+    'best-bundle and resource-clearing requirements, with q(next)=1.* Dead truth: it holds: the best bundles clear both goods at q = 1 and at no other '
+    'q tried, and q(next) = 1 keeps the next record there. Euler\'s piece: the clearing price is the beat whose logarithm is 0, e^0 = 1. What it '
+    'leaves out: the goods changing hands at every beat, each agent giving all of what it holds')
+say(ok35 and claims['NY35'].startswith('The same exchange criterion under q(next)=1/q'),
+    'NY35, *The same exchange criterion under q(next)=1/q, with best bundles recomputed.* Dead truth: it holds only in a narrow case, q = 1: from q = 2 '
+    'the price alternates 2, 1/2, 2 and no record clears. Euler\'s piece: in logarithms ln q(next) = −ln q = e^(iπ)·ln q, a flip at every beat around '
+    'its middle 0. What it leaves out: the beat of two, the price returning only every second time')
+
+pairs08 = []
+for start in ((1, -1), (1, 1)):
+    pr_, seq08 = list(start), [tuple(start)]
+    for _ in range(6):
+        pr_ = [-pr_[1], -pr_[0]]                 # both best-respond at once to the other's choice by differing from it
+        seq08.append(tuple(pr_))
+    pairs08.append(seq08)
+ok08b = all(a_ == -b_ for a_, b_ in pairs08[0]) and all(a_ == b_ for a_, b_ in pairs08[1]) and all(
+    pairs08[1][k + 1] == (-pairs08[1][k][0], -pairs08[1][k][1]) for k in range(6))
+say(ok08b and claims['NY08'].startswith('Opposition continues under simultaneous best response at the specified choice pair.'),
+    'NY08, *Opposition continues under simultaneous best response at the specified choice pair.* Read in a game where both prefer to differ. Dead '
+    'truth: it holds at an opposite pair, both keeping their choices at every beat. Euler\'s piece: from a like pair both switch at once at every beat, '
+    'the pair times e^(iπ), its two choices equal at all of them, where NY07\'s sequential best response reaches opposition in one move. What it leaves out: the like '
+    'pair\'s beat of two, never reaching opposition')
+
+p_star, q_star = 5.0, 5.0
+cob = [7.0]
+for _ in range(8):
+    cob.append(10 - cob[-1])                     # supply answering the last price, S = p_prev; demand D = 10 − p clearing it
+ok33 = 10 - p_star == p_star and q_star > 0 and all(abs((cob[k + 1] - 5) + (cob[k] - 5)) < 1e-12 for k in range(8))
+say(ok33 and claims['NY33'].startswith('Intended supply and demand for the same good, market and reference interval agree at the stated price.'),
+    'NY33, *Intended supply and demand for the same good, market and reference interval agree at the stated price.* Read with supply p and demand '
+    '10 − p. Dead truth: it holds: they agree at p = 5, 5 units each reference interval. Euler\'s piece: with supply answering the last price, a '
+    'departure inverts at every beat, p − 5 times e^(iπ), the cobweb at equal slopes: 7, 3, 7, 3. What it leaves out: the 5 units changing hands at '
+    'every interval')
+
+nxt_rel = {(0, 1), (1, 2)}
+transitive = all((a_, c_) in nxt_rel for (a_, b_) in nxt_rel for (b2, c_) in nxt_rel if b_ == b2)
+ok15b = not transitive and (0, 2) not in nxt_rel and abs(cmath.exp(2j * PI / 3) ** 2 - cmath.exp(2j * PI / 3)) > 1
+ok15b &= 'Immediate-next is its own relation.' in x28 and 'immediate-next has none of them' in x28
+say(ok15b and claims['SA15'].startswith('The occurrences 0, 1 and 2 are consecutive'),
+    'SA15, *The occurrences 0, 1 and 2 are consecutive: immediate-next joins 0 to 1 and 1 to 2, same-form is transitive, and equilibrium identifies the '
+    'two as one relation through the whole sequence.* Dead truth: it fails as stated: immediate-next joins 0 to 1 and 1 to 2 and not 0 to 2, so it is '
+    'not transitive and cannot be one relation with a transitive same-form, as the registry\'s *Immediate-next is its own relation.* Euler\'s piece: '
+    'a beat composed with itself is two beats, e^(iθ)·e^(iθ) = e^(2iθ), one relation with the beat only at θ = 0. What it leaves out: the sequence\'s '
+    'own direction, 0 to 1 to 2')
+
+beats, joined_two = set(), True
+for n_ in range(1, 9):
+    route = {(s_, 9): s_ % n_ + 1 for s_ in range(1, n_ + 1)}
+    for o in itertools.product((1, -1), repeat=n_):
+        st = {s_: ([('t', o[s_ - 1])], []) for s_ in range(1, n_ + 1)}
+        P_ = []
+        for _ in range(12 * n_ + 12):
+            P_.append(tuple(dict(st[s_][0])['t'] for s_ in range(1, n_ + 1)))
+            st = _17_next_existing(st, route)
+        tail_ = P_[4 * n_ + 4:]
+        beats.add((n_, next(P for P in range(1, len(tail_)) if all(tail_[k] == tail_[k + P] for k in range(len(tail_) - P)))))
+for n_ in range(1, 9):
+    joined_two &= all((4 * n_) % b_ == 0 for m_, b_ in beats if m_ == n_)
+own_beats = {n_: max(b_ for m_, b_ in beats if m_ == n_) for n_ in range(1, 9)}
+say(joined_two and len(set(own_beats.values())) > 4 and names_of('a sequencing fixed to one beat') == (4, 12),
+    'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 8 selves: each society has its own beat, dividing four times its number '
+    'of selves, the longest ' + ', '.join(f'{b_} at {n_}' for n_, b_ in own_beats.items()) + ' moments; and two prime universes bi-coupled come to '
+    'one beat of two, the turn of the rows above. No one beat is fixed in the living. The row\'s two names are 4 · 12')
+
+# ---- 11 -----------------------------------------------------------------------------------------------------------
+print('11 · The row of raising, fixed from behind, from its prior: its two conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.3 An observing fixing from behind'):x28_raw.index('## 4.4 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY18', 'SA01'], 'the two, as the registry has them: ' + ', '.join(sorted(claims)))
+
+law, from_A, survive = [0.5, 0.5], [1.0, 0.0], 1.0
+ok18 = True
+for k in range(1, 13):
+    raw_ = [0.5 * law[1], 0.5 * law[0]]                     # A to B and B to A each with 1/2, absorbed with 1/2
+    law = [x_ / sum(raw_) for x_ in raw_]
+    rawA = [0.5 * from_A[1], 0.5 * from_A[0]]
+    from_A = [x_ / sum(rawA) for x_ in rawA]
+    survive *= 0.5
+    ok18 &= close(law, [0.5, 0.5]) and from_A == ([0.0, 1.0] if k % 2 else [1.0, 0.0]) and survive == 2.0 ** -k > 0
+say(ok18 and claims['NY18'].startswith('The conditional A/B law (1/2,1/2) remains fixed given nonabsorption'),
+    'NY18, *The conditional A/B law (1/2,1/2) remains fixed given nonabsorption, under the stated transition table, with positive survival probability '
+    'at each finite step.* Read with a table of A to B and B to A each with 1/2, absorbed with 1/2. Dead truth: it holds: given nonabsorption the law '
+    'stays (1/2, 1/2), with survival 2^(−n) above 0 at every n. Euler\'s piece: raising, the survival (1/2)^n = e^(−n ln 2), and from A alone the '
+    'conditional law alternates (0, 1), (1, 0), e^(iπn). What it leaves out: the absorption itself, half the mass lost at every occurrence')
+
+pairs01 = [(1, -1), (-1, 1)]
+ok01b = all(a_ == -b_ for a_, b_ in pairs01) and len(pairs01) == 2 and [(-a_, -b_) for a_, b_ in pairs01] == pairs01[::-1]
+ok01b &= 'nothing it has reaches SA01\'s own requirement' in x28
+say(ok01b and claims['SA01'].startswith('A complete moment is an ordered pair of opposite signs'),
+    'SA01, *A complete moment is an ordered pair of opposite signs, each −1 or +1, and continuing reverses both. Returning is the relation "the signs '
+    'are opposite" satisfied again, and equilibrium requires that relation alone to determine the complete next pair uniquely.* Dead truth: it fails as '
+    'stated: two pairs, (+, −) and (−, +), are opposite, so the relation alone leaves the next pair open, as the registry\'s 5.5 has it, *nothing it '
+    'has reaches SA01\'s own requirement*. Euler\'s piece: raising, the prior pair times e^(iπ) is the next, fixed from behind. What it leaves out: the '
+    'prior, which alone tells which pair is next')
+
+alone = True
+for o in (1, -1):
+    pr, seq_ = [('t', o)], [o]
+    for _ in range(12):
+        _, pr = _1_now_existing(pr, [])
+        seq_.append(dict(pr)['t'])
+    alone &= all(seq_[k] == o * (-1) ** k for k in range(13)) and all(abs(cmath.exp(1j * PI * k).real - (-1) ** k) < 1e-12 for k in range(13))
+say(alone and renewal and names_of('a coming fixed from behind') == (2, 10),
+    'the living side, Exhibit ONE\'s code: a me alone n moments on is its opening times (−1)^n, e^(iπn), the prior raised to the count, at n to 12; '
+    'and at all inputs, as at the row of =, a me\'s next is its prior kept or inverted by what reaches it: always from behind, from its prior, and from what reaches it, both. '
+    'The row\'s two names are 2 · 10, 2-now-possibling and 10-next-co-possibling')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
