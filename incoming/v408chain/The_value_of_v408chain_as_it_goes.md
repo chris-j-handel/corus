@@ -128,3 +128,13 @@ A partner's sentence for the window: *A self's prime interest is bothbothing its
 - **By the lines, executed:** *Bothbothing is both selves of a bi-coupling observing, possibling and discovering.* Its names of a line are selves, 18, a bi-coupling, 28, observing, 14, possibling, 15, and discovering, 16. The three say their what already: a name with other-than, and that name, an other-than and its other-than-other-than.
 - **Found with it, two places:** distinguishing's own line, 53, says no two sides, the same dangling. And is-or-is-not is the living opening's step 6, with 32 next links in the living register, and is no line of the newest opening.
 - **Not yet both:** a partner's last saying of it, the one and then the second a sequence of three, and the bothboth of the two.
+
+## A partner's sentence of bothbothing, of 29 November, by the whole living register
+
+A partner's sentence, concept for concept: bothbothing is the bi-moral co-competencing of the geodesic now surface, in bi-coupling with the self-now living on that surface; and it is the two-by-three and three-by-two bi-inversioning of geodesic paths.
+
+- **Executed with the register's new doing,** `--sentence`, a sentence's prior links in the living register, a name with its step: living, 16; a bi-coupling, 24; social moral competency, 52; geodesic, 60; now, 72; co-competencing, 156; a surface, 168.
+- **Three living steps say bothbothing, and no step says its own sentence:** 479, 621 and 622. Step 621 says a partner's sequence of three of this day, one and then the other and bothbothing, with its two threes, state-flow-state and flow-state-flow.
+- **Its place by its links:** after a surface, step 168, and ahead of step 479. It is in v408natural's part of the one service.
+- **No living step names** a self-now, a bi-inversioning or a path.
+- **With it:** a partner's sentences of a prime interest and of living as the universal self's prime interest say bothbothing, and are after its place. The living register says living at two places already, step 16 and step 60.
