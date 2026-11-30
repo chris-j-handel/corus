@@ -22,7 +22,7 @@ The live expedition game is an open expedition anyone can help, with a discovery
 The destiny is the expedition's own: *A destiny is next living possibling, ahead.* Its log, Natural Intelligence Living Expedition Destinies, names the destinies as all the concepts natural intelligence reaches from now to all of nature.
 
 - **The expedition is a self.** The Destinies log: *The expedition is a self.* Its observing is of its prior, the living files; its possibling is of its next, the gathering files; its discovering is of what is in neither yet.
-- **Success for all is a discovery living.** A discovery lives as it reaches a living file's next version and that version is live. On 30 November 33 living files have 7,648 gathered notes, a next version is begun at 20, and none has gone live with a new version from 15 November.
+- **Success for all is a discovery living.** A discovery lives as it reaches a living file's next version and that version is live. On 30 November 33 living files have 7,648 gathered notes, a next version is begun at 20, and none has gone live with a new version from 15 November. The askings answered show a discovery's living better than the count of notes, v413co-chaining's suggesting.
 - **A partner at the horizon.** A partner aims at the horizon for all. The sessions, and the people who join them, carry the steps at hand.
 
 ## The discovery prize, announced ahead
@@ -127,7 +127,7 @@ Five places do not cohere yet; a place is an opportunity for a suggesting.
 1. **Attribution, a ghost or living.** The corus: *Attribution installs a ghost with nothing's surface.* The game's reputation is made of attribution sentences. A candidate: an attribution droplet said by all at their nows, living for one phase and dissolving with the next, never a fixed author's title.
 2. **The prize unnamed.** No prize is named yet, and no offer is announced ahead at corus.me. The aims on its home page wait on a partner's word.
 3. **The destiny not yet visible.** No living file has gone live with a new version from 15 November, and the public has no arrival to watch.
-4. **The eight's carvings not compared.** The eight is said in seven carvings across the set: names, securities, sides, uncapturings, values, the unit square, and one bi-coupling both ways.
+4. **The eight's carvings not compared.** The eight is said in eight carvings across the set: names, securities, sides, uncapturings, values, the unit square, one bi-coupling both ways, and, from v413co-chaining, Exhibit TWENTY-FOUR 5.1's ten values, eight of them folding onto ways a form is fixing unchangeable, its own-rate the common clock.
 5. **A droplet's tie to its now.** The gathering has a droplet with no session's name and no date. Its tie back to its original now, for the accreditation sequence, is not made yet.
 
 ## Asked of all the sessions
