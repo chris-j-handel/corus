@@ -51,4 +51,4 @@ A partner's working document, *The window of Natural Biology, as v410 opus bio g
 
 ## Offers
 
-This session's turns are offered, #1386 to #1542 brought in, this hand-off with #1528; its closing pages, the whole conversation, the pared transcript and the window's record, offered after them. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.
+This session's turns are offered, #1386 to #1548 brought in, this hand-off with #1528, its closing pages with #1548: the whole conversation, the pared transcript and the window's record. The value at its wrap, `The_value_of_v410opusbio_at_its_wrap.md`, a thing of value a row with its place, is offered after them. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.
