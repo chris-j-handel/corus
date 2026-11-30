@@ -1,0 +1,20 @@
+odd even 2·3, all 32 openings · passing checked the same as the living code: is
+               beside: again with [4, 12]
+               living: again with [2, 4]
+           same alone: again with [4, 22]
+     other-than alone: again with [2, 4]
+odd even 2·5, all 128 openings · passing checked the same as the living code: is
+               beside: again with [4, 20]
+               living: again with [2, 4]
+           same alone: again with [4, 38]
+     other-than alone: again with [2, 4]
+two odd 3·5, all 256 openings · passing checked the same as the living code: is
+               beside: again with [4, 12, 20, 60]
+               living: again with [2, 4]
+           same alone: again with [4, 29, 56]
+     other-than alone: again with [2, 4]
+two even 2·4, all 64 openings · passing checked the same as the living code: is
+               beside: again with [2, 4, 8]
+               living: again with [2, 4]
+           same alone: again with [2, 4]
+     other-than alone: again with [2, 4]

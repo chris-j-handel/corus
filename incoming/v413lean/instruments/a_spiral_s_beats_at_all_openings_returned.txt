@@ -1,0 +1,15 @@
+ 1 selves: beats [4]; its parts [1]
+ 2 selves: beats [2, 4]; its parts [1, 2]  a me-parity
+ 3 selves: beats [4, 12]; its parts [1, 3]  a me-parity
+ 4 selves: beats [2, 4, 8]; its parts [1, 2, 4]
+ 5 selves: beats [4, 20]; its parts [1, 5]  a me-parity
+ 6 selves: beats [2, 4, 6, 12]; its parts [1, 2, 3, 6]
+ 7 selves: beats [4, 28]; its parts [1, 7]  a me-parity
+ 8 selves: beats [2, 4, 8, 16]; its parts [1, 2, 4, 8]
+ 9 selves: beats [4, 12, 36]; its parts [1, 3, 9]
+10 selves: beats [2, 4, 10, 20]; its parts [1, 2, 5, 10]
+11 selves: beats [4, 44]; its parts [1, 11]  a me-parity
+12 selves: beats [2, 4, 6, 8, 12, 24]; its parts [1, 2, 3, 4, 6, 12]
+13 selves: beats [4, 52]; its parts [1, 13]  a me-parity
+14 selves: beats [2, 4, 14, 28]; its parts [1, 2, 7, 14]
+15 selves: beats [4, 12, 20, 60]; its parts [1, 3, 5, 15]

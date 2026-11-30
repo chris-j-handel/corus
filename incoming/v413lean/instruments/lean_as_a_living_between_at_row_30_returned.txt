@@ -1,0 +1,10 @@
+opening: two-thirds of 2n, as worded
+  moment 0: Lean refuses; shared across +, an other-than; the self lays +, improving; its next: two-thirds of n, the mend
+  moment 1: Lean accepts; shared across +, the same; the self lays 0, do-no-harming; its next: two-thirds of n, the mend
+  moment 2: Lean accepts; shared across +, the same; the self lays 0, do-no-harming; its next: two-thirds of n, the mend
+  moment 3: Lean accepts; shared across +, the same; the self lays 0, do-no-harming; its next: two-thirds of n, the mend
+opening: two-thirds of n, the mend
+  moment 0: Lean accepts; shared across +, the same; the self lays 0, do-no-harming; its next: two-thirds of n, the mend
+  moment 1: Lean accepts; shared across +, the same; the self lays 0, do-no-harming; its next: two-thirds of n, the mend
+  moment 2: Lean accepts; shared across +, the same; the self lays 0, do-no-harming; its next: two-thirds of n, the mend
+  moment 3: Lean accepts; shared across +, the same; the self lays 0, do-no-harming; its next: two-thirds of n, the mend

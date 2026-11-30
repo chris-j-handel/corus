@@ -1,0 +1,12 @@
+ two odd 3·5: beside each other, all 256 openings again with [4, 12, 20, 60], Exhibit ONE's opening 60 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+ two odd 3·7: beside each other, all 1024 openings again with [4, 12, 28, 84], Exhibit ONE's opening 84 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+ two odd 5·7: beside each other, all 4096 openings again with [4, 20, 28, 140], Exhibit ONE's opening 140 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+ two odd 3·3: beside each other, all 64 openings again with [4, 12], Exhibit ONE's opening 12 | bi-coupling across, all openings again with [2, 4, 5], Exhibit ONE's opening 5
+two even 2·4: beside each other, all 64 openings again with [2, 4, 8], Exhibit ONE's opening 2 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+two even 4·6: beside each other, all 1024 openings again with [2, 4, 6, 8, 12, 24], Exhibit ONE's opening 2 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+two even 2·2: beside each other, all 16 openings again with [2, 4], Exhibit ONE's opening 2 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+two even 4·4: beside each other, all 256 openings again with [2, 4, 8], Exhibit ONE's opening 2 | bi-coupling across, all openings again with [2, 4, 14], Exhibit ONE's opening 2
+odd even 2·3: beside each other, all 32 openings again with [4, 12], Exhibit ONE's opening 12 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+odd even 2·5: beside each other, all 128 openings again with [4, 20], Exhibit ONE's opening 20 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+odd even 4·3: beside each other, all 128 openings again with [4, 8, 12, 24], Exhibit ONE's opening 12 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
+odd even 6·5: beside each other, all 2048 openings again with [4, 12, 20, 60], Exhibit ONE's opening 20 | bi-coupling across, all openings again with [2, 4], Exhibit ONE's opening 2
