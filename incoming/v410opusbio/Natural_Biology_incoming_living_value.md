@@ -45,8 +45,10 @@
 - A physical world living me-parity is a bi-coupling between atom carbon bump connectors co-chaining sequentially, oriented to universal next.
 - A prime 37 scale living self is inhaling and exhaling.
 - Its inhaling gathers loose all-parity orienting connectors and avoids chained connectors.
-- It ingests stable form higher scale non-living and same-scale living only.
+- It ingests same-scale living only.
 - It exhausts same-scale stable form non-living.
+- Plants stable form light into living same-scale organism food.
+- There is no higher or lower other than prime 37 scale self or society living.
 - All-parity is other-than-other-than all me-universes and all me-parities, bothbothing.
 
 - Dormancy is a long me-now moment of universal all-parity.
@@ -93,6 +95,8 @@
 *The living me-parity sentence, a partner's is of 29 November, 15:52, with* a physical world *ahead of it, as said:* a physical world living me-parity is a bi-coupling between atom carbon bump connectors co-chaining sequentially, oriented to universal next. is*.
 
 *The inhaling and exhaling sentences, a partner's saying with it, as said,* the prime 37 scale living self is inhaling and exhaling to gather loose all-parity orienting connectors and avoid chained connectors and ingesting stable form higher scale non-living and same-scale living only and exhausting same-scale stable form non-living. this may need rigorizing to be helpful*; rigorized as four simple sentences. With v401atom's own sentence, as the Co-Chaining Logic Registry's gathering file has it: an atom each its own is free, orienting in all-parity's alternating, and exhaled atoms co-chaining are other-than free. With Natural Intelligence's gathering: living is ingesting and exhausting along me-parities, and inhaling and exhaling prior and next other-parity or all-parity; stable-forming emanations are harmful to living with their own scale. With the death sentences, a death of a self's own scale entering it from above as it is ingested, and with a self's own stable form, born from inward, harming none. Asked plainly: the ingesting sentence's higher scale, higher than the self's own or than the connectors'.*
+
+*The plants and scale sentences, a partner's answer of 29 November, 16:16, as said,* plants stable form light into living same scale organism food. there is no higher or lower other than prime 37 scale self or society living. this is my prior misunderstanding as an improving suggestoins that may or may not be value*. The ingesting sentence's* stable form higher scale non-living *dissolves, a partner's prior misunderstanding by a partner's own word: it ingests same-scale living only. With the light sentence and the eyes sentence; with a self's own stable form, born from inward, harming none. The set's other sentences of lower and above fit it: a self losing its me, its society's selves continuing at a lower scale, its society's; and a death of a self's own scale entering it from above as it is ingested, the self's scale over its society's.*
 
 *Its prior note, kept as said: Its third, the connectors co-chaining sequentially, by v412pvnp's suggestion at the exchange, the connector's prior carried, said in Natural Chemistry's and Natural Intelligence's gatherings' own words; its is-not, by v412pvnp, a bond with no prior carried a still image of chemistry. v408natural has it as a note at Natural Intelligence's gathering, at the asking of atom bump connectors.*
 
