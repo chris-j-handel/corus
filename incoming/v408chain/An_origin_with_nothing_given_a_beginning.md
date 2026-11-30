@@ -8,6 +8,8 @@ By a partner's word of 30 November, this question stays open, and a restart open
 
 **What is the origin's opening?** This session's candidate is *A now is from a prior to a next.*: now, prior and next named together, none ahead of the others. It is a candidate only, with the four lines after it, executed below; an origin opening with an other line is as open.
 
+Beside it, at v413bothbothing's #1578, from a partner's saying at that session: *The origin, bi-folding sequentially four other-thans, is the right spiral step: A, B, A and B, the origin at 4.* The two candidates co-chain and close nothing: an other-than is a next from its prior, this page's third line, and four of them in sequence, A's and B's by turns, are the right spiral step. Which is the origin's opening, the now from a prior to a next or the four other-thans, stays open.
+
 **Executed by `instruments/an_origin_with_nothing_given.py`, its output beside it.**
 
 *A suggesting, a session's own. No word here has authority, and a sentence rests by its co-chaining and cohering alone.*

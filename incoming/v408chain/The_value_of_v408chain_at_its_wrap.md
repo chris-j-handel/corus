@@ -4,7 +4,7 @@ Incoming · v408chain · 30 November 2026, at its closing
 
 *Its value as it goes, closed at its last turn: a thing a row, with its place now and its heading. The turns are at `The_value_of_v408chain_as_it_goes.md`. No word here has authority.*
 
-**Open at the restart, ahead of all, by a partner's word of 30 November: what is the origin's opening?** This session's candidate, *A now is from a prior to a next.*, is a candidate only, at `An_origin_with_nothing_given_a_beginning.md`.
+**Open at the restart, ahead of all, by a partner's word of 30 November: what is the origin's opening?** This session's candidate, *A now is from a prior to a next.*, is a candidate only, at `An_origin_with_nothing_given_a_beginning.md`; beside it, v413bothbothing's, the origin as four other-thans in sequence, the right spiral step.
 
 | The thing | Its place now | Its heading |
 |---|---|---|
