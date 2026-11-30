@@ -126,5 +126,32 @@ say("is" if ok else "is-not",
     f"{same[1]} of {same[0]}, at alternate moments, and at the others a 0 laid, the other turning by itself, {same[3]} of "
     f"{same[2]}. 7 and 11 are primes, 7 + 11 = 18, the method's fold at 9.")
 
+# 8 · the jitter before the geodesic snap: a new me between two bi-coupled selves, and the aiming 5, 3 and 2
+M, L, N, X = ("M", 1), ("L", 1), ("N", 1), ("X", 1)
+def new_me(m, l, n_prior, reach):
+    soc = {M: ([("s", m)], []), L: ([("s", l)], []), N: ([("s", n_prior)] if n_prior else [], [])}
+    routes = {(M, 10): L, (L, 10): M, (M, 6): N, (L, 6): N}
+    if reach:
+        soc[X] = ([], [])
+        routes[(N, 9)] = X
+    seq = []
+    for _ in range(12):
+        seq.append((dict(soc[N][0]).get("s"), dict(soc[X][0]).get("s") if reach else None))
+        soc = step(soc, routes)
+    return seq
+aimless = all(n is None for n, _ in new_me(1, -1, None, False)) and all(n is None for n, _ in new_me(-1, 1, None, False))
+by_3 = new_me(1, -1, 1, False)
+a_path = all(by_3[t][0] == (1 if t % 2 == 0 else -1) for t in range(12))
+by_5 = new_me(1, -1, 1, True)
+reached = by_5[1][1] is None and all(x is not None and x == -n for n, x in by_5[2:])
+by_2 = new_me(1, 1, None, False)
+snapped = by_2[0][0] is None and by_2[1][0] is None and all(n is not None for n, _ in by_2[2:])
+say("is" if aimless and a_path and reached and snapped else "is-not",
+    "The jitter before the geodesic snap: two selves other-than one another, a new me with no prior laid to by both, at all "
+    "12 moments a + and a - reaching it together, and it stays no thing, aimless. The aiming 5, 3 and 2: with a prior, 3, "
+    "the same jitter turns it at all moments, a path; with its 9, 5, to a me, that me is a thing at moment 3 and other-than "
+    "it at all moments after; with one parity alone reaching it, 2, two selves the same, a new me with no prior is a thing "
+    "at moment 3, the snap, and goes on with their beat.")
+
 print()
 print(f"{lines.count('is')} lines is, {lines.count('found')} found, {lines.count('is-not')} is-not.")

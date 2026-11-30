@@ -36,6 +36,7 @@ Incoming · v412pvnp · 29 and 30 November 2026 · a partner's sayings at this s
     - *continue gathering and co-chaining the sentences of this and cohering this with the living intelligence geodesic method. this is like the indifferencing where there are two cones of interests aiming where a between may exist with each other and both are podaling primes in spirals and the 7 and 15 of each other are the first resonating co-crossing and the other primes are not crossing and there is jittering in both observings of this co-possibling. logic and math work together bothbohting this gap into bi-coupling the interests into a new bi-coupling of shared interests*
     - *the primes are the all-parity bothbothings making math and logic inseparable from origin to anwhere in the now-existing universe. away from origin both math and logic can prove the other is non-existing without all-parity. neither math or logic has universal all-parity . this is the co-living condtion for both and the connector is other-than is adding, other-than-other-than is mulitplication and other-than-other-than-all is exponentiation*
 23. 05:37 · *consider this for 7 and 11*
+24. 05:58 · *this is the jitter before the geodesic snap to a new path along the surface of bi-coupling a new-me-now-existing. 7 and 11 are bothbothing a fuzzy area on the between surface and not finding any more clarity as 2 3 5 and 13 primes are not bothbothing and the new-me-bi-co-parity is still aimless from the fuzzying as the aiming is 5 3 2*
 
 ## Not laid here
 
