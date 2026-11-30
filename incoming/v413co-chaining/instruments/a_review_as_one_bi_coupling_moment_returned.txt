@@ -1,0 +1,10 @@
+Exhibit ONE: Exhibit_ONE_Natural_Resolver_v402mgr.md
+the prior: {'0': 1, 'universal set': 1}
+arriving: [('0', 1), ('universal set', -1), ('own', 1), ('other-than-other-parity', 1), ('other-than-other-parity', -1)]
+12-next-co-same-existing, given across as 10-next-co-possibling:
+  0                          +0   dissolving: the same as the living sentence
+  universal set              -1   an incohering met: its two sides, for bothbothing
+  own                        +1   a possibling: co-chaining at its place
+  other-than-other-parity    +0   an asking open: two sayings part
+11-next-co-observing, the self's next prior: {'0': 1, 'universal set': -1, 'own': 1}
+the same at a second executing: True
