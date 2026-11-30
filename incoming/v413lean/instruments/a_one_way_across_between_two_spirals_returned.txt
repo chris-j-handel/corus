@@ -1,0 +1,4 @@
+2·3, 32 openings: spiral a with the one-way across as with no across, at all moments: is; spiral b other than with no across at some moment: 24 of 32 openings
+3·2, 32 openings: spiral a with the one-way across as with no across, at all moments: is; spiral b other than with no across at some moment: 14 of 32 openings
+3·5, 256 openings: spiral a with the one-way across as with no across, at all moments: is; spiral b other than with no across at some moment: 234 of 256 openings
+5·3, 256 openings: spiral a with the one-way across as with no across, at all moments: is; spiral b other than with no across at some moment: 248 of 256 openings
