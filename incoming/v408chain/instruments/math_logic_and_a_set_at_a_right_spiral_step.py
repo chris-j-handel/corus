@@ -35,7 +35,7 @@ SENTENCES = [
               'an odd number of inversionings other-than and an even number same-as.'),
     ('math', 'Math is a right spiral step by moments: numbers 0, 1, 2 and 3, a next with a step, and no pair again.'),
     ('the set of no things and infinity', 'The set of no things and infinity are same-named: a right spiral step '
-              'leaves both the same, and adding one makes the set of no things a thing.'),
+              'leaves both the same, and adding one with a parity makes the set of no things a thing.'),
 ]
 SIGN = {1: '+', -1: '-'}
 

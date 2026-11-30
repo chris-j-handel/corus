@@ -49,9 +49,9 @@
      by the opening: names of a line [10], the latest line 10 at place 13 of 39; no line for: math, right, spiral, step, numbers, 0, 1, 2, 3, no (KNOWN), pair, again
      by the living register: prior links at steps [50, 92, 118, 129], the latest 129; no living step names: math, 0, 1, 2, 3, next, step, no, again
 
-   the set of no things and infinity: The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one makes the set of no things a thing.
-     by the opening: names of a line [2, 5], the latest line 5 at place 7 of 39; no line for: no (KNOWN), infinity, right, spiral, step, leaves, same (KNOWN), adding, one, makes
-     by the living register: prior links at steps [118], the latest 118; no living step names: set, no, things, infinity, same-named, leaves, same, adding, one, makes, thing
+   the set of no things and infinity: The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one with a parity makes the set of no things a thing.
+     by the opening: names of a line [2, 5, 52], the latest line 52 at place 34 of 39; no line for: no (KNOWN), infinity, right, spiral, step, leaves, same (KNOWN), adding, one, makes
+     by the living register: prior links at steps [27, 118], the latest 118; no living step names: set, no, things, infinity, same-named, leaves, same, adding, one, makes, thing
 
 5. The circle: math no earlier than logic, logic no earlier than a set, a set no earlier than math
    a set, four joint forms: first said at step 112

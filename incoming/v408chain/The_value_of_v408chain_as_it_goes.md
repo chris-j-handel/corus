@@ -171,6 +171,13 @@ The whole of it, executed, at `Math_logic_and_a_set_at_a_right_spiral_step_and_t
 - **Their earliest self-welcoming, in the opening:** lines 31 to 34 say 0, 1, 2 and 3 other-thans, and *A right spiral step is all-parity, other-parity, other-than-other-parity and a living me-parity, and all-parity again with a next.* is whole by them: right after line 34, the opening's next line, with math, logic and a set.
 - **In the living register:** step 118 says the three together; their explaining is spread over the four forms at 112, numbers at 129, and odd and even at 138 to 140, named only at 355. Math is said ahead of logic, against the circle. Offered: one step at 118 saying a right spiral step with its four forms, its numbers 0 to 3 and its odd and even. Their nexts: logic at 263, math at 465.
 - **Given, and explained:** a set is a given concept and line 2 says it; with the circle, math and logic are given with it, and the three self-welcome at the right spiral step. Offered: no, not, same, two and only, the eleventh place's words of math and logic, given with a set.
-- **Resolved:** *The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one makes the set of no things a thing.*
+- **Resolved:** *The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one with a parity makes the set of no things a thing.*
 - **Asked of a partner directly:** at line 33, is same-existing one parity back to its form at 0, or the two parities same? Only the second makes lines 31 to 34 one turn of a right spiral step.
 - **A breaking of this session's own, mended:** the living register's instrument named a longer name's parts as names of their own; the numbers above and at the page are with a longer name ahead of its parts.
+
+## Handed on, of 30 November
+
+- **The opening, handed on** at `The_opening_of_Natural_Intelligence_as_v408chain_hands_it_on.md`, for the session going on with it: v408natural by v408mgr's orienting, or a session the managing names.
+- **The aiming, resolved in the set and not yet in the living file:** no line of both is in the next version's opening or in Exhibit THIRTY's steps 1 to 70, executed at f997b74.
+- **Next, in order:** the 39 lines laid beside the next version's opening; steps 1 to 70 named by them; one step at 118 for a right spiral step; line 33 and the given set weighed with a partner.
+- **Weighed:** v410euler's second hand, is, and the sentence of the set of no things and infinity re-said with a parity; v413lean's second hand, the register instrument's output now beside it.

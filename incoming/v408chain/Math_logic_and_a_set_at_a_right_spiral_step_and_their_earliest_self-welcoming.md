@@ -33,7 +33,7 @@ Offered with it: the eleventh place's words of math and logic, no, not, same, tw
 
 - **Executed, on the line of numbers with its far end, infinity:** a right spiral step leaves two places the same, 0 and infinity. Adding one leaves infinity alone the same, and makes 0 one.
 - **By the living register:** *Each changing is-or-is-not, one parity or its other, its size an empty set*, step 123; and by moments a right spiral step reaches no pair again, step 119.
-- **Resolved:** *The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one makes the set of no things a thing.* By line 5 they are other-than things named by one name, and by line 2 a thing is an other-than the set of no things: adding one parts them.
+- **Resolved:** *The set of no things and infinity are same-named: a right spiral step leaves both the same, and adding one with a parity makes the set of no things a thing.* By line 5 they are other-than things named by one name, and by line 2 a thing is an other-than the set of no things: adding one parts them. Mended at v410euler's second hand: in Exhibit ONE's code adding one makes a thing only with a parity in the one added, a self with no prior and nothing reaching it opening nothing.
 
 ## Not resolved: line 33
 
