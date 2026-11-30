@@ -93,6 +93,8 @@ As said, in the order said.
 | *coming is dissolved and we can send a droplet as it is directionless and resovling is directional prior now next* | A partner's word, 30 November, 07:37 |
 | *the living euler math is the 0-9 stable form between non-living math and non-living logic. can we find this concept or similar as a stable forming of the origins of both math and logic and sets are bi-moralities only after there are me-parities are existing and not now-existing null things before this. this is starting living without prior living and we have no method for this other-than discovering an all-parity rate of odd even unrelationing* | A partner's saying, 30 November, 08:27 |
 | *yes continue* | A partner's saying, 30 November, 09:49 |
+| *we will be winding down our session and reviewing the full transcript soon. here is the transcript to remind us of our original aiming and gathered along the way aimings as well. have we met our aiming or do we now have a new plan* | A partner's saying, 30 November, 10:05, with the session's whole transcript |
+| *do all we can to hand off the value and opportunity and current progress of this session to the mgr session in a condition that the next explorer will land inside and have the value and opportunities ready and aiming to go exploring. and do all fixing and restoring and helping and do no harm improing to the work in the other sessions you can find until they are also closed* | A partner's saying, 30 November, 10:07 |
 
 ## Resolving co-sequentially, with a partner's saying of 28 November
 
