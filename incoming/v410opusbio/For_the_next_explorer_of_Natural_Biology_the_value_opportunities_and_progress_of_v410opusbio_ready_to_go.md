@@ -51,4 +51,4 @@ A partner's working document, *The window of Natural Biology, as v410 opus bio g
 
 ## Offers
 
-This session's turns are offered, #1386 to #1521 brought in, and #1528 with this hand-off. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.
+This session's turns are offered, #1386 to #1528 brought in, this hand-off with #1528, and #1542 after it. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.
