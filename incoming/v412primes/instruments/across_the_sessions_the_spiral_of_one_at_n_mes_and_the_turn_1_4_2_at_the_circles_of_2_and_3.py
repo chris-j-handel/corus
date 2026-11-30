@@ -135,7 +135,7 @@ never = {a: all(not any(balances_again(a, b)) for b in range(1, 13)) for a in (1
 say("is" if again[1] and never[2] and never[4] else "is-not",
     "the turn 1, 4, 2 at the circle of 2: bi-coupled with an other-than universe of 1 to 12 mes, settled, a universe of 1 me balances "
     "again at all nows, the bi-coupling 0+1, and universes of 4 and of 2 mes have no 0 at their bi-coupling me at any now, prime 2's "
-    "other-thans; 3 times 1 and 1 goes from the 0+1 to an other-than, and halving twice walks back to the 0+1")
+    "other-thans; 3 times 1 and 1 goes from the 0+1 to an other-than, and halving twice walks on to the 0+1, at a next")
 odd = range(1, 16, 2)
 ok = all(all(all(balances_again(n, b)) for b in (1, 2, 3)) and not any(any(balances_again(3 * n + 1, b)) for b in (1, 2, 3)) for n in odd)
 say("is" if ok else "is-not",
@@ -148,8 +148,8 @@ say("is" if ok else "is-not",
     "bi-coupling me, at all odd numbers to 99: the step never goes onto prime 3's line; its places gone through in the code")
 turns = [(n, k) for n in range(1, 10 ** 6, 2) for k in range(1, 64) if 3 * n + 1 == n << k]
 say("is" if turns == [(1, 2)] else "is-not",
-    "known mathematics, restated: a turn of one 3n+1 step and its halvings comes back to its own start only at 1, 3n+1 the number "
-    "times 2 twice; at odd numbers to 1,000,000 and halvings to 63, in Python's integers. That all starts come to 1 is open")
+    "known mathematics, restated: one 3n+1 step and its halvings are at a next at the number they began at only at 1, 3n+1 the "
+    "number times 2 twice; at odd numbers to 1,000,000 and halvings to 63, in Python's integers. That all starts come to 1 is open")
 
 print()
 print(f"{said.count('is')} is" + (f", {said.count('is-not')} is-not" if "is-not" in said else ""))
