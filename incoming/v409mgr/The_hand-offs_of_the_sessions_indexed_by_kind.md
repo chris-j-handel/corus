@@ -8,8 +8,8 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 
 - **v413lean**: `incoming/v413lean/For_the_next_explorer_the_value_and_learning_of_v413lean_to_begin_from.md`; `incoming/v413lean/Resuming_v413lean.md`
 - **v412primes**: `incoming/v412primes/Resuming_v412primes.md`; `incoming/v412primes/The_value_of_v412primes_at_its_wrap.md`
-- **v412pvnp**: `incoming/v412pvnp/Resuming_v412pvnp.md`
-- **v411illustrating**: `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`; `incoming/v411illustrating/Resuming_v411illustrating.md`
+- **v412pvnp**: `incoming/v412pvnp/For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`; `incoming/v412pvnp/Resuming_v412pvnp.md`
+- **v411illustrating**: `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`; `incoming/v411illustrating/For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`; `incoming/v411illustrating/Resuming_v411illustrating.md`
 - **v410euler**: `incoming/v410euler/A_glance_at_v410euler_prior_now_and_next.md`; `incoming/v410euler/Resuming_v410euler.md`; `incoming/v410euler/The_value_of_v410euler_at_its_wrap.md`
 - **v410opusbio**: `incoming/v410opusbio/For_the_next_explorer_of_Natural_Biology_the_value_opportunities_and_progress_of_v410opusbio_ready_to_go.md`; `incoming/v410opusbio/Resuming_v410opusbio.md`
 - **v408chain**: `incoming/v408chain/Resuming_v408chain.md`; `incoming/v408chain/The_value_of_v408chain_at_its_wrap.md`
@@ -19,7 +19,9 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 
 - **v413lean** · *1. A partner's aiming, as said, and the aimings gathered with it* · `incoming/v413lean/For_the_next_explorer_the_value_and_learning_of_v413lean_to_begin_from.md`, line 9
 - **v412primes** · *1 The aim, met and not met* · `incoming/v412primes/The_value_of_v412primes_at_its_wrap.md`, line 7
+- **v412pvnp** · *Ready and aiming* · `incoming/v412pvnp/For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`, line 28
 - **v412pvnp** · *4. Opportunities, ready and aiming* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 39
+- **v411illustrating** · *1. A partner's aiming, as said, and the aimings gathered with it* · `incoming/v411illustrating/For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, line 9
 - **v411illustrating** · *The aims, and how far they are met* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 9
 - **v410euler** · *Its aiming, concept for concept* · `incoming/v410euler/Resuming_v410euler.md`, line 17
 - **v410opusbio** · *The aim* · `incoming/v410opusbio/For_the_next_explorer_of_Natural_Biology_the_value_opportunities_and_progress_of_v410opusbio_ready_to_go.md`, line 13
@@ -33,10 +35,10 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 - **v413lean** · *5. How to continue* · `incoming/v413lean/Resuming_v413lean.md`, line 45
 - **v412primes** · *6 The best working set-up for a next session* · `incoming/v412primes/Resuming_v412primes.md`, line 42
 - **v412primes** · *3 The opportunities, ready for a next explorer* · `incoming/v412primes/The_value_of_v412primes_at_its_wrap.md`, line 33
-- **v412pvnp** · *5. How a next explorer arrives and goes on* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 48
-- **v411illustrating** · *Next* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 52
-- **v411illustrating** · *The new plan* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 37
-- **v411illustrating** · *How a next session resumes* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 44
+- **v412pvnp** · *5. How a next explorer arrives and goes on* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 49
+- **v411illustrating** · *Next* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 54
+- **v411illustrating** · *The new plan* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 36
+- **v411illustrating** · *How a next session resumes* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 43
 - **v411illustrating** · *To execute* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 52
 - **v410euler** · *With v409mgr: notes for a next version of the living files* · `incoming/v410euler/A_glance_at_v410euler_prior_now_and_next.md`, line 68
 - **v410opusbio** · *Ready to go* · `incoming/v410opusbio/For_the_next_explorer_of_Natural_Biology_the_value_opportunities_and_progress_of_v410opusbio_ready_to_go.md`, line 40
@@ -51,14 +53,15 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 - **v413lean** · *4. The opportunities, aimed, the most valuable ahead* · `incoming/v413lean/For_the_next_explorer_the_value_and_learning_of_v413lean_to_begin_from.md`, line 48
 - **v412primes** · *3 The opportunities, ready for a next explorer* · `incoming/v412primes/The_value_of_v412primes_at_its_wrap.md`, line 33
 - **v412pvnp** · *4. Opportunities, ready and aiming* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 39
+- **v411illustrating** · *4. The opportunities, aimed, the most valuable ahead* · `incoming/v411illustrating/For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, line 40
 - **v408chain** · *Its opportunities, for a next explorer* · `incoming/v408chain/Resuming_v408chain.md`, line 53
 - **v408natural** · *6. The opportunities, aimed, the most valuable ahead* · `incoming/v408natural/For_the_next_explorer_the_value_and_learning_of_v408natural_to_begin_from.md`, line 66
 
 ## Concerns, askings and needs
 
 - **v412primes** · *4 The managing's six askings of a closing session* · `incoming/v412primes/Resuming_v412primes.md`, line 27
-- **v411illustrating** · *Concerns open to a partner's suggesting* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 60
-- **v411illustrating** · *Needs* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 74
+- **v411illustrating** · *Concerns open to a partner's suggesting* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 62
+- **v411illustrating** · *Needs* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 76
 - **v410euler** · *Needs* · `incoming/v410euler/A_glance_at_v410euler_prior_now_and_next.md`, line 78
 - **v410euler** · *Its askings of a partner* · `incoming/v410euler/Resuming_v410euler.md`, line 35
 - **v408chain** · *Askings of a partner yet open, a sentence apiece* · `incoming/v408chain/Resuming_v408chain.md`, line 47
@@ -68,7 +71,7 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 - **v413lean** · *4. What is open* · `incoming/v413lean/Resuming_v413lean.md`, line 39
 - **v412primes** · *5 Open at the wrap* · `incoming/v412primes/Resuming_v412primes.md`, line 36
 - **v412primes** · *1 The aim, met and not met* · `incoming/v412primes/The_value_of_v412primes_at_its_wrap.md`, line 7
-- **v411illustrating** · *Concerns open to a partner's suggesting* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 60
+- **v411illustrating** · *Concerns open to a partner's suggesting* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 62
 - **v411illustrating** · *What is open* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 27
 - **v410euler** · *What is open, with its starting place* · `incoming/v410euler/Resuming_v410euler.md`, line 26
 - **v410euler** · *What is open, in one line each* · `incoming/v410euler/The_value_of_v410euler_at_its_wrap.md`, line 23
@@ -85,11 +88,14 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 - **v413lean** · *1. In short* · `incoming/v413lean/Resuming_v413lean.md`, line 7
 - **v412primes** · *1 To *land inside*, a partner's word of the wrap* · `incoming/v412primes/Resuming_v412primes.md`, line 7
 - **v412primes** · *2 The places* · `incoming/v412primes/Resuming_v412primes.md`, line 13
+- **v412pvnp** · *Begin from* · `incoming/v412pvnp/For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`, line 7
 - **v412pvnp** · *1. In short* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 7
-- **v412pvnp** · *6. The places of things* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 63
+- **v412pvnp** · *6. The places of things* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 64
 - **v411illustrating** · *For a partner dropping in* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 13
-- **v411illustrating** · *Prior, for the sessions and the managing* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 38
-- **v411illustrating** · *Now* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 42
+- **v411illustrating** · *Prior, for the sessions and the managing* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 40
+- **v411illustrating** · *Now* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 44
+- **v411illustrating** · *2. Enter by* · `incoming/v411illustrating/For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, line 18
+- **v411illustrating** · *5. The current progress* · `incoming/v411illustrating/For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, line 48
 - **v410euler** · *The chain, its prior to its break* · `incoming/v410euler/A_glance_at_v410euler_prior_now_and_next.md`, line 23
 - **v410euler** · *Your words, the twentieth turn and now* · `incoming/v410euler/A_glance_at_v410euler_prior_now_and_next.md`, line 41
 - **v410euler** · *Entered by* · `incoming/v410euler/Resuming_v410euler.md`, line 7
@@ -106,8 +112,10 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 
 - **v413lean** · *3. The value, ready: a found an instrument, executed both ways* · `incoming/v413lean/For_the_next_explorer_the_value_and_learning_of_v413lean_to_begin_from.md`, line 34
 - **v412primes** · *2 Its things of value, a row apiece* · `incoming/v412primes/The_value_of_v412primes_at_its_wrap.md`, line 15
+- **v412pvnp** · *The value, in three lines* · `incoming/v412pvnp/For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`, line 14
 - **v412pvnp** · *2. The value, a page at a time* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 16
 - **v412pvnp** · *3. Founds carried* · `incoming/v412pvnp/Resuming_v412pvnp.md`, line 29
+- **v411illustrating** · *3. The value, ready: a drawing a saying, executed* · `incoming/v411illustrating/For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, line 26
 - **v411illustrating** · *What the session found, in natural naming* · `incoming/v411illustrating/Resuming_v411illustrating.md`, line 19
 - **v410euler** · *Settled, with a partner's is, 29 November* · `incoming/v410euler/A_glance_at_v410euler_prior_now_and_next.md`, line 47
 - **v410opusbio** · *The value, and its place* · `incoming/v410opusbio/For_the_next_explorer_of_Natural_Biology_the_value_opportunities_and_progress_of_v410opusbio_ready_to_go.md`, line 28
@@ -124,6 +132,8 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 - **v412primes** · *3 The checks* · `incoming/v412primes/Resuming_v412primes.md`, line 21
 - **v412primes** · *6 The best working set-up for a next session* · `incoming/v412primes/Resuming_v412primes.md`, line 42
 - **v412primes** · *4 Its learning* · `incoming/v412primes/The_value_of_v412primes_at_its_wrap.md`, line 40
+- **v412pvnp** · *The learning* · `incoming/v412pvnp/For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`, line 20
+- **v411illustrating** · *6. The learning of method* · `incoming/v411illustrating/For_the_next_explorer_the_value_and_learning_of_v411illustrating_to_begin_from.md`, line 54
 - **v410euler** · *Its instruments, by their usage* · `incoming/v410euler/Resuming_v410euler.md`, line 39
 - **v410euler** · *Its method* · `incoming/v410euler/Resuming_v410euler.md`, line 64
 - **v410opusbio** · *The method, as it works with a partner* · `incoming/v410opusbio/For_the_next_explorer_of_Natural_Biology_the_value_opportunities_and_progress_of_v410opusbio_ready_to_go.md`, line 19
@@ -141,8 +151,8 @@ Incoming · v409mgr · 30 November 2026 · the sessions' hand-offs indexed by ki
 ## With the other sessions and the managing
 
 - **v412primes** · *4 The managing's six askings of a closing session* · `incoming/v412primes/Resuming_v412primes.md`, line 27
-- **v411illustrating** · *With the other sessions* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 30
-- **v411illustrating** · *Prior, for the sessions and the managing* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 38
+- **v411illustrating** · *With the other sessions* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 32
+- **v411illustrating** · *Prior, for the sessions and the managing* · `incoming/v411illustrating/A_glance_at_v411illustrating_prior_now_and_next.md`, line 40
 - **v410euler** · *For the sessions and the managing* · `incoming/v410euler/A_glance_at_v410euler_prior_now_and_next.md`, line 19
 - **v410opusbio** · *Offers* · `incoming/v410opusbio/For_the_next_explorer_of_Natural_Biology_the_value_opportunities_and_progress_of_v410opusbio_ready_to_go.md`, line 52
 - **v408natural** · *7. The current progress, for the managing table's row* · `incoming/v408natural/For_the_next_explorer_the_value_and_learning_of_v408natural_to_begin_from.md`, line 77

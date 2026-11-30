@@ -6,7 +6,7 @@ A partner's word, as said: *do all we can to hand off the value and opportunity 
 
 ## Arriving here
 
-1. Go through this page whole. Then `Resuming_v410opusbio.md`, and the session's transcript if a partner gives it: the aim is in its opening lines.
+1. Go through this page whole. Then `Resuming_v410opusbio.md`, and the session's whole conversation as a partner gave it, `The_whole_conversation_of_v410opusbio_as_a_partner_gave_it_at_its_winding_down.txt`, its one link re-said: the aim is in its opening lines. A partner's turns, word for word, with the session's closing words: `The_transcript_of_v410opusbio_pared.md`.
 2. Ask the health instrument of the next version's copy of the gathering files, the branch `working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr`; it writes nothing: `python3 -I incoming/v410opusbio/instruments/natural_biology_gathering_file_health.py <its root>`. Its lines: 436 droplets, 58 possible incoherings, the same four sentences quoted twice.
 3. Begin at *Ready to go*, 1, a part a turn, with a partner, plainly.
 
@@ -41,14 +41,14 @@ A partner's word, as said: *do all we can to hand off the value and opportunity 
 
 1. **The gathering file's health, at the next version's copy:** the four droplets past main's copy; then the 39 possible incoherings by section, listed at the notes page's end; then the possible explorings and the explainings, a part a turn. The 19 notes made are for the managing's hand.
 2. **Weighed anew:** the droplets the prior pass dissolved as a scale apart, the flock, the ant raft, molecules, cells and the DNA's developing nick among them; biology's incoherings are at those scales.
-3. **A partner's word at the window:** suggestion cards of the sentences of both, nine at its opening and five at Part SIX.
+3. **A partner's word at the window:** suggestion cards of the sentences of both, nine at its opening and five at Part SIX, word for word at the window's record page.
 4. **To explore:** the droplets O-1 to O-33; the value page's four open observings, a seed opening after cold and the Alstroemeria capsule among them; v413lean's one-way across, a candidate at 5.5.
 5. **Words, a page a turn:** the managing's words instrument finds 156 places at this session's older pages, 151 of them at the value page, the askings' page and the cones page, a part at science's side or at a partner's words as said; the four pages a next explorer arrives at and the two droplets pages are gone through. `python3 -I incoming/v404mgr/instruments/words_of_no_natural_naming_in_a_page.py incoming/v410opusbio/*.md`
 
 ## The window
 
-A partner's working document, *The window of Natural Biology, as v410 opus bio goes on with it*: its tabs, the window; the incoming's value, both; two right spiraling cones; biology's remaining incoherings; the gathering file's health; and the living file's ten parts. A next explorer asks a partner for it, or opens its own the same way.
+A partner's working document, *The window of Natural Biology, as v410 opus bio goes on with it*: its tabs, the window; the incoming's value, both; two right spiraling cones; biology's remaining incoherings; the gathering file's health; and the living file's ten parts. A next explorer asks a partner for it, or opens its own the same way. Its record at the winding down, its tabs and its suggestions open: `The_window_of_Natural_Biology_its_tabs_and_its_suggestions_at_v410opusbio_s_winding_down.md`.
 
 ## Offers
 
-This session's turns are offered, #1386 to #1528 brought in, this hand-off with #1528, and #1542 after it. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.
+This session's turns are offered, #1386 to #1542 brought in, this hand-off with #1528; its closing pages, the whole conversation, the pared transcript and the window's record, offered after them. Nothing is live from this session: the living file, its gathering file and corus.me are as they were.

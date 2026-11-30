@@ -7,7 +7,8 @@ and its offers brought in. A part is found by its file's name, or by the words o
 and no part is asked by it.
 usage: python3 the_winding_down_of_the_sessions_made.py SET DAY COMMENTS_JSON OUT_CSV
 SET: a copy of the set, origin/main and origin/nextv fetched. DAY: as 2026-11-30. COMMENTS_JSON: the exchange's lines of
-the day and after, as the host returns them. The sessions are the living ones of The_sessions_now_in_plain_words.csv."""
+the day and after, as the host returns them. The sessions are the living ones of The_sessions_now_in_plain_words.csv, but a session joined after the winding down,
+its plain line opening with *Joined*."""
 import subprocess, re, sys, os, csv, json, datetime
 R, DAY, COMMENTS, OUT = sys.argv[1:5]
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -24,7 +25,7 @@ DOCS = {
  'v412primes': [('The interests in the primes, its newer sheets', r'_sheet_|workbook')],
  'v409mgr': [('The managing table of the living expedition', r'managing_table')],
 }
-plain = [r for r in csv.DictReader(open(os.path.join(HERE, '..', 'The_sessions_now_in_plain_words.csv'), encoding='utf-8')) if r['living or prior'] == 'living']
+plain = [r for r in csv.DictReader(open(os.path.join(HERE, '..', 'The_sessions_now_in_plain_words.csv'), encoding='utf-8')) if r['living or prior'] == 'living' and not r['doing now in plain words'].startswith('Joined')]
 lines = json.load(open(COMMENTS, encoding='utf-8'))
 opens = json.loads(gh(f'repos/{REPO}/pulls?state=open&per_page=100') or '[]')
 nextg = '\n'.join(git('show', f'origin/nextv:{p}') for p in git('ls-tree', '--name-only', 'origin/nextv', 'gathering-value/').split('\n') if p.endswith('.md'))
@@ -37,7 +38,7 @@ for p in plain:
     files = [f.split('/')[-1] for f in git('ls-tree', '--name-only', 'origin/main', f'incoming/{s}/').split('\n') if f]
     pick = lambda pat: [f for f in files if re.search(pat, f, re.I)]
     hand = [c for c in lines if c['body'].startswith(f'**From {s},') and re.search(r'winding down|wind-down|the wrap|at its wrap|hand-off|handed|hands it on|hand it on', c['body'].split('\n')[0], re.I)]
-    nxt = pick(r'^For_the_next|hands_it_on|^For_a_next|for_the_session_going_on')
+    nxt = pick(r'^For_the_next|^For_a_next|for_the_session_going_on|^The_hand-offs_of_the_living_expedition')   # the managing's own, the page for the reorganizing
     res = pick(r'^Resuming_')
     val = pick(r'^The_value_of_')
     pared = pick(r'_pared\.md$|word_for_word')
@@ -59,7 +60,8 @@ for p in plain:
             tot += 1; got += norm(m.group(3))[:90] in NG
         placed = f'{got} of {tot} placed'
     op = [f"#{o['number']}" for o in opens if o['head']['ref'].endswith('-' + s) or o['title'].startswith(s + ':')]   # a session's offer by its branch's last name or its title's first
-    rows.append([s, hour(hand[-1]['created_at']) if hand else 'not yet', '; '.join(nxt) or 'none found', '; '.join(res) or 'none found',
+    said = hour(hand[-1]['created_at']) if hand else ('not yet: a continuing session, by a partner\'s word at v413captain, 30 November, 10:02' if s == 'v409mgr' else 'not yet')
+    rows.append([s, said, '; '.join(nxt) or 'none found', '; '.join(res) or 'none found',
                  '; '.join(val) or 'none found', '; '.join(pared) or 'none found', '; '.join(whole) or 'not in the set', ' · '.join(docs) or 'none known',
                  placed or 'no page of notes', ', '.join(op) or 'none'])
 with open(OUT, 'w', newline='', encoding='utf-8') as f:
