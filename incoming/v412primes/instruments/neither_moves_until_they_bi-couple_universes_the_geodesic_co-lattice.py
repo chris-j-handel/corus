@@ -8,7 +8,8 @@ Usage, from the repository's root, about a minute:
 Its names: a universe, a spiral of n mes, each me reaching the next me along. A whole universe: no other-than among its mes, all
 of them opening the same as one another; parity is a me's, never a thing of a universe, a partner's word of 06:57. Other-than
 universes: the mes of the one opening other-than the mes of the other. Bi-coupled: the two me 1s reaching each other across, both
-observing. Parted: no me across, side by side. Moving: a universe's mes not all the same, a place among them other than the rest.
+observing. Parted: no me across, side by side. Oriented: a universe's mes not all the same, a me placed other than the rest; no orienting without an other-than-other-than-named
+thing, a partner's word of 07:05.
 A lone me: the me whose parity is other than all the others'. The co-lattice: the places of two lone mes together, n by m; its walk,
 a geodesic. Python's own modules. It writes no file.
 """
@@ -54,11 +55,14 @@ def still(a, b, oa, ob, coupled, nows):
 
 pairs = [(a, b) for a in range(2, 21) for b in range(2, 21) if a != b]
 say("is" if all(still(a, b, 1, 1, False, 4 * (a + b)) and still(a, b, 1, -1, False, 4 * (a + b)) for a, b in pairs) else "is-not",
-    "a universe with no other-than among its mes never moves in itself, alone or side by side: at all pairs 2 to 20")
+    "a named me in a universe whose mes are all the same as it has no orienting in it, no me placed other than the rest, alone or side by "
+    "side: at all pairs 2 to 20")
 say("is" if all(still(a, b, 1, 1, True, 4 * (a + b)) for a, b in pairs) else "is-not",
-    "two such universes the same as one another, bi-coupled, never move: nothing moves without an other-than: at all pairs 2 to 20")
+    "bi-coupled with a universe the same as its own, it still has no orienting: without an other-than-other-than-named thing, the named "
+    "thing has no orienting in its own universe: at all pairs 2 to 20")
 say("is" if not any(still(a, b, 1, -1, True, 4 * (a + b)) for a, b in pairs) else "is-not",
-    "two universes other-than one another, bi-coupled, both move, from their bi-coupling mes: at all pairs 2 to 20")
+    "bi-coupled with a universe other-than its own, both are oriented from their bi-coupling mes, a me placed other than the rest: at all "
+    "pairs 2 to 20")
 
 
 def two_from(a, b):
@@ -73,7 +77,7 @@ def two_from(a, b):
 
 
 say("is" if all(two_from(a, b) == (2, 2 * max(a, b)) for a, b in pairs) else "is-not",
-    "kept bi-coupled, the moving fills both universes one me in two nows from their bi-coupling mes, and they come to the two at twice "
+    "bi-coupled on, the orienting spirals through both universes one me in two nows from their bi-coupling mes, and they come to the two at twice "
     "the larger number: at all pairs 2 to 20")
 
 
@@ -101,8 +105,8 @@ for n in range(3, 169):
 for a, b in [(3, 8), (5, 4), (7, 9), (11, 6)]:
     lockstep &= parted_walk(a, b, "B", b, 4 * b) == [t // 2 % b for t in range(4 * b)]
 say("is" if lockstep else "is-not",
-    "bi-coupled two nows and parted, a universe of n mes from 3 has a lone me at its bi-coupling me, moving inside its own universe one "
-    "me along in two nows, and the other universe's lone me moves with it, from the same place and the same now: at 3 to 168")
+    "bi-coupled two nows and parted, a universe of n mes from 3 has a lone me at its bi-coupling me, spiralling in its own universe one "
+    "me along in two nows, and the other universe's lone me spirals with it, from the same place and the same now: at 3 to 168")
 
 
 def colattice(a, b):

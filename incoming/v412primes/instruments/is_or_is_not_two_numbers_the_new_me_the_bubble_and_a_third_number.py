@@ -96,7 +96,7 @@ for a in range(2, 13):
         bubble &= every and zeros == {(t, 1) for t, n in (("A", a), ("B", b)) if n % 2}
         travels &= any(k[1] != 1 for kd, _, _ in hist[1:two_from - 1] for k, v in kd.items() if v != "other-than")
 say("is" if rule else "is-not",
-    "a new me comes at a me exactly where its 7 and 15 are other-than or nothing is shared, and none where they are the same: at all mes "
+    "a new me comes at a me exactly where its 7 and 15 are other-than or no other me's parity reaches it, and none where they are the same: at all mes "
     "and all nows, at all pairs 2 to 12")
 say("is" if settled else "is-not", "bi-coupled, from the now before the two, every me is a new me at every now: at all pairs 2 to 12")
 say("is" if bubble else "is-not",

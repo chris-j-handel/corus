@@ -73,7 +73,7 @@ say("is" if pace else "is-not",
 say("is" if after_last else "is-not",
     "the two comes the now after the alternation reaches the last me, twice their sum less 1: at all pairs 2 to 24")
 
-# · the halving, a spiral alone: two nows move its whole state one me along, inverted
+# · the halving, a spiral alone: two nows bring its whole state one me along, inverted
 def alone_state(soc, n):
     own = [dict(soc[("A", i)][0])["s"] for i in range(1, n + 1)]
     got = [next((v for _, v in soc[("A", i)][1] if v != 0), 0) for i in range(1, n + 1)]
@@ -91,8 +91,8 @@ for n in range(3, 30):
         own, got = sts[t]
         moved_ok &= sts[t + 2] == ([-own[(i - 1) % n] for i in range(n)], [-got[(i - 1) % n] for i in range(n)])
 say("is" if moved_ok else "is-not",
-    "a spiral alone: from the second now, two nows move its whole state one me along, inverted; at 3 to 29, and at all numbers from 3 "
-    "by co-chaining: the code is the same at all mes and the same with all parities inverted, so the move two nows on carries from a "
+    "a spiral alone: from the second now, two nows bring its whole state one me along, inverted; at 3 to 29, and at all numbers from 3 "
+    "by co-chaining: the code is the same at all mes and the same with all parities inverted, so the bringing two nows on carries from a "
     "now to the next, and the opening reaches one me a now, so past 6 mes the second now's check is the same at all numbers")
 # the second and third nows' forms, the same at all numbers from 3: one +1 among −1s, at me 1 and then at me 2
 forms = True
@@ -104,7 +104,7 @@ for n in range(3, 30):
     forms &= A == ([1] + [-1] * (n - 1), [-1, 1] + [-1] * (n - 2))
     forms &= B == ([-1, 1] + [-1] * (n - 2), [0, -1, 1] + [0] * (n - 3))
 say("is" if moved_ok and forms else "is-not",
-    "so a spiral alone of n mes from 3 comes back after 4n nows at an odd n and 2n at an even n, and no sooner: two nows move it one "
+    "so a spiral alone of n mes from 3 comes back after 4n nows at an odd n and 2n at an even n, and no sooner: two nows bring it one "
     "me along inverted, its second now has one +1 among −1s and its third now is no turning of its second, so a sooner coming back "
     "would turn a lone +1 onto itself; at all numbers from 3, by co-chaining, and executed at 3 to 29")
 

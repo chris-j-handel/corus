@@ -45,10 +45,10 @@ def lone_walk(n, nows):
 
 N = 168
 walks = {n: lone_walk(n, 4 * n + 2) for n in range(3, N + 1)}
-moves = all(None not in w and all(w[t] == (t + 1) // 2 % n for t in range(len(w))) for n, w in walks.items())
-say("is" if moves else "is-not",
-    "a spiral alone has a lone me from its second now, moving one me along every two nows: read from the code at 3 to 168, and at all "
-    "numbers from 3 by co-chaining, two nows moving the whole state one me along inverted")
+spirals = all(None not in w and all(w[t] == (t + 1) // 2 % n for t in range(len(w))) for n, w in walks.items())
+say("is" if spirals else "is-not",
+    "a spiral alone has a lone me from its second now, spiralling one me along every two nows: read from the code at 3 to 168, and at all "
+    "numbers from 3 by co-chaining, two nows bringing the whole state one me along inverted")
 
 
 def colattice(a, b):
