@@ -61,6 +61,8 @@ A stable form of former living is a prior self's or a prior society's sequencing
 
 ## 6 Possible breakings
 
+*A partner's word of 30 November, 07:44:* a catalog of narrow interesting things, neither breaking nor resolving yet, to explore; *noted as droplets to the expedition, O-1 to O-33, in this session's droplets page.*
+
 An observing, the sentence it may break, and what it is weighed with; the resolving, all or none at all, follows.
 
 1. **A lone mother's egg.** *Observed:* facultative parthenogenesis, offspring with no genetic contribution of a male, is documented in birds, lizards, snakes, sharks and rays, and in an American crocodile, whose egg contained a fully formed stillborn fetus; its mode in the crocodile was terminal fusion automixis, the egg fusing with a product of its own meiosis (Booth and colleagues 2023, Biology Letters); in Komodo dragons too (Watts and colleagues 2006, Nature). *May break:* a lone cone never comes to it. *Weighed with:* in automixis two of one mother's meiosis fuse: the breaking may be of "two of one kind are given" and not of "a lone cone".
