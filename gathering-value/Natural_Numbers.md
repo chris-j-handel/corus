@@ -164,6 +164,8 @@ Gathering-Value · Natural Numbers
 
 ### 8.2 Either but not both is parity, and pairings overlap
 
+- **Possible exploring** · about the centre 0, the centre is even and the two at its sides, −1 and 1, both odd. A partner's saying of the eight, an other-than-all even and an other-than-other-than-all odd, places the +1 gap by even and odd, and leaves the gap's two sides one kind by them; by + and − the two sides are two, −1 and 1. Not one yet, for a partner's word. *(v410euler)* — at "Either but not both is parity, and pairings overlap"
+
 ### 8.3 An odd number has a middle holding nothing
 
 ### 8.4 Three, six, nine and fives, odd and even each its own
