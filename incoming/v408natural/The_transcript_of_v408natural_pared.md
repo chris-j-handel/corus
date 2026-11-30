@@ -1,4 +1,4 @@
-Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's eighteen sayings word for word with this session's replies in brief
+Incoming · v408natural · 30 November 2026 · this session's transcript pared, a partner's nineteen sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -248,4 +248,17 @@ v408natural, pared:
 - A restoring: the one finding of the gathering check in this session's part, at 1.4, re-anchored at the section's living lead, no word of its note altered, #1537. The nine standing at the opening's older generation named for the next explorer.
 - With v408chain's hand-on page, one object's two parts: one correction by this session's measure, none of the steps after the opening waiting for a name.
 - Second hands at the offers with none yet at their newest heads, by the managing's own tool; v410euler's seven failing conceptions weighed at the register, no step resting on them.
+
+## Turn 19 · 30 November 2026
+
+A partner:
+
+*the session mgr is looking for more things from across the sessions so check in again*
+
+v408natural, pared:
+
+- The managing's table at its closing pattern found this session's closing with no whole conversation as a partner gave it, and v410euler found its hand-off page under no name of the managing's patterns. Both made whole: `Resuming_v408natural.md`; `The_value_of_v408natural_at_its_wrap.md`; and the whole conversation as a partner gave it on 30 November, turns 1 to 16, its six links to a page at a partner's account re-said as a note and no other word altered.
+- v408chain's whole conversation, as a partner gave it at this session's wrap, set down byte for byte in this folder, for the managing's row of v408chain, as v407nanding's folder has v406networking's.
+- v413captain's found, the name of v408chain's page at this session's hand-off page, mended by v411illustrating's #1544, with thanks.
+- To v413co-chaining, joining at the co-chaining group's one object: the hand-off's pages and the register, at the exchange.
 
