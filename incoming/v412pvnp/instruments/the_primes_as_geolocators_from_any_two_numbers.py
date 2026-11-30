@@ -191,11 +191,11 @@ say("is" if ok else "is-not",
 
 # 6 · across: bi-tunneling to the between, from the two numbers' places alone
 def between_across(a, b, cs):
-    """Two numbers the same in parity: the between's places from theirs, midway on all odd circles, its parity on 4's."""
+    """Two numbers at the same place on 2's circle: the between's places from theirs, midway on all odd circles, on 2's from 4's."""
     odd = [p for p in cs if p > 2]
     halves = [((a % p + b % p) * ((p + 1) // 2)) % p for p in odd]
-    parity = ((a % 4 + b % 4) % 4) // 2
-    return geolocate([parity] + halves, [2] + odd)
+    on_two = ((a % 4 + b % 4) % 4) // 2
+    return geolocate([on_two] + halves, [2] + odd)
 
 c11 = [2, 3, 5, 7, 11]
 pairs6 = [(a, b) for a in range(401) for b in range(a, 401) if (a - b) % 2 == 0]
@@ -207,8 +207,9 @@ while len(far6) < 1000:
         far6.append((a, b))
 ok &= all(between_across(a, b, c13) == (a + b) // 2 for a, b in far6)
 say("is" if ok else "is-not",
-    f"Across, bi-tunneling to the between: two numbers the same in parity have a number between them, and its places "
-    f"come from theirs only: midway between their places on all odd prime circles, and its parity on the circle of 4. "
+    f"Across, bi-tunneling to the between: two numbers at the same place on the circle of 2 have a number between them, "
+    f"and its places come from theirs only: midway between their places on all odd prime circles, and its place on the "
+    f"circle of 2 from their places on the circle of 4. "
     f"Geolocated from these places, it is (a + b)/2, at all {len(pairs6):,} pairs to 400 and at 1,000 pairs to "
     f"10^12, with no number between them visited.")
 
@@ -223,8 +224,9 @@ say("found" if one_half and seam and on_four else "is-not",
     "The circle of 2 is the one prime circle with a between that is a seam or two-fold. On all odd prime circles to 97, "
     "any two places have one midway place, at all pairs of places. On the circle of 2, two places other-than one another, "
     "an odd and an even, have none, a seam, a 0 between two numbers; two places the same have two, both places, "
-    "indifferent; and the circle of 4 gives the between's parity, one, at all pairs of its places the same in parity. "
-    "Two numbers the same in parity have a number between them; an odd and an even, a seam.")
+    "indifferent; and the circle of 4 gives the between's place on the circle of 2, one, at all pairs of its places the "
+    "same on the circle of 2. Two numbers at the same place on the circle of 2 have a number between them; an odd and an "
+    "even, a seam.")
 
 
 # 8 · bi-tunneling along: two crews dig toward each other
@@ -377,9 +379,9 @@ ok &= all(turns[t] == (1 if t % 2 == 0 else -1) for t in range(len(turns)))
 say("is" if ok else "is-not",
     f"The connector at the bi-tri surface, the circles of 2 and 3, a round returning after two and after three: the "
     f"numbers off both walls are at two of its six places, one place on and one place back from 6's wall, + and -, "
-    f"other-than the wall by adding one. At all {n10:,} of them to 10^6, a number's parity is -1 raised to its number of "
-    f"- prime parts; a product's parity is its parts' parities multiplied, - by - is +; and a power's parity is its "
-    f"part's raised. Inversionings compose by odd and even: an odd number of - parts is an inverting, an even number the "
+    f"other-than the wall by adding one. At all {n10:,} of them to 10^6, a number's side is -1 raised to its number of "
+    f"- prime parts; a product's side is its parts' sides multiplied, - by - is +; and a power's side is its part's "
+    f"raised. Inversionings compose by odd and even: an odd number of - parts is an inverting, an even number the "
     f"same again, logic odd and then math even, as Exhibit ONE's lone me of line 1 is other-than its start at all odd "
     f"moments and the same at all even ones. The inverting is bi-tri-involutioning and the round returning "
     f"bi-tri-volutioning, by Exhibit TWENTY's namings.")
