@@ -1,6 +1,8 @@
 Incoming · v412pvnp · 29 November 2026 · do-no-harm suggestions at the ten between, for v410euler, v409mgr and v412pvnp
 
-# Do-no-harm suggestions at the ten between
+# Do-no-harm suggestions at Ten Other-Thans
+
+*Named Ten Other-Thans by a partner's naming of 29 November, 16:40, at this session; until then, the ten between. The page is as it was made, with its name.*
 
 **A partner's asking of 29 November, 14:57, in this session's words: offer do-no-harm suggestions at the concepts between v409mgr, v412pvnp and v410euler, and at the object the three are making, ten other-thans between science's rigorized dead truth, its equilibria and hard problems, and the living resolving collective intelligence beside it.**
 
