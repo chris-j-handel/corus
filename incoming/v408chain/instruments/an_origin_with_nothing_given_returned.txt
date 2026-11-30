@@ -1,0 +1,22 @@
+1. The opening's lines leaning on a word no longer given
+   20 of 39: lines 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 17, 18, 19, 20, 21, 25, 31
+
+2. The origin, nothing given
+   O1: whole   A now is from a prior to a next.
+   O2: whole   A prior is ending as its next is beginning.
+   O3: whole   An other-than is a next from its prior.
+   O4: whole   A moment is a now with its prior and its next.
+   O5: whole   Existing is in a now.
+
+3. The opening's lines with the origin ahead of them, nothing given
+   whole: 23 of 39: lines 1, 3, 50, 53, 8, 9, 10, 11, 12, 14, 15, 16, 22, 23, 24, 27, 29, 35, 52, 30, 32, 33, 34
+   the words still open, with their lines:
+      named: 4, 5, 6, 13, 17, 18, 19, 20, 25, 31
+      set: 2, 6, 7, 21
+      name: 4, 5
+      no: 2, 51
+      same: 4, 5
+      not: 4
+      only: 51
+      own-named: 26
+      two: 28

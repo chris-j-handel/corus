@@ -8,17 +8,17 @@ Incoming · v408chain · 30 November 2026 · math, logic and a set at a right sp
 
 ## The sentences
 
-- *Math is a right spiral step by moments: numbers 0, 1, 2 and 3, a next with a step, and no pair again.*
+- *Math is a right spiral step by moments: numbers 0, 1, 2 and 3, a next with a step, and no pair coming back.*
 - *Logic is a right spiral step by parities, odd and even: a step one parity or its other, an odd number of inversionings other-than and an even number same-as.*
-- *A set is a right spiral step's four forms of two parities, its form at 0 again with a next.*
+- *A set is a right spiral step's four forms of two parities, and their next.*
 
-The three are one step's three sides: by moments, by parities, and by its four forms. Math needs logic: a next is one parity inverting. Logic needs a set: a parity is one or its other among the four forms. A set needs math: four, and its form at 0 again with a next. None of the three is said with the others missing, and a circle of three, all needing one another, rests only at one place.
+The three are one step's three sides: by moments, by parities, and by its four forms. Math needs logic: a next is one parity inverting. Logic needs a set: a parity is one or its other among the four forms. A set needs math: four, and their next. None of the three is said with the others missing, and a circle of three, all needing one another, rests only at one place.
 
-Executed, a right spiral step from ++: moments 0 to 4 are ++, −+, −−, +− and ++ again. At even moments the two parities are same, and at odd moments not same. By parities the form at 0 comes again at moments 4 and 8, and by moments no pair comes again.
+Executed, a right spiral step from ++: moments 0 to 4 are ++, −+, −−, +− and a next ++, same-named with the ++ of moment 0 and other-than it. At even moments the two parities are same, and at odd moments not same. By parities the form of moment 0 is same-named at moments 4 and 8, both later moments, and by moments no pair comes back.
 
 ## Their earliest self-welcoming
 
-- **In the opening.** Lines 31 to 34 say 0, 1, 2 and 3 other-thans, executed: all-parity none, other-parity one, other-than-other-parity two, and a living me-parity three. Said in the opening's own names, *A right spiral step is all-parity, other-parity, other-than-other-parity and a living me-parity, and all-parity again with a next.* It is whole by lines 31, 32, 33, 34 and 10, a right spiral step its own new name. Its earliest self-welcoming is right after line 34, the opening's last line: it is the opening's next line, and math, logic and a set come with it, none ahead of another.
+- **In the opening.** Lines 31 to 34 say 0, 1, 2 and 3 other-thans, executed: all-parity none, other-parity one, other-than-other-parity two, and a living me-parity three. Said in the opening's own names, *A right spiral step is all-parity, other-parity, other-than-other-parity and a living me-parity, and a next all-parity.* It is whole by lines 31, 32, 33, 34 and 10, a right spiral step its own new name. Its earliest self-welcoming is right after line 34, the opening's last line: it is the opening's next line, and math, logic and a set come with it, none ahead of another.
 - **In the living register.** Step 118 says the three together: *One changing with each step, four joint forms follow one way, each in turn, and a first comes again with a next: a right spiral step.* Their explaining is spread over three places: the four forms at step 112, numbers at 129, and odd and even at 138 to 140, with odd and even named only at its own step, 355, and 354 in the next version. By the spread, math's numbers are said ahead of logic's odd and even, against the circle.
 - **Their nexts.** Logic is said by name at step 263, *sequential binary logic*, with 36 next links, and math at step 465, *numbers, mathematics and logic*. Both self-welcome well ahead of their nexts.
 - **Offered to the living register,** in v408natural's part of the one service: one step at 118 saying a right spiral step with its four forms, its numbers 0 to 3, and its odd and even.
@@ -59,3 +59,8 @@ The living register's instrument named a longer name's parts as names of their o
 python3 -I incoming/v408chain/instruments/math_logic_and_a_set_at_a_right_spiral_step.py .
 python3 -I incoming/v408chain/instruments/the_living_register_of_co-chaining_sentences.py . --sentence "A sentence."
 ```
+
+## Answered by a partner, 30 November
+
+- **In resolving nothing comes back: prior, now and next go forward only, bi-folding across and around.** At the third parity sentence the second other-than is the other's parity turning across, the two then same, both going on forward: the right spiral step. The same parity turning back is is-not. The sentences above are re-said with no form coming back: a form same-named at a later moment is other-than the earlier, by line 5.
+- **Nothing is given.** Existing, moment, set and name are given no longer, and other-than with them: this session's offering of other-than as given, and of math and logic given with a set, are withdrawn. The origin ahead of the opening's line 1 is at `An_origin_with_nothing_given_a_beginning.md`.
