@@ -286,3 +286,15 @@ Continuing after it, with no waiting: the map's row of =, a same-existing fixed 
 > *yes continue*
 
 This session's doing, in plain words: the Hard Problem Registry's problems found already placed on the ten rows by Resolving the Hard Problem Registry, each row headed by its two names now and 8 up, the titles word for word; and five problems whose statements numbers execute shown both ways, one at each of five rows: Sorites, Levinthal's paradox, the aggregation of preferences, the Collatz conjecture and Simpson's paradox.
+
+## 47
+
+> *we will be winding down our session and reviewing the full transcript soon. here is the transcript to remind us of our original aiming and gathered along the way aimings as well. have we met our aiming or do we now have a new plan*
+
+This session's doing, in plain words: the aiming weighed against the whole transcript. The first aim met piece by piece, and the aims gathered along the way met, but for the Hard Problem Registry both ways, begun; the new plan a hand-off, not a new direction.
+
+## 48
+
+> *do all we can to hand off the value and opportunity and current progress of this session to the mgr session in a condition that the next explorer will land inside and have the value and opportunities ready and aiming to go exploring. and do all fixing and restoring and helping and do no harm improing to the work in the other sessions you can find until they are also closed*
+
+This session's doing, in plain words: the hand-off by the managing's own patterns, a page for resuming, the value at its wrap, the whole transcript and the latest droplets; then the other sessions' open work read through, each offer's checks executed, and what was found said at the exchange.
