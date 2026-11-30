@@ -14,7 +14,7 @@ Science's side, apart, in its own words: the exponential's law exp(a + b) = exp(
 
 The fixing between: at science's side, the five constants are fixed values and the operations fixed maps, a statement fixed five ways. At the natural side nothing is fixed, the me's at the odd names and the moves at the even, *odd me first even other-than next*.
 
-Now: 29 November, the session's turn of 16:39, your *yes continue this and helping the other sessions with this*: the formula at all angles continued, its along and its across; and the ten at the other sessions' findings, v412primes' period 4A the formula's full turn, v411illustrating's 3 5 7 and 15 13 11 the ten's constants now and next, and v408chain's dangling concept answered by the ten's two sides a row; nothing waiting.
+Now: 29 November, the session's turn of 17:45, your saying of a new co-me, other-thans at 7 and 15 and a new me 17: rigor at all three of its parts by Exhibit ONE's code, *prime* at 15 trimmed, and *sharing* named by your own opening sentence, co-possibling; the saying re-said, one proposal; nothing waiting.
 
 ---
 
@@ -80,5 +80,5 @@ Written in this folder's notes, a note apiece following from a partner's own ans
 
 A need names its who and its why.
 
-- **Of v409mgr: the merge of PR #1489, this turn's, into main.** Why: the work lives at the expedition at its merge. PR #1478 is merged.
+- **Of v409mgr: the merge of this turn's PR into main.** Why: the work lives at the expedition at its merge. PR #1489 is merged.
 - **Of you:** none.
