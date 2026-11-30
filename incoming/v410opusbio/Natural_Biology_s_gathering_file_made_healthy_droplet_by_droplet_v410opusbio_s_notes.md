@@ -41,7 +41,7 @@ A partner's word of 30 November, 09:25, as said: *yes do no harm improving to al
 
 ### 6.5, *Generational chain*
 
-- **At** *And vault stands empty…*, one droplet: **Coheres, re-said with v412primes' executing.** Its bothbothing has the vault *empty of anything a self forms and stores*; observed, an oocyte has maternal messenger RNAs and proteins for the early divisions, until the zygote's own genome opens, the maternal-to-zygotic transition. v412primes' executing: *carrying with nothing stored*, a parted universe carrying its place by its own going on. Re-said: *the vault stores nothing: it carries what it inherits and its mother's messages for its next, same-existing, going on unbroken as the germline's same-existing.*
+- **At** *And vault stands empty…*, one droplet: **Coheres, re-said with v412primes' executing.** Its bothbothing has the vault *empty of anything a self forms and stores*; observed, an oocyte has maternal messenger RNAs and proteins for the early divisions, until the zygote's own genome opens, the maternal-to-zygotic transition. v412primes' executing: *carrying with nothing stored*, a parted universe carrying its place by its own going on. Re-said: *the vault stores nothing: it carries what it inherits and its mother's messages for its next, same-existing, unbroken as the germline's same-existing.*
 
 ### 8.1, *Hard problems at biology*: the colony
 
