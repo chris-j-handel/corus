@@ -46,12 +46,13 @@ Use, with ROOT a tree of the set with Natural_Intelligence_v*.md at its root:
         chosen from its threads back and forward, and what the naming finds; with
         OUT_DIRECTORY, two tables written in it, a directory outside the set
 
-  python3 -I ... ROOT --bold OUT_DIRECTORY [--same-named]
+  python3 -I ... ROOT --bold OUT_DIRECTORY [--same-named own|all]
         Exhibit THIRTY's file with its steps' names in bold, and the names waiting with
         no bold, written in OUT_DIRECTORY outside the set: for an offer into the next
         version, no word altered, two marks of bold set at a name and nothing more.
-        A name is set at the step it enters at; with --same-named, at a same-named
-        sentence too
+        A name is set at the step it enters at. With --same-named own, at a
+        same-named sentence too whose name's own step is in bold ahead of it; with
+        --same-named all, at all the same-named sentences
 
         A step's name is its word in bold in its own sentence, by a partner's word
         of 29 November. A step with no bold, whose line of Adding says a concept that
@@ -697,21 +698,24 @@ def the_ten(root):
     return ten
 
 
-def the_names_in_bold(root, reg, out_dir, same_named=False):
+def the_names_in_bold(root, reg, out_dir, same_named=""):
     """Exhibit THIRTY's file with its steps' names in bold, written in OUT_DIRECTORY outside the set, for an
     offer into the next version. No word is altered: two marks of bold are set at a name, and nothing more.
     A name is set in bold at a step with no bold whose own line of Adding opens with that name, a word of
     the step's sentence. Waiting, with no bold set: the opening's steps 1 to 70, one sentence at two living
     files; a name that is a word resolved out; a name that is a fixing's word of the ten, Natural Naming
-    4.9 with Exhibit THIRTY's own steps of the ten; a number alone; a name chosen by its threads alone; a
+    4.9 with Exhibit THIRTY's own steps of the ten; a name chosen by its threads alone; a
     name its line of Adding says after its opening word; and a name in a quotation in italics. A same-named
-    sentence, its name said at a step ahead of it, waits too, with no --same-named: a word in bold is then
-    at the one step its name enters at, as the living file has its words in bold now."""
+    sentence, its name said at a step ahead of it, waits, with no --same-named: a word in bold is then at
+    the one step its name enters at, as the living file has its words in bold now. With --same-named own,
+    a same-named sentence has its name in bold where its name's own step has it in bold ahead of it, in
+    that step's own form; with --same-named all, all of them."""
     files, steps, line_name, step_bold, step_add, own_of, sizes = the_steps_and_their_words(root, reg)
     named, _ = the_naming(root, reg, steps, step_bold, step_add)
     lists, ten = the_words_resolved_out(root), the_ten(root)
     opening = sum(1 for r in reg.rows if r[1] == "the opening")
     text = open(files[-1], encoding="utf-8").read().split("\n")
+    sentence_of = {n: s for n, _, s, _ in steps}
     out, held, set_bold, seen, group = [], [], 0, 0, ""
     for line in text:
         g = re.match(r"^## (\d+ .+)$", line)
@@ -738,15 +742,24 @@ def the_names_in_bold(root, reg, out_dir, same_named=False):
             fix = [ten[w] for w in name.split(" ") if w in ten]
             if not why and fix:
                 why = "its name is a fixing's word of the ten: " + fix[0]
-            if not why and a_number_alone(name):
-                why = "its name is a number alone"
+            # a number alone is a name, by a partner's word of 29 November, 16:01: a number in the natural
+            # numberings is a same-named same-existing thing in its own 0 1 universe
             if not why and named[n]["how"] == "by its threads":
                 why = "its name is chosen by its threads alone, its line of Adding with no word of the sentence"
             if not why and not named[n]["opens"]:
                 why = "its line of Adding says its name after its opening word"
-            if not why and not same_named and named[n]["enters"] != n:
+            own = named[n]["enters"]
+            if not why and own != n and not same_named:
                 why = "a same-named sentence, its name said at a step ahead of it"
+            if not why and own != n and same_named == "own" and name not in named[own]["bold"]:
+                why = "a same-named sentence, its name's own step with no bold yet"
         new = s if why else in_bold(s.strip(), name, reg)
+        if not why and named[n]["enters"] != n and same_named == "own":
+            # a same-named sentence: its word in bold as its own step has it, letter for letter
+            at_own = {b.lower() for b in re.findall(r"\*\*([^*]+)\*\*", sentence_of[named[n]["enters"]])}
+            mine = re.search(r"\*\*([^*]+)\*\*", new)
+            if mine and mine.group(1).lower() not in at_own:
+                why = "a same-named sentence, its name in an other form than at its own step"
         if not why:
             a = new.find("**")
             if a < 0:
@@ -950,7 +963,11 @@ def main():
     out_dir = args[args.index("--csv") + 1] if "--csv" in args else None
 
     if "--bold" in args:
-        the_names_in_bold(root, reg, args[args.index("--bold") + 1], "--same-named" in args)
+        mode = ""
+        if "--same-named" in args:
+            after = args[args.index("--same-named") + 1:]
+            mode = after[0] if after and after[0] in ("own", "all") else "all"
+        the_names_in_bold(root, reg, args[args.index("--bold") + 1], mode)
         return
 
     if "--naming" in args:

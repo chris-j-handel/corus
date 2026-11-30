@@ -51,6 +51,16 @@ Offered into the next version: Exhibit THIRTY's file with a name in bold at 135 
 - **The ten, as an assuring.** A name is weighed by the ten's own words: the word of *a changing*, an opening, a between, a rate, is a name; a fixing's word, a place, a cut, a value, waits for a look. A step naming a fixing as a fixing, *a record*, *a state accounting*, *ten unchangeables*, is as it is.
 - **Executed, with the bold in:** the set's check passes; the gathering check finds nothing; and v408chain's own instrument has 441 names from 421, and 170 steps saying a name ahead from 179.
 
+## A number a step's name, a second draw
+
+A partner's saying of 29 November, 16:01, as said: *yes a number in the natural numberings is a same-named same-existing thing in its own 0 1 universe where 0 and 1 are the two other-than-all-others.*
+
+- **The opening draw is in the next version,** brought in by the managing: 135 names in bold, the file one with its prior with its marks away.
+- **A number alone is a step's name: is.** Of the 62 steps with a number as their name, 2 have it entering at their own step, steps 114 and 115, *twelve* and *three*: offered into the next version, two marks of bold apiece, no word altered. 46 are same-named sentences, and 14 have their number after their line of Adding's opening word.
+- **A partner's saying is a note** at Natural Numbers' gathering file, at 5.1's *All twos are one two and all eights one eight; a ten of five with two directions and a ten of couplings among five are one ten.*
+- **Waiting now, with no bold set, 548 steps:** 321 same-named sentences; 149 with their name after their line of Adding's opening word; 18 by their threads alone; 51 with a name that is a word resolved out, or a cycling; and 9 by the ten.
+- **The same-named sentences, weighed with v408chain's instrument.** Of the 321, 152 have their name's own step in bold ahead of them, in that step's own form. With a bold at those 152, v408chain's instrument has its steps saying a name ahead as they are, 170, and its steps with no name fewer; and it has a same-named step's name as that step's own, with no link from it to the step naming it. The draw waits for v408chain's weighing of a same-named step.
+
 ## Its limits
 
 - A name is found by its letters. A name of two or three words, *two self*, *self and other*, *living step*, is a line of Adding's words found in the sentence by their letters.

@@ -1,4 +1,4 @@
-Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's ten sayings word for word with this session's replies in brief
+Incoming · v408natural · 29 November 2026 · this session's transcript pared, a partner's eleven sayings word for word with this session's replies in brief
 
 # The transcript of v408natural, pared
 
@@ -137,3 +137,15 @@ v408natural, pared:
 - Drawn into the next version, offered: Exhibit THIRTY with a name in bold at 135 steps, the step its name enters at. No word is altered.
 - Waiting, a step with its reason: 275 same-named sentences, for the next draw with v408chain's instrument; 153 for a look; 62 numbers; 51 names for a re-saying; and 9 names that are a fixing's word of the ten.
 - The ten as an assuring: the word of *a changing* is a name, and a fixing's word waits for a look.
+
+## Turn 11 · 29 November 2026
+
+A partner:
+
+*yes a number in the natural numberings is a same-named same-existing thing in its own 0 1 universe where 0 and 1 are the two other-than-all-others.*
+
+v408natural, pared:
+
+- A number alone is a step's name: is. Two steps more, 114 and 115, have their number in bold, offered into the next version. 46 number-named steps are same-named sentences, with the same-named draw.
+- A partner's saying is a note at Natural Numbers' 5.1, at its sentence of all twos one two.
+- The same-named sentences wait for v408chain's weighing of a same-named step: with a bold at them its instrument has their name as their own, with no link to the step naming it.
