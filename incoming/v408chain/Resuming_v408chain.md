@@ -47,6 +47,7 @@ No line of both is in the next version. Natural Intelligence's next version open
 ## Askings of a partner yet open, a sentence apiece
 
 1. At the third of the four parity sentences, *Other-than-other-parity is same-existing.*, is the second other-than the same parity turning back, or the other's parity turning, the two then same? Its page: `Math_logic_and_a_set_at_a_right_spiral_step_and_their_earliest_self-welcoming.md`, *Not resolved*.
+   - **A ground found at the closing, with v413lean's tiny sequence:** its spiral of one, +, −, −, +, +, −, −, +, is a right spiral step's parity, and the step's other parity is that parity at its prior moment, executed from ++ at moments 0 to 8. With the two parities as a parity's now and its prior, the two parities same at the third sentence is the parity the same at now and at its prior: same-existing in line 12's own sentence. The other side, the same parity turning back, has no such ground. The asking stays a partner's, with this ground beside it.
 2. Are math and logic given with a set, with no, not, same, two and only, the eleventh place's words of math and logic? Its page: the same, *Given, and explained*.
 
 ## Its opportunities, for a next explorer

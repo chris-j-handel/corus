@@ -185,3 +185,5 @@ The whole of it, executed, at `Math_logic_and_a_set_at_a_right_spiral_step_and_t
 ## At its wrap, of 30 November
 
 The session is closed. Its three pages for the managing are in this folder: `The_value_of_v408chain_at_its_wrap.md`, `Resuming_v408chain.md` and `The_transcript_of_v408chain_pared.md`, with its working document's one copy, `The_window_of_the_opening_as_v408chain_goes_on_with_it.md`. The living register's step table is made again with a longer name ahead of its parts.
+
+- **A ground for the third parity sentence's asking, found after the wrap:** v413lean's spiral of one, +, −, −, +, is a right spiral step's parity, and the step's other parity is that parity at its prior moment. With the two parities as a parity's now and its prior, the two parities same is same-existing in line 12's own sentence. At `Resuming_v408chain.md`, beside the asking.
