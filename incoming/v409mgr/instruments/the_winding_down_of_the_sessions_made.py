@@ -24,6 +24,7 @@ DOCS = {
  'v410euler': [("Euler's formula math explaining", r'math_explaining'), ('Exhibit ONE in Natural Intelligence: a review', r'Exhibit_ONE_in_Natural_Intelligence_a_review')],
  'v412primes': [('The interests in the primes, its newer sheets', r'_sheet_|workbook')],
  'v409mgr': [('The managing table of the living expedition', r'managing_table')],
+ 'v412pvnp': [("Euler's formula math explaining, its tab of the ten, v410euler's", 'incoming/v410euler/Euler_s_universe_ten_between_its_dead_truth_and_its_living_intelligence.md')],   # its mirror at an other session's folder, by v412pvnp's line of 30 November, 11:03
 }
 plain = [r for r in csv.DictReader(open(os.path.join(HERE, '..', 'The_sessions_now_in_plain_words.csv'), encoding='utf-8')) if r['living or prior'] == 'living' and not r['doing now in plain words'].startswith('Joined')]
 lines = json.load(open(COMMENTS, encoding='utf-8'))
@@ -48,7 +49,7 @@ for p in plain:
     whole = pick(r'as_a_partner_gave_it|full_transcript|whole_transcript')
     docs = []
     for title, pat in DOCS.get(s, []):
-        c = pick(pat)
+        c = [pat] if pat.startswith('incoming/') and git('ls-tree', '--name-only', 'origin/main', pat).strip() else ([] if pat.startswith('incoming/') else pick(pat))
         docs.append(f'{title}: ' + (c[0] if c else 'no copy found in the set'))
     notes = pick(r'^The_notes_of_.*for_the_gathering_files')
     placed = ''
