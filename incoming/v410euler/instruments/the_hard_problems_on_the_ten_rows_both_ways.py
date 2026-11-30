@@ -10,6 +10,8 @@ Reads the living files and Exhibit ONE's code from ROOT; writes no file; decides
      numbers, with Euler's piece on its row as the model, and the living side by Exhibit ONE's code. Sorites, a between fixed as
      a cut; Levinthal's paradox, an opening fixed as a place; the aggregation of preferences, a sequencing fixed to one beat; the
      Collatz conjecture, a completing fixed as a last; Simpson's paradox, a two-way fixed to one side.
+  3  The halting problem, a completing fixed as a last, both ways: the diagonal by numbers, and a self applied to itself in
+     Exhibit ONE's code, a turn of four and never a last.
 """
 import cmath, glob, itertools, math, os, re, sys
 
@@ -257,5 +259,29 @@ say(ok_p and place[40][0] == 'A two-way fixing to one side',
     'reversal, the side a choice. What it leaves out: the causal structure that made the counts, which they do not hold. The living side: in two prime '
     'universes in their two-moment turn, at openings tried of 3·5 and 2·7, every me inverts at every moment while the product of any two holds: the parts reverse and their pairs do '
     'not, and both are the code\'s')
+
+# ---- 3 ------------------------------------------------------------------------------------------------------------
+print('3 · The halting problem, both ways')
+diagonal_never = True
+for table in itertools.product((0, 1), repeat=9):                 # every table of 3 programs on 3 inputs: 1 halts, 0 runs on
+    rows_ = [table[3 * i_:3 * i_ + 3] for i_ in range(3)]
+    flip = tuple(1 - rows_[i_][i_] for i_ in range(3))
+    diagonal_never &= flip not in rows_ and all(flip[i_] != rows_[i_][i_] for i_ in range(3))
+self_applied = [('t', 1)]
+seq_ = []
+st = {1: (self_applied, [])}
+for _ in range(16):
+    seq_.append(dict(st[1][0])['t'])
+    st = _17_next_existing(st, {(1, 9): 1})
+ok_h = diagonal_never and seq_[:8] == [1, -1, -1, 1, 1, -1, -1, 1] and all(seq_[k + 4] == seq_[k] for k in range(12))
+ok_h &= statement(6).startswith('Is there a general procedure that, given any program and input, decides whether the program eventually stops?')
+ok_h &= 'No procedure returns on all programs and inputs' in statement(6, 'Unreachability.')
+say(ok_h and place[6][0] == 'A completing fixing as a last',
+    'The halting problem, 6, at a completing fixed as a last: *Is there a general procedure that, given any program and input, decides whether the '
+    'program eventually stops?* Dead truth by numbers: at every one of the 512 tables of three programs on three inputs, the diagonal turned, 1 − '
+    'H(i, i), is no row of its table, differing from row i at input i, as the registry\'s *No procedure returns on all programs and inputs*. '
+    'Euler\'s piece: e^(iπ) on the diagonal, a self-applied flip, which no row matches at its own place: the last the procedure fixes for every run '
+    'cannot include the run that turns it. What it leaves out: the run itself, whose ending is known only by running it. The living side: in Exhibit '
+    'ONE\'s code a self sharing to itself, applied to itself, takes +, −, −, +, a turn of four at every moment tried, never a last')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
