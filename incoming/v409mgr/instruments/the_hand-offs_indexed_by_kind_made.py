@@ -16,14 +16,14 @@ KINDS = [
  ('The plans and next', r'new plan|\bnext\b|continue|resum|goes on|ready to go|to execute'),
  ('Opportunities', r'opportunit'),
  ('Concerns, askings and needs', r'concern|asking|\bneeds?\b'),
- ('Incoherings and what is open', r'incoher|\bopen\b|not done|not met'),
+ ('Incoherings and what is open', r'incoher|\bopen\b|not done|not met|to weigh|four ways'),
  ('To enter by, the current progress, and places', r'enter|begin from|places|land|arriving|in short|for a partner dropping in|progress|^now$|^prior|at a turn|last look|its prior to its break|twentieth turn'),
  ('The value', r'value|\bdone\b|\bfound|things of value|settled'),
  ('The method, its learning and a working set-up', r'method|learning|set-up|\bchecks\b|instruments|executing|workspace|the window'),
  ("Science's side, apart", r'science'),
  ('With the other sessions and the managing', r'other sessions|the sessions|managing|^offers$'),
 ]
-PAGES = r'/(For_the_next|For_a_next|Resuming_|The_value_of_.*_at_its_wrap|A_glance_at_)'
+PAGES = r'/(For_the_next|For_a_next|Resuming_|The_value_of_.*_at_its_wrap|A_glance_at_|Across_the_sessions)'
 plain = [r['session'] for r in csv.DictReader(open(os.path.join(HERE, '..', 'The_sessions_now_in_plain_words.csv'), encoding='utf-8'))
          if r['living or prior'] == 'living' and r['session'] != 'v409mgr' and not r['doing now in plain words'].startswith('Joined')]   # the sessions joined after the winding down have no hand-off
 found = {k: [] for k, _ in KINDS}; other = []; pages = {}
