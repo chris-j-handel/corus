@@ -143,31 +143,37 @@ def main():
             own[n] = [b for b in own[n] if first.get(b) == n]
     pats = {b: pattern(b) for b in first}
     prior, ahead, nxt = {}, {}, {n: set() for n, _, _ in steps}
+    longest = sorted(first, key=lambda b: -len(b))              # the longest name first: a name's parts are its own
     for n, part, s in steps:
-        text = plain(s)
+        covered = plain(s)
         p, a = set(), []
-        for b, k in first.items():
+        for b in longest:
+            if not pats[b].search(covered):
+                continue
+            covered = pats[b].sub(' ', covered)
+            k = first[b]
             if k == n or b in own[n]:
                 continue
-            if pats[b].search(text):
-                if k < n:
-                    p.add(k)
-                    nxt[k].add(n)
-                else:
-                    a.append((b, k))
+            if k < n:
+                p.add(k)
+                nxt[k].add(n)
+            else:
+                a.append((b, k))
         prior[n], ahead[n] = sorted(p), sorted(a, key=lambda x: x[1])
 
     if '--sentence' in args:                                    # a sentence by the living register's names
         s = args[args.index('--sentence') + 1]
-        text = plain(s)
         by = {k: st for k, _, st in steps}
-        hits = sorted(((first[b], b) for b in first if pats[b].search(text)), key=lambda x: (x[0], -len(x[1])))
+        covered, hits = plain(s), []
+        for b in sorted(first, key=lambda b: -len(b)):          # the longest name first: a name's parts are its own
+            if pats[b].search(covered):
+                hits.append((first[b], b))
+                covered = pats[b].sub(' ', covered)
+        hits.sort()
         print('  ' + s)
         print('   its prior links in the living register, a name with its step:')
-        covered = text
         for k, b in hits:
             print(f'      {b}, {k}: ' + re.sub(r'\*+', '', by[k])[:150])
-            covered = pats[b].sub(' ', covered)
         rest = [w for w in re.findall(r"[a-z0-9][a-z0-9'’-]*", covered)
                 if w not in {'a', 'an', 'the', 'is', 'are', 'of', 'and', 'or', 'as', 'by', 'with', 'from', 'to', 'its', 'their', 'in', 'on', 'both', 'all', 'this', 'at'}]
         print('   its words no living step names: ' + (', '.join(dict.fromkeys(rest)) or 'none'))
