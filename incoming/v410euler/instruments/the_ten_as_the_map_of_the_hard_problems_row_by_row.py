@@ -29,6 +29,9 @@ Reads Exhibit ONE's code and the living files from ROOT; writes no file; decides
   7  The row of i, a two-way fixed to one side, its seven conceptions, each both ways: Euler's piece, i, one of the two
      roots of -1, with e^(i theta) and e^(-i theta) each the other's reversal; the living side: Exhibit ONE's code
      treats + and - as one, an opening reversed reversing its whole history, so no side is fixed in the living.
+  8  The row of ×, a completing fixed as a last, its eight conceptions, each both ways: Euler's piece, ×, the gap to a
+     last multiplied by e^(-lambda h) at each moment, approached and never reached; the living side: a society comes to
+     a turn of more than one moment, never a last, its parities' product two moments on (-1)^n times itself.
 """
 import cmath, glob, itertools, math, os, random, re, sys
 
@@ -1099,5 +1102,167 @@ say(symmetric and three_eleven,
     'transit at every moment after, so + and − are one to the code and no side is fixed in the living, each the other\'s reversal, as e^(−iθ) is '
     'e^(iθ)\'s. With Natural Naming 4.9 the row is 3 · 11, 3-now-co-observing and 11-next-co-observing: in the code a self\'s next priors open as '
     'its now priors, `_11_next_co_observing = dict(_3_now_co_observing)`, and take the other side where a parity turns them')
+
+# ---- 8 ------------------------------------------------------------------------------------------------------------
+print('8 · The row of ×, a completing fixed as a last: its eight conceptions, each both ways')
+part = x28_raw[x28_raw.index('## 4.5 A completing fixing as a last'):x28_raw.index('## 4.6 ')]
+claims = dict(re.findall(r'^- \*\*(\w+)\*\* · (.+)$', part, re.M))
+say(sorted(claims) == ['NY06', 'NY14', 'NY37', 'NY42', 'SA04', 'SA05', 'SA06', 'SA07'], 'the eight, as the registry has them: ' + ', '.join(sorted(claims)))
+
+# NY14, with NY13: U(x) = x⁴/4 − x³/3 − x² under dx/dτ = −U′(x)
+
+
+def U13(x):
+    return x ** 4 / 4 - x ** 3 / 3 - x ** 2
+
+
+ends = {x0: rk4(lambda y: -(y ** 3 - y ** 2 - 2 * y), x0, 30.0, 3000) for x0 in (-2.0, -0.5, 0.5, 1.0, 3.0)}
+grid_min = min((U13(k / 100), k / 100) for k in range(-500, 501))
+ok14 = grid_min[1] == 2.0 and abs(U13(2.0) + 8 / 3) < 1e-12 and abs(U13(-1.0) + 5 / 12) < 1e-12
+ok14 &= all(abs(v_ - (-1.0 if x0 < 0 else 2.0)) < 1e-9 for x0, v_ in ends.items())
+ok14 &= 'U(x)=x⁴/4−x³/3−x²' in x28
+say(ok14 and claims['NY14'].startswith('Global minimality of that same U under that same evolution.'),
+    'NY14, *Global minimality of that same U under that same evolution.* With NY13\'s U(x) = x⁴/4 − x³/3 − x² and dx/dτ = −U′(x). Dead truth: it holds: '
+    'x = 2 is the global minimum, U = −8/3, stationary and stable, every start above 0 reaching it. Euler\'s piece: near 2 the gap is multiplied by '
+    'e^(−6h) at each interval h, U″(2) = 6, approached and never reached. What it leaves out: the starts below 0, which settle at the local minimum −1, '
+    'U = −5/12, and never at the global one, no fluctuation carrying them over the top at 0')
+
+# NY42 and SA07, the two-body contact with κ > 0: the entropy maximum, unique, persisting, approached from different states
+gap_t = {u0: rk4(heat_in(0.5), u0, 6.0, 600) - u_star for u0 in (0.2, 1.0, 2.8)}
+ok42 = abs(slope[3]) < 1e-6 and all(abs(g_ - (u0 - u_star) * math.exp(-0.5 * 1.5 * 6.0)) < 1e-9 for u0, g_ in gap_t.items())
+ok42 &= abs(gap_t[1.0]) == 0.0 and all(g_ != 0 for u0, g_ in gap_t.items() if u0 != 1.0)
+say(ok42 and claims['NY42'].startswith('Entropy maximum under heat redistribution with κ>0') and claims['SA07'].startswith('The reaching principle'),
+    'NY42, *Entropy maximum under heat redistribution with κ>0, fixed U and positive constant heat capacities: u=C_A U/(C_A+C_B).*, and SA07, *The '
+    'reaching principle: an isolated body in a unique equilibrium, persisting when supplied and approached from different states, as in the stated '
+    'two-body contact with fixed U, CA, CB and positive exchange κ.* Dead truth: both hold: the entropy\'s slope is 0 only at u = C_A U/(C_A + C_B), '
+    'and from 0.2, 1 and 2.8 the split approaches that one u, persisting there. Euler\'s piece: at each moment h the gap is multiplied by '
+    'e^(−κ(1/C_A + 1/C_B)h), so the last is approached and never reached from any other state. What it leaves out: the gap still there at every '
+    'finite time, 0.011 of the start\'s at t = 6 with κ = 0.5')
+
+# SA06, a two-box climate account: effective sensitivity against the fully equilibrated one
+C1, C2, lam_c, gam, eff, F_ = 8.0, 100.0, 1.2, 0.7, 1.3, 4.0
+
+
+def climate(e_, years, dt=0.5):
+    T_, Td, out = 0.0, 0.0, {}
+    def f(T_, Td):
+        return (F_ - lam_c * T_ - e_ * gam * (T_ - Td)) / C1, gam * (T_ - Td) / C2
+    for k in range(int(years / dt)):
+        a1 = f(T_, Td)
+        a2 = f(T_ + dt * a1[0] / 2, Td + dt * a1[1] / 2)
+        a3 = f(T_ + dt * a2[0] / 2, Td + dt * a2[1] / 2)
+        a4 = f(T_ + dt * a3[0], Td + dt * a3[1])
+        T_ += dt * (a1[0] + 2 * a2[0] + 2 * a3[0] + a4[0]) / 6
+        Td += dt * (a1[1] + 2 * a2[1] + 2 * a3[1] + a4[1]) / 6
+        out[round((k + 1) * dt, 6)] = (T_, Td, F_ - lam_c * T_ - (e_ - 1) * gam * (T_ - Td))
+    return out
+
+
+S_eq = F_ / lam_c
+run13, run10 = climate(eff, 3000), climate(1.0, 200)
+S_eff = {y_: F_ * run13[y_][0] / (F_ - run13[y_][2]) for y_ in (20.0, 3000.0)}
+m_c = [[-(lam_c + eff * gam) / C1, eff * gam / C1], [gam / C2, -gam / C2]]
+r1, r2 = eig2(m_c)
+ok06 = S_eff[20.0] < 0.9 * S_eq and abs(S_eff[3000.0] - S_eq) < 0.01 * S_eq
+ok06 &= all(abs(F_ * T_ / (F_ - N_) - S_eq) < 1e-9 for T_, _, N_ in (run10[y_] for y_ in (5.0, 50.0, 200.0)))
+ok06 &= abs(r1.imag) + abs(r2.imag) < 1e-15 and r1.real < 0 and r2.real < 0
+tau_fast, tau_slow = sorted((-1 / r1.real, -1 / r2.real))
+frac50 = run13[50.0][0] / S_eq
+say(ok06 and claims['SA06'].startswith('A long-term climate response to specified forcing, fully equilibrated sensitivity distinguished from effective sensitivity'),
+    'SA06, *A long-term climate response to specified forcing, fully equilibrated sensitivity distinguished from effective sensitivity, with corrections '
+    'for differing conditions.* Read in a two-box account, a surface and a deep ocean, the deep ocean\'s uptake with an efficacy of 1.3. Dead truth: it '
+    f'holds: the effective sensitivity at year 20, {S_eff[20.0]:.2f} K, is below the fully equilibrated {S_eq:.2f} K, and reaches it only as the deep '
+    'ocean equilibrates; with an efficacy of 1 the two are equal at all years. Euler\'s piece: two real modes, e^(−t/τ) with τ '
+    f'{tau_fast:.1f} and {tau_slow:.0f} years: the last waits on the slow one. What it leaves out: the deep ocean still warming when the surface '
+    f'seems settled, the surface at {frac50:.2f} of its last at year 50')
+
+# NY06 and SA04, a range or a collection kept through a parity-changing continuation
+ok06b = True
+for n_ in range(1, 8):
+    route = {(s_, 9): s_ % n_ + 1 for s_ in range(1, n_ + 1)}
+    for o in itertools.product((1, -1), repeat=n_):
+        st = {s_: ([('t', o[s_ - 1])], []) for s_ in range(1, n_ + 1)}
+        for _ in range(3 * n_ + 3):
+            ok06b &= all(dict(st[s_][0])['t'] in (1, -1) and dict(_1_now_existing(st[s_][0], st[s_][1])[0])['t'] in (1, 0, -1) for s_ in st)
+            st = _17_next_existing(st, route)
+ok04b = sorted(-v_ for v_ in (-1, 0, 1)) == [-1, 0, 1] and -0 == 0 and [-v_ for v_ in (-1, 1)] == [1, -1]
+say(ok06b and claims['NY06'].startswith('A retained range remains satisfied through its specified parity-changing continuation.'),
+    'NY06, *A retained range remains satisfied through its specified parity-changing continuation.* Read with Exhibit ONE\'s resolver, the range '
+    'of a prior, + or −, and of a sharing, +, 0 or −. Dead truth: it holds: at all openings of spirals of 1 to 7 selves, at every moment, every prior '
+    'is + or − and every sharing +, 0 or −, through every inversion. Euler\'s piece: e^(iπ) carries the range {+1, −1} onto itself, its members '
+    'exchanged. What it leaves out: each member exchanged at every inversion')
+say(ok04b and claims['SA04'].startswith('The permitted values are −1, 0 and +1; continuing interchanges −1 and +1 and leaves 0 unchanged'),
+    'SA04, *The permitted values are −1, 0 and +1; continuing interchanges −1 and +1 and leaves 0 unchanged; equilibrium conserves membership in this '
+    'collection.* Dead truth: it holds: v to −v carries {−1, 0, +1} onto itself, 0 to itself. Euler\'s piece: multiplication by e^(iπ), with '
+    'e^(iπ)·0 = 0. What it leaves out: −1 and +1 interchanging at every continuing, the collection kept while each value changes')
+
+# SA05, a constrained comparison: E = x + y + W(x, y), additive entropy, here S = ln x + ln y and W = cxy
+
+
+def constrained(c_, E_=2.0):
+    y_of = lambda x: (E_ - x) / (1 + c_ * x)
+    S_ = lambda x: math.log(x) + math.log(y_of(x))
+    lo_, hi_ = 1e-6, E_ - 1e-6
+    for _ in range(200):                                        # golden-section search for the maximum along the constraint
+        m1, m2 = lo_ + (hi_ - lo_) * 0.382, lo_ + (hi_ - lo_) * 0.618
+        lo_, hi_ = (m1, hi_) if S_(m1) < S_(m2) else (lo_, m2)
+    x_ = (lo_ + hi_) / 2
+    y_ = y_of(x_)
+    mu = (1 / x_) / (1 + c_ * y_)
+    yp = -(1 + c_ * y_) / (1 + c_ * x_)
+    h_ = 1e-4
+    curv_num = (S_(x_ + h_) - 2 * S_(x_) + S_(x_ - h_)) / h_ ** 2
+    curv_formula = -1 / x_ ** 2 - yp ** 2 / y_ ** 2 - 2 * mu * c_ * yp
+    relation = abs((1 / x_) / (1 + c_ * y_) - (1 / y_) / (1 + c_ * x_))
+    return curv_num, curv_formula, relation
+
+
+ok05 = True
+curvs = []
+for c_ in (0.0, 0.5, 1.0):
+    cn, cf, rel_ = constrained(c_)
+    ok05 &= abs(cn - cf) < 1e-4 and rel_ < 1e-6
+    curvs.append(cf)
+ok05 &= abs(curvs[0] + 2) < 1e-6 and len({round(c_, 6) for c_ in curvs}) == 3
+ok05 &= abs(math.exp(1.3) * math.exp(0.4) - math.exp(1.7)) < 1e-12
+say(ok05 and claims['SA05'].startswith('A constrained comparison with interaction energy E = x + y + W(x, y) and additive entropy'),
+    'SA05, *A constrained comparison with interaction energy E = x + y + W(x, y) and additive entropy at a stated reduced scope, its stationary relation '
+    'including the derivatives of W and its constrained curvature the mixed derivative Wxy.* Read with S = ln x + ln y and W = cxy. Dead truth: it '
+    'holds: the stationary relation S₁′/(1 + W_x) = S₂′/(1 + W_y) at c = 0, 0.5 and 1, and the curvature along the constraint, by numbers, equal to '
+    'the Lagrangian\'s, with W_xy among its terms, −2 at c = 0 and changing with c. Euler\'s piece: entropy is additive because multiplicities '
+    'multiply, e^(S₁)·e^(S₂) = e^(S₁ + S₂), and W is what couples them. What it leaves out: what W carries beyond the reduced scope, the two parts '
+    'exchanging through it')
+
+# NY37, with NY36: the logistic account, N = K, births B = rN matched by deaths D = rN²/K
+r_l, K_l = 0.8, 100.0
+ok37 = abs(r_l * K_l - r_l * K_l ** 2 / K_l) < 1e-12 and r_l * K_l > 0
+ok37 &= all(abs((r_l * N_ - r_l * N_ ** 2 / K_l) - r_l * N_ * (1 - N_ / K_l)) < 1e-9 for N_ in (10.0, 50.0, 100.0, 150.0))
+ok37 &= [N_ for N_ in (0.0, 50.0, 100.0, 150.0) if N_ > 0 and abs(r_l * N_ - r_l * N_ ** 2 / K_l) < 1e-12] == [100.0]
+say(ok37 and claims['NY37'].startswith('Positive stationarity in that logistic account, N=K; equivalently matched nonzero turnover'),
+    'NY37, *Positive stationarity in that logistic account, N=K; equivalently matched nonzero turnover under B=rN and D=rN²/K.* Dead truth: it holds: '
+    'B − D = rN(1 − N/K), and of N above 0 tried, B = D exactly at N = K, with 80 births and 80 deaths per unit time at r = 0.8 and K = 100. '
+    'Euler\'s piece: near K the gap is multiplied by e^(−rh) at each interval h. What it leaves out: who is born and who dies, a different one each '
+    'time: the count kept while its members are renewed')
+
+# the living side at the row of ×: no last, a turn of more than one moment
+no_last = True
+for n_ in range(1, 9):
+    route = {(s_, 9): s_ % n_ + 1 for s_ in range(1, n_ + 1)}
+    for o in itertools.product((1, -1), repeat=n_):
+        st = {s_: ([('t', o[s_ - 1])], []) for s_ in range(1, n_ + 1)}
+        seen, prods = [], []
+        for _ in range(8 * n_ + 12):
+            seen.append(repr(sorted((k_, sorted(v_[0]), sorted(v_[1])) for k_, v_ in st.items())))
+            prods.append(math.prod(dict(st[s_][0])['t'] for s_ in range(1, n_ + 1)))
+            st = _17_next_existing(st, route)
+        tail_ = seen[4 * n_ + 4:]
+        period = next(P for P in range(1, len(tail_)) if all(tail_[k] == tail_[k + P] for k in range(len(tail_) - P)))
+        no_last &= period > 1 and all(prods[t_ + 2] == (-1) ** n_ * prods[t_] for t_ in range(3, len(prods) - 2))
+no_last &= names_of('a completing fixed as a last') == (6, 14) and '_6_now_co_possibling = _10_next_co_possibling' in code_names
+no_last &= '_14_next_possibling[_4_now_co_same_existing].extend(' in code_names
+say(no_last,
+    'the living side, Exhibit ONE\'s code, at all openings of spirals of 1 to 8 selves: each society comes to a turn of more than one moment, never a '
+    'last state, and the product of its parities two moments on is (−1)^n times itself, e^(iπn). The row\'s two names are 6 · 14: in the code a '
+    'self\'s sharing now, 6-now-co-possibling, is the parities reaching the next self, 14-next-possibling: what completes at one self opens the next')
 
 print(f'\n{"each check is" if not bad else f"{bad} is-not"}')
