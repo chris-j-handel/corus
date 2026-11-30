@@ -49,7 +49,7 @@
 - It exhausts same-scale stable form non-living.
 - Plants stable form light into living same-scale organism food.
 - There is no higher or lower other than prime 37 scale self or society living.
-- The other-than of two right spiraling cones is one hand running two opposite ways, not a mirror.
+- The other-than of two right spiraling cones is one hand in two opposite ways, not a mirror.
 - DNA's two strands are a three cycling of two orthogonal other-thans at a time.
 - Five other-thans each side resolve two forward next other-thans.
 - The two forward next other-thans are a bi-folding's two 8-ups, each now name to its next, all other proposed moves inverted.
