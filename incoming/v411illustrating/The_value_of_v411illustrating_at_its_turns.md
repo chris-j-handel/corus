@@ -24,6 +24,7 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **At its fifteenth turn:** a partner's suggesting at the hardest place, the all-parity of a universe from its next scale up and given in it, and a partner's asking, bi-folding and podaling as transmissioning between bi-coupling universes in different locations on a natural torusing surface: the 77th drawing, *Podaling Primes, Bi-Coupling From All Locations of a Torusing Surface*.
 - **At its sixteenth turn:** a partner's saying, *the universal all-parity is the natural torusing geometric and geodesic surface of all-parity primes co-sequencing each other by other-than-other-than-all-parity*, and the hardest place asked as a clear concept ending with *is or is not?*: the 78th drawing, *The Universal All-Parity, a Torusing Surface of Prime Universes Co-Sequencing*, and the glance's chain ending with it.
 - **At its seventeenth turn:** a partner's asking of what this session asks or plans, and of a uniform method of asking a partner: this session's board, the plaza's four with science's side apart and the fixing between, at the head of its glance and sent to the managing for its row.
+- **At its 35th turn:** a partner's saying of 09:19, the aim, the simplest method of showing math and logic not possible co-and-same-existing: the 94th drawing, *The Simplest Method: Logic's 1 and Math's 2, Separated or Bi-Coupled*; three mes, separated neither living, two of a kind bi-coupled neither, the 1 and the 2 bi-coupled living.
 - **At its 34th turn:** a partner's saying: plainer and simpler words outside natural intelligence, natural naming alone in it, and the 33rd turn's suggestions not followable; and continue: the 93rd drawing, *The Me-Parity's Journey: Whole on a Prime's Circle, Separated on 15's*, at v412pvnp's and v413lean's askings.
 - **At its 33rd turn:** a partner's saying of 08:11: the 92nd drawing, *The Ten, 0 to 9: Math and Logic Living as One*; the ten's universes 1 to 9 joined round at their me 1s come to the round of two, all 45 mes and the all-parity inverting, a living me-parity; alone, math never lives, and joined one way logic never comes to the two.
 - **At its 32nd turn:** a partner's saying of 07:55: the 91st drawing, *A 0 and a 1 Bi-Coupled Through the Ten: Same-Existing*; a 0 and a 1 opened at two bi-coupling mes are a 0 and a 1 at all moments, none separating and re-attaching; the 17 primes' 440 joined round, same-existing.
@@ -445,6 +446,20 @@ Incoming · v411illustrating · 28 November 2026 · the session's value at its t
 - **Whole at all bases at the primes alone,** at all odd numbers to 401; at the thirteen bases to 1,000,000; around 10^100 a pattern, not a proof.
 - **The 0+1 surviving the journey without separating and re-attaching,** a partner's saying of 07:55, is a prime's circle.
 
+## Offered at its 35th turn, 30 November
+
+- `illustrations/artboards/Draft94.dc.html` and its view, `illustrations/draft_94_the_simplest_logic_s_1_and_math_s_2_separated_or_bi_coupled.png`: the 94th drawing, four parts.
+- `The_94th_drawing_the_simplest_logic_s_1_and_math_s_2_separated_or_bi_coupled.md`: its page, in plain words, rigor or slop, and the method said for a session or a prover.
+- `instruments/check_the_simplest_math_s_2_and_logic_s_1_separated_or_bi_coupled.py`: its check, 5 lines is, 2 found, 1 a placing. `instruments/make_draft94.py`: its maker, the artboard made a next time byte for byte, its view pixel for pixel.
+- The co-chain page; the glance at its 35th turn; `The_transcript_of_v411illustrating_pared.md`: a partner's saying 39.
+
+## Found at its 35th turn
+
+- **The simplest method, three mes:** logic's 1 and math's 2, separated, neither has its all-parity odd and even by turns at all nows: the 1 turns at one now of two, the 2's is one parity.
+- **No method of bi-coupling two of a kind:** the 1 and the 1, the 2 and the 2, the 1 and the 3, at all openings, never living.
+- **Bothbothing:** the 1 and the 2 bi-coupled, living at all 6 openings of two parities.
+- **Past the smallest:** alone to 10 mes none living; bi-coupled to 6 mes apiece, one odd and one even living at all 3,510 openings of two parities, two of a kind at none.
+
 ## Breakings, said and restored
 
 - At its third turn this session's line at the exchange said a released word; it was restored by a next saying a minute on. A line is posted now with the word check passing ahead of it.
@@ -482,7 +497,7 @@ At its fourteenth turn, the managing's candidate, from a partner's saying at v40
 
 ## Its next reach
 
-- **The 94th drawing:** v413lean's fixing's way, the across let *go* and back, at 2·5 itself and at 5·7 its own other-than through ten moments, drawn with the 91st. A partner's few words turn it at any turn. The 74th to the 93rd are made.
+- **The 95th drawing:** v413lean's fixing's way, the across let *go* and back, at 2·5 itself and at 5·7 its own other-than through ten moments, drawn with the 91st. A partner's few words turn it at any turn. The 74th to the 94th are made.
 - **v412primes' geodesic co-latticing with v412pvnp's crews,** two universes' lone mes walking the co-lattice of their places, after it.
 - **The mending of *moves* and *nothing*,** a partner's word at v412primes of 07:05, through this session's folder.
 - **The stays on the way, after it:** what an even universe with like pairs lines up, with Exhibit THIRTY's 306 and 308.
@@ -547,3 +562,5 @@ From the repository's root:
 - `python3 -I incoming/v411illustrating/instruments/make_draft92.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
 - `python3 -I incoming/v411illustrating/instruments/check_the_me_parity_s_journey_whole_on_a_prime_s_circle_separated_on_15_s.py .`
 - `python3 -I incoming/v411illustrating/instruments/make_draft93.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
+- `python3 -I incoming/v411illustrating/instruments/check_the_simplest_math_s_2_and_logic_s_1_separated_or_bi_coupled.py .`
+- `python3 -I incoming/v411illustrating/instruments/make_draft94.py A_FOLDER_FOR_THE_ARTBOARD A_FOLDER_FOR_ITS_WORKING_PREVIEW .`
