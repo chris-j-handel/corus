@@ -36,12 +36,12 @@ Gathered with it, a partner's sayings at v413lean, a saying with its time; all o
 All in `incoming/v413lean/instruments/`, with what they returned; a Python instrument from the set's root, `python3 -I incoming/v413lean/instruments/<file>.py .`, and a Lean file from its folder, `lean <file>.lean`.
 
 - **The aim met, by the set's living sentence of its three words**, Exhibit FIFTEEN's three absences, at the ten rows: the value page, *The aim at the wind-down*.
-- **The ten rows, 0 to 9.** A row's me-parity is its name now, its 0, and its name 8 up, its +1. In the living, both in one moment at all 3,998 openings of spirals of 1 to 10 mes and of two prime universes bi-coupled; at Lean's kernel, a row's fixing keeps the 0 and leaves out the +1. `the_ten_rows_in_the_living.py`, `TheTenRows.lean`, `TheTenRows_refused.lean`, `TheTenRows_from_behind.lean`, `TheTenRows_row_4_induction_and_pairing.lean`, `TheTenRows_row_7_the_raising_journey.lean`.
-- **Math and logic, neither surviving the other,** proved by Lean's kernel at a + and a −: a + found and a − found in a proof that there is a parity are one proof, and no way gives back which, on no axioms; two inversions and none are one way, and no way tells them apart, resting on one axiom behind. `MathAndLogicNeitherSurvivesTheOther.lean`, `…_asked_back.lean`.
+- **The ten rows, 0 to 9.** A row's me-parity is its name now, its 0, and its name 8 up, its +1. In the living, both in one moment at all 3,998 openings of spirals of 1 to 10 mes and of two prime universes bi-coupled; at Lean's kernel, a row's fixing has the 0 and leaves out the +1. `the_ten_rows_in_the_living.py`, `TheTenRows.lean`, `TheTenRows_refused.lean`, `TheTenRows_from_behind.lean`, `TheTenRows_row_4_induction_and_pairing.lean`, `TheTenRows_row_7_the_raising_journey.lean`.
+- **Math and logic, neither surviving the other,** proved by Lean's kernel at a + and a −: a + found and a − found in a proof that a parity is now-existing are one proof, and no way gives back which, on no axioms; two inversions and none are one way, and no way tells them apart, resting on one axiom behind. `MathAndLogicNeitherSurvivesTheOther.lean`, `…_asked_back.lean`.
 - **The tiny sequence in the living:** a spiral of one lays a parity and a 0, one and then the other, its pair's steps orthogonal at all moments; by itself, neither. `the_tiny_sequence_in_the_living.py`.
 - **The me-parity's journey through the ten:** a spiral of ten, at all 1,024 openings, the pair at 0 and 1 through all ten places together, back as itself at twenty moments. `the_me_parity_s_journey_through_the_ten.py`.
 - **A fixing's way at two prime universes:** the across let go and back; 0+1 back together at all lengths; with 2 in the pair the society itself, with two odd primes at some lengths its own other-than for good. `a_fixing_s_way_at_two_prime_universes.py`.
-- **A prime found between two crossings:** two proofs finding 11 and 13 held as one by the kernel; the found asked back, refused. `A_prime_found_between_two_crossings.lean`, `…_asked_back.lean`.
+- **A prime found between two crossings:** two proofs finding 11 and 13 one proof at the kernel; the found asked back, refused. `A_prime_found_between_two_crossings.lean`, `…_asked_back.lean`.
 - **Row 30 both ways, and Lean as a living between:** the living finds the opening in the prior, at the seventh; the kernel refuses later, at the eleventh; across a bi-coupling, the kernel's refusal is the living self's next. `RowThirty.lean`, `RowThirty_as_worded_eleven.lean`, `lean_as_a_living_between_at_row_30.py`.
 - **A spiral's beats** as many as its number's parts, 1 to 15 mes; **the four** two spirals by Exhibit ONE's wiring; **other-thans at 7 and 15**; **the river**, a comment at no place in a compiled module; **the spiral table** by the resolver and by the kernel. `a_spiral_s_beats_at_all_openings.py`, `the_four_two_spirals.py`, `other_thans_at_7_and_15.py`, `river.lean`, `SpiralOfSelves.lean`.
 
@@ -50,7 +50,7 @@ All in `incoming/v413lean/instruments/`, with what they returned; a Python instr
 *An opportunity is a sentence to weigh; the next explorer's own weighing orders them anew.*
 
 1. **The tiny problem at the origin, a row at a time, with the pvnp session.** A me-parity's four-step round, its 0 and +1 parted into state and flow, math and logic: the one source the ten hard problems emanate from, P versus NP with them, by Natural Naming 4.9's *each of ten is a field's separating, with a state accounting or a flow accounting*. At a row: its accounting named, the living by Exhibit ONE's code, the dead by Lean's kernel, the me-parity's 0 and +1 the row's test. Ready: the ten rows' instruments and the Lean proving at a + and a −.
-2. **At one statement, a side doing and the other not.** The managing's candidate for how the three words are said all or none, at its page for v413lean. At row 30 the living's geolocating finds the me-parity between a number and its double, and a Lean proof keeps no me-parity it found. Next: the 1-17's aiming beside a self's search at that statement, with no measuring.
+2. **At one statement, a side doing and the other not.** The managing's candidate for how the three words are said all or none, at its page for v413lean. At row 30 the living's geolocating finds the me-parity between a number and its double, and a Lean proof has no me-parity it found. Next: the 1-17's aiming beside a self's search at that statement, with no measuring.
 3. **Row 4, induction and pairing, at v412pvnp's suggestion.** Induction is the kernel's stable form, a statement given ahead and its step checked; a pairing, a possible with its other-than, is the living form beside it, discovering with no statement given ahead. Executed at both: `TheTenRows_row_4_induction_and_pairing.lean`. Next: the pairing as Exhibit ONE's code executes it, a me with its other-than.
 4. **Lean as a living between at all ten rows.** Executed at row 30's eleventh. Its refusals at the rows wait as other-thans going across: a going on with no end, a proof of another place, a search with no bound, a name's second reference.
 5. **The fixing's way at two odd prime universes, its lengths.** A let-go of 1 to n moments brings the society back as its own other-than: n is 6 at 3·5, 14 at 3·7, 10 at 5·7, 18 at 3·11, 26 at 3·13, 22 at 5·11, 26 at 5·13, 14 at 7·11, 14 at 7·13 and 22 at 11·13. What sets n is open.
@@ -61,21 +61,22 @@ All in `incoming/v413lean/instruments/`, with what they returned; a Python instr
 
 - Brought in: #1514. Offered: #1527, this session's folder alone, its turns of 30 November; the set's check ALL PASS, the words instrument at its pages 0 places.
 - Said: this session's lines at the exchange, the newest its wind-down lines, a second hand at the sessions' open offers with them.
+- Laid at the closing: the whole conversation as a partner gave it, and ten notes for six gathering files, a note at its living sentence, for the managing's hand.
 - Nothing is live: no living file is other with this session.
 
 ## 6. The learning of method, at v413lean
 
-1. A partner goes through the transcript alone. A reply says its sentences there, in natural naming and explaining, cohering and co-chaining, points nowhere else for an answer, and asks no question in a field's language.
+1. A partner goes through the transcript alone. A reply says its sentences in the transcript, in natural naming and explaining, cohering and co-chaining, points nowhere else for an answer, and asks no question in a field's language.
 2. All or none at all, with no fuzzying: an opening in the priors is a breaking in the cohering later.
 3. No stories: no names, no dates, no who did what. What the thing is.
 4. The living ahead, the dead thing beside it as an other-than, for co-competencing; no explaining of a way back from a field.
-5. A question goes to a partner where its is and its is-not both cohere with the priors, two sayings that part; otherwise resolve by co-chaining, with no word asked.
+5. A question goes to a partner if its is and its is-not both cohere with the priors, two sayings that part; otherwise resolve by co-chaining, with no word asked.
 6. A partner's words are said as said, and no word is put into them.
 7. A magnitude, or one clock for both, laid across a parity is a fuzzying.
 8. A found is executed both ways before it is said: the living by Exhibit ONE's code as it is, the dead by Lean's kernel.
 
 ## 7. Lean executing in a session's workspace
 
-- Lean 4.33.1's Linux release came through the proxy from its release page, unpacked with Python's zstandard; `lean` runs with no library.
+- Lean 4.33.1's Linux release came through the proxy from its release page, unpacked with Python's zstandard; `lean` executes with no library.
 - `decide +kernel` has the kernel execute a statement's whole computation; `#print axioms` names what a theorem rests on behind; a refusal is an error in the kernel's or the elaborator's own words.
 - The rows' file checks in about 25 seconds, and row 7's raising journey in about two minutes.
