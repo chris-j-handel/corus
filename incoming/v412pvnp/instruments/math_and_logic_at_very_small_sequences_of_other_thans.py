@@ -125,7 +125,8 @@ for k in range(1, 9):
 say("found" if ok else "is-not",
     f"A society of same-existing selves goes on with both: at Exhibit ONE's spirals of 1 to 8 selves, all 2^k openings of + "
     f"and - give 2^k nows, one apiece, at moments 1, 2, 5 and 12: a now accounts for its opening and loses none of it. "
-    f"Going on, all openings' parities come again at one moment, 2k at an even k and 2k + 1 at an odd, "
+    f"Going on, at one moment, a next, the selves of all openings are at their opening's parities, their prior as it "
+    f"was: 2k at an even k and 2k + 1 at an odd, "
     f"{', '.join(f'{rounds[k]}' for k in range(1, 9))} at 1 to 8 selves: from any now before it, going on to that moment "
     f"discovers its opening, prior, now, next, with no search.")
 

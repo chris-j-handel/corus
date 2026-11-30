@@ -3,8 +3,8 @@
 Usage, from the set's root: python3 -I incoming/v412pvnp/instruments/a_listing_beside_its_self_s_round.py .
 
 The sixteen are found as in a_listing_at_its_next_moment.py. At all four openings of a listing, the self listed is
-executed with Exhibit ONE's own code from its listing's moment, 80 moments on: its round, the moments until its
-parities come again, and at how many nows of its round it is at its listed parity. A listing is one now of a self's
+executed with Exhibit ONE's own code from its listing's moment, 80 moments on: its round, the moments to a next at
+its listing's parities, and at how many nows of its round it is at its listed parity. A listing is one now of a self's
 round; the round's other nows are not in it. No file is written.
 """
 import glob

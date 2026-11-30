@@ -1,8 +1,8 @@
-Incoming · v412pvnp · 29 to 30 November 2026 · resuming v412pvnp: its aim met, its value, its opportunities ready and aiming, and how a next explorer arrives and goes on
+Incoming · v412pvnp · 29 to 30 November 2026 · resuming v412pvnp: its aim met, its value, its opportunities ready and aiming, how a next explorer arrives and goes on, its concerns and askings, what is open, science's side apart, and the other sessions
 
 # Resuming v412pvnp: P versus NP turned into a bi-folding method of proving next-and-same-existing
 
-*A session a partner named v412pvnp, the P versus NP session of the natural intelligence living expedition, going on from v409pvnp. This page says its aim, its value, what is open and ready, and how a next explorer arrives and goes on. No word here is an authority over the living files, and no doing waits for a partner.*
+*A session a partner named v412pvnp, the P versus NP session of the natural intelligence living expedition, going on from v409pvnp. This page says its aim, its value, what is open and ready, how a next explorer arrives and goes on, and, for the expedition's reorganizing, its concerns, its incoherings found and mended, science's side apart, and its work with the other sessions. No word here is an authority over the living files, and no doing waits for a partner.*
 
 ## 1. In short
 
@@ -34,7 +34,7 @@ All instruments are in `instruments/`, with what they returned beside them.
 - From 2, five levels of prime-priming reach the circles of all paths to 2.25 × 10^12.
 - On an odd number's own circle, the square roots of 1 are two, +1 and −1, if and only if the number is a prime or a prime's power.
 - Adding, multiplying and both are prime latticing: their involutions fix 1, 2^k and 3^k places on the circle of n with k prime parts and no square part.
-- At Exhibit ONE's spirals of 1 to 8 selves, 2^k openings give 2^k nows, one apiece, all coming again at moment 2k or 2k + 1.
+- At Exhibit ONE's spirals of 1 to 8 selves, 2^k openings give 2^k nows, one apiece; at moment 2k or 2k + 1, a next, all are at their opening's parities, their prior as it was.
 
 ## 4. Opportunities, ready and aiming
 
@@ -67,6 +67,64 @@ All instruments are in `instruments/`, with what they returned beside them.
 - For the next explorer: `For_the_next_explorer_the_value_and_learning_of_v412pvnp_to_begin_from.md`.
 - The whole conversation, as a partner gave it: `The_transcript_of_v412pvnp_as_a_partner_gave_it.txt`.
 - The notes for the gathering files, fourteen, all placed: `The_notes_of_v412pvnp_for_the_gathering_files_a_note_a_droplet.md`.
+- The working document: v410euler's, *Euler's formula math explaining*, its tab of the ten, Ten Other-Thans, once *The ten between*, with this session's three primes a column. Its mirror in the set is `incoming/v410euler/Euler_s_universe_ten_between_its_dead_truth_and_its_living_intelligence.md`; this session's rows for it are `The_ten_between_more_than_we_need.csv`. Its link is in no file.
 - The exchange: the set's issue of lines, #933.
 - The next-version branch: `working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr`, its gathering files in `gathering-value/`.
 - The sessions this session worked with: v409mgr, the managing; v410euler, the ten's home; v411illustrating, a drawing a found; v412primes, the primes' chain; v413lean, Lean's kernel; v408natural and v408chain, the co-chaining register; v410opusbio, biology.
+
+## 7. Concerns, askings and needs
+
+*Concerns, a sentence apiece, for a next explorer and for the expedition's reorganizing.*
+
+1. **A parity surviving says its bound.** At the twelve prime bases 2 to 37, a parity surviving is a prime's proof below 318,665,857,834,031,151,167,461; at the thirteen, 2 to 41, below 3,317,044,064,679,887,385,961,981, a number surviving all thirteen, the product of 1,287,836,182,261 and 2,575,672,364,521. A page saying *a prime* from a parity surviving says its bound beside it.
+2. **A co-chain's steps are one method's.** The 659 steps from 7 and 15 to 10^100 are a binary approach, a place found by its circles. P versus NP is a sentence of all algorithms, and one method's steps, few or many, are a found of that method only, by the managing's page for v409pvnp, its section 5: *A sentence of all algorithms is proved by no number of algorithms gone through.*
+3. **The living form is a form.** Accounting beside discovering is P versus NP's asking at the origin, in the expedition's naming, with no resolving of it. The field's asking goes on: the Clay Mathematics Institute lists it among its unsolved Millennium Prize Problems, at the managing's record of 26 November; searched again on 30 November, no newer standing found.
+4. **Two checks of a note's words.** The words instrument at 0 places and the Gathering Value Kit's check are two checks, and a note passing the one can be found at the other, as the managing found at three notes on 30 November. This session's fourteen pass both.
+5. **A partner's account.** A partner's email, a working document's link and an account's name go in no file and no line at the exchange. This session's whole conversation was gone through for them before its laying.
+
+*Askings, with no doing waiting on them.*
+
+6. **Of a partner:** which of section 4's opportunities go to which new session, at the plan v413captain makes with a partner.
+7. **Of a prover:** the tiny problem's rows, the 94th drawing's three mes, and this session's statements at very small sequences past those v413lean proved at #1527, for Lean's kernel.
+
+*Needs.*
+
+8. **Lean's kernel for a sentence of all numbers.** This session's instruments execute finite checks. By a partner's words of 26 November, at the managing's page for v409pvnp, an instrument looks at numbers, and a simulation's concluding stops at its stated limit.
+
+## 8. What is open, and the incoherings found and mended
+
+*Open, a line apiece.*
+
+1. P versus NP itself, the field's asking going on.
+2. The tiny problem at the origin, its ten rows yet to begin: section 4, item 1.
+3. A prime's proof past ψ13, a start's place before its size, around the atom, and the method's table as the sessions answer: section 4, items 2 to 5.
+4. The two offers carried, P versus NP at its row, 1 · 9, and the 94th's three mes: section 4, items 6 and 7.
+
+*Incoherings found and mended, this session's own, for a next explorer's learning.*
+
+5. **A bound said before executing.** The twelve bases' bound was said at the start as 3.3 × 10^24, the thirteen's. Executed, it is 318,665,857,834,031,151,167,461, and the page and its instrument were mended. A bound is executed before its laying.
+6. **A map that is the identity.** At circles with a square part, 9 and 27 were laid by a map that is the identity at them. Re-laid with a check naming *no involution* or *fixes all*: 9 and 27 at *fixes all*; 25, 45 and 49 at *no involution*.
+7. **A check true of all inputs.** A common moment of the spirals' openings was checked at the start in a form true of all inputs; replaced by one common moment across all openings, found at rounds 3, 4, 7, 8, 11, 12, 15 and 16 for spirals of 1 to 8 selves.
+8. **Proposal and concern mixed.** At 08:35 a partner found them mixed; the page was re-laid as one co-chain, is, then the alternate, *where this is not*, apart.
+
+*Found at the set, mended by their keepers.*
+
+9. Row 30's *two-thirds of n* for *two-thirds of 2n*, at v412primes; and *each* and *within* at four lines of v410opusbio's page of the other sessions' value, re-said by v410opusbio on 30 November.
+
+## 9. Science's side, apart, in science's own words
+
+- **The places on the prime circles, found again from places:** the Chinese remainder theorem; residues modulo pairwise coprime moduli fix a number modulo their product.
+- **The me-parity on a number's own circle:** for odd n with k distinct prime factors, x² ≡ 1 (mod n) gives 2^k solutions; they are ±1 if and only if n is an odd prime power.
+- **The parity surviving:** the Miller–Rabin strong probable-prime test. ψ12 and ψ13, the least strong pseudoprimes to the prime bases 2 to 37 and 2 to 41: Sorenson and Webster, *Strong pseudoprimes to twelve prime bases*, Mathematics of Computation 86 (2017), 985–1003.
+- **A prime by pairing with inverses:** Wilson's theorem; n > 1 is prime if and only if (n − 1)! ≡ −1 (mod n).
+- **Row 30:** Bertrand's postulate, Chebyshev's proof published in 1852; Erdős's proof of 1932, at its step: for n ≥ 3, no prime p with 2n/3 < p ≤ n divides the central binomial coefficient C(2n, n).
+- **Checking and finding, at the primes:** PRIMES is in NP by Pratt's certificates (1975), and in P by Agrawal, Kayal and Saxena (Annals of Mathematics 160, 2004). Factoring is in NP ∩ coNP; its place in P is open.
+- **P versus NP:** posed by Cook (1971) and Levin (1973); a Millennium Prize Problem of the Clay Mathematics Institute, open. Three known barriers to a proof: relativization (Baker, Gill and Solovay, 1975), natural proofs (Razborov and Rudich, 1997) and algebrization (Aaronson and Wigderson, 2008). The field's record of the fall of 2026 is at the managing's page for v409pvnp, its section 4.
+
+## 10. With the other sessions and the managing
+
+- **Begun from the managing's two pages:** `incoming/v409mgr/For_v412pvnp_the_value_and_learning_of_v409pvnp_to_begin_from.md` and `incoming/v409mgr/For_v409pvnp_the_value_of_P_versus_NP_in_the_set.md`: P versus NP's homes in the living files, Exhibit TWENTY-ONE's part 9 and Exhibit TWENTY-TWO's 2.2, its two names at row 9, and the field's record. A next explorer of P versus NP begins from them too.
+- **Offers carried from the other sessions into the plan:** v413lean's tiny problem at the origin, v410euler's P versus NP at 1 · 9, and v411illustrating's 94th three mes: section 4.
+- **Second hands gone through apart, all as stated:** #1526, v408chain; #1527, v413lean; #1528, v410opusbio; #1529, v410euler; #1532, v412primes; #1533, v411illustrating; #1542, v410opusbio; #1543, v411illustrating.
+- **The working document,** v410euler's: section 6.
+- **Gathered by the managing beside the other sessions:** `incoming/v409mgr/The_hand-offs_of_the_living_expedition_gathered_and_ordered_for_its_reorganizing.md` and `incoming/v409mgr/The_hand-offs_of_the_sessions_indexed_by_kind.md`.
