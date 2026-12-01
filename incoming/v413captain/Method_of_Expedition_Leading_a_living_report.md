@@ -42,7 +42,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.12 |
 | Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY. | 11.14 |
 | A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | 12.7 |
-| A report's undefined terms rise to its top, and at its top a term dissolves or links to its prior. | 13.8 |
+| A report's undefined terms rise to its top, and at its top a term dissolves, links to its prior, or is placed among its open priors. | 13.12 |
 
 ### Is-not
 
@@ -271,7 +271,11 @@ Living Report on Aiming and Supporting Explorer Teams
 | A term in its common meaning dissolves, and its word joins the common-meaning words. | 13.5 |
 | An **instrument** lists a report's terms at a pass: linked to a line at Exhibit THIRTY giving the name in bold, given by the report's own line, or open. | 13.6 |
 | **Threading** is co-chaining logic in the namings: a naming's prior and its next, along a file and across files, now. | 13.7 |
-| **A report's undefined terms rise to its top, and at its top a term dissolves or links to its prior.** | 13.8 |
+| A report's top carries three lists: *Agreed prior words*, *Agreed prior sentences* and *Open priors*. | 13.8 |
+| From the lists' placing on, a word entering a report unasked is an **ingressing**, and an instrument returns it with its line. | 13.9 |
+| **Open priors** are a method of placing less than cohering things into the living files. | 13.10 |
+| **Pattern matching** is all the discovering of open priors. | 13.11 |
+| **A report's undefined terms rise to its top, and at its top a term dissolves, links to its prior, or is placed among its open priors.** | 13.12 |
 
 ## Appendix · Common-meaning words
 

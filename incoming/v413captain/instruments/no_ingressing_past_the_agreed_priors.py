@@ -13,9 +13,11 @@ The three lists' names are in italics, as names; a bold name is read too.
 
 The words a report uses without defining are walked at the rules of
 v413bothbothing's rigorize_a_file_top_to_bottom.py, its walk loaded from its
-folder and not executed apart. A word used without defining and not among the
-agreed prior words at the top is an ingressing, returned with its line: from
-the lists' placing on, no word enters a report unagreed.
+folder and not executed apart. A word used without defining, not among the
+agreed prior words and not placed among the open priors at the top, is an
+ingressing, returned with its line: from the lists' placing on, no word enters a
+report unasked. Open priors are a method of placing less than cohering things
+into a living file, and pattern matching is their discovering.
 
 With no list at the top and THIRTY given, the instrument prints the three lists
 to place there: the linked words and the words in their common meaning agreed,
@@ -76,13 +78,19 @@ def main():
     if agreed is not None:
         def at(w):
             return w in agreed or any(f in agreed for f in groups.get(w, [w]))
-        ingressing = sorted(((w, ln) for w, ln in priors.items() if not at(w)), key=lambda x: key(x[1]))
+        m = re.search(r'^\*{1,2}Open priors:\*{1,2}\s*(.*)$', text, flags=re.M)
+        placed = set()
+        if m:
+            for part in m.group(1).split(';'):
+                w = part.split(',')[0].strip().strip('.').lower()
+                if w and w != 'none':
+                    placed.add(w)
+        ingressing = sorted(((w, ln) for w, ln in priors.items() if not at(w) and w not in placed), key=lambda x: key(x[1]))
         print(f'agreed prior words at its top: {len(agreed)}')
+        print(f'open priors placed at its top: {len(placed)}' + (': ' + ', '.join(sorted(placed)) if placed else ''))
         print(f'ingressing: {len(ingressing)}')
         for w, ln in ingressing:
             print(f'  {w}\t{ln}')
-        m = re.search(r'^\*{1,2}Open priors:\*{1,2}\s*(.*)$', text, flags=re.M)
-        print(f'open priors at its top: {m.group(1).strip() if m else "no list"}')
         return
     if not thirty:
         print('no list at its top, and no Exhibit THIRTY given to make one')
