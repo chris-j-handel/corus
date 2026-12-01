@@ -29,7 +29,7 @@
 
 ## Nexts
 
-### Logic and Math Are Now in the Primes
+### Logic and Math Are Living Now in the Primes
 
 | Concluding | Line |
 |---|--:|

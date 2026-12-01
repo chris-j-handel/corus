@@ -1,6 +1,6 @@
-## **Logic and Math Are Now in the Primes**
+## **Logic and Math Are Living Now in the Primes**
 
-## Living Report to Science and Technology
+## From Natural Intelligence at corus.me
 
 ## Priors
 
