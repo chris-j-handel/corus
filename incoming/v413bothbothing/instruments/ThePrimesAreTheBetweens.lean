@@ -247,10 +247,30 @@ theorem the_next_prime_is_the_between_past_one_before_all_others (q n : Nat) (hn
   have := only_itself_arrives_at_a_prime r s hr hs.1 hsr
   omega
 
-/-- **A prime is both:** a between of all before it, and an arriving at every count of it after. -/
+/-- **A prime is both:** before it, a between of all before it, no number past 1 arriving at it; after it,
+at every scale it is not of, an arriving at one place in p alone, the fractal step. Rigorized at v414primes's
+suggesting of 1 December: its prior second part, p arriving at every count of it, is of all numbers; the
+fractal step is a prime's own, as the theorem after this one decides. -/
 theorem a_prime_is_both (p : Nat) (hp : Prime p) :
-    (∀ q, 2 ≤ q → q < p → p % q ≠ 0) ∧ (∀ k, (p * k) % p = 0) :=
-  ⟨hp.2, fun k => Nat.mul_mod_right p k⟩
+    (∀ q, 2 ≤ q → q < p → p % q ≠ 0) ∧
+    (∀ m b, m % p ≠ 0 → (∃ j, j < p ∧ (b + m * j) % p = 0) ∧
+      (∀ i j, i < p → j < p → (b + m * i) % p = 0 → (b + m * j) % p = 0 → i = j)) :=
+  ⟨hp.2, fun m b hm => the_fractal_step m p b hp hm⟩
+
+/-- **The fractal step is a prime's own.** At a number n past 1 and not a prime, a scale it is not of meets
+it at no place: a number d past 1 before n arrives at n, and along the scale d from 1, 1 + d j, n arrives
+at no place, since d would arrive at 1. -/
+theorem only_a_prime_meets_every_scale_it_is_not_of (n : Nat) (hn : 2 ≤ n) (hnp : ¬ Prime n) :
+    ∃ m b, m % n ≠ 0 ∧ ∀ j, (b + m * j) % n ≠ 0 := by
+  have hd : ∃ d, d < n ∧ (2 ≤ d ∧ n % d = 0) :=
+    Decidable.byContradiction fun hno => hnp ⟨hn, fun d h2 hlt h0 => hno ⟨d, hlt, h2, h0⟩⟩
+  obtain ⟨d, hlt, h2, h0⟩ := hd
+  refine ⟨d, 1, by rw [Nat.mod_eq_of_lt hlt]; omega, fun j hj => ?_⟩
+  have h3 : d ∣ 1 + d * j := Nat.dvd_trans (Nat.dvd_of_mod_eq_zero h0) (Nat.dvd_of_mod_eq_zero hj)
+  rw [Nat.add_comm] at h3
+  have h4 : d ∣ 1 := (Nat.dvd_add_right (Nat.dvd_mul_right d j)).mp h3
+  have := Nat.le_of_dvd (by omega) h4
+  omega
 
 /-! ## Unrelationing -/
 
@@ -453,6 +473,7 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
 #print axioms betweens_carry_betweens
 #print axioms a_prime_arrives_at_every_number_past_one
 #print axioms a_prime_is_both
+#print axioms only_a_prime_meets_every_scale_it_is_not_of
 #print axioms a_next_and_its_prior_are_unrelated
 #print axioms two_primes_are_unrelated
 #print axioms neither_of_two_primes_arrives_at_the_other
