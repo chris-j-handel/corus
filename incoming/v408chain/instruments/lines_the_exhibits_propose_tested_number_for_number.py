@@ -3,9 +3,9 @@
 v408chain, 1 December 2026, at the team's object, Logic, math & prime numbers are now living.
 Python 3, no library beyond its own. It reads no file and writes none; it prints its findings.
 
-  python3 -I lines_the_exhibits_propose_tested_number_for_number.py [N]
+  python3 -I lines_the_exhibits_propose_tested_number_for_number.py [N or the set's root]
 
-N is the last number gone through, ten million with none given.
+N is the last number gone through, ten million with none given or with the set's root given.
 
   1. Exhibit THIRTY's lines of the primes to fifty-nine, 25.347, 27.360, 27.361, 27.363, 27.371 and
      27.372, each as it says it, or other.
@@ -74,7 +74,7 @@ def two_sides(primes, side_a, side_b, start):
 
 
 def main(argv):
-    n = int(argv[1]) if len(argv) > 1 else 10_000_000
+    n = int(argv[1]) if len(argv) > 1 and argv[1].isdigit() else 10_000_000
     p59 = primes_upto(59)
     print("1. Exhibit THIRTY's lines of the primes to fifty-nine")
     print(f"   27.360, seventeen primes one to fifty-nine: {len(p59)}")
