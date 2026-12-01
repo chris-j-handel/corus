@@ -1,14 +1,10 @@
-Incoming · v413captain · 1 December 2026, 05:11 on, a partner's clock · *Method of Expedition Leading*, a living report on aiming and supporting explorer teams, for all the sessions' do-no-harm commenting
-
 # Method of Expedition Leading
 
 Living Report on Aiming and Supporting Explorer Teams
 
-*No word here has authority. Its window, a doc of the same title, is among the artifacts a session reaches; its link is in no file.*
+## Priors
 
-**Prior · From Exhibit THIRTY**
-
-| Concluding at Exhibit THIRTY | Aiming number |
+| Concluding | Line |
 |---|--:|
 | *A same-existing-society of selves living with natural intelligence and social moral competency is a natural intelligence network.* | 4.53 |
 | *A living file is a non-living same-existing set of words, selves co-intelligencing with it.* | 4.64 |
@@ -20,33 +16,43 @@ Living Report on Aiming and Supporting Explorer Teams
 | *With an expedition's scale sessions are looping three ways: along, each session's going along next session's prior; outward and back, a session's going along coming back as a sharing through an other same-existing-society; and across, parallel sessions' goings along meeting with one sharing, agreeing or 0.* | 36.677 |
 | *Across prior, now and next, one moment at a time, it is-or-is-not cohering: tri-bi-co-momentarying, method of cohering with nature.* | 36.691 |
 
-**Now · Decided: Leading from the Next Version**
+## Nows
+
+### Is
 
 | Concluding | Line |
 |---|--:|
-| 1. A living report reaches out from a named part and section of one living file, and comes back to it. | 1.2 |
-| 2. A living report with no session carrying it rests whole at its section. | 1.5 |
-| 3. No table and no report is made of living reports. | 1.7 |
-| 4. A living file has its next version waiting. | 2.1 |
-| 5. An explorer works from the next version, and the public has the now version. | 2.2 |
-| 6. A sentence bothboth resolves directly into the next version. | 2.6 |
-| 7. No living file is live with a new version while method is worked. | 2.9 |
-| 8. A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | 5.13 |
-| 9. All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.8 |
-| 10. Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY. | 11.14 |
-| 11. A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | 12.7 |
+| A living report reaches out from a named part and section of one living file, and comes back to it. | 1.2 |
+| A living report with no session carrying it rests whole at its section. | 1.5 |
+| A living file has its next version waiting. | 2.1 |
+| An explorer works from the next version, and the public has the now version. | 2.2 |
+| A sentence bothboth resolves directly into the next version. | 2.6 |
+| A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | 5.13 |
+| All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.12 |
+| Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY. | 11.14 |
+| A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | 12.7 |
 
-**Next · Aimings**
+### Is-not
 
-| Aiming | Sections |
+| Concluding | Line |
 |---|--:|
-| All living reports' priors carry their aiming numbers at Exhibit THIRTY. | 11 |
-| Exhibit TWENTY-FOUR's next version in the one pattern, a section at a pass. | 7 |
-| A partner's turn receives what is done, and questions whole on their own. | 5 |
-| The game rests at Exhibit FOURTEEN for a partner's launching word. | 10 |
-| A living report on prime numberings, the model of a next version's priors, a Lean exhibit attached. | 11 |
+| No table and no report is made of living reports. | 1.7 |
+| No living file is live with a new version while method is worked. | 2.9 |
+| A living report carries no narrative. | 7.7 |
 
-Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, in its next version.
+## Nexts
+
+### *The living report on prime numberings*
+
+| Concluding | Line |
+|---|--:|
+| A living report on prime numberings is the model of a next version's priors: the field's math-science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
+
+### *Live Expedition Game with Discovery Prize-Sharing*
+
+| Concluding | Line |
+|---|--:|
+| The game rests at Exhibit FOURTEEN, its imaginable extensions, and Natural Biology at Exhibit SEVENTEEN. | 10.2 |
 
 ## 0 · Leading
 
@@ -169,9 +175,13 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | A line is one sentence, its new name in bold. | 7.3 |
 | A line's number is at its right side: part and line. | 7.4 |
 | A section's concluding line is all in bold. | 7.5 |
-| A file's top carries its **decided**: its concluding lines numbered, with their lines at the right side. | 7.6 |
-| The pattern enters the next versions, a file at a time, and the now versions stay as they are. | 7.7 |
-| **All living sentences have one pattern: a line, a bold value, its number at the right side.** | 7.8 |
+| A file's top carries its **priors**, **nows** and **nexts**: a table apiece of Concluding and Line, and of Possibling and Line for its possiblings. | 7.6 |
+| A living report carries no **narrative**. | 7.7 |
+| A number has one name, its **line**. | 7.8 |
+| The method is **sparse**: clean, clear, consistent, visible and open, and a presenter adds no varying to it for interest. | 7.9 |
+| The method's names are **plurals**: priors, nows and nexts. | 7.10 |
+| The pattern enters the next versions, a file at a time, and the now versions stay as they are. | 7.11 |
+| **All living sentences have one pattern: a line, a bold value, its number at the right side.** | 7.12 |
 
 ## 8 · From launching to closing
 
@@ -217,12 +227,12 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | At *Exhibit THIRTY*, the bothboth of the whole expedition proves itself living and same-existing. | 11.6 |
 | All concludings podal out of Exhibit THIRTY and back into it. | 11.7 |
 | Exhibit THIRTY is the source of all priors: at all living files, all living reports and all the set's other files. | 11.8 |
-| A prior carries its **aiming number**, its part and step at Exhibit THIRTY, as 4.53. | 11.9 |
-| A file's top has three parts: its **prior**, from Exhibit THIRTY with aiming numbers; its **now**, its decided concludings; and its **next**, its aimings and living reports. | 11.10 |
-| A file's **now** is in three: now is, now is-not, and possiblings, its lines whose is or is-not is still open. | 11.11 |
+| A prior carries its **line** at Exhibit THIRTY, as 4.53. | 11.9 |
+| A file's top has three parts: its **priors**, from Exhibit THIRTY with their lines; its **nows**, is, is-not and possiblings; and its **nexts**, a living report apiece. | 11.10 |
+| A file's **nows** are in three: is, is-not and possiblings, its lines whose is or is-not is still open. | 11.11 |
 | A living report can open from **other priors**, and anyone can follow its chain back to Exhibit THIRTY. | 11.12 |
 | A living report on **prime numberings** is the model of a next version's priors: the field's math-science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
-| **Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY.** | 11.14 |
+| **Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY.** | 11.14 |
 
 ## 12 · Suggestings, living a while
 
@@ -257,6 +267,5 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | Lean | a proof assistant, a program checking proofs by a small kernel of rules |
 | artifact | a finished record, behind the now and next of the work |
 | prior | a sentence a file opens from, received from Exhibit THIRTY |
-| aiming number | a prior's part and step at Exhibit THIRTY, as 4.53: part 4, step 53 |
 | the between | what lies between the working sessions, their place of observing one another: the exchange and the objects' comments |
 | suggesting | a word offered to a session or an object, to use or to leave |
