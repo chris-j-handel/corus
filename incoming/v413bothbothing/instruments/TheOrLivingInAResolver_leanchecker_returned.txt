@@ -1,2 +1,0 @@
-leanchecker --fresh TheOrLivingInAResolver   (Lean 4.33.1's own replay of the declarations through the kernel, a second hand)
-exit 0
