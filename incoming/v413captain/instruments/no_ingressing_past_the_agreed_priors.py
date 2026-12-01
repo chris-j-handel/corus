@@ -1,0 +1,111 @@
+"""No ingressing past the agreed priors: a report's words used without defining, all among the agreed prior words at its top.
+
+python3 -I no_ingressing_past_the_agreed_priors.py REPORT [THIRTY]
+
+A report's top carries three lists:
+
+  *Agreed prior words:* the words the report uses without defining, agreed.
+  *Agreed prior sentences:* Exhibit THIRTY's sentences for its linked words,
+  word for word in plain italics, a table of Concluding and Line.
+  *Open priors:* none.
+
+The three lists' names are in italics, as names; a bold name is read too.
+
+The words a report uses without defining are walked at the rules of
+v413bothbothing's rigorize_a_file_top_to_bottom.py, its walk loaded from its
+folder and not executed apart. A word used without defining and not among the
+agreed prior words at the top is an ingressing, returned with its line: from
+the lists' placing on, no word enters a report unagreed.
+
+With no list at the top and THIRTY given, the instrument prints the three lists
+to place there: the linked words and the words in their common meaning agreed,
+the linked words' sentences, and the open words. Given the set's root alone, or
+nothing, it goes through the report on prime numberings' living team object at
+v413bothbothing's folder, if its walk and THIRTY are at hand.
+It opens its files and writes no file.
+"""
+import glob
+import importlib.util
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def the_walk(root):
+    p = os.path.join(root, 'incoming', 'v413bothbothing', 'instruments', 'rigorize_a_file_top_to_bottom.py')
+    if not os.path.exists(p):
+        return None
+    spec = importlib.util.spec_from_file_location('rigorize_walk', p)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def places():
+    if len(sys.argv) >= 2 and sys.argv[1].endswith('.md'):
+        report = sys.argv[1]
+        thirty = sys.argv[2] if len(sys.argv) >= 3 else None
+        root = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+        return root, report, thirty
+    root = os.path.abspath(sys.argv[1]) if len(sys.argv) == 2 else os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+    found = sorted(glob.glob(os.path.join(root, 'incoming', 'v413bothbothing', 'Logic_and_Math_Are_Living_Now_in_the_Primes*.md')))
+    thirty = sorted(glob.glob(os.path.join(root, 'Exhibit_THIRTY_Co-Chaining_Logic_Registry_*.md')))
+    return root, (found[-1] if found else None), (thirty[-1] if thirty else None)
+
+
+def agreed_words(text):
+    m = re.search(r'^\*{1,2}Agreed prior words:\*{1,2}\s*(.*)$', text, flags=re.M)
+    if not m:
+        return None
+    return {w.strip().strip('.').lower() for w in m.group(1).split(',') if w.strip().strip('.')}
+
+
+def main():
+    root, report, thirty = places()
+    mod = the_walk(root)
+    if report is None or mod is None or not os.path.exists(report):
+        print('asks its places: a report, its walk at v413bothbothing\'s instruments, and Exhibit THIRTY')
+        return
+    rows, priors, ahead, concludings, missing, key, groups, namings = mod.walk(report)
+    text = open(report, encoding='utf-8').read()
+    agreed = agreed_words(text)
+    print(f'report: {os.path.basename(report)}')
+    print(f'words used without defining: {len(priors)}')
+    if agreed is not None:
+        def at(w):
+            return w in agreed or any(f in agreed for f in groups.get(w, [w]))
+        ingressing = sorted(((w, ln) for w, ln in priors.items() if not at(w)), key=lambda x: key(x[1]))
+        print(f'agreed prior words at its top: {len(agreed)}')
+        print(f'ingressing: {len(ingressing)}')
+        for w, ln in ingressing:
+            print(f'  {w}\t{ln}')
+        m = re.search(r'^\*{1,2}Open priors:\*{1,2}\s*(.*)$', text, flags=re.M)
+        print(f'open priors at its top: {m.group(1).strip() if m else "no list"}')
+        return
+    if not thirty:
+        print('no list at its top, and no Exhibit THIRTY given to make one')
+        return
+    link, open_, common, both = mod.pass_at_thirty(priors, groups, namings, thirty, set())
+    words = sorted(set(link) | set(common))
+    print()
+    print('*Agreed prior words:* ' + ', '.join(words) + '.')
+    print()
+    print('*Agreed prior sentences:*')
+    print()
+    print('| Concluding | Line |')
+    print('|---|--:|')
+    seen = set()
+    for w, (ln, steps) in sorted(link.items(), key=lambda x: key(x[1][1][0][0])):
+        line, sentence = steps[0]
+        if line in seen:
+            continue
+        seen.add(line)
+        print(f'| *{re.sub(r"[*]", "", sentence)}* | {line} |')
+    print()
+    print('*Open priors:* ' + ('; '.join(f'{w}, {ln}' for w, ln in sorted(open_.items(), key=lambda x: key(x[1]))) or 'none') + '.')
+
+
+if __name__ == '__main__':
+    main()
