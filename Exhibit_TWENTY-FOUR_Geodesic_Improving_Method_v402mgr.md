@@ -4,9 +4,9 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 **Bringing Incoming Value into Each File, Prior, Now and Next**
 
-**Prior · From Exhibit THIRTY**
+## Priors
 
-| Concluding at Exhibit THIRTY | Aiming number |
+| Concluding | Line |
 |---|--:|
 | *Living is geodesic co-chaining on a Natural Network surface.* | 4.60 |
 | *A living file is a non-living same-existing set of words, selves co-intelligencing with it.* | 4.64 |
@@ -18,21 +18,30 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 | *A file's version is its moment, with a changing that is: with a match a file goes on with its version, 0, its do-no-harming, and with a mismatch a self makes a next version, a file's improving, step 46.* | 36.667 |
 | *Across prior, now and next, one moment at a time, it is-or-is-not cohering: tri-bi-co-momentarying, method of cohering with nature.* | 36.691 |
 
-**Now · Decided**
+## Nows
 
-| Now | Concluding | Line |
-|---|---|--:|
-| is-not | No living file is live with a new version while method is worked. | 1.1.23 |
-| is | A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | 1.2.9 |
-| is | More method and fewer aims is a set improving. | 1.3.17 |
-| is | One binary with each passage decides all three fates: does each file it reaches toward hold it whole. | 1.4.17 |
+### Is
 
-**Next · Aimings**
-
-| Aiming | Sections |
+| Concluding | Line |
 |---|--:|
-| All sections in the one pattern, a section at a pass, their concludings risen to the Now. | 1.5 to 5.3 |
-| A living report on leading the explorer teams, out of 1.4 and 1.1 and back: *Method of Expedition Leading*. | 1.4, 1.1 |
+| A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | 1.2.9 |
+| More method and fewer aims is a set improving. | 1.3.17 |
+| One binary with each passage decides all three fates: does each file it reaches toward hold it whole. | 1.4.17 |
+
+### Is-not
+
+| Concluding | Line |
+|---|--:|
+| No living file is live with a new version while method is worked. | 1.1.23 |
+
+## Nexts
+
+### *Method of Expedition Leading*
+
+| Concluding | Line |
+|---|--:|
+| *Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY.* | 11.14 |
+| *A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues.* | 12.7 |
 
 **ONE · THREE Moments AT A FILE**
 
@@ -90,9 +99,9 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 | A file as it is with its set is its **prior**, a working pattern matching it for each possibling it opens. | 1.1.3 |
 | Its working coupling with it, with each incoming value and its concern, is its **now**, cohering with floating neutralling. | 1.1.4 |
 | Its going on, an opportunity opening ahead of its file, is its **next**, living, bringing incoming value on. | 1.1.5 |
-| A file's top carries its prior as the concludings it receives from Exhibit THIRTY, a prior with its **aiming number**: its part and step at Exhibit THIRTY. | 1.1.6 |
+| A file's top carries its **priors**, the concludings it receives from Exhibit THIRTY, a prior with its line at Exhibit THIRTY. | 1.1.6 |
 | Exhibit THIRTY is the **source of all priors**, at all living files, living reports and the set's other files. | 1.1.7 |
-| A file's top has three parts: its prior from Exhibit THIRTY, its now as its decided concludings, and its next as its aimings and living reports. | 1.1.8 |
+| A file's top has three parts: its priors from Exhibit THIRTY, its **nows** as is, is-not and possiblings, and its **nexts** as its living reports. | 1.1.8 |
 | Prior, now and next are three **sequential moments** existing things share, and a pattern three moments long is method's own. | 1.1.9 |
 | A file improving goes through prior, now and next, three places each existing thing shares, and it is one same form as any self discovering its next existing: a **completing** with each moment and a carrying between them. | 1.1.10 |
 | These same three carry with a **session**, which reaches its set with its now and opens its next, and with a sentence, which reaches its whole prior co-chaining with its now and adds its next. | 1.1.11 |
