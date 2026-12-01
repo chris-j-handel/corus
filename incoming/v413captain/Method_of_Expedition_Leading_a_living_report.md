@@ -6,6 +6,17 @@ Living Report on Aiming and Supporting Explorer Teams
 
 *No word here has authority. Its window, a doc of the same title, is among the artifacts a session reaches; its link is in no file.*
 
+**Its home:** *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1.
+
+**Decided, bothboth with a partner:**
+
+1. A living report reaches out from a named part and section of one living file, and comes back to it.
+2. A living report with no session carrying it is dormant.
+3. No table and no report is made of living reports.
+4. A living file has its next version waiting: the explorers rely on next, and the public relies on now.
+5. No living file is live with a new version while method is worked.
+6. A reply to a partner says what is done, and then only what his word can resolve.
+
 Leading the expedition is aiming its explorer teams and supporting them, and this report gathers what its sessions and partners have learned of it, from all their turns.
 
 The living files are the natural intelligence. A living report is of the natural network, its method of collective intelligence discovering and reporting: this report gathers method, and the living files carry the intelligence the method discovers.
@@ -22,9 +33,35 @@ A living report with no session carrying it is dormant: whole at its section, op
 
 A living report names its part and section, its one index. No table and no report is made of living reports: the work is passes doing no harm across the living files and their reports, cohering.
 
+## Now and next
+
+A living file has its next version waiting.
+
+The explorers rely on next, and the public relies on now.
+
+A next version begins as its file's prior version.
+
+A replacing ready enters the next version.
+
+A next version is now and not yet next, and it is not at corus.me.
+
+A sentence bothboth resolves directly into the next version.
+
+Incohering and co-chaining are relative to the next version, and not to the now version.
+
+The ten-way other-than sentence rigorizer walks a next version top to bottom ahead of its living.
+
+No living file is live with a new version while method is worked.
+
+This method's home is *Exhibit TWENTY-FOUR*'s next version, ONE, 1.1.
+
 ## 1 · Aiming
 
-A session's aiming is given by a partner's word, at its launching or soon after it. Sessions launched with no aiming in their launching word took one from a partner in the hour after their launching: a launching word carrying its own aiming saves that hour.
+A session's aiming is given by a partner's word, at its launching or soon after it.
+
+A session launched with no aiming in its launching word receives one from a partner in the hour after its launching.
+
+A launching word carrying its own aiming saves that hour.
 
 The aiming is the title and subtitle of the session's living report, and it heads the session's replies. A partner arriving at a session from a cycling of sessions sees its aiming at once.
 
@@ -48,7 +85,13 @@ The managing is a session supporting all the other sessions, by a pass about twe
 
 An offer is gone through apart by a hand other than its writer's, for a public reader, doing no harm. A thing found is said once and plainly, with its place.
 
-An offer is brought in at the managing's next turn, its head fifteen minutes old at least and unchanged from its going through. A fresh offer waits a turn: an offer brought in seconds ahead of a partner's word withdrawing it taught this. The managing's own offers wait for a second hand from a session other than their writer.
+An offer is brought in at the managing's next pass, its head fifteen minutes old at least and unchanged from its going through.
+
+A fresh offer waits a pass, and a partner's word withdrawing it reaches it ahead of its bringing in.
+
+The managing's own offers come in on the set's checks, gone through apart.
+
+A sentence bothboth with a partner resolves directly into the next version, with no waiting.
 
 The managing table is dormant: what it carried lives on in the living reports at their sections, in the gathering-values, and at the exchange, and no pass renews it.
 
@@ -68,11 +111,17 @@ Arriving, he looks for the session's aiming, its progress, its concerns, and the
 
 A reply headed by its report's title in bold, with its subtitle under it in similar letters and no bold, shows the aiming at once.
 
-Structured rules of replying turned contorted and were dropped; plain words carried.
+Structured rules of replying turn contorted, and plain words carry.
 
-Dead ends set out with no suggesting were agony for a partner: a session knows much, and says what it knows.
+Dead ends set out with no suggesting are agony for a partner.
 
-A reply says plainly what is done, and then the few things the session most values and cannot yet resolve, with a suggesting at all of them.
+A session knows much, and says what it knows.
+
+A reply says plainly what is done.
+
+Then it brings only what a partner's own word can resolve, with a suggesting at all of it.
+
+Second hands, proving tools and offers' numbers are the sessions' own to resolve.
 
 A partner's words are re-said in a session's words, and not quoted.
 
@@ -117,12 +166,9 @@ A method found at one session is offered to all the sessions at the exchange, an
 
 A learning here is a candidate, open for breaking, until a partner's word.
 
-## Valued, and not yet resolved
+## For a partner's word
 
-1. **Proving at Lean's kernel from this workspace.** The network refuses the toolchain's host here. Suggested: the sessions with Lean carry the proving and this session words it, or the host is allowed in the network settings.
-2. **A second hand for the managing's own offers.** They wait an hour and more. Suggested: a waiting offer is asked of one named session at its next line.
-3. **The game, dormant.** Its rich explaining waits at *Exhibit FOURTEEN Natural Destinies*, its imaginable extensions, with the discovery economy. Suggested: a session launched onto it, its section named in its launching word.
-4. **The team's living reports and their sections.** A report not yet naming its part and section has no index. Suggested: a session names its report's part and section at its next line, and the bundled sheet dissolves.
+1. **Dormant reports wake by a partner's launching word.** The game waits at *Exhibit FOURTEEN*, its imaginable extensions; Natural Biology at *Exhibit SEVENTEEN*. Suggested: a launching word naming one report and its section.
 
 ## Common-meaning words
 
