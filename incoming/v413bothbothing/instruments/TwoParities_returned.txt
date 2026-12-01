@@ -11,6 +11,7 @@ lean TwoParities.lean   (Lean 4.33.1, no library)
 'two_right_spiral_steps_are_the_sign_flip' does not depend on any axioms
 'four_right_spiral_steps_are_none' does not depend on any axioms
 'a_hand_s_whole' does not depend on any axioms
+'the_mirror_is_the_right_spiral_step_other_named' does not depend on any axioms
 'with_two_at_one_moment_a_third_lives' depends on axioms: [propext, Quot.sound]
 'with_q_still_p_lives_alone' depends on axioms: [propext, Quot.sound]
 'without_parting_the_sign_flip_lives' depends on axioms: [propext, Quot.sound]

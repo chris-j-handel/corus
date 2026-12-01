@@ -11,7 +11,7 @@ rule. A compiled program's outcome, asserted by native_decide, joins them as a n
 -/
 
 /-- **A kernel's rule:** two provings of 2 ≤ 5, one by three steps and one by deciding, are one proving, by
-`rfl` and on no axiom: their prior-sequences not observed. -/
+`rfl` and on no axiom, whatever their prior-sequences. -/
 theorem two_provings_one :
     (Nat.le.step (Nat.le.step (Nat.le.step Nat.le.refl)) : 2 ≤ 5) = (by decide : 2 ≤ 5) := rfl
 

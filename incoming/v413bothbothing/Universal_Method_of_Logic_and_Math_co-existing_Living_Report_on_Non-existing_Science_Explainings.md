@@ -140,11 +140,11 @@ Fixed, a me-parity is all-parity, other-parity, other-than-other-parity or a liv
 
 **Decidable** is distinguishing an is-or-is-not? as other-than things: the is, and the is-not.
 
-The decidable is a fixing, with no observing of its prior-sequence.
+The decidable is a fixing, one whatever its prior-sequence.
 
-Logic's **or**, true or false, is the decidable with no observing of its fixing.
+Logic's **or**, true or false, is a decidable existing, its fixing not given.
 
-`true_and_false_the_only_two`, `decidable_distinguishes_the_is_and_the_is_not`, `the_decidable_with_no_observing_of_its_prior_sequence`, `logic_s_or_is_the_decidable_with_no_observing_of_its_fixing`
+`true_and_false_the_only_two`, `decidable_distinguishes_the_is_and_the_is_not`, `the_decidable_one_whatever_its_prior_sequence`, `logic_s_or_is_a_decidable_existing_its_fixing_not_given`
 
 A me-parity with no next is no other-than-the-other's other-than, and is not living.
 
@@ -158,7 +158,7 @@ In science explaining, logic's or is in all me-parities, decidable or not.
 
 Lean proves from its **starting conditions**, proving none of them: three axioms, named at `#print axioms`, and a kernel's rules, named at none.
 
-By a kernel's rule, two provings of one me-parity are one proving, with no observing of their prior-sequences.
+By a kernel's rule, two provings of one me-parity are one proving, whatever their prior-sequences.
 
 By `propext`, two other-than me-parities, true together and false together, are the same me-parity.
 
@@ -172,11 +172,19 @@ By choice, all me-parities are decidable, and a decidable by choice is one with 
 
 Science, proving with Lean, has choice: logic's or in all me-parities, and things with no prior-sequence.
 
-Engineering, programming with Lean, executes prior-sequences, with no observing of its provings in them, and with `native_decide` makes an executing of its compiler an axiom.
+Engineering, programming with Lean, executes prior-sequences, its provings not in them, and with `native_decide` makes an executing of its compiler an axiom.
 
 `by_the_kernel`, `by_the_compiler`
 
-A starting condition making other-than things the same, or a prior-sequence not observed, breaks the living: is-or-is-not?
+A **breaking** of the living is a thing not-possibly prior-existing, or not-possibly next-existing.
+
+A thing by choice, with no prior-sequence, is not-possibly prior-existing, and a still, with no next, not-possibly next-existing: two breakings.
+
+**Resolving**, the universal method, has now-existing as its starting condition, given.
+
+Whether a now-existing is also same-existing is resolving's decidable, decided by going through all rules of a next from a now: the right spiral step alone, its mirror the same step other-named.
+
+`only_the_right_spiral_step_and_its_mirror`, `the_mirror_is_the_right_spiral_step_other_named`
 
 The scientific method is science explaining: is-or-is-not?
 
