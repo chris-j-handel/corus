@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 17:32, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 18:03, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
 
 # Universal Method of Logic and Math co-existing
 
@@ -137,6 +137,14 @@ Logic and math are the two selves of a bi-coupling: is-or-is-not?
 Fixed, a me-parity is all-parity, other-parity, other-than-other-parity or a living me-parity, with no next.
 
 **True** and **false** are the is and the is-not of a fixed me-parity: the only two different things of a fixing.
+
+A **resolver** is a fixing, its intelligence and its priors **invisible**.
+
+In a resolver are two other-than-the-others: true, all other-than false, and false, all other-than true.
+
+Logic's **or**, true or false, is living in a resolver.
+
+`logic_s_or_is_living_in_a_resolver`, `the_intelligence_and_the_priors_invisible`, `two_other_than_the_others`
 
 A me-parity with no next is no other-than-the-other's other-than, and is not living.
 
