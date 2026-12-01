@@ -29,7 +29,7 @@
 
 ## Nexts
 
-### Logic and Math Are the Same Thing
+### Logic and Math Are Now in the Primes
 
 | Concluding | Line |
 |---|--:|
