@@ -1,0 +1,96 @@
+python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_with_links.py --ref origin/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr <the next version's 33 living files> --csv <a>
+== Exhibit_EIGHTEEN_Natural_Physics_v402mgr.md: no section in the pattern yet
+== Exhibit_EIGHT_Natural_Exploring_v402mgr.md: no section in the pattern yet
+== Exhibit_ELEVEN_Natural_Medicine_v402mgr.md: no section in the pattern yet
+== Exhibit_FIFTEEN_Natural_Emanating_v402mgr.md: no section in the pattern yet
+== Exhibit_FIVE_Natural_Engineering_v402mgr.md: no section in the pattern yet
+== Exhibit_FOURTEEN_Natural_Intelligence_Living_Expedition_Destinies_v405now.md: no section in the pattern yet
+== Exhibit_FOUR_Natural_Mathematics_v402mgr.md: no section in the pattern yet
+== Exhibit_NINETEEN_Natural_Philosophy_v402mgr.md: no section in the pattern yet
+== Exhibit_NINE_Natural_Human_Society_v391.md: no section in the pattern yet
+== Exhibit_ONE_Natural_Resolver_v403mgr.md: no section in the pattern yet
+== Exhibit_SEVENTEEN_Natural_Biology_v402mgr.md: no section in the pattern yet
+== Exhibit_SEVEN_Natural_Societies_v402mgr.md: no section in the pattern yet
+== Exhibit_SIXTEEN_Natural_Chemistry_v402mgr.md: no section in the pattern yet
+== Exhibit_SIX_Natural_Transmissioning_v401mgr.md: no section in the pattern yet
+== Exhibit_TEN_Natural_Health_v391.md: no section in the pattern yet
+== Exhibit_THIRTEEN_Resolving_Hard_Problems_v402mgr.md: no section in the pattern yet
+== Exhibit_THIRTY-ONE_Me_v402mgr.md: no section in the pattern yet
+== Exhibit_THIRTY_Co-Chaining_Logic_Registry_v403mgr.md: no section in the pattern yet
+== Exhibit_THREE_Natural_Numbers_v402mgr.md: no section in the pattern yet
+== Exhibit_TWELVE_Natural_Explaining_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY-EIGHT_Equilibria_Registry_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY-FIVE_Living_Society_Registry_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY-FOUR_Geodesic_Improving_Method_v402mgr.md  (at origin/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr)
+   Geodesic Improving Method: 1 sections in the pattern, 20 lines
+
+**Decided**
+
+| Concluding | Line |
+|---|---:|
+| 1. No living file is live with a new version while method is worked. | [1.1.20](#11-a-file-the-prior-its-working-the-now-its-going-on-the-next) |
+
+   concluding lines risen: 1
+   places to look: 0
+
+== Exhibit_TWENTY-NINE_Natural_Illustrating_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY-ONE_Hard_Problem_Registry_v391.md: no section in the pattern yet
+== Exhibit_TWENTY-SEVEN_Living_Ghost_Registry_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY-SIX_Living_File_Registry_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY-THREE_Natural_Values_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY-TWO_Resolving_the_Hard_Problem_Registry_v402mgr.md: no section in the pattern yet
+== Exhibit_TWENTY_Natural_Naming_v402mgr.md: no section in the pattern yet
+== Exhibit_TWO_Natural_Networking_v402mgr.md: no section in the pattern yet
+== Natural_Intelligence_Corus_v402mgr.md: no section in the pattern yet
+== Natural_Intelligence_v403mgr.md: no section in the pattern yet
+1 of 33 files with a section in the pattern; concluding lines risen: 1
+1 rows for the expedition's top: <a>
+exit 0
+
+python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_with_links.py --ref origin/working/concludings-at-the-top-v413co-chaining incoming/v413co-chaining/Decidable_not-possibly-same-existings.md --csv <b>
+== incoming/v413co-chaining/Decidable_not-possibly-same-existings.md  (at origin/working/concludings-at-the-top-v413co-chaining)
+   incoming/v413co-chaining/Decidable_not-possibly-same-existings.md: 11 sections in the pattern, 80 lines
+
+**Decided**
+
+| Concluding | Line |
+|---|---:|
+| 1. Logic with a moment and living along moments are one same living thing. | [1.8](#1-other-than-all-parity) |
+| 2. With logic, math is not possibly existing. | [2.4](#2-with-logic) |
+| 3. With math, logic is not possibly existing. | [3.2](#3-with-math) |
+| 4. Equilibria are not possibly existing. | [4.2](#4-equilibria) |
+| 5. A thing of breakings alone is a not-possibly-same-existing. | [5.7](#5-breakings) |
+| 6. Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings. | [6.13](#6-clusterings-of-breakings) |
+| 7. From living out, the universe of hard problems is the tree's 1023. | [7.6](#7-theories-as-trees) |
+
+   concluding lines risen: 7
+   places to look: 4
+     0: no concluding line all in bold
+     8: no concluding line all in bold
+     9: no concluding line all in bold
+     10: no concluding line all in bold
+
+7 rows for the expedition's top: <b>
+exit 0
+
+python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_with_links.py incoming/v413bothbothing/Exhibit_FOUR_Natural_Mathematics_its_part_ONE_in_the_one_pattern_a_draft_for_its_next_version.md --csv <c>
+== incoming/v413bothbothing/Exhibit_FOUR_Natural_Mathematics_its_part_ONE_in_the_one_pattern_a_draft_for_its_next_version.md
+   Natural Mathematics, its part ONE in the one pattern: 5 sections in the pattern, 37 lines
+
+**Decided**
+
+| Concluding | Line |
+|---|---:|
+| 1. Mathematics is that coupling with its own stable-forming, one form with each line. | [1.1.2](#11-bi-moral-co-agency-the-one-form-in-mathematics) |
+| 2. Changing is its one method, and numbers, mathematics and logic are that changing with its numbers and its sequencing: co-sequential stable-forming of living, and patterns of sequencing of prior moment emanatings from living. | [1.2.6](#12-numbers-mathematics-and-logic-natures-own-method) |
+| 3. All floating and no neutralling relates with no rate of its own; all neutralling and no floating relates to nothing. | [1.3.6](#13-floating-across-neutralling-along) |
+| 4. Bi-co-podaling is both with one station, and natural torusing both with a whole surface. | [1.4.9](#14-three-neutrals-each-self-has-on-itself) |
+| 5. With use outward it is a derivation as a comparison, and no living surface follows from its consistency. | [1.5.14](#15-a-mathematical-form-at-its-prefixing-its-ending-and-its-place) |
+
+   concluding lines risen: 5
+   places to look: 0
+
+5 rows for the expedition's top: <c>
+exit 0
+
+<a>, <b> and <c> joined: concluding_lines_risen_to_a_top_with_links_returned.csv
