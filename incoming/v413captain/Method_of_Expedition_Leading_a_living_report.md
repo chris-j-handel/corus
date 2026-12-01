@@ -39,7 +39,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | An explorer works from the next version, and the public has the now version. | 2.2 |
 | A sentence bothboth resolves directly into the next version. | 2.6 |
 | A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | 5.13 |
-| All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.12 |
+| All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.15 |
 | Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY. | 11.14 |
 | A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | 12.7 |
 | A report's undefined terms rise to its top, and at its top a term dissolves, links to its prior, or is placed among its open priors. | 13.12 |
@@ -195,7 +195,10 @@ Living Report on Aiming and Supporting Explorer Teams
 | The method is **sparse**: clean, clear, consistent, visible and open, and a presenter adds no varying to it for interest. | 7.9 |
 | The method's names are **plurals**: priors, nows and nexts. | 7.10 |
 | The pattern enters the next versions, a file at a time, and the now versions stay as they are. | 7.11 |
-| **All living sentences have one pattern: a line, a bold value, its number at the right side.** | 7.12 |
+| A report to the world is one **chain** in the expedition's stable form, from a few words and a sentence to its concluding, and a story of highlights is no part of it. | 7.12 |
+| A report tries for its **fewest sentences**, all its title's names living from no prior, and the sentences it does not need are stored. | 7.13 |
+| At a document a partner receives, a table reaches the document's **width**: its sentence column wide, its line column narrow. | 7.14 |
+| **All living sentences have one pattern: a line, a bold value, its number at the right side.** | 7.15 |
 
 ## 8 · From launching to closing
 
