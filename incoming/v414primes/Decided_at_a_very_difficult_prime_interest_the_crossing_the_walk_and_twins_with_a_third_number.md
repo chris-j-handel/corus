@@ -26,6 +26,8 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | Euclid's walk arrives in at most five steps a decimal digit: Lamé, 1844. | Lamé's theorem |
 | Continued fractions are the turns of geodesics on the modular surface, across the Farey triangles: Series, 1985. | *J. London Math. Soc.* (2) 31 |
 | RSA-260, RSA-896 and RSA-270 factored in 2026 by the number field sieve on GPUs; RSA-280 the least unfactored. | the RSA numbers |
+| A prime's crossing from Euclid's walk on p and a square root of −1: Hermite and Serret, 1848; by palindromic continuants, Smith, 1855; Brillhart, 1972. | Delorme and Pineda-Villavicencio, *Continuants and some decompositions into squares* |
+| The Calkin-Wilf tree: rooted at 1, a fraction's parent a/(b − a) or (a − b)/b, all positive fractions in it once apiece: Calkin and Wilf, 2000; in Kepler's *Harmonices Mundi*. | *Amer. Math. Monthly* 107 |
 
 ## Nows
 
@@ -45,6 +47,8 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | **With steps no longer than the square root of 2, a walk forward from 1 + i on the Gaussian primes stays among 100 of them, square-sums at most 137; with steps no longer than the square root of 5, among 720, at most 2,053: a moat around them.** | `fenced_at_root_two`, `fenced_at_root_five`, `the_walk_is_fenced` | 14.5 |
 | **At a next prime, a crossing bi-folds into two crossings; at the same prime, into a right triangle with whole sides and the prime itself, turned nowhere.** At the primes with remainder 3 by 4 to 59, no such triangle. | `a_crossing_turned_by_itself`, `no_right_triangle_at_three_by_four_to_59` | 15.7 |
 | **The trip back from the far side: two primes crossed at pairs, and 0. Out, the far side p × q is crossed at twin crossings, the between; back, the twin crossings multiplied across hand over 2 × c × d × p and 2 × a × b × q, and Euclid's walk from the far side arrives at p and at q, certain, in at most 2k + 1 steps for a far side below 2^k.** At 65, from 5 and 13: 2 steps both. At sixty digits, from two thirty-digit numbers at remainder 1 by 4, primes by a Miller-Rabin test outside the kernel: 59 steps to the one and 61 to the other, their turns given one by one. | `the_trip_back_from_the_twin_crossings`, `the_walk_back_arrives`, `the_trip_back_at_sixty_digits` | a partner's word of 13:47 |
+| **From any prime crossing, home through 2 to 0: the walk home, the larger less the smaller, passes (1, 1), the crossing of 2, and arrives at (0, 1), at all primes crossed at a pair; two primes' walks home converge into one at (1, 1), and on into 0.** At the far side's two thirty-digit primes, the two walks home are one walk from (2, 1) on, after 1,076 steps and 136. | `from_any_prime_crossing_home_through_two_to_zero`, `two_primes_converge_into_two_and_zero`, `the_far_side_s_two_primes_converge_into_one` | a partner's words of 14:21 and 14:22 |
+| **Out to the crossing at the middle, and folding home: Euclid's walk from p and a square root of −1 below the middle of p turns the same forward and backward, and at the middle of its turns it is at p's crossing,** at all primes with remainder 1 by 4 below 1000. At 41: 41, 9, 5, 4, 1, 0, turns 4, 1, 1, 4, the crossing (5, 4) at the middle. | `out_to_the_crossing_at_the_middle_and_folding_home_below_1000`, `out_to_the_crossing_at_the_middle_at_forty_one` | a partner's word of 14:21 |
 
 ### 1 to 17, the living nows in the primes
 

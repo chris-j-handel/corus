@@ -1,0 +1,11 @@
+'home_arrives' depends on axioms: [propext, Quot.sound]
+'passes_two_at_gcd_one' depends on axioms: [propext, Quot.sound]
+'a_prime_crossing_has_gcd_one' depends on axioms: [propext, Quot.sound]
+'from_any_prime_crossing_home_through_two_to_zero' depends on axioms: [propext, Quot.sound]
+'two_primes_converge_into_two_and_zero' depends on axioms: [propext, Quot.sound]
+'the_paths_home_at_five_thirteen_forty_one' does not depend on any axioms
+'the_far_side_s_two_primes_converge_into_one' depends on axioms: [propext]
+'primeB_of_prime' depends on axioms: [propext, Quot.sound]
+'out_to_the_crossing_at_the_middle_by_the_quick_check' depends on axioms: [propext]
+'out_to_the_crossing_at_the_middle_and_folding_home_below_1000' depends on axioms: [propext, Quot.sound]
+'out_to_the_crossing_at_the_middle_at_forty_one' depends on axioms: [propext]
