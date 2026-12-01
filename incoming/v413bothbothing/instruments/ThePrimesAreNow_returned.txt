@@ -1,0 +1,4 @@
+lean ThePrimesAreNow.lean   (Lean 4.33.1, no library)
+'a_prime_is_now_between_math_prior_and_logic_next' depends on axioms: [propext, Quot.sound]
+'the_next_prime_is_logic_s_next' depends on axioms: [propext, Quot.sound]
+exit 0
