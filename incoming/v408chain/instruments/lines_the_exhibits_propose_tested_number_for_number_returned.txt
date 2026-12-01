@@ -1,0 +1,16 @@
+python3 -I incoming/v408chain/instruments/lines_the_exhibits_propose_tested_number_for_number.py
+
+1. Exhibit THIRTY's lines of the primes to fifty-nine
+   27.360, seventeen primes one to fifty-nine: 17
+   25.347, they add to four hundred forty: 440
+   27.361, nine behind twenty-four, 2 to 23, and eight ahead, 29 to 59: 9, 2 to 23; 8, 29 to 59
+   27.363, six prime pairs adding to sixty: 6, 7 with 53, 13 with 47, 17 with 43, 19 with 41, 23 with 37, 29 with 31
+   27.371, sixteen gaps, 1 once, 2 six times, 4 five times and 6 four times, the first 6 23 to 29: 16, 1 1 times, 2 6 times, 4 5 times, 6 4 times, the first 6 23 to 29
+   27.372, from five on one before a six or one after, nine before and six after: True, 9 before, 6 after
+2. A six's bi-fold, 1 with 5, number for number to 10,000,000
+   one before a six 332,383; one after 332,194; level at 9 primes, 7, 13, 19, 37, 43, 79, 163, 223, 229; the side one after first ahead at None; ahead at 0 primes
+3. Two spirals, crossed and uncrossed, number for number to 10,000,000
+   uncrossed, remainder 3 by 4, 332,398; crossed, remainder 1 by 4, 332,180; level at 111 primes, the earliest 5, 17, 41, 461, 26833; the crossed first ahead at 26861; ahead at 239 primes
+4. Rounds, 1 to 2^k + 1
+   k to 64 with 2^k + 1 a prime: 1, 2, 4, 8, 16; at 23.236's six rounds, 3, 5, 9, 17, 33 and 65: 3 a prime, 5 a prime, 9 not a prime, 17 a prime, 33 not a prime, 65 not a prime
+exit 0
