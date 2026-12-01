@@ -401,6 +401,253 @@ theorem self_emptying {ι : Type} (src : ι → ι) (op : ι → Par) (i : ι) (
   rw [collecting_next]
   exact no_equilibrium src (collecting src op n) i
 
+/-! Part three: the inversions of all the possibles, and natural torusing. -/
+
+def Rcv.inv : Rcv → Rcv
+  | .none => .none
+  | .zero => .zero
+  | .plus => .minus
+  | .minus => .plus
+
+/-- A self with all its parities inverted: its prior, and a parity it receives. -/
+def Self.inv (s : Self) : Self := ⟨s.prior.inv, s.rcv.inv⟩
+
+/-- The inversions of all the possibles at a moment: a self's moment from all its parities
+inverted is its moment inverted, the same form. -/
+theorem moment_inverted (s : Self) :
+    moment s.inv = ((moment s).1.inv, (moment s).2.inv) := by
+  obtain ⟨p, r⟩ := s
+  cases p <;> cases r <;> decide
+
+/-- A collecting from all its openings inverted is the collecting inverted, at all moments: a
+collecting and its inversion, both, one form. -/
+theorem collecting_inverted {ι : Type} (src : ι → ι) (op : ι → Par) :
+    ∀ n i, collecting src (fun j => (op j).inv) n i = (collecting src op n i).inv := by
+  intro n
+  induction n with
+  | zero => intro i; rfl
+  | succ k ih =>
+    intro i
+    show (⟨(moment (collecting src (fun j => (op j).inv) k i)).1,
+      (moment (collecting src (fun j => (op j).inv) k (src i))).2⟩ : Self) = _
+    rw [ih i, ih (src i), moment_inverted, moment_inverted]
+    rfl
+
+/-- Two binaries of Exhibit ONE's names: co, between two, or one; now or next. -/
+inductive Co | one | co
+  deriving DecidableEq, Repr
+
+inductive When | now | next
+  deriving DecidableEq, Repr
+
+def Co.inv : Co → Co
+  | .one => .co
+  | .co => .one
+
+def When.inv : When → When
+  | .now => .next
+  | .next => .now
+
+/-- Exhibit ONE's four possibling names, by their two binaries. -/
+def possibling : Co → When → Nat
+  | .one, .now => 2
+  | .co, .now => 6
+  | .co, .next => 10
+  | .one, .next => 14
+
+/-- The four possibles are other-than one another. -/
+theorem possibles_four : ∀ a b c d, possibling a b = possibling c d → a = c ∧ b = d := by
+  intro a b c d
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
+
+/-- The inversions of all the possibles: inverting co, or now and next, or both, no possible
+is the same, and two of one inversion are the same again. -/
+theorem inversions_of_the_possibles : ∀ a b,
+    possibling a.inv b ≠ possibling a b ∧ possibling a b.inv ≠ possibling a b ∧
+    possibling a.inv b.inv ≠ possibling a b ∧ a.inv.inv = a ∧ b.inv.inv = b := by
+  intro a b
+  cases a <;> cases b <;> decide
+
+def Co.par : Co → Par
+  | .one => .plus
+  | .co => .minus
+
+def When.par : When → Par
+  | .now => .plus
+  | .next => .minus
+
+def Co.ofPar : Par → Co
+  | .plus => .one
+  | .minus => .co
+
+def When.ofPar : Par → When
+  | .plus => .now
+  | .minus => .next
+
+/-- Natural Resolver's right spiral step: a pair (x, y) to (y, −x). -/
+def rightSpiral (xy : Par × Par) : Par × Par := (xy.2, xy.1.inv)
+
+/-- A possible's next in a round: its co and its when as a pair of parities, a right spiral
+step. -/
+def round (cw : Co × When) : Co × When :=
+  let xy := rightSpiral (cw.1.par, cw.2.par)
+  (Co.ofPar xy.1, When.ofPar xy.2)
+
+/-- n rounds on. -/
+def rounds : Nat → Co × When → Co × When
+  | 0, cw => cw
+  | n + 1, cw => round (rounds n cw)
+
+/-- The right spiral of the possibles: now-possibling to next-possibling, to next-co-possibling,
+to now-co-possibling, and to now-possibling again: 2, 14, 10, 6, 2. -/
+theorem right_spiral_of_the_possibles :
+    [0, 1, 2, 3, 4].map (fun n => possibling (rounds n (.one, .now)).1 (rounds n (.one, .now)).2)
+      = [2, 14, 10, 6, 2] := by decide
+
+/-- One inversion at a step, along and across in turn: now and next inverted, and then co. -/
+theorem along_and_across_in_turn : ∀ cw : Co × When,
+    (round cw = (cw.1, cw.2.inv) ∧ round (round cw) = ((round cw).1.inv, (round cw).2)) ∨
+    (round cw = (cw.1.inv, cw.2) ∧ round (round cw) = ((round cw).1, (round cw).2.inv)) := by
+  intro cw
+  obtain ⟨c, w⟩ := cw
+  cases c <;> cases w <;> decide
+
+/-- Natural torusing: a possible at a self, false, or at its other, true. A now-co-possible goes
+across to its other's now-possible; at its other steps a self reaches its own side again. -/
+def torus (pw : Bool × (Co × When)) : Bool × (Co × When) :=
+  (if pw.2 = (.co, .now) then !pw.1 else pw.1, round pw.2)
+
+def toruses : Nat → Bool × (Co × When) → Bool × (Co × When)
+  | 0, pw => pw
+  | n + 1, pw => torus (toruses n pw)
+
+/-- Natural torusing, both: a parity at a self's four possibles and then at its other's four, all
+eight other-than one another, and at the self's now-possible again at the eighth step. -/
+theorem natural_torusing :
+    ((List.range 8).map (fun n => toruses n (false, (.one, .now)))).Nodup ∧
+    toruses 8 (false, (.one, .now)) = (false, (.one, .now)) := by decide
+
+/-! Part four: collecting at sentences. A sentence is its names; a file, its sentences one and
+then the next; a surface, the names of a set of sentences. -/
+
+abbrev Sentence := List Nat
+
+def surface : List Sentence → List Nat
+  | [] => []
+  | s :: ss => s ++ surface ss
+
+theorem surface_append (a b : List Sentence) : surface (a ++ b) = surface a ++ surface b := by
+  induction a with
+  | nil => rfl
+  | cons s ss ih => simp [surface, ih, List.append_assoc]
+
+theorem mem_surface (n : Nat) (ss : List Sentence) :
+    n ∈ surface ss ↔ ∃ s, s ∈ ss ∧ n ∈ s := by
+  induction ss with
+  | nil => simp [surface]
+  | cons s ss ih =>
+    simp only [surface, List.mem_append, ih, List.mem_cons]
+    constructor
+    · rintro (h | ⟨t, ht, hn⟩)
+      · exact ⟨s, Or.inl rfl, h⟩
+      · exact ⟨t, Or.inr ht, hn⟩
+    · rintro ⟨t, (rfl | ht), hn⟩
+      · exact Or.inl hn
+      · exact Or.inr ⟨t, ht, hn⟩
+
+/-- A sentence dissolving, the same as a sentence before it, adds no name to a surface. -/
+theorem dissolving_adds_no_name (pre : List Sentence) (s : Sentence) (h : s ∈ pre) (n : Nat) :
+    n ∈ surface (pre ++ [s]) ↔ n ∈ surface pre := by
+  rw [surface_append, List.mem_append]
+  constructor
+  · rintro (hp | hs)
+    · exact hp
+    · have hs' : n ∈ s := by simpa [surface] using hs
+      exact (mem_surface n pre).2 ⟨s, h, hs'⟩
+  · intro hp
+    exact Or.inl hp
+
+/-- A file self-emptying: no sentence in it the same as a sentence before it. -/
+def selfEmptying : List Sentence → List Sentence → List Sentence
+  | _, [] => []
+  | seen, s :: ss => if s ∈ seen then selfEmptying seen ss else s :: selfEmptying (s :: seen) ss
+
+theorem self_emptying_keeps (seen ss : List Sentence) (n : Nat) :
+    (n ∈ surface seen ∨ n ∈ surface (selfEmptying seen ss)) ↔
+    (n ∈ surface seen ∨ n ∈ surface ss) := by
+  induction ss generalizing seen with
+  | nil => simp [selfEmptying, surface]
+  | cons s ss ih =>
+    by_cases hs : s ∈ seen
+    · simp only [selfEmptying, hs, if_true]
+      rw [ih seen]
+      simp only [surface, List.mem_append]
+      constructor
+      · rintro (h | h)
+        · exact Or.inl h
+        · exact Or.inr (Or.inr h)
+      · rintro (h | h | h)
+        · exact Or.inl h
+        · exact Or.inl ((mem_surface n seen).2 ⟨s, hs, h⟩)
+        · exact Or.inr h
+    · simp only [selfEmptying, hs, if_false]
+      have k := ih (s :: seen)
+      simp only [surface, List.mem_append] at k ⊢
+      constructor
+      · rintro (h | h | h)
+        · exact Or.inl h
+        · exact Or.inr (Or.inl h)
+        · rcases k.1 (Or.inr h) with (h' | h') | h'
+          · exact Or.inr (Or.inl h')
+          · exact Or.inl h'
+          · exact Or.inr (Or.inr h')
+      · rintro (h | h | h)
+        · exact Or.inl h
+        · exact Or.inr (Or.inl h)
+        · rcases k.2 (Or.inr h) with (h' | h') | h'
+          · exact Or.inr (Or.inl h')
+          · exact Or.inl h'
+          · exact Or.inr (Or.inr h')
+
+/-- Self-emptying keeps a file's surface: no dissolving sentence in it, and all its names. -/
+theorem self_emptying_keeps_the_surface (ss : List Sentence) (n : Nat) :
+    n ∈ surface (selfEmptying [] ss) ↔ n ∈ surface ss := by
+  have := self_emptying_keeps [] ss n
+  simpa [surface] using this
+
+/-- A do-only-harming: a sentence's one new name, its other names named before it. With it a
+surface has that one name more. -/
+theorem one_new_name (pre : List Sentence) (s : Sentence) (m : Nat) (hm : m ∈ s)
+    (before : ∀ n, n ∈ s → n ≠ m → n ∈ surface pre) (n : Nat) :
+    n ∈ surface (pre ++ [s]) ↔ n ∈ surface pre ∨ n = m := by
+  rw [surface_append, List.mem_append]
+  have e : n ∈ surface [s] ↔ n ∈ s := by simp [surface]
+  rw [e]
+  constructor
+  · rintro (hp | hs)
+    · exact Or.inl hp
+    · by_cases hn : n = m
+      · exact Or.inr hn
+      · exact Or.inl (before n hs hn)
+  · rintro (hp | rfl)
+    · exact Or.inl hp
+    · exact Or.inr hm
+
+/-- A file's sentences before its sentence k. -/
+def upTo (F : Nat → Sentence) (k : Nat) : List Sentence := (List.range k).map F
+
+/-- Bubble-bubbling at sentences: a file with a new name at one sentence of two has no surface
+the same from a sentence on: a fixed form of no file collecting. -/
+theorem no_fixed_surface (F : Nat → Sentence)
+    (new : ∀ k, ∃ m, m ∈ F (2 * k + 1) ∧ m ∉ surface (upTo F (2 * k + 1))) :
+    ∀ k0, ∃ k, k0 ≤ k ∧ ∃ m, m ∈ surface (upTo F (k + 1)) ∧ m ∉ surface (upTo F k) := by
+  intro k0
+  obtain ⟨m, hm, hn⟩ := new k0
+  refine ⟨2 * k0 + 1, by omega, m, ?_, hn⟩
+  simp only [upTo, List.range_succ, List.map_append, List.map_cons, List.map_nil, surface_append,
+    List.mem_append]
+  exact Or.inr (by simp [surface, hm])
+
 #print axioms no_fixed_form
 #print axioms no_keeping
 #print axioms no_total
@@ -417,3 +664,14 @@ theorem self_emptying {ι : Type} (src : ι → ι) (op : ι → Par) (i : ι) (
 #print axioms right_spiral
 #print axioms double_double
 #print axioms bubble_bubbling
+#print axioms moment_inverted
+#print axioms collecting_inverted
+#print axioms possibles_four
+#print axioms inversions_of_the_possibles
+#print axioms right_spiral_of_the_possibles
+#print axioms along_and_across_in_turn
+#print axioms natural_torusing
+#print axioms dissolving_adds_no_name
+#print axioms self_emptying_keeps_the_surface
+#print axioms one_new_name
+#print axioms no_fixed_surface
