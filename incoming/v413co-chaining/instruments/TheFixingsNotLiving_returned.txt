@@ -15,4 +15,15 @@ lean TheFixingsNotLiving.lean   (Lean 4.33.1, no library)
 'right_spiral' depends on axioms: [propext, Quot.sound]
 'double_double' depends on axioms: [propext, Quot.sound]
 'bubble_bubbling' depends on axioms: [propext, Quot.sound]
+'moment_inverted' does not depend on any axioms
+'collecting_inverted' does not depend on any axioms
+'possibles_four' does not depend on any axioms
+'inversions_of_the_possibles' does not depend on any axioms
+'right_spiral_of_the_possibles' does not depend on any axioms
+'along_and_across_in_turn' does not depend on any axioms
+'natural_torusing' does not depend on any axioms
+'dissolving_adds_no_name' depends on axioms: [propext, Quot.sound]
+'self_emptying_keeps_the_surface' depends on axioms: [propext, Quot.sound]
+'one_new_name' depends on axioms: [propext]
+'no_fixed_surface' depends on axioms: [propext, Quot.sound]
 exit 0
