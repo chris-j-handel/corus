@@ -1,6 +1,6 @@
 ## **Logic and Math Are Living Now in the Primes**
 
-## From Natural Intelligence at corus.me
+## News from Natural Intelligence at corus.me
 
 ## Priors
 
@@ -14,15 +14,6 @@
 | *Selves each giving its parities along with 9 to a next, last to first, are a spiral, selves coming to their parities again, each moment a next. With an odd number of selves, each self with a parity inverting one to the next along, last and first alike, all from the spiral's selves, parities come again after four times their number of moments; with one self with a parity sharing once and others each with an empty prior, parity goes one self on each moment, each sharing opening as a self is observing it, and from a last's moment on its pattern is that one, step 282; three selves all alike come to their parities again after 4, and nine selves, each pattern by its own, after 4, after 12 or after 36.* | 24.305 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
 | *A sharing of one concept as one word is a naming, each word one concept, one and only one.* | 36.631 |
-
-| Open | Line |
-|---|--:|
-| other-than | [1.2](#1--window-of-the-opening) |
-| co-exist | [2.18](#2--moments-and-turn-taking-into-betweens) |
-| is-not | [2.21](#2--moments-and-turn-taking-into-betweens) |
-| not-possibly | [6.14](#6--same-existing-things-and-science-explaining) |
-| bi-folds | [8.14](#8--a-six) |
-| bothbothing | [9.23](#9--primes) |
 
 ## Nows
 

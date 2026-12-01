@@ -1,6 +1,6 @@
-python3 -I incoming/v413bothbothing/instruments/rigorize_a_file_top_to_bottom.py incoming/v413bothbothing/Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md --lean-dir incoming/v413bothbothing/instruments --set . --thirty <Exhibit THIRTY at the next version, 85eea8c14> --open bothbothing --common goes,round,time,along,pair
+python3 -I incoming/v413bothbothing/instruments/rigorize_a_file_top_to_bottom.py incoming/v413bothbothing/Logic_and_Math_Are_Living_Now_in_the_Primes_News_from_Natural_Intelligence_at_corus_me.md --lean-dir incoming/v413bothbothing/instruments --set . --thirty <Exhibit THIRTY at the next version, 85eea8c14> --open bothbothing --common goes,round,time,along,pair
 
-The rigorizer at Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md, top to bottom: 217 lines.
+The rigorizer at Logic_and_Math_Are_Living_Now_in_the_Primes_News_from_Natural_Intelligence_at_corus_me.md, top to bottom: 217 lines.
 
 Priors, the words used without defining: 136.
 
