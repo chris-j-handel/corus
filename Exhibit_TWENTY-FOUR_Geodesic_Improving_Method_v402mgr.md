@@ -26,7 +26,8 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 |---|--:|
 | A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | 1.2.9 |
 | More method and fewer aims is a set improving. | 1.3.17 |
-| One binary with each passage decides all three fates: does each file it reaches toward hold it whole. | 1.4.17 |
+| One binary with each passage decides all three fates: does each file it reaches toward hold it whole. | 1.4.18 |
+| Anything a match does not find, its sending file holds whole. | 1.5.18 |
 
 ### Is-not
 
@@ -174,21 +175,31 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 | A passage stating **method's form** rides; a passage telling of living it or applying it dissolves. | 1.4.14 |
 | A **label with no body** holds nothing to reach. | 1.4.15 |
 | A finding whose text no file holds rides with a working that holds it, and not with a **file of its subject**. | 1.4.16 |
-| **One binary with each passage decides all three fates: does each file it reaches toward hold it whole.** | 1.4.17 |
+| A living report is **packed** in four steps: its top says its condition, at rest and whole at its home, open to a session passing through; its Nows reach its home's gathering-value by the three fates; the census of objects names it; and its session is freed. | 1.4.17 |
+| **One binary with each passage decides all three fates: does each file it reaches toward hold it whole.** | 1.4.18 |
 
 ## 1.5 A release follows its observing, at a match
 
-**A hand-move is not a dissolving.** Content a working takes from one file to another seems to move and is or is not, and confirming executes mechanically and not by a working's account of its doing.
-
-**A match executes each bold lead, each table row and each coordinate of a sending file against full text of each receiving file.** Finding or not finding, and a working cannot pass it by being sure. **Anything a match does not find, its sending file holds whole.** With a working not binary sure, its sending file holds it: a file going on costs a row, and a file dissolving on an account costs each thing no working reaches.
-
-**A delivery is an adding with each receiving file and not a sweep of its sending file**, and its dissolving follows its observing and does not lead it. A passage dissolving toward a file that is not taking it is a loss fixing its destination. A working reaches a sending file whole before any of it dissolves, and passages its file needs come within it first. Both decide whether its rest holds value.
-
-**A split is safe when its parts reconstitute its whole.** Word-stream its parts against their sending file: a word with zero across all of them is a real loss, and all else is placing. It needs no judgment, and it is the one do-no-harming instrument that scales to a file too large to reach whole. Word-streaming locates a loss of words and no more: each word surviving is no relation surviving, a word an improving pass dissolves is no loss, and beside it a working compares each passage by its claim, its subject, its conditions, its evidence, its uncertainty and its receiving.
-
-**A very large file reduces while it goes on.** Each pass draws one family away by a match, its passages placing with files whose subjects they are, and its file comes smaller with its next version, holding all along.
-
-**A leaving passage rides apart with its set's archive**, nothing relying on it, and a prior version rides there beside its next with a writing of its relation, not replacing it. A value with a next yet open rides with its file's going on and not with an archive, which opens again only with a restarting.
+| Naming and explaining | Line |
+|---|--:|
+| A **hand-move** is not a dissolving. | 1.5.1 |
+| Content a working takes from one file to another seems to move and is or is not, and **confirming** executes mechanically and not by a working's account of its doing. | 1.5.2 |
+| A **match** executes each bold lead, each table row and each coordinate of a sending file against full text of each receiving file. | 1.5.3 |
+| Finding or not finding, and a working cannot pass it by **being sure**. | 1.5.4 |
+| With a working not **binary sure**, its sending file holds it: a file going on costs a row, and a file dissolving on an account costs each thing no working reaches. | 1.5.5 |
+| A **delivery** is an adding with each receiving file and not a sweep of its sending file, and its dissolving follows its observing and does not lead it. | 1.5.6 |
+| A passage dissolving toward a file that is not taking it is a **loss fixing its destination**. | 1.5.7 |
+| A working reaches a sending file **whole** before any of it dissolves, and passages its file needs come within it first. | 1.5.8 |
+| Both decide whether its **rest** holds value. | 1.5.9 |
+| A **split** is safe when its parts reconstitute its whole. | 1.5.10 |
+| **Word-stream** its parts against their sending file: a word with zero across all of them is a real loss, and all else is placing. | 1.5.11 |
+| It needs no judgment, and it is the one **do-no-harming instrument** that scales to a file too large to reach whole. | 1.5.12 |
+| **Word-streaming** locates a loss of words and no more: each word surviving is no relation surviving, a word an improving pass dissolves is no loss, and beside it a working compares each passage by its claim, its subject, its conditions, its evidence, its uncertainty and its receiving. | 1.5.13 |
+| A very large file **reduces** while it goes on. | 1.5.14 |
+| Each pass draws one **family** away by a match, its passages placing with files whose subjects they are, and its file comes smaller with its next version, holding all along. | 1.5.15 |
+| A **leaving passage** rides apart with its set's archive, nothing relying on it, and a prior version rides there beside its next with a writing of its relation, not replacing it. | 1.5.16 |
+| A value with a next yet open rides with its file's going on and not with an **archive**, which opens again only with a restarting. | 1.5.17 |
+| **Anything a match does not find, its sending file holds whole.** | 1.5.18 |
 
 ## 1.6 A going on current at each closing, and no history in it
 
