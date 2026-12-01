@@ -2,6 +2,8 @@ lean ThePrimesAreTheBetweens.lean   (Lean 4.33.1, no library)
 'the_four_come_round_every_six' depends on axioms: [propext, Quot.sound]
 'the_six_places' depends on axioms: [propext, Classical.choice, Quot.sound]
 'odd_even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'math_is_other_than_logic' depends on axioms: [propext, Quot.sound]
+'logic_is_other_than_math' depends on axioms: [propext, Quot.sound]
 'every_prime_past_three_is_in_a_between' depends on axioms: [propext, Quot.sound]
 'a_prime_is_in_a_between_of_all_before_it' does not depend on any axioms
 'only_itself_arrives_at_a_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
