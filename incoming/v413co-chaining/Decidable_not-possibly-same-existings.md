@@ -51,7 +51,7 @@ Live Reporting on the collection of universal misunderstandings
 |---|---:|
 | Hard probleming at its now side is by choice, with no prior-sequence, and at its next side a still, with no next. | 5 |
 | Exhibit THIRTY's group 20 ends at a step of its own: equilibria are not possibly existing. | 9 |
-| A me-universe opens from one prior: all-parity is an existing thing. | Next |
+| A me-universe opens from one prior, all-parity. | Next |
 
 At Lean's kernel: logic and math and equilibria together with no axiom, `decided`; the is, `logic_at_a_moment_living_across`; the tree, `ten_ways_spread`.
 
