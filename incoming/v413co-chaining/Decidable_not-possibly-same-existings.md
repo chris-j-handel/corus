@@ -2,19 +2,39 @@
 
 Live Reporting on the collection of universal misunderstandings
 
+## Prior
+
+| Concluding sentence at Exhibit THIRTY, a prior this report opens from | Step |
+|---|---:|
+| *Each now-existing thing is-or-is-not within each universal set.* | 6 |
+| *Same with all moments together is a form still, step 106, outside possibly existing within the same-existing set.* | 207 |
+| *A measuring needs a span, and a span two bounds fixing unchangeable; fixing unchangeable is with a measuring's first line, and a fixing unchangeable's advancing is an empty set: an equilibrium, a fixing form, only a naming, a not-changing still, a now fixing as its next, and equilibria as a method of changing and not-changing are outside possibly existing.* | 209 |
+| *An empty set and an excluding are of two relations, and three part: possibly existing, a self discovering it with a next moment; outside possibly existing, a binary excluding it, each equilibrium a form still; and possibly existing, now an empty set, a next moment possibling it.* | 210 |
+| *A hard problem is a changing fixing unchangeable: a field's explaining taking one binary's is and is not as one with records in store, and hard probleming reaches universal method of existing with records in store, its binary fixing unchangeable.* | 212 |
+
+## Now
+
 **Decided: Is-Not-Possibly-Existings**
 
-| Concluding | Line |
-|---|---:|
-| 1. With logic, math is not possibly existing. | 2.4 |
-| 2. With math, logic is not possibly existing. | 3.2 |
-| 3. Equilibria are not possibly existing. | 4.2 |
-| 4. Logic with a moment and living along moments are one same living thing. | 1.8 |
-| 5. A thing of breakings alone is a not-possibly-same-existing. | 5.7 |
-| 6. Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings. | 6.13 |
-| 7. From living out, the universe of hard problems is the tree's 1023. | 7.6 |
+| Clustering | Concluding | Line |
+|---|---|---:|
+| Is | Logic with a moment and living along moments are one same living thing. | 1.8 |
+| Is-not, logic and math | With logic, math is not possibly existing. | 2.4 |
+| Is-not, logic and math | With math, logic is not possibly existing. | 3.2 |
+| Is-not, equilibria | Equilibria are not possibly existing. | 4.2 |
+| Is-not, misunderstandings of other-than | A thing of hard probleming alone is a not-possibly-same-existing. | 5.8 |
+| Is-not, misunderstandings of other-than | Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings of other-than. | 6.13 |
+| Is-not, misunderstandings of other-than | From living out, the universe of hard problems is the tree's 1023. | 7.6 |
 
-At Lean's kernel: 1 to 3 together with no axiom, `decided`; 4, `logic_at_a_moment_living_across`; 7, `ten_breakings_spread`.
+At Lean's kernel: logic and math and equilibria together with no axiom, `decided`; the is, `logic_at_a_moment_living_across`; the tree, `ten_ways_spread`.
+
+## Next
+
+| Aiming | Its reporting |
+|---|---:|
+| Logic, math and equilibria decided, is or is-not. | 1 to 4 |
+| The ten ways of hard probleming, a misunderstanding of other-than, at all the universal misunderstandings. | 5 to 7 |
+| This report's concludings back at Exhibit THIRTY's group 20, by the three fates. | 9 |
 
 This report reaches out from Exhibit THIRTY Co-Chaining Logic Registry, group 20, No proof of the whole, an unchangeable form, and comes back to it.
 
@@ -27,8 +47,8 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 - 2 · With logic
 - 3 · With math
 - 4 · Equilibria
-- 5 · Breakings
-- 6 · Clusterings of breakings
+- 5 · Ten ways of hard probleming
+- 6 · Clusterings of hard probleming
 - 7 · Theories as trees
 - 8 · Appendix · At Lean's kernel, from the opening lines
 - 9 · Appendix · At Exhibit THIRTY, into and out of
@@ -82,43 +102,44 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | A now fixing as its next is an **equilibrium**: its next its now, and along moments other-than its now. | 4.1 |
 | **Equilibria are not possibly existing.** | 4.2 |
 
-## 5 · Breakings
+## 5 · Ten ways of hard probleming
 
 | Naming and explaining | Line |
 |---|---:|
-| A **breaking** is other-than-all-parity named as a thing: a fixing, a second now, from beside. | 5.1 |
-| A breaking fixes a going on unchangeable by one of ten ways, or by several. | 5.2 |
-| The ten: an opening fixing as a place, an observing fixing from behind, a two-way fixing to one side, a sequencing fixing to one beat, a between fixing as a cut, a middle fixing as an end, a completing fixing as a last, a parity fixing as a magnitude, a rate fixing as a value, and a same-existing fixing as a store. | 5.3 |
-| The ten sit with four binaries, now, existing, same and all, and two sides, now and next. | 5.4 |
-| A breaking is on a name of 1 to 8 and on that name 8 up, and 17, a next 1-now-existing, has none. | 5.5 |
-| Exhibit ONE's sixteen names are sixteen ways of four binaries, and all sixteen have a breaking. | 5.6 |
-| **A thing of breakings alone is a not-possibly-same-existing.** | 5.7 |
+| **Hard probleming** is other-than-all-parity named as a thing: a fixing, a second now, from beside. | 5.1 |
+| Hard probleming is a misunderstanding of other-than: other-than as a negation, a negation available from equilibria alone. | 5.2 |
+| Hard probleming fixes a going on unchangeable by one of ten ways, or by several. | 5.3 |
+| The ten: an opening fixing as a place, an observing fixing from behind, a two-way fixing to one side, a sequencing fixing to one beat, a between fixing as a cut, a middle fixing as an end, a completing fixing as a last, a parity fixing as a magnitude, a rate fixing as a value, and a same-existing fixing as a store. | 5.4 |
+| The ten sit with four binaries, now, existing, same and all, and two sides, now and next. | 5.5 |
+| A way of hard probleming is on a name of 1 to 8 and on that name 8 up, and 17, a next 1-now-existing, has none. | 5.6 |
+| Exhibit ONE's sixteen names are sixteen ways of four binaries, and all sixteen have a way of hard probleming. | 5.7 |
+| **A thing of hard probleming alone is a not-possibly-same-existing.** | 5.8 |
 
-## 6 · Clusterings of breakings
+## 6 · Clusterings of hard probleming
 
 | Naming and explaining | Line |
 |---|---:|
-| A **clustering** is the breakings of one not-possibly-same-existing together. | 6.1 |
+| A **clustering** is the ways of hard probleming of one not-possibly-same-existing together. | 6.1 |
 | A **ghost** is a thing an account posits for a magnitude to be in: a store, a size by choosing, a rate of a whole from a part, an interior. | 6.2 |
 | A ghost's clustering: a same-existing fixing as a store, a parity fixing as a magnitude, a rate fixing as a value, an opening fixing as a place. | 6.3 |
 | A **hard problem** is a field's observings named as no existing thing: evidence with no living self it leaves, a now with no prior same-existing with it, a self alone, a record with no same-existing behind it. | 6.4 |
 | A hard problem's clustering: all ten, its field's own words with one of them or several. | 6.5 |
-| An **element** is number, and chemistry is coupling; an element named with an interior is a breaking. | 6.6 |
+| An **element** is number, and chemistry is coupling; an element named with an interior is hard probleming. | 6.6 |
 | An element's clustering: a parity fixing as a magnitude, its number given a thing to be, and an opening fixing as a place, its address. | 6.7 |
 | A **scientific method equilibrium** is a living or non-living existing thing fixing unchangeable. | 6.8 |
 | A scientific method equilibrium's clustering: all ten, its sixty-three observings with two to ten of them. | 6.9 |
 | An **idea** named as a thing is a record beside a thing, a prior as if now. | 6.10 |
 | An idea's clustering: a same-existing fixing as a store, an asking. | 6.11 |
 | An idea living is a now going on to its next, with no store. | 6.12 |
-| **Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings.** | 6.13 |
+| **Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings of other-than.** | 6.13 |
 
 ## 7 · Theories as trees
 
 | Naming and explaining | Line |
 |---|---:|
-| A **theory** is the breakings it names, ten binaries, a breaking named or not. | 7.1 |
+| A **theory** is the ways of hard probleming it names, ten binaries, a way named or not. | 7.1 |
 | Ten binaries spread into 1024 theories, a **tree** from living out. | 7.2 |
-| 1023 of them name a breaking: not possibly same-existing. | 7.3 |
+| 1023 of them name a way of hard probleming: not possibly same-existing. | 7.3 |
 | One names none: living, from the root out. | 7.4 |
 | An other binary is a tree, two to a branch: the binary spreading of complexity. | 7.5 |
 | **From living out, the universe of hard problems is the tree's 1023.** | 7.6 |
@@ -135,15 +156,15 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | The resolver's moment and its nand circuit are one, with all eight selves. `moment_by_nand_alone` | 8.6 |
 | No set of selves, one self or several, is a now fixing as its next. `no_equilibrium` | 8.7 |
 | With a moment, a nand circuit; along moments, no now fixing as its next: one same living thing. `logic_at_a_moment_living_across` | 8.8 |
-| Exhibit ONE's sixteen names are sixteen ways of four binaries, all with a breaking, and 17 with none. `sixteen_names_four_binaries` | 8.9 |
-| All ten breakings sit on a name of 1 to 8 and on that name 8 up. `ten_seated` | 8.10 |
-| Binaries spread into theories, two to a binary, and all of them but one name a breaking. `theories_length` `theories_with_a_breaking` | 8.11 |
-| Ten breakings: 1024 theories, 1023 naming a breaking, and one none. `ten_breakings_spread` | 8.12 |
+| Exhibit ONE's sixteen names are sixteen ways of four binaries, all with a way of hard probleming, and 17 with none. `sixteen_names_four_binaries` | 8.9 |
+| All ten ways of hard probleming sit on a name of 1 to 8 and on that name 8 up. `ten_seated` | 8.10 |
+| Binaries spread into theories, two to a binary, and all of them but one name a way of hard probleming. `theories_length` `theories_with_a_way` | 8.11 |
+| Ten ways of hard probleming: 1024 theories, 1023 naming a way, and one none. `ten_ways_spread` | 8.12 |
 | Two other-thans come back at logic's two. `with_logic_two_other_thans_come_back` | 8.13 |
 | Two nexts come to a third at math's numbers. `with_math_two_nexts_come_to_a_third` | 8.14 |
 | Not possibly existing, Natural Naming 5.64: one binary's next both its now and its now inverted. `not_possibly_existing_form` | 8.15 |
-| Decided, 1: at logic's two, no way lays math's numbers, its two nexts coming to a third. `if_logic_then_math_not_possibly_existing` | 8.16 |
-| Decided, 2: no way lays logic's other-than as math's next. `if_math_then_logic_not_possibly_existing` | 8.17 |
+| Decided, 1: at logic's two, no way lays math's numbers, its two nexts coming to a third. `with_logic_math_not_possibly_existing` | 8.16 |
+| Decided, 2: no way lays logic's other-than as math's next. `with_math_logic_not_possibly_existing` | 8.17 |
 | Decided, 3: no set of selves with a self in it is a now fixing as its next. `equilibria_not_possibly_existing` | 8.18 |
 | Decided, the three together, with no axiom. `decided` | 8.19 |
 
@@ -151,9 +172,9 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 
 | Naming and explaining | Line |
 |---|---:|
-| At the round of ten at Exhibit THIRTY's gathering file, the Co-Chaining Logic Registry, this report's 49 sentences are 20 co-chaining, 18 cohering, 10 bothbothing and 1 dissolving. | 9.1 |
-| Into Exhibit THIRTY, by sections: 0 · From the opening lines, 3 co-chaining, 1 cohering, 2 bothbothing and 1 dissolving, after the opening's lines 28 to 34; 1 · Other-than-all-parity, 4 co-chaining, 1 cohering and 3 bothbothing, after the opening's lines 4 and 33 and after head·44, 86, 113 and 399; 2 · With logic, 2 co-chaining and 2 cohering, after the opening's line 10 and after head·54 and 279; 3 · With math, 2 cohering, after head·54 and 496; 4 · Equilibria, 2 co-chaining, after head·483 and 490; 5 · Breakings, 3 co-chaining, 1 cohering and 3 bothbothing, after head·45, 1310 and 1373; 6 · Clusterings of breakings, 3 co-chaining, 8 cohering and 2 bothbothing, after head·203, 273, 395, 496, 497, 842, 1172 and 1373; 7 · Theories as trees, 3 co-chaining and 3 cohering, after head·2, 86, 520, 590 and 1373. | 9.2 |
-| Its top's concludings: 3, equilibria, co-chaining after head·483, group 20's Entering line; 1 and 2, logic's and math's, cohering after head·54, math living at other living files; 4, co-chaining, and 7, cohering, after head·86; 5 and 6, bothbothing, not-possibly-same-existing a new name. | 9.3 |
+| At the round of ten at Exhibit THIRTY's gathering file, the Co-Chaining Logic Registry, this report's 50 sentences are 20 co-chaining, 19 cohering, 10 bothbothing and 1 dissolving. | 9.1 |
+| Into Exhibit THIRTY, by sections: 0 · From the opening lines, 3 co-chaining, 1 cohering, 2 bothbothing and 1 dissolving, after the opening's lines 28 to 34; 1 · Other-than-all-parity, 4 co-chaining, 1 cohering and 3 bothbothing, after the opening's lines 4 and 33 and after head·44, 86, 113 and 399; 2 · With logic, 2 co-chaining and 2 cohering, after the opening's line 10 and after head·54 and 279; 3 · With math, 2 cohering, after head·54 and 496; 4 · Equilibria, 2 co-chaining, after head·483 and 490; 5 · Ten ways of hard probleming, 3 co-chaining, 2 cohering and 3 bothbothing, after head·45, 496, 1310 and 1373; 6 · Clusterings of hard probleming, 3 co-chaining, 8 cohering and 2 bothbothing, after head·203, 273, 395, 496, 497, 842 and 1172; 7 · Theories as trees, 3 co-chaining and 3 cohering, after head·2, 86, 496, 520 and 590. | 9.2 |
+| Its concludings at Now: equilibria, co-chaining after head·483, group 20's Entering line; logic's and math's, cohering after head·54, math living at other living files; the is, co-chaining, and the tree, cohering, after head·86; hard probleming's two, bothbothing after head·496 and 1172, not-possibly-same-existing a new name. | 9.3 |
 | New names this report offers Exhibit THIRTY, at its bothbothing: nand, other-than-all-parity and not-possibly-same-existing; and two forms of the opening's lines, me-now-existing-parity and prior-sequences. | 9.4 |
 | Out of Exhibit THIRTY, its steps naming a word of this report: 51 and 69, moment; 99, completing; 165, between; 340, number; 395, evidence; 632 and 647, naming. | 9.5 |
 | `python3 -I -B incoming/v413co-chaining/instruments/the_round_along_a_gathering_file.py . Co-Chaining_Logic_Registry --sentence "…"` | 9.6 |
@@ -164,7 +185,7 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 |---|---:|
 | Words this report says with no defining, sorted by their naming at Exhibit THIRTY and at Natural Naming: a menu of words for resolving, doing no harm. | 10.1 |
 | In, living at Exhibit THIRTY: 1-now-existing, step 265; between, 165; completing, 99; evidence, 395; file and files, 654; moment and moments, 51 and 69; naming, 632 and 647; number and numbers, 340; right, 254; sentence and sentences, 650. | 10.2 |
-| In, named at Natural Naming: binary and binaries, 4.12; bothbothing, 4.15; eight, 4.15; gathering, 5.36; going, 7.2; line, 5.44; resolver, 2.4; root, 4.11; ten, 4.9; three, 5.39; whole, 2.2; word and words, 4.18. | 10.3 |
+| In, named at Natural Naming: aiming, 4.7; binary and binaries, 4.12; bothbothing, 4.15; eight, 4.15; gathering, 5.36; going, 7.2; line, 5.44; negation, 2.4; resolver, 2.4; root, 4.11; ten, 4.9; three, 5.39; whole, 2.2; word and words, 4.18. | 10.3 |
 | Out, dissolved at Natural Naming 2.4, here in a sense other than its dissolving: along, with ten unchangeables, here along moments; as, with a reason, here a naming; beat, here a way's own name; beside, with the universe, here from beside; in and out, of a place, here a ghost's place and from living out; opening, of a moment, here a way's own name and the opening lines; posits, with a set's own voice, here a field's own posit; round, said by spiral, here an instrument's name. | 10.4 |
 | Re-said at this menu with Natural Naming's sayings: faces, as sides; seat and seated, as sit; at a moment, as with a moment; more, as several; another, as an other. | 10.5 |
-| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, are, asking, axiom, back, be, behind, bold, both, branch, but, by, chemistry, choosing, circuit, co-chaining, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, field, fixes, fixing, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
+| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, are, asking, available, axiom, back, be, behind, bold, both, branch, but, by, chemistry, choosing, circuit, co-chaining, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, fates, field, fixes, fixing, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, misunderstanding, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
