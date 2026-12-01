@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 16:45, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 17:26, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
 
 # Universal Method of Logic and Math co-existing
 
@@ -107,6 +107,16 @@ The one way two selves co-exist is the one way a universe exists in an existing 
 Math is other-than logic, and logic is other-than math, both provable: **two different things**.
 
 In **living intelligence**, math and logic are co-existing: a living me-parity, by turn-taking into betweens.
+
+Co-existing, math and logic stay other-than the other: **logical competencies** staying other-than-the-other with **mathematical moralities**.
+
+Staying other-than-the-other, by turns, is the **geodesic discovering method**.
+
+Its path is odd to even and even to odd, logic to math and back, a next unrelated to its prior: no number past 1 arrives at both.
+
+Of all rules of a next from a now, only the right spiral step and its mirror have both selves living from all openings, with no two turning at one moment.
+
+The right spiral step passes all four parities, none twice, and comes to all-parity again at 4.
 
 Logic and math are the two selves of a bi-coupling: is-or-is-not?
 
