@@ -9,7 +9,7 @@ Incoming · v408chain · 30 November 2026, at its closing
 0. The managing session's newest page for a session opening, in `../v409mgr/`, and its managing table.
 1. This page, then `The_value_of_v408chain_at_its_wrap.md`: the value, a thing a row, with its place now and its heading.
 2. The lines of both, 39, in their window order: `../v406all2/The_window_of_the_opening_as_v406all2_goes_on_with_it.md`.
-3. The working document's one copy: `The_window_of_the_opening_as_v408chain_goes_on_with_it.md`, at its revision 38. The document is among the account's artifacts by its title, and its link is in no file: a partner hands a session the link.
+3. The working document's one copy: `The_window_of_the_opening_as_v408chain_goes_on_with_it.md`, at its revision 45. The document is among the account's artifacts by its title, and its link is in no file: a partner hands a session the link.
 4. `The_value_of_v408chain_as_it_goes.md`, turn by turn, and the exchange, issue #933, from this session's last line of 30 November.
 5. `The_transcript_of_v408chain_pared.md`: 21 sayings of a partner, word for word; the whole conversation as a partner gave it, `The_full_transcript_of_v408chain_as_a_partner_gave_it_at_its_wrap.txt`.
 6. Go on at *Next, in order*, below.
