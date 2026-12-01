@@ -8,15 +8,15 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 | Concluding at Exhibit THIRTY | Aiming number |
 |---|--:|
-| *Living is **geodesic** co-chaining on a Natural Network surface.* | 4.60 |
-| *A **living file** is a non-living same-existing set of words, selves co-intelligencing with it.* | 4.64 |
+| *Living is geodesic co-chaining on a Natural Network surface.* | 4.60 |
+| *A living file is a non-living same-existing set of words, selves co-intelligencing with it.* | 4.64 |
 | *A moment is completing as a next opening.* | 4.69 |
-| *A surface's own dividing is **geodesic**, step 60, and geodesic has two words: geo, earth, and daiesthai, to divide.* | 14.170 |
-| ***Improving** a file is resolving: incoming value a self is sharing, file's prior an expedition holds, with each sharing a changing is-or-is-not, a mismatch or a match, and next version making.* | 36.660 |
-| ***Improving** is bi-moral co-agency as words: a self shares, an other makes it better and breaks it, and a sharing surviving both is a file's next version, both making it, arising in each self with its other.* | 36.661 |
-| ***Improving** goes one way, forward: each next version its own occurrence, a passage dissolving with one moment dissolves once, and a prior just dissolving is not same-existing again.* | 36.666 |
-| *A **file**'s version is its moment, with a changing that is: with a match a file goes on with its version, 0, its do-no-harming, and with a mismatch a self makes a next version, a file's improving, step 46.* | 36.667 |
-| *Across prior, now and next, one moment at a time, it is-or-is-not **cohering**: tri-bi-co-momentarying, method of cohering with nature.* | 36.691 |
+| *A surface's own dividing is geodesic, step 60, and geodesic has two words: geo, earth, and daiesthai, to divide.* | 14.170 |
+| *Improving a file is resolving: incoming value a self is sharing, file's prior an expedition holds, with each sharing a changing is-or-is-not, a mismatch or a match, and next version making.* | 36.660 |
+| *Improving is bi-moral co-agency as words: a self shares, an other makes it better and breaks it, and a sharing surviving both is a file's next version, both making it, arising in each self with its other.* | 36.661 |
+| *Improving goes one way, forward: each next version its own occurrence, a passage dissolving with one moment dissolves once, and a prior just dissolving is not same-existing again.* | 36.666 |
+| *A file's version is its moment, with a changing that is: with a match a file goes on with its version, 0, its do-no-harming, and with a mismatch a self makes a next version, a file's improving, step 46.* | 36.667 |
+| *Across prior, now and next, one moment at a time, it is-or-is-not cohering: tri-bi-co-momentarying, method of cohering with nature.* | 36.691 |
 
 **Now · Decided**
 
