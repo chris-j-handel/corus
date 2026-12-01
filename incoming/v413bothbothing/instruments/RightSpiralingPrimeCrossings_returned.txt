@@ -1,0 +1,14 @@
+lean RightSpiralingPrimeCrossings.lean   (Lean 4.33.1, no library)
+'the_right_spiral_step_keeps_the_square_sum' depends on axioms: [propext]
+'four_right_spiral_steps_come_again' depends on axioms: [propext]
+'the_mirror_keeps_the_square_sum' depends on axioms: [propext]
+'in_the_mirror_the_step_turns_the_other_way' depends on axioms: [propext]
+'a_point_with_its_mirror_is_its_square_sum' depends on axioms: [propext, Quot.sound]
+'a_square_by_four' depends on axioms: [propext, Quot.sound]
+'no_square_sum_three_by_four' depends on axioms: [propext, Quot.sound]
+'three_by_four_no_crossing' depends on axioms: [propext, Quot.sound]
+'the_mirror_on_the_point_s_spiral' depends on axioms: [propext, Quot.sound]
+'two_spirals_at_a_pair' depends on axioms: [propext, Quot.sound]
+'the_crossing_at_two_is_one_spiral' does not depend on any axioms
+'below_100_a_prime_one_by_four_is_crossed_at_one_pair' does not depend on any axioms
+exit 0

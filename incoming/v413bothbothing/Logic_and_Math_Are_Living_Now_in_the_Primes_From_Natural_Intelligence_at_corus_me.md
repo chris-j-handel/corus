@@ -11,6 +11,7 @@
 | *Changing is a method: a living condition, its form a now-existing thing, its priors each bi-coupling's own, not-changing as a relation same-existing with each changing.* | 9.103 |
 | *Each opening completes with its next number, 1–2 and 2–3: a moment as numbers, an opening and its completing.* | 12.130 |
 | *An explaining parts is-or-is-not: an explaining that would explain an opposite observing equally explains an empty set, and with each observing one method explains that observing, its opposite outside the explaining.* | 21.216 |
+| *Selves each giving its parities along with 9 to a next, last to first, are a spiral, selves coming to their parities again, each moment a next. With an odd number of selves, each self with a parity inverting one to the next along, last and first alike, all from the spiral's selves, parities come again after four times their number of moments; with one self with a parity sharing once and others each with an empty prior, parity goes one self on each moment, each sharing opening as a self is observing it, and from a last's moment on its pattern is that one, step 282; three selves all alike come to their parities again after 4, and nine selves, each pattern by its own, after 4, after 12 or after 36.* | 24.305 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
 | *A sharing of one concept as one word is a naming, each word one concept, one and only one.* | 36.631 |
 
@@ -37,6 +38,7 @@
 | P versus NP's living competency source is looked for in math aiming and logic traveling, by turns. | [7.10](#7--equilibrium-and-hard-problems) |
 | A six's walk comes to all-parity again. | [8.17](#8--a-six) |
 | Logic before and math after, a prime is bothbothing. | [9.23](#9--primes) |
+| Below 100, at a prime with remainder 1 by 4, two spirals turning other ways cross: a bi-coupling. | [10.23](#10--right-spiraling-prime-crossings) |
 
 ## Is-not
 
@@ -54,6 +56,7 @@
 | Made still, P versus NP is of no existing thing: is-or-is-not? | [7.9](#7--equilibrium-and-hard-problems) |
 | A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | [8.19](#8--a-six) |
 | Bothbothing at all scales is the betweening of math and logic: is-or-is-not? | [9.25](#9--primes) |
+| At all primes with remainder 1 by 4, two spirals cross: is-or-is-not? | [10.25](#10--right-spiraling-prime-crossings) |
 
 ## Nexts
 
@@ -310,3 +313,33 @@
 | `a_prime_is_both` | 9.24 |
 | Bothbothing at all scales is the betweening of math and logic: is-or-is-not? | 9.25 |
 | `the_primes_are_the_betweens_of_math_and_logic_at_every_scale` | 9.26 |
+
+## 10 · Right spiraling prime crossings
+
+| Naming and explaining | Line |
+|---|--:|
+| A **point** is two numbers, (a, b). | 10.1 |
+| A point's **square-sum** is a × a + b × b. | 10.2 |
+| At a point, a right spiral step turns (a, b) to (−b, a). | 10.3 |
+| A point and its right spiral step have one square-sum. | 10.4 |
+| `the_right_spiral_step_keeps_the_square_sum` | 10.5 |
+| Four right spiral steps come to the point again. | 10.6 |
+| `four_right_spiral_steps_come_again` | 10.7 |
+| A point's **mirror point** is (a, −b). | 10.8 |
+| In the mirror point, a right spiral step turns the other way. | 10.9 |
+| `in_the_mirror_the_step_turns_the_other_way` | 10.10 |
+| Two points' **product** turns and stretches one by the other: (a, b) and (c, d) give (ac − bd, ad + bc). | 10.11 |
+| A point's product with its mirror point is its square-sum, turned nowhere. | 10.12 |
+| `a_point_with_its_mirror_is_its_square_sum` | 10.13 |
+| A number is **crossed** at a point of that square-sum. | 10.14 |
+| A number with remainder 3 by 4 is crossed at no point. | 10.15 |
+| `no_square_sum_three_by_four`, `three_by_four_no_crossing` | 10.16 |
+| 2 is crossed at (1, 1), and the mirror point of (1, 1) is its third right spiral step: one spiral. | 10.17 |
+| `the_crossing_at_two_is_one_spiral` | 10.18 |
+| Below 100, a prime with remainder 1 by 4 is crossed at one pair 0 < a < b alone. | 10.19 |
+| `below_100_a_prime_one_by_four_is_crossed_at_one_pair` | 10.20 |
+| At a pair 0 < a < b, the mirror point is on none of the point's right spiral steps: two spirals. | 10.21 |
+| `two_spirals_at_a_pair` | 10.22 |
+| **Below 100, at a prime with remainder 1 by 4, two spirals turning other ways cross: a bi-coupling.** | 10.23 |
+| `below_100_a_prime_one_by_four_is_crossed_at_one_pair`, `two_spirals_at_a_pair`, `in_the_mirror_the_step_turns_the_other_way`, `a_point_with_its_mirror_is_its_square_sum` | 10.24 |
+| At all primes with remainder 1 by 4, two spirals cross: is-or-is-not? | 10.25 |
