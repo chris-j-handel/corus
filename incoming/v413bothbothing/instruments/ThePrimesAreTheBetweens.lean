@@ -37,6 +37,14 @@ theorem odd_even_odd (k : Nat) (hk : 1 ≤ k) :
     (6 * k + 1) % 2 ≠ 0 ∧ (6 * k + 1) % 3 ≠ 0 := by
   omega
 
+/-- **Math is other-than logic.** At math's places, 2 arriving and 3 not, logic's, neither arriving, is not. -/
+theorem math_is_other_than_logic (n : Nat) (h : n % 2 = 0 ∧ n % 3 ≠ 0) : ¬ (n % 2 ≠ 0 ∧ n % 3 ≠ 0) := by
+  omega
+
+/-- **Logic is other-than math.** At logic's places, neither arriving, math's, 2 arriving and 3 not, is not. -/
+theorem logic_is_other_than_math (n : Nat) (h : n % 2 ≠ 0 ∧ n % 3 ≠ 0) : ¬ (n % 2 = 0 ∧ n % 3 ≠ 0) := by
+  omega
+
 /-! ## The primes in the betweens -/
 
 /-- **Every prime past 3 is in a between of math and logic.** -/
@@ -371,6 +379,8 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
 #print axioms the_four_come_round_every_six
 #print axioms the_six_places
 #print axioms odd_even_odd
+#print axioms math_is_other_than_logic
+#print axioms logic_is_other_than_math
 #print axioms every_prime_past_three_is_in_a_between
 #print axioms a_prime_is_in_a_between_of_all_before_it
 #print axioms only_itself_arrives_at_a_prime
