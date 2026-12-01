@@ -134,13 +134,13 @@ Two selves co-existing are a living me-parity.
 
 A universe exists in an existing universe by turn-taking into betweens: is-or-is-not?
 
-**Logic** is the self at 1, other-parity.
+**Mathematics** is the science of aiming at concluding.
 
-Logic is a me other-than 0, aiming.
+**Logic** is the science routing to concluding.
 
-**Math** is the self at 2, other-than-other-parity.
+In turn-taking, logic is the self at 1.
 
-Math is a me same-existing, arriving.
+In turn-taking, math is the self at 2.
 
 Math is other-than logic, provably.
 
@@ -254,9 +254,9 @@ An equilibrium is still at no-thing alone.
 
 `no_equilibrium`, `still_at_no_thing`
 
-**Finding** is math arriving.
+**Finding** is reaching a conclusion.
 
-**Checking** is logic aiming.
+**Checking** is testing a conclusion.
 
 **P versus NP** asks whether finding is as quick as checking.
 
