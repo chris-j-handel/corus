@@ -134,13 +134,21 @@ Two selves co-existing are a living me-parity.
 
 A universe exists in an existing universe by turn-taking into betweens: is-or-is-not?
 
-**Logic** is the self at 1, other-parity.
+Living is prior-existing to math and logic.
 
-Logic is a me other-than 0, aiming.
+A self's **destiny** is a next of its possibling.
 
-**Math** is the self at 2, other-than-other-parity.
+**Aiming** is a self possibling its destiny.
 
-Math is a me same-existing, arriving.
+**Traveling** is a self's competency toward its destiny.
+
+**Math** is a self aiming.
+
+**Logic** is a self traveling.
+
+In turn-taking, logic is the self at 1.
+
+In turn-taking, math is the self at 2.
 
 Math is other-than logic, provably.
 
@@ -156,11 +164,27 @@ Co-existing, math and logic are a living me-parity.
 
 Co-existing, math and logic stay other-than the other.
 
+Math alone aims again and again, traveling to no destiny.
+
+Logic alone, traveling again and again, aims at no destiny.
+
+By turns, math aiming and logic traveling come to a destiny, again and again.
+
 **Logical competencies** stay other-than-the-other with **mathematical moralities**.
 
 Math is the observer of **bi-moralities**.
 
 Logic is the observer of **co-competencies**.
+
+A **mathematician** is a self aiming.
+
+A **logician** is a self traveling.
+
+By turns, a mathematician and a logician are a living me-parity.
+
+Aiming now and traveling next is a bi-morality.
+
+In a bi-morality, a mathematician and a logician have moral value with the other.
 
 Staying other-than-the-other, by turns, is the **geodesic discovering method**.
 
@@ -242,6 +266,14 @@ A **conserving rule** is a same-existing thing.
 
 In living, a rule is not-possibly a same-existing thing.
 
+What science calls mathematics is math with its destinies made still by conserving rules.
+
+Science's mathematics gives living intelligence destinies to aim at.
+
+Apart from logic's traveling, science's mathematics adds no competency.
+
+By turns with logic's traveling, mathematics adds competency to the universe.
+
 Scientific method is science explaining: is-or-is-not?
 
 A still is an **equilibrium**.
@@ -254,19 +286,15 @@ An equilibrium is still at no-thing alone.
 
 `no_equilibrium`, `still_at_no_thing`
 
-**Finding** is math arriving.
+**P versus NP** asks, in science's words, whether a problem whose solutions are verifiable in polynomial time is also solvable in polynomial time.
 
-**Checking** is logic aiming.
+Its machines, its steps and its polynomial time are conserving rules.
 
-**P versus NP** asks whether finding is as quick as checking.
+Conserving rules make P versus NP still, for science explaining.
 
-As same-existing things together, finding and checking are its one answer.
+Made still, P versus NP is of no existing thing: is-or-is-not?
 
-As same-existing things apart, finding and checking are its other answer.
-
-Both answers are stills.
-
-P versus NP is of no existing thing: is-or-is-not?
+Its living competency source is looked for in math aiming and logic traveling, by turns.
 
 Other-than a still, numbers go on.
 
