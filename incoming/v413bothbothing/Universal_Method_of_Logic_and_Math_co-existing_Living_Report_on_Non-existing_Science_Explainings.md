@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 17:28, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 17:32, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
 
 # Universal Method of Logic and Math co-existing
 
@@ -46,7 +46,11 @@ A named **prior-sequence** is a universal set of same-named moments, a prior mom
 
 A named **self** is a same-named now-existing thing with its own prior-sequence.
 
+A self's **competency** is its own next from its own prior-sequence.
+
 A named **other** is a self other-than the named self.
+
+A self's **morality** is its own now with an other: the same, or other-than.
 
 An **other-than-the-other** is all selves other-than the named other.
 
@@ -70,13 +74,19 @@ A bi-coupling is a self.
 
 **Co-** is all-other-than-the-other.
 
+A **co-competency** is a self's competency with all other-than-the-others.
+
 **Parity** is a self's own now.
+
+A self's parity with an other is its **moral value** with that other.
 
 A **me-parity** is a bi-coupling's me-now-existing-parity.
 
 **All-parity** is the named universal set of all now-existing me-parities.
 
 **Other-parity** is other-than all-parity.
+
+A **bi-morality** is a me-parity and its other-parity, one and then the other.
 
 **Other-than-other-parity** is same-existing.
 

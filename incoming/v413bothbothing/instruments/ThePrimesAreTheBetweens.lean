@@ -344,6 +344,55 @@ theorem the_primes_never_end (n : Nat) : ∃ p, n < p ∧ Prime p := by
     (fun q hq hqn => every_number_up_to_n_arrives_at_allUpTo n q (by have := hq.1; omega) hqn)
   exact ⟨p, hnp, hp⟩
 
+/-! ## The primes, where math's circle carries logic's or -/
+
+/-- Euclid's: a prime arriving at a product arrives at a factor. -/
+theorem a_prime_arriving_at_a_product (p a b : Nat) (hp : Prime p) (h : (a * b) % p = 0) :
+    a % p = 0 ∨ b % p = 0 := by
+  by_cases ha : a % p = 0
+  · exact Or.inl ha
+  · right
+    have hcop := a_prime_not_of_the_scale_is_unrelated_to_it a p hp ha
+    exact Nat.mod_eq_zero_of_dvd (Nat.Coprime.dvd_of_dvd_mul_left hcop (Nat.dvd_of_mod_eq_zero h))
+
+/-- **On a number's circle, math's multiplying carries logic's or, at the primes alone:** past 1, n is a
+prime exactly when, for all x and y on its circle, their product is nothing just when x is nothing or y is
+nothing. -/
+theorem prime_iff_the_circle_carries_logic_s_or (n : Nat) (hn : 2 ≤ n) :
+    Prime n ↔ ∀ x y, x < n → y < n → ((x * y) % n = 0 ↔ (x = 0 ∨ y = 0)) := by
+  constructor
+  · intro hp x y hx hy
+    constructor
+    · intro h
+      rcases a_prime_arriving_at_a_product n x y hp h with h1 | h1
+      · left
+        rw [Nat.mod_eq_of_lt hx] at h1
+        exact h1
+      · right
+        rw [Nat.mod_eq_of_lt hy] at h1
+        exact h1
+    · intro h
+      rcases h with h | h <;> subst h <;> simp
+  · intro hall
+    refine ⟨hn, fun d hd2 hdn hmod => ?_⟩
+    have hdvd : d ∣ n := Nat.dvd_of_mod_eq_zero hmod
+    have hde : d * (n / d) = n := Nat.mul_div_cancel' hdvd
+    have hlt : n / d < n := Nat.div_lt_self (by omega) (by omega)
+    have hz : (d * (n / d)) % n = 0 := by
+      rw [hde]
+      exact Nat.mod_self n
+    rcases (hall d (n / d) hdn hlt).1 hz with h | h
+    · omega
+    · rw [h, Nat.mul_zero] at hde
+      omega
+
+/-- **Logic and math take turns along the numbers without end:** past any number come a prime, a between of
+all before it, and a number other than a prime, a count of one before it. -/
+theorem the_turns_never_end (N : Nat) : (∃ p, N < p ∧ Prime p) ∧ (∃ c, N < c ∧ ¬ Prime c) := by
+  refine ⟨the_primes_never_end N, 2 * (N + 2), by omega, ?_⟩
+  intro hp
+  exact hp.2 2 (by omega) (by omega) (by omega)
+
 /-! ## The strong form, as one -/
 
 /-- **The primes are the betweens of math and logic, at every scale.** Every prime past 3 is in a between
@@ -403,4 +452,6 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
 #print axioms the_between_after_carries_a_next
 #print axioms the_between_before_carries_a_next
 #print axioms the_primes_never_end
+#print axioms prime_iff_the_circle_carries_logic_s_or
+#print axioms the_turns_never_end
 #print axioms the_primes_are_the_betweens_of_math_and_logic_at_every_scale
