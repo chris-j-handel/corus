@@ -1,0 +1,16 @@
+'the_far_side_crossed_by_the_point' depends on axioms: [propext, Quot.sound]
+'the_far_side_crossed_by_the_mirror_point' depends on axioms: [propext, Quot.sound]
+'the_between_toward_p' depends on axioms: [propext, Quot.sound]
+'the_between_toward_q' depends on axioms: [propext, Quot.sound]
+'twice_the_remainder_is_below' depends on axioms: [propext, Quot.sound]
+'the_walk_back_arrives' depends on axioms: [propext, Quot.sound]
+'twice_the_product_below'' depends on axioms: [propext, Quot.sound]
+'gcd_of_a_prime_and_a_number_below_it' depends on axioms: [propext, Quot.sound]
+'the_between_hands_back_p' depends on axioms: [propext, Quot.sound]
+'the_between_hands_back_q' depends on axioms: [propext, Quot.sound]
+'the_trip_back_from_the_far_side' depends on axioms: [propext, Quot.sound]
+'the_trip_back_from_the_twin_crossings' depends on axioms: [propext, Quot.sound]
+'the_trip_back_at_sixty_five' does not depend on any axioms
+'the_trip_back_at_sixty_five_by_the_theorem' depends on axioms: [propext, Quot.sound]
+'the_trip_back_at_sixty_digits' does not depend on any axioms
+'the_turns_of_the_walk_back_at_sixty_digits' does not depend on any axioms
