@@ -1,8 +1,8 @@
-python3 -I incoming/v413bothbothing/instruments/rigorize_a_file_top_to_bottom.py incoming/v413bothbothing/Logic_and_Math_Are_Now_in_the_Primes_Living_Report_to_Science_and_Technology.md --lean-dir incoming/v413bothbothing/instruments --set . --thirty <Exhibit THIRTY at the next version, 85eea8c14> --open bothbothing --common goes,round,time,along
+python3 -I incoming/v413bothbothing/instruments/rigorize_a_file_top_to_bottom.py incoming/v413bothbothing/Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md --lean-dir incoming/v413bothbothing/instruments --set . --thirty <Exhibit THIRTY at the next version, 85eea8c14> --open bothbothing --common goes,round,time,along,pair
 
-The rigorizer at Logic_and_Math_Are_Now_in_the_Primes_Living_Report_to_Science_and_Technology.md, top to bottom: 192 lines.
+The rigorizer at Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md, top to bottom: 217 lines.
 
-Priors, the words used without defining: 122.
+Priors, the words used without defining: 136.
 
 | Words | Line |
 |---|--:|
@@ -22,10 +22,10 @@ Priors, the words used without defining: 122.
 | again | 2.5 |
 | at, one | 2.8 |
 | then | 2.10 |
-| turn (turning, turns), while | 2.11 |
+| turn (turned, turning, turns), while | 2.11 |
 | passes (pass, passing) | 2.12 |
 | alone, reaches | 2.16 |
-| co-exist (co-existing), way | 2.18 |
+| co-exist (co-existing), way (ways) | 2.18 |
 | is-not | 2.21 |
 | toward | 3.3 |
 | to | 3.6 |
@@ -34,14 +34,14 @@ Priors, the words used without defining: 122.
 | come (comes) | 3.18 |
 | observer | 3.20 |
 | have | 3.26 |
-| adding (adds), number (numbers) | 4.2 |
+| adding (ad, adds), number (numbers) | 4.2 |
 | does | 4.4 |
 | goes (go, going), path | 4.5 |
 | on | 4.6 |
 | unrelated | 4.8 |
 | past | 4.9 |
 | universal | 5.1 |
-| given (gives) | 5.2 |
+| given (give, gives) | 5.2 |
 | also, decided, through, whether | 5.4 |
 | apiece, four, together | 5.5 |
 | 256, make | 5.7 |
@@ -76,10 +76,16 @@ Priors, the words used without defining: 122.
 | those | 9.18 |
 | after | 9.22 |
 | bothbothing | 9.23 |
+| b | 10.1 |
+| ac, bc, bd, c, d, stretches | 10.11 |
+| nowhere | 10.12 |
+| remainder | 10.15 |
+| spiral (spirals), third | 10.17 |
+| 100, below, pair | 10.19 |
 
 Namings used ahead of their naming line: 0.
 
-Concludings: 9; decided at Lean's kernel, 4; not decided at Lean's kernel, 5.
+Concludings: 10; decided at Lean's kernel, 5; not decided at Lean's kernel, 5.
 
 | Concluding | After it | Its line | Code |
 |--:|---|--:|---|
@@ -92,15 +98,16 @@ Concludings: 9; decided at Lean's kernel, 4; not decided at Lean's kernel, 5.
 | 7.10 | not decided at Lean's kernel |  |  |
 | 8.17 | decided at Lean's kernel | 8.18 | the_six_places, the_four_come_round_every_six |
 | 9.23 | decided at Lean's kernel | 9.24 | a_prime_is_both |
+| 10.23 | decided at Lean's kernel | 10.24 | below_100_a_prime_one_by_four_is_crossed_at_one_pair, two_spirals_at_a_pair, in_the_mirror_the_step_turns_the_other_way, a_point_with_its_mirror_is_its_square_sum |
 
 Code names not a theorem of incoming/v413bothbothing/instruments: 2.
 
 - 7.5: no_equilibrium, at incoming/v413co-chaining/instruments/TheFixingsNotLiving.lean, incoming/v413co-chaining/instruments/TheNotPossiblySameExistings.lean
 - 7.5: still_at_no_thing, at incoming/v413co-chaining/instruments/TheFixingsNotLiving.lean
 
-Named open by this pass: bothbothing; named in their common meaning by this pass: along, goes, round, time.
+Named open by this pass: bothbothing; named in their common meaning by this pass: along, goes, pair, round, time.
 
-The priors at a pass, at Exhibit THIRTY at the next version, 85eea8c14: linked, 7; open, 6; dissolved in their common meaning, 109.
+The priors at a pass, at Exhibit THIRTY at the next version, 85eea8c14: linked, 8; open, 6; dissolved in their common meaning, 122.
 
 | Linked | Line | Exhibit THIRTY |
 |---|--:|---|
@@ -109,6 +116,7 @@ The priors at a pass, at Exhibit THIRTY at the next version, 85eea8c14: linked, 
 | method | 5.12 | 9.103, also 9.104, 9.109, 14.173, 24.338, 28.396: *Changing is a method: a living condition, its form a now-existing thing, its priors each bi-coupling's own, not-changing as a relation same-existing with each changing.* |
 | number | 4.2 | 12.130, also 24.259, 25.342, 25.353: *Each opening completes with its next number, 1–2 and 2–3: a moment as numbers, an opening and its completing.* |
 | explaining | 6.8 | 21.216, also 36.646: *An explaining parts is-or-is-not: an explaining that would explain an opposite observing equally explains an empty set, and with each observing one method explains that observing, its opposite outside the explaining.* |
+| spiral | 10.17 | 24.305, also 24.308, 24.311, 38.706, 41.720, 45.740: *Selves each giving its parities along with 9 to a next, last to first, are a spiral, selves coming to their parities again, each moment a next. With an odd number of selves, each self with a parity inverting one to the next along, last and first alike, all from the spiral's selves, parities come again after four times their number of moments; with one self with a parity sharing once and others each with an empty prior, parity goes one self on each moment, each sharing opening as a self is observing it, and from a last's moment on its pattern is that one, step 282; three selves all alike come to their parities again after 4, and nine selves, each pattern by its own, after 4, after 12 or after 36.* |
 | mathematics | 6.15 | 30.465: *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* |
 | named | 1.5 | 36.631, also 36.633, 36.647: *A sharing of one concept as one word is a naming, each word one concept, one and only one.* |
 
@@ -187,6 +195,12 @@ The priors at a pass, at Exhibit THIRTY at the next version, 85eea8c14: linked, 
 | along, laid, p | 9.17 |
 | those | 9.18 |
 | after | 9.22 |
+| b | 10.1 |
+| ac, bc, bd, c, d, stretches | 10.11 |
+| nowhere | 10.12 |
+| remainder | 10.15 |
+| third | 10.17 |
+| 100, below, pair | 10.19 |
 
 Namings the file gives and Exhibit THIRTY gives too: 19.
 
