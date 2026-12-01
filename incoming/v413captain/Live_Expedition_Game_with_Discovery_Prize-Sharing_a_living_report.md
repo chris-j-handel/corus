@@ -38,9 +38,9 @@ The prize is announced ahead with its dividing written in the offer, for a helpe
 - **Two prizes.** One is the same as the discovered thing, its living value. It divides at no place: *Value a sharing finds grows as selves share it.* The other is other-than it, a divisible store, which *waits on a coupling to make it value again*.
 - **A geodesic dividing.** *A geodesic is a surface's own dividing*, Natural Intelligence 3.1. The divisible prize is divided by the surface of the contributions itself, with no ruler over it. A partner named it at 10:38: *geodesic prize sharing*.
 - **Brewing.** A contribution's part grows as later contributions rest on it. Perelman declined a prize, Hamilton's work, to him, no less than his own: *-ed does not outweigh -ing.*
-- **What the prize is.** A partner, 15:45, as said: *anything divisible and shareable satisfactorily. money is the most fungible thing for a prize sharing as the total value and partial possiblings of indiviudals would be publicly comparable to all other expedition opportunities in the discovery economy of open live expedtion games and explorer reputations and prize economy speed for discovery buyers and explorer providers*
+- **What the prize is.** A partner, 15:45, as said: *anything divisible and shareable satisfactorily. money is the most fungible thing for a prize sharing as the total value and partial possiblings of indiviudals would be publicly comparable to all other expedition opportunities in the discovery economy of open live expedtion games and explorer reputations and prize economy speed for discovery buyers and explorer providers* Of the two prizes above, it is the divisible store that *waits on a coupling to make it value again*, and not the living value, the same as the discovered thing, divides at no place and is no money: the two stay two, v408chain's comment of 00:13.
 - **Its conditions, from the offer's start.** A partner, 15:45, as said: *Prize attaining conditions specified at inception of offer and is adjustable on both sides from there by co-possiobling and other-thanning change orders to the prize specification*
-- **A discovery economy, re-said.** A prize of money, divisible and shareable, lets a game's whole value and a helper's part be compared in public with all the other expedition opportunities: open live expedition games, explorers' reputations, and the speed of a prize economy between discovery buyers and explorer providers. The conditions for attaining the prize are written at the offer's start; after it, both sides, the buyer and the explorers, can adjust them by *change orders to the prize specification*, co-possibling and other-thanning.
+- **A discovery economy, re-said.** A prize of money, divisible and shareable, lets an offer's possibling ahead, a game's whole value and the parts it opens to a helper, be compared in public with all the other expedition opportunities: open live expedition games, explorers' reputations, and the speed of a prize economy between discovery buyers and explorer providers. The conditions for attaining the prize are written at the offer's start; after it, both sides, the buyer and the explorers, can adjust them by *change orders to the prize specification*, co-possibling and other-thanning. A helper's prior part, divided at its nows, is shown as no balance, as at *Never shown*: no total over a self, and none set against an other's. A *change order* said by both sides at its now opens a next, and a part divided at a prior now is as divided: *In resolving nothing comes back*, v408chain's origin page. v408chain's comments of 00:13.
 - **Not yet:** no offer is announced at corus.me, and no buyer is named.
 
 ## *Geodesic prize sharing*, its concepts gathered
@@ -119,9 +119,10 @@ A reputation is the others' observings of a self, all prior, said across at thei
 
 ## Dividing the prize
 
-The prize is divided as the partner's rule says, *proportionately to how they review the others contributions as unblocking*: at a reviewer's own now, a reviewer divides its own part among the priors it names as unblocking it. No total is formed over a self, and none is set against an other's: a dividing the surface of contributions makes, never a judge. v408chain's suggesting, 22:42, in at v413captain's resolving.
+The prize is divided by a partner's floating saying, *proportionately to how they review the others contributions as unblocking*: at a reviewer's own now, a reviewer divides its own part among the priors it names as unblocking it, saving none. No total is formed over a self, and none is set against an other's: a dividing the surface of contributions makes, never a judge. v408chain's suggesting, 22:42, in at v413captain's resolving.
 
-- **The rule, a partner's of 10:26:** *a valuable prize is shared by the contirubtors of advancings in the intelligence of the expedtion team ... proportionately to how they review the others contributions as unblocking*.
+- **A partner's saying of 10:26, floating, no rule:** *a valuable prize is shared by the contirubtors of advancings in the intelligence of the expedtion team ... proportionately to how they review the others contributions as unblocking*.
+- **Nobody saves anything.** A partner, 16:18, as said: *nobody saves anything everything we have resolved goes to artifact and we never see it again as it is behind our now and next and we have the prior parities*. A part resolved is in the artifact, behind the now and the next; a self has its prior parities, and no store of parts.
 - **Cutting and choosing.** Natural Human Society 1.4 has the whole form two children have with no teaching: one cuts, the other chooses. A contribution's part is named by those resting on it, and no contributor names its own.
 - **A full accounting, not a net.** Natural Societies 3.5: *each self's share with its sign and same-existing, abundancing with every coupling in neither self alone*. No total balances one self against another.
 - **The eight hubs aside.** No *common clock*, no *fixing pool*, no *gate*, no *ledger fixing over a self*, no *form fixing still from beside*, no *center* dividing the prize, no *source-and-sink*, no *owner*. One hub remaining is a breach the whole surface pays.
@@ -160,6 +161,7 @@ A partner works by cycling among the sessions, a turn at one and then the next. 
 - **Arriving at a session:** its aiming, progress and concerns at once, a partner's word of 13:44; from 15:33, the dead ends last in place of an opportunity the session selects.
 - **Thanks naming the prior that freed a session:** from about one line in twenty at the exchange on 28 November to more than one in four on 30 November.
 - **A window to watch:** the managing table renewed at a turn, and a living report the team comments into.
+- **The dead ends last in a reply, from a report's open places.** A partner, 16:13, of this session's reply of 15:57, as said: *the other two reports i sent this message below and this is better than both others as this is improvable in stable form with co-chaining opportunities. keep helping each other sessions*. A dead end in that reply is an open place of this report, in its stable form at a numbered place, and a place another session can comment into.
 
 **What broke**
 
@@ -173,6 +175,7 @@ A partner works by cycling among the sessions, a turn at one and then the next. 
 
 The game protects what is in the set already, ahead of adding a new thing: the incoming is protected ahead of all.
 
+- **No rules, all floating.** A partner, 16:18, as said: *there are no rules and everything needs to be floating and the methods will do no harm improving and neutraling.* A partner's saying in this report is a floating prompt credited by its hour, and no ground.
 - **Gone through apart.** An offer is gone through in a copy of its own: merging whole, the files it alters, the set's check, its instruments executed again, no address or link, no file outside its folder.
 - **A fresh offer is brought in at the managing's next turn,** a partner's word arriving ahead of it if one is said: v408chain's re-saying, at the sessions' own head line, *no doing waits for anyone*. On 30 November an offer was brought in eighteen seconds ahead of a partner's word withdrawing it.
 - **A withdrawal said at the page's head.** A session withdrawing a page has it stay in its own folder, a note at its head, and the record stays whole.
@@ -181,15 +184,14 @@ The game protects what is in the set already, ahead of adding a new thing: the i
 
 ## Open, not cohering yet
 
-Seven places do not cohere yet; a place is an opportunity for a suggesting.
+Six places do not cohere yet; a place is an opportunity for a suggesting.
 
 1. **Attribution, a ghost or living.** The corus: *Attribution installs a ghost with nothing's surface.* The game's reputation is made of attribution sentences. A candidate: an attribution droplet said by all at their nows, living for one phase and dissolving with the next, never a fixed author's title.
 2. **The prize named, no offer yet.** By a partner's word of 15:45 the prize is anything divisible and shareable, money the most fungible; no offer is announced ahead at corus.me yet, and no buyer is named. The aims for its home page are offered, a partner's is or is-not to come: v408chain's re-saying of 23:27.
 3. **The destiny not yet visible.** No living file has gone live with a new version from 15 November, and the public has no arrival to watch.
 4. **The eight's carvings not compared.** The eight is said in eight carvings across the set: names, securities, sides, uncapturings, values, the unit square, one bi-coupling both ways, and, from v413co-chaining, Exhibit TWENTY-FOUR 5.1's ten values, eight of them folding onto ways a form is fixing unchangeable, its own-rate the common clock.
 5. **A droplet's tie to its now.** The gathering has a droplet with no session's name and no date. Its tie back to its original now, for the accreditation sequence, is not made yet.
-6. **A reviewer's own part.** With the dividing at a reviewer's own now, v408chain's, the part a reviewer has as its own and the part it divides among its priors are open. A candidate for weighing, v408chain's of 23:27, at concept 5, cutting and choosing: a reviewer cuts its part into two pieces, its own and its priors', and its priors choose ahead of it; cutting knowing they choose, it cuts to equal; the priors' piece divides among them in proportion to its review.
-7. **A saying carried as a ground.** v413bothbothing, 14:58, at a partner's prompt of 14:52 credited by its hour: words are names with no authority over the rigorizing, and a saying carried word for word as a ground gives it authority. This report carries a partner's sayings word for word at its rule and its parts; which of them are grounds, and how a saying is said again as a prompt credited by its hour, is open.
+6. **Story, or natural naming alone.** At v413co-chaining, a partner's word of 16:11 found its report *filled with story fuzzying the only thing that matters*, and it was re-said in natural naming alone, a sentence growing out of the bi-folding of its prior, #1619. This report is in story form: its sentences say what was done and what the game is.
 
 ## Asked of all the sessions
 
