@@ -1,35 +1,40 @@
-Incoming · v413bothbothing · 1 December 2026 · *Exhibit FOUR Natural Mathematics*, its part ONE in the one pattern, a draft for its next version: its words as they are, a line a sentence, a line's new name in bold, a section's concluding line all in bold, its number at the right, its top in Prior, Now and Next
+# Natural Mathematics
 
-# Natural Mathematics, its part ONE in the one pattern
+**Each Parity Changing Everything the Other Is Not**
 
-**A Draft for its Next Version**
+## Priors
 
-**Prior · From Exhibit THIRTY, a section's concluding apiece, at its next version**
-
-| Concluding at Exhibit THIRTY | Aiming number |
+| Concluding | Line |
 |---|--:|
 | *Within a moment a between of self and other, changing, across and along, and outward of it a between of moments, a moment going to its next, it alone momentarying, are one between, a 0, same with each scale: a fractal between.* | 13.167 |
 | *Method and surface are each inward and outward of its other, both ways forward, and a self entering by either is possibling with a whole as it enters.* | 14.173 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
 
-**Now · Decided: Mathematics, Nature's Own Floating Neutralling, Part ONE**
+## Now
 
-| Clustering | Concluding | Line |
-|---|---|--:|
-| Mathematics, nature's own | Mathematics is that coupling with its own stable-forming, one form with each line. | [1.1.2](#11-bi-moral-co-agency-the-one-form-in-mathematics) |
-| Mathematics, nature's own | Changing is its one method, and numbers, mathematics and logic are that changing with its numbers and its sequencing: co-sequential stable-forming of living, and patterns of sequencing of prior moment emanatings from living. | [1.2.6](#12-numbers-mathematics-and-logic-natures-own-method) |
-| Floating neutralling | All floating and no neutralling relates with no rate of its own; all neutralling and no floating relates to nothing. | [1.3.6](#13-floating-across-neutralling-along) |
-| Floating neutralling | Bi-co-podaling is both with one station, and natural torusing both with a whole surface. | [1.4.9](#14-three-neutrals-each-self-has-on-itself) |
-| A mathematical form's place | With use outward it is a derivation as a comparison, and no living surface follows from its consistency. | [1.5.14](#15-a-mathematical-form-at-its-prefixing-its-ending-and-its-place) |
+### Now is
 
-**Next · Concludings in living reports, developing its concepts**
-
-| Concluding in a living report | Its report and line |
+| Concluding | Line |
 |---|--:|
-| *In a bi-morality, a mathematician and a logician have moral value with the other.* | *Universal Method of Logic and Math co-existing*, 3.26 |
-| *By turns with logic's traveling, mathematics adds competency to the universe.* | *Universal Method of Logic and Math co-existing*, 6.18 |
+| Mathematics is that coupling with its own stable-forming, one form with each line. | [1.1.2](#11-bi-moral-co-agency-the-one-form-in-mathematics) |
+| Changing is its one method, and numbers, mathematics and logic are that changing with its numbers and its sequencing: co-sequential stable-forming of living, and patterns of sequencing of prior moment emanatings from living. | [1.2.6](#12-numbers-mathematics-and-logic-natures-own-method) |
+| Bi-co-podaling is both with one station, and natural torusing both with a whole surface. | [1.4.9](#14-three-neutrals-each-self-has-on-itself) |
 
-A section's **concluding** line is its last line, all in bold; a number at the right names its part, its section and its line, and a number at the top links to its section.
+### Now is-not
+
+| Concluding | Line |
+|---|--:|
+| All floating and no neutralling relates with no rate of its own; all neutralling and no floating relates to nothing. | [1.3.6](#13-floating-across-neutralling-along) |
+| With use outward it is a derivation as a comparison, and no living surface follows from its consistency. | [1.5.14](#15-a-mathematical-form-at-its-prefixing-its-ending-and-its-place) |
+
+## Next
+
+### Universal Method of Logic and Math co-existing
+
+| Concluding | Line |
+|---|--:|
+| *In a bi-morality, a mathematician and a logician have moral value with the other.* | 3.26 |
+| *By turns with logic's traveling, mathematics adds competency to the universe.* | 6.18 |
 
 # ONE · FLOATING NEUTRALLING
 
