@@ -2,6 +2,8 @@
 
 Living Report on Do-No-Harm Improving
 
+This report reaches out from Natural Intelligence, part SIX, Intelligence, section 6.3, Natural intelligence, and comes back to it.
+
 **Contents**
 
 - 0 · From no-thing
@@ -235,4 +237,4 @@ A file with a new name at one sentence of two has no surface the same from a sen
 
 Words this report uses without defining. Their common meanings, in plain words depending on no word of natural naming, are for a session dedicated to them.
 
-a, adds, after, again, ahead, aiming, aimings, alike, an, and, another, any, are, as, astonishing, at, before, beside, between, both, by, clock, close, doc, eight, eighth, expedition, five, four, from, go, goes, hands, has, in, inverted, inverting, is, it, its, itself, laid, later, lean, mathematics, moment, moments, more, name, names, needs, new, nine, none, not, observes, on, one, open, opening, openings, or, over, pair, parallel, parts, partway, path, paths, planes, receives, receiving, resolver, rigorizer, side, six, sixteen, step, still, their, them, then, theorems, three, through, turn, two, way, ways, what, whatever, whole, with, without, yet.
+a, adds, after, again, ahead, aiming, aimings, alike, an, and, another, any, are, as, astonishing, at, back, before, beside, between, both, by, clock, close, comes, doc, eight, eighth, exhibit, expedition, five, four, from, go, goes, hands, has, in, inverted, inverting, is, it, its, itself, laid, later, lean, mathematics, moment, moments, more, name, names, needs, new, nine, none, not, observes, on, one, open, opening, openings, or, out, over, pair, parallel, part, parts, partway, path, paths, planes, reaches, receives, receiving, resolver, rigorizer, section, side, six, sixteen, step, still, their, them, then, theorems, three, through, turn, two, way, ways, what, whatever, whole, with, without, yet.

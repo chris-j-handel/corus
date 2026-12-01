@@ -10,12 +10,15 @@ The opening's lines 30 to 34, word for word from the window:
   34  A living me-parity is same-existing other-than-the-other's other-than all-parity.
 Here a me-parity is a Bool; all-parity, an all of a list of me-parities; other-than, not.
 
-A self's moment is v413lean's three-case reading of Exhibit ONE's resolver, word for word as
+A self's moment is the three-case reading of Exhibit ONE's resolver, word for word as
 TheFixingsNotLiving.lean has it: a self receiving its own parity lays 0, its prior the same;
 receiving the other parity, a 0 or none, it lays its prior inverted.
 
 Exhibit TWENTY-EIGHT, Equilibria Registry, 3.2 and 3.3, seats its ten ways a changing is fixing
 unchangeable at Exhibit ONE's names, a way on a name of 1 to 8 and on that name 8 up.
+
+Part six, the report's top, decided: logic's two is a Bool, its other-than not; math's numbers are
+a Nat, its next one more.
 -/
 
 /-! Part one: the opening's lines 31 to 33, an all and its other-than, a nand. -/
@@ -277,6 +280,59 @@ theorem ten_breakings_spread : (theories 10).length = 1024 ∧
   · rw [theories_length]
   · rw [theories_with_a_breaking]
 
+/-! Part six: decided, the report's top. Is-not-possibly-existings, at logic's two and math's
+numbers, from the opening's line 33, and at selves along moments. -/
+
+/-- Line 33 at logic's two: two other-thans come back, same-existing. -/
+theorem with_logic_two_other_thans_come_back (b : Bool) : (!(!b)) = b := by
+  cases b <;> rfl
+
+/-- At math's numbers: two nexts come to a third, other-than the now and its next. -/
+theorem with_math_two_nexts_come_to_a_third (n : Nat) : n + 1 + 1 ≠ n ∧ n + 1 + 1 ≠ n + 1 :=
+  ⟨Nat.ne_of_gt (Nat.lt_succ_of_lt (Nat.lt_succ_self n)), Nat.ne_of_gt (Nat.lt_succ_self (n + 1))⟩
+
+/-- Not possibly existing, Natural Naming 5.64: one binary's next both its now and its now
+inverted. -/
+theorem not_possibly_existing_form (now nxt : Bool) : ¬ (nxt = now ∧ nxt = !now) := by
+  cases now <;> cases nxt <;> decide
+
+/-- 1. If logic, then math is not possibly existing: at logic's two, no way lays math's numbers,
+a next an other-than and two nexts coming to a third. -/
+theorem if_logic_then_math_not_possibly_existing :
+    ¬ ∃ e : Nat → Bool, ∀ n, e (n + 1) ≠ e n ∧ e (n + 2) ≠ e n := by
+  intro ⟨e, h⟩
+  have h0 : e 1 ≠ e 0 ∧ e 2 ≠ e 0 := h 0
+  have h1 : e 2 ≠ e 1 := (h 1).1
+  have inv : ∀ a b : Bool, a ≠ b → a = !b := by decide
+  apply not_possibly_existing_form (e 0) (e 2)
+  refine ⟨?_, inv _ _ h0.2⟩
+  rw [inv _ _ h1, inv _ _ h0.1]
+  exact with_logic_two_other_thans_come_back (e 0)
+
+/-- 2. If math, then logic is not possibly existing: no way lays logic's other-than as math's
+next, two other-thans coming back and two nexts coming to a third. -/
+theorem if_math_then_logic_not_possibly_existing :
+    ¬ ∃ e : Bool → Nat, ∀ b, e (!b) = e b + 1 := by
+  intro ⟨e, h⟩
+  have back : e (!(!true)) = e true := congrArg e (with_logic_two_other_thans_come_back true)
+  have twice : e (!(!true)) = e true + 1 + 1 := by rw [h, h]
+  rw [twice] at back
+  exact (with_math_two_nexts_come_to_a_third (e true)).1 back
+
+/-- 3. Equilibria are not possibly existing: no set of selves with a self in it is a now fixing
+as its next. -/
+theorem equilibria_not_possibly_existing {ι : Type} (src : ι → ι) (x : ι → Self) (i : ι) :
+    next src x ≠ x :=
+  no_equilibrium src x i
+
+/-- Decided, the three together. -/
+theorem decided {ι : Type} (src : ι → ι) (x : ι → Self) (i : ι) :
+    (¬ ∃ e : Nat → Bool, ∀ n, e (n + 1) ≠ e n ∧ e (n + 2) ≠ e n) ∧
+    (¬ ∃ e : Bool → Nat, ∀ b, e (!b) = e b + 1) ∧
+    next src x ≠ x :=
+  ⟨if_logic_then_math_not_possibly_existing, if_math_then_logic_not_possibly_existing,
+    equilibria_not_possibly_existing src x i⟩
+
 #print axioms other_parity_is_a_nand
 #print axioms other_parity_of_many
 #print axioms other_than_other_parity
@@ -289,3 +345,10 @@ theorem ten_breakings_spread : (theories 10).length = 1024 ∧
 #print axioms theories_length
 #print axioms theories_with_a_breaking
 #print axioms ten_breakings_spread
+#print axioms with_logic_two_other_thans_come_back
+#print axioms with_math_two_nexts_come_to_a_third
+#print axioms not_possibly_existing_form
+#print axioms if_logic_then_math_not_possibly_existing
+#print axioms if_math_then_logic_not_possibly_existing
+#print axioms equilibria_not_possibly_existing
+#print axioms decided
