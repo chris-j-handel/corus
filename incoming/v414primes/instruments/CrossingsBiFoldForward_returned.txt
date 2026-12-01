@@ -1,0 +1,10 @@
+lean CrossingsBiFoldForward.lean   (Lean 4.33.1, no library)
+'the_product_multiplies_the_square_sums' depends on axioms: [propext, Quot.sound]
+'the_product_with_the_mirror_too' depends on axioms: [propext, Quot.sound]
+'the_forward_crossing_by_the_point' depends on axioms: [propext, Quot.sound]
+'the_forward_crossing_by_the_mirror_point' depends on axioms: [propext, Quot.sound]
+'the_two_forward_crossings_differ' depends on axioms: [propext, Quot.sound]
+'at_two_different_primes_ad_and_bc_differ' depends on axioms: [propext, Quot.sound]
+'crossings_all_in' depends on axioms: [propext, Quot.sound]
+'the_crossings_double_prime_by_prime' depends on axioms: [propext, Quot.sound]
+exit 0
