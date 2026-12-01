@@ -6,8 +6,8 @@ Live Reporting on the collection of universal misunderstandings
 
 | Concluding | Line |
 |---|---:|
-| 1. If logic, then math is not possibly existing. | 2.4 |
-| 2. If math, then logic is not possibly existing. | 3.2 |
+| 1. With logic, math is not possibly existing. | 2.4 |
+| 2. With math, logic is not possibly existing. | 3.2 |
 | 3. Equilibria are not possibly existing. | 4.2 |
 | 4. Logic with a moment and living along moments are one same living thing. | 1.8 |
 | 5. A thing of breakings alone is a not-possibly-same-existing. | 5.7 |
@@ -66,14 +66,14 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | **Not possibly existing** is a next both its now and other-than its now. | 2.1 |
 | **Math** is a next and a next again, other-than its priors. | 2.2 |
 | With logic, two other-thans come back. | 2.3 |
-| **If logic, then math is not possibly existing.** | 2.4 |
+| **With logic, math is not possibly existing.** | 2.4 |
 
 ## 3 · With math
 
 | Naming and explaining | Line |
 |---|---:|
 | With math, two nexts come to a third. | 3.1 |
-| **If math, then logic is not possibly existing.** | 3.2 |
+| **With math, logic is not possibly existing.** | 3.2 |
 
 ## 4 · Equilibria
 
@@ -167,4 +167,4 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | In, named at Natural Naming: binary and binaries, 4.12; bothbothing, 4.15; eight, 4.15; gathering, 5.36; going, 7.2; line, 5.44; resolver, 2.4; root, 4.11; ten, 4.9; three, 5.39; whole, 2.2; word and words, 4.18. | 10.3 |
 | Out, dissolved at Natural Naming 2.4, here in a sense other than its dissolving: along, with ten unchangeables, here along moments; as, with a reason, here a naming; beat, here a way's own name; beside, with the universe, here from beside; in and out, of a place, here a ghost's place and from living out; opening, of a moment, here a way's own name and the opening lines; posits, with a set's own voice, here a field's own posit; round, said by spiral, here an instrument's name. | 10.4 |
 | Re-said at this menu with Natural Naming's sayings: faces, as sides; seat and seated, as sit; at a moment, as with a moment; more, as several; another, as an other. | 10.5 |
-| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, are, asking, axiom, back, be, behind, bold, both, branch, but, by, chemistry, choosing, circuit, co-chaining, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, field, fixes, fixing, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, then, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
+| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, are, asking, axiom, back, be, behind, bold, both, branch, but, by, chemistry, choosing, circuit, co-chaining, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, field, fixes, fixing, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
