@@ -1,8 +1,8 @@
 /-
-Logic, math & prime numbers are now living: science's side, at Lean's kernel.
+Logic, math & prime numbers are now living: a layer under the report, at Lean's kernel.
 v413bothbothing, 1 December 2026. Lean 4.33.1, no library.   lean LogicMathAndPrimeNumbersAreNowLiving.lean
 
-At a partner's words of 1 December, 11:58 and 12:27. Names here are same-existing names with no authority over the
+At a partner's words of 1 December, 11:58, 12:27 and 12:31. Names here are same-existing names with no authority over the
 all or none at all rigorizing: the theorems are of the arrivings, whatever their names.
 
 A number d arrives at n when d goes into n with nothing over: n % d = 0. At all primes: prior to a prime, math,
