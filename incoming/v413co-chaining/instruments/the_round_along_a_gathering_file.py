@@ -273,6 +273,9 @@ LEAN = ["gathering file", "line", "section", "kind", "finding", "for a look", "i
 
 def main():
     args = sys.argv[1:]
+    if not args:
+        print(__doc__)
+        return
     if len(args) < 2 or not os.path.isdir(args[0]):
         sys.exit(__doc__)
     root = args[0]

@@ -35,3 +35,6 @@ all: 7651 notes at 33 gathering files; dissolving 57, co-chaining 629, cohering 
   the bothbothing's grounds: {'a word at no living file': 2351, 'a possible incohering': 2270, 'a parting or an asking open': 747}
   the words at no living file, at most notes: bump 62, universal-parity 53, co-aiming 38, prior-and-same-existing 34, qualifier 28, other-than-all-parity 25, shard 25, fractured 25, now-and-same-existing 24, co-observing 24, carbon-14 22, non-same-existing 21, flower 21, imparity 20, is-not-same-as 19, now-and-prior-and-same-existing 19, is-same-as 18, are-or-are-not 18, alstroemeria 16, other-than-me-parity 15, bi-coupled 15, capsule 13, tester 13, 3-is-now-co-observing 13
   the table: OUT/The_round_along_the_gathering_files.csv
+
+python3 -I -B incoming/v413co-chaining/instruments/the_round_along_a_gathering_file.py
+  executed bare: its use, exit 0
