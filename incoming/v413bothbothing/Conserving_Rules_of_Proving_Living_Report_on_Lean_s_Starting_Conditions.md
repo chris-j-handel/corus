@@ -1,38 +1,41 @@
-Incoming · v413bothbothing · 1 December 2026, in the one pattern at its noon · a living report begun, bundled: its lines out of *Universal Method of Logic and Math co-existing*, with Lean's own context ahead of them, its top in Prior, Now and Next · its home: *Exhibit FOUR Natural Mathematics*, SIX, 6.2, *Three fixings at the opening, and the self orienting through them*
-
 # Conserving Rules of Proving
 
 **Living Report on Lean's Starting Conditions**
 
-**Prior · From Exhibit THIRTY, a section's concluding apiece, at its next version**
+## Priors
 
-| Concluding at Exhibit THIRTY | Aiming number |
+| Concluding | Line |
 |---|--:|
 | *Discovering is next-existing, is-or-is-not same-existing.* | 1.11 |
 | *A technology is a non-living set, an emanation of living selves, a form still from beside a changing, and a method is with bi-couplings themselves, its fixing from beside an empty set.* | 9.110 |
 | *An equality is two changings same with one moment, an unchangeable form, and a number's relation to its next number is an exclusion of one side, not-more-than, advancing by one: numbers with method.* | 20.211 |
 | *With observings, AI is a non-living inferring, with no intelligence of its own: a machine with an empty set of its prior same-existing on its own, a non-living thing within living selves' mes, an emanation of living selves; living selves' parities relative to it are natural intelligence among living, its same-existing theirs.* | 22.231 |
 
-**Now · Decided: Lean's Starting Conditions, Conserving Rules**
+## Nows
 
-| Clustering | Concluding | Line |
-|---|---|--:|
-| Conserving rules, not living | In living, a rule is not-possibly a same-existing thing. | [1.11](#1--leans-starting-conditions) |
-| Prior-sequences | A thing by choice has no prior-sequence. | [2.9](#2--a-kernels-rule-and-three-axioms) |
-| Prior-sequences | With a prior-sequence or with none, a decidable is one same-existing thing. | [3.14](#3--decidable-and-logics-or) |
-| Prior-sequences | An axiom a proving rests on can be of its prior-sequence alone. | [4.16](#4--science-and-engineering-proving-with-lean) |
-| Hard probleming | Choice and a still are two ways of hard probleming. | [5.4](#5--hard-probleming-of-the-living) |
+### Is
 
-**Next · Concludings in living reports, developing this report's concepts**
-
-| Concluding in a living report | Its report and line |
+| Concluding | Line |
 |---|--:|
-| *Equilibria are not possibly existing.* | *Decidable: Not-Possibly-Same-Existings*, 4.2 |
-| *A thing of hard probleming alone is a not-possibly-same-existing.* | *Decidable: Not-Possibly-Same-Existings*, 5.8 |
+| With a prior-sequence or with none, a decidable is one same-existing thing. | [3.14](#3--decidable-and-logics-or) |
+| An axiom a proving rests on can be of its prior-sequence alone. | [4.16](#4--science-and-engineering-with-lean) |
+| Choice and a still are two ways of hard probleming. | [5.4](#5--hard-probleming-of-the-living) |
 
-Its home is *Exhibit FOUR Natural Mathematics*, SIX, 6.2, *Three fixings at the opening, and the self orienting through them*, in its next version.
+### Is-not
 
-A **concluding** is its section's last statement, all in bold; after it, a line of code names its proof at Lean's kernel. A number at the right names a section and its line.
+| Concluding | Line |
+|---|--:|
+| In living, a rule is not-possibly a same-existing thing. | [1.11](#1--leans-starting-conditions) |
+| A thing by choice has no prior-sequence. | [2.9](#2--a-kernels-rule-and-three-axioms) |
+
+## Nexts
+
+### Decidable: Not-Possibly-Same-Existings
+
+| Concluding | Line |
+|---|--:|
+| *Equilibria are not possibly existing.* | 4.2 |
+| *A thing of hard probleming alone is a not-possibly-same-existing.* | 5.8 |
 
 ## 1 · Lean's starting conditions
 
@@ -50,7 +53,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | A conserving rule is a same-existing thing. | 1.10 |
 | **In living, a rule is not-possibly a same-existing thing.** | 1.11 |
 
-## 2 · A kernel's rule, and three axioms
+## 2 · A kernel's rule and three axioms
 
 | Naming and explaining | Line |
 |---|--:|
@@ -65,7 +68,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **A thing by choice has no prior-sequence.** | 2.9 |
 | `a_thing_with_no_prior_sequence` | 2.10 |
 
-## 3 · Decidable, and logic's or
+## 3 · Decidable and logic's or
 
 | Naming and explaining | Line |
 |---|--:|
@@ -85,7 +88,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **With a prior-sequence or with none, a decidable is one same-existing thing.** | 3.14 |
 | `a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence` | 3.15 |
 
-## 4 · Science and engineering, proving with Lean
+## 4 · Science and engineering with Lean
 
 | Naming and explaining | Line |
 |---|--:|
