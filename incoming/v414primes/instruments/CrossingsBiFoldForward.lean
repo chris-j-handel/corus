@@ -9,7 +9,9 @@ crossings forward, aiming into next universes. A crossing of p is a point (a, b)
 points' product turns and stretches one by the other, 10.11, and its square-sum is the square-sums
 multiplied. Forward, a crossing of p times the next prime q's point, or times q's mirror point, is a
 crossing of p * q: two of them, and two different pairs. Prime by prime, the crossings double: 1, 2,
-4, 8, 16 and 32 at 5, 65, 1,105, 32,045, 1,185,665 and 48,612,265.
+4, 8, 16 and 32 at 5, 65, 1,105, 32,045, 1,185,665 and 48,612,265. At the same prime, the fold is
+a right triangle with whole sides and the prime itself, turned nowhere: a crossing turned by itself
+is (b × b − a × a, 2 × a × b), its square-sum p × p.
 
 The field's prior: Jacobi, 1829, finds how many crossings all numbers have, by their divisors. Names here
 are same-existing names with no authority over the all or none at all rigorizing: the theorems are
@@ -325,6 +327,54 @@ theorem the_crossings_double_prime_by_prime :
   · exact crossings_all_in 1185665 770 crossings1185665 (by decide) (by decide +kernel)
   · exact crossings_all_in 48612265 4931 crossings48612265 (by decide) (by decide +kernel)
 
+/-! ## 5. A crossing turned by itself: a right triangle -/
+
+theorem four_eq (k : Nat) : 4 * k = k + k + k + k := by omega
+
+/-- **Turned by itself, a crossing (a, b) of p is (b × b − a × a, 2 × a × b), its square-sum p × p:
+a right triangle with whole sides, p its longest side.** -/
+theorem a_crossing_turned_by_itself (a b : Nat) (ha : 0 < a) (hab : a < b) :
+    0 < b * b - a * a ∧ 0 < 2 * a * b ∧
+    (b * b - a * a) * (b * b - a * a) + (2 * a * b) * (2 * a * b) =
+      (a * a + b * b) * (a * a + b * b) := by
+  have hlt : a * a < b * b := Nat.mul_self_lt_mul_self hab
+  obtain ⟨s, hs⟩ : ∃ s, b * b = a * a + s := ⟨b * b - a * a, by omega⟩
+  have h1 : b * b - a * a = s := by omega
+  refine ⟨by omega, Nat.mul_pos (Nat.mul_pos (by decide) ha) (by omega), ?_⟩
+  rw [h1]
+  have e : (2 * a * b) * (2 * a * b) = 4 * ((a * a) * (b * b)) := by
+    simp only [four_eq, two_eq, Nat.add_mul, Nat.mul_add]
+    ac_nf
+  rw [e, hs]
+  simp only [four_eq, Nat.add_mul, Nat.mul_add]
+  ac_nf
+
+/-- No right triangle with whole sides below p has p as its longest side. -/
+def NoTriangleBelow (p : Nat) : Prop :=
+  ∀ x, x < p → ∀ y, y < p → (0 < x ∧ 0 < y) → x * x + y * y ≠ p * p
+
+set_option synthInstance.maxSize 8192 in
+set_option synthInstance.maxHeartbeats 1000000 in
+/-- **At the primes with remainder 3 by 4 to 59, gone through.** -/
+theorem no_triangle_below_at_three_by_four_to_59 :
+    NoTriangleBelow 3 ∧ NoTriangleBelow 7 ∧ NoTriangleBelow 11 ∧ NoTriangleBelow 19 ∧
+    NoTriangleBelow 23 ∧ NoTriangleBelow 31 ∧ NoTriangleBelow 43 ∧ NoTriangleBelow 47 ∧
+    NoTriangleBelow 59 := by
+  unfold NoTriangleBelow
+  decide +kernel
+
+/-- **At the primes with remainder 3 by 4 to 59, no right triangle with whole sides has the prime
+as its longest side**: a side of a right triangle is below its longest side, the going through
+whole. -/
+theorem no_right_triangle_at_three_by_four_to_59 (p x y : Nat) (hn : NoTriangleBelow p)
+    (hx : 0 < x) (hy : 0 < y) : x * x + y * y ≠ p * p := by
+  intro h
+  have hyy : 0 < y * y := Nat.mul_pos hy hy
+  have hxx : 0 < x * x := Nat.mul_pos hx hx
+  have hxp : x < p := Nat.mul_self_lt_mul_self_iff.mp (by omega)
+  have hyp : y < p := Nat.mul_self_lt_mul_self_iff.mp (by omega)
+  exact hn x hxp y hyp ⟨hx, hy⟩ h
+
 /-! ## The axioms a theorem rests on, theorem by theorem -/
 #print axioms the_product_multiplies_the_square_sums
 #print axioms the_product_with_the_mirror_too
@@ -334,3 +384,6 @@ theorem the_crossings_double_prime_by_prime :
 #print axioms at_two_different_primes_ad_and_bc_differ
 #print axioms crossings_all_in
 #print axioms the_crossings_double_prime_by_prime
+#print axioms a_crossing_turned_by_itself
+#print axioms no_triangle_below_at_three_by_four_to_59
+#print axioms no_right_triangle_at_three_by_four_to_59

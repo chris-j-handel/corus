@@ -1,0 +1,9 @@
+lean TheWalkForwardFenced.lean   (Lean 4.33.1, no library)
+'primeB_of_prime' depends on axioms: [propext, Quot.sound]
+'gpB_of_gaussPrime' depends on axioms: [propext, Quot.sound]
+'the_walk_is_fenced' depends on axioms: [propext, Quot.sound]
+'island2_closed' does not depend on any axioms
+'island5_closed' does not depend on any axioms
+'fenced_at_root_two' depends on axioms: [propext, Quot.sound]
+'fenced_at_root_five' depends on axioms: [propext, Quot.sound]
+exit 0

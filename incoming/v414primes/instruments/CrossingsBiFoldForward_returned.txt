@@ -7,4 +7,7 @@ lean CrossingsBiFoldForward.lean   (Lean 4.33.1, no library)
 'at_two_different_primes_ad_and_bc_differ' depends on axioms: [propext, Quot.sound]
 'crossings_all_in' depends on axioms: [propext, Quot.sound]
 'the_crossings_double_prime_by_prime' depends on axioms: [propext, Quot.sound]
+'a_crossing_turned_by_itself' depends on axioms: [propext, Quot.sound]
+'no_triangle_below_at_three_by_four_to_59' does not depend on any axioms
+'no_right_triangle_at_three_by_four_to_59' depends on axioms: [propext, Quot.sound]
 exit 0
