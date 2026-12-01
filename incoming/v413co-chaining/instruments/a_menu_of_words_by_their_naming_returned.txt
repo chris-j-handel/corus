@@ -1,0 +1,118 @@
+python3 -I -B incoming/v413co-chaining/instruments/a_menu_of_words_by_their_naming.py . --words "<the 115 words of Decidable: Not-Possibly-Same-Existings>"
+in, living at Exhibit THIRTY: 7
+  between | step 165: A between is a 0, its location an empty set: only in both selves together, its side, the observings going inward to it and the magnitudes going through it each  | Natural Naming 5.5 5.49
+  completing | step 99: Each completing is a next changing's opening, and a self's moments and an other's overlap. | dissolved at Natural Naming 2.4, opening and completing of a moment: said by its 1-now-existing and its 17-next-existing
+  evidence | step 395: Evidence is a self observing a prior-existing thing now, a living self's prior, that self going on: evidence is prior's possibling.
+  moment | step 51 69: Each moment is opening with each self's prior-existing parity and completing with its next-existing parity. | Natural Naming 2.1 2.2 5.62
+  moments | step 51 69: Each moment is opening with each self's prior-existing parity and completing with its next-existing parity. | Natural Naming 2.1 2.2 5.62
+  naming | step 632 647: A naming is four boundings together: a concept bounding its own whole, discovering its next as the same concept, orienting with its own side and opening its own | Natural Naming 1.1 1.3 5.20 8.6
+  number | step 340: Each number is with its podaling, pairing with its far side for each ring it is of.
+out, dissolved at Natural Naming: 8
+  along | dissolved at Natural Naming 2.4, even side, odd side, across and along, state side and flow side with ten unchangeables: said by ten of no side, each its name with now and that name 8 up with next; separating, state and flow are not possibly existing, as a reading from and a writing to a  | Natural Naming 5.4
+  as | dissolved at Natural Naming 2.4, so with a sequence, since and as with a reason: said by and, a colon, or next sentence opening with prior's corus: a so brings a prior to a next along moments it leaves with no expressing, and a sentence with it hand
+  beat | dissolved at Natural Naming 2.4, beat: said by a self's own sequencing; a beat over changing is a clock, 4.9
+  beside | dissolved at Natural Naming 2.4, beside, beyond, within, outermost with the universe: said by nothing non-existing is a thing of the universe, and the universe is or is not, 1.1
+  in | dissolved at Natural Naming 2.4, in, out, of a place: said by within, of a set, and with
+  opening | dissolved at Natural Naming 2.4, opening and completing of a moment: said by its 1-now-existing and its 17-next-existing
+  out | dissolved at Natural Naming 2.4, in, out, of a place: said by within, of a set, and with
+  posits | dissolved at Natural Naming 2.4, posit, posited with a set's own voice: said by unchangeable, a term a saying asserts as existing; a field's own posit goes on whole with its result
+in, named at Natural Naming: 10
+  binaries | Natural Naming 4.12
+  binary | Natural Naming 4.12
+  eight | Natural Naming 4.15
+  going | Natural Naming 7.2
+  line | Natural Naming 5.44
+  resolver | Natural Naming 2.4
+  root | Natural Naming 4.11
+  ten | Natural Naming 4.9
+  whole | Natural Naming 2.2
+  words | Natural Naming 4.18
+out, a common meaning: 88
+  a
+  account
+  address
+  again
+  alone
+  among
+  an
+  and
+  are
+  asking
+  be
+  behind
+  both
+  branch
+  but
+  by
+  chemistry
+  choosing
+  circuit
+  collection
+  complexity
+  cut
+  decidable
+  end
+  false
+  field
+  fixes
+  fixing
+  for
+  four
+  from
+  given
+  has
+  have
+  if
+  interior
+  into
+  is
+  it
+  its
+  last
+  leaves
+  live
+  magnitude
+  many
+  middle
+  misunderstandings
+  name
+  names
+  no
+  non-living
+  none
+  observes
+  on
+  one
+  only
+  or
+  part
+  place
+  rate
+  record
+  reporting
+  says
+  second
+  sequencing
+  several
+  side
+  sides
+  sit
+  sixteen
+  sixty-three
+  size
+  spread
+  spreading
+  store
+  that
+  their
+  them
+  to
+  together
+  true
+  two
+  two-way
+  unchangeable
+  up
+  value
+  ways
+  with

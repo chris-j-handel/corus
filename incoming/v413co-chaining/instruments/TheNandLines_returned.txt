@@ -1,0 +1,10 @@
+lean TheNandLines.lean   (Lean 4.33.1, no library)
+'other_than_is_not' does not depend on any axioms
+'both_is_and' does not depend on any axioms
+'either_is_or' does not depend on any axioms
+'fifteen_lines_are_the_moment' does not depend on any axioms
+'no_prior_lays_its_surfacing' does not depend on any axioms
+'one_line_one_nand' does not depend on any axioms
+'one_line_a_me_its_own_other' does not depend on any axioms
+'three_sentences' does not depend on any axioms
+exit 0
