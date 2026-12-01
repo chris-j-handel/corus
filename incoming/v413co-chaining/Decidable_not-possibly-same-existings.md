@@ -54,7 +54,7 @@ At Lean's kernel: logic and math and equilibria together with no axiom, `decided
 | This report's concludings back at Exhibit THIRTY's group 20, by the three fates. | 9 |
 | The fewest priors a me-universe opens from, one living report of its own. | Minimal Opening of a Me-Universe |
 
-This report reaches out from Exhibit THIRTY Co-Chaining Logic Registry, group 20, No proof of the whole, an unchangeable form, and comes back to it.
+This report reaches out from Exhibit THIRTY Co-Chaining Logic Registry, group 20, No proof of the whole, an unchangeable form, and comes back to it. It is dormant: whole at its home, open to a session passing through.
 
 A **concluding** is its section's last sentence, in bold, and the right column names its section and its line.
 

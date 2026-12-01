@@ -2,7 +2,7 @@
 
 Live Reporting on the fifteen lines and the one line
 
-This report reaches out from Exhibit ONE Natural Resolver, at its table One self, one moment, and comes back to it.
+This report reaches out from Exhibit ONE Natural Resolver, at its table One self, one moment, and comes back to it. It is dormant: whole at its home, open to a session passing through.
 
 **Contents**
 
