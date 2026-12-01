@@ -2,7 +2,7 @@
 
 Living Report on Do-No-Harm Improving
 
-This report reaches out from Natural Intelligence, part SIX, Intelligence, section 6.3, Natural intelligence, and comes back to it.
+This report reaches out from Natural Intelligence, part SIX, Intelligence, section 6.3, Natural intelligence, and comes back to it. It is dormant: whole at its home, open to a session passing through.
 
 **Contents**
 
