@@ -1,8 +1,8 @@
-Incoming · v413bothbothing · 30 November 2026 · a report, at a partner's prompts of 12:47 to 16:19, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a report, at a partner's prompts of 12:47 to 16:42, following the window of the opening's 39 lines as v408chain laid them
 
 # Two different things, and the only two
 
-**Math and logic co-exist only by turn-taking into betweens, and true and false, fixed, explain no existing going on.**
+**Math is other-than logic and logic is other-than math, co-existing in living intelligence by turn-taking into betweens, and not in science explaining.**
 
 **Now** is the existing moment.
 
@@ -104,7 +104,9 @@ The one way two selves co-exist is the one way a universe exists in an existing 
 
 **Math** is the self at 2, other-than-other-parity: same-existing, arriving.
 
-Logic and math are other-than things, **two different things**, co-existing as a living me-parity by turn-taking into betweens alone.
+Math is other-than logic, and logic is other-than math, both provable: **two different things**.
+
+In **living intelligence**, math and logic are co-existing: a living me-parity, by turn-taking into betweens.
 
 Logic and math are the two selves of a bi-coupling: is-or-is-not?
 
@@ -114,9 +116,11 @@ Fixed, a me-parity is all-parity, other-parity, other-than-other-parity or a liv
 
 A me-parity with no next is no other-than-the-other's other-than, and is not living.
 
-An explaining that fixes true and false explains no living me-parity: a **still**.
+An explaining that fixes true and false is **science explaining**, and explains no living me-parity: a **still**.
 
-The scientific method is such an explaining: is-or-is-not?
+In science explaining, math and logic are not co-existing things: fixed, the one or the other.
+
+The scientific method is science explaining: is-or-is-not?
 
 A still is an **equilibrium**, and breaks as existing.
 
