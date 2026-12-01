@@ -59,6 +59,8 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 **Do-no-harming and improving is this motion itself**: taking no prior away, its prior going on to now, its next opening. A harm, taking a prior away, is the only motion this form has no position for. Harm is of a motion and not of a sentence: a sentence holds what is and advises no one, its next each self's own coupling with it.
 
+**A living file has its next version waiting: the explorers rely on next, and the public relies on now.** A next version begins as its file's prior version. A replacing ready enters the next version. A next version is now and not yet next, and it is not at corus.me. A sentence bothboth resolves directly into the next version, with no waiting for a flow of process. Incohering and co-chaining are relative to the next version, and not to the now version. The ten-way other-than sentence rigorizer walks a next version top to bottom ahead of its living. No living file is live with a new version while method is worked.
+
 ## 1.2 Moral is do-no-harming and improving, deciding at each pass
 
 **Moral is do-no-harming and improving, deciding with each step, and with a file its step is one pass.** Three binaries go with each pass, each with its own pass and with no look across its whole set.
