@@ -24,3 +24,20 @@ theorem between_twin_primes (p : Nat) (hp : Prime' p) (hq : Prime' (p + 2)) (h3 
     (by rw [m3b]; exact h3b)
 
 #print axioms between_twin_primes
+
+/-- Five consecutive numbers around a twin crossing past 5, p − 1 to p + 3: one of the three
+not prime, p − 1, p + 1 or p + 3, is a multiple of five. -/
+theorem five_around_twin_crossing (p : Nat) (hp : Prime' p) (hq : Prime' (p + 2)) (h5 : 5 < p) :
+    5 ∣ p - 1 ∨ 5 ∣ p + 1 ∨ 5 ∣ p + 3 := by
+  have a : p % 5 ≠ 0 := by
+    intro h; rcases hp.2 5 (Nat.dvd_of_mod_eq_zero h) with h | h <;> omega
+  have b : (p + 2) % 5 ≠ 0 := by
+    intro h; rcases hq.2 5 (Nat.dvd_of_mod_eq_zero h) with h | h <;> omega
+  have key : ∀ r, r < 5 → r ≠ 0 → (r + 2) % 5 ≠ 0 → r = 1 ∨ r = 4 ∨ r = 2 := by decide
+  have m : (p % 5 + 2) % 5 = (p + 2) % 5 := by rw [Nat.add_mod p 2 5]
+  rcases key (p % 5) (Nat.mod_lt _ (by decide)) a (by rw [m]; exact b) with h | h | h
+  · exact Or.inl (Nat.dvd_of_mod_eq_zero (by omega))
+  · exact Or.inr (Or.inl (Nat.dvd_of_mod_eq_zero (by omega)))
+  · exact Or.inr (Or.inr (Nat.dvd_of_mod_eq_zero (by omega)))
+
+#print axioms five_around_twin_crossing
