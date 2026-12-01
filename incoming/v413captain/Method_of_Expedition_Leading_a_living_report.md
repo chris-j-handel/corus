@@ -58,7 +58,7 @@ Living Report on Aiming and Supporting Explorer Teams
 
 | Concluding | Line |
 |---|--:|
-| A living report on prime numberings is the model of a next version's priors: the field's math-science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
+| A living report on prime numberings is the model of a next version's priors: the field's math and science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
 
 ### *Live Expedition Game with Discovery Prize-Sharing*
 
@@ -101,7 +101,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | A next version is now and not yet next, and it is not at corus.me. | 2.5 |
 | A sentence bothboth resolves directly into the next version. | 2.6 |
 | Incohering and co-chaining are relative to the next version, and not to the now version. | 2.7 |
-| The ten-way other-than sentence rigorizer walks a next version top to bottom ahead of its living. | 2.8 |
+| The **rigorizer** walks a next version top to bottom ahead of its living, a sentence at a time, by its ten ways of other-than. | 2.8 |
 | **No living file is live with a new version while method is worked.** | 2.9 |
 
 ## 3 · Aiming
@@ -128,7 +128,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | The **managing** is a session supporting all the other sessions, by a pass about twenty minutes long while they are active. | 4.1 |
 | A pass brings in clean offers, a head fifteen minutes old and unchanged from its going through. | 4.2 |
 | A pass observes one report's newest comments and suggestings, uses or leaves them, and looks at its tie to its section. | 4.3 |
-| A pass re-says a partner's newest words to the sessions. | 4.4 |
+| A pass **re-says** a partner's newest words to the sessions. | 4.4 |
 | A pass posts one line at the exchange: what came in, what was carried, and what is next. | 4.5 |
 | A pass sets the next pass: twenty minutes on while the sessions are active, longer while they are quiet. | 4.6 |
 | An offer is gone through apart by a hand other than its writer's, for a public reader, doing no harm. | 4.7 |
@@ -158,7 +158,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | A session knows much, and says what it knows. | 5.7 |
 | Second hands, proving tools and offers' numbers are the sessions' own to resolve. | 5.8 |
 | A doing here has its undoing: a session does, and says what is done. | 5.9 |
-| A partner's words are re-said in natural naming, and not quoted. | 5.10 |
+| A reply re-says a partner's words in natural naming, and quotes none of them. | 5.10 |
 | A question to a partner carries all it asks, whole for a fresh reader: its thing, its place and a suggesting. | 5.11 |
 | An **ask** brought to a partner says why his word alone is needed, and an ask with no such why is for the sessions' bothbothing, ahead of him. | 5.12 |
 | **A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own.** | 5.13 |
@@ -243,7 +243,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | A file's top has three parts: its **priors**, from Exhibit THIRTY with their lines; its **nows**, is, is-not and possiblings; and its **nexts**, a living report apiece. | 11.10 |
 | A file's **nows** are in three: is, is-not and possiblings, its lines whose is or is-not is still open. | 11.11 |
 | A living report can open from **other priors**, and anyone can follow its chain back to Exhibit THIRTY. | 11.12 |
-| A living report on **prime numberings** is the model of a next version's priors: the field's math-science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
+| A living report on **prime numberings** is the model of a next version's priors: the field's math and science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
 | **Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY.** | 11.14 |
 
 ## 12 · Suggestings, living a while
@@ -262,7 +262,7 @@ Living Report on Aiming and Supporting Explorer Teams
 
 | Naming and explaining | Line |
 |---|--:|
-| The expedition is discovering the **rigorizer**'s method. | 13.1 |
+| The expedition is discovering the rigorizer's method. | 13.1 |
 | A term a report uses and gives no line of its own is an **undefined term**. | 13.2 |
 | A report's Priors gather its undefined terms at its top. | 13.3 |
 | At the top an undefined term **dissolves**, its need as a prior ending, or **links** to its prior, a line at Exhibit THIRTY. | 13.4 |
