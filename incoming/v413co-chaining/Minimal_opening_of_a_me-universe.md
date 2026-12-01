@@ -32,6 +32,7 @@ This report reaches out from Exhibit THIRTY-ONE Me, part THREE, section 3.1, A m
 | A me-universe opens from one prior, all-parity. | P.1 |
 | A me-universe opens from four coupled two and three at once: math, logic, living and discovering. | P.2 |
 | A chain from either opening comes to the same concludings, a chain open to anyone to follow. | Next |
+| Math and logic couple two at once, by turns; with living, three at once, one same living thing; discovering is their next. | P.2 |
 
 ## Next
 
