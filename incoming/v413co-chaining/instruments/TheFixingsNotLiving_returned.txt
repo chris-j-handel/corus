@@ -26,4 +26,11 @@ lean TheFixingsNotLiving.lean   (Lean 4.33.1, no library)
 'self_emptying_keeps_the_surface' depends on axioms: [propext, Quot.sound]
 'one_new_name' depends on axioms: [propext]
 'no_fixed_surface' depends on axioms: [propext, Quot.sound]
+'one_spiral_direction' does not depend on any axioms
+'other_turn_no_step' does not depend on any axioms
+'two_hands_one_direction' does not depend on any axioms
+'now_first_and_prior_first' does not depend on any axioms
+'both_across_paths' does not depend on any axioms
+'one_across_path_open' does not depend on any axioms
+'bi_coupling_living' depends on axioms: [propext, Quot.sound]
 exit 0

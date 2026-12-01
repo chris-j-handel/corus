@@ -1,0 +1,14 @@
+lean TheNotPossiblySameExistings.lean   (Lean 4.33.1, no library)
+'other_parity_is_a_nand' does not depend on any axioms
+'other_parity_of_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'other_than_other_parity' depends on axioms: [propext]
+'nand_alone' does not depend on any axioms
+'moment_by_nand_alone' does not depend on any axioms
+'no_equilibrium' does not depend on any axioms
+'logic_at_a_moment_living_across' does not depend on any axioms
+'sixteen_names_four_binaries' does not depend on any axioms
+'ten_seated' depends on axioms: [propext]
+'theories_length' depends on axioms: [propext, Quot.sound]
+'theories_with_a_breaking' depends on axioms: [propext, Quot.sound]
+'ten_breakings_spread' depends on axioms: [propext, Quot.sound]
+exit 0
