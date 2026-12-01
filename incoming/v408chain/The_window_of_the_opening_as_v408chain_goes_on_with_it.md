@@ -1,16 +1,16 @@
-Incoming · v408chain · 30 November 2026, at its closing, and 1 December · the working document's one copy, at its revision 45
+Incoming · v408chain · 30 November 2026, at its closing, and 1 December · the working document's one copy, at its revision 82
 
 # The window of the opening as v408chain goes on with it
 
-*The working document of this session, among the account's artifacts by its title. Its link is in no file: a partner hands a session the link. This copy is word for word at its revision 45, its date and a partner's mention aside, a record: it carries a partner's sayings as given, beside what the going through found, and no word in it is with authority.*
+*The working document of this session, among the account's artifacts by its title. Its link is in no file: a partner hands a session the link. This copy is word for word at its revision 82, its date and its byline's mention aside, a record: its sentences are weighed by their value alone, beside what the going through found, with no saying quoted as a ground and no session named as a sentence's source, and no word in it is with authority.*
 
 The lines of both are here as they were left on 25 November, a line a row, and a place found is beside its lines. Say a line again in its own cell, or write your suggesting beside its place, and I go through it against the prior lines, all or none.
 
-## A partner's newest, 26 to 29 November
+## Sentences newer than the lines, 26 to 29 November
 
-The lines below are of 25 November. These sayings are newer, given at other sessions and laid as notes for the opening. None is a line of both yet. A saying is beside the lines it moves, with what my going through finds.
+The lines below are of 25 November. These sentences are newer, laid as notes for the opening. None is a line of both yet. A sentence is beside the lines it moves, with what going through it finds.
 
-| A partner's saying, as given | The lines it moves | As gone through, by the lines |
+| A sentence | The lines it moves | As gone through, by the lines |
 | --- | --- | --- |
 | *My* dissolves as natural naming, and *me-universe* alone is the name. An is-not, 27 November. | 25, 26 | 25 and 26 are open by it. It answers 25's found place, 17's thing by a second name. *Me-universe* has no line: 13 names a named-universe. |
 | *Me is a same-named living self.* 27 November. | 26 | Same-named, 5, and a self, 18, are prior lines. Living has no line ahead of it, and at 34 living is of a me-parity, named from me: a circle. By 18 a self is same-named already, and living alone parts a me from a self. With no line of living, a me is a self by a second name, place 2. |
@@ -19,36 +19,36 @@ The lines below are of 25 November. These sayings are newer, given at other sess
 | *all parities are outward … if parities are not all outward everything collapses* 27 November. | 52, 30 to 34; the cards 43, 44 and 46 | No line of both says inward or outward. The cards say them of bi-foldings and of names, not of a parity. 52 says a parity with no direction, a self's own now. |
 | *Fractaling me-now-parities is the universal method of co-intelligencing me-universes.* With the naming fractaling, 27 November. | the card 46, fractal | Fractaling is the doing of 46's fractal. Me-now-parities, method, co-intelligencing and me-universes are names with no line of both. |
 | *a prior is not a living self* 26 November. | 17, 18, 34 | By 18 a self is with its own prior-sequence, and by 17 that is of prior moments: by the lines too a prior is a self's and is no self. Living has no line. |
-| All proving is co-chaining, cohering, both-both and same, in a named universe, all or none. 26 November, in v408primes' words. | 13, and the going through of all lines | The going through here is by the first two. Both-both is a partner's word with mine. Same has no line, place 11. |
-| Nothing in nature comes a second time, and no going back is possibly existing. 27 November, in a session's words. | the card 42, a bi-folding | No line of both says a coming a second time. The card 42 says a bi-folding coming to its starting name again: one place, open by it. |
-| A me-parity is a 0. 27 November, in a session's words. | 30, 31; the waiting line of a self's 0 | No line of both names a 0. A me-parity's line, 30, and the waiting line of a self's 0 are at it. |
-| A self is a universal set of me-parities, now-existing in their own me-universes, in a self's all-parity. 29 November, in a session's words. | 18, 26, 30, 31 | Executed at 18's place: a me-parity, a me and all-parity are names of lines after a self's place, and 30 and 31 are said with a bi-coupling of two selves: a circle through 18. A session's sentence says it whole by the lines: A universal set of a self's me-parities is its self-parity. |
-| Observing is by other-than alone, is or is-not, and same-as is a same-named thing, the result of the other-than-ings. 29 November, in a session's words. | 4, 5; place 2 | By it other-than is ahead of same-named. Line 4 says other-than by the same name, and 5 says same-named by other-than: 4's order is turned by it. It is place 2's root, with your direction at it. |
-| Living is universal self prime interest. This is me-universal all-parity. 29 November, as given. | 13, 18, 21, 26, 31, 34 | Gone through at the place open now, below. |
+| All proving is co-chaining, cohering, both-both and same, in a named universe, all or none. 26 November. | 13, and the going through of all lines | The going through here is by the first two. Both-both is a word of both. Same has no line, place 11. |
+| Nothing in nature comes a second time, and no going back is possibly existing. 27 November. | the card 42, a bi-folding | No line of both says a coming a second time. The card 42 says a bi-folding coming to its starting name again: one place, open by it. |
+| A me-parity is a 0. 27 November. | 30, 31; the waiting line of a self's 0 | No line of both names a 0. A me-parity's line, 30, and the waiting line of a self's 0 are at it. |
+| A self is a universal set of me-parities, now-existing in their own me-universes, in a self's all-parity. 29 November. | 18, 26, 30, 31 | Executed at 18's place: a me-parity, a me and all-parity are names of lines after a self's place, and 30 and 31 are said with a bi-coupling of two selves: a circle through 18. A session's sentence says it whole by the lines: A universal set of a self's me-parities is its self-parity. |
+| Observing is by other-than alone, is or is-not, and same-as is a same-named thing, the result of the other-than-ings. 29 November. | 4, 5; place 2 | By it other-than is ahead of same-named. Line 4 says other-than by the same name, and 5 says same-named by other-than: 4's order is turned by it. It is place 2's root, with your direction at it. |
+| Living is universal self prime interest. This is me-universal all-parity. 29 November. | 13, 18, 21, 26, 31, 34 | Gone through at the place open now, below. |
 
 ## The place open now: living
 
-**Your saying of 29 November:** *Living is universal self prime interest. This is me-universal all-parity.*
+**The sentence weighed, 29 November:** *Living is universal self prime interest. This is me-universal all-parity.*
 
 **By the lines, executed:**
 
 - A self is line 18's, a me line 26's, and all-parity line 31's.
 - Open, no line naming them: *prime* and *interest*. *Universal* by itself is open too: line 6 names a universal set.
-- Two names no later line says find a need here, if they are what your words say: a universal-set-of-selves, line 21, as *universal self*; and a named-universe, line 13, as *me-universe*.
-- As one line it is a circle. Your line of a me says living, and living here is said by a me and all-parity. All-parity is of me-parities, a me-parity of a me-now, a me-now of a me.
+- Two names no later line says find a need here, if they are what its words say: a universal-set-of-selves, line 21, as *universal self*; and a named-universe, line 13, as *me-universe*.
+- As one line it is a circle. The newer line of a me says living, and living here is said by a me and all-parity. All-parity is of me-parities, a me-parity of a me-now, a me-now of a me.
 - Beside line 34: there a living me-parity is an other-than all-parity, and here living is all-parity. The whole and its other-than are both named living.
 
-**Your sentence of a prime interest, of 29 November:** *A self's prime interest is bothbothing its own next-and-same-existing.*
+**A sentence of a prime interest, 29 November:** *A self's prime interest is bothbothing its own next-and-same-existing.*
 
 By the lines, executed: a self, own, next and same-existing are sentences of the opening. Bothbothing is the one word with no sentence yet.
 
 **Living's sentences, in the order they link:** after a bi-coupling, bothbothing; then a self's prime interest; then living, the universal self's prime interest; then a me, a same-named living self; and after all-parity, living as the me-universal all-parity. In this order no sentence says a name ahead of that name's own sentence.
 
-**Bothbothing, bound by your explaining of 29 November.** My sentence of it was dangling: a distinguishing with no what. By your explaining both sides of a bi-coupling are observing, possibling and discovering, three a side and six distinguishings in all. By the lines: *Bothbothing is both selves of a bi-coupling observing, possibling and discovering.* The three already say their what in the opening: a name with other-than, and that name, which is an other-than and its other-than-other-than, is or is-not.
+**Bothbothing, bound by an explaining of 29 November.** A sentence of it was dangling: a distinguishing with no what. By the explaining, both sides of a bi-coupling are observing, possibling and discovering, three a side and six distinguishings in all. By the lines: *Bothbothing is both selves of a bi-coupling observing, possibling and discovering.* The three already say their what in the opening: a name with other-than, and that name, which is an other-than and its other-than-other-than, is or is-not.
 
 **Found with it.** Distinguishing's own sentence, line 53, says no two sides: the same dangling. And is-or-is-not is the living opening's sixth sentence, and is no sentence of the newest opening yet.
 
-**Your sentence of bothbothing, of 29 November:** *Bothbothing is the bi-moral-co-competencing of the geodesic now surface in bi-coupling with the self-now living on the geodesic surface. This is the 2x3 3x2 bi-inversioning geodesic paths.*
+**A sentence of bothbothing, 29 November:** *Bothbothing is the bi-moral-co-competencing of the geodesic now surface in bi-coupling with the self-now living on the geodesic surface. This is the 2x3 3x2 bi-inversioning geodesic paths.*
 
 **By the whole living register, executed.** Its names are sentences living at corus.me: living, sentence 16; a bi-coupling, 24; social moral competency, 52; geodesic, 60; now, 72; co-competencing, 156; a surface, 168. Three living sentences already say bothbothing and none says what it is: 479, 621 and 622. Sentence 621 says your sequence of three: *Changing geodesically, one and then the other and bothbothing, has both, one at a time, state-flow-state and flow-state-flow.*
 
@@ -87,7 +87,7 @@ By the lines, executed: a self, own, next and same-existing are sentences of the
 - Not yet in the living file: no line of both is in the next version's opening or in Exhibit THIRTY's steps 1 to 70.
 - Handed on: a page for the session going on with the opening, with what is next in order. Lay the 39 lines beside the next version's opening, name steps 1 to 70 by them, and offer one step at 118 for a right spiral step.
 - Answered by the living register's step 162: a parity's two sides are same-existing or one inversion apart, and its between is 0. Line 33 stays open: at moment 2 the two parities are same in both readings, ++ or −−.
-- Weighed: v410euler's second hand, adding one makes a thing only with a parity; v413lean's second hand, #1526 clean onto main.
+- Weighed: adding one makes a thing only with a parity; and #1526 clean onto main.
 
 ## Waiting behind it: now, one or a thing's own
 
@@ -98,9 +98,9 @@ By the lines, executed: a self, own, next and same-existing are sentences of the
 - **Is:** one now, the own now of all things. Then by 52 parity is now by a second name, one parity for all selves, and 30 to 34 are sayings of now.
 - **Is-not:** a self's own now is its own alone. Then *the* existing moment at 1 and *the only thing* at 51 are not all.
 
-**Beside it**, from the tab Concepts and the talk of the window v406all2 worked in: a partner's saying *in the one universal now*; parity said as *a self aims its own parity*; and at the card of 36 the parity surfacing is *a + or a − and not both*.
+**Beside it**, from the tab Concepts and the talk of an earlier window: *in the one universal now*; parity said as *a self aims its own parity*; and at the card of 36 the parity surfacing is *a + or a − and not both*.
 
-**A sentence a session says, at this place:** v405now's *Now is the named universal set of all now-existing moments.* With it now is one, and a thing's own now is its own now-existing moment, one of now's set. It is whole by the lines' names, and its choosing is yours.
+**A sentence at this place:** *Now is the named universal set of all now-existing moments.* With it now is one, and a thing's own now is its own now-existing moment, one of now's set. It is whole by the lines' names, and its choosing is yours.
 
 ## The lines of both
 
@@ -135,9 +135,9 @@ Word for word the lines waiting to enter of 25 November, in the chain's order. A
 | An **observing-self** is a self distinguishing an other's prior-sequence from its own prior-sequence. | 22 | 4, 10 |
 | A **possibling-self** is a self distinguishing the other-than-the-other's prior-sequence from its own prior-sequence. | 23 | 4, 8, 10 |
 | A **discovering-self** is a self distinguishing other-than same-existing prior-sequences from same-existing prior-sequences. | 24 | 2, 4, 10 |
-| **My** is a named prior-sequence. | 25 | 2, 7 · a partner's newest above |
-| **Me** is an own-named my-universe. | 26 | 7 · a partner's newest above |
-| **Me-now** is a same-existing me. | 27 | 7 · a partner's newest above |
+| **My** is a named prior-sequence. | 25 | 2, 7 · the newer sentences above |
+| **Me** is an own-named my-universe. | 26 | 7 · the newer sentences above |
+| **Me-now** is a same-existing me. | 27 | 7 · the newer sentences above |
 | A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences. | 28 | 4, 8, 11 |
 | A bi-coupling is a self. | 29 | 2, 7, 10 |
 | **Co-** is all-other-than-the-other. | 35 | 2, 8, 10 |
@@ -150,9 +150,9 @@ Word for word the lines waiting to enter of 25 November, in the chain's order. A
 
 ## The found places
 
-A place is laid as a place alone, in the chain's order, and its sentence is a partner's. Write a suggesting in its cell, or say a line again in the table above.
+A place is laid as a place alone, in the chain's order. Write a suggesting in its cell, or say a line again in the table above.
 
-| Place | Its lines | As found | A partner's suggesting |
+| Place | Its lines | As found | A suggesting |
 | --- | --- | --- | --- |
 | 1 · Now, one or a thing's own | 1, 50, 51, 52 | By 1 now is one moment, and by 51 the only thing. By 50 things own their own now, and by 52 parity is a self's own now. One now makes parity a second name of now. A now a self makes 1 and 51 not all. 50 names own with own, and *their* has no line. |  |
 | 2 · Other-than, said two ways | 2, 4, 5, 14 to 16, 19, 24, 32, 33; and 25, 29, 35, 51 | At 4 it is of names: things not named by the same name. At 5 it is a plain not, *other-than same things*, and by 4 those are things not same-named and same-named at once. 14 to 16, 24, 32 and 33 say it as a plain not too. By 4 a thing of two names is other-than itself: now and the universe at 51, my and a prior-sequence at 25, a bi-coupling and a self at 29, co- and the other-than-the-other at 35. At 19 selves are all named self, and are other-than by a name of their own. At 2 it is said of the set of no things, no thing by 2, ahead of its own line. |  |
@@ -166,29 +166,29 @@ A place is laid as a place alone, in the chain's order, and its sentence is a pa
 | 10 · A name no later line of both says | 9, 11, 13, 21 to 24, 33, 35; and 29, 51 | Executed on 28 November, and wider than I said it on the 25th. No later line of both says prior-existing, next-existing, a named-universe, a universal-set-of-selves, an observing-self, a possibling-self, a discovering-self, co- or other-than-other-parity. 9 and 11 are in the joined names of 14 to 16 alone. 28 says a possibling-self's saying and not its name. 29 and 51 name none. |  |
 | 11 · Words no line names | 2, 4, 5, 8, 10, 12, 17, 28, 50, 51 | no, not, same, ending, beginning, two, only and their. |  |
 
-## Sentences the sessions say, whole by the lines, at a place
+## Sentences whole by the lines, at a place
 
-Surveyed on 29 November: 36 folders, 2,162 sentences in italics. A sentence here is a session's or a living file's own, and all its words are a line's name, a given concept or a plain joining word. It is a suggesting to weigh, and no line of both.
+Surveyed on 29 November: 36 folders, 2,162 sentences in italics. A sentence here is found in the set, and all its words are a line's name, a given concept or a plain joining word. It is a suggesting to weigh, and no line of both.
 
-| Place | A sentence a session says | Its folder |
+| Place | A sentence |
+| --- | --- |
+| 1 · Now, one or a thing's own | *Now is the named universal set of all now-existing moments.* |
+| 2 · Other-than, and same | *Same-existing is same-named.* *A name is a same-existing thing.* |
+| 3 · Existing in a moment other-than now | *A moment's now-existing is the next moment's prior-existing.* *Now is the next of prior and the prior of next.* *Prior is other-than now.* |
+| 4 and 5 · Distinguishing, and the three pairs | *Observing is distinguishing prior-and-same-existing from now-and-same-existing.* |
+| 7 · A self | *A named self is a now-existing thing same-named with a prior-sequence.* *Its own prior-sequence is its same-named prior-sequence.* *A self is a universal set of mes.* |
+| 9 · The parity lines | *All-parity is the same-existing universe.* *Its parity is a self's own.* |
+
+**The widest hole by the set's own sentences is living.** 25 folders of 36 say it, and the lines say it at one place, the last. After it: a between and a 0, form and stable, resolving, method, scale, fractal, inward and outward, surface, society, and a number's words.
+
+## Lines offered at a place, a new name apiece
+
+Five lines offered on 1 December, a new name apiece, a line at the earliest place its names allow: right after the latest line it names. By the service of the opening's lines, all five have all their other words named by lines before them, three as re-said the same day, in place of same, that, one and then, words no line names. A suggesting to weigh, and no line of both; in the window's order.
+
+| Place | The line | A word no line before it names |
 | --- | --- | --- |
-| 1 · Now, one or a thing's own | *Now is the named universal set of all now-existing moments.* | v405now |
-| 2 · Other-than, and same | *Same-existing is same-named.* *A name is a same-existing thing.* | v404chaining, v405now |
-| 3 · Existing in a moment other-than now | *A moment's now-existing is the next moment's prior-existing.* *Now is the next of prior and the prior of next.* *Prior is other-than now.* | v405now |
-| 4 and 5 · Distinguishing, and the three pairs | *Observing is distinguishing prior-and-same-existing from now-and-same-existing.* | v408mgr |
-| 7 · A self | *A named self is a now-existing thing same-named with a prior-sequence.* *Its own prior-sequence is its same-named prior-sequence.* *A self is a universal set of mes.* | v406all2, v405now |
-| 9 · The parity lines | *All-parity is the same-existing universe.* *Its parity is a self's own.* | v405now, v404universe |
-
-**The widest hole by the sessions' own sentences is living.** 25 folders of 36 say it, and the lines say it at one place, the last. After it: a between and a 0, form and stable, resolving, method, scale, fractal, inward and outward, surface, society, and a number's words.
-
-## Lines a session offers at a place, a new name apiece
-
-Five lines v413bothbothing offers on 1 December, a new name apiece, a line at the earliest place its names allow: right after the latest line it names. By this session's service, all five have all their other words named by lines before them, three as v413bothbothing re-said them the same day, in place of same, that, one and then, words no line names. A suggesting to weigh, and no line of both; in the window's order.
-
-| Place | The line | A word no line before it names | Its folder |
-| --- | --- | --- | --- |
-| After line 18 | *A self's **competency** is its own next from its own prior-sequence.* | none | v413bothbothing |
-| After line 19 | *A self's **morality** is its own now with an other: same-named, or other-than.* | none | v413bothbothing |
-| After line 35 | *A **co-competency** is a self's competency with all other-than-the-others.* | none | v413bothbothing |
-| After line 52 | *A self's parity with an other is its **moral value** with the other.* | none | v413bothbothing |
-| After line 32 | *A **bi-morality** is a me-parity now and its other-parity next.* | none | v413bothbothing |
+| After line 18 | *A self's **competency** is its own next from its own prior-sequence.* | none |
+| After line 19 | *A self's **morality** is its own now with an other: same-named, or other-than.* | none |
+| After line 35 | *A **co-competency** is a self's competency with all other-than-the-others.* | none |
+| After line 52 | *A self's parity with an other is its **moral value** with the other.* | none |
+| After line 32 | *A **bi-morality** is a me-parity now and its other-parity next.* | none |
