@@ -140,7 +140,7 @@ def go_through(text, naming=None):
 
 
 def title_of(text, path):
-    found = re.search(r"^# (.+)$", text, re.M)
+    found = re.search(r"^#{1,6} (.+)$", text, re.M)
     return rendered_text(found.group(1)).strip() if found else path
 
 

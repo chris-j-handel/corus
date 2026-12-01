@@ -29,7 +29,7 @@
 
 ## Nexts
 
-### Universal Method of Logic and Math co-existing
+### Logic and Math Are the Same Thing
 
 | Concluding | Line |
 |---|--:|
