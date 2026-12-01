@@ -1,0 +1,9 @@
+lean NoThingsAndTheFarEnd.lean   (Lean 4.33.1, no library)
+'a_number_its_own_negative_is_zero' does not depend on any axioms
+'a_number_its_own_negative_is_zero_by_a_tactic' depends on axioms: [propext, Quot.sound]
+'adding_one_never_leaves_a_number_the_same' does not depend on any axioms
+'a_right_spiral_step_leaves_the_same_only_no_things_and_the_far_end' does not depend on any axioms
+'adding_one_leaves_the_same_only_the_far_end' does not depend on any axioms
+'adding_one_makes_the_set_of_no_things_a_thing' does not depend on any axioms
+'four_right_spiral_steps_come_to_a_place_again' does not depend on any axioms
+exit 0
