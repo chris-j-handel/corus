@@ -1,0 +1,9 @@
+lean TheOrLivingInAResolver.lean   (Lean 4.33.1, no library)
+'a_resolver_s_or' does not depend on any axioms
+'logic_s_or_is_living_in_a_resolver' does not depend on any axioms
+'the_intelligence_and_the_priors_invisible' does not depend on any axioms
+'two_other_than_the_others' does not depend on any axioms
+'a_resolver_s_outside_true_or_false' depends on axioms: [propext]
+'logic_s_or_at_the_numbers' does not depend on any axioms
+'Classical.em' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
