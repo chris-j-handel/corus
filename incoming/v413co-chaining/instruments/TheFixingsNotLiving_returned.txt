@@ -1,0 +1,5 @@
+lean TheFixingsNotLiving.lean   (Lean 4.33.1, no library)
+'no_fixed_form' depends on axioms: [propext, Quot.sound]
+'no_keeping' depends on axioms: [propext, Quot.sound]
+'no_total' depends on axioms: [propext, Quot.sound]
+exit 0
