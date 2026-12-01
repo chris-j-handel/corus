@@ -11,7 +11,8 @@ decided: its concluding lines, numbered, with their lines.
 This instrument goes through a file's sections and tables, one and then the next, and gives:
 
   1. the file's top: its concluding lines, numbered, a line number apiece linked to its section, by the
-     same section names corus.me's reader gives its headings (and GitHub's, for plain headings);
+     section names corus.me's reader gives a living file's headings at the set's root, and GitHub's for a
+     page in a folder, the two the same at a plain heading;
   2. the pattern as it stands: sections in it, lines, concluding lines, and the places a line number
      breaks its run, a section has no concluding line or has it short of its end, or a cell may carry
      two sentences;
@@ -60,6 +61,16 @@ def section_name(text, seen):
     return base if seen[base] == 1 else f"{base}-{seen[base]}"
 
 
+def github_slug(text, seen):
+    """GitHub's naming of a heading, for a page read in the set: lower case, letters, numbers, marks, _ and -
+    kept, a space apiece a -, and -1, -2 on a repeated name."""
+    base = "".join(c for c in text.lower() if unicodedata.category(c)[0] in "LNM" or c in "_- ")
+    base = base.replace(" ", "-")
+    count = seen.get(base, 0)
+    seen[base] = count + 1
+    return base if count == 0 else f"{base}-{count}"
+
+
 def all_bold(cell):
     inner = cell.strip()
     return len(inner) > 4 and inner.startswith("**") and inner.endswith("**") and "**" not in inner[2:-2]
@@ -87,8 +98,9 @@ def read_file(path, ref):
         return handle.read()
 
 
-def go_through(text):
+def go_through(text, naming=None):
     """Sections in heading order, a section with its heading, its name and its pattern lines."""
+    naming = naming or section_name
     sections, seen, fenced = [], {}, False
     current = {"heading": None, "number": None, "name": None, "lines": []}
     sections.append(current)
@@ -104,7 +116,7 @@ def go_through(text):
             words = rendered_text(heading.group(2))
             number = SECTION_NUMBER.match(words)
             current = {"heading": words, "number": number.group(1) if number else None,
-                       "name": section_name(words, seen), "lines": []}
+                       "name": naming(words, seen), "lines": []}
             sections.append(current)
             in_table = False
             continue
@@ -147,7 +159,8 @@ def main(argv):
     rows, in_pattern = [], 0
     for path in paths:
         text = read_file(path, ref)
-        sections = go_through(text)
+        # a living file at the set's root is read at corus.me's reader; a page in a folder is read in the set
+        sections = go_through(text, section_name if "/" not in path else github_slug)
         title = title_of(text, path)
         in_pattern += bool(sections)
         if not sections and len(paths) > 1:

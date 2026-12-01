@@ -17,11 +17,11 @@ Incoming · v413bothbothing · 1 December 2026, in the one pattern at its noon �
 
 | Clustering | Concluding | Line |
 |---|---|--:|
-| Conserving rules, not living | In living, a rule is not-possibly a same-existing thing. | [1.11](#1-leans-starting-conditions) |
-| Prior-sequences | A thing by choice has no prior-sequence. | [2.9](#2-a-kernels-rule-and-three-axioms) |
-| Prior-sequences | With a prior-sequence or with none, a decidable is one same-existing thing. | [3.14](#3-decidable-and-logics-or) |
-| Prior-sequences | An axiom a proving rests on can be of its prior-sequence alone. | [4.16](#4-science-and-engineering-proving-with-lean) |
-| Hard probleming | Choice and a still are two ways of hard probleming. | [5.4](#5-hard-probleming-of-the-living) |
+| Conserving rules, not living | In living, a rule is not-possibly a same-existing thing. | [1.11](#1--leans-starting-conditions) |
+| Prior-sequences | A thing by choice has no prior-sequence. | [2.9](#2--a-kernels-rule-and-three-axioms) |
+| Prior-sequences | With a prior-sequence or with none, a decidable is one same-existing thing. | [3.14](#3--decidable-and-logics-or) |
+| Prior-sequences | An axiom a proving rests on can be of its prior-sequence alone. | [4.16](#4--science-and-engineering-proving-with-lean) |
+| Hard probleming | Choice and a still are two ways of hard probleming. | [5.4](#5--hard-probleming-of-the-living) |
 
 **Next · Concludings in living reports, developing this report's concepts**
 

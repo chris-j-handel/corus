@@ -20,15 +20,15 @@ Incoming · v413bothbothing · 30 November 2026, in the one pattern on 1 Decembe
 
 | Clustering | Concluding | Line |
 |---|---|--:|
-| Living me-parity | A living me-parity is same-existing other-than-the-other's other-than all-parity. | [1.44](#1-from-the-window-of-the-opening) |
-| Living me-parity | Two selves co-existing are a living me-parity. | [2.20](#2-moments-and-turn-taking-into-betweens) |
-| Math and logic, by turns | In a bi-morality, a mathematician and a logician have moral value with the other. | [3.26](#3-math-aiming-and-logic-traveling-by-turns) |
-| Math and logic, by turns | By turns with logic's traveling, mathematics adds competency to the universe. | [6.18](#6-same-existing-things-and-science-explaining) |
-| Numbers going on | No number past 1 arrives at both a number and its next. | [4.9](#4-geodesic-discovering-at-the-numbers-path) |
-| Numbers going on | A fourth right spiral step comes to all-parity again, at 4. | [5.15](#5-resolving-and-the-right-spiral-step) |
-| Numbers going on | A six's walk comes to all-parity again. | [8.17](#8-a-six) |
-| Hard problems, still | P versus NP's living competency source is looked for in math aiming and logic traveling, by turns. | [7.10](#7-equilibrium-and-hard-problems-still) |
-| Primes, bothbothing | Logic before and math after, a prime is bothbothing. | [9.23](#9-primes-bothbothing-at-all-scales) |
+| Living me-parity | A living me-parity is same-existing other-than-the-other's other-than all-parity. | [1.44](#1--from-the-window-of-the-opening) |
+| Living me-parity | Two selves co-existing are a living me-parity. | [2.20](#2--moments-and-turn-taking-into-betweens) |
+| Math and logic, by turns | In a bi-morality, a mathematician and a logician have moral value with the other. | [3.26](#3--math-aiming-and-logic-traveling-by-turns) |
+| Math and logic, by turns | By turns with logic's traveling, mathematics adds competency to the universe. | [6.18](#6--same-existing-things-and-science-explaining) |
+| Numbers going on | No number past 1 arrives at both a number and its next. | [4.9](#4--geodesic-discovering-at-the-numbers-path) |
+| Numbers going on | A fourth right spiral step comes to all-parity again, at 4. | [5.15](#5--resolving-and-the-right-spiral-step) |
+| Numbers going on | A six's walk comes to all-parity again. | [8.17](#8--a-six) |
+| Hard problems, still | P versus NP's living competency source is looked for in math aiming and logic traveling, by turns. | [7.10](#7--equilibrium-and-hard-problems-still) |
+| Primes, bothbothing | Logic before and math after, a prime is bothbothing. | [9.23](#9--primes-bothbothing-at-all-scales) |
 
 **Next · Concludings in living reports, developing this report's concepts**
 
