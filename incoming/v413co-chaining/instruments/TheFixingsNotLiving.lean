@@ -648,6 +648,103 @@ theorem no_fixed_surface (F : Nat → Sentence)
     List.mem_append]
   exact Or.inr (by simp [surface, hm])
 
+/-! Part five: one natural spiral direction; both across paths; 0 to 17, a bi-coupling living. -/
+
+/-- A way: a next named from a prior and a now, its next at (+,+), (+,−), (−,+) and (−,−). -/
+structure Way where
+  pp : Par
+  pm : Par
+  mp : Par
+  mm : Par
+  deriving DecidableEq, Repr
+
+def Way.next (w : Way) : Par → Par → Par
+  | .plus, .plus => w.pp
+  | .plus, .minus => w.pm
+  | .minus, .plus => w.mp
+  | .minus, .minus => w.mm
+
+/-- A step by a way, read prior first: a prior and its now to the now and its next. -/
+def Way.step (w : Way) (xy : Par × Par) : Par × Par := (xy.2, w.next xy.1 xy.2)
+
+def Way.steps (w : Way) : Nat → Par × Par → Par × Par
+  | 0, xy => xy
+  | n + 1, xy => w.step (w.steps n xy)
+
+/-- A next inverting its prior. -/
+def invertingPrior : Way := ⟨.minus, .minus, .plus, .plus⟩
+
+/-- One and only one natural spiral direction: of the sixteen ways a next is named from a prior
+and a now, read prior first, one goes through all four forms in one round and comes to the same
+again: a next inverting its prior, the right spiral. -/
+theorem one_spiral_direction (w : Way) :
+    (([0, 1, 2, 3].map (fun n => w.steps n (.plus, .plus))).Nodup ∧
+      w.steps 4 (.plus, .plus) = (.plus, .plus)) ↔ w = invertingPrior := by
+  obtain ⟨a, b, c, d⟩ := w
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
+
+/-- The other turn, (x, y) to (−y, x), is no step of a prior and a now: its first is no now. -/
+theorem other_turn_no_step (w : Way) (x y : Par) : w.step (x, y) ≠ (y.inv, x) := by
+  intro h
+  have := congrArg Prod.fst h
+  exact inv_ne y this.symm
+
+/-- Natural Mathematics' step F(P, Q) = (−Q, P), and Natural Resolver's (x, y) to (y, −x). -/
+def stepF (pq : Par × Par) : Par × Par := (pq.2.inv, pq.1)
+def stepG (xy : Par × Par) : Par × Par := (xy.2, xy.1.inv)
+def swap (pq : Par × Par) : Par × Par := (pq.2, pq.1)
+
+/-- Two hands, one direction: F read with its pair the other way round is G. -/
+theorem two_hands_one_direction (xy : Par × Par) : swap (stepF (swap xy)) = stepG xy := by
+  obtain ⟨x, y⟩ := xy
+  cases x <;> cases y <;> rfl
+
+/-- Natural Mathematics' pair is now first: a going on with its prior inverting two moments on
+is F read now first and G read prior first, one going on, one direction. -/
+theorem now_first_and_prior_first (s : Nat → Par) (h : ∀ n, s (n + 2) = (s n).inv) (n : Nat) :
+    stepF (s (n + 1), s n) = (s (n + 2), s (n + 1)) ∧
+    stepG (s n, s (n + 1)) = (s (n + 1), s (n + 2)) := by
+  rw [h n]
+  exact ⟨rfl, rfl⟩
+
+/-- A bi-coupling's four corners: a self, false, or its other, true; now or next. -/
+abbrev Corner := Bool × When
+
+/-- Across in a plane: now, now-co-possibling to its other's now-possibling; next, with both,
+next-co-possibling to its other's next-possibling. -/
+def across (both : Bool) (c : Corner) : Option Corner :=
+  match c.2 with
+  | .now => some (!c.1, .now)
+  | .next => if both then some (!c.1, .next) else none
+
+/-- Along at a self: now-possibling to next-possibling, and next-co-possibling to
+now-co-possibling a moment on. -/
+def alongAt (c : Corner) : Corner := (c.1, c.2.inv)
+
+def torusRound (both : Bool) : Option (List Corner) := do
+  let c1 ← across both (false, .now)
+  let c2 := alongAt c1
+  let c3 ← across both c2
+  pure [(false, .now), c1, c2, c3, alongAt c3]
+
+/-- Both across paths, the now plane and the next plane co-linearizing along: one round, across,
+along, across, along, through a self and its other now and next, and the same again. -/
+theorem both_across_paths :
+    torusRound true = some [(false, .now), (true, .now), (true, .next), (false, .next), (false, .now)] := by
+  decide
+
+/-- With the now path alone the next plane has no across, and the round is open. -/
+theorem one_across_path_open : torusRound false = none := by decide
+
+/-- 0 to 17, a me-now living: a bi-coupling's me-parity, a self and its other living inside it.
+Across, a self receives what its other laid: no moment of it is its prior whole, and neither self
+has a fixed form, from any opening. -/
+theorem bi_coupling_living (op : Bool → Par) :
+    (∀ n, collecting (fun b => !b) op (n + 1) ≠ collecting (fun b => !b) op n) ∧
+    (∀ b, ¬ ∃ c : Par, ∃ m : Nat, ∀ n, m ≤ n → (collecting (fun b => !b) op n b).prior = c) :=
+  ⟨fun n => self_emptying (fun b => !b) op false n,
+   fun b => no_fixed_form_collecting (fun b => !b) op b⟩
+
 #print axioms no_fixed_form
 #print axioms no_keeping
 #print axioms no_total
@@ -675,3 +772,10 @@ theorem no_fixed_surface (F : Nat → Sentence)
 #print axioms self_emptying_keeps_the_surface
 #print axioms one_new_name
 #print axioms no_fixed_surface
+#print axioms one_spiral_direction
+#print axioms other_turn_no_step
+#print axioms two_hands_one_direction
+#print axioms now_first_and_prior_first
+#print axioms both_across_paths
+#print axioms one_across_path_open
+#print axioms bi_coupling_living
