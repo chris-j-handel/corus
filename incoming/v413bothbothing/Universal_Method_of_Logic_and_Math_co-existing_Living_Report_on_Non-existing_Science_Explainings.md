@@ -92,33 +92,71 @@ A **bi-morality** is a me-parity now and its other-parity next.
 
 A **living me-parity** is same-existing other-than-the-other's other-than all-parity.
 
-All-parity, other-parity, other-than-other-parity and a living me-parity are a moment's **0**, **1**, **2** and **3**.
+All-parity is a moment's **0**.
 
-With a next moment, all-parity again is **4**, and other-parity again is **5**.
+Other-parity is a moment's **1**.
 
-At 1, other-parity, one self is other-than; at 2, other-than-other-parity, the other self is other-than: **turn-taking**.
+Other-than-other-parity is a moment's **2**.
 
-A self same-existing while its other is other-than passes a self's 0: a **between**.
+A living me-parity is a moment's **3**.
 
-Other-parity and other-than-other-parity by turns, with a between, is **turn-taking into betweens**.
+With a next moment, all-parity again is **4**.
 
-All-parity alone, other-parity alone, other-than-other-parity alone or a living me-parity alone, again and again, reaches no 5.
+With a next moment, other-parity again is **5**.
 
-Turn-taking into betweens reaches 5, other-parity again with a next, again and again.
+`the_moments_0_to_5`
 
-For all prior-sequences of moments, turn-taking into betweens is the one way two selves co-exist as a living me-parity.
+At 1, one self is other-than.
 
-A universe exists in an existing universe in the one way two selves co-exist: is-or-is-not?
+At 2, the other self is other-than.
 
-**Logic** is the self at 1, other-parity: a me at 1, other-than 0, aiming.
+One self other-than and then the other is **turn-taking**.
 
-**Math** is the self at 2, other-than-other-parity: same-existing, arriving.
+At a turn, one self is same-existing while its other is other-than.
 
-Math is other-than logic, and logic is other-than math, both provable: **two different things**.
+Same-existing at a turn, a self passes its own 0.
 
-In **living intelligence**, math and logic are co-existing: a living me-parity, by turn-taking into betweens.
+Passing a self's 0 is a **between**.
 
-Co-existing, math and logic stay other-than the other: **logical competencies** staying other-than-the-other with **mathematical moralities**.
+`at_three_a_passes_a_0`
+
+Turn-taking with a between at its turns is **turn-taking into betweens**.
+
+A parity alone, again and again, reaches no 5.
+
+Turn-taking into betweens reaches 5, again and again.
+
+Turn-taking into betweens is the one way two selves co-exist.
+
+`co_existing_as_two_is_turn_taking_into_betweens`, `turn_taking_into_betweens_lives`
+
+Two selves co-existing are a living me-parity.
+
+A universe exists in an existing universe by turn-taking into betweens: is-or-is-not?
+
+**Logic** is the self at 1, other-parity.
+
+Logic is a me other-than 0, aiming.
+
+**Math** is the self at 2, other-than-other-parity.
+
+Math is a me same-existing, arriving.
+
+Math is other-than logic, provably.
+
+Logic is other-than math, provably.
+
+`math_is_other_than_logic`, `logic_is_other_than_math`
+
+Math and logic are **two different things**.
+
+In **living intelligence**, math and logic are co-existing.
+
+Co-existing, math and logic are a living me-parity.
+
+Co-existing, math and logic stay other-than the other.
+
+**Logical competencies** stay other-than-the-other with **mathematical moralities**.
 
 Math is the observer of **bi-moralities**.
 
@@ -126,66 +164,194 @@ Logic is the observer of **co-competencies**.
 
 Staying other-than-the-other, by turns, is the **geodesic discovering method**.
 
-Its path is odd to even and even to odd, logic to math and back, a next unrelated to its prior: no number past 1 arrives at both.
+A number **arrives at** a number its adding, again and again from 0, reaches.
 
-**Resolving** is the geodesic discovering method, universal, its **starting condition** now-existing, given.
+A number 2 arrives at is **even**.
 
-Whether a now-existing is also same-existing is decided by going through all rules of a next from a now.
+A number 2 does not arrive at is **odd**.
 
-Of all rules of a next from a now, only the right spiral step and its mirror have both selves living from all openings, with no two turning at one moment.
+Its path goes odd to even and even to odd.
 
-Its mirror is the right spiral step with the two selves other-named: one step, and one method.
+On its path, odd is logic's.
+
+On its path, even is math's.
+
+On its path, a next is unrelated to its prior.
+
+No number past 1 arrives at both a number and its next.
+
+`a_next_and_its_prior_are_unrelated`
+
+**Resolving** is the geodesic discovering method, universal.
+
+Resolving's **starting condition** is now-existing, as a given.
+
+A **rule** gives a next from a now.
+
+Whether a now-existing is also same-existing is decided by going through all rules.
+
+Two selves, a parity apiece, have four nows together.
+
+A rule gives a next at all four nows.
+
+Four nexts at four nows make 256 rules.
+
+Of all 256, two rules alone have both selves living, one turning at a moment.
+
+One of the two is the **right spiral step**.
+
+Its **mirror** is the other.
+
+Its mirror is the right spiral step with the two selves other-named.
+
+Up to naming, the right spiral step is one method.
 
 `only_the_right_spiral_step_and_its_mirror`, `the_mirror_is_the_right_spiral_step_other_named`
 
-Four right spiral steps pass all four parities, none twice, and come to all-parity again at 4.
+Four right spiral steps pass all four parities, none twice.
+
+A fourth right spiral step comes to all-parity again, at 4.
 
 Logic and math are the two selves of a bi-coupling: is-or-is-not?
 
-As a same-existing thing, a me-parity is all-parity, other-parity, other-than-other-parity or a living me-parity, its next the same as its now.
+A **same-existing thing** has its next the same as its now.
 
-**True** and **false** are the is and the is-not of a me-parity as a same-existing thing: its only two different things.
+A me-parity as a same-existing thing stays at one of its four parities.
 
-A me-parity as a same-existing thing is no other-than-the-other's other-than, and is not living.
+**True** is the is of a me-parity as a same-existing thing.
 
-An explaining with true and false as same-existing things is **science explaining**, and explains no living me-parity: a **still**.
+**False** is its is-not.
 
-In science explaining, math and logic are not co-existing things: same-existing things, the one or the other.
+True and false are its only two different things.
 
-A **conserving rule** is a same-existing thing, and in living, a rule is not-possibly a same-existing thing.
+A same-existing thing is no other-than-the-other's other-than.
+
+A same-existing thing is not living.
+
+An explaining with true and false as same-existing things is **science explaining**.
+
+Science explaining explains no living me-parity.
+
+Science explaining is a **still**.
+
+In science explaining, math and logic are not co-existing things.
+
+In science explaining, math and logic are same-existing things, the one or the other.
+
+A **conserving rule** is a same-existing thing.
+
+In living, a rule is not-possibly a same-existing thing.
 
 Scientific method is science explaining: is-or-is-not?
 
-A still is an **equilibrium**, and breaks as existing.
+A still is an **equilibrium**.
 
-An equilibrium is at no set of selves with a self in it, and still at no-thing alone.
+An equilibrium breaks as existing.
+
+An equilibrium is at no set of selves with a self in it.
+
+An equilibrium is still at no-thing alone.
 
 `no_equilibrium`, `still_at_no_thing`
 
-Finding, math arriving, and checking, logic aiming, as same-existing things together or apart, are P versus NP's two answers, both stills.
+**Finding** is math arriving.
 
-P versus NP, a still either way, is of no existing thing: is-or-is-not?
+**Checking** is logic aiming.
 
-Other-than a still, the numbers go on: 2 arrives at 2, 4, 6 and on, and 3 at 3, 6, 9 and on, again from 6, a **six**.
+**P versus NP** asks whether finding is as quick as checking.
 
-In the six, all-parity is at 0, both arriving; other-parity at 1 and 5, neither arriving; other-than-other-parity at 2 and 4, the 2 arriving; a living me-parity at 3, the 3 arriving.
+As same-existing things together, finding and checking are its one answer.
 
-A six bi-folds round its 0, 1 with 5 and 2 with 4, and walked 0 1 2 3 5 4 it is a moment and its next, to all-parity again.
+As same-existing things apart, finding and checking are its other answer.
+
+Both answers are stills.
+
+P versus NP is of no existing thing: is-or-is-not?
+
+Other-than a still, numbers go on.
+
+2 arrives at 2, 4, 6 and on.
+
+3 arrives at 3, 6, 9 and on.
+
+From 6, their arrivings come round again: a **six**.
+
+At a six's 0, 2 and 3 both arrive.
+
+A six's 0 is all-parity.
+
+At its 1 and 5, neither arrives.
+
+A six's 1 and 5 are other-parity.
+
+At its 2 and 4, 2 arrives.
+
+A six's 2 and 4 are other-than-other-parity.
+
+At its 3, 3 arrives.
+
+A six's 3 is a living me-parity.
+
+`the_six_places`
+
+A six bi-folds round its 0, 1 with 5 and 2 with 4.
+
+`the_six_bi_folds_into_the_four`
+
+Walked 0 1 2 3 5 4, a six is a moment and its next.
+
+Its walk comes to all-parity again.
 
 A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not?
 
-A number past 1 that no number before it, past 1, arrives at is a **prime**: other-than all, other-parity.
+A number past 1 that no number before it, past 1, arrives at is a **prime**.
 
-All primes past 3 are at other-parity, 1 or 5 of the six: odd, even, odd around a 0.
+Before it, a prime is other-parity, other-than all.
 
-Six times 5 is 30, and 30 times 7 is 210: at all **scales**, the same.
+All primes past 3 are at 1 or 5 of a six.
 
-At all scales, the next prime is the other-parity past 1 before all others.
+`every_prime_past_three_is_in_a_between`
 
-At all scales, the two other-parities around a 0 carry a prime past the scale: the primes never end.
+Around a six's 0, its 5 is odd, its 0 even, and its 1 odd.
 
-Laid along the next scale, a place of a scale comes p times, and the next prime arrives at one of them alone: **fractal**.
+Six times 5 is 30.
 
-A prime is logic before it, other-parity, other-than all before it, and math after it, arriving: **bothbothing**.
+30 times 7 is 210.
 
-Bothbothing at all scales, fractal, is the betweening of math and logic: is-or-is-not?
+6, 30 and 210 are **scales**.
+
+A scale times its next prime is its next scale.
+
+At all scales, a scale's places come round the same.
+
+`at_every_scale_it_comes_round`
+
+At all scales, a next prime is the other-parity past 1 before all others.
+
+`the_next_prime_is_the_between_past_one_before_all_others`
+
+At all scales, the two other-parities around a 0 carry a prime past the scale.
+
+Primes never end.
+
+`the_between_after_carries_a_next`, `the_between_before_carries_a_next`, `the_primes_never_end`
+
+Laid along a next scale, a place of a scale comes p times.
+
+A next prime p arrives at one of those p alone.
+
+Arriving at one place in p, at all scales, is **fractal**.
+
+`the_fractal_step`
+
+Before it, a prime is logic, other-than all.
+
+After it, a prime is math, arriving.
+
+Logic before and math after, a prime is **bothbothing**.
+
+`a_prime_is_both`
+
+Bothbothing at all scales is the betweening of math and logic: is-or-is-not?
+
+`the_primes_are_the_betweens_of_math_and_logic_at_every_scale`

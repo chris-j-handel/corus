@@ -4,46 +4,102 @@ Incoming · v413bothbothing · 1 December 2026 · a living report begun, bundled
 
 **Living Report on Lean's Starting Conditions**
 
-**Lean** proves a statement by steps its **kernel** checks, one and then the next.
+**Lean** proves a statement by steps.
 
-Lean proves from its **starting conditions**, proving none of them: three axioms, named at `#print axioms`, and a kernel's rules, named at none.
+Lean's **kernel** checks its steps, one and then the next.
 
-Its starting conditions are **conserving rules**, same-existing things, and in living, a rule is not-possibly a same-existing thing.
+Lean proves from its **starting conditions**.
+
+Lean proves none of its starting conditions.
+
+Three of its starting conditions are **axioms**.
+
+`#print axioms` names the axioms a proving rests on.
+
+Its other starting conditions are its kernel's rules.
+
+`#print axioms` names no kernel rule.
+
+Its starting conditions are **conserving rules**.
+
+A conserving rule is a same-existing thing.
+
+In living, a rule is not-possibly a same-existing thing.
 
 By a kernel's rule, two provings of one statement are one proving, whatever their prior-sequences.
 
-By `propext`, two other-than statements, true together and false together, are the same statement.
+`two_provings_one`
 
-By `funext`, from `Quot.sound`, two rules with the same next from all nows are one rule.
+By `propext`, two statements true together and false together are one statement.
 
-By `Classical.choice`, from a thing existing alone, a thing, with no prior-sequence.
+`two_me_parities_the_same`
 
-`two_provings_one`, `two_me_parities_the_same`, `two_rules_one`, `a_thing_with_no_prior_sequence`
+`funext` is from `Quot.sound`.
 
-In Lean, a statement is **decidable** with a proving of it or a proving of its not, given as one of two: true, or false.
+By `funext`, two rules with the same next from all nows are one rule.
 
-Decidable, a statement's is and is-not are distinguished as other-than things, and no third: **true** and **false**.
+`two_rules_one`
+
+By `Classical.choice`, a thing existing gives a thing.
+
+A thing by choice has no prior-sequence.
+
+`a_thing_with_no_prior_sequence`
+
+In Lean, a statement is **decidable** with a proving of it or a proving of its not.
+
+A decidable is given as one of two, true or false.
+
+Decidable, a statement's is and is-not are other-than things.
+
+True and false have no third.
+
+`true_and_false_the_only_two`, `decidable_distinguishes_the_is_and_the_is_not`
 
 Two decidables of one statement are one decidable, whatever their prior-sequences.
 
-Logic's **or**, true or false, at a statement is a decidable of it existing, which one not given.
+`the_decidable_one_whatever_its_prior_sequence`
 
-By choice, all statements are decidable, and a decidable by choice is one with a decidable by a prior-sequence: with a prior-sequence or with none, one same-existing thing.
+Logic's **or**, true or false, at a statement is a decidable of it existing.
 
-`true_and_false_the_only_two`, `decidable_distinguishes_the_is_and_the_is_not`, `the_decidable_one_whatever_its_prior_sequence`, `logic_s_or_is_a_decidable_existing_which_one_not_given`, `a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence`
+Logic's or does not give which one.
 
-With true and false as same-existing things at all statements, an explaining is **science explaining**.
+`logic_s_or_is_a_decidable_existing_which_one_not_given`
+
+By choice, all statements are decidable.
+
+A decidable by choice has no prior-sequence.
+
+A decidable by choice is one with a decidable by a prior-sequence.
+
+With a prior-sequence or with none, a decidable is one same-existing thing.
+
+`a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence`
+
+An explaining with true and false as same-existing things at all statements is **science explaining**.
 
 In science explaining, logic's or is in all statements, decidable or not.
 
 `science_explaining_s_or`
 
-Science, proving with Lean, has choice: logic's or in all statements, and things with no prior-sequence.
+Science, proving with Lean, has choice.
 
-Engineering, programming with Lean, executes prior-sequences, its provings not in them, and with `native_decide` makes an executing of its compiler an axiom.
+With choice, science has logic's or in all statements.
+
+With choice, science has things with no prior-sequence.
+
+Engineering, programming with Lean, executes prior-sequences.
+
+Engineering's provings are not in its executing programs.
+
+With `native_decide`, engineering makes an executing of its compiler an axiom.
 
 `by_the_kernel`, `by_the_compiler`
 
 A **breaking** of the living is a thing not-possibly prior-existing, or not-possibly next-existing.
 
-A thing by choice, with no prior-sequence, is not-possibly prior-existing, and a still, with no next, not-possibly next-existing: two breakings.
+A thing by choice, with no prior-sequence, is not-possibly prior-existing.
+
+A still, with no next, is not-possibly next-existing.
+
+Choice and a still are two breakings.
