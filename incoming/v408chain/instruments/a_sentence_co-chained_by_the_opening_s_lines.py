@@ -18,6 +18,11 @@ Use, from the set's root:
   python3 -I ... . --whole [--csv OUT_DIRECTORY]
         the sentences in italics of all folders that are whole by the lines, two names of a line or more,
         and are no line of both: a folder, the sentence, its names
+  python3 -I ... . --chain incoming/a_folder/a_page.md
+        a page laid a sentence a line, its new names in bold, from its own top with nothing given: a
+        sentence living, all its words named in bold by it or by a sentence before it, or plain joining
+        words; or arriving, with its words no sentence before it names. The opening's lines are not
+        ahead of it: a page carrying them carries them as its own sentences.
 
 The lines are the table of the lines of both in
 incoming/v406all2/The_window_of_the_opening_as_v406all2_goes_on_with_it.md, in the window's order.
@@ -205,6 +210,52 @@ def sentences_of(text):
     return list(dict.fromkeys(out))
 
 
+def chain_sentences(text):
+    """A page's sentences laid a line apiece: no heading, list, table, code, a file's path, tag or note in
+    italics, no line in bold alone, and a line ending its sentence."""
+    out, code = [], False
+    for raw in text.split('\n'):
+        s = raw.strip()
+        if s.startswith('```'):
+            code = not code
+            continue
+        if code or not s or s.startswith(('#', '|', '- ', '* ', '<', '>', '`', 'Incoming ·')):
+            continue
+        if s.startswith('*') and not s.startswith('**'):
+            continue                                              # a note in italics
+        if s.startswith('**') and s.endswith('**') and s.count('**') == 2:
+            continue                                              # a title in bold
+        if not s.endswith(('.', '?')) or len(words_of(s)) < 3:
+            continue
+        out.append(s)
+    return out
+
+
+def chain_page(text):
+    """A sentence living: all its words named in bold by it or before it, or plain, nothing given."""
+    ss = chain_sentences(text)
+    names, living, need = {}, 0, {}
+    for i, s in enumerate(ss, 1):
+        for b in re.findall(r'\*\*([^*]+)\*\*', s):
+            b = re.sub(r'\s+', ' ', b.lower().strip(' .,:;?'))
+            for w in [b] + b.split(' '):
+                w = w.strip('-')                                  # co- -> co, as the opening's own
+                if w:
+                    names.setdefault(w, i)
+        rows = co_chain(s, names)
+        arriving = list(dict.fromkeys(w for (w, k, _) in rows if k in ('OPEN', 'GIVEN')))
+        living += not arriving
+        for w in arriving:
+            need.setdefault(w, []).append(i)
+        said = re.sub(r'\*', '', s)
+        print(f'{i:>4}  ' + ('living' if not arriving else 'arriving: ' + ', '.join(arriving))
+              + '   · ' + (said if len(said) <= 90 else said[:89] + '…'))
+    print(f'\n{len(ss)} sentences, a line apiece; living, all their words named before them or by them: {living}')
+    print('The words no sentence before them names, with the sentences saying them:')
+    for w, at in sorted(need.items(), key=lambda r: (-len(r[1]), r[0])):
+        print(f'   {w:<24}{len(at):>4}   ' + ', '.join(map(str, at[:12])) + (' …' if len(at) > 12 else ''))
+
+
 def main():
     args = sys.argv[1:]
     if not args:
@@ -226,6 +277,9 @@ def main():
             say(s, rows)
             whole += not any(k == 'OPEN' for (_, k, _) in rows)
         print(f'\n{len(ss)} sentences in italics; co-chaining at all their words: {whole}')
+        return
+    if rest and rest[0] == '--chain':
+        chain_page(Path(rest[1]).read_text(encoding='utf-8'))
         return
     if rest and rest[0] == '--sessions':
         out_dir = rest[rest.index('--csv') + 1] if '--csv' in rest else None
