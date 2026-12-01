@@ -19,6 +19,9 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | A prime with remainder 1 by 4 is crossed at a point: Fermat, in a letter of 25 December 1640; Euler's proof, 1749; Zagier's proof of one sentence, 1990. Mathlib, `Nat.Prime.sq_add_sq`. | Fermat's theorem on sums of two squares |
 | Landau's four, at the International Congress of Mathematicians of 1912, all four open in 2026. | Landau's problems |
 | Prime constellations, Hardy and Littlewood, 1923: open. | the field |
+| How many crossings all numbers have, by their divisors: Jacobi, 1829; at Isabelle's kernel, 2024. | Jacobi's two-square theorem |
+| Crossings at (a, b × b) carry primes again and again without end: Friedlander and Iwaniec, 1998. | Annals of Mathematics 148 |
+| A walk on the Gaussian primes with bounded steps, to no end: open; a moat of width 6 is found around 0. | the Gaussian moat |
 
 ## Nows
 
@@ -34,6 +37,9 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | **Twin primes with any third number: the six decides which third numbers can be primes, at all twins.** Past 3, a third prime p + k has k with remainder 0 or 2 by 6, and p − k, past 3, k with remainder 0 or 4 by 6. | `twin_primes_with_a_third_number`, `a_third_prime_before_twins` | 12.10 |
 | At 3 and 5 alone, a third prime is at a k with remainder 4 by 6: 3, 5 and 7. | `at_three_alone_a_third_at_four_by_six` | 12.6 |
 | 1 to 17: the seventeen primes 2 to 59, a decided now apiece. | `OneToSeventeenTheLivingNowsInThePrimes.lean` | the report's Nows |
+| **Crossings bi-fold forward: at a next prime with remainder 1 by 4, a crossing becomes two, by the next point or by its mirror point; 1, 2, 4, 8, 16 and 32 crossings at 5, 65, 1,105, 32,045, 1,185,665 and 48,612,265.** | `the_crossings_double_prime_by_prime`, `the_two_forward_crossings_differ` | 13.7 |
+| **With steps no longer than the square root of 2, a walk forward from 1 + i on the Gaussian primes stays among 100 of them, square-sums at most 137; with steps no longer than the square root of 5, among 720, at most 2,053: a moat around them.** | `fenced_at_root_two`, `fenced_at_root_five`, `the_walk_is_fenced` | 14.5 |
+| **At a next prime, a crossing bi-folds into two crossings; at the same prime, into a right triangle with whole sides and the prime itself, turned nowhere.** At the primes with remainder 3 by 4 to 59, no such triangle. | `a_crossing_turned_by_itself`, `no_right_triangle_at_three_by_four_to_59` | 15.7 |
 
 ### 1 to 17, the living nows in the primes
 
@@ -69,6 +75,8 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 |---|--:|
 | At all primes with remainder 1 by 4, the walk by turns ends at the crossing: is-or-is-not? | 10.36 |
 | At all k with remainder 0 or 2 by 6, twins with a third prime at p + k, again and again without end: is-or-is-not? | 12.12 |
+| Crossings at (1, b), primes one past a square, again and again without end: is-or-is-not? Landau's fourth, as a crossing. | 13.11 |
+| From crossing to crossing, a walk forward with steps no longer than a bound, to no end: is-or-is-not? The Gaussian moat. | 13.12 |
 
 ## Nexts
 

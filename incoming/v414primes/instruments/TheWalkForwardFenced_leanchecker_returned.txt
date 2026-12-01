@@ -1,0 +1,2 @@
+leanchecker --fresh TheWalkForwardFenced   (Lean 4.33.1)
+exit 0
