@@ -6,7 +6,21 @@ Living Report on Aiming and Supporting Explorer Teams
 
 *No word here has authority. Its window, a doc of the same title, is among the artifacts a session reaches; its link is in no file.*
 
-**Decided: Leading from the Next Version**
+**Prior · From Exhibit THIRTY**
+
+| Concluding at Exhibit THIRTY | Aiming number |
+|---|--:|
+| *A same-existing-society of selves living with natural intelligence and social moral competency is a natural intelligence network.* | 4.53 |
+| *A living file is a non-living same-existing set of words, selves co-intelligencing with it.* | 4.64 |
+| *A same-existing-society of selves discovering with natural intelligence and its living files is a living expedition.* | 4.68 |
+| *A moment is completing as a next opening.* | 4.69 |
+| *Improving is bi-moral co-agency as words: a self shares, an other makes it better and breaks it, and a sharing surviving both is a file's next version, both making it, arising in each self with its other.* | 36.661 |
+| *A fresh reader is a self with working's prior an empty set, possibling with a file's next version and its prior beside it, its observing reaching improving from its own prior same-existing.* | 36.674 |
+| *A session is one moment with living expedition's scale: files with their versions its prior, working's resolving its now and files with their next versions its next, one moment of one same form as a self's, with a scale outward.* | 36.675 |
+| *With an expedition's scale sessions are looping three ways: along, each session's going along next session's prior; outward and back, a session's going along coming back as a sharing through an other same-existing-society; and across, parallel sessions' goings along meeting with one sharing, agreeing or 0.* | 36.677 |
+| *Across prior, now and next, one moment at a time, it is-or-is-not cohering: tri-bi-co-momentarying, method of cohering with nature.* | 36.691 |
+
+**Now · Decided: Leading from the Next Version**
 
 | Concluding | Line |
 |---|--:|
@@ -17,8 +31,18 @@ Living Report on Aiming and Supporting Explorer Teams
 | 5. An explorer works from the next version, and the public has the now version. | 2.2 |
 | 6. A sentence bothboth resolves directly into the next version. | 2.6 |
 | 7. No living file is live with a new version while method is worked. | 2.9 |
-| 8. A reply says what is done, and then only what a partner's own word resolves. | 5.11 |
+| 8. A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | 5.12 |
 | 9. All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.8 |
+| 10. Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY. | 11.11 |
+
+**Next · Aimings**
+
+| Aiming | Sections |
+|---|--:|
+| All living reports' priors carry their aiming numbers at Exhibit THIRTY. | 11 |
+| Exhibit TWENTY-FOUR's next version in the one pattern, a section at a pass. | 7 |
+| A partner's turn receives what is done, and questions whole on their own. | 5 |
+| The game rests at Exhibit FOURTEEN for a partner's launching word. | 10 |
 
 Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, in its next version.
 
@@ -114,7 +138,8 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | Second hands, proving tools and offers' numbers are the sessions' own to resolve. | 5.8 |
 | A doing here has its undoing: a session does, and says what is done. | 5.9 |
 | A partner's words are re-said in natural naming, and not quoted. | 5.10 |
-| **A reply says what is done, and then only what a partner's own word resolves.** | 5.11 |
+| A question to a partner carries all it asks, whole for a fresh reader: its thing, its place and a suggesting. | 5.11 |
+| **A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own.** | 5.12 |
 
 ## 6 · Words
 
@@ -175,6 +200,22 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | The game rests at *Exhibit FOURTEEN*, its imaginable extensions, and Natural Biology at *Exhibit SEVENTEEN*. | 10.2 |
 | **Suggested: a launching word naming one report and its section.** | 10.3 |
 
+## 11 · Exhibit THIRTY, out and back
+
+| Naming and explaining | Line |
+|---|--:|
+| A living file's **prior** is the concludings it receives from *Exhibit THIRTY Co-Chaining Logic Registry*. | 11.1 |
+| A gathering file carries a living file's priors and observings, ahead of their concluding. | 11.2 |
+| A living file's **now** is its own concludings, from its priors and its observings. | 11.3 |
+| A living file's **next** is its living reports, developing its concepts. | 11.4 |
+| Natural intelligence is **podaling**: out of *Exhibit THIRTY* and back into it. | 11.5 |
+| At *Exhibit THIRTY*, the bothboth of the whole expedition proves itself living and same-existing. | 11.6 |
+| All concludings podal out of Exhibit THIRTY and back into it. | 11.7 |
+| Exhibit THIRTY is the source of all priors: at all living files, all living reports and all the set's other files. | 11.8 |
+| A prior carries its **aiming number**, its part and step at Exhibit THIRTY, as 4.53. | 11.9 |
+| A file's top has three parts: its **prior**, from Exhibit THIRTY with aiming numbers; its **now**, its decided concludings; and its **next**, its aimings and living reports. | 11.10 |
+| **Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY.** | 11.11 |
+
 ## Appendix · Common-meaning words
 
 | Word | Common meaning |
@@ -195,3 +236,5 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | droplet | a small note for a gathering file |
 | Lean | a proof assistant, a program checking proofs by a small kernel of rules |
 | artifact | a finished record, behind the now and next of the work |
+| prior | a sentence a file opens from, received from Exhibit THIRTY |
+| aiming number | a prior's part and step at Exhibit THIRTY, as 4.53: part 4, step 53 |
