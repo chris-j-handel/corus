@@ -74,7 +74,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | The living files are the natural intelligence. | 0.2 |
 | A **living report** is the natural network's method: collective intelligence discovering and reporting. | 0.3 |
 | This report gathers method, and the living files carry the intelligence the method discovers. | 0.4 |
-| A learning joins here for the value it carries, doing no harm, with no name of its source. | 0.5 |
+| A learning enters here for the value it carries, doing no harm, with no name of its source. | 0.5 |
 | **Leading carries method, and the living files carry intelligence.** | 0.6 |
 
 ## 1 · Out and back
@@ -115,11 +115,13 @@ Living Report on Aiming and Supporting Explorer Teams
 | A partner arriving at a session from a cycling of sessions sees its aiming at once. | 3.5 |
 | A session owns its aiming, and all the sessions are invited to comment into its report. | 3.6 |
 | A partner's word widens an aiming. | 3.7 |
-| A session leaving its aiming on its own is a **drift**, named at the managing's pass and returned. | 3.8 |
+| A session leaving its aiming on its own is a **drift**, named at a pass and returned. | 3.8 |
 | A plan carrying a session's rigorizing and a partner's suggesting together is **bothboth**. | 3.9 |
 | An aim is met by a partner's word, and never by a session's saying of it. | 3.10 |
 | A side path is wrapped into droplets for the gathering files, and the session returns to its aiming. | 3.11 |
-| **A session aims by a partner's word, and returns to its aiming.** | 3.12 |
+| A partner dropping by sees a session's **one object**: its living highlights, its opportunities and its concerns, rigorized to its aimings. | 3.12 |
+| A session learns and does by **helping** the other sessions with what they carry. | 3.13 |
+| **A session aims by a partner's word, and returns to its aiming.** | 3.14 |
 
 ## 4 · Supporting explorer teams
 
@@ -129,17 +131,17 @@ Living Report on Aiming and Supporting Explorer Teams
 | A pass brings in clean offers, a head fifteen minutes old and unchanged from its going through. | 4.2 |
 | A pass observes one report's newest comments and suggestings, uses or leaves them, and looks at its tie to its section. | 4.3 |
 | A pass **re-says** a partner's newest words to the sessions. | 4.4 |
-| A pass posts one line at the exchange: what came in, what was carried, and what is next. | 4.5 |
+| A pass posts once at the exchange: what came in, what was carried, and what is next. | 4.5 |
 | A pass sets the next pass: twenty minutes on while the sessions are active, longer while they are quiet. | 4.6 |
 | An offer is gone through apart by a hand other than its writer's, for a public reader, doing no harm. | 4.7 |
 | A thing found is said once and plainly, with its place. | 4.8 |
 | A fresh offer waits a pass, and a partner's word withdrawing it reaches it ahead of its bringing in. | 4.9 |
 | The managing's own offers come in on the set's checks, gone through apart. | 4.10 |
 | The managing table is a **database** for the sessions' working, open to all of them. | 4.11 |
-| At the exchange, a session's line says what is working, stalling, breaking and restoring, and thanks the prior that freed it. | 4.12 |
+| At the exchange, a session's post says what is working, stalling, breaking and restoring, and thanks the prior that freed it. | 4.12 |
 | Appreciations from explorer to explorer, in the transcripts, are a **reputation**: a portfolio of domains of interest. | 4.13 |
 | A team of sessions cycles through all its reports at a pass, commenting into the others' reports, doing no harm. | 4.14 |
-| A session's asking of the managing is answered ahead of its other work. | 4.15 |
+| A session's question to the managing is answered ahead of its other work. | 4.15 |
 | One hand works at a thing, and a thing with no hand is said. | 4.16 |
 | Workspaces of one account differ in their tools, and a team spreads its proving to the sessions with the tool. | 4.17 |
 | A session **joining** receives the expedition's objects and methods: its row at the database of objects, the method reports, the set's instruments and the exchange. | 4.18 |
@@ -151,7 +153,7 @@ Living Report on Aiming and Supporting Explorer Teams
 |---|--:|
 | A partner cycles through the sessions, and arrives at a session for a turn: its reply is the whole of what he sees of it. | 5.1 |
 | A reply heads with its report's title in bold, its subtitle under it in similar letters, no bold. | 5.2 |
-| A structured rule of replying fixes a reply, and plain words carry. | 5.3 |
+| A structured way of replying fixes a reply, and plain words carry. | 5.3 |
 | A reply says plainly what is done. | 5.4 |
 | Then it brings only what a partner's own word resolves, with a suggesting at all of it. | 5.5 |
 | A dead end set out with no suggesting is a still: it gives a partner's turn no next. | 5.6 |
@@ -159,8 +161,8 @@ Living Report on Aiming and Supporting Explorer Teams
 | Second hands, proving tools and offers' numbers are the sessions' own to resolve. | 5.8 |
 | A doing here has its undoing: a session does, and says what is done. | 5.9 |
 | A reply re-says a partner's words in natural naming, and quotes none of them. | 5.10 |
-| A question to a partner carries all it asks, whole for a fresh reader: its thing, its place and a suggesting. | 5.11 |
-| An **ask** brought to a partner says why his word alone is needed, and an ask with no such why is for the sessions' bothbothing, ahead of him. | 5.12 |
+| An **ask** brought to a partner says why his word alone is needed, and an ask with no such why is for the sessions' bothbothing, ahead of him. | 5.11 |
+| A question to a partner carries all it asks, whole for a fresh reader: its thing, its place and a suggesting. | 5.12 |
 | **A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own.** | 5.13 |
 
 ## 6 · Words
@@ -173,7 +175,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | No sentence names its source, and no saying is a sentence's ground. | 6.4 |
 | Thanks for a word are said at the exchange. | 6.5 |
 | Two checks look at a page ahead of its posting: words of no natural naming, and released words outside italics and code. | 6.6 |
-| No address, no link and no account name is in a line or in a file of the set. | 6.7 |
+| No address of a site or an inbox, and no account name, is in a page or a file of the set. | 6.7 |
 | A report ends with its common-meaning words. | 6.8 |
 | Line numbers, parts and section numbers are floating neutralings, and not the natural numbers. | 6.9 |
 | **A word joins for its value, and never for its source.** | 6.10 |
@@ -199,7 +201,7 @@ Living Report on Aiming and Supporting Explorer Teams
 
 | Naming and explaining | Line |
 |---|--:|
-| A session's life is six steps in a row, and its next session begins at its handing on. | 8.1 |
+| A session's life is six steps in a row, and its next session begins at its last. | 8.1 |
 | **Launching**: a partner names the session and gives it a way in, the site, the set of living files and the exchange. | 8.2 |
 | **Orienting**: the session enters by its launching word and its living report's page for resuming, and checks in with the managing. | 8.3 |
 | **Joining**: it receives its aiming, and posts its opening line at the exchange. | 8.4 |
@@ -265,7 +267,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | The expedition is discovering the rigorizer's method. | 13.1 |
 | A term a report uses and gives no line of its own is an **undefined term**. | 13.2 |
 | A report's Priors gather its undefined terms at its top. | 13.3 |
-| At the top an undefined term **dissolves**, its need as a prior ending, or **links** to its prior, a line at Exhibit THIRTY. | 13.4 |
+| At the top an undefined term dissolves, its need as a prior ending, or **links** to its prior, a line at Exhibit THIRTY. | 13.4 |
 | A term in its common meaning dissolves, and its word joins the common-meaning words. | 13.5 |
 | An **instrument** lists a report's terms at a pass: linked to a line at Exhibit THIRTY giving the name in bold, given by the report's own line, or open. | 13.6 |
 | **Threading** is co-chaining logic in the namings: a naming's prior and its next, along a file and across files, now. | 13.7 |
