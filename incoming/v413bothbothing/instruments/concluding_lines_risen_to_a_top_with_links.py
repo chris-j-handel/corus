@@ -4,8 +4,9 @@ v413bothbothing, 1 December 2026. Python 3, no library beyond its own.
 
 The one pattern: a section is a table of its lines, a line one sentence with its new name in bold, and its
 number at the right side, its section's number and its line (1.1.20 under "## 1.1 ...", 2.4 under
-"## 2 · ..."). A section's concluding line is all in bold. A file's top carries its decided: its
-concluding lines, numbered, with their lines.
+"## 2 · ..."). A section's concluding line is its last statement, all in bold; after it, a line of code
+names its proof, and a line asking is-or-is-not? is its section's frontier. A file's top carries its
+decided: its concluding lines, numbered, with their lines.
 
 This instrument goes through a file's sections and tables, one and then the next, and gives:
 
@@ -116,7 +117,7 @@ def go_through(text):
             # a table's opening row is its header: a top's table, Concluding or Decided, is no section's lines
             header, in_table = cells[0].lower(), True
             continue
-        if header.startswith(("concluding", "decided")):
+        if header.startswith(("concluding", "decided", "clustering", "aiming")):
             continue
         sentence, _, last = row.strip("|").rpartition("|")
         last = last.strip()
@@ -170,9 +171,12 @@ def main(argv):
             concluding = [(n, s) for n, s in section["lines"] if all_bold(s)]
             if not concluding:
                 notes.append(f"{prefix or numbers[0]}: no concluding line all in bold")
+            # after a concluding line, a line of code names its proof and an is-or-is-not? is its frontier
+            statements = [n for n, s in section["lines"] if not s.startswith("`") and not s.endswith("is-or-is-not?")]
+            last_statement = statements[-1] if statements else numbers[-1]
             for number, sentence in concluding:
-                if number != numbers[-1]:
-                    notes.append(f"{number}: a concluding line short of its section's end, {numbers[-1]}")
+                if number != last_statement:
+                    notes.append(f"{number}: a concluding line short of its section's last statement, {last_statement}")
                 top.append((number, plain(sentence), section))
             for number, sentence in section["lines"]:
                 if may_be_two_sentences(sentence):
