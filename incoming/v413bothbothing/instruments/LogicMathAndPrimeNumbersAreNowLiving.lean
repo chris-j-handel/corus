@@ -2,13 +2,14 @@
 Logic, math & prime numbers are now living: a layer under the report, at Lean's kernel.
 v413bothbothing, 1 December 2026. Lean 4.33.1, no library.   lean LogicMathAndPrimeNumbersAreNowLiving.lean
 
-At a partner's words of 1 December, 11:58, 12:27 and 12:31. Names here are same-existing names with no authority over the
+At a partner's words of 1 December, 11:58, 12:27, 12:31 and 13:38. Names here are same-existing names with no authority over the
 all or none at all rigorizing: the theorems are of the arrivings, whatever their names.
 
 A number d arrives at n when d goes into n with nothing over: n % d = 0. At all primes: prior to a prime, math,
 all numbers past 1 arrived at by the primes before it; the prime now, no number before it, past 1, arriving at it;
 next to it, logic, a next prime, other-than all prior, no prime up to it arriving at it, before all others. The next
-prime is shown to exist by 1 past the number all numbers up to the prime arrive at.
+prime is shown to exist by 1 past the number all numbers up to the prime arrive at. From any number, a walk,
+logic's next again and again: the primes come one after another, in order, none missed.
 -/
 
 /-- A prime: past 1, and no number before it, past 1, arrives at it. -/
@@ -152,3 +153,125 @@ theorem logic_math_and_prime_numbers_are_now_living (p : Nat) (hp : Prime p) :
     exact ⟨n, hnp, hpn, hnfree, hfirst⟩
 
 #print axioms logic_math_and_prime_numbers_are_now_living
+
+/-! A walk: from any number, logic's next, and again from it, and again. At a partner's word of 13:38. -/
+
+/-- The first prime from n + 1 on, looking k numbers on at most. -/
+def search (n : Nat) : Nat → Nat
+  | 0 => n + 1
+  | k + 1 => if Prime (n + 1) then n + 1 else search (n + 1) k
+
+theorem search_finds_the_next_prime : ∀ k n, (∃ p, Prime p ∧ n < p ∧ p ≤ n + 1 + k) →
+    Prime (search n k) ∧ n < search n k ∧ ∀ r, Prime r → n < r → search n k ≤ r := by
+  intro k
+  induction k with
+  | zero =>
+    intro n ⟨p, hp, hnp, hpk⟩
+    have hp1 : p = n + 1 := by omega
+    subst hp1
+    have e : search n 0 = n + 1 := rfl
+    rw [e]
+    exact ⟨hp, by omega, fun r hr hnr => by omega⟩
+  | succ k ih =>
+    intro n ⟨p, hp, hnp, hpk⟩
+    if h : Prime (n + 1) then
+      have e : search n (k + 1) = n + 1 := by simp [search, h]
+      rw [e]
+      exact ⟨h, by omega, fun r hr hnr => by omega⟩
+    else
+      have e : search n (k + 1) = search (n + 1) k := by simp [search, h]
+      rw [e]
+      have hp1 : n + 1 < p := by
+        rcases Nat.lt_or_ge (n + 1) p with h1 | h1
+        · exact h1
+        · have hpe : p = n + 1 := by omega
+          rw [hpe] at hp
+          exact absurd hp h
+      obtain ⟨h1, h2, h3⟩ := ih (n + 1) ⟨p, hp, hp1, by omega⟩
+      refine ⟨h1, by omega, fun r hr hnr => ?_⟩
+      rcases Nat.lt_or_ge (n + 1) r with h4 | h4
+      · exact h3 r hr h4
+      · have hre : r = n + 1 := by omega
+        rw [hre] at hr
+        exact absurd hr h
+
+/-- Logic's next from any number m: the least prime past m. -/
+def nextPrime (m : Nat) : Nat := search m (fact m)
+
+theorem logic_s_next_from_any_number (m : Nat) :
+    Prime (nextPrime m) ∧ m < nextPrime m ∧ ∀ r, Prime r → m < r → nextPrime m ≤ r := by
+  apply search_finds_the_next_prime
+  obtain ⟨p, hp, hmod⟩ := a_prime_arrives_at_every_number_past_one (fact m + 1) (fact m + 1)
+    (Nat.le_refl _) (by have := fact_pos m; omega)
+  refine ⟨p, hp, ?_, ?_⟩
+  · apply Decidable.byContradiction
+    intro h
+    have hpm : p ≤ m := by omega
+    have h1 : p ∣ fact m := all_up_to_n_arrive_at_fact m p (by have := hp.1; omega) hpm
+    have h3 : p ∣ 1 := (Nat.dvd_add_right h1).mp (Nat.dvd_of_mod_eq_zero hmod)
+    have h4 := Nat.le_of_dvd (by omega) h3
+    have h5 := hp.1
+    omega
+  · have := Nat.le_of_dvd (by have := fact_pos m; omega) (Nat.dvd_of_mod_eq_zero hmod)
+    omega
+
+/-- The walk from n: its step 0 logic's next from n, its step k + 1 logic's next from its step k. -/
+def walk (n : Nat) : Nat → Nat
+  | 0 => nextPrime n
+  | k + 1 => nextPrime (walk n k)
+
+theorem a_walk_s_steps_are_primes_going_up (n : Nat) : ∀ k, Prime (walk n k) ∧ n + 1 + k ≤ walk n k := by
+  intro k
+  induction k with
+  | zero =>
+    have h := logic_s_next_from_any_number n
+    have e : walk n 0 = nextPrime n := rfl
+    rw [e]
+    exact ⟨h.1, by omega⟩
+  | succ k ih =>
+    have h := logic_s_next_from_any_number (walk n k)
+    have e : walk n (k + 1) = nextPrime (walk n k) := rfl
+    rw [e]
+    exact ⟨h.1, by omega⟩
+
+theorem a_walk_meets_every_prime_past_its_start (n : Nat) :
+    ∀ k q, Prime q → n < q → q ≤ walk n k → ∃ j, j ≤ k ∧ walk n j = q := by
+  intro k
+  induction k with
+  | zero =>
+    intro q hq hnq hqk
+    have h := logic_s_next_from_any_number n
+    have e : walk n 0 = nextPrime n := rfl
+    rw [e] at hqk
+    have := h.2.2 q hq hnq
+    exact ⟨0, Nat.le_refl _, by rw [e]; omega⟩
+  | succ k ih =>
+    intro q hq hnq hqk
+    rcases Nat.lt_or_ge (walk n k) q with h | h
+    · have hs := logic_s_next_from_any_number (walk n k)
+      have e : walk n (k + 1) = nextPrime (walk n k) := rfl
+      rw [e] at hqk
+      have := hs.2.2 q hq h
+      exact ⟨k + 1, Nat.le_refl _, by rw [e]; omega⟩
+    · obtain ⟨j, hj, hjq⟩ := ih q hq hnq h
+      exact ⟨j, by omega, hjq⟩
+
+/-- **From any number, the primes come one after another:** a walk's steps are primes, each above the one before
+with no prime between, and every prime past the start is a step of it, none missed. -/
+theorem from_any_number_the_primes_come_one_after_another (n : Nat) :
+    (∀ k, Prime (walk n k)) ∧
+    (∀ k, walk n k < walk n (k + 1)) ∧
+    (∀ k r, Prime r → walk n k < r → walk n (k + 1) ≤ r) ∧
+    (∀ q, Prime q → n < q → ∃ j, walk n j = q) := by
+  refine ⟨fun k => (a_walk_s_steps_are_primes_going_up n k).1, fun k => ?_, fun k r hr hlt => ?_, fun q hq hnq => ?_⟩
+  · have e : walk n (k + 1) = nextPrime (walk n k) := rfl
+    rw [e]
+    exact (logic_s_next_from_any_number (walk n k)).2.1
+  · have e : walk n (k + 1) = nextPrime (walk n k) := rfl
+    rw [e]
+    exact (logic_s_next_from_any_number (walk n k)).2.2 r hr hlt
+  · have hup := (a_walk_s_steps_are_primes_going_up n q).2
+    obtain ⟨j, _, hj⟩ := a_walk_meets_every_prime_past_its_start n q q hq hnq (by omega)
+    exact ⟨j, hj⟩
+
+#print axioms from_any_number_the_primes_come_one_after_another
