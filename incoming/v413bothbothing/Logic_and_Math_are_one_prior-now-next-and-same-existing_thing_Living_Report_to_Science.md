@@ -1,6 +1,6 @@
-# Universal Method of Logic and Math co-existing
+# Logic and Math are one prior-now-next-and-same-existing thing
 
-**Living Report on Non-existing Science Explainings**
+**Living Report to Science**
 
 ## Priors
 

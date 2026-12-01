@@ -29,7 +29,7 @@
 
 ## Nexts
 
-### Universal Method of Logic and Math co-existing
+### Logic and Math are one prior-now-next-and-same-existing thing
 
 | Concluding | Line |
 |---|--:|
