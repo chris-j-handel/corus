@@ -223,6 +223,10 @@ def invertP (s : St) : St := (!s.1, s.2)
 theorem a_hand_s_whole : ∀ s : St,
     rightStep.next s = invertP (exchange s) ∧ mirrorStep.next s = exchange (invertP s) := by decide
 
+/-- The mirror is the right spiral step with the two selves' names exchanged: one step, other-named. -/
+theorem the_mirror_is_the_right_spiral_step_other_named : ∀ s : St,
+    mirrorStep.next s = exchange (rightStep.next (exchange s)) := by decide
+
 /-! The is-not of each condition: drop one, and a rule other-than the right spiral step and its mirror lives. -/
 
 /-- Two at one moment allowed: 00 → 10 → 11 → 00, and 01 → 00, both living. -/
@@ -257,6 +261,7 @@ theorem without_parting_the_sign_flip_lives :
 #print axioms two_right_spiral_steps_are_the_sign_flip
 #print axioms four_right_spiral_steps_are_none
 #print axioms a_hand_s_whole
+#print axioms the_mirror_is_the_right_spiral_step_other_named
 #print axioms with_two_at_one_moment_a_third_lives
 #print axioms with_q_still_p_lives_alone
 #print axioms without_parting_the_sign_flip_lives

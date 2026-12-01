@@ -1,9 +1,9 @@
 lean DecidableAndLogicsOr.lean   (Lean 4.33.1, no library)
 'true_and_false_the_only_two' does not depend on any axioms
 'decidable_distinguishes_the_is_and_the_is_not' depends on axioms: [propext]
-'the_decidable_with_no_observing_of_its_prior_sequence' does not depend on any axioms
+'the_decidable_one_whatever_its_prior_sequence' does not depend on any axioms
 'the_decidable_s_or' does not depend on any axioms
-'logic_s_or_is_the_decidable_with_no_observing_of_its_fixing' does not depend on any axioms
+'logic_s_or_is_a_decidable_existing_its_fixing_not_given' does not depend on any axioms
 'science_explaining_s_or' depends on axioms: [propext, Classical.choice, Quot.sound]
 'the_or_at_the_numbers' does not depend on any axioms
 exit 0
