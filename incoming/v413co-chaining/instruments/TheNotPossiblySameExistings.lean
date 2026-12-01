@@ -189,17 +189,17 @@ theorem logic_at_a_moment_living_across {ι : Type} (src : ι → ι) (x : ι �
     next src x ≠ x :=
   ⟨fun s => (moment_by_nand_alone s).1, no_equilibrium src x i⟩
 
-/-! Part five: ten breakings at sixteen names, and theories as trees. -/
+/-! Part five: ten ways of hard probleming at sixteen names, and theories as trees. -/
 
 /-- The Equilibria Registry's ten ways a changing is fixing unchangeable. -/
-inductive Breaking
+inductive HardProbleming
   | openingAsAPlace | observingFromBehind | twoWayToOneSide | sequencingToOneBeat
   | betweenAsACut | middleAsAnEnd | completingAsALast | parityAsAMagnitude
   | rateAsAValue | sameExistingAsAStore
   deriving DecidableEq, Repr
 
 /-- Its seating at a name of 1 to 8, Equilibria Registry 3.2. -/
-def seat : Nat → List Breaking
+def seat : Nat → List HardProbleming
   | 1 => [.openingAsAPlace]
   | 2 => [.observingFromBehind]
   | 3 => [.twoWayToOneSide]
@@ -210,9 +210,9 @@ def seat : Nat → List Breaking
   | 8 => [.sameExistingAsAStore]
   | _ => []
 
-/-- A name of 1 to 17: its breakings, on a name of 1 to 8 and that name 8 up; 17, a next
+/-- A name of 1 to 17: its ways of hard probleming, on a name of 1 to 8 and that name 8 up; 17, a next
 1-now-existing, none. -/
-def breakings (n : Nat) : List Breaking :=
+def ways (n : Nat) : List HardProbleming :=
   if n = 0 ∨ n ≥ 17 then [] else if n ≤ 8 then seat n else seat (n - 8)
 
 /-- Its four binary digits, n − 1, as Exhibit ONE's table has them. -/
@@ -220,15 +220,15 @@ def digits (n : Nat) : List Bool :=
   [(n - 1) / 8 % 2 = 1, (n - 1) / 4 % 2 = 1, (n - 1) / 2 % 2 = 1, (n - 1) % 2 = 1]
 
 /-- The binary spreading: Exhibit ONE's sixteen names 1 to 16 are sixteen ways of four binaries,
-all other-than one another; all sixteen carry a breaking; and 17, a next 1-now-existing, carries
+all other-than one another; all sixteen carry a way of hard probleming; and 17, a next 1-now-existing, carries
 none, living. -/
 theorem sixteen_names_four_binaries :
     ((List.range 16).map (fun k => digits (k + 1))).Nodup ∧
-    (List.range 16).all (fun k => !(breakings (k + 1)).isEmpty) = true ∧
-    breakings 17 = [] := by decide
+    (List.range 16).all (fun k => !(ways (k + 1)).isEmpty) = true ∧
+    ways 17 = [] := by decide
 
-/-- All ten breakings are seated, at a name of 1 to 8. -/
-theorem ten_seated (b : Breaking) : ∃ n, 1 ≤ n ∧ n ≤ 8 ∧ b ∈ breakings n ∧ b ∈ breakings (n + 8) := by
+/-- All ten ways of hard probleming are seated, at a name of 1 to 8. -/
+theorem ten_seated (b : HardProbleming) : ∃ n, 1 ≤ n ∧ n ≤ 8 ∧ b ∈ ways n ∧ b ∈ ways (n + 8) := by
   cases b
   · exact ⟨1, by decide, by decide, by decide, by decide⟩
   · exact ⟨2, by decide, by decide, by decide, by decide⟩
@@ -241,7 +241,7 @@ theorem ten_seated (b : Breaking) : ∃ n, 1 ≤ n ∧ n ≤ 8 ∧ b ∈ breakin
   · exact ⟨7, by decide, by decide, by decide, by decide⟩
   · exact ⟨8, by decide, by decide, by decide, by decide⟩
 
-/-- Theories as a tree: k binaries, a breaking taken or not, spread into 2 ^ k theories. -/
+/-- Theories as a tree: k binaries, a way taken or not, spread into 2 ^ k theories. -/
 def theories : Nat → List (List Bool)
   | 0 => [[]]
   | k + 1 => (theories k).map (true :: ·) ++ (theories k).map (false :: ·)
@@ -251,7 +251,7 @@ theorem theories_length (k : Nat) : (theories k).length = 2 ^ k := by
   | zero => rfl
   | succ k ih => simp [theories, ih, Nat.pow_succ]; omega
 
-theorem theories_with_a_breaking (k : Nat) :
+theorem theories_with_a_way (k : Nat) :
     ((theories k).filter (fun t => t.any id)).length = 2 ^ k - 1 := by
   induction k with
   | zero => rfl
@@ -272,13 +272,13 @@ theorem theories_with_a_breaking (k : Nat) :
     rw [Nat.pow_succ]
     omega
 
-/-- Ten breakings spread into 1024 theories as a tree from living out: 1023 carry a breaking,
+/-- Ten ways of hard probleming spread into 1024 theories as a tree from living out: 1023 carry a way of hard probleming,
 not possibly same-existing; one carries none, living. -/
-theorem ten_breakings_spread : (theories 10).length = 1024 ∧
+theorem ten_ways_spread : (theories 10).length = 1024 ∧
     ((theories 10).filter (fun t => t.any id)).length = 1023 := by
   refine ⟨?_, ?_⟩
   · rw [theories_length]
-  · rw [theories_with_a_breaking]
+  · rw [theories_with_a_way]
 
 /-! Part six: decided, the report's top. Is-not-possibly-existings, at logic's two and math's
 numbers, from the opening's line 33, and at selves along moments. -/
@@ -296,9 +296,9 @@ inverted. -/
 theorem not_possibly_existing_form (now nxt : Bool) : ¬ (nxt = now ∧ nxt = !now) := by
   cases now <;> cases nxt <;> decide
 
-/-- 1. If logic, then math is not possibly existing: at logic's two, no way lays math's numbers,
+/-- 1. With logic, math is not possibly existing: at logic's two, no way lays math's numbers,
 a next an other-than and two nexts coming to a third. -/
-theorem if_logic_then_math_not_possibly_existing :
+theorem with_logic_math_not_possibly_existing :
     ¬ ∃ e : Nat → Bool, ∀ n, e (n + 1) ≠ e n ∧ e (n + 2) ≠ e n := by
   intro ⟨e, h⟩
   have h0 : e 1 ≠ e 0 ∧ e 2 ≠ e 0 := h 0
@@ -309,9 +309,9 @@ theorem if_logic_then_math_not_possibly_existing :
   rw [inv _ _ h1, inv _ _ h0.1]
   exact with_logic_two_other_thans_come_back (e 0)
 
-/-- 2. If math, then logic is not possibly existing: no way lays logic's other-than as math's
+/-- 2. With math, logic is not possibly existing: no way lays logic's other-than as math's
 next, two other-thans coming back and two nexts coming to a third. -/
-theorem if_math_then_logic_not_possibly_existing :
+theorem with_math_logic_not_possibly_existing :
     ¬ ∃ e : Bool → Nat, ∀ b, e (!b) = e b + 1 := by
   intro ⟨e, h⟩
   have back : e (!(!true)) = e true := congrArg e (with_logic_two_other_thans_come_back true)
@@ -330,7 +330,7 @@ theorem decided {ι : Type} (src : ι → ι) (x : ι → Self) (i : ι) :
     (¬ ∃ e : Nat → Bool, ∀ n, e (n + 1) ≠ e n ∧ e (n + 2) ≠ e n) ∧
     (¬ ∃ e : Bool → Nat, ∀ b, e (!b) = e b + 1) ∧
     next src x ≠ x :=
-  ⟨if_logic_then_math_not_possibly_existing, if_math_then_logic_not_possibly_existing,
+  ⟨with_logic_math_not_possibly_existing, with_math_logic_not_possibly_existing,
     equilibria_not_possibly_existing src x i⟩
 
 #print axioms other_parity_is_a_nand
@@ -343,12 +343,12 @@ theorem decided {ι : Type} (src : ι → ι) (x : ι → Self) (i : ι) :
 #print axioms sixteen_names_four_binaries
 #print axioms ten_seated
 #print axioms theories_length
-#print axioms theories_with_a_breaking
-#print axioms ten_breakings_spread
+#print axioms theories_with_a_way
+#print axioms ten_ways_spread
 #print axioms with_logic_two_other_thans_come_back
 #print axioms with_math_two_nexts_come_to_a_third
 #print axioms not_possibly_existing_form
-#print axioms if_logic_then_math_not_possibly_existing
-#print axioms if_math_then_logic_not_possibly_existing
+#print axioms with_logic_math_not_possibly_existing
+#print axioms with_math_logic_not_possibly_existing
 #print axioms equilibria_not_possibly_existing
 #print axioms decided
