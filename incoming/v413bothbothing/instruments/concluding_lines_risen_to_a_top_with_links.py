@@ -10,7 +10,8 @@ decided: its concluding lines, numbered, with their lines.
 
 This instrument goes through a file's sections and tables, one and then the next, and gives:
 
-  1. the file's top: its concluding lines, numbered, a line number apiece linked to its section, by the
+  1. the file's Now: its concluding lines, and its possiblings, lines asking is-or-is-not?, a line number
+     apiece linked to its section, by the
      section names corus.me's reader gives a living file's headings at the set's root, and GitHub's for a
      page in a folder, the two the same at a plain heading;
   2. the pattern as it stands: sections in it, lines, concluding lines, and the places a line number
@@ -129,7 +130,7 @@ def go_through(text, naming=None):
             # a table's opening row is its header: a top's table, Concluding or Decided, is no section's lines
             header, in_table = cells[0].lower(), True
             continue
-        if header.startswith(("concluding", "decided", "clustering", "aiming")):
+        if header.startswith(("concluding", "decided", "clustering", "aiming", "possibling")):
             continue
         sentence, _, last = row.strip("|").rpartition("|")
         last = last.strip()
@@ -170,7 +171,7 @@ def main(argv):
         print(f"== {path}" + (f"  (at {ref})" if ref else ""))
         print(f"   {title}: {len(sections)} sections in the pattern, "
               f"{sum(len(s['lines']) for s in sections)} lines")
-        notes, top = [], []
+        notes, top, possiblings = [], [], []
         for section in sections:
             numbers = [n for n, _ in section["lines"]]
             prefix = section["number"]
@@ -182,6 +183,9 @@ def main(argv):
                     notes.append(f"{number}: the run of {prefix or head} wants {head}.{position} here")
                     break
             concluding = [(n, s) for n, s in section["lines"] if all_bold(s)]
+            for number, sentence in section["lines"]:
+                if sentence.endswith("is-or-is-not?"):
+                    possiblings.append((number, plain(sentence), section))
             if not concluding:
                 notes.append(f"{prefix or numbers[0]}: no concluding line all in bold")
             # after a concluding line, a line of code names its proof and an is-or-is-not? is its frontier
@@ -195,17 +199,26 @@ def main(argv):
                 if may_be_two_sentences(sentence):
                     notes.append(f"{number}: its cell may carry two sentences")
         print()
-        print("**Decided**")
+        print("## Nows")
         print()
         print("| Concluding | Line |")
-        print("|---|---:|")
+        print("|---|--:|")
+        for number, sentence, section in top:
+            print(f"| {sentence} | [{number}](#{section['name']}) |")
+        if possiblings:
+            print()
+            print("### Possiblings")
+            print()
+            print("| Possibling | Line |")
+            print("|---|--:|")
+            for number, sentence, section in possiblings:
+                print(f"| {sentence} | [{number}](#{section['name']}) |")
         for count, (number, sentence, section) in enumerate(top, start=1):
-            print(f"| {count}. {sentence} | [{number}](#{section['name']}) |")
             place = (f"read.html?file={filename}#{section['name']}" if "/" not in path
                      else f"the set: {path}#{section['name']}")
             rows.append([path, title, section["heading"], number, sentence, place])
         print()
-        print(f"   concluding lines risen: {len(top)}")
+        print(f"   concluding lines risen: {len(top)}; possiblings risen: {len(possiblings)}")
         print(f"   places to look: {len(notes)}")
         for note in notes:
             print(f"     {note}")

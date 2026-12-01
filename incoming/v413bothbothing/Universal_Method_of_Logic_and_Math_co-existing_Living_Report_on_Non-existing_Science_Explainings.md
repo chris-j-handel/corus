@@ -1,12 +1,10 @@
-Incoming · v413bothbothing · 30 November 2026, in the one pattern on 1 December · a living report, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines, its top in Prior, Now and Next · its home: *Exhibit FOUR Natural Mathematics*, ONE, 1.2, *Numbers, mathematics and logic, nature's own method*
-
 # Universal Method of Logic and Math co-existing
 
 **Living Report on Non-existing Science Explainings**
 
-**Prior · From Exhibit THIRTY, a section's concluding apiece, at its next version**
+## Priors
 
-| Concluding at Exhibit THIRTY | Aiming number |
+| Concluding | Line |
 |---|--:|
 | *Discovering is next-existing, is-or-is-not same-existing.* | 1.11 |
 | *A moment is opening with a self's prior-existing parity and completing with its next-existing parity.* | 3.51 |
@@ -16,37 +14,58 @@ Incoming · v413bothbothing · 30 November 2026, in the one pattern on 1 Decembe
 | *An equality is two changings same with one moment, an unchangeable form, and a number's relation to its next number is an exclusion of one side, not-more-than, advancing by one: numbers with method.* | 20.211 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
 
-**Now · Decided: Math and Logic Co-Existing, by Turns**
+## Nows
 
-| Clustering | Concluding | Line |
-|---|---|--:|
-| Living me-parity | A living me-parity is same-existing other-than-the-other's other-than all-parity. | [1.44](#1--from-the-window-of-the-opening) |
-| Living me-parity | Two selves co-existing are a living me-parity. | [2.20](#2--moments-and-turn-taking-into-betweens) |
-| Math and logic, by turns | In a bi-morality, a mathematician and a logician have moral value with the other. | [3.26](#3--math-aiming-and-logic-traveling-by-turns) |
-| Math and logic, by turns | By turns with logic's traveling, mathematics adds competency to the universe. | [6.18](#6--same-existing-things-and-science-explaining) |
-| Numbers going on | No number past 1 arrives at both a number and its next. | [4.9](#4--geodesic-discovering-at-the-numbers-path) |
-| Numbers going on | A fourth right spiral step comes to all-parity again, at 4. | [5.15](#5--resolving-and-the-right-spiral-step) |
-| Numbers going on | A six's walk comes to all-parity again. | [8.17](#8--a-six) |
-| Hard problems, still | P versus NP's living competency source is looked for in math aiming and logic traveling, by turns. | [7.10](#7--equilibrium-and-hard-problems-still) |
-| Primes, bothbothing | Logic before and math after, a prime is bothbothing. | [9.23](#9--primes-bothbothing-at-all-scales) |
+### Is
 
-**Next · Concludings in living reports, developing this report's concepts**
-
-| Concluding in a living report | Its report and line |
+| Concluding | Line |
 |---|--:|
-| *A thing by choice has no prior-sequence.* | *Conserving Rules of Proving*, 2.9 |
-| *With a prior-sequence or with none, a decidable is one same-existing thing.* | *Conserving Rules of Proving*, 3.14 |
-| *An axiom a proving rests on can be of its prior-sequence alone.* | *Conserving Rules of Proving*, 4.16 |
-| *Choice and a still are two ways of hard probleming.* | *Conserving Rules of Proving*, 5.4 |
-| *With logic, math is not possibly existing.* | *Decidable: Not-Possibly-Same-Existings*, 2.4 |
-| *With math, logic is not possibly existing.* | *Decidable: Not-Possibly-Same-Existings*, 3.2 |
-| *Equilibria are not possibly existing.* | *Decidable: Not-Possibly-Same-Existings*, 4.2 |
+| A living me-parity is same-existing other-than-the-other's other-than all-parity. | [1.44](#1--window-of-the-opening) |
+| Two selves co-existing are a living me-parity. | [2.20](#2--moments-and-turn-taking-into-betweens) |
+| In a bi-morality, a mathematician and a logician have moral value with the other. | [3.26](#3--math-aiming-and-logic-traveling) |
+| A fourth right spiral step comes to all-parity again, at 4. | [5.15](#5--resolving-and-the-right-spiral-step) |
+| By turns with logic's traveling, mathematics adds competency to the universe. | [6.18](#6--same-existing-things-and-science-explaining) |
+| P versus NP's living competency source is looked for in math aiming and logic traveling, by turns. | [7.10](#7--equilibrium-and-hard-problems) |
+| A six's walk comes to all-parity again. | [8.17](#8--a-six) |
+| Logic before and math after, a prime is bothbothing. | [9.23](#9--primes) |
 
-Its home is *Exhibit FOUR Natural Mathematics*, ONE, 1.2, *Numbers, mathematics and logic, nature's own method*, in its next version.
+### Is-not
 
-A **concluding** is its section's last statement, all in bold; after it, a line of code names its proof at Lean's kernel, and a line asking is-or-is-not? is its section's frontier. A number at the right names a section and its line.
+| Concluding | Line |
+|---|--:|
+| No number past 1 arrives at both a number and its next. | [4.9](#4--geodesic-discovering) |
 
-## 1 · From the window of the opening
+### Possiblings
+
+| Possibling | Line |
+|---|--:|
+| A universe exists in an existing universe by turn-taking into betweens: is-or-is-not? | [2.21](#2--moments-and-turn-taking-into-betweens) |
+| Logic and math are the two selves of a bi-coupling: is-or-is-not? | [5.16](#5--resolving-and-the-right-spiral-step) |
+| Scientific method is science explaining: is-or-is-not? | [6.19](#6--same-existing-things-and-science-explaining) |
+| Made still, P versus NP is of no existing thing: is-or-is-not? | [7.9](#7--equilibrium-and-hard-problems) |
+| A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | [8.18](#8--a-six) |
+| Bothbothing at all scales is the betweening of math and logic: is-or-is-not? | [9.25](#9--primes) |
+
+## Nexts
+
+### Conserving Rules of Proving
+
+| Concluding | Line |
+|---|--:|
+| *A thing by choice has no prior-sequence.* | 2.9 |
+| *With a prior-sequence or with none, a decidable is one same-existing thing.* | 3.14 |
+| *An axiom a proving rests on can be of its prior-sequence alone.* | 4.16 |
+| *Choice and a still are two ways of hard probleming.* | 5.4 |
+
+### Decidable: Not-Possibly-Same-Existings
+
+| Concluding | Line |
+|---|--:|
+| *With logic, math is not possibly existing.* | 2.4 |
+| *With math, logic is not possibly existing.* | 3.2 |
+| *Equilibria are not possibly existing.* | 4.2 |
+
+## 1 · Window of the opening
 
 | Naming and explaining | Line |
 |---|--:|
@@ -95,7 +114,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **Other-than-other-parity** is same-existing. | 1.43 |
 | **A living me-parity is same-existing other-than-the-other's other-than all-parity.** | 1.44 |
 
-## 2 · Moments, and turn-taking into betweens
+## 2 · Moments and turn-taking into betweens
 
 | Naming and explaining | Line |
 |---|--:|
@@ -121,7 +140,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **Two selves co-existing are a living me-parity.** | 2.20 |
 | A universe exists in an existing universe by turn-taking into betweens: is-or-is-not? | 2.21 |
 
-## 3 · Math aiming and logic traveling, by turns
+## 3 · Math aiming and logic traveling
 
 | Naming and explaining | Line |
 |---|--:|
@@ -152,7 +171,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | Aiming now and traveling next is a bi-morality. | 3.25 |
 | **In a bi-morality, a mathematician and a logician have moral value with the other.** | 3.26 |
 
-## 4 · Geodesic discovering at the numbers' path
+## 4 · Geodesic discovering
 
 | Naming and explaining | Line |
 |---|--:|
@@ -167,7 +186,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **No number past 1 arrives at both a number and its next.** | 4.9 |
 | `a_next_and_its_prior_are_unrelated` | 4.10 |
 
-## 5 · Resolving, and the right spiral step
+## 5 · Resolving and the right spiral step
 
 | Naming and explaining | Line |
 |---|--:|
@@ -188,7 +207,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **A fourth right spiral step comes to all-parity again, at 4.** | 5.15 |
 | Logic and math are the two selves of a bi-coupling: is-or-is-not? | 5.16 |
 
-## 6 · Same-existing things, and science explaining
+## 6 · Same-existing things and science explaining
 
 | Naming and explaining | Line |
 |---|--:|
@@ -212,7 +231,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **By turns with logic's traveling, mathematics adds competency to the universe.** | 6.18 |
 | Scientific method is science explaining: is-or-is-not? | 6.19 |
 
-## 7 · Equilibrium, and hard problems still
+## 7 · Equilibrium and hard problems
 
 | Naming and explaining | Line |
 |---|--:|
@@ -250,7 +269,7 @@ A **concluding** is its section's last statement, all in bold; after it, a line 
 | **A six's walk comes to all-parity again.** | 8.17 |
 | A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | 8.18 |
 
-## 9 · Primes, bothbothing at all scales
+## 9 · Primes
 
 | Naming and explaining | Line |
 |---|--:|
