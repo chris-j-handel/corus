@@ -22,6 +22,10 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | How many crossings all numbers have, by their divisors: Jacobi, 1829; at Isabelle's kernel, 2024. | Jacobi's two-square theorem |
 | Crossings at (a, b × b) carry primes again and again without end: Friedlander and Iwaniec, 1998. | Annals of Mathematics 148 |
 | A walk on the Gaussian primes with bounded steps, to no end: open; a moat of width 6 is found around 0. | the Gaussian moat |
+| Two different crossings of a number hand over a factor of it. | Euler's factorization method |
+| Euclid's walk arrives in at most five steps a decimal digit: Lamé, 1844. | Lamé's theorem |
+| Continued fractions are the turns of geodesics on the modular surface, across the Farey triangles: Series, 1985. | *J. London Math. Soc.* (2) 31 |
+| RSA-260, RSA-896 and RSA-270 factored in 2026 by the number field sieve on GPUs; RSA-280 the least unfactored. | the RSA numbers |
 
 ## Nows
 
@@ -40,6 +44,7 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | **Crossings bi-fold forward: at a next prime with remainder 1 by 4, a crossing becomes two, by the next point or by its mirror point; 1, 2, 4, 8, 16 and 32 crossings at 5, 65, 1,105, 32,045, 1,185,665 and 48,612,265.** | `the_crossings_double_prime_by_prime`, `the_two_forward_crossings_differ` | 13.7 |
 | **With steps no longer than the square root of 2, a walk forward from 1 + i on the Gaussian primes stays among 100 of them, square-sums at most 137; with steps no longer than the square root of 5, among 720, at most 2,053: a moat around them.** | `fenced_at_root_two`, `fenced_at_root_five`, `the_walk_is_fenced` | 14.5 |
 | **At a next prime, a crossing bi-folds into two crossings; at the same prime, into a right triangle with whole sides and the prime itself, turned nowhere.** At the primes with remainder 3 by 4 to 59, no such triangle. | `a_crossing_turned_by_itself`, `no_right_triangle_at_three_by_four_to_59` | 15.7 |
+| **The trip back from the far side: two primes crossed at pairs, and 0. Out, the far side p × q is crossed at twin crossings, the between; back, the twin crossings multiplied across hand over 2 × c × d × p and 2 × a × b × q, and Euclid's walk from the far side arrives at p and at q, certain, in at most 2k + 1 steps for a far side below 2^k.** At 65, from 5 and 13: 2 steps both. At sixty digits, from two thirty-digit numbers at remainder 1 by 4, primes by a Miller-Rabin test outside the kernel: 59 steps to the one and 61 to the other, their turns given one by one. | `the_trip_back_from_the_twin_crossings`, `the_walk_back_arrives`, `the_trip_back_at_sixty_digits` | a partner's word of 13:47 |
 
 ### 1 to 17, the living nows in the primes
 
@@ -68,6 +73,7 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | Concluding | Line |
 |---|--:|
 | Decided is not new: 10.30 is Fermat's and Euler's, and the six's part in twins with a third number is known. Lean's kernel makes a line irrefutable, not unknown to the field. | the report's concerns |
+| The trip back is certain with the twin crossings in hand; from the far side alone, finding them is the factoring problem, and nothing here finds them. A far side with a prime at remainder 3 by 4 has no crossing at all: for random primes, three far sides in four. | a partner's word of 13:47 |
 
 ### Possiblings
 
@@ -77,6 +83,7 @@ v414primes, 1 December 2026, for *Logic and Math Are Living Now in the Primes*, 
 | At all k with remainder 0 or 2 by 6, twins with a third prime at p + k, again and again without end: is-or-is-not? | 12.12 |
 | Crossings at (1, b), primes one past a square, again and again without end: is-or-is-not? Landau's fourth, as a crossing. | 13.11 |
 | From crossing to crossing, a walk forward with steps no longer than a bound, to no end: is-or-is-not? The Gaussian moat. | 13.12 |
+| From the far side alone, a quick walk to its twin crossings: is-or-is-not? Factoring's own open question. | a partner's word of 13:47 |
 
 ## Nexts
 
