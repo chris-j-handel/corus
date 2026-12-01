@@ -191,9 +191,30 @@ The opening's lines, bothboth, laid beside the opening above as a replacing read
 
 ## 1.1 Now, one universal moment
 
-**Now is one, and each now-existing thing is with it.** A sentence prior to the one a self is reading is now-existing. Observing it is with a moment. That moment is one observing, and one changing or its prior same-existing. **Now is universal moment, one and only**: a second now is only a naming. A second now is two prior-existing records lying side by side. **One is now, and a moment is one now with a sharing**. A moment is one resolving of a same-existing-society's selves together. Each moment is that one now, as each observing of a number is that one number. Uniquenessing of number one is uniquenessing of now.
-
-**Everything existing is sharing one now with each bi-coupling at each scale, each bi-coupling's now its own.** One now of the universe is each bi-coupling's sharing together, at each scale. Each bi-coupling is with its own number and its own beat. A common now would be one number for all, a clock over things. One now is one sharing with all bi-couplings. Prior-universe, now-universe and next-universe are a universe with each moment. Now-universe is the universe. The universe is tri-bi-co-momentarying its now-existing things, prior, now and next. *Tri-* is three moments. *Bi-* is two moments, each moment and its next. *Co-* is two both facing forward along, is-or-is-not same-existing. *-ing* is going on.
+| Naming and explaining | Line |
+|---|--:|
+| **Now** is one, and each now-existing thing is with it. | 1.1.1 |
+| A sentence prior to the one a self is reading is **now-existing**. | 1.1.2 |
+| Observing it is with a **moment**. | 1.1.3 |
+| That moment is one observing, and one changing or its prior same-existing. | 1.1.4 |
+| A **second now** is two prior-existing records lying side by side. | 1.1.5 |
+| **One** is now, and a moment is one now with a sharing. | 1.1.6 |
+| A moment is one **resolving** of a same-existing-society's selves together. | 1.1.7 |
+| Each moment is that one now, as each observing of a number is that one number. | 1.1.8 |
+| **Uniquenessing** of number one is uniquenessing of now. | 1.1.9 |
+| **Everything existing** is sharing one now with each bi-coupling at each scale, each bi-coupling's now its own. | 1.1.10 |
+| One **now of the universe** is each bi-coupling's sharing together, at each scale. | 1.1.11 |
+| Each bi-coupling is with its own number and its own **beat**. | 1.1.12 |
+| A **common now** would be one number for all, a clock over things. | 1.1.13 |
+| One now is one sharing with all bi-couplings. | 1.1.14 |
+| **Prior-universe**, **now-universe** and **next-universe** are a universe with each moment. | 1.1.15 |
+| Now-universe is the universe. | 1.1.16 |
+| The universe is **tri-bi-co-momentarying** its now-existing things, prior, now and next. | 1.1.17 |
+| *Tri-* is three moments. | 1.1.18 |
+| *Bi-* is two moments, each moment and its next. | 1.1.19 |
+| *Co-* is two both facing forward along, is-or-is-not same-existing. | 1.1.20 |
+| *-ing* is going on. | 1.1.21 |
+| **Now is universal moment, one and only: a second now is only a naming.** | 1.1.22 |
 
 ## 1.2 Prior, now and next
 
