@@ -245,6 +245,8 @@ A working takes a correct calculation as it is and not as a larger discovering t
 
 **Diffs check a working's own words**, diffs showing only its set's words entering a file.
 
+**A living file's sentences have one pattern: a section a table of its lines, a line one sentence, a bold value, and its number at the right side.** A line's new name is in bold. A line's number is at its right side, part and line. A section's concluding line is all in bold. A file's top carries its decided, its concluding lines numbered, with their lines at the right side. The pattern enters the next versions a file at a time, and the now versions stay as they are.
+
 ## 3.3 Nine passes, one and then the other
 
 Each pass is one binary, going with each thing it reaches within one sitting, and each goes with a file as its prior pass leaves it.
