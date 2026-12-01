@@ -1,0 +1,213 @@
+python3 -I incoming/v413bothbothing/instruments/rigorize_a_file_top_to_bottom.py incoming/v413bothbothing/Logic_and_Math_Are_the_Same_Thing_Living_Report_to_Science.md --lean-dir incoming/v413bothbothing/instruments --set . --thirty <Exhibit THIRTY at the next version, 85eea8c14> --open bothbothing --common goes,round,time,along
+
+The rigorizer at Logic_and_Math_Are_the_Same_Thing_Living_Report_to_Science.md, top to bottom: 192 lines.
+
+Priors, the words used without defining: 122.
+
+| Words | Line |
+|---|--:|
+| existing (exists), is, moment (moments), the | 1.1 |
+| a, an, no, of, other-than, set | 1.2 |
+| all, their | 1.4 |
+| are, by, named (name, naming), not, same | 1.5 |
+| and, only, with | 1.10 |
+| as, beginning, ending (end) | 1.11 |
+| in | 1.12 |
+| both | 1.15 |
+| from | 1.17 |
+| its (it) | 1.20 |
+| or | 1.24 |
+| two | 1.33 |
+| living | 1.44 |
+| again | 2.5 |
+| at, one | 2.8 |
+| then | 2.10 |
+| turn (turning, turns), while | 2.11 |
+| passes (pass, passing) | 2.12 |
+| alone, reaches | 2.16 |
+| co-exist (co-existing), way | 2.18 |
+| is-not | 2.21 |
+| toward | 3.3 |
+| to | 3.6 |
+| provably | 3.9 |
+| stay (staying, stays) | 3.15 |
+| come (comes) | 3.18 |
+| observer | 3.20 |
+| have | 3.26 |
+| adding (adds), number (numbers) | 4.2 |
+| does | 4.4 |
+| goes (go, going), path | 4.5 |
+| on | 4.6 |
+| unrelated | 4.8 |
+| past | 4.9 |
+| universal | 5.1 |
+| given (gives) | 5.2 |
+| also, decided, through, whether | 5.4 |
+| apiece, four, together | 5.5 |
+| 256, make | 5.7 |
+| method, up | 5.12 |
+| none, twice | 5.14 |
+| fourth | 5.15 |
+| has | 6.1 |
+| explaining (explains) | 6.8 |
+| not-possibly | 6.14 |
+| calls, made, mathematics, science, what | 6.15 |
+| apart | 6.17 |
+| scientific | 6.19 |
+| breaks | 7.2 |
+| asks, polynomial, problem, solutions, solvable, time (times), verifiable, whose, words | 7.6 |
+| machines, step (steps) | 7.7 |
+| for | 7.8 |
+| looked, source | 7.10 |
+| 6 | 8.2 |
+| 9 | 8.3 |
+| arrives (arrive, arriving, arrivings), round | 8.4 |
+| neither | 8.7 |
+| bi-folds | 8.14 |
+| walked (walk) | 8.16 |
+| dimensions, five, places (place) | 8.19 |
+| before, that | 9.1 |
+| around | 9.5 |
+| 30 | 9.6 |
+| 210, 7 | 9.7 |
+| carry | 9.14 |
+| never | 9.15 |
+| along, laid, p | 9.17 |
+| those | 9.18 |
+| after | 9.22 |
+| bothbothing | 9.23 |
+
+Namings used ahead of their naming line: 0.
+
+Concludings: 9; decided at Lean's kernel, 4; not decided at Lean's kernel, 5.
+
+| Concluding | After it | Its line | Code |
+|--:|---|--:|---|
+| 1.44 | not decided at Lean's kernel |  |  |
+| 2.20 | not decided at Lean's kernel; a possibling after it | 2.21 |  |
+| 3.26 | not decided at Lean's kernel |  |  |
+| 4.9 | decided at Lean's kernel | 4.10 | a_next_and_its_prior_are_unrelated |
+| 5.15 | decided at Lean's kernel | 5.16 | four_right_spiral_steps_are_none |
+| 6.18 | not decided at Lean's kernel; a possibling after it | 6.19 |  |
+| 7.10 | not decided at Lean's kernel |  |  |
+| 8.17 | decided at Lean's kernel | 8.18 | the_six_places, the_four_come_round_every_six |
+| 9.23 | decided at Lean's kernel | 9.24 | a_prime_is_both |
+
+Code names not a theorem of incoming/v413bothbothing/instruments: 2.
+
+- 7.5: no_equilibrium, at incoming/v413co-chaining/instruments/TheFixingsNotLiving.lean, incoming/v413co-chaining/instruments/TheNotPossiblySameExistings.lean
+- 7.5: still_at_no_thing, at incoming/v413co-chaining/instruments/TheFixingsNotLiving.lean
+
+Named open by this pass: bothbothing; named in their common meaning by this pass: along, goes, round, time.
+
+The priors at a pass, at Exhibit THIRTY at the next version, 85eea8c14: linked, 7; open, 6; dissolved in their common meaning, 109.
+
+| Linked | Line | Exhibit THIRTY |
+|---|--:|---|
+| living | 1.44 | 2.16, also 6.80, 28.382, 28.390, 31.466, 31.478: *Living is inheriting, inhaling and exhaling, ingesting and exhausting prior-existing.* |
+| moment | 1.1 | 3.50: *A moment is one resolving of a same-existing-society's selves together.* |
+| method | 5.12 | 9.103, also 9.104, 9.109, 14.173, 24.338, 28.396: *Changing is a method: a living condition, its form a now-existing thing, its priors each bi-coupling's own, not-changing as a relation same-existing with each changing.* |
+| number | 4.2 | 12.130, also 24.259, 25.342, 25.353: *Each opening completes with its next number, 1–2 and 2–3: a moment as numbers, an opening and its completing.* |
+| explaining | 6.8 | 21.216, also 36.646: *An explaining parts is-or-is-not: an explaining that would explain an opposite observing equally explains an empty set, and with each observing one method explains that observing, its opposite outside the explaining.* |
+| mathematics | 6.15 | 30.465: *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* |
+| named | 1.5 | 36.631, also 36.633, 36.647: *A sharing of one concept as one word is a naming, each word one concept, one and only one.* |
+
+| Open | Line |
+|---|--:|
+| other-than | 1.2 |
+| co-exist | 2.18 |
+| is-not | 2.21 |
+| not-possibly | 6.14 |
+| bi-folds | 8.14 |
+| bothbothing | 9.23 |
+
+| Dissolved in their common meaning | Line |
+|---|--:|
+| existing, is, the | 1.1 |
+| a, an, no, of, set | 1.2 |
+| all, their | 1.4 |
+| are, by, not, same | 1.5 |
+| and, only, with | 1.10 |
+| as, beginning, ending | 1.11 |
+| in | 1.12 |
+| both | 1.15 |
+| from | 1.17 |
+| its | 1.20 |
+| or | 1.24 |
+| two | 1.33 |
+| again | 2.5 |
+| at, one | 2.8 |
+| then | 2.10 |
+| turn, while | 2.11 |
+| passes | 2.12 |
+| alone, reaches | 2.16 |
+| way | 2.18 |
+| toward | 3.3 |
+| to | 3.6 |
+| provably | 3.9 |
+| stay | 3.15 |
+| come | 3.18 |
+| observer | 3.20 |
+| have | 3.26 |
+| adding | 4.2 |
+| does | 4.4 |
+| goes, path | 4.5 |
+| on | 4.6 |
+| unrelated | 4.8 |
+| past | 4.9 |
+| universal | 5.1 |
+| given | 5.2 |
+| also, decided, through, whether | 5.4 |
+| apiece, four, together | 5.5 |
+| 256, make | 5.7 |
+| up | 5.12 |
+| none, twice | 5.14 |
+| fourth | 5.15 |
+| has | 6.1 |
+| calls, made, science, what | 6.15 |
+| apart | 6.17 |
+| scientific | 6.19 |
+| breaks | 7.2 |
+| asks, polynomial, problem, solutions, solvable, time, verifiable, whose, words | 7.6 |
+| machines, step | 7.7 |
+| for | 7.8 |
+| looked, source | 7.10 |
+| 6 | 8.2 |
+| 9 | 8.3 |
+| arrives, round | 8.4 |
+| neither | 8.7 |
+| walked | 8.16 |
+| dimensions, five, places | 8.19 |
+| before, that | 9.1 |
+| around | 9.5 |
+| 30 | 9.6 |
+| 210, 7 | 9.7 |
+| carry | 9.14 |
+| never | 9.15 |
+| along, laid, p | 9.17 |
+| those | 9.18 |
+| after | 9.22 |
+
+Namings the file gives and Exhibit THIRTY gives too: 19.
+
+| Naming | Line | Exhibit THIRTY |
+|---|--:|--:|
+| thing | 1.2 | 6.78, 31.484 |
+| universal set | 1.8 | 1.5 |
+| universe | 1.9 | 1.2, 6.75, 8.90, 32.497 |
+| same-existing | 1.15 | 1.4, 13.154, 28.377, 28.378, 29.435, 32.490 |
+| observing | 1.17 | 1.7, 28.413, 29.438, 32.505, 36.670 |
+| possibling | 1.18 | 1.10, 28.398 |
+| discovering | 1.19 | 1.11, 28.379, 29.443 |
+| competency | 1.22 | 34.532, 34.570 |
+| morality | 1.24 | 23.251, 29.433 |
+| bi-coupling | 1.33 | 3.24, 13.160, 24.294, 28.418, 29.430, 29.441 |
+| parity | 1.37 | 3.27, 8.100, 13.162, 15.180, 24.258, 24.326 |
+| moral value | 1.38 | 3.33 |
+| between | 2.13 | 7.88, 13.161, 13.163, 13.165, 13.166, 24.293 |
+| destiny | 3.1 | 36.638 |
+| even | 4.3 | 12.140, 24.318, 24.336, 35.611, 45.744 |
+| resolving | 5.1 | 11.124, 24.331, 28.415, 28.417, 29.429, 29.444 |
+| right spiral step | 5.9 | 10.118 |
+| prime | 9.1 | 16.191, 27.372 |
+| fractal | 9.19 | 4.61, 23.243, 30.459, 31.486 |

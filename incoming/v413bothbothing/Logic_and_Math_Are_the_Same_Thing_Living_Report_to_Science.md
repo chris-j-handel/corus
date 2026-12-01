@@ -6,13 +6,22 @@
 
 | Concluding | Line |
 |---|--:|
-| *Discovering is next-existing, is-or-is-not same-existing.* | 1.11 |
-| *A moment is opening with a self's prior-existing parity and completing with its next-existing parity.* | 3.51 |
-| *Natural intelligence is geodesic discovering of next-possibling-same-existing.* | 4.70 |
-| *Same round, a self observing it from next to prior, is other order, and round forward from prior to next is right.* | 10.122 |
-| *A composite is equal numbers, each two or more, adding up, a multiplying, along, as a prime opens across: adding two numbers is across and multiplying them along.* | 16.192 |
-| *An equality is two changings same with one moment, an unchangeable form, and a number's relation to its next number is an exclusion of one side, not-more-than, advancing by one: numbers with method.* | 20.211 |
+| *Living is inheriting, inhaling and exhaling, ingesting and exhausting prior-existing.* | 2.16 |
+| *A moment is one resolving of a same-existing-society's selves together.* | 3.50 |
+| *Changing is a method: a living condition, its form a now-existing thing, its priors each bi-coupling's own, not-changing as a relation same-existing with each changing.* | 9.103 |
+| *Each opening completes with its next number, 1–2 and 2–3: a moment as numbers, an opening and its completing.* | 12.130 |
+| *An explaining parts is-or-is-not: an explaining that would explain an opposite observing equally explains an empty set, and with each observing one method explains that observing, its opposite outside the explaining.* | 21.216 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
+| *A sharing of one concept as one word is a naming, each word one concept, one and only one.* | 36.631 |
+
+| Open | Line |
+|---|--:|
+| other-than | [1.2](#1--window-of-the-opening) |
+| co-exist | [2.18](#2--moments-and-turn-taking-into-betweens) |
+| is-not | [2.21](#2--moments-and-turn-taking-into-betweens) |
+| not-possibly | [6.14](#6--same-existing-things-and-science-explaining) |
+| bi-folds | [8.14](#8--a-six) |
+| bothbothing | [9.23](#9--primes) |
 
 ## Nows
 
@@ -40,10 +49,10 @@
 | Possibling | Line |
 |---|--:|
 | A universe exists in an existing universe by turn-taking into betweens: is-or-is-not? | [2.21](#2--moments-and-turn-taking-into-betweens) |
-| Logic and math are the two selves of a bi-coupling: is-or-is-not? | [5.16](#5--resolving-and-the-right-spiral-step) |
+| Logic and math are the two selves of a bi-coupling: is-or-is-not? | [5.17](#5--resolving-and-the-right-spiral-step) |
 | Scientific method is science explaining: is-or-is-not? | [6.19](#6--same-existing-things-and-science-explaining) |
 | Made still, P versus NP is of no existing thing: is-or-is-not? | [7.9](#7--equilibrium-and-hard-problems) |
-| A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | [8.18](#8--a-six) |
+| A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | [8.19](#8--a-six) |
 | Bothbothing at all scales is the betweening of math and logic: is-or-is-not? | [9.25](#9--primes) |
 
 ## Nexts
@@ -144,12 +153,12 @@
 
 | Naming and explaining | Line |
 |---|--:|
-| Living is prior-existing to math and logic. | 3.1 |
-| A self's **destiny** is a next of its possibling. | 3.2 |
-| **Aiming** is a self possibling its destiny. | 3.3 |
-| **Traveling** is a self's competency toward its destiny. | 3.4 |
-| **Math** is a self aiming. | 3.5 |
-| **Logic** is a self traveling. | 3.6 |
+| A self's **destiny** is a next of its possibling. | 3.1 |
+| **Aiming** is a self possibling its destiny. | 3.2 |
+| **Traveling** is a self's competency toward its destiny. | 3.3 |
+| **Math** is a self aiming. | 3.4 |
+| **Logic** is a self traveling. | 3.5 |
+| Living is prior-existing to math and logic. | 3.6 |
 | In turn-taking, logic is the self at 1. | 3.7 |
 | In turn-taking, math is the self at 2. | 3.8 |
 | Math is other-than logic, provably. | 3.9 |
@@ -205,7 +214,8 @@
 | `only_the_right_spiral_step_and_its_mirror`, `the_mirror_is_the_right_spiral_step_other_named` | 5.13 |
 | Four right spiral steps pass all four parities, none twice. | 5.14 |
 | **A fourth right spiral step comes to all-parity again, at 4.** | 5.15 |
-| Logic and math are the two selves of a bi-coupling: is-or-is-not? | 5.16 |
+| `four_right_spiral_steps_are_none` | 5.16 |
+| Logic and math are the two selves of a bi-coupling: is-or-is-not? | 5.17 |
 
 ## 6 · Same-existing things and science explaining
 
@@ -267,7 +277,8 @@
 | `the_six_bi_folds_into_the_four` | 8.15 |
 | Walked 0 1 2 3 5 4, a six is a moment and its next. | 8.16 |
 | **A six's walk comes to all-parity again.** | 8.17 |
-| A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | 8.18 |
+| `the_six_places`, `the_four_come_round_every_six` | 8.18 |
+| A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | 8.19 |
 
 ## 9 · Primes
 
