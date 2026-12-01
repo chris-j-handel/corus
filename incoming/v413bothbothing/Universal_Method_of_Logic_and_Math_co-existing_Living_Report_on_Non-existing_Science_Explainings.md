@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 18:03, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
 
 # Universal Method of Logic and Math co-existing
 
@@ -138,19 +138,23 @@ Fixed, a me-parity is all-parity, other-parity, other-than-other-parity or a liv
 
 **True** and **false** are the is and the is-not of a fixed me-parity: the only two different things of a fixing.
 
-A **resolver** is a fixing, its intelligence and its priors **invisible**.
+**Decidable** is distinguishing an is-or-is-not? as other-than things: the is, and the is-not.
 
-In a resolver are two other-than-the-others: true, all other-than false, and false, all other-than true.
+The decidable is a fixing, with no observing of its prior-sequence.
 
-Logic's **or**, true or false, is living in a resolver.
+Logic's **or**, true or false, is the decidable with no observing of its fixing.
 
-`logic_s_or_is_living_in_a_resolver`, `the_intelligence_and_the_priors_invisible`, `two_other_than_the_others`
+`true_and_false_the_only_two`, `decidable_distinguishes_the_is_and_the_is_not`, `the_decidable_with_no_observing_of_its_prior_sequence`, `logic_s_or_is_the_decidable_with_no_observing_of_its_fixing`
 
 A me-parity with no next is no other-than-the-other's other-than, and is not living.
 
 An explaining that fixes true and false is **science explaining**, and explains no living me-parity: a **still**.
 
 In science explaining, math and logic are not co-existing things: fixed, the one or the other.
+
+In science explaining, logic's or is in all me-parities, decidable or not.
+
+`science_explaining_s_or`
 
 The scientific method is science explaining: is-or-is-not?
 
