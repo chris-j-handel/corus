@@ -1,6 +1,6 @@
-# Method of Co-chaining and Cohering Living Intelligence
+**Method of Collecting Living Intelligence**
 
-*Living report on do-no-harm-improving methods.*
+Living Report on Do-No-Harm Improving
 
 **Contents**
 
