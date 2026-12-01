@@ -11,4 +11,11 @@ lean TheNotPossiblySameExistings.lean   (Lean 4.33.1, no library)
 'theories_length' depends on axioms: [propext, Quot.sound]
 'theories_with_a_breaking' depends on axioms: [propext, Quot.sound]
 'ten_breakings_spread' depends on axioms: [propext, Quot.sound]
+'with_logic_two_other_thans_come_back' does not depend on any axioms
+'with_math_two_nexts_come_to_a_third' does not depend on any axioms
+'not_possibly_existing_form' does not depend on any axioms
+'if_logic_then_math_not_possibly_existing' does not depend on any axioms
+'if_math_then_logic_not_possibly_existing' does not depend on any axioms
+'equilibria_not_possibly_existing' does not depend on any axioms
+'decided' does not depend on any axioms
 exit 0

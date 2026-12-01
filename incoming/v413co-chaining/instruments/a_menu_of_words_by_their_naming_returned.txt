@@ -116,3 +116,6 @@ out, a common meaning: 88
   value
   ways
   with
+
+python3 -I -B incoming/v413co-chaining/instruments/a_menu_of_words_by_their_naming.py
+  executed bare: its use, exit 0

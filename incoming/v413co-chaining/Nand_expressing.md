@@ -2,6 +2,8 @@
 
 Live Reporting on the fifteen lines and the one line
 
+This report reaches out from Exhibit ONE Natural Resolver, at its table One self, one moment, and comes back to it.
+
 **Contents**
 
 - 0 · A nand
@@ -94,7 +96,7 @@ Line 32 a nand, nand alone all sixteen ways of two, and the resolver's moment a 
 
 ## Appendix · Its home
 
-Its gathering file is `gathering-value/Natural_Resolver.md`, and its living file Exhibit ONE Natural Resolver.
+Its living file is Exhibit ONE Natural Resolver, at its table One self, one moment, and its gathering file `gathering-value/Natural_Resolver.md`, at the same table.
 
 The fifteen lines, named now, and their check: `incoming/v407nanding/The_fifteen_lines_named_now.md`.
 
@@ -112,8 +114,8 @@ In, living at Exhibit THIRTY: between, step 165; file, 654; living, 16, 60, 485 
 
 In, named at Natural Naming: eight, 4.15; gathering, 5.36; resolver, 2.4; ten, 4.9.
 
-Out, dissolved at Natural Naming 2.4, here in a sense other than its dissolving: along, here along moments; as, here a naming; at, here Lean's kernel; beside, here the one line beside the resolver; in, here two nands in a row and a none in the path; opening, here the opening's lines and a me's opening.
+Out, dissolved at Natural Naming 2.4, here in a sense other than its dissolving: along, here along moments; as, here a naming; at, here Lean's kernel; beside, here the one line beside the resolver; in, here two nands in a row and a none in the path; opening, here the opening's lines and a me's opening; out, here a report reaching out from its table.
 
 Re-said at this menu with Natural Naming's sayings: giving, as laying; what it observes, as the parities it observes; at all moments, as with all moments; at four places, as four ways.
 
-Out, a common meaning, for a session dedicated to them: a, again, alone, an, and, are, but, by, case, check, choosable, circuit, closing, end, executed, false, fixing, four, go, goes, inverted, is, is-not, it, its, itself, kernel, laying, lays, leanest, logic, many, minus, name, natural, neither, no, no-prior, none, not, observed, observes, on, or, part, path, place, places, plus, row, say, says, sixteen, spiral, their, to, true, two, ways, with, yet.
+Out, a common meaning, for a session dedicated to them: a, again, alone, an, and, are, back, but, by, case, check, choosable, circuit, closing, comes, end, executed, false, fixing, four, from, go, goes, inverted, is, is-not, it, its, itself, kernel, laying, lays, leanest, logic, many, minus, name, natural, neither, no, no-prior, none, not, observed, observes, on, or, part, path, place, places, plus, reaches, row, say, says, sixteen, spiral, table, their, to, true, two, ways, with, yet.
