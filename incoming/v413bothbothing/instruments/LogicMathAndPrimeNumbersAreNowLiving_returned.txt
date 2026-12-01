@@ -1,3 +1,4 @@
 lean LogicMathAndPrimeNumbersAreNowLiving.lean   (Lean 4.33.1, no library)
 'logic_math_and_prime_numbers_are_now_living' depends on axioms: [propext, Quot.sound]
+'from_any_number_the_primes_come_one_after_another' depends on axioms: [propext, Quot.sound]
 exit 0
