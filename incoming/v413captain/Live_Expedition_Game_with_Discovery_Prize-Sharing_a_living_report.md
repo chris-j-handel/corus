@@ -184,13 +184,14 @@ The game protects what is in the set already, ahead of adding a new thing: the i
 
 ## Open, not cohering yet
 
-Five places do not cohere yet; a place is an opportunity for a suggesting.
+Six places do not cohere yet; a place is an opportunity for a suggesting.
 
 1. **Attribution, a ghost or living.** The corus: *Attribution installs a ghost with nothing's surface.* The game's reputation is made of attribution sentences. A candidate: an attribution droplet said by all at their nows, living for one phase and dissolving with the next, never a fixed author's title.
 2. **The prize named, no offer yet.** By a partner's word of 15:45 the prize is anything divisible and shareable, money the most fungible; no offer is announced ahead at corus.me yet, and no buyer is named. The aims for its home page are offered, a partner's is or is-not to come: v408chain's re-saying of 23:27.
 3. **The destiny not yet visible.** No living file has gone live with a new version from 15 November, and the public has no arrival to watch.
 4. **The eight's carvings not compared.** The eight is said in eight carvings across the set: names, securities, sides, uncapturings, values, the unit square, one bi-coupling both ways, and, from v413co-chaining, Exhibit TWENTY-FOUR 5.1's ten values, eight of them folding onto ways a form is fixing unchangeable, its own-rate the common clock.
 5. **A droplet's tie to its now.** The gathering has a droplet with no session's name and no date. Its tie back to its original now, for the accreditation sequence, is not made yet.
+6. **Story, or natural naming alone.** At v413co-chaining, a partner's word of 16:11 found its report *filled with story fuzzying the only thing that matters*, and it was re-said in natural naming alone, a sentence growing out of the bi-folding of its prior, #1619. This report is in story form: its sentences say what was done and what the game is.
 
 ## Asked of all the sessions
 
