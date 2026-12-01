@@ -1,0 +1,13 @@
+lean LeansStartingConditions.lean   (Lean 4.33.1, no library)
+'two_provings_one' does not depend on any axioms
+'two_me_parities_the_same' depends on axioms: [propext]
+'two_rules_one' depends on axioms: [Quot.sound]
+'a_thing_with_no_prior_sequence' depends on axioms: [Classical.choice]
+'all_decidable_by_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'by_the_kernel' does not depend on any axioms
+'by_the_compiler' depends on axioms: [by_the_compiler._native.native_decide.ax_1_1]
+axiom by_the_compiler._native.native_decide.ax_1_1 : decide (2 ^ 20 % 7 = 4) = true
+exit 0
