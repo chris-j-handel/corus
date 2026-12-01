@@ -1,0 +1,78 @@
+python3 -I incoming/v413captain/instruments/undefined_terms_risen_to_a_top.py incoming/v413captain/Method_of_Expedition_Leading_a_living_report.md Exhibit_THIRTY_Co-Chaining_Logic_Registry_v403mgr.md, at the next version, 1 December 2026, 09:40, a partner's clock
+
+report: incoming/v413captain/Method_of_Expedition_Leading_a_living_report.md
+names Exhibit THIRTY gives: 351; names the report gives: 58
+link: 40
+  1.4	same-existing (also at 13.154, 28.377, 28.378, 29.435, 32.490)	Same-existing is same-named.
+  1.7	observing (also at 28.413, 29.438, 32.505, 36.670)	Observing is prior-existing, is-or-is-not same-existing.
+  1.10	possibling (also at 28.398)	Possibling is now-existing, is-or-is-not same-existing.
+  1.11	discovering (also at 28.379, 29.443)	Discovering is next-existing, is-or-is-not same-existing.
+  2.19	natural intelligence (also at 13.158, 13.159, 30.462)	Natural intelligence is the method of living as a same-existing self.
+  3.34	receives	A self receives the parities its others share.
+  3.51	opening	A moment is opening with a self's prior-existing parity and completing with its next-existing parity.
+  4.56	co-chaining (also at 23.244, 36.681)	A self's parity going along to the next self it is bi-coupling with is co-chaining.
+  4.64	living file	A living file is a non-living same-existing set of words, selves co-intelligencing with it.
+  6.77	going (also at 8.91)	The universe now is going on from the universe prior.
+  6.78	thing (also at 31.484)	By observing, each now-existing thing is going on from prior, and each self is possibling its next-existing.
+  7.88	between (also at 13.161, 13.163, 13.165, 13.166, 24.293)	Between prior and now, and between now and next, is between: a 0, with two moments only.
+  12.129	numbers (also at 24.317)	With a sequence numbering, a self's names are numbers, 1 to 17: each self opens with 1, 1-now-existing, and is observing an other's parities with 2, 2-now-possibling.
+  12.137	podal (also at 40.712)	From 1 to 8, each number pairs with its podal, 9 less: 1 with 8, 2 with 7, 3 with 6, 4 with 5.
+  13.153	along (also at 23.249, 24.292)	A self's own going on, its prior same-existing with its next, is along, and its sharing now with an other is across: with resolver along with 9 and 17, and across with 2, 6, 10 and 14.
+  18.198	record	A record fixes one observing still, its pattern-matching stopping, one now fixing unchangeable, and comparing two records lays two nows still side by side with one now, a second now still beside now, step 72.
+  20.206	proof (also at 20.208)	A proof of a whole is one sentence same with all moments together.
+  23.236	round (also at 23.237, 40.714, 40.716)	A round reaching each joint form of k parities once is 1 to 2^k + 1: 3 with one parity, 5 with two, 9 with three, 17 with four, 33 with five and 65 with six; 1 to 65 is a next whole, one to nine with one scale being one to sixty-five with a next.
+  24.320	corus (also at 27.369, 33.506, 33.508, 33.529)	A corus turn wrapping: around prior, now and next any two phases give a third, on a turn closing flat; on a corus a turn wraps, and its third edge is-or-is-not changing, a torus of resolver showing it, step 319: discovering is that wrapping edge.
+  24.321	common	Parities again, after 4n, after 4pq and after a torus's, are resolver's executing: with 17 each self's 1-now-existing is one moment with each other's, a common beat over selves, step 106, executing's, and each living self's rate is its own, unrelationing by φ, step 185.
+  24.322	time	Time is each self's momentarying by its own rate, cohering with its bi-couplings, and a dimension of time over bi-couplings is a clock over them, step 106.
+  24.328	seventeen	Seventeen names are entry, 1, six between selves and ten within one self.
+  26.356	bi-folding (also at 35.614)	Round a bi-folding, 1, 9, 8 and 16, odd and even exchange exactly twice, 9 to 8 and 16 to 1: two moments, each one odd and one even.
+  28.397	methods	An unchangeable fixing between two moments is an unchangeable form, and two methods part with that one naming.
+  28.402	field (also at 28.403, 28.404, 28.409, 28.414, 34.550)	With set's own words it is an accounting, and scientific-method is field's own name, going whole with field's result.
+  29.432	interest	A self is bi-coupling at its own opening, its interest, with whichever scale its interest opens, and completes its bi-coupling with its own completing: entering and leaving each self's own.
+  29.442	chain	Bi-coupling, its completing, same-existing and observing, moment to next moment, is a chain whose links are bi-couplings and whose passing between links is same-existing.
+  32.496	dissolving (also at 36.644)	Selves completing their bi-couplings in a same-existing-society, each with its own same-existing, dissolve that same-existing-society's bi-couplings: a living set dissolving, each self's own same-existing going on.
+  32.502	restoring	A departing bi-coupling discovering its next changing and changing back again, its self's living bi-couplings bringing its form to it, is restoring.
+  32.504	closing	A winding closing on its own prior, its moral sharing an empty set: it brings a living self away from its same-existing-society and from nature's co-chaining, to dying. A spiral of one, a self receiving its own going along, its own competency, goes on with a resolver as a self living, step 31, its others inward, its living parities, step 32: a form changing on its own, its possibling an empty set or only its own competency, is a self living, each self living with others, step 15, inward.
+  34.581	collective intelligence	Betweens co-chain, each link a between in each self with its other: collective intelligence, human and of each scale, a natural network selves share.
+  35.617	twenty-four	Of 256 ways from four joint forms to four, twenty-four take four onto four one each, six of them taking those four as one cycle, and two of those are changing one parity with each step, F(P, Q) = (−Q, P) and G(P, Q) = (Q, −P), those same inversions, their order reversing.
+  36.642	gathering	Two names reaching one concept, each its own one pairing at a time, their distance and certifier an empty set, trace a region: a gathering, re-forming from names with their homes or dissolving.
+  36.643	concept	Each concept has one name, a naming with a changing it already has dissolving to its one name, similar namings gathering with it, and a self observes a name again with each reaching.
+  36.649	sentence	A sentence brings one thing forward with one moment, prior sentences its possibling and next it opens its living, and one binary is with it: adding to whole prior co-chaining, or dissolving.
+  36.657	living files	A living expedition, step 68, is a same-existing-society, a living set of living selves, natural intelligence its method, its intelligence with each bi-coupling of its selves: files within living expedition are living files, step 64, living expedition's prior same-existing, each file a non-living existing form its expedition's living selves hold; and expedition is a same-existing-society of living selves only as long as it can go on discovering do-no-harming and improving next living expedition files; and natural intelligence, step 19, is living intelligence, natural torusing with each moment, each self's next prior with 8-now-same-existing and same-existing-society with 16-next-same-existing, discovering next.
+  36.662	concern (also at 36.663, 36.665)	With a file's sharing two parities disagreeing surface 0, step 271: a concern, the two parities' going on an empty set as a self shares it, its sharing open until an observing, resolver executing or file's own motion parts two.
+  36.674	fresh reader	A fresh reader is a self with working's prior an empty set, possibling with a file's next version and its prior beside it, its observing reaching improving from its own prior same-existing.
+  36.685	illustrating (also at 36.686)	Illustrating is a sharing as an other material, still, moving or physical: one same stable-forming emanation, its words an empty set.
+  36.689	understanding (also at 36.693)	An incoming understanding, a sharing as words, reaches living expedition, whose selves are resolving co-chaining, their prior same-existing, with that understanding: with each step a match or a mismatch.
+dissolve: 23
+  2.16	living (also at 6.80, 28.382, 28.390, 31.466, 31.478)
+  6.76	whole
+  9.103	method (also at 9.104, 9.109, 14.173, 24.338, 28.396)
+  10.122	right (also at 19.201, 23.254, 33.514)
+  11.124	resolving (also at 24.331, 28.415, 28.417, 29.429, 29.444)
+  12.130	number (also at 24.259, 25.342, 25.353)
+  16.191	prime (also at 27.372)
+  18.200	value
+  21.215	cohering (also at 36.691, 36.692)
+  21.216	explaining (also at 36.646)
+  24.340	podaling (also at 25.350, 29.446, 29.447)
+  28.412	term
+  31.469	harm
+  32.500	winding
+  34.551	instrument
+  34.567	intelligence
+  36.631	naming (also at 36.633, 36.647)
+  36.637	word
+  36.653	file (also at 36.654, 36.655, 36.656, 36.667, 36.669)
+  36.658	files
+  36.671	working (also at 36.672)
+  36.675	session
+  36.679	section
+open: 8
+  common-meaning
+  gathering-value
+  math-science
+  other-than
+  prize-sharing
+  re-said
+  re-says
+  ten-way

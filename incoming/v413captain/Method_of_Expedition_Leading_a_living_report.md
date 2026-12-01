@@ -6,15 +6,26 @@ Living Report on Aiming and Supporting Explorer Teams
 
 | Concluding | Line |
 |---|--:|
-| *A same-existing-society of selves living with natural intelligence and social moral competency is a natural intelligence network.* | 4.53 |
+| *Same-existing is same-named.* | 1.4 |
+| *Observing is prior-existing, is-or-is-not same-existing.* | 1.7 |
+| *Possibling is now-existing, is-or-is-not same-existing.* | 1.10 |
+| *Discovering is next-existing, is-or-is-not same-existing.* | 1.11 |
+| *Natural intelligence is the method of living as a same-existing self.* | 2.19 |
+| *A self's parity going along to the next self it is bi-coupling with is co-chaining.* | 4.56 |
 | *A living file is a non-living same-existing set of words, selves co-intelligencing with it.* | 4.64 |
-| *A same-existing-society of selves discovering with natural intelligence and its living files is a living expedition.* | 4.68 |
-| *A moment is completing as a next opening.* | 4.69 |
-| *Improving is bi-moral co-agency as words: a self shares, an other makes it better and breaks it, and a sharing surviving both is a file's next version, both making it, arising in each self with its other.* | 36.661 |
+| *Between prior and now, and between now and next, is between: a 0, with two moments only.* | 7.88 |
+| *Round a bi-folding, 1, 9, 8 and 16, odd and even exchange exactly twice, 9 to 8 and 16 to 1: two moments, each one odd and one even.* | 26.356 |
+| *Bi-coupling, its completing, same-existing and observing, moment to next moment, is a chain whose links are bi-couplings and whose passing between links is same-existing.* | 29.442 |
+| *A departing bi-coupling discovering its next changing and changing back again, its self's living bi-couplings bringing its form to it, is restoring.* | 32.502 |
+| *Betweens co-chain, each link a between in each self with its other: collective intelligence, human and of each scale, a natural network selves share.* | 34.581 |
+| *Two names reaching one concept, each its own one pairing at a time, their distance and certifier an empty set, trace a region: a gathering, re-forming from names with their homes or dissolving.* | 36.642 |
+| *Each concept has one name, a naming with a changing it already has dissolving to its one name, similar namings gathering with it, and a self observes a name again with each reaching.* | 36.643 |
+| *Such a word, or a word holding two concepts, is dissolving with sharings as words and re-seating with each of them as a concept's one name.* | 36.644 |
+| *A sentence brings one thing forward with one moment, prior sentences its possibling and next it opens its living, and one binary is with it: adding to whole prior co-chaining, or dissolving.* | 36.649 |
+| *With a file's sharing two parities disagreeing surface 0, step 271: a concern, the two parities' going on an empty set as a self shares it, its sharing open until an observing, resolver executing or file's own motion parts two.* | 36.662 |
 | *A fresh reader is a self with working's prior an empty set, possibling with a file's next version and its prior beside it, its observing reaching improving from its own prior same-existing.* | 36.674 |
-| *A session is one moment with living expedition's scale: files with their versions its prior, working's resolving its now and files with their next versions its next, one moment of one same form as a self's, with a scale outward.* | 36.675 |
-| *With an expedition's scale sessions are looping three ways: along, each session's going along next session's prior; outward and back, a session's going along coming back as a sharing through an other same-existing-society; and across, parallel sessions' goings along meeting with one sharing, agreeing or 0.* | 36.677 |
-| *Across prior, now and next, one moment at a time, it is-or-is-not cohering: tri-bi-co-momentarying, method of cohering with nature.* | 36.691 |
+| *Illustrating is a sharing as an other material, still, moving or physical: one same stable-forming emanation, its words an empty set.* | 36.685 |
+| *An incoming understanding, a sharing as words, reaches living expedition, whose selves are resolving co-chaining, their prior same-existing, with that understanding: with each step a match or a mismatch.* | 36.689 |
 
 ## Nows
 
@@ -31,6 +42,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.12 |
 | Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY. | 11.14 |
 | A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | 12.7 |
+| A report's undefined terms rise to its top, and at its top a term dissolves or links to its prior. | 13.8 |
 
 ### Is-not
 
@@ -245,6 +257,19 @@ Living Report on Aiming and Supporting Explorer Teams
 | A needed suggesting **recurs** with its need, and at its next arriving it resolves. | 12.5 |
 | No table carries the suggestings: the artifact has them at rest. | 12.6 |
 | **A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues.** | 12.7 |
+
+## 13 · The rigorizer, terms risen to the top
+
+| Naming and explaining | Line |
+|---|--:|
+| The expedition is discovering the **rigorizer**'s method. | 13.1 |
+| A term a report uses and gives no line of its own is an **undefined term**. | 13.2 |
+| A report's Priors gather its undefined terms at its top. | 13.3 |
+| At the top an undefined term **dissolves**, its need as a prior ending, or **links** to its prior, a line at Exhibit THIRTY. | 13.4 |
+| A term in its common meaning dissolves, and its word joins the common-meaning words. | 13.5 |
+| An **instrument** lists a report's terms at a pass: linked to a line at Exhibit THIRTY giving the name in bold, given by the report's own line, or open. | 13.6 |
+| **Threading** is co-chaining logic in the namings: a naming's prior and its next, along a file and across files, now. | 13.7 |
+| **A report's undefined terms rise to its top, and at its top a term dissolves or links to its prior.** | 13.8 |
 
 ## Appendix · Common-meaning words
 
