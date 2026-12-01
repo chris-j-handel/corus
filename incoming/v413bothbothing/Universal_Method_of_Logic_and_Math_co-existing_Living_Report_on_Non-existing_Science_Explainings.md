@@ -10,13 +10,13 @@ A **thing** is an other-than the set of no things.
 
 A thing **now-existing** is a thing existing now.
 
-All now-existing things **own-their-own** now.
+All now-existing things **own**-their-own now.
 
-**Other-than** things are things not named by the same name.
+**Other-than things** are things not named by the same name.
 
 **Distinguishing** is other-than things now-existing.
 
-**Same-named** things are other-than same things named by the same name.
+**Same-named things** are other-than same things named by the same name.
 
 A named **universal set** is the set of all same-named things.
 
@@ -92,9 +92,9 @@ A **bi-morality** is a me-parity and its other-parity, one and then the other.
 
 A **living me-parity** is same-existing other-than-the-other's other-than all-parity.
 
-All-parity, other-parity, other-than-other-parity and a living me-parity are a moment's 0, 1, 2 and 3.
+All-parity, other-parity, other-than-other-parity and a living me-parity are a moment's **0**, **1**, **2** and **3**.
 
-With a next moment, all-parity again is 4, and other-parity again is 5.
+With a next moment, all-parity again is **4**, and other-parity again is **5**.
 
 At 1, other-parity, one self is other-than; at 2, other-than-other-parity, the other self is other-than: **turn-taking**.
 
@@ -147,6 +147,10 @@ In science explaining, math and logic are not co-existing things: fixed, the one
 The scientific method is science explaining: is-or-is-not?
 
 A still is an **equilibrium**, and breaks as existing.
+
+An equilibrium is at no set of selves with a self in it, and still at no-thing alone.
+
+`no_equilibrium`, `still_at_no_thing`
 
 Finding, math arriving, and checking, logic aiming, fixed together or fixed apart, are P versus NP's two answers, both stills.
 
