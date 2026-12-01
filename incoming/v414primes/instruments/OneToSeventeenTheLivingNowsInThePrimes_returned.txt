@@ -1,0 +1,20 @@
+lean OneToSeventeenTheLivingNowsInThePrimes.lean   (Lean 4.33.1, no library)
+'the_seventeen_named' does not depend on any axioms
+'name_1_two_the_one_even_prime' depends on axioms: [propext, Quot.sound]
+'name_2_three_the_one_triple_two_apart' depends on axioms: [propext, Quot.sound]
+'name_3_five_the_least_prime_crossed_at_a_pair' depends on axioms: [propext, Quot.sound]
+'name_4_seven_the_between_after_six' does not depend on any axioms
+'name_5_eleven_arrives_at_the_between_before_210' does not depend on any axioms
+'name_6_thirteen_crossed_at_two_three' depends on axioms: [propext, Quot.sound]
+'name_7_seventeen_one_past_a_square' does not depend on any axioms
+'name_8_nineteen_the_third_twins' does not depend on any axioms
+'name_9_twenty_three_the_earliest_gap_of_six' depends on axioms: [propext, Quot.sound]
+'name_10_twenty_nine_around_the_scale_thirty' depends on axioms: [propext, Quot.sound]
+'name_11_thirty_one_the_between_after_thirty' does not depend on any axioms
+'name_12_thirty_seven_one_past_a_square' depends on axioms: [propext, Quot.sound]
+'name_13_forty_one_euler_s' does not depend on any axioms
+'name_14_forty_three_the_route_by_one_line_closes' does not depend on any axioms
+'name_15_forty_seven_with_fifty_three_make_a_hundred' does not depend on any axioms
+'name_16_fifty_three_crossed_at_two_seven' depends on axioms: [propext, Quot.sound]
+'name_17_fifty_nine_arrives_at_the_between_after_30030' does not depend on any axioms
+exit 0

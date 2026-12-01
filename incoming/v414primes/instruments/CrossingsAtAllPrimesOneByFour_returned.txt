@@ -1,0 +1,12 @@
+lean CrossingsAtAllPrimesOneByFour.lean   (Lean 4.33.1, no library)
+'parity_of_a_step_undoing_itself' depends on axioms: [propext, Quot.sound]
+'nodup_triples' depends on axioms: [propext, Quot.sound]
+'zag_in' depends on axioms: [propext, Quot.sound]
+'zag_zag' depends on axioms: [propext, Quot.sound]
+'zag_alone' depends on axioms: [propext, Quot.sound]
+'the_triples_are_odd' depends on axioms: [propext, Quot.sound]
+'at_all_primes_one_by_four_a_crossing_at_a_pair' depends on axioms: [propext, Quot.sound]
+'at_all_primes_a_crossing_at_one_pair_alone' depends on axioms: [propext, Quot.sound]
+'at_all_primes_one_by_four_two_spirals_cross' depends on axioms: [propext, Quot.sound]
+'the_pairs_below_sixty' does not depend on any axioms
+exit 0
