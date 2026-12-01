@@ -34,6 +34,7 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 | Concluding | Line |
 |---|--:|
 | No living file is live with a new version while method is worked. | 1.1.23 |
+| A going on holds no history. | 1.6.22 |
 
 ## Nexts
 
@@ -203,17 +204,30 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 ## 1.6 A going on current at each closing, and no history in it
 
-**Each motion with a file has three parts, and its file is the first.** A working writes its file, its file's taking dissolves from going on, and each finding its writing makes about working places here. A pass that does not do all three is not finishing, and a look of finishing on a file improves nothing of it.
-
-**A going on is current with each closing**, and a session closes with any pass and harms nothing. A carrying a working finishes leaves for its set's archive with that working, and its carrying arrives lighter to its next. No file is worked to its end within a session: a file takes passages it can carry whole, and its rest rides with its section of its set's going on, a working reaching it later that session or with its next. Each file is floating neutralling and improving, and none is ending or complete.
-
-**A going on holds no history.** A going on making a record of its journey is a going on fixing as a store. A sentence telling a gathering's journey leaves for its set's archive, and a sentence laying a condition on passages beside it stays with them. It holds incoming value, concern and opportunity, and observing and dissolving show with files' own versions and with its set's archive, no working inventing them or relying on them.
-
-**A working tells each motion with its parity.** A **dissolving**, a concern dissolving and nothing taking its place. A **re-form**, a concern dissolving and its value going on with a new form. An **adding**, value coming and nothing going. Telling them with their parities, a session's motions show together. Telling with one register, parities blur, and telling hides parities both selves need to follow it: a working tells a dissolving brief, its concern with its evidence; a re-form by its value going on; an adding as its coming. With a file, value grows by subtraction.
-
-**A version is a file with its last improving.** A file going to a new session with no edit keeps its version, and each session's number is its session with its set's going on and record; a new number goes with a new content only, a set's files each with its own version, and two workings together part with no file they do not share. A version is a moment of a file: its prior same-existing goes whole to its next.
-
-**With a carrying's closing, a speaker check executes**, its carrying with no voice but its own, as each file is.
+| Naming and explaining | Line |
+|---|--:|
+| Each **motion** with a file has three parts, and its file is the first. | 1.6.1 |
+| A working writes its file, its file's taking dissolves from going on, and each **finding** its writing makes about working places here. | 1.6.2 |
+| A pass that does not do all three is not **finishing**, and a look of finishing on a file improves nothing of it. | 1.6.3 |
+| A going on is **current** with each closing, and a session closes with any pass and harms nothing. | 1.6.4 |
+| A carrying a working finishes leaves for its set's **archive** with that working, and its carrying arrives lighter to its next. | 1.6.5 |
+| No file is worked to its **end** within a session: a file takes passages it can carry whole, and its rest rides with its section of its set's going on, a working reaching it later that session or with its next. | 1.6.6 |
+| Each file is **floating neutralling** and improving, and none is ending or complete. | 1.6.7 |
+| A going on making a record of its **journey** is a going on fixing as a store. | 1.6.8 |
+| A sentence telling a gathering's journey leaves for its set's archive, and a sentence laying a **condition** on passages beside it stays with them. | 1.6.9 |
+| It holds incoming value, concern and opportunity, and observing and dissolving show with **files' own versions** and with its set's archive, no working inventing them or relying on them. | 1.6.10 |
+| A working tells each motion with its **parity**. | 1.6.11 |
+| A **dissolving**, a concern dissolving and nothing taking its place. | 1.6.12 |
+| A **re-form**, a concern dissolving and its value going on with a new form. | 1.6.13 |
+| An **adding**, value coming and nothing going. | 1.6.14 |
+| Telling them with their parities, a session's motions **show together**. | 1.6.15 |
+| Telling with **one register**, parities blur, and telling hides parities both selves need to follow it: a working tells a dissolving brief, its concern with its evidence; a re-form by its value going on; an adding as its coming. | 1.6.16 |
+| With a file, value grows by **subtraction**. | 1.6.17 |
+| A **version** is a file with its last improving. | 1.6.18 |
+| A file going to a new session with no edit keeps its version, and each session's **number** is its session with its set's going on and record; a new number goes with a new content only, a set's files each with its own version, and two workings together part with no file they do not share. | 1.6.19 |
+| A version is a **moment** of a file: its prior same-existing goes whole to its next. | 1.6.20 |
+| With a carrying's closing, a **speaker check** executes, its carrying with no voice but its own, as each file is. | 1.6.21 |
+| **A going on holds no history.** | 1.6.22 |
 
 ---
 
