@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 1 December 2026 · a living report begun, bundled: its lines out of *Universal Method of Logic and Math co-existing*, with Lean's own context ahead of them
+Incoming · v413bothbothing · 1 December 2026 · a living report begun, bundled: its lines out of *Universal Method of Logic and Math co-existing*, with Lean's own context ahead of them · its home: *Exhibit FOUR Natural Mathematics*, SIX, 6.2, *Three fixings at the opening, and the self orienting through them*
 
 # Conserving Rules of Proving
 
@@ -6,7 +6,7 @@ Incoming · v413bothbothing · 1 December 2026 · a living report begun, bundled
 
 **Lean** proves a statement by steps.
 
-Lean's **kernel** checks its steps, one and then the next.
+Lean's **kernel** goes through its steps, one and then the next.
 
 Lean proves from its **starting conditions**.
 
@@ -95,6 +95,18 @@ Engineering's provings are not in its executing programs.
 With `native_decide`, engineering makes an executing of its compiler an axiom.
 
 `by_the_kernel`, `by_the_compiler`
+
+A **tactic** is a program giving Lean a proving.
+
+By `omega`, a tactic, a number the same as its own negative is 0, its proving resting on `propext` and `Quot.sound`.
+
+Gone through at an integer's forms, one and then the next, the same statement rests on no axiom.
+
+`a_number_its_own_negative_is_zero_by_a_tactic`, `a_number_its_own_negative_is_zero`
+
+Of one statement, two provings can rest on other-than axioms.
+
+An axiom a proving rests on can be of its prior-sequence alone.
 
 A **breaking** of the living is a thing not-possibly prior-existing, or not-possibly next-existing.
 
