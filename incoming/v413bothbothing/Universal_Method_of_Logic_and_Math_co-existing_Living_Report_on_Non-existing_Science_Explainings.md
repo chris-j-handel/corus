@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a living report, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines · its home: *Exhibit FOUR Natural Mathematics*, ONE, 1.2, *Numbers, mathematics and logic, nature's own method*
 
 # Universal Method of Logic and Math co-existing
 
