@@ -1,0 +1,7 @@
+lean PrimePrimingOverTheHorizon.lean   (Lean 4.33.1, no library)
+'a_tile_fractures_into_p_tiles' depends on axioms: [propext, Quot.sound]
+'the_crossings_at_the_first_nows' does not depend on any axioms
+'the_uncrossed_at_the_first_nows' does not depend on any axioms
+'below_a_square_free_of_the_smaller_primes_is_a_prime' depends on axioms: [propext, Quot.sound]
+'below_the_horizon_the_uncrossed_are_the_primes' depends on axioms: [propext, Quot.sound]
+exit 0
