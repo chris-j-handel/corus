@@ -2,9 +2,21 @@
 
 Live Reporting on the collection of universal misunderstandings
 
-## Prior
+## Priors
 
-| Concluding sentence at Exhibit THIRTY, a prior this report opens from | Step |
+**Priors** are all this report presumes as it opens: the same-named universe of its now. A line co-chains back to them, a chain open to anyone to follow.
+
+| The opening lines | Line |
+|---|---:|
+| A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences. | 0.1 |
+| A bi-coupling is a self. | 0.2 |
+| A **me-parity** is a bi-coupling's me-now-existing-parity. | 0.3 |
+| **All-parity** is the named universal set of all now-existing me-parities. | 0.4 |
+| **Other-parity** is other-than all-parity. | 0.5 |
+| **Other-than-other-parity** is same-existing. | 0.6 |
+| A **living me-parity** is same-existing other-than-the-other's other-than all-parity. | 0.7 |
+
+| Exhibit THIRTY's concluding sentences | Step |
 |---|---:|
 | *Each now-existing thing is-or-is-not within each universal set.* | 6 |
 | *Same with all moments together is a form still, step 106, outside possibly existing within the same-existing set.* | 207 |
@@ -16,15 +28,30 @@ Live Reporting on the collection of universal misunderstandings
 
 **Decided: Is-Not-Possibly-Existings**
 
+### Now is
+
+| Concluding | Line |
+|---|---:|
+| Logic with a moment and living along moments are one same living thing. | 1.8 |
+
+### Now is-not
+
 | Clustering | Concluding | Line |
 |---|---|---:|
-| Is | Logic with a moment and living along moments are one same living thing. | 1.8 |
-| Is-not, logic and math | With logic, math is not possibly existing. | 2.4 |
-| Is-not, logic and math | With math, logic is not possibly existing. | 3.2 |
-| Is-not, equilibria | Equilibria are not possibly existing. | 4.2 |
-| Is-not, misunderstandings of other-than | A thing of hard probleming alone is a not-possibly-same-existing. | 5.8 |
-| Is-not, misunderstandings of other-than | Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings of other-than. | 6.13 |
-| Is-not, misunderstandings of other-than | From living out, the universe of hard problems is the tree's 1023. | 7.6 |
+| Logic and math | With logic, math is not possibly existing. | 2.4 |
+| Logic and math | With math, logic is not possibly existing. | 3.2 |
+| Equilibria | Equilibria are not possibly existing. | 4.2 |
+| Misunderstandings of other-than | A thing of hard probleming alone is a not-possibly-same-existing. | 5.8 |
+| Misunderstandings of other-than | Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings of other-than. | 6.13 |
+| Misunderstandings of other-than | From living out, the universe of hard problems is the tree's 1023. | 7.6 |
+
+### Possiblings
+
+| Possibling, its is or is-not still open | Its place |
+|---|---:|
+| Hard probleming at its now side is by choice, with no prior-sequence, and at its next side a still, with no next. | 5 |
+| Exhibit THIRTY's group 20 ends at a step of its own: equilibria are not possibly existing. | 9 |
+| A me-universe opens from one prior: all-parity is an existing thing. | Next |
 
 At Lean's kernel: logic and math and equilibria together with no axiom, `decided`; the is, `logic_at_a_moment_living_across`; the tree, `ten_ways_spread`.
 
@@ -35,6 +62,7 @@ At Lean's kernel: logic and math and equilibria together with no axiom, `decided
 | Logic, math and equilibria decided, is or is-not. | 1 to 4 |
 | The ten ways of hard probleming, a misunderstanding of other-than, at all the universal misunderstandings. | 5 to 7 |
 | This report's concludings back at Exhibit THIRTY's group 20, by the three fates. | 9 |
+| The fewest priors a me-universe opens from, one living report of its own. | Minimal Opening of a Me-Universe |
 
 This report reaches out from Exhibit THIRTY Co-Chaining Logic Registry, group 20, No proof of the whole, an unchangeable form, and comes back to it.
 
@@ -42,7 +70,6 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 
 **Contents**
 
-- 0 · From the opening lines
 - 1 · Other-than-all-parity
 - 2 · With logic
 - 3 · With math
@@ -53,18 +80,6 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 - 8 · Appendix · At Lean's kernel, from the opening lines
 - 9 · Appendix · At Exhibit THIRTY, into and out of
 - 10 · Appendix · Common-meaning words, by their naming
-
-## 0 · From the opening lines
-
-| Naming and explaining | Line |
-|---|---:|
-| A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences. | 0.1 |
-| A bi-coupling is a self. | 0.2 |
-| A **me-parity** is a bi-coupling's me-now-existing-parity. | 0.3 |
-| **All-parity** is the named universal set of all now-existing me-parities. | 0.4 |
-| **Other-parity** is other-than all-parity. | 0.5 |
-| **Other-than-other-parity** is same-existing. | 0.6 |
-| A **living me-parity** is same-existing other-than-the-other's other-than all-parity. | 0.7 |
 
 ## 1 · Other-than-all-parity
 
@@ -173,7 +188,7 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | Naming and explaining | Line |
 |---|---:|
 | At the round of ten at Exhibit THIRTY's gathering file, the Co-Chaining Logic Registry, this report's 50 sentences are 20 co-chaining, 19 cohering, 10 bothbothing and 1 dissolving. | 9.1 |
-| Into Exhibit THIRTY, by sections: 0 · From the opening lines, 3 co-chaining, 1 cohering, 2 bothbothing and 1 dissolving, after the opening's lines 28 to 34; 1 · Other-than-all-parity, 4 co-chaining, 1 cohering and 3 bothbothing, after the opening's lines 4 and 33 and after head·44, 86, 113 and 399; 2 · With logic, 2 co-chaining and 2 cohering, after the opening's line 10 and after head·54 and 279; 3 · With math, 2 cohering, after head·54 and 496; 4 · Equilibria, 2 co-chaining, after head·483 and 490; 5 · Ten ways of hard probleming, 3 co-chaining, 2 cohering and 3 bothbothing, after head·45, 496, 1310 and 1373; 6 · Clusterings of hard probleming, 3 co-chaining, 8 cohering and 2 bothbothing, after head·203, 273, 395, 496, 497, 842 and 1172; 7 · Theories as trees, 3 co-chaining and 3 cohering, after head·2, 86, 496, 520 and 590. | 9.2 |
+| Into Exhibit THIRTY, by sections: the opening lines at Priors, 3 co-chaining, 1 cohering, 2 bothbothing and 1 dissolving, after the opening's lines 28 to 34; 1 · Other-than-all-parity, 4 co-chaining, 1 cohering and 3 bothbothing, after the opening's lines 4 and 33 and after head·44, 86, 113 and 399; 2 · With logic, 2 co-chaining and 2 cohering, after the opening's line 10 and after head·54 and 279; 3 · With math, 2 cohering, after head·54 and 496; 4 · Equilibria, 2 co-chaining, after head·483 and 490; 5 · Ten ways of hard probleming, 3 co-chaining, 2 cohering and 3 bothbothing, after head·45, 496, 1310 and 1373; 6 · Clusterings of hard probleming, 3 co-chaining, 8 cohering and 2 bothbothing, after head·203, 273, 395, 496, 497, 842 and 1172; 7 · Theories as trees, 3 co-chaining and 3 cohering, after head·2, 86, 496, 520 and 590. | 9.2 |
 | Its concludings at Now: equilibria, co-chaining after head·483, group 20's Entering line; logic's and math's, cohering after head·54, math living at other living files; the is, co-chaining, and the tree, cohering, after head·86; hard probleming's two, bothbothing after head·496 and 1172, not-possibly-same-existing a new name. | 9.3 |
 | New names this report offers Exhibit THIRTY, at its bothbothing: nand, other-than-all-parity and not-possibly-same-existing; and two forms of the opening's lines, me-now-existing-parity and prior-sequences. | 9.4 |
 | Out of Exhibit THIRTY, its steps naming a word of this report: 51 and 69, moment; 99, completing; 165, between; 340, number; 395, evidence; 632 and 647, naming. | 9.5 |
@@ -184,8 +199,8 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | Naming and explaining | Line |
 |---|---:|
 | Words this report says with no defining, sorted by their naming at Exhibit THIRTY and at Natural Naming: a menu of words for resolving, doing no harm. | 10.1 |
-| In, living at Exhibit THIRTY: 1-now-existing, step 265; between, 165; completing, 99; evidence, 395; file and files, 654; moment and moments, 51 and 69; naming, 632 and 647; number and numbers, 340; right, 254; sentence and sentences, 650. | 10.2 |
+| In, living at Exhibit THIRTY: 1-now-existing, step 265; between, 165; completing, 99; evidence, 395; file and files, 654; moment and moments, 51 and 69; naming, 632 and 647; number and numbers, 340; possibling, 10; priors, 96; right, 254; sentence and sentences, 650. | 10.2 |
 | In, named at Natural Naming: aiming, 4.7; binary and binaries, 4.12; bothbothing, 4.15; eight, 4.15; gathering, 5.36; going, 7.2; line, 5.44; negation, 2.4; resolver, 2.4; root, 4.11; ten, 4.9; three, 5.39; whole, 2.2; word and words, 4.18. | 10.3 |
 | Out, dissolved at Natural Naming 2.4, here in a sense other than its dissolving: along, with ten unchangeables, here along moments; as, with a reason, here a naming; beat, here a way's own name; beside, with the universe, here from beside; in and out, of a place, here a ghost's place and from living out; opening, of a moment, here a way's own name and the opening lines; posits, with a set's own voice, here a field's own posit; round, said by spiral, here an instrument's name. | 10.4 |
 | Re-said at this menu with Natural Naming's sayings: faces, as sides; seat and seated, as sit; at a moment, as with a moment; more, as several; another, as an other. | 10.5 |
-| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, are, asking, available, axiom, back, be, behind, bold, both, branch, but, by, chemistry, choosing, circuit, co-chaining, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, fates, field, fixes, fixing, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, misunderstanding, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
+| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, anyone, are, asking, available, axiom, back, be, behind, bold, both, branch, but, by, chain, chemistry, choice, choosing, circuit, co-chaining, co-chains, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, fates, fewest, field, fixes, fixing, follow, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, minimal, misunderstanding, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, presumes, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
