@@ -142,15 +142,17 @@ Four right spiral steps pass all four parities, none twice, and come to all-pari
 
 Logic and math are the two selves of a bi-coupling: is-or-is-not?
 
-Fixed, a me-parity is all-parity, other-parity, other-than-other-parity or a living me-parity, with no next.
+As a same-existing thing, a me-parity is all-parity, other-parity, other-than-other-parity or a living me-parity, its next the same as its now.
 
-**True** and **false** are the is and the is-not of a fixed me-parity: the only two different things of a fixing.
+**True** and **false** are the is and the is-not of a me-parity as a same-existing thing: its only two different things.
 
-A me-parity with no next is no other-than-the-other's other-than, and is not living.
+A me-parity as a same-existing thing is no other-than-the-other's other-than, and is not living.
 
-An explaining that fixes true and false is **science explaining**, and explains no living me-parity: a **still**.
+An explaining with true and false as same-existing things is **science explaining**, and explains no living me-parity: a **still**.
 
-In science explaining, math and logic are not co-existing things: fixed, the one or the other.
+In science explaining, math and logic are not co-existing things: same-existing things, the one or the other.
+
+A **conserving rule** is a same-existing thing, and in living, a rule is not-possibly a same-existing thing.
 
 Scientific method is science explaining: is-or-is-not?
 
@@ -160,7 +162,7 @@ An equilibrium is at no set of selves with a self in it, and still at no-thing a
 
 `no_equilibrium`, `still_at_no_thing`
 
-Finding, math arriving, and checking, logic aiming, fixed together or fixed apart, are P versus NP's two answers, both stills.
+Finding, math arriving, and checking, logic aiming, as same-existing things together or apart, are P versus NP's two answers, both stills.
 
 P versus NP, a still either way, is of no existing thing: is-or-is-not?
 

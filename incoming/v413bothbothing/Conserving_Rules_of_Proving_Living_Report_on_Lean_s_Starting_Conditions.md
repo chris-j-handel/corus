@@ -1,12 +1,14 @@
 Incoming · v413bothbothing · 1 December 2026 · a living report begun, bundled: its lines out of *Universal Method of Logic and Math co-existing*, with Lean's own context ahead of them
 
-# Living and Fixed Proving
+# Conserving Rules of Proving
 
 **Living Report on Lean's Starting Conditions**
 
 **Lean** proves a statement by steps its **kernel** checks, one and then the next.
 
 Lean proves from its **starting conditions**, proving none of them: three axioms, named at `#print axioms`, and a kernel's rules, named at none.
+
+Its starting conditions are **conserving rules**, same-existing things, and in living, a rule is not-possibly a same-existing thing.
 
 By a kernel's rule, two provings of one statement are one proving, whatever their prior-sequences.
 
@@ -24,13 +26,13 @@ Decidable, a statement's is and is-not are distinguished as other-than things, a
 
 Two decidables of one statement are one decidable, whatever their prior-sequences.
 
-Logic's **or**, true or false, holds at a statement just when a decidable of it exists, which one not given.
+Logic's **or**, true or false, at a statement is a decidable of it existing, which one not given.
 
-By choice, all statements are decidable, and a decidable by choice is one with a decidable by a prior-sequence: a fixing with a prior-sequence and a fixing with none, the same.
+By choice, all statements are decidable, and a decidable by choice is one with a decidable by a prior-sequence: with a prior-sequence or with none, one same-existing thing.
 
-`true_and_false_the_only_two`, `decidable_distinguishes_the_is_and_the_is_not`, `the_decidable_one_whatever_its_prior_sequence`, `logic_s_or_is_a_decidable_existing_its_fixing_not_given`, `a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence`
+`true_and_false_the_only_two`, `decidable_distinguishes_the_is_and_the_is_not`, `the_decidable_one_whatever_its_prior_sequence`, `logic_s_or_is_a_decidable_existing_which_one_not_given`, `a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence`
 
-Fixing true and false at all statements, an explaining is **science explaining**.
+With true and false as same-existing things at all statements, an explaining is **science explaining**.
 
 In science explaining, logic's or is in all statements, decidable or not.
 
