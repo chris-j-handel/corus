@@ -78,13 +78,17 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 ## 1.2 Moral is do-no-harming and improving, deciding at each pass
 
-**Moral is do-no-harming and improving, deciding with each step, and with a file its step is one pass.** Three binaries go with each pass, each with its own pass and with no look across its whole set.
-
-**No harm**: a file's prior same-existing goes on to its next, whole, or to a file it belongs to now. **Improving**: a pass improves one thing, and improves it whole. **Not undoing**: its next is not the prior it is just leaving: a word one pass dissolves returns with none. A pass hedging a claim keeps each word on and takes away its parity, taking a prior away with nothing showing it.
-
-A pass reaching all three is its file's own next, and its set improves one file and one pass in turn.
-
-**A pass leaves a sentence it cannot yet resolve as it stands**, its awkwardness going on for later passes, with other findings going on and other discoverings, to resolve. A pass pressing it plain supplies something its momentarying does not hold, a wording no self reaching it couples to.
+| Naming and explaining | Line |
+|---|--:|
+| **Moral** is do-no-harming and improving, deciding with each step, and with a file its step is one pass. | 1.2.1 |
+| Three **binaries** go with each pass, each with its own pass and with no look across its whole set. | 1.2.2 |
+| **No harm**: a file's prior same-existing goes on to its next, whole, or to a file it belongs to now. | 1.2.3 |
+| **Improving**: a pass improves one thing, and improves it whole. | 1.2.4 |
+| **Not undoing**: its next is not the prior it is just leaving: a word one pass dissolves returns with none. | 1.2.5 |
+| A pass **hedging** a claim keeps each word on and takes away its parity, taking a prior away with nothing showing it. | 1.2.6 |
+| A pass leaves a sentence it cannot yet resolve **as it stands**, its awkwardness going on for later passes, with other findings going on and other discoverings, to resolve. | 1.2.7 |
+| A pass **pressing it plain** supplies something its momentarying does not hold, a wording no self reaching it couples to. | 1.2.8 |
+| **A pass reaching all three is its file's own next, and its set improves one file and one pass in turn.** | 1.2.9 |
 
 ## 1.3 Method and going on, two faces of one improving
 
