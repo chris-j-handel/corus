@@ -32,7 +32,7 @@ noncomputable def a_thing_with_no_prior_sequence : Nat := Classical.choice ‚ü®0‚
 noncomputable def all_decidable_by_choice (p : Prop) : Decidable p := Classical.propDecidable p
 
 /-- A decidable by choice and a decidable by a prior-sequence, going through 6 % 2, are one decidable: a
-fixing with a prior-sequence and a fixing with none, the same at the kernel. -/
+with a prior-sequence or with none, one same-existing thing at the kernel. -/
 theorem a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence :
     all_decidable_by_choice (6 % 2 = 0) = (inferInstance : Decidable (6 % 2 = 0)) :=
   Subsingleton.elim _ _

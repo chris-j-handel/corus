@@ -15,8 +15,8 @@ file names the six: 0 nothing, 1 and 5 logic, a me at 1 other-than 0 aiming, 2 a
 
 No theorem here rests on Classical.choice, Lean's axiom of all statements true or false. Where a proof goes by
 contradiction, its statement is decided by going through the numbers, one and then the next (Lean's
-Decidable), and not chosen: reworked at a partner's prompt of 17:32, beside v413co-chaining's fixings, which
-rest on none of it.
+Decidable), and not chosen: reworked at a partner's prompt of 17:32, beside v413co-chaining's TheFixingsNotLiving.lean, which
+rests on none of it.
 -/
 
 /-- A prime: past 1, and no number before it, past 1, arrives at it: other-than-all. -/
