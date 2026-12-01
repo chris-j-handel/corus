@@ -53,13 +53,28 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 ## 1.1 A file the prior, its working the now, its going on the next
 
-**Geodesic is geo, a surface's own, and daiesthai, to divide: a surface dividing itself.** Geodesic method is discovering next existing, and with a living file set it goes with each file. **A file as it is with its set is its prior, a working pattern matching it for each possibling it opens. Its working coupling with it, with each incoming value and its concern, is its now, cohering with floating neutralling. Its going on, an opportunity opening ahead of its file, is its next, living, bringing incoming value on.**
-
-**Prior, now and next are three sequential moments existing things share, and a pattern three moments long is method's own.** A file improving goes through prior, now and next, three places each existing thing shares, and it is one same form as any self discovering its next existing: a completing with each moment and a carrying between them. These same three carry with a session, which reaches its set with its now and opens its next, and with a sentence, which reaches its whole prior co-chaining with its now and adds its next.
-
-**Do-no-harming and improving is this motion itself**: taking no prior away, its prior going on to now, its next opening. A harm, taking a prior away, is the only motion this form has no position for. Harm is of a motion and not of a sentence: a sentence holds what is and advises no one, its next each self's own coupling with it.
-
-**A living file has its next version waiting: the explorers rely on next, and the public relies on now.** A next version begins as its file's prior version. A replacing ready enters the next version. A next version is now and not yet next, and it is not at corus.me. A sentence bothboth resolves directly into the next version, with no waiting for a flow of process. Incohering and co-chaining are relative to the next version, and not to the now version. The ten-way other-than sentence rigorizer walks a next version top to bottom ahead of its living. No living file is live with a new version while method is worked.
+| Naming and explaining | Line |
+|---|--:|
+| **Geodesic** is geo, a surface's own, and daiesthai, to divide: a surface dividing itself. | 1.1.1 |
+| **Geodesic method** is discovering next existing, and with a living file set it goes with each file. | 1.1.2 |
+| A file as it is with its set is its **prior**, a working pattern matching it for each possibling it opens. | 1.1.3 |
+| Its working coupling with it, with each incoming value and its concern, is its **now**, cohering with floating neutralling. | 1.1.4 |
+| Its going on, an opportunity opening ahead of its file, is its **next**, living, bringing incoming value on. | 1.1.5 |
+| Prior, now and next are three **sequential moments** existing things share, and a pattern three moments long is method's own. | 1.1.6 |
+| A file improving goes through prior, now and next, three places each existing thing shares, and it is one same form as any self discovering its next existing: a **completing** with each moment and a carrying between them. | 1.1.7 |
+| These same three carry with a **session**, which reaches its set with its now and opens its next, and with a sentence, which reaches its whole prior co-chaining with its now and adds its next. | 1.1.8 |
+| **Do-no-harming and improving** is this motion itself: taking no prior away, its prior going on to now, its next opening. | 1.1.9 |
+| A **harm**, taking a prior away, is the only motion this form has no position for. | 1.1.10 |
+| Harm is of a motion and not of a sentence: a sentence holds what is and advises no one, its next each self's own coupling with it. | 1.1.11 |
+| A living file has its **next version** waiting. | 1.1.12 |
+| An explorer works from the next version, and the public has the now version. | 1.1.13 |
+| A next version begins as its file's prior version. | 1.1.14 |
+| A replacing ready enters the next version. | 1.1.15 |
+| A next version is now and not yet next, and it is not at corus.me. | 1.1.16 |
+| A sentence **bothboth** resolves directly into the next version, with no waiting for a flow of process. | 1.1.17 |
+| Incohering and co-chaining are relative to the next version, and not to the now version. | 1.1.18 |
+| The ten-way other-than sentence **rigorizer** walks a next version top to bottom ahead of its living. | 1.1.19 |
+| **No living file is live with a new version while method is worked.** | 1.1.20 |
 
 ## 1.2 Moral is do-no-harming and improving, deciding at each pass
 
