@@ -1,4 +1,4 @@
-python3 -I incoming/v413captain/instruments/no_ingressing_past_the_agreed_priors.py incoming/v413bothbothing/Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md Exhibit_THIRTY_Co-Chaining_Logic_Registry_v403mgr.md, at the next version, 1 December 2026, 10:55, a partner's clock
+python3 -I incoming/v413captain/instruments/no_ingressing_past_the_agreed_priors.py incoming/v413bothbothing/Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md Exhibit_THIRTY_Co-Chaining_Logic_Registry_v403mgr.md, at the next version, 1 December 2026, 11:00, a partner's clock
 
 report: Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md
 words used without defining: 136
