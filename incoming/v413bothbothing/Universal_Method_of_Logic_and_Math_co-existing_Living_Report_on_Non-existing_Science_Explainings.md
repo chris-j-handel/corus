@@ -156,6 +156,28 @@ In science explaining, logic's or is in all me-parities, decidable or not.
 
 `science_explaining_s_or`
 
+Lean proves from its **starting conditions**, proving none of them: three axioms, named at `#print axioms`, and a kernel's rules, named at none.
+
+By a kernel's rule, two provings of one me-parity are one proving, with no observing of their prior-sequences.
+
+By `propext`, two other-than me-parities, true together and false together, are the same me-parity.
+
+By `funext`, from `Quot.sound`, two rules with the same next from all nows are one rule.
+
+By `Classical.choice`, from a thing existing alone, a thing, with no prior-sequence.
+
+By choice, all me-parities are decidable, and a decidable by choice is one with a decidable by a prior-sequence: a fixing with a prior-sequence and a fixing with none, the same.
+
+`two_provings_one`, `two_me_parities_the_same`, `two_rules_one`, `a_thing_with_no_prior_sequence`, `a_decidable_by_choice_one_with_a_decidable_by_a_prior_sequence`
+
+Science, proving with Lean, has choice: logic's or in all me-parities, and things with no prior-sequence.
+
+Engineering, programming with Lean, executes prior-sequences, with no observing of its provings in them, and with `native_decide` makes an executing of its compiler an axiom.
+
+`by_the_kernel`, `by_the_compiler`
+
+A starting condition making other-than things the same, or a prior-sequence not observed, breaks the living: is-or-is-not?
+
 The scientific method is science explaining: is-or-is-not?
 
 A still is an **equilibrium**, and breaks as existing.
