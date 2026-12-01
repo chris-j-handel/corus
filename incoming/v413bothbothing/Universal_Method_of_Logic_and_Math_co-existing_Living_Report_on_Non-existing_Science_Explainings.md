@@ -1,8 +1,8 @@
-Incoming · v413bothbothing · 30 November 2026 · a report, at a partner's prompts of 12:47 to 16:42, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 16:45, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
 
-# Two different things, and the only two
+# Universal Method of Logic and Math co-existing
 
-**Math is other-than logic and logic is other-than math, co-existing in living intelligence by turn-taking into betweens, and not in science explaining.**
+**Living Report on Non-existing Science Explainings**
 
 **Now** is the existing moment.
 
