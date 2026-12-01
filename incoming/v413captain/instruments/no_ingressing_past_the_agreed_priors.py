@@ -26,8 +26,11 @@ into a living file, and pattern matching is their discovering.
 With no list at the top and THIRTY given, the instrument prints the three lists
 to place there: the linked words and the words in their common meaning agreed,
 the linked words' sentences, and the open words. Given the set's root alone, or
-nothing, it walks the team's object at v413bothbothing's folder, Logic and Math
-Are Living Now in the Primes, with its walk and THIRTY at hand.
+no argument, it walks the team's object at v413bothbothing's folder, Logic, math &
+prime numbers are now living, its report and not its stored sentences, with its
+walk and THIRTY at hand. Its walk's rows are given to the pass at THIRTY, and a
+word of a two-word name THIRTY gives links to that name, as at the carrier's own
+walk.
 It opens its files and writes no file.
 """
 import glob
@@ -74,7 +77,12 @@ def places(args):
         root = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
         return root, report, thirty
     root = os.path.abspath(args[0]) if len(args) == 1 else os.path.abspath(os.path.join(HERE, '..', '..', '..'))
-    found = sorted(glob.glob(os.path.join(root, 'incoming', 'v413bothbothing', 'Logic_and_Math_Are_Living_Now_in_the_Primes*.md')))
+    found = []
+    for pattern in ('Logic_math_and_prime_numbers_are_now_living*.md', 'Logic_and_Math_Are_Living_Now_in_the_Primes*.md'):
+        found = sorted(f for f in glob.glob(os.path.join(root, 'incoming', 'v413bothbothing', pattern))
+                       if 'Stored' not in os.path.basename(f))
+        if found:
+            break
     thirty = sorted(glob.glob(os.path.join(root, 'Exhibit_THIRTY_Co-Chaining_Logic_Registry_*.md')))
     return root, (found[-1] if found else None), (thirty[-1] if thirty else None)
 
@@ -118,7 +126,10 @@ def main():
     if not thirty:
         print('no list at its top, and no Exhibit THIRTY given to make one')
         return
-    link, open_, common, both = mod.pass_at_thirty(priors, groups, namings, thirty, opened, commoned)
+    try:
+        link, open_, common, both = mod.pass_at_thirty(priors, groups, namings, thirty, opened, commoned, rows)
+    except TypeError:
+        link, open_, common, both = mod.pass_at_thirty(priors, groups, namings, thirty, opened, commoned)
     words = sorted(set(link) | set(common))
     print()
     print('*Agreed prior words:* ' + ', '.join(words) + '.')
