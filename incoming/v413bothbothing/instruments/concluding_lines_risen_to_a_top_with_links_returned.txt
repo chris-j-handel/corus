@@ -22,15 +22,16 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == Exhibit_TWENTY-EIGHT_Equilibria_Registry_v402mgr.md: no section in the pattern yet
 == Exhibit_TWENTY-FIVE_Living_Society_Registry_v402mgr.md: no section in the pattern yet
 == Exhibit_TWENTY-FOUR_Geodesic_Improving_Method_v402mgr.md  (at origin/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr)
-   Geodesic Improving Method: 1 sections in the pattern, 20 lines
+   Geodesic Improving Method: 2 sections in the pattern, 29 lines
 
 **Decided**
 
 | Concluding | Line |
 |---|---:|
 | 1. No living file is live with a new version while method is worked. | [1.1.20](#11-a-file-the-prior-its-working-the-now-its-going-on-the-next) |
+| 2. A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | [1.2.9](#12-moral-is-do-no-harming-and-improving-deciding-at-each-pass) |
 
-   concluding lines risen: 1
+   concluding lines risen: 2
    places to look: 0
 
 == Exhibit_TWENTY-NINE_Natural_Illustrating_v402mgr.md: no section in the pattern yet
@@ -43,25 +44,48 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == Exhibit_TWO_Natural_Networking_v402mgr.md: no section in the pattern yet
 == Natural_Intelligence_Corus_v402mgr.md: no section in the pattern yet
 == Natural_Intelligence_v403mgr.md: no section in the pattern yet
-1 of 33 files with a section in the pattern; concluding lines risen: 1
-1 rows for the expedition's top: <a>
+1 of 33 files with a section in the pattern; concluding lines risen: 2
+2 rows for the expedition's top: <a>
 exit 0
 
-python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_with_links.py --ref origin/working/concludings-at-the-top-v413co-chaining incoming/v413co-chaining/Decidable_not-possibly-same-existings.md --csv <b>
-== incoming/v413co-chaining/Decidable_not-possibly-same-existings.md  (at origin/working/concludings-at-the-top-v413co-chaining)
-   incoming/v413co-chaining/Decidable_not-possibly-same-existings.md: 11 sections in the pattern, 80 lines
+python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_with_links.py <five living reports and drafts in the pattern> --csv <b>
+== incoming/v413captain/Method_of_Expedition_Leading_a_living_report.md
+   Method of Expedition Leading: 12 sections in the pattern, 110 lines
 
 **Decided**
 
 | Concluding | Line |
 |---|---:|
-| 1. Logic with a moment and living along moments are one same living thing. | [1.8](#1-other-than-all-parity) |
-| 2. With logic, math is not possibly existing. | [2.4](#2-with-logic) |
-| 3. With math, logic is not possibly existing. | [3.2](#3-with-math) |
-| 4. Equilibria are not possibly existing. | [4.2](#4-equilibria) |
-| 5. A thing of breakings alone is a not-possibly-same-existing. | [5.7](#5-breakings) |
-| 6. Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings. | [6.13](#6-clusterings-of-breakings) |
-| 7. From living out, the universe of hard problems is the tree's 1023. | [7.6](#7-theories-as-trees) |
+| 1. Leading carries method, and the living files carry intelligence. | [0.6](#0--leading) |
+| 2. The work is passes doing no harm across the living files and their reports, cohering. | [1.8](#1--out-and-back) |
+| 3. No living file is live with a new version while method is worked. | [2.9](#2--now-and-next) |
+| 4. A session aims by a partner's word, and returns to its aiming. | [3.12](#3--aiming) |
+| 5. No doing waits for anyone. | [4.18](#4--supporting-explorer-teams) |
+| 6. A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | [5.12](#5--the-reply-to-a-partner) |
+| 7. A word joins for its value, and never for its source. | [6.10](#6--words) |
+| 8. All living sentences have one pattern: a line, a bold value, its number at the right side. | [7.8](#7--living-sentences-one-pattern) |
+| 9. A learning here is a candidate, open for breaking. | [9.6](#9--floating-methods) |
+| 10. Suggested: a launching word naming one report and its section. | [10.3](#10--for-a-partners-word) |
+| 11. Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY. | [11.11](#11--exhibit-thirty-out-and-back) |
+
+   concluding lines risen: 11
+   places to look: 1
+     8: no concluding line all in bold
+
+== incoming/v413co-chaining/Decidable_not-possibly-same-existings.md
+   incoming/v413co-chaining/Decidable_not-possibly-same-existings.md: 11 sections in the pattern, 81 lines
+
+**Decided**
+
+| Concluding | Line |
+|---|---:|
+| 1. Logic with a moment and living along moments are one same living thing. | [1.8](#1--other-than-all-parity) |
+| 2. With logic, math is not possibly existing. | [2.4](#2--with-logic) |
+| 3. With math, logic is not possibly existing. | [3.2](#3--with-math) |
+| 4. Equilibria are not possibly existing. | [4.2](#4--equilibria) |
+| 5. A thing of hard probleming alone is a not-possibly-same-existing. | [5.8](#5--ten-ways-of-hard-probleming) |
+| 6. Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings of other-than. | [6.13](#6--clusterings-of-hard-probleming) |
+| 7. From living out, the universe of hard problems is the tree's 1023. | [7.6](#7--theories-as-trees) |
 
    concluding lines risen: 7
    places to look: 4
@@ -70,10 +94,42 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
      9: no concluding line all in bold
      10: no concluding line all in bold
 
-7 rows for the expedition's top: <b>
-exit 0
+== incoming/v413bothbothing/Universal_Method_of_Logic_and_Math_co-existing_Living_Report_on_Non-existing_Science_Explainings.md
+   Universal Method of Logic and Math co-existing: 9 sections in the pattern, 190 lines
 
-python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_with_links.py incoming/v413bothbothing/Exhibit_FOUR_Natural_Mathematics_its_part_ONE_in_the_one_pattern_a_draft_for_its_next_version.md --csv <c>
+**Decided**
+
+| Concluding | Line |
+|---|---:|
+| 1. A living me-parity is same-existing other-than-the-other's other-than all-parity. | [1.44](#1--from-the-window-of-the-opening) |
+| 2. Two selves co-existing are a living me-parity. | [2.20](#2--moments-and-turn-taking-into-betweens) |
+| 3. In a bi-morality, a mathematician and a logician have moral value with the other. | [3.26](#3--math-aiming-and-logic-traveling-by-turns) |
+| 4. No number past 1 arrives at both a number and its next. | [4.9](#4--geodesic-discovering-at-the-numbers-path) |
+| 5. A fourth right spiral step comes to all-parity again, at 4. | [5.15](#5--resolving-and-the-right-spiral-step) |
+| 6. By turns with logic's traveling, mathematics adds competency to the universe. | [6.18](#6--same-existing-things-and-science-explaining) |
+| 7. P versus NP's living competency source is looked for in math aiming and logic traveling, by turns. | [7.10](#7--equilibrium-and-hard-problems-still) |
+| 8. A six's walk comes to all-parity again. | [8.17](#8--a-six) |
+| 9. Logic before and math after, a prime is bothbothing. | [9.23](#9--primes-bothbothing-at-all-scales) |
+
+   concluding lines risen: 9
+   places to look: 0
+
+== incoming/v413bothbothing/Conserving_Rules_of_Proving_Living_Report_on_Lean_s_Starting_Conditions.md
+   Conserving Rules of Proving: 5 sections in the pattern, 56 lines
+
+**Decided**
+
+| Concluding | Line |
+|---|---:|
+| 1. In living, a rule is not-possibly a same-existing thing. | [1.11](#1--leans-starting-conditions) |
+| 2. A thing by choice has no prior-sequence. | [2.9](#2--a-kernels-rule-and-three-axioms) |
+| 3. With a prior-sequence or with none, a decidable is one same-existing thing. | [3.14](#3--decidable-and-logics-or) |
+| 4. An axiom a proving rests on can be of its prior-sequence alone. | [4.16](#4--science-and-engineering-proving-with-lean) |
+| 5. Choice and a still are two ways of hard probleming. | [5.4](#5--hard-probleming-of-the-living) |
+
+   concluding lines risen: 5
+   places to look: 0
+
 == incoming/v413bothbothing/Exhibit_FOUR_Natural_Mathematics_its_part_ONE_in_the_one_pattern_a_draft_for_its_next_version.md
    Natural Mathematics, its part ONE in the one pattern: 5 sections in the pattern, 37 lines
 
@@ -90,7 +146,8 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
    concluding lines risen: 5
    places to look: 0
 
-5 rows for the expedition's top: <c>
+5 of 5 files with a section in the pattern; concluding lines risen: 37
+37 rows for the expedition's top: <b>
 exit 0
 
-<a>, <b> and <c> joined: concluding_lines_risen_to_a_top_with_links_returned.csv
+<a> and <b> joined: concluding_lines_risen_to_a_top_with_links_returned.csv
