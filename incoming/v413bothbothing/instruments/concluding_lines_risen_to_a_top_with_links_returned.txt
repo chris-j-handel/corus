@@ -79,7 +79,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
    places to look: 0
 
 == incoming/v413co-chaining/Decidable_not-possibly-same-existings.md
-   incoming/v413co-chaining/Decidable_not-possibly-same-existings.md: 12 sections in the pattern, 86 lines
+   Priors: 12 sections in the pattern, 86 lines
 
 ## Nows
 
@@ -102,8 +102,8 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
      9: no concluding line all in bold
      10: no concluding line all in bold
 
-== incoming/v413bothbothing/Logic_and_Math_Are_One_Prior-Now-Next-and-Same-Existing_Thing_Living_Report_to_Science.md
-   Logic and Math Are One Prior-Now-Next-and-Same-Existing Thing: 9 sections in the pattern, 190 lines
+== incoming/v413bothbothing/Logic_and_Math_Are_the_Same_Thing_Living_Report_to_Science.md
+   Logic and Math Are the Same Thing: 9 sections in the pattern, 190 lines
 
 ## Nows
 
