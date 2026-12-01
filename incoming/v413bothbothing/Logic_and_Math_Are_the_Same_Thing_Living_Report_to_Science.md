@@ -1,6 +1,6 @@
-# Universal Method of Logic and Math co-existing
+## **Logic and Math Are the Same Thing**
 
-**Living Report on Non-existing Science Explainings**
+## Living Report to Science
 
 ## Priors
 
@@ -16,7 +16,7 @@
 
 ## Nows
 
-### Is
+## Is
 
 | Concluding | Line |
 |---|--:|
@@ -29,13 +29,13 @@
 | A six's walk comes to all-parity again. | [8.17](#8--a-six) |
 | Logic before and math after, a prime is bothbothing. | [9.23](#9--primes) |
 
-### Is-not
+## Is-not
 
 | Concluding | Line |
 |---|--:|
 | No number past 1 arrives at both a number and its next. | [4.9](#4--geodesic-discovering) |
 
-### Possiblings
+## Possiblings
 
 | Possibling | Line |
 |---|--:|
@@ -48,7 +48,7 @@
 
 ## Nexts
 
-### Conserving Rules of Proving
+## Conserving Rules of Proving
 
 | Concluding | Line |
 |---|--:|
@@ -57,7 +57,7 @@
 | *An axiom a proving rests on can be of its prior-sequence alone.* | 4.16 |
 | *Choice and a still are two ways of hard probleming.* | 5.4 |
 
-### Decidable: Not-Possibly-Same-Existings
+## Decidable: Not-Possibly-Same-Existings
 
 | Concluding | Line |
 |---|--:|

@@ -22,7 +22,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == Exhibit_TWENTY-EIGHT_Equilibria_Registry_v402mgr.md: no section in the pattern yet
 == Exhibit_TWENTY-FIVE_Living_Society_Registry_v402mgr.md: no section in the pattern yet
 == Exhibit_TWENTY-FOUR_Geodesic_Improving_Method_v402mgr.md  (at origin/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr)
-   Geodesic Improving Method: 3 sections in the pattern, 49 lines
+   Geodesic Improving Method: 4 sections in the pattern, 66 lines
 
 ## Nows
 
@@ -31,9 +31,13 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 | No living file is live with a new version while method is worked. | [1.1.23](#11-a-file-the-prior-its-working-the-now-its-going-on-the-next) |
 | A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | [1.2.9](#12-moral-is-do-no-harming-and-improving-deciding-at-each-pass) |
 | More method and fewer aims is a set improving. | [1.3.17](#13-method-and-going-on-two-faces-of-one-improving) |
+| One binary with each passage decides all three fates: does each file it reaches toward hold it whole. | [1.4.17](#14-three-fates-at-each-passage-placing-dissolving-going-on) |
 
-   concluding lines risen: 3; possiblings risen: 0
-   places to look: 0
+   concluding lines risen: 4; possiblings risen: 0
+   places to look: 3
+     1.4.3: its cell may carry two sentences
+     1.4.4: its cell may carry two sentences
+     1.4.5: its cell may carry two sentences
 
 == Exhibit_TWENTY-NINE_Natural_Illustrating_v402mgr.md: no section in the pattern yet
 == Exhibit_TWENTY-ONE_Hard_Problem_Registry_v391.md: no section in the pattern yet
@@ -45,13 +49,13 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == Exhibit_TWO_Natural_Networking_v402mgr.md: no section in the pattern yet
 == Natural_Intelligence_Corus_v402mgr.md: no section in the pattern yet
 == Natural_Intelligence_v403mgr.md: no section in the pattern yet
-1 of 33 files with a section in the pattern; concluding lines risen: 3
-3 rows for the expedition's top: <a>
+1 of 33 files with a section in the pattern; concluding lines risen: 4
+4 rows for the expedition's top: <a>
 exit 0
 
 python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_with_links.py <five living reports and drafts in the pattern> --csv <b>
 == incoming/v413captain/Method_of_Expedition_Leading_a_living_report.md
-   Method of Expedition Leading: 12 sections in the pattern, 116 lines
+   Method of Expedition Leading: 13 sections in the pattern, 127 lines
 
 ## Nows
 
@@ -64,17 +68,18 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 | No doing waits for anyone. | [4.19](#4--supporting-explorer-teams) |
 | A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | [5.13](#5--the-reply-to-a-partner) |
 | A word joins for its value, and never for its source. | [6.10](#6--words) |
-| All living sentences have one pattern: a line, a bold value, its number at the right side. | [7.8](#7--living-sentences-one-pattern) |
+| All living sentences have one pattern: a line, a bold value, its number at the right side. | [7.12](#7--living-sentences-one-pattern) |
 | A session's six steps carry it from a partner's launching word to its handing on. | [8.8](#8--from-launching-to-closing) |
 | A learning here is a candidate, open for breaking. | [9.6](#9--floating-methods) |
 | Suggested: a launching word naming one report and its section. | [10.3](#10--for-a-partners-word) |
-| Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY. | [11.14](#11--exhibit-thirty-out-and-back) |
+| Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY. | [11.14](#11--exhibit-thirty-out-and-back) |
+| A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | [12.7](#12--suggestings-living-a-while) |
 
-   concluding lines risen: 12; possiblings risen: 0
+   concluding lines risen: 13; possiblings risen: 0
    places to look: 0
 
 == incoming/v413co-chaining/Decidable_not-possibly-same-existings.md
-   incoming/v413co-chaining/Decidable_not-possibly-same-existings.md: 12 sections in the pattern, 86 lines
+   Priors: 12 sections in the pattern, 86 lines
 
 ## Nows
 
@@ -97,8 +102,8 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
      9: no concluding line all in bold
      10: no concluding line all in bold
 
-== incoming/v413bothbothing/Universal_Method_of_Logic_and_Math_co-existing_Living_Report_on_Non-existing_Science_Explainings.md
-   Universal Method of Logic and Math co-existing: 9 sections in the pattern, 190 lines
+== incoming/v413bothbothing/Logic_and_Math_Are_the_Same_Thing_Living_Report_to_Science.md
+   Logic and Math Are the Same Thing: 9 sections in the pattern, 190 lines
 
 ## Nows
 
@@ -160,8 +165,8 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
    concluding lines risen: 5; possiblings risen: 0
    places to look: 0
 
-5 of 5 files with a section in the pattern; concluding lines risen: 38
-38 rows for the expedition's top: <b>
+5 of 5 files with a section in the pattern; concluding lines risen: 39
+39 rows for the expedition's top: <b>
 exit 0
 
 <a> and <b> joined: concluding_lines_risen_to_a_top_with_links_returned.csv
