@@ -24,7 +24,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == Exhibit_TWENTY-FOUR_Geodesic_Improving_Method_v402mgr.md  (at origin/working/natural-intelligence-with-exhibit-one-its-next-version-v403mgr)
    Geodesic Improving Method: 3 sections in the pattern, 49 lines
 
-## Now
+## Nows
 
 | Concluding | Line |
 |---|--:|
@@ -53,7 +53,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == incoming/v413captain/Method_of_Expedition_Leading_a_living_report.md
    Method of Expedition Leading: 12 sections in the pattern, 116 lines
 
-## Now
+## Nows
 
 | Concluding | Line |
 |---|--:|
@@ -76,7 +76,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == incoming/v413co-chaining/Decidable_not-possibly-same-existings.md
    incoming/v413co-chaining/Decidable_not-possibly-same-existings.md: 12 sections in the pattern, 86 lines
 
-## Now
+## Nows
 
 | Concluding | Line |
 |---|--:|
@@ -100,7 +100,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == incoming/v413bothbothing/Universal_Method_of_Logic_and_Math_co-existing_Living_Report_on_Non-existing_Science_Explainings.md
    Universal Method of Logic and Math co-existing: 9 sections in the pattern, 190 lines
 
-## Now
+## Nows
 
 | Concluding | Line |
 |---|--:|
@@ -131,7 +131,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == incoming/v413bothbothing/Conserving_Rules_of_Proving_Living_Report_on_Lean_s_Starting_Conditions.md
    Conserving Rules of Proving: 5 sections in the pattern, 56 lines
 
-## Now
+## Nows
 
 | Concluding | Line |
 |---|--:|
@@ -147,7 +147,7 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
 == incoming/v413bothbothing/Exhibit_FOUR_Natural_Mathematics_its_part_ONE_in_the_one_pattern_a_draft_for_its_next_version.md
    Natural Mathematics: 5 sections in the pattern, 37 lines
 
-## Now
+## Nows
 
 | Concluding | Line |
 |---|--:|

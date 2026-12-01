@@ -10,9 +10,9 @@
 | *Method and surface are each inward and outward of its other, both ways forward, and a self entering by either is possibling with a whole as it enters.* | 14.173 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
 
-## Now
+## Nows
 
-### Now is
+### Is
 
 | Concluding | Line |
 |---|--:|
@@ -20,14 +20,14 @@
 | Changing is its one method, and numbers, mathematics and logic are that changing with its numbers and its sequencing: co-sequential stable-forming of living, and patterns of sequencing of prior moment emanatings from living. | [1.2.6](#12-numbers-mathematics-and-logic-natures-own-method) |
 | Bi-co-podaling is both with one station, and natural torusing both with a whole surface. | [1.4.9](#14-three-neutrals-each-self-has-on-itself) |
 
-### Now is-not
+### Is-not
 
 | Concluding | Line |
 |---|--:|
 | All floating and no neutralling relates with no rate of its own; all neutralling and no floating relates to nothing. | [1.3.6](#13-floating-across-neutralling-along) |
 | With use outward it is a derivation as a comparison, and no living surface follows from its consistency. | [1.5.14](#15-a-mathematical-form-at-its-prefixing-its-ending-and-its-place) |
 
-## Next
+## Nexts
 
 ### Universal Method of Logic and Math co-existing
 

@@ -11,9 +11,9 @@
 | *An equality is two changings same with one moment, an unchangeable form, and a number's relation to its next number is an exclusion of one side, not-more-than, advancing by one: numbers with method.* | 20.211 |
 | *With observings, AI is a non-living inferring, with no intelligence of its own: a machine with an empty set of its prior same-existing on its own, a non-living thing within living selves' mes, an emanation of living selves; living selves' parities relative to it are natural intelligence among living, its same-existing theirs.* | 22.231 |
 
-## Now
+## Nows
 
-### Now is
+### Is
 
 | Concluding | Line |
 |---|--:|
@@ -21,14 +21,14 @@
 | An axiom a proving rests on can be of its prior-sequence alone. | [4.16](#4--science-and-engineering-with-lean) |
 | Choice and a still are two ways of hard probleming. | [5.4](#5--hard-probleming-of-the-living) |
 
-### Now is-not
+### Is-not
 
 | Concluding | Line |
 |---|--:|
 | In living, a rule is not-possibly a same-existing thing. | [1.11](#1--leans-starting-conditions) |
 | A thing by choice has no prior-sequence. | [2.9](#2--a-kernels-rule-and-three-axioms) |
 
-## Next
+## Nexts
 
 ### Decidable: Not-Possibly-Same-Existings
 

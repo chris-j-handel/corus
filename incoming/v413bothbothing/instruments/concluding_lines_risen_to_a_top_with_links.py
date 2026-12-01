@@ -199,7 +199,7 @@ def main(argv):
                 if may_be_two_sentences(sentence):
                     notes.append(f"{number}: its cell may carry two sentences")
         print()
-        print("## Now")
+        print("## Nows")
         print()
         print("| Concluding | Line |")
         print("|---|--:|")

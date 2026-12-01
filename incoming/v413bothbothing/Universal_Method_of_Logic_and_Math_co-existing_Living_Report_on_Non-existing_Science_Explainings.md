@@ -14,9 +14,9 @@
 | *An equality is two changings same with one moment, an unchangeable form, and a number's relation to its next number is an exclusion of one side, not-more-than, advancing by one: numbers with method.* | 20.211 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
 
-## Now
+## Nows
 
-### Now is
+### Is
 
 | Concluding | Line |
 |---|--:|
@@ -29,7 +29,7 @@
 | A six's walk comes to all-parity again. | [8.17](#8--a-six) |
 | Logic before and math after, a prime is bothbothing. | [9.23](#9--primes) |
 
-### Now is-not
+### Is-not
 
 | Concluding | Line |
 |---|--:|
@@ -46,7 +46,7 @@
 | A six's five places past its 0 are a self's five dimensions with 1: is-or-is-not? | [8.18](#8--a-six) |
 | Bothbothing at all scales is the betweening of math and logic: is-or-is-not? | [9.25](#9--primes) |
 
-## Next
+## Nexts
 
 ### Conserving Rules of Proving
 
