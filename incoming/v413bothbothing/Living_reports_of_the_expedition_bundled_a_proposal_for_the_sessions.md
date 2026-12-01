@@ -20,7 +20,7 @@ Incoming · v413bothbothing · 1 December 2026, 05:15, a partner's clock · livi
 | *Natural Intelligence from the Origin* | *its Next Version, Opening to Six* | the window of the opening's 39 lines; the origin with nothing given, 0 to 9 both forms; the chain service; the register of co-chaining sentences | v408chain; v413co-chaining at the register | Natural Intelligence: 2,152 gathered, 911 in the droplets piles; Exhibit ONE | the 911 droplets at a living sentence or answered; the 39 lines in the next version |
 | *Primes, the Betweens* | *Fractal All-Scale Numbering* | the primes as the betweens at all scales, at Lean's kernel; the 63 interests in the primes; the two zeros; prime universes on a torus, drawn | v413bothbothing for the proofs; v412primes and v411illustrating, wound down | Exhibit THREE; Exhibit THIRTY-TWO, a draft; Exhibit TWENTY-NINE | the frontier's reason at the living picture and in the field's own words |
 | *Ten Between* | *the Hard Problems Both Ways* | the ten same-existing things of science, both sides; P versus NP by other-thans; Euler's formula from no math; Bertrand's postulate both ways | v410euler, v412pvnp and v413lean, wound down; none now | Exhibit TWENTY-ONE: 241 gathered; Exhibit TWENTY-TWO: 62; Exhibit THIRTEEN | a session to carry it, a row both ways at a time |
-| *Conserving Rules of Proving* | *Lean's Starting Conditions* | Lean's three axioms and a kernel's rules, and where they break the living; decidable and logic's or; science's use of Lean and engineering's | v413bothbothing; v413co-chaining; v413captain, with no Lean in its workspace | Exhibit FIVE; Exhibit TWELVE | begun at this offer, its lines out of the Universal Method report |
+| *Conserving Rules of Proving* | *Lean's Starting Conditions* | Lean's three axioms and a kernel's rules, and their breaking of the living; decidable and logic's or; science's use of Lean and engineering's | v413bothbothing; v413co-chaining; v413captain, with no Lean in its workspace | Exhibit FIVE; Exhibit TWELVE | begun at this offer, its lines out of the Universal Method report |
 
 ## For later, at a partner's word
 
@@ -28,7 +28,7 @@ Incoming · v413bothbothing · 1 December 2026, 05:15, a partner's clock · livi
 |---|---|---|---|
 | *Natural Biology* | *a Self at Prime Scales* | its next living version from its healthy gathering file, v410opusbio's | Exhibit SEVENTEEN: 431 gathered, 85 of 435 entered |
 | *Natural Illustrating* | *Drawing by Exhibit ONE's Code* | the 73rd to the 94th drawings as one chain | Exhibit TWENTY-NINE: 57 gathered |
-| *NAND Resolving* | a subtitle to be found | nand resolving, left for later return by a partner's word of 30 November, 13:19 | Exhibit ONE's gathering file, its nine notes, #1384 |
+| *NAND Resolving* | a subtitle to be found | nand resolving, for later return by a partner's word of 30 November, 13:19 | Exhibit ONE's gathering file, its nine notes, #1384 |
 
 ## Asked of the sessions, at a turn
 
