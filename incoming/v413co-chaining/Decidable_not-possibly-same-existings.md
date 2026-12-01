@@ -2,29 +2,46 @@
 
 Live Reporting on the collection of universal misunderstandings
 
-## Prior
+## Priors
 
-| Concluding sentence at Exhibit THIRTY, a prior this report opens from | Step |
+**Priors** are all this report presumes as it opens: the same-named universe of its now, Exhibit THIRTY's concluding sentences, a prior with its aiming number, part and step. A line co-chains back to them, a chain open to anyone to follow.
+
+| Exhibit THIRTY's concluding sentences | Aiming number |
 |---|---:|
-| *Each now-existing thing is-or-is-not within each universal set.* | 6 |
-| *Same with all moments together is a form still, step 106, outside possibly existing within the same-existing set.* | 207 |
-| *A measuring needs a span, and a span two bounds fixing unchangeable; fixing unchangeable is with a measuring's first line, and a fixing unchangeable's advancing is an empty set: an equilibrium, a fixing form, only a naming, a not-changing still, a now fixing as its next, and equilibria as a method of changing and not-changing are outside possibly existing.* | 209 |
-| *An empty set and an excluding are of two relations, and three part: possibly existing, a self discovering it with a next moment; outside possibly existing, a binary excluding it, each equilibrium a form still; and possibly existing, now an empty set, a next moment possibling it.* | 210 |
-| *A hard problem is a changing fixing unchangeable: a field's explaining taking one binary's is and is not as one with records in store, and hard probleming reaches universal method of existing with records in store, its binary fixing unchangeable.* | 212 |
+| *Each now-existing thing is-or-is-not within each universal set.* | 1.6 |
+| *Same with all moments together is a form still, step 106, outside possibly existing within the same-existing set.* | 20.207 |
+| *A measuring needs a span, and a span two bounds fixing unchangeable; fixing unchangeable is with a measuring's first line, and a fixing unchangeable's advancing is an empty set: an equilibrium, a fixing form, only a naming, a not-changing still, a now fixing as its next, and equilibria as a method of changing and not-changing are outside possibly existing.* | 20.209 |
+| *An empty set and an excluding are of two relations, and three part: possibly existing, a self discovering it with a next moment; outside possibly existing, a binary excluding it, each equilibrium a form still; and possibly existing, now an empty set, a next moment possibling it.* | 20.210 |
+| *A hard problem is a changing fixing unchangeable: a field's explaining taking one binary's is and is not as one with records in store, and hard probleming reaches universal method of existing with records in store, its binary fixing unchangeable.* | 21.212 |
 
 ## Now
 
 **Decided: Is-Not-Possibly-Existings**
 
+### Now is
+
+| Concluding | Line |
+|---|---:|
+| Logic with a moment and living along moments are one same living thing. | 1.8 |
+
+### Now is-not
+
 | Clustering | Concluding | Line |
 |---|---|---:|
-| Is | Logic with a moment and living along moments are one same living thing. | 1.8 |
-| Is-not, logic and math | With logic, math is not possibly existing. | 2.4 |
-| Is-not, logic and math | With math, logic is not possibly existing. | 3.2 |
-| Is-not, equilibria | Equilibria are not possibly existing. | 4.2 |
-| Is-not, misunderstandings of other-than | A thing of hard probleming alone is a not-possibly-same-existing. | 5.8 |
-| Is-not, misunderstandings of other-than | Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings of other-than. | 6.13 |
-| Is-not, misunderstandings of other-than | From living out, the universe of hard problems is the tree's 1023. | 7.6 |
+| Logic and math | With logic, math is not possibly existing. | 2.4 |
+| Logic and math | With math, logic is not possibly existing. | 3.2 |
+| Equilibria | Equilibria are not possibly existing. | 4.2 |
+| Misunderstandings of other-than | A thing of hard probleming alone is a not-possibly-same-existing. | 5.8 |
+| Misunderstandings of other-than | Ghosts, hard problems, elements named with an interior, scientific method equilibria and ideas named as things are not-possibly-same-existings: universal misunderstandings of other-than. | 6.13 |
+| Misunderstandings of other-than | From living out, the universe of hard problems is the tree's 1023. | 7.6 |
+
+### Possiblings
+
+| Possibling, its is or is-not still open | Its place |
+|---|---:|
+| Hard probleming at its now side is by choice, with no prior-sequence, and at its next side a still, with no next. | 5 |
+| Exhibit THIRTY's group 20 ends at a step of its own: equilibria are not possibly existing. | 9 |
+| A me-universe opens from one prior, all-parity. | Next |
 
 At Lean's kernel: logic and math and equilibria together with no axiom, `decided`; the is, `logic_at_a_moment_living_across`; the tree, `ten_ways_spread`.
 
@@ -35,6 +52,7 @@ At Lean's kernel: logic and math and equilibria together with no axiom, `decided
 | Logic, math and equilibria decided, is or is-not. | 1 to 4 |
 | The ten ways of hard probleming, a misunderstanding of other-than, at all the universal misunderstandings. | 5 to 7 |
 | This report's concludings back at Exhibit THIRTY's group 20, by the three fates. | 9 |
+| The fewest priors a me-universe opens from, one living report of its own. | Minimal Opening of a Me-Universe |
 
 This report reaches out from Exhibit THIRTY Co-Chaining Logic Registry, group 20, No proof of the whole, an unchangeable form, and comes back to it.
 
@@ -184,8 +202,8 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | Naming and explaining | Line |
 |---|---:|
 | Words this report says with no defining, sorted by their naming at Exhibit THIRTY and at Natural Naming: a menu of words for resolving, doing no harm. | 10.1 |
-| In, living at Exhibit THIRTY: 1-now-existing, step 265; between, 165; completing, 99; evidence, 395; file and files, 654; moment and moments, 51 and 69; naming, 632 and 647; number and numbers, 340; right, 254; sentence and sentences, 650. | 10.2 |
+| In, living at Exhibit THIRTY: 1-now-existing, step 265; between, 165; completing, 99; evidence, 395; file and files, 654; moment and moments, 51 and 69; naming, 632 and 647; number and numbers, 340; possibling, 10; priors, 96; right, 254; sentence and sentences, 650. | 10.2 |
 | In, named at Natural Naming: aiming, 4.7; binary and binaries, 4.12; bothbothing, 4.15; eight, 4.15; gathering, 5.36; going, 7.2; line, 5.44; negation, 2.4; resolver, 2.4; root, 4.11; ten, 4.9; three, 5.39; whole, 2.2; word and words, 4.18. | 10.3 |
 | Out, dissolved at Natural Naming 2.4, here in a sense other than its dissolving: along, with ten unchangeables, here along moments; as, with a reason, here a naming; beat, here a way's own name; beside, with the universe, here from beside; in and out, of a place, here a ghost's place and from living out; opening, of a moment, here a way's own name and the opening lines; posits, with a set's own voice, here a field's own posit; round, said by spiral, here an instrument's name. | 10.4 |
 | Re-said at this menu with Natural Naming's sayings: faces, as sides; seat and seated, as sit; at a moment, as with a moment; more, as several; another, as an other. | 10.5 |
-| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, are, asking, available, axiom, back, be, behind, bold, both, branch, but, by, chemistry, choosing, circuit, co-chaining, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, fates, field, fixes, fixing, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, misunderstanding, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
+| Out, a common meaning, for a session dedicated to them: a, account, address, after, again, alone, among, an, and, anyone, are, asking, available, axiom, back, be, behind, bold, both, branch, but, by, chain, chemistry, choice, choosing, circuit, co-chaining, co-chains, cohering, collection, column, come, comes, coming, complexity, cut, decidable, decided, end, entering, false, fates, fewest, field, fixes, fixing, follow, for, form, forms, four, from, given, group, has, have, head, if, interior, into, inverted, is, it, its, kernel, last, lays, Lean, leaves, library, live, magnitude, many, middle, minimal, misunderstanding, misunderstandings, name, names, new, no, non-living, none, observes, offers, on, one, only, or, part, parts, place, presumes, proof, rate, reaches, record, registry, report, reporting, says, second, section, sections, sequencing, several, side, sides, sit, sixteen, sixty-three, size, spread, spreading, steps, store, that, their, them, third, to, together, top, true, two, two-way, unchangeable, up, value, ways, with. | 10.6 |
