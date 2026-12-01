@@ -1,13 +1,17 @@
 """No ingressing past the agreed priors: a report's words used without defining, all among the agreed prior words at its top.
 
-python3 -I no_ingressing_past_the_agreed_priors.py REPORT [THIRTY]
+python3 -I no_ingressing_past_the_agreed_priors.py REPORT [THIRTY] [--open WORD,WORD] [--common WORD,WORD]
 
 A report's top carries three lists:
 
   *Agreed prior words:* the words the report uses without defining, agreed.
   *Agreed prior sentences:* Exhibit THIRTY's sentences for its linked words,
   word for word in plain italics, a table of Concluding and Line.
-  *Open priors:* none.
+  *Open priors:* the terms not yet cohering, placed with their lines, or none.
+
+With --open and --common, the carrier's own choices at the rigorizer's walk
+are the instrument's too: a word named with --open is placed among the open
+priors, and a word named with --common is agreed in its common meaning.
 
 The three lists' names are in italics, as names; a bold name is read too.
 
@@ -22,8 +26,8 @@ into a living file, and pattern matching is their discovering.
 With no list at the top and THIRTY given, the instrument prints the three lists
 to place there: the linked words and the words in their common meaning agreed,
 the linked words' sentences, and the open words. Given the set's root alone, or
-nothing, it goes through the report on prime numberings' living team object at
-v413bothbothing's folder, if its walk and THIRTY are at hand.
+nothing, it walks the team's object at v413bothbothing's folder, Logic and Math
+Are Living Now in the Primes, with its walk and THIRTY at hand.
 It opens its files and writes no file.
 """
 import glob
@@ -45,13 +49,31 @@ def the_walk(root):
     return mod
 
 
-def places():
-    if len(sys.argv) >= 2 and sys.argv[1].endswith('.md'):
-        report = sys.argv[1]
-        thirty = sys.argv[2] if len(sys.argv) >= 3 else None
+def choices(argv):
+    args, opened, commoned = [], set(), set()
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        name, _, value = a.partition('=')
+        if name in ('--open', '--common'):
+            if not value and i + 1 < len(argv):
+                i += 1
+                value = argv[i]
+            words = {w.strip().lower() for w in value.split(',') if w.strip()}
+            (opened if name == '--open' else commoned).update(words)
+        else:
+            args.append(a)
+        i += 1
+    return args, opened, commoned
+
+
+def places(args):
+    if len(args) >= 1 and args[0].endswith('.md'):
+        report = args[0]
+        thirty = args[1] if len(args) >= 2 else None
         root = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
         return root, report, thirty
-    root = os.path.abspath(sys.argv[1]) if len(sys.argv) == 2 else os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+    root = os.path.abspath(args[0]) if len(args) == 1 else os.path.abspath(os.path.join(HERE, '..', '..', '..'))
     found = sorted(glob.glob(os.path.join(root, 'incoming', 'v413bothbothing', 'Logic_and_Math_Are_Living_Now_in_the_Primes*.md')))
     thirty = sorted(glob.glob(os.path.join(root, 'Exhibit_THIRTY_Co-Chaining_Logic_Registry_*.md')))
     return root, (found[-1] if found else None), (thirty[-1] if thirty else None)
@@ -65,7 +87,8 @@ def agreed_words(text):
 
 
 def main():
-    root, report, thirty = places()
+    args, opened, commoned = choices(sys.argv[1:])
+    root, report, thirty = places(args)
     mod = the_walk(root)
     if report is None or mod is None or not os.path.exists(report):
         print('asks its places: a report, its walk at v413bothbothing\'s instruments, and Exhibit THIRTY')
@@ -95,7 +118,7 @@ def main():
     if not thirty:
         print('no list at its top, and no Exhibit THIRTY given to make one')
         return
-    link, open_, common, both = mod.pass_at_thirty(priors, groups, namings, thirty, set())
+    link, open_, common, both = mod.pass_at_thirty(priors, groups, namings, thirty, opened, commoned)
     words = sorted(set(link) | set(common))
     print()
     print('*Agreed prior words:* ' + ', '.join(words) + '.')
