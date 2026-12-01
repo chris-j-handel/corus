@@ -31,9 +31,9 @@ Living Report on Aiming and Supporting Explorer Teams
 | 5. An explorer works from the next version, and the public has the now version. | 2.2 |
 | 6. A sentence bothboth resolves directly into the next version. | 2.6 |
 | 7. No living file is live with a new version while method is worked. | 2.9 |
-| 8. A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | 5.12 |
+| 8. A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | 5.13 |
 | 9. All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.8 |
-| 10. Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY. | 11.11 |
+| 10. Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY. | 11.14 |
 
 **Next · Aimings**
 
@@ -43,6 +43,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | Exhibit TWENTY-FOUR's next version in the one pattern, a section at a pass. | 7 |
 | A partner's turn receives what is done, and questions whole on their own. | 5 |
 | The game rests at Exhibit FOURTEEN for a partner's launching word. | 10 |
+| A living report on prime numberings, the model of a next version's priors, a Lean exhibit attached. | 11 |
 
 Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, in its next version.
 
@@ -122,7 +123,8 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | A session's asking of the managing is answered ahead of its other work. | 4.15 |
 | One hand works at a thing, and a thing with no hand is said. | 4.16 |
 | Workspaces of one account differ in their tools, and a team spreads its proving to the sessions with the tool. | 4.17 |
-| **No doing waits for anyone.** | 4.18 |
+| A session **joining** receives the expedition's objects and methods: its row at the database of objects, the method reports, the set's instruments and the exchange. | 4.18 |
+| **No doing waits for anyone.** | 4.19 |
 
 ## 5 · The reply to a partner
 
@@ -139,7 +141,8 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | A doing here has its undoing: a session does, and says what is done. | 5.9 |
 | A partner's words are re-said in natural naming, and not quoted. | 5.10 |
 | A question to a partner carries all it asks, whole for a fresh reader: its thing, its place and a suggesting. | 5.11 |
-| **A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own.** | 5.12 |
+| An **ask** brought to a partner says why his word alone is needed, and an ask with no such why is for the sessions' bothbothing, ahead of him. | 5.12 |
+| **A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own.** | 5.13 |
 
 ## 6 · Words
 
@@ -180,6 +183,7 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | **Working**: it works at its aiming in its own folder, its notes offered into the next version's gathering files. | 8.5 |
 | **Winding down**: it closes by the closing patterns, whole with no value in the session alone. | 8.6 |
 | **Handing on**: a managing session hands the managing to its next, a step a line. | 8.7 |
+| **A session's six steps carry it from a partner's launching word to its handing on.** | 8.8 |
 
 ## 9 · Floating methods
 
@@ -214,7 +218,10 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | Exhibit THIRTY is the source of all priors: at all living files, all living reports and all the set's other files. | 11.8 |
 | A prior carries its **aiming number**, its part and step at Exhibit THIRTY, as 4.53. | 11.9 |
 | A file's top has three parts: its **prior**, from Exhibit THIRTY with aiming numbers; its **now**, its decided concludings; and its **next**, its aimings and living reports. | 11.10 |
-| **Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY.** | 11.11 |
+| A file's **now** is in three: now is, now is-not, and possiblings, its lines whose is or is-not is still open. | 11.11 |
+| A living report can open from **other priors**, and anyone can follow its chain back to Exhibit THIRTY. | 11.12 |
+| A living report on **prime numberings** is the model of a next version's priors: the field's math-science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
+| **Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY.** | 11.14 |
 
 ## Appendix · Common-meaning words
 
