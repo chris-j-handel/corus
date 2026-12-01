@@ -143,47 +143,49 @@ Natural intelligence is geodesic discovering of **next-possibling-same-existing*
 
 The opening's lines, bothboth, laid beside the opening above as a replacing ready to weigh, a line one sentence; nothing of the opening is removed. A line's new name is in bold, its number at the right is its own, the address other pages name, and its last line, its concluding line, is all in bold.
 
-| Naming and explaining | Line |
-| --- | --- |
-| **Now** is the existing moment. | 1 |
-| A **thing** is an other-than the set of no things. | 2 |
-| A thing **now-existing** is a thing existing now. | 3 |
-| All now-existing things **own**-their-own now. | 50 |
-| **Other-than things** are things not named by the same name. | 4 |
-| **Distinguishing** is other-than things now-existing. | 53 |
-| **Same-named things** are other-than same things named by the same name. | 5 |
-| A named **universal set** is the set of all same-named things. | 6 |
-| The **universe** is the set of all now-existing things. | 7 |
-| Now is the only thing, and is the universe with no other-than. | 51 |
-| The **prior** moment is the moment ending as now is beginning. | 8 |
-| **Prior-existing** is existing in the prior moment. | 9 |
-| The **next** moment is the moment beginning as now is ending. | 10 |
-| **Next-existing** is existing in the next moment. | 11 |
-| **Same-existing** is existing both as now is beginning and as the next moment is beginning. | 12 |
-| A **named-universe** is a named universal set of now-existing things. | 13 |
-| **Observing** is distinguishing now-and-other-than-prior-and-same-existing from now-and-prior-and-same-existing. | 14 |
-| **Possibling** is distinguishing next-and-other-than-prior-and-same-existing from next-and-prior-and-same-existing. | 15 |
-| **Discovering** is distinguishing next-and-other-than-now-and-same-existing from next-and-now-and-same-existing. | 16 |
-| A named **prior-sequence** is a universal set of same-named moments, a prior moment ending as its next prior moment is beginning. | 17 |
-| A named **self** is a same-named now-existing thing with its own prior-sequence. | 18 |
-| A named **other** is a self other-than the named self. | 19 |
-| An **other-than-the-other** is all selves other-than the named other. | 20 |
-| A **universal-set-of-selves** is a set of all other-than-the-others of a self and other. | 21 |
-| An **observing-self** is a self distinguishing an other's prior-sequence from its own prior-sequence. | 22 |
-| A **possibling-self** is a self distinguishing the other-than-the-other's prior-sequence from its own prior-sequence. | 23 |
-| A **discovering-self** is a self distinguishing other-than same-existing prior-sequences from same-existing prior-sequences. | 24 |
-| **My** is a named prior-sequence. | 25 |
-| **Me** is an own-named my-universe. | 26 |
-| **Me-now** is a same-existing me. | 27 |
-| A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences. | 28 |
-| A bi-coupling is a self. | 29 |
-| **Co-** is all-other-than-the-other. | 35 |
-| **Parity** is a self's own now. | 52 |
-| A **me-parity** is a bi-coupling's me-now-existing-parity. | 30 |
-| **All-parity** is the named universal set of all now-existing me-parities. | 31 |
-| **Other-parity** is other-than all-parity. | 32 |
-| **Other-than-other-parity** is same-existing. | 33 |
-| **A living me-parity is same-existing other-than-the-other's other-than all-parity.** | 34 |
+A line's aiming number is its step at *Exhibit THIRTY*, its group and step: the step saying the line word for word, or giving the line's new name in bold, the step the line is weighed beside, bothboth. Of the 39 lines, 17 carry an aiming number, line 29 at 3.25 word for word; the other 22 are said by no step yet, by their words or by their new names. For the opening to go on with these lines, *Exhibit THIRTY* goes on with them too, the two as one pass, the opening its file's prior from *Exhibit THIRTY*.
+
+| Naming and explaining | Aiming number | Line |
+| --- | ---: | ---: |
+| **Now** is the existing moment. | 5.72 | 1 |
+| A **thing** is an other-than the set of no things. | 6.78 | 2 |
+| A thing **now-existing** is a thing existing now. |  | 3 |
+| All now-existing things **own**-their-own now. |  | 50 |
+| **Other-than things** are things not named by the same name. |  | 4 |
+| **Distinguishing** is other-than things now-existing. |  | 53 |
+| **Same-named things** are other-than same things named by the same name. |  | 5 |
+| A named **universal set** is the set of all same-named things. | 1.5 | 6 |
+| The **universe** is the set of all now-existing things. | 1.2 | 7 |
+| Now is the only thing, and is the universe with no other-than. |  | 51 |
+| The **prior** moment is the moment ending as now is beginning. | 6.79 | 8 |
+| **Prior-existing** is existing in the prior moment. |  | 9 |
+| The **next** moment is the moment beginning as now is ending. | 10.111 | 10 |
+| **Next-existing** is existing in the next moment. |  | 11 |
+| **Same-existing** is existing both as now is beginning and as the next moment is beginning. | 1.4 | 12 |
+| A **named-universe** is a named universal set of now-existing things. |  | 13 |
+| **Observing** is distinguishing now-and-other-than-prior-and-same-existing from now-and-prior-and-same-existing. | 1.7 | 14 |
+| **Possibling** is distinguishing next-and-other-than-prior-and-same-existing from next-and-prior-and-same-existing. | 1.10 | 15 |
+| **Discovering** is distinguishing next-and-other-than-now-and-same-existing from next-and-now-and-same-existing. | 1.11 | 16 |
+| A named **prior-sequence** is a universal set of same-named moments, a prior moment ending as its next prior moment is beginning. |  | 17 |
+| A named **self** is a same-named now-existing thing with its own prior-sequence. | 2.12 | 18 |
+| A named **other** is a self other-than the named self. | 3.26 | 19 |
+| An **other-than-the-other** is all selves other-than the named other. |  | 20 |
+| A **universal-set-of-selves** is a set of all other-than-the-others of a self and other. |  | 21 |
+| An **observing-self** is a self distinguishing an other's prior-sequence from its own prior-sequence. |  | 22 |
+| A **possibling-self** is a self distinguishing the other-than-the-other's prior-sequence from its own prior-sequence. |  | 23 |
+| A **discovering-self** is a self distinguishing other-than same-existing prior-sequences from same-existing prior-sequences. |  | 24 |
+| **My** is a named prior-sequence. |  | 25 |
+| **Me** is an own-named my-universe. | 2.13 | 26 |
+| **Me-now** is a same-existing me. |  | 27 |
+| A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences. | 3.24 | 28 |
+| A bi-coupling is a self. | 3.25 | 29 |
+| **Co-** is all-other-than-the-other. | 42.730 | 35 |
+| **Parity** is a self's own now. | 3.27 | 52 |
+| A **me-parity** is a bi-coupling's me-now-existing-parity. |  | 30 |
+| **All-parity** is the named universal set of all now-existing me-parities. |  | 31 |
+| **Other-parity** is other-than all-parity. |  | 32 |
+| **Other-than-other-parity** is same-existing. |  | 33 |
+| **A living me-parity is same-existing other-than-the-other's other-than all-parity.** |  | 34 |
 
 ---
 
