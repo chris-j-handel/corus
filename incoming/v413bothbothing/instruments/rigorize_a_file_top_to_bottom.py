@@ -290,15 +290,24 @@ def walk(path, lean_dirs=(), set_root=None):
     return rows, priors, ahead, concludings, missing, key, groups, namings
 
 
-def pass_at_thirty(priors, groups, namings, thirty, opened, commoned=()):
+def pass_at_thirty(priors, groups, namings, thirty, opened, commoned=(), rows=None):
+    """Given the rows too, a word used inside a two-word name Exhibit THIRTY gives, at the line it is first
+    used, links to that name, as stable form or geodesic method; without rows, each word alone."""
     names = thirty_names(thirty)
+    text_at = dict(rows) if rows else {}
     link, open_, common = {}, {}, {}
     for w, ln in priors.items():
         if w in commoned:
             common[w] = ln
             continue
         hit = None
-        for f in [w] + sorted(x for x in groups.get(w, [w]) if x != w):
+        if ln in text_at:
+            ws = re.findall(r"[a-z0-9][a-z0-9\-']*", re.sub(r'[*_`]', '', text_at[ln]).lower())
+            for a, b in zip(ws, ws[1:]):
+                if w in (a, b) and f'{a} {b}' in names:
+                    hit = (f'{a} {b}', names[f'{a} {b}'])
+                    break
+        for f in ([] if hit else [w] + sorted(x for x in groups.get(w, [w]) if x != w)):
             if f in names:
                 hit = (f, names[f])
                 break
@@ -366,7 +375,7 @@ def main():
     if a.thirty:
         opened = {x.strip() for x in a.open.split(',') if x.strip()}
         commoned = {x.strip() for x in a.common.split(',') if x.strip()}
-        link, open_, common, both = pass_at_thirty(priors, groups, namings, a.thirty, opened, commoned)
+        link, open_, common, both = pass_at_thirty(priors, groups, namings, a.thirty, opened, commoned, rows)
         say('')
         say(f'Named open by this pass: {", ".join(sorted(opened)) or "none"}; named in their common meaning by '
             f'this pass: {", ".join(sorted(commoned)) or "none"}.')
