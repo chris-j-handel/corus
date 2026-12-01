@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 17:26, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 17:28, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
 
 # Universal Method of Logic and Math co-existing
 
@@ -109,6 +109,10 @@ Math is other-than logic, and logic is other-than math, both provable: **two dif
 In **living intelligence**, math and logic are co-existing: a living me-parity, by turn-taking into betweens.
 
 Co-existing, math and logic stay other-than the other: **logical competencies** staying other-than-the-other with **mathematical moralities**.
+
+Math is the observer of **bi-moralities**.
+
+Logic is the observer of **co-competencies**.
 
 Staying other-than-the-other, by turns, is the **geodesic discovering method**.
 
