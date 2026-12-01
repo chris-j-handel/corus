@@ -1,6 +1,6 @@
-## **Logic and Math Are the Same Thing**
+## **Logic and Math Are Now in the Primes**
 
-## Living Report to Science
+## Living Report to Science and Technology
 
 ## Priors
 

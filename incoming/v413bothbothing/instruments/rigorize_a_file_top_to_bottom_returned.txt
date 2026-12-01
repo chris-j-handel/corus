@@ -1,6 +1,6 @@
-python3 -I incoming/v413bothbothing/instruments/rigorize_a_file_top_to_bottom.py incoming/v413bothbothing/Logic_and_Math_Are_the_Same_Thing_Living_Report_to_Science.md --lean-dir incoming/v413bothbothing/instruments --set . --thirty <Exhibit THIRTY at the next version, 85eea8c14> --open bothbothing --common goes,round,time,along
+python3 -I incoming/v413bothbothing/instruments/rigorize_a_file_top_to_bottom.py incoming/v413bothbothing/Logic_and_Math_Are_Now_in_the_Primes_Living_Report_to_Science_and_Technology.md --lean-dir incoming/v413bothbothing/instruments --set . --thirty <Exhibit THIRTY at the next version, 85eea8c14> --open bothbothing --common goes,round,time,along
 
-The rigorizer at Logic_and_Math_Are_the_Same_Thing_Living_Report_to_Science.md, top to bottom: 192 lines.
+The rigorizer at Logic_and_Math_Are_Now_in_the_Primes_Living_Report_to_Science_and_Technology.md, top to bottom: 192 lines.
 
 Priors, the words used without defining: 122.
 
