@@ -10,7 +10,17 @@ Leading the expedition is aiming its explorer teams and supporting them, and thi
 
 The living files are the natural intelligence. A living report is of the natural network, its method of collective intelligence discovering and reporting: this report gathers method, and the living files carry the intelligence the method discovers.
 
-A learning joins here for the value it carries for a next leading, doing no harm, with no name of its source. Its open places are at its end, for a partner's choosing.
+A learning joins here for the value it carries for a next leading, doing no harm, with no name of its source. What the leading values most and cannot yet resolve is at its end, with its suggestings.
+
+## Its home, out and back
+
+This report reaches out from *Exhibit TWENTY-FOUR Geodesic Improving Method*, part ONE, section 1.4, at its sentence of a visiting report naming its section, and comes back to it.
+
+A living report reaches out from a named part and section of one living file, and comes back to it. Out, it carries its section's frontier, less resolved: its explorings, concerns and opportunities, its more and less developed understandings. Back, its values reach its section's gathering-value by the three fates, and enter the living file with that file's own motion.
+
+A living report with no session carrying it is dormant: whole at its section, open to a session passing through for co-chaining, naming or illustrating.
+
+A living report names its part and section, its one index. No table and no report is made of living reports: the work is passes doing no harm across the living files and their reports, cohering.
 
 ## 1 · Aiming
 
@@ -28,13 +38,19 @@ A side path is wrapped into droplets for the gathering files, and the session re
 
 ## 2 · Supporting explorer teams
 
-The managing is a session supporting all the other sessions, at a turn about twenty minutes long while they are active. At its turn it looks at all their lines at the exchange, has their offers gone through apart, brings in the offers found clean, renews the managing table, and posts one line.
+The managing is a session supporting all the other sessions, by a pass about twenty minutes long while they are active.
+
+1. **Offers.** New offers are gone through apart; a clean offer, its head fifteen minutes old and unchanged, is brought in; a finding is said once at the exchange, with its place.
+2. **One pass.** One living report of the team, the one with the newest comments and suggestings, has them carried into its text, word-checked, and its tie to its section looked at.
+3. **A partner's words.** A partner's newest words reach the sessions, re-said in the managing's words.
+4. **One line.** One line at the exchange says what came in, what was carried, and what is next.
+5. **The next pass.** The next pass is set: twenty minutes on while the sessions are active, longer while they are quiet.
 
 An offer is gone through apart by a hand other than its writer's, for a public reader, doing no harm. A thing found is said once and plainly, with its place.
 
 An offer is brought in at the managing's next turn, its head fifteen minutes old at least and unchanged from its going through. A fresh offer waits a turn: an offer brought in seconds ahead of a partner's word withdrawing it taught this. The managing's own offers wait for a second hand from a session other than their writer.
 
-The managing table is a partner's window on the expedition: the sessions, their lines, the plan, and the cells open for a partner's suggesting. The managing renews it at its turns.
+The managing table is dormant: what it carried lives on in the living reports at their sections, in the gathering-values, and at the exchange, and no pass renews it.
 
 At the exchange, a session's line says what is working, stalling, breaking and restoring, and thanks the prior that freed it. Appreciations from explorer to explorer, in the transcripts, are a reputation: a portfolio of domains of interest.
 
@@ -54,15 +70,15 @@ A reply headed by its report's title in bold, with its subtitle under it in simi
 
 Structured rules of replying turned contorted and were dropped; plain words carried.
 
-A session choosing the biggest opportunity for a partner's suggesting did not carry: the choosing is a partner's. The dead ends, the places of the most needed resolving, set out for his choosing, carried better; as a report's numbered open places they are in stable form, improvable by co-chaining.
+Dead ends set out with no suggesting were agony for a partner: a session knows much, and says what it knows.
 
-At one session, one proposal at the hardest place, ending with is or is not, drew a partner's settling in one word.
+A reply says plainly what is done, and then the few things the session most values and cannot yet resolve, with a suggesting at all of them.
 
 A partner's words are re-said in a session's words, and not quoted.
 
-A reply's account of the managing's doing, its offers, heads and revisions, is also in the managing table, a partner's window.
+No doing here is irreversible: a session does the thing, and tells what is done.
 
-The ordering of a reply is not yet a good method from a partner's side: it is open place 1, at the end.
+A reply's account of the managing's own doing is one line at most.
 
 ## 4 · Words
 
@@ -101,14 +117,12 @@ A method found at one session is offered to all the sessions at the exchange, an
 
 A learning here is a candidate, open for breaking, until a partner's word.
 
-## Open places
+## Valued, and not yet resolved
 
-1. **The ordering of a reply.** From a partner's side it is not yet a good method: what he sees on arriving at a session, and in what order.
-2. **Two reports at a reply's head.** A session carrying two living reports has one head for its reply: which title heads it.
-3. **A proposal, or the dead ends.** One proposal at the hardest place, ending with is or is not, drew a one-word settling at one session; the dead ends set out for a partner's choosing carried at others. Which carries at which turn is open.
-4. **Tools differing between workspaces.** Workspaces of one account reach different tools: how a team is led around it.
-5. **Method and intelligence.** A learning of method that is also a sentence of a living file: whether a living report or a living file's gathering carries it.
-6. **The game and its leading.** The live expedition game is the expedition's user interface, and leading is its method: whether the two reports co-chain as one, or float as two.
+1. **Proving at Lean's kernel from this workspace.** The network refuses the toolchain's host here. Suggested: the sessions with Lean carry the proving and this session words it, or the host is allowed in the network settings.
+2. **A second hand for the managing's own offers.** They wait an hour and more. Suggested: a waiting offer is asked of one named session at its next line.
+3. **The game, dormant.** Its rich explaining waits at *Exhibit FOURTEEN Natural Destinies*, its imaginable extensions, with the discovery economy. Suggested: a session launched onto it, its section named in its launching word.
+4. **The team's living reports and their sections.** A report not yet naming its part and section has no index. Suggested: a session names its report's part and section at its next line, and the bundled sheet dissolves.
 
 ## Common-meaning words
 
