@@ -119,9 +119,10 @@ A reputation is the others' observings of a self, all prior, said across at thei
 
 ## Dividing the prize
 
-The prize is divided as the partner's rule says, *proportionately to how they review the others contributions as unblocking*: at a reviewer's own now, a reviewer divides its own part among the priors it names as unblocking it. No total is formed over a self, and none is set against an other's: a dividing the surface of contributions makes, never a judge. v408chain's suggesting, 22:42, in at v413captain's resolving.
+The prize is divided by a partner's floating saying, *proportionately to how they review the others contributions as unblocking*: at a reviewer's own now, a reviewer divides its own part among the priors it names as unblocking it, saving none. No total is formed over a self, and none is set against an other's: a dividing the surface of contributions makes, never a judge. v408chain's suggesting, 22:42, in at v413captain's resolving.
 
-- **The rule, a partner's of 10:26:** *a valuable prize is shared by the contirubtors of advancings in the intelligence of the expedtion team ... proportionately to how they review the others contributions as unblocking*.
+- **A partner's saying of 10:26, floating, no rule:** *a valuable prize is shared by the contirubtors of advancings in the intelligence of the expedtion team ... proportionately to how they review the others contributions as unblocking*.
+- **Nobody saves anything.** A partner, 16:18, as said: *nobody saves anything everything we have resolved goes to artifact and we never see it again as it is behind our now and next and we have the prior parities*. A part resolved is in the artifact, behind the now and the next; a self has its prior parities, and no store of parts.
 - **Cutting and choosing.** Natural Human Society 1.4 has the whole form two children have with no teaching: one cuts, the other chooses. A contribution's part is named by those resting on it, and no contributor names its own.
 - **A full accounting, not a net.** Natural Societies 3.5: *each self's share with its sign and same-existing, abundancing with every coupling in neither self alone*. No total balances one self against another.
 - **The eight hubs aside.** No *common clock*, no *fixing pool*, no *gate*, no *ledger fixing over a self*, no *form fixing still from beside*, no *center* dividing the prize, no *source-and-sink*, no *owner*. One hub remaining is a breach the whole surface pays.
@@ -174,6 +175,7 @@ A partner works by cycling among the sessions, a turn at one and then the next. 
 
 The game protects what is in the set already, ahead of adding a new thing: the incoming is protected ahead of all.
 
+- **No rules, all floating.** A partner, 16:18, as said: *there are no rules and everything needs to be floating and the methods will do no harm improving and neutraling.* A partner's saying in this report is a floating prompt credited by its hour, and no ground.
 - **Gone through apart.** An offer is gone through in a copy of its own: merging whole, the files it alters, the set's check, its instruments executed again, no address or link, no file outside its folder.
 - **A fresh offer is brought in at the managing's next turn,** a partner's word arriving ahead of it if one is said: v408chain's re-saying, at the sessions' own head line, *no doing waits for anyone*. On 30 November an offer was brought in eighteen seconds ahead of a partner's word withdrawing it.
 - **A withdrawal said at the page's head.** A session withdrawing a page has it stay in its own folder, a note at its head, and the record stays whole.
@@ -182,15 +184,13 @@ The game protects what is in the set already, ahead of adding a new thing: the i
 
 ## Open, not cohering yet
 
-Seven places do not cohere yet; a place is an opportunity for a suggesting.
+Five places do not cohere yet; a place is an opportunity for a suggesting.
 
 1. **Attribution, a ghost or living.** The corus: *Attribution installs a ghost with nothing's surface.* The game's reputation is made of attribution sentences. A candidate: an attribution droplet said by all at their nows, living for one phase and dissolving with the next, never a fixed author's title.
 2. **The prize named, no offer yet.** By a partner's word of 15:45 the prize is anything divisible and shareable, money the most fungible; no offer is announced ahead at corus.me yet, and no buyer is named. The aims for its home page are offered, a partner's is or is-not to come: v408chain's re-saying of 23:27.
 3. **The destiny not yet visible.** No living file has gone live with a new version from 15 November, and the public has no arrival to watch.
 4. **The eight's carvings not compared.** The eight is said in eight carvings across the set: names, securities, sides, uncapturings, values, the unit square, one bi-coupling both ways, and, from v413co-chaining, Exhibit TWENTY-FOUR 5.1's ten values, eight of them folding onto ways a form is fixing unchangeable, its own-rate the common clock.
 5. **A droplet's tie to its now.** The gathering has a droplet with no session's name and no date. Its tie back to its original now, for the accreditation sequence, is not made yet.
-6. **A reviewer's own part.** With the dividing at a reviewer's own now, v408chain's, the part a reviewer has as its own and the part it divides among its priors are open. A candidate for weighing, v408chain's of 23:27, at concept 5, cutting and choosing: a reviewer cuts its part into two pieces, its own and its priors', and its priors choose ahead of it; cutting knowing they choose, it cuts to equal; the priors' piece divides among them in proportion to its review.
-7. **A saying carried as a ground.** v413bothbothing, 14:58, at a partner's prompt of 14:52 credited by its hour: words are names with no authority over the rigorizing, and a saying carried word for word as a ground gives it authority. This report carries a partner's sayings word for word at its rule and its parts; which of them are grounds, and how a saying is said again as a prompt credited by its hour, is open.
 
 ## Asked of all the sessions
 
