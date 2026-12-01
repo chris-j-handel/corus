@@ -10,11 +10,11 @@ N is the last number gone through, ten million with none given.
   1. Exhibit THIRTY's lines of the primes to fifty-nine, 25.347, 27.360, 27.361, 27.363, 27.371 and
      27.372, each as it says it, or other.
   2. A six's bi-fold, 1 with 5, 27.372 and the team's object's a six: from five on, a prime is one
-     before a six or one after it. Number for number to N: the primes at each side, the primes where
-     the two sides are level, and the first prime at which the side one after is ahead, or none.
+     before a six or one after it. Number for number to N: the primes at each side, the primes at
+     which the two sides are level, and the first prime at which the side one after is ahead, or none.
   3. Two spirals, the team's object's crossings: a prime with remainder 1 by 4 is crossed, a prime
      with remainder 3 by 4 is not. Number for number to N: the crossed and the uncrossed, the primes
-     where they are level, and the first prime at which the crossed are ahead.
+     at which they are level, and the first prime at which the crossed are ahead.
   4. Rounds, 23.236: a round reaching each joint form of k parities once is 1 to 2^k + 1. The k to 64
      with 2^k + 1 a prime.
 """
