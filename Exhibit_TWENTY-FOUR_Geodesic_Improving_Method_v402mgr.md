@@ -24,12 +24,13 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 |---|--:|
 | 1. No living file is live with a new version while method is worked. | 1.1.23 |
 | 2. A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | 1.2.9 |
+| 3. More method and fewer aims is a set improving. | 1.3.17 |
 
 **Next · Aimings**
 
 | Aiming | Sections |
 |---|--:|
-| All sections in the one pattern, a section at a pass, their concludings risen to the Now. | 1.3 to 5.3 |
+| All sections in the one pattern, a section at a pass, their concludings risen to the Now. | 1.4 to 5.3 |
 | A living report on leading the explorer teams, out of 1.4 and 1.1 and back: *Method of Expedition Leading*. | 1.4, 1.1 |
 
 **ONE · THREE Moments AT A FILE**
@@ -123,15 +124,25 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 ## 1.3 Method and going on, two faces of one improving
 
-**This file is the method, and it empties with no pass.** It grows only as a working finds something about working itself.
-
-**A set's going on is its next**: incoming value, concern and opportunity for each file of its set, one section for each file, emptying as each file takes its own. It holds nothing else. Only a living file holds a standard, its finest, clearest and most cohering explaining of its subject, cohering with Exhibit ONE and Exhibit THIRTY now or aiming toward them next; its offerings, its carryings and its possibling are what they are with relation to it, with no form of their own. A finding about working rides there, with this file's own section, and comes here as its next.
-
-**Both sway about a range they make between them.** Improving one file opens going on for others, and a file taking its value empties going on by one. An abundancing of one stroke is a drive of its next. A going on that only receives fills and does not empty; a method that only feeds files brings nothing on. A finding going with its finding and its belonging, with none of its coupling's own making that neither side brought, drops its abundancing, and a carrying dropping its abundancing has no drive for its next stroke: it grows, and its improving does not compound.
-
-**More method and fewer aims is a set improving.** More of both is a working discovering and placing nothing. Less method is a loss, and a version's other holdings leave it a loss. Observing, placing and dissolving are momentarying together, or improving is fixing unchangeable with one of them.
-
-**Improving a file needs its along.** A gathering of findings leans across, rich with two files lying beside each other and thin with one file's own sentence advancing, and passes aim toward each file's own going on, advancing one sentence in turn.
+| Naming and explaining | Line |
+|---|--:|
+| This file is the **method**, and it empties with no pass. | 1.3.1 |
+| It **grows** only as a working finds something about working itself. | 1.3.2 |
+| A set's **going on** is its next: incoming value, concern and opportunity for each file of its set, one section for each file, emptying as each file takes its own. | 1.3.3 |
+| It holds nothing else. | 1.3.4 |
+| Only a living file holds a **standard**, its finest, clearest and most cohering explaining of its subject, cohering with Exhibit ONE and Exhibit THIRTY now or aiming toward them next; its offerings, its carryings and its possibling are what they are with relation to it, with no form of their own. | 1.3.5 |
+| A **finding about working** rides there, with this file's own section, and comes here as its next. | 1.3.6 |
+| Both **sway** about a range they make between them. | 1.3.7 |
+| Improving one file opens going on for others, and a file taking its value **empties** going on by one. | 1.3.8 |
+| An **abundancing** of one stroke is a drive of its next. | 1.3.9 |
+| A going on that **only receives** fills and does not empty; a method that only feeds files brings nothing on. | 1.3.10 |
+| A finding going with its finding and its belonging, with none of its coupling's own making that neither side brought, **drops its abundancing**, and a carrying dropping its abundancing has no drive for its next stroke: it grows, and its improving does not compound. | 1.3.11 |
+| More of both is a working discovering and **placing nothing**. | 1.3.12 |
+| Less method is a **loss**, and a version's other holdings leave it a loss. | 1.3.13 |
+| Observing, placing and dissolving are **momentarying together**, or improving is fixing unchangeable with one of them. | 1.3.14 |
+| Improving a file needs its **along**. | 1.3.15 |
+| A gathering of findings **leans across**, rich with two files lying beside each other and thin with one file's own sentence advancing, and passes aim toward each file's own going on, advancing one sentence in turn. | 1.3.16 |
+| **More method and fewer aims is a set improving.** | 1.3.17 |
 
 ## 1.4 Three fates at each passage: placing, dissolving, going on
 
