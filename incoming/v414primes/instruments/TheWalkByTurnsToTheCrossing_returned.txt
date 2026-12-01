@@ -1,0 +1,4 @@
+lean TheWalkByTurnsToTheCrossing.lean   (Lean 4.33.1, no library)
+'the_walks_of_the_seven' does not depend on any axioms
+'the_walk_ends_at_the_crossing_below_500' does not depend on any axioms
+exit 0

@@ -1,0 +1,10 @@
+lean TwinPrimesWithAThirdNumber.lean   (Lean 4.33.1, no library)
+'past_three_neither_two_nor_three' depends on axioms: [propext, Quot.sound]
+'place_in_the_six' depends on axioms: [propext]
+'twins_past_three_are_around_a_six_s_0' depends on axioms: [propext, Quot.sound]
+'a_third_prime_after_twins' depends on axioms: [propext, Quot.sound]
+'a_third_prime_before_twins' depends on axioms: [propext, Quot.sound]
+'at_three_alone_a_third_at_four_by_six' depends on axioms: [propext, Quot.sound]
+'the_thirds_to_120_are_found' depends on axioms: [propext, Quot.sound]
+'twin_primes_with_a_third_number' depends on axioms: [propext, Quot.sound]
+exit 0

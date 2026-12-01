@@ -1,0 +1,2 @@
+leanchecker --fresh TheWalkByTurnsToTheCrossing   (Lean 4.33.1)
+exit 0
