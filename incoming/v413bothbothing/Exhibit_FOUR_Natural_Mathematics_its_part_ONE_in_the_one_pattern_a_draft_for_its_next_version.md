@@ -29,7 +29,7 @@
 
 ## Nexts
 
-### Logic and Math are one prior-now-next-and-same-existing thing
+### Logic and Math Are One Prior-Now-Next-and-Same-Existing Thing
 
 | Concluding | Line |
 |---|--:|

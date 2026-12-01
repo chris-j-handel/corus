@@ -102,8 +102,8 @@ python3 -I incoming/v413bothbothing/instruments/concluding_lines_risen_to_a_top_
      9: no concluding line all in bold
      10: no concluding line all in bold
 
-== incoming/v413bothbothing/Logic_and_Math_are_one_prior-now-next-and-same-existing_thing_Living_Report_to_Science.md
-   Logic and Math are one prior-now-next-and-same-existing thing: 9 sections in the pattern, 190 lines
+== incoming/v413bothbothing/Logic_and_Math_Are_One_Prior-Now-Next-and-Same-Existing_Thing_Living_Report_to_Science.md
+   Logic and Math Are One Prior-Now-Next-and-Same-Existing Thing: 9 sections in the pattern, 190 lines
 
 ## Nows
 
