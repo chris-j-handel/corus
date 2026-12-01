@@ -28,6 +28,7 @@ sys.dont_write_bytecode = True
 THIRTY = "Exhibit_THIRTY_Co-Chaining_Logic_Registry_v402mgr.md"
 NAMING = "Exhibit_TWENTY_Natural_Naming_v402mgr.md"
 HEAD = "## Appendix · Common-meaning words"
+HEAD_AT = re.compile(r"^## (?:[\w.]+ · )?Appendix · Common-meaning words.*$", re.M)
 STEP = re.compile(r"^(\d+)\.\s+(.*)$")
 PART = re.compile(r"^## (\d+\.\d+) ")
 ARTICLE = r"(?:(?:a|an|the|one|each)\s+)?"
@@ -112,10 +113,16 @@ def the_words(root, args):
     if "--words" in args:
         return [w.strip().lower() for w in args[args.index("--words") + 1].split(",") if w.strip()]
     page = open(os.path.join(root, args[1]), encoding="utf-8").read()
-    if HEAD not in page:
+    at = HEAD_AT.search(page)
+    if not at:
         sys.exit("no appendix of common-meaning words in " + args[1])
-    tail = [p for p in page.split(HEAD, 1)[1].split("\n\n") if p.strip()]
-    last = tail[-1].rsplit(":", 1)[-1]
+    tail = [p for p in page[at.end():].split("\n\n") if p.strip()]
+    last = tail[-1]
+    if last.lstrip().startswith("|"):
+        rows = [r.strip() for r in last.strip().split("\n")
+                if r.strip().startswith("|") and not re.match(r"^\|\s*:?-", r.strip())]
+        last = rows[-1].strip("|").split("|")[0]
+    last = last.rsplit(":", 1)[-1]
     return [w.strip(" .\n").lower() for w in last.split(",") if w.strip(" .\n")]
 
 
