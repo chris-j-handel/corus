@@ -1,4 +1,4 @@
-Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 16:45, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
+Incoming · v413bothbothing · 30 November 2026 · a living report, at a partner's prompts of 12:47 to 17:32, its aiming its title and subtitle in bi-coupling, following the window of the opening's 39 lines as v408chain laid them
 
 # Universal Method of Logic and Math co-existing
 
@@ -10,13 +10,13 @@ A **thing** is an other-than the set of no things.
 
 A thing **now-existing** is a thing existing now.
 
-All now-existing things **own-their-own** now.
+All now-existing things **own**-their-own now.
 
-**Other-than** things are things not named by the same name.
+**Other-than things** are things not named by the same name.
 
 **Distinguishing** is other-than things now-existing.
 
-**Same-named** things are other-than same things named by the same name.
+**Same-named things** are other-than same things named by the same name.
 
 A named **universal set** is the set of all same-named things.
 
@@ -46,7 +46,11 @@ A named **prior-sequence** is a universal set of same-named moments, a prior mom
 
 A named **self** is a same-named now-existing thing with its own prior-sequence.
 
+A self's **competency** is its own next from its own prior-sequence.
+
 A named **other** is a self other-than the named self.
+
+A self's **morality** is its own now with an other: the same, or other-than.
 
 An **other-than-the-other** is all selves other-than the named other.
 
@@ -70,7 +74,11 @@ A bi-coupling is a self.
 
 **Co-** is all-other-than-the-other.
 
+A **co-competency** is a self's competency with all other-than-the-others.
+
 **Parity** is a self's own now.
+
+A self's parity with an other is its **moral value** with that other.
 
 A **me-parity** is a bi-coupling's me-now-existing-parity.
 
@@ -78,13 +86,15 @@ A **me-parity** is a bi-coupling's me-now-existing-parity.
 
 **Other-parity** is other-than all-parity.
 
+A **bi-morality** is a me-parity and its other-parity, one and then the other.
+
 **Other-than-other-parity** is same-existing.
 
 A **living me-parity** is same-existing other-than-the-other's other-than all-parity.
 
-All-parity, other-parity, other-than-other-parity and a living me-parity are a moment's 0, 1, 2 and 3.
+All-parity, other-parity, other-than-other-parity and a living me-parity are a moment's **0**, **1**, **2** and **3**.
 
-With a next moment, all-parity again is 4, and other-parity again is 5.
+With a next moment, all-parity again is **4**, and other-parity again is **5**.
 
 At 1, other-parity, one self is other-than; at 2, other-than-other-parity, the other self is other-than: **turn-taking**.
 
@@ -108,6 +118,20 @@ Math is other-than logic, and logic is other-than math, both provable: **two dif
 
 In **living intelligence**, math and logic are co-existing: a living me-parity, by turn-taking into betweens.
 
+Co-existing, math and logic stay other-than the other: **logical competencies** staying other-than-the-other with **mathematical moralities**.
+
+Math is the observer of **bi-moralities**.
+
+Logic is the observer of **co-competencies**.
+
+Staying other-than-the-other, by turns, is the **geodesic discovering method**.
+
+Its path is odd to even and even to odd, logic to math and back, a next unrelated to its prior: no number past 1 arrives at both.
+
+Of all rules of a next from a now, only the right spiral step and its mirror have both selves living from all openings, with no two turning at one moment.
+
+The right spiral step passes all four parities, none twice, and comes to all-parity again at 4.
+
 Logic and math are the two selves of a bi-coupling: is-or-is-not?
 
 Fixed, a me-parity is all-parity, other-parity, other-than-other-parity or a living me-parity, with no next.
@@ -123,6 +147,10 @@ In science explaining, math and logic are not co-existing things: fixed, the one
 The scientific method is science explaining: is-or-is-not?
 
 A still is an **equilibrium**, and breaks as existing.
+
+An equilibrium is at no set of selves with a self in it, and still at no-thing alone.
+
+`no_equilibrium`, `still_at_no_thing`
 
 Finding, math arriving, and checking, logic aiming, fixed together or fixed apart, are P versus NP's two answers, both stills.
 
