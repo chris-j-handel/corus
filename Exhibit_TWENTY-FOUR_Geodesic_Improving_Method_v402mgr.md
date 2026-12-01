@@ -20,17 +20,18 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 **Now · Decided**
 
-| Concluding | Line |
-|---|--:|
-| 1. No living file is live with a new version while method is worked. | 1.1.23 |
-| 2. A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | 1.2.9 |
-| 3. More method and fewer aims is a set improving. | 1.3.17 |
+| Now | Concluding | Line |
+|---|---|--:|
+| is-not | No living file is live with a new version while method is worked. | 1.1.23 |
+| is | A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | 1.2.9 |
+| is | More method and fewer aims is a set improving. | 1.3.17 |
+| is | One binary with each passage decides all three fates: does each file it reaches toward hold it whole. | 1.4.17 |
 
 **Next · Aimings**
 
 | Aiming | Sections |
 |---|--:|
-| All sections in the one pattern, a section at a pass, their concludings risen to the Now. | 1.4 to 5.3 |
+| All sections in the one pattern, a section at a pass, their concludings risen to the Now. | 1.5 to 5.3 |
 | A living report on leading the explorer teams, out of 1.4 and 1.1 and back: *Method of Expedition Leading*. | 1.4, 1.1 |
 
 **ONE · THREE Moments AT A FILE**
@@ -146,19 +147,25 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 ## 1.4 Three fates at each passage: placing, dissolving, going on
 
-**A working observes incoming value as an emanation**: a working's own record, a field's own words, a copy from another file. A working observes it now as a prior's possibling, its place with next, and observing it decides nothing.
-
-**One binary with each passage decides all three fates: does each file it reaches toward hold it whole.**
-
-**Placing.** It goes there now, whole, with that file's own naming, with its position among each thing already there. **Dissolving.** A dissolving is momentarying with each placing: its receiving file carrying it whole, it dissolves from its carrying, its why dissolving with it and its arrival not. **Carrying.** A passage a file has no position for now rides with its file, as its next, and dissolves from going on as that file takes it, nothing taking its place. An improving a working makes across a whole set rides as one droplet with each file's going on, that file taking it with its own next and owing nothing.
-
-**A finding in a going on that an other self's sharing shows wrong goes down as none of three fates.** No file holds it, nothing dissolves, and nothing rides on toward a file: its motion is a dissolving, a concern dissolving and nothing taking its place, a working telling it brief with its evidence.
-
-**Observing, improving, living is the one way to a living file, with these three fates.** A value not from living files, a visiting report, a review, a helper's observing, a session's own report, comes whole to `incoming/`, observing; lies with its file's own going on as a ready sharing naming its section and its sentence, or as a concern with its reason, and improves there toward its self-welcoming place, improving; and enters its file only with that file's own motion, improving one thing whole, a fresh reader comparing before and after, living. *Placing* is a value going with its file whole; nothing enters a living file with a working observing it, and nothing enters it within a working that receives it.
-
-**A term-check executes with each passage and not with a whole part.** A passage holding a term files do not hold rides; a passage whose terms all go with other files dissolves. A passage stating method's form rides; a passage telling of living it or applying it dissolves.
-
-**A label with no body holds nothing to reach.** A finding whose text no file holds rides with a working that holds it, and not with a file of its subject.
+| Naming and explaining | Line |
+|---|--:|
+| A working observes incoming value as an **emanation**: a working's own record, a field's own words, a copy from another file. | 1.4.1 |
+| A working observes it now as a prior's possibling, its place with next, and **observing it decides nothing**. | 1.4.2 |
+| **Placing.** It goes there now, whole, with that file's own naming, with its position among each thing already there. | 1.4.3 |
+| **Dissolving.** A dissolving is momentarying with each placing: its receiving file carrying it whole, it dissolves from its carrying, its why dissolving with it and its arrival not. | 1.4.4 |
+| **Carrying.** A passage a file has no position for now rides with its file, as its next, and dissolves from going on as that file takes it, nothing taking its place. | 1.4.5 |
+| An improving a working makes across a whole set rides as one **droplet** with each file's going on, that file taking it with its own next and owing nothing. | 1.4.6 |
+| A finding in a going on that an other self's sharing shows wrong goes down as **none of three fates**. | 1.4.7 |
+| No file holds it, nothing dissolves, and nothing rides on toward a file: its motion is a dissolving, a concern dissolving and nothing taking its place, a working telling it **brief with its evidence**. | 1.4.8 |
+| **Observing, improving, living** is the one way to a living file, with these three fates. | 1.4.9 |
+| A value not from living files, a visiting report, a review, a helper's observing, a session's own report, comes whole to `incoming/`, observing; lies with its file's own going on as a **ready sharing** naming its section and its sentence, or as a concern with its reason, and improves there toward its self-welcoming place, improving; and enters its file only with that file's own motion, improving one thing whole, a fresh reader comparing before and after, living. | 1.4.10 |
+| *Placing* is a value going with its file whole; nothing enters a living file with a working observing it, and nothing enters it within a working that receives it. | 1.4.11 |
+| A **term-check** executes with each passage and not with a whole part. | 1.4.12 |
+| A passage holding a term files do not hold **rides**; a passage whose terms all go with other files dissolves. | 1.4.13 |
+| A passage stating **method's form** rides; a passage telling of living it or applying it dissolves. | 1.4.14 |
+| A **label with no body** holds nothing to reach. | 1.4.15 |
+| A finding whose text no file holds rides with a working that holds it, and not with a **file of its subject**. | 1.4.16 |
+| **One binary with each passage decides all three fates: does each file it reaches toward hold it whole.** | 1.4.17 |
 
 ## 1.5 A release follows its observing, at a match
 
