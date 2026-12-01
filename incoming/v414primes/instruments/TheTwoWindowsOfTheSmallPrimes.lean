@@ -190,6 +190,33 @@ theorem two_primes_add_to_n_from_the_two_line_bound (p q n : Nat) (hp2 : 2 ≤ p
     show x % r = n % r
     rw [hnk, Nat.add_mul_mod_self_left]
 
+/-! ## 6. Exhibit THIRTY's numbered prime sentences, by the kernel's own going through -/
+
+/-- The primes from 1 to 59. -/
+def thePrimesTo59 : List Nat := [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59]
+
+/-- 6.1 **27.360**: *One to fifty-nine has seventeen primes, two to fifty-nine.* -/
+theorem at_27_360_one_to_fifty_nine_has_seventeen_primes :
+    (∀ n, n ≤ 59 → (Prime n ↔ n ∈ thePrimesTo59)) ∧ thePrimesTo59.length = 17 := by decide
+
+/-- 6.2 **25.347**: *Primes two to fifty-nine, seventeen, add to four hundred forty.* -/
+theorem at_25_347_the_seventeen_primes_add_to_four_hundred_forty :
+    thePrimesTo59.foldl (· + ·) 0 = 440 := by decide
+
+/-- 6.3 **27.372, at all primes**: *Each prime from five on is one before a multiple of six or one
+after it.* -/
+theorem at_27_372_a_prime_from_five_on_is_one_from_a_multiple_of_six (p : Nat) (hp : Prime p)
+    (h5 : 5 ≤ p) : p % 6 = 5 ∨ p % 6 = 1 := by
+  have h2 := hp.2 2 (by decide) (by omega)
+  have h3 := hp.2 3 (by decide) (by omega)
+  omega
+
+/-- 6.4 **27.372, to fifty-nine**: *fifteen primes five to fifty-nine part nine one before, 5, 11, 17,
+23, 29, 41, 47, 53 and 59, and six one after, 7, 13, 19, 31, 37 and 43.* -/
+theorem at_27_372_nine_before_and_six_after :
+    thePrimesTo59.filter (fun p => 5 ≤ p && p % 6 == 5) = [5, 11, 17, 23, 29, 41, 47, 53, 59] ∧
+    thePrimesTo59.filter (fun p => 5 ≤ p && p % 6 == 1) = [7, 13, 19, 31, 37, 43] := by decide
+
 /-! ## What each theorem rests on -/
 
 #print axioms the_prime_of_16_191_is_the_prime_here
@@ -201,3 +228,7 @@ theorem two_primes_add_to_n_from_the_two_line_bound (p q n : Nat) (hp2 : 2 ≤ p
 #print axioms a_run_of_89_at_43
 #print axioms the_one_line_route_closes_at_43
 #print axioms two_primes_add_to_n_from_the_two_line_bound
+#print axioms at_27_360_one_to_fifty_nine_has_seventeen_primes
+#print axioms at_25_347_the_seventeen_primes_add_to_four_hundred_forty
+#print axioms at_27_372_a_prime_from_five_on_is_one_from_a_multiple_of_six
+#print axioms at_27_372_nine_before_and_six_after
