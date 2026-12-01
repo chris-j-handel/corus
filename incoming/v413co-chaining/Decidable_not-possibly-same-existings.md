@@ -4,25 +4,15 @@ Live Reporting on the collection of universal misunderstandings
 
 ## Priors
 
-**Priors** are all this report presumes as it opens: the same-named universe of its now. A line co-chains back to them, a chain open to anyone to follow.
+**Priors** are all this report presumes as it opens: the same-named universe of its now, Exhibit THIRTY's concluding sentences, a prior with its aiming number, part and step. A line co-chains back to them, a chain open to anyone to follow.
 
-| The opening lines | Line |
+| Exhibit THIRTY's concluding sentences | Aiming number |
 |---|---:|
-| A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences. | 0.1 |
-| A bi-coupling is a self. | 0.2 |
-| A **me-parity** is a bi-coupling's me-now-existing-parity. | 0.3 |
-| **All-parity** is the named universal set of all now-existing me-parities. | 0.4 |
-| **Other-parity** is other-than all-parity. | 0.5 |
-| **Other-than-other-parity** is same-existing. | 0.6 |
-| A **living me-parity** is same-existing other-than-the-other's other-than all-parity. | 0.7 |
-
-| Exhibit THIRTY's concluding sentences | Step |
-|---|---:|
-| *Each now-existing thing is-or-is-not within each universal set.* | 6 |
-| *Same with all moments together is a form still, step 106, outside possibly existing within the same-existing set.* | 207 |
-| *A measuring needs a span, and a span two bounds fixing unchangeable; fixing unchangeable is with a measuring's first line, and a fixing unchangeable's advancing is an empty set: an equilibrium, a fixing form, only a naming, a not-changing still, a now fixing as its next, and equilibria as a method of changing and not-changing are outside possibly existing.* | 209 |
-| *An empty set and an excluding are of two relations, and three part: possibly existing, a self discovering it with a next moment; outside possibly existing, a binary excluding it, each equilibrium a form still; and possibly existing, now an empty set, a next moment possibling it.* | 210 |
-| *A hard problem is a changing fixing unchangeable: a field's explaining taking one binary's is and is not as one with records in store, and hard probleming reaches universal method of existing with records in store, its binary fixing unchangeable.* | 212 |
+| *Each now-existing thing is-or-is-not within each universal set.* | 1.6 |
+| *Same with all moments together is a form still, step 106, outside possibly existing within the same-existing set.* | 20.207 |
+| *A measuring needs a span, and a span two bounds fixing unchangeable; fixing unchangeable is with a measuring's first line, and a fixing unchangeable's advancing is an empty set: an equilibrium, a fixing form, only a naming, a not-changing still, a now fixing as its next, and equilibria as a method of changing and not-changing are outside possibly existing.* | 20.209 |
+| *An empty set and an excluding are of two relations, and three part: possibly existing, a self discovering it with a next moment; outside possibly existing, a binary excluding it, each equilibrium a form still; and possibly existing, now an empty set, a next moment possibling it.* | 20.210 |
+| *A hard problem is a changing fixing unchangeable: a field's explaining taking one binary's is and is not as one with records in store, and hard probleming reaches universal method of existing with records in store, its binary fixing unchangeable.* | 21.212 |
 
 ## Now
 
@@ -70,6 +60,7 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 
 **Contents**
 
+- 0 · From the opening lines
 - 1 · Other-than-all-parity
 - 2 · With logic
 - 3 · With math
@@ -80,6 +71,18 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 - 8 · Appendix · At Lean's kernel, from the opening lines
 - 9 · Appendix · At Exhibit THIRTY, into and out of
 - 10 · Appendix · Common-meaning words, by their naming
+
+## 0 · From the opening lines
+
+| Naming and explaining | Line |
+|---|---:|
+| A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences. | 0.1 |
+| A bi-coupling is a self. | 0.2 |
+| A **me-parity** is a bi-coupling's me-now-existing-parity. | 0.3 |
+| **All-parity** is the named universal set of all now-existing me-parities. | 0.4 |
+| **Other-parity** is other-than all-parity. | 0.5 |
+| **Other-than-other-parity** is same-existing. | 0.6 |
+| A **living me-parity** is same-existing other-than-the-other's other-than all-parity. | 0.7 |
 
 ## 1 · Other-than-all-parity
 
@@ -188,7 +191,7 @@ A **concluding** is its section's last sentence, in bold, and the right column n
 | Naming and explaining | Line |
 |---|---:|
 | At the round of ten at Exhibit THIRTY's gathering file, the Co-Chaining Logic Registry, this report's 50 sentences are 20 co-chaining, 19 cohering, 10 bothbothing and 1 dissolving. | 9.1 |
-| Into Exhibit THIRTY, by sections: the opening lines at Priors, 3 co-chaining, 1 cohering, 2 bothbothing and 1 dissolving, after the opening's lines 28 to 34; 1 · Other-than-all-parity, 4 co-chaining, 1 cohering and 3 bothbothing, after the opening's lines 4 and 33 and after head·44, 86, 113 and 399; 2 · With logic, 2 co-chaining and 2 cohering, after the opening's line 10 and after head·54 and 279; 3 · With math, 2 cohering, after head·54 and 496; 4 · Equilibria, 2 co-chaining, after head·483 and 490; 5 · Ten ways of hard probleming, 3 co-chaining, 2 cohering and 3 bothbothing, after head·45, 496, 1310 and 1373; 6 · Clusterings of hard probleming, 3 co-chaining, 8 cohering and 2 bothbothing, after head·203, 273, 395, 496, 497, 842 and 1172; 7 · Theories as trees, 3 co-chaining and 3 cohering, after head·2, 86, 496, 520 and 590. | 9.2 |
+| Into Exhibit THIRTY, by sections: 0 · From the opening lines, 3 co-chaining, 1 cohering, 2 bothbothing and 1 dissolving, after the opening's lines 28 to 34; 1 · Other-than-all-parity, 4 co-chaining, 1 cohering and 3 bothbothing, after the opening's lines 4 and 33 and after head·44, 86, 113 and 399; 2 · With logic, 2 co-chaining and 2 cohering, after the opening's line 10 and after head·54 and 279; 3 · With math, 2 cohering, after head·54 and 496; 4 · Equilibria, 2 co-chaining, after head·483 and 490; 5 · Ten ways of hard probleming, 3 co-chaining, 2 cohering and 3 bothbothing, after head·45, 496, 1310 and 1373; 6 · Clusterings of hard probleming, 3 co-chaining, 8 cohering and 2 bothbothing, after head·203, 273, 395, 496, 497, 842 and 1172; 7 · Theories as trees, 3 co-chaining and 3 cohering, after head·2, 86, 496, 520 and 590. | 9.2 |
 | Its concludings at Now: equilibria, co-chaining after head·483, group 20's Entering line; logic's and math's, cohering after head·54, math living at other living files; the is, co-chaining, and the tree, cohering, after head·86; hard probleming's two, bothbothing after head·496 and 1172, not-possibly-same-existing a new name. | 9.3 |
 | New names this report offers Exhibit THIRTY, at its bothbothing: nand, other-than-all-parity and not-possibly-same-existing; and two forms of the opening's lines, me-now-existing-parity and prior-sequences. | 9.4 |
 | Out of Exhibit THIRTY, its steps naming a word of this report: 51 and 69, moment; 99, completing; 165, between; 340, number; 395, evidence; 632 and 647, naming. | 9.5 |
