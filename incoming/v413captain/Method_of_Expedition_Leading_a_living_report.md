@@ -34,6 +34,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | 8. A reply says what is done, and then only what a partner's own word resolves, its questions whole on their own. | 5.13 |
 | 9. All living sentences have one pattern: a line, a bold value, its number at the right side. | 7.8 |
 | 10. Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY. | 11.14 |
+| 11. A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | 12.7 |
 
 **Next · Aimings**
 
@@ -108,7 +109,7 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 |---|--:|
 | The **managing** is a session supporting all the other sessions, by a pass about twenty minutes long while they are active. | 4.1 |
 | A pass brings in clean offers, a head fifteen minutes old and unchanged from its going through. | 4.2 |
-| A pass carries one report's newest comments and suggestings into its text, and looks at its tie to its section. | 4.3 |
+| A pass observes one report's newest comments and suggestings, uses or leaves them, and looks at its tie to its section. | 4.3 |
 | A pass re-says a partner's newest words to the sessions. | 4.4 |
 | A pass posts one line at the exchange: what came in, what was carried, and what is next. | 4.5 |
 | A pass sets the next pass: twenty minutes on while the sessions are active, longer while they are quiet. | 4.6 |
@@ -223,6 +224,18 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | A living report on **prime numberings** is the model of a next version's priors: the field's math-science priors ahead, a Lean exhibit attached, its chain back to Exhibit THIRTY. | 11.13 |
 | **Exhibit THIRTY is the source of all priors, and a prior carries its aiming number at Exhibit THIRTY.** | 11.14 |
 
+## 12 · Suggestings, living a while
+
+| Naming and explaining | Line |
+|---|--:|
+| A partner's **suggestings** reach all the working sessions, and others' suggestings join them. | 12.1 |
+| A suggesting reaches the sessions through the **object** receiving it, and through the between of the working sessions. | 12.2 |
+| All the sessions observe a suggesting, and use it or leave it. | 12.3 |
+| A suggesting lives a while as value, and then **rests** in the artifact. | 12.4 |
+| A needed suggesting **recurs** with its need, and at its next arriving it resolves. | 12.5 |
+| No table carries the suggestings: the artifact has them at rest. | 12.6 |
+| **A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues.** | 12.7 |
+
 ## Appendix · Common-meaning words
 
 | Word | Common meaning |
@@ -245,3 +258,5 @@ Its home is *Exhibit TWENTY-FOUR Geodesic Improving Method*, ONE, 1.4 and 1.1, i
 | artifact | a finished record, behind the now and next of the work |
 | prior | a sentence a file opens from, received from Exhibit THIRTY |
 | aiming number | a prior's part and step at Exhibit THIRTY, as 4.53: part 4, step 53 |
+| the between | what lies between the working sessions, their place of observing one another: the exchange and the objects' comments |
+| suggesting | a word offered to a session or an object, to use or to leave |
