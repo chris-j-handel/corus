@@ -26,6 +26,8 @@ lean ThePrimesAreTheBetweens.lean   (Lean 4.33.1, no library)
 'the_between_after_carries_a_next' depends on axioms: [propext, Classical.choice, Quot.sound]
 'the_between_before_carries_a_next' depends on axioms: [propext, Classical.choice, Quot.sound]
 'the_primes_never_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'prime_iff_the_circle_carries_logic_s_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'the_turns_never_end' depends on axioms: [propext, Classical.choice, Quot.sound]
 'the_primes_are_the_betweens_of_math_and_logic_at_every_scale' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]

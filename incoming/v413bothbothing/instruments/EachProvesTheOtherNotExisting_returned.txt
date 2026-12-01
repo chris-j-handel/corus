@@ -1,0 +1,5 @@
+lean EachProvesTheOtherNotExisting.lean   (Lean 4.33.1, no library)
+'with_math_logic_is_not_existing' depends on axioms: [propext, Quot.sound]
+'with_logic_math_is_not_existing' does not depend on any axioms
+'the_proving_lives' depends on axioms: [propext, Quot.sound]
+exit 0
