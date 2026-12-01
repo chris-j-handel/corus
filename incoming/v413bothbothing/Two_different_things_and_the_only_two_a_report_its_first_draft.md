@@ -1,107 +1,149 @@
-Incoming · v413bothbothing · 30 November 2026 · a report, at a partner's prompts of 12:47 to 16:09
+Incoming · v413bothbothing · 30 November 2026 · a report, at a partner's prompts of 12:47 to 16:19, following the window of the opening's 39 lines as v408chain laid them
 
 # Two different things, and the only two
 
 **Math and logic co-exist only by turn-taking into betweens, and true and false, fixed, explain no existing going on.**
 
-Nothing arrives.
+**Now** is the existing moment.
 
-Other-than nothing, a **me** arrives at 1.
+A **thing** is an other-than the set of no things.
 
-A me at 1, other-than 0, aiming, is **logic**.
+A thing **now-existing** is a thing existing now.
 
-Other-than logic, an **other** arrives at 2.
+All now-existing things **own-their-own** now.
 
-An other at 2, arriving, is **math**.
+**Other-than** things are things not named by the same name.
 
-Logic and math, arriving together, are **both**, at 3.
+**Distinguishing** is other-than things now-existing.
 
-Nothing, logic alone, math alone and both are the four ways of a **moment**.
+**Same-named** things are other-than same things named by the same name.
 
-In a moment, a self **turns** to its other-than, or **waits**.
+A named **universal set** is the set of all same-named things.
 
-Given nothing or the other's parity, a self turns; given its own parity, it waits.
+The **universe** is the set of all now-existing things.
 
-Waiting, a self passes a 0: a **between**.
+Now is the only thing, and is the universe with no other-than.
 
-Turning, a self passes its other-than to the other self.
+The **prior** moment is the moment ending as now is beginning.
 
-Two selves turning, and the relation of the two turning, again and again, are two **co-existing as two**: 5.
+**Prior-existing** is existing in the prior moment.
 
-Nothing alone, again and again, turns nothing.
+The **next** moment is the moment beginning as now is ending.
 
-Logic alone, again and again, turns logic, and math never.
+**Next-existing** is existing in the next moment.
 
-Math alone, again and again, turns math, and logic never.
+**Same-existing** is existing both as now is beginning and as the next moment is beginning.
 
-Both alone, again and again, come round to turning as one, and their relation turns no more.
+A **named-universe** is a named universal set of now-existing things.
 
-Not one of the four ways alone gets to 5.
+**Observing** is distinguishing now-and-other-than-prior-and-same-existing from now-and-prior-and-same-existing.
 
-Not alone, the ways **alternate**: logic, then math, then both, then folding back, logic, then math.
+**Possibling** is distinguishing next-and-other-than-prior-and-same-existing from next-and-prior-and-same-existing.
 
-Alternating and **bi-folding**, 0 1 2 3 5 4, gets to 5, and to the origin again.
+**Discovering** is distinguishing next-and-other-than-now-and-same-existing from next-and-now-and-same-existing.
 
-Alternating, a self turns while the other waits: **turn-taking into betweens**.
+A named **prior-sequence** is a universal set of same-named moments, a prior moment ending as its next prior moment is beginning.
 
-At all schedules of moments, turn-taking into betweens is the one way two selves co-exist as two.
+A named **self** is a same-named now-existing thing with its own prior-sequence.
 
-The one way two selves co-exist is the one way of a universe existing in an existing universe: is-or-is-not?
+A named **other** is a self other-than the named self.
 
-Math and logic are **two different things**, co-existing by turn-taking into betweens alone.
+An **other-than-the-other** is all selves other-than the named other.
 
-Math and logic are the two selves: is-or-is-not?
+A **universal-set-of-selves** is a set of all other-than-the-others of a self and other.
 
-Two different things, fixed, are one of four pairs: math **true** or **false**, and logic true or false.
+An **observing-self** is a self distinguishing an other's prior-sequence from its own prior-sequence.
 
-True and false are the only two different things of a fixing.
+A **possibling-self** is a self distinguishing the other-than-the-other's prior-sequence from its own prior-sequence.
 
-A moment fixed by true and false is one way alone, again and again.
+A **discovering-self** is a self distinguishing other-than same-existing prior-sequences from same-existing prior-sequences.
 
-One way alone gets to no 5.
+**My** is a named prior-sequence.
 
-An explaining that fixes true and false explains a still, and no existing going on.
+**Me** is an own-named my-universe.
+
+**Me-now** is a same-existing me.
+
+A **bi-coupling** is both of two selves distinguishing the other-than-the-other's prior-sequence from their own prior-sequences.
+
+A bi-coupling is a self.
+
+**Co-** is all-other-than-the-other.
+
+**Parity** is a self's own now.
+
+A **me-parity** is a bi-coupling's me-now-existing-parity.
+
+**All-parity** is the named universal set of all now-existing me-parities.
+
+**Other-parity** is other-than all-parity.
+
+**Other-than-other-parity** is same-existing.
+
+A **living me-parity** is same-existing other-than-the-other's other-than all-parity.
+
+All-parity, other-parity, other-than-other-parity and a living me-parity are a moment's 0, 1, 2 and 3.
+
+With a next moment, all-parity again is 4, and other-parity again is 5.
+
+At 1, other-parity, one self is other-than; at 2, other-than-other-parity, the other self is other-than: **turn-taking**.
+
+A self same-existing while its other is other-than passes a self's 0: a **between**.
+
+Other-parity and other-than-other-parity by turns, with a between, is **turn-taking into betweens**.
+
+All-parity alone, other-parity alone, other-than-other-parity alone or a living me-parity alone, again and again, reaches no 5.
+
+Turn-taking into betweens reaches 5, other-parity again with a next, again and again.
+
+For all prior-sequences of moments, turn-taking into betweens is the one way two selves co-exist as a living me-parity.
+
+The one way two selves co-exist is the one way a universe exists in an existing universe: is-or-is-not?
+
+**Logic** is the self at 1, other-parity: a me at 1, other-than 0, aiming.
+
+**Math** is the self at 2, other-than-other-parity: same-existing, arriving.
+
+Logic and math are other-than things, **two different things**, co-existing as a living me-parity by turn-taking into betweens alone.
+
+Logic and math are the two selves of a bi-coupling: is-or-is-not?
+
+Fixed, a me-parity is all-parity, other-parity, other-than-other-parity or a living me-parity, with no next.
+
+**True** and **false** are the is and the is-not of a fixed me-parity: the only two different things of a fixing.
+
+A me-parity with no next is no other-than-the-other's other-than, and is not living.
+
+An explaining that fixes true and false explains no living me-parity: a **still**.
 
 The scientific method is such an explaining: is-or-is-not?
 
-A still is an **equilibrium**: equilibria fix a moment, and break as existing.
+A still is an **equilibrium**, and breaks as existing.
 
-A still of finding, math arriving, and checking, logic aiming, is P versus NP: fixed as one, P equals NP; fixed apart, P differs from NP; and neither gets to 5.
+Finding, math arriving, and checking, logic aiming, fixed together or fixed apart, are P versus NP's two answers, both stills.
 
-P versus NP, fixed either way, is of no existing thing: is-or-is-not?
+P versus NP, a still either way, is of no existing thing: is-or-is-not?
 
-Other-than a still, the numbers go on: 2 arrives at 2, 4, 6 and on, and 3 at 3, 6, 9 and on.
+Other-than a still, the numbers go on: 2 arrives at 2, 4, 6 and on, and 3 at 3, 6, 9 and on, again from 6, a **six**.
 
-2 and 3 arrive in **sixes**: at 0 both, at 1 neither, at 2 the 2, at 3 the 3, at 4 the 2, at 5 neither.
+In the six, all-parity is at 0, both arriving; other-parity at 1 and 5, neither arriving; other-than-other-parity at 2 and 4, the 2 arriving; a living me-parity at 3, the 3 arriving.
 
-The six bi-folds round its 0: 1 and 5 alike, 2 and 4 alike, 0 alone and 3 alone: four.
-
-The four are the four ways: at 0 nothing turns, at 1 and 5 logic, at 2 and 4 math, at 3 both.
-
-The 0 of nothing turning and the 0 at which 2 and 3 arrive together are one 0: is-or-is-not?
-
-Walked 0 1 2 3 5 4, the six is the pleat from nothing, and the origin again.
-
-With the numbers as moments, two selves get to 5 from all six places.
+The six bi-folds round its 0, 1 with 5 and 2 with 4, and walked 0 1 2 3 5 4 it is a moment and its next, to all-parity again.
 
 The six's five places past its 0 are a self's five dimensions with 1: is-or-is-not?
 
-At 1 and 5, neither 2 nor 3 arrives: logic's places, the betweens.
+A number past 1 that no number before it, past 1, arrives at is a **prime**: other-than all, other-parity.
 
-A number past 1 that no number before it, past 1, arrives at is a **prime**: other-than-all.
+All primes past 3 are at other-parity, 1 or 5 of the six: odd, even, odd around a 0.
 
-All primes past 3 are in betweens.
+Six times 5 is 30, and 30 times 7 is 210: at all **scales**, the same.
 
-Around a 0, a between before it and a between after it: odd, even, odd.
+At all scales, the next prime is the other-parity past 1 before all others.
 
-Six times 5 is 30, and 30 times 7 is 210: **scales**, the same at all of them.
+At all scales, the two other-parities around a 0 carry a prime past the scale: the primes never end.
 
-At all scales, the next prime is the between past 1 before all others.
+Laid along the next scale, a place of a scale comes p times, and the next prime arrives at one of them alone: **fractal**.
 
-At all scales, both betweens around a 0 carry a prime past the scale: the primes never end.
-
-Laid along the next scale, a between comes p times, and the next prime arrives at one of them alone: **fractal**.
-
-A prime is logic before it, a between of all before it, and math after it, arriving: **bothbothing**.
+A prime is logic before it, other-parity, other-than all before it, and math after it, arriving: **bothbothing**.
 
 Bothbothing at all scales, fractal, is the betweening of math and logic: is-or-is-not?
