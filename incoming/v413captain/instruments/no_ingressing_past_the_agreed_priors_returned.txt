@@ -1,9 +1,9 @@
-python3 -I incoming/v413captain/instruments/no_ingressing_past_the_agreed_priors.py incoming/v413bothbothing/Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md Exhibit_THIRTY_Co-Chaining_Logic_Registry_v403mgr.md, at the next version, 1 December 2026, 11:00, a partner's clock
+python3 -I incoming/v413captain/instruments/no_ingressing_past_the_agreed_priors.py incoming/v413bothbothing/Logic_and_Math_Are_Living_Now_in_the_Primes_News_from_Natural_Intelligence_at_corus_me.md Exhibit_THIRTY_Co-Chaining_Logic_Registry_v403mgr.md --open bothbothing --common goes,round,time,along,pair, at the next version, 1 December 2026, 11:22, a partner's clock, the carrier's own choices at its walk
 
-report: Logic_and_Math_Are_Living_Now_in_the_Primes_From_Natural_Intelligence_at_corus_me.md
+report: Logic_and_Math_Are_Living_Now_in_the_Primes_News_from_Natural_Intelligence_at_corus_me.md
 words used without defining: 136
 
-*Agreed prior words:* 100, 210, 256, 30, 6, 7, 9, a, ac, adding, after, again, all, alone, along, also, an, and, apart, apiece, are, around, arrives, as, asks, at, b, bc, bd, before, beginning, below, both, bothbothing, breaks, by, c, calls, carry, come, d, decided, dimensions, does, ending, existing, explaining, five, for, four, fourth, from, given, goes, has, have, in, is, its, laid, living, looked, machines, made, make, mathematics, method, moment, named, neither, never, no, none, not, nowhere, number, observer, of, on, one, only, or, p, pair, passes, past, path, places, polynomial, problem, provably, reaches, remainder, round, same, science, scientific, set, solutions, solvable, source, spiral, stay, step, stretches, that, the, their, then, third, those, through, time, to, together, toward, turn, twice, two, universal, unrelated, up, verifiable, walked, way, what, whether, while, whose, with, words.
+*Agreed prior words:* 100, 210, 256, 30, 6, 7, 9, a, ac, adding, after, again, all, alone, along, also, an, and, apart, apiece, are, around, arrives, as, asks, at, b, bc, bd, before, beginning, below, both, breaks, by, c, calls, carry, come, d, decided, dimensions, does, ending, existing, explaining, five, for, four, fourth, from, given, goes, has, have, in, is, its, laid, living, looked, machines, made, make, mathematics, method, moment, named, neither, never, no, none, not, nowhere, number, observer, of, on, one, only, or, p, pair, passes, past, path, places, polynomial, problem, provably, reaches, remainder, round, same, science, scientific, set, solutions, solvable, source, spiral, stay, step, stretches, that, the, their, then, third, those, through, time, to, together, toward, turn, twice, two, universal, unrelated, up, verifiable, walked, way, what, whether, while, whose, with, words.
 
 *Agreed prior sentences:*
 
@@ -11,16 +11,11 @@ words used without defining: 136
 |---|--:|
 | *Living is inheriting, inhaling and exhaling, ingesting and exhausting prior-existing.* | 2.16 |
 | *A moment is one resolving of a same-existing-society's selves together.* | 3.50 |
-| *The universe now is going on from the universe prior.* | 6.77 |
-| *A now-existing thing from an other prior existing thing is a pair, a prior thing and a now thing from it.* | 8.92 |
 | *Changing is a method: a living condition, its form a now-existing thing, its priors each bi-coupling's own, not-changing as a relation same-existing with each changing.* | 9.103 |
 | *Each opening completes with its next number, 1–2 and 2–3: a moment as numbers, an opening and its completing.* | 12.130 |
-| *A self's own going on, its prior same-existing with its next, is along, and its sharing now with an other is across: with resolver along with 9 and 17, and across with 2, 6, 10 and 14.* | 13.153 |
 | *An explaining parts is-or-is-not: an explaining that would explain an opposite observing equally explains an empty set, and with each observing one method explains that observing, its opposite outside the explaining.* | 21.216 |
-| *A round reaching each joint form of k parities once is 1 to 2^k + 1: 3 with one parity, 5 with two, 9 with three, 17 with four, 33 with five and 65 with six; 1 to 65 is a next whole, one to nine with one scale being one to sixty-five with a next.* | 23.236 |
 | *Selves each giving its parities along with 9 to a next, last to first, are a spiral, selves coming to their parities again, each moment a next. With an odd number of selves, each self with a parity inverting one to the next along, last and first alike, all from the spiral's selves, parities come again after four times their number of moments; with one self with a parity sharing once and others each with an empty prior, parity goes one self on each moment, each sharing opening as a self is observing it, and from a last's moment on its pattern is that one, step 282; three selves all alike come to their parities again after 4, and nine selves, each pattern by its own, after 4, after 12 or after 36.* | 24.305 |
-| *Time is each self's momentarying by its own rate, cohering with its bi-couplings, and a dimension of time over bi-couplings is a clock over them, step 106.* | 24.322 |
 | *Numbers, mathematics and logic are one and then the other with its numbers and its sequencing, and a mathematical form is with one of three places: on surface, natural, parity, position and ratio; inward of it, measuring, magnitude and continuum, an observing's account; outward of it, formal, a derivation closing on its own consistency.* | 30.465 |
 | *A sharing of one concept as one word is a naming, each word one concept, one and only one.* | 36.631 |
 
-*Open priors:* other-than, 1.2; co-exist, 2.18; is-not, 2.21; not-possibly, 6.14; bi-folds, 8.14.
+*Open priors:* other-than, 1.2; co-exist, 2.18; is-not, 2.21; not-possibly, 6.14; bi-folds, 8.14; bothbothing, 9.23.
