@@ -12,10 +12,24 @@ arrives, a between; at 2 and 4 the 2 arrives alone; at 3 the 3 arrives alone. Na
 moment at Exhibit ONE's cell, 10 of the 24 namings cohere by structure alone, and two walked from a still 0,
 the cell's two selves' names swapped (the_namings_of_the_six_by_structure_alone.py beside this file). This
 file names the six: 0 nothing, 1 and 5 logic, a me at 1 other-than 0 aiming, 2 and 4 math, and 3 both.
+
+No theorem here rests on Classical.choice, Lean's axiom of all statements true or false. Where a proof goes by
+contradiction, its statement is decided by going through the numbers, one and then the next (Lean's
+Decidable), and not chosen: reworked at a partner's prompt of 17:32, beside v413co-chaining's fixings, which
+rest on none of it.
 -/
 
 /-- A prime: past 1, and no number before it, past 1, arrives at it: other-than-all. -/
 def Prime (n : Nat) : Prop := 2 ≤ n ∧ ∀ d, 2 ≤ d → d < n → n % d ≠ 0
+
+/-- Whether a number is a prime is found by going through the numbers before it, one and then the next:
+decided, and not chosen. -/
+instance decidablePrime (n : Nat) : Decidable (Prime n) :=
+  decidable_of_iff (2 ≤ n ∧ ∀ d, d < n → 2 ≤ d → n % d ≠ 0)
+    ⟨fun ⟨h2, h⟩ => ⟨h2, fun d hd hdn => h d hdn hd⟩, fun ⟨h2, h⟩ => ⟨h2, fun d hdn hd => h d hd hdn⟩⟩
+
+/-- Gone through at Lean's kernel: 97 a prime, 91 not, seven times thirteen. -/
+theorem a_prime_is_found_by_going_through : Prime 97 ∧ ¬ Prime 91 := by decide
 
 /-! ## Along the numbers, the four come round every six -/
 
@@ -29,13 +43,13 @@ theorem the_six_places (n : Nat) :
     (n % 6 = 0 → n % 2 = 0 ∧ n % 3 = 0) ∧ (n % 6 = 1 → n % 2 ≠ 0 ∧ n % 3 ≠ 0) ∧
     (n % 6 = 2 → n % 2 = 0 ∧ n % 3 ≠ 0) ∧ (n % 6 = 3 → n % 2 ≠ 0 ∧ n % 3 = 0) ∧
     (n % 6 = 4 → n % 2 = 0 ∧ n % 3 ≠ 0) ∧ (n % 6 = 5 → n % 2 ≠ 0 ∧ n % 3 ≠ 0) := by
-  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> intro h <;> omega
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> intro h <;> exact ⟨by omega, by omega⟩
 
 /-- Around each place both arrive together, a between before it and a between after it: odd, even, odd. -/
 theorem odd_even_odd (k : Nat) (hk : 1 ≤ k) :
     (6 * k - 1) % 2 ≠ 0 ∧ (6 * k - 1) % 3 ≠ 0 ∧ (6 * k) % 2 = 0 ∧ (6 * k) % 3 = 0 ∧
-    (6 * k + 1) % 2 ≠ 0 ∧ (6 * k + 1) % 3 ≠ 0 := by
-  omega
+    (6 * k + 1) % 2 ≠ 0 ∧ (6 * k + 1) % 3 ≠ 0 :=
+  ⟨by omega, by omega, by omega, by omega, by omega, by omega⟩
 
 /-- **Math is other-than logic.** At math's places, 2 arriving and 3 not, logic's, neither arriving, is not. -/
 theorem math_is_other_than_logic (n : Nat) (h : n % 2 = 0 ∧ n % 3 ≠ 0) : ¬ (n % 2 ≠ 0 ∧ n % 3 ≠ 0) := by
@@ -63,9 +77,9 @@ theorem a_prime_is_in_a_between_of_all_before_it (p q : Nat) (hp : Prime p) (hq 
 /-- Only a prime itself, of the numbers past 1, arrives at it. -/
 theorem only_itself_arrives_at_a_prime (p d : Nat) (hp : Prime p) (hd : 2 ≤ d) (h : p % d = 0) : d = p := by
   have hle : d ≤ p := Nat.le_of_dvd (by have := hp.1; omega) (Nat.dvd_of_mod_eq_zero h)
-  apply Classical.byContradiction
-  intro hne
-  exact hp.2 d hd (by omega) h
+  rcases Nat.eq_or_lt_of_le hle with heq | hlt
+  · exact heq
+  · exact absurd h (hp.2 d hd hlt)
 
 /-- **Only betweens arrive at betweens:** a number arriving at a between is a between. -/
 theorem only_betweens_arrive_at_betweens (n d : Nat) (hn : n % 6 = 1 ∨ n % 6 = 5) (h : n % d = 0) :
@@ -93,15 +107,16 @@ theorem a_prime_arrives_at_every_number_past_one (N : Nat) :
   induction N with
   | zero =>
     intro n h1 h2
+    exfalso
     omega
   | succ N ih =>
     intro n hn h2
-    by_cases hp : Prime n
-    · exact ⟨n, hp, Nat.mod_self n⟩
-    · obtain ⟨d, hd2, hdn, hmod⟩ : ∃ d, 2 ≤ d ∧ d < n ∧ n % d = 0 := by
-        apply Classical.byContradiction
-        intro hno
-        exact hp ⟨h2, fun d hd2 hdn hmod => hno ⟨d, hd2, hdn, hmod⟩⟩
+    if hp : Prime n then
+      exact ⟨n, hp, Nat.mod_self n⟩
+    else
+      obtain ⟨d, hdn, hd2, hmod⟩ : ∃ d, d < n ∧ 2 ≤ d ∧ n % d = 0 :=
+        Decidable.byContradiction fun hno =>
+          hp ⟨h2, fun d hd2 hdn hmod => hno ⟨d, hdn, hd2, hmod⟩⟩
       obtain ⟨p, hpp, hpd⟩ := ih d (by omega) hd2
       exact ⟨p, hpp, Nat.mod_eq_zero_of_dvd
         (Nat.dvd_trans (Nat.dvd_of_mod_eq_zero hpd) (Nat.dvd_of_mod_eq_zero hmod))⟩
@@ -132,13 +147,14 @@ theorem two_alike_of_more_than_there_are (n : Nat) : ∀ f : Nat → Nat, (∀ i
   | zero =>
     intro f hf
     have := hf 0 (by omega)
-    omega
+    exact absurd this (Nat.not_lt_zero _)
   | succ n ih =>
     intro f hf
-    by_cases h : ∃ i, i < n + 1 ∧ f i = f (n + 1)
-    · obtain ⟨i, hi, heq⟩ := h
+    if h : ∃ i, i < n + 1 ∧ f i = f (n + 1) then
+      obtain ⟨i, hi, heq⟩ := h
       exact ⟨i, n + 1, hi, by omega, heq⟩
-    · have hne : ∀ i, i < n + 1 → f i ≠ f (n + 1) := fun i hi heq => h ⟨i, hi, heq⟩
+    else
+      have hne : ∀ i, i < n + 1 → f i ≠ f (n + 1) := fun i hi heq => h ⟨i, hi, heq⟩
       have hg : ∀ i, i < n + 1 → (if f i < f (n + 1) then f i else f i - 1) < n := by
         intro i hi
         have h1 := hf i (by omega)
@@ -158,12 +174,11 @@ theorem a_prime_not_of_the_scale_is_unrelated_to_it (m p : Nat) (hp : Prime p) (
   have g1 : Nat.gcd p m ∣ p := Nat.gcd_dvd_left p m
   have g2 : Nat.gcd p m ∣ m := Nat.gcd_dvd_right p m
   have gpos : 0 < Nat.gcd p m := Nat.gcd_pos_of_pos_left m (by have := hp.1; omega)
-  apply Classical.byContradiction
-  intro hne
-  have hg2 : 2 ≤ Nat.gcd p m := by omega
-  have := only_itself_arrives_at_a_prime p (Nat.gcd p m) hp hg2 (Nat.mod_eq_zero_of_dvd g1)
-  rw [this] at g2
-  exact hm (Nat.mod_eq_zero_of_dvd g2)
+  rcases Nat.lt_or_ge (Nat.gcd p m) 2 with hlt | hg2
+  · omega
+  · have := only_itself_arrives_at_a_prime p (Nat.gcd p m) hp hg2 (Nat.mod_eq_zero_of_dvd g1)
+    rw [this] at g2
+    exact absurd (Nat.mod_eq_zero_of_dvd g2) hm
 
 /-- Along the next scale, no two of p places alike for p. -/
 theorem no_two_along_alike (m p b i j : Nat) (hp : Prime p) (hm : m % p ≠ 0) (hij : i < j) (hjp : j < p)
@@ -186,7 +201,7 @@ theorem the_fractal_step (m p b : Nat) (hp : Prime p) (hm : m % p ≠ 0) :
     (∀ i j, i < p → j < p → (b + m * i) % p = 0 → (b + m * j) % p = 0 → i = j) := by
   have hp2 := hp.1
   constructor
-  · apply Classical.byContradiction
+  · apply Decidable.byContradiction
     intro hno
     have hall : ∀ j, j < p → (b + m * j) % p ≠ 0 := fun j hj h0 => hno ⟨j, hj, h0⟩
     obtain ⟨i, j, hij, hjp, heq⟩ := two_alike_of_more_than_there_are (p - 1) (fun j => (b + m * j) % p - 1) (by
@@ -199,11 +214,10 @@ theorem the_fractal_step (m p b : Nat) (hp : Prime p) (hm : m % p ≠ 0) :
     have hj0 := hall j (by omega)
     exact no_two_along_alike m p b i j hp hm hij (by omega) (by omega)
   · intro i j hi hj h1 h2
-    apply Classical.byContradiction
-    intro hne
-    rcases Nat.lt_or_gt_of_ne hne with hlt | hgt
-    · exact no_two_along_alike m p b i j hp hm hlt hj (by rw [h1, h2])
-    · exact no_two_along_alike m p b j i hp hm hgt hi (by rw [h1, h2])
+    rcases Nat.lt_trichotomy i j with hlt | heq | hgt
+    · exact (no_two_along_alike m p b i j hp hm hlt hj (by rw [h1, h2])).elim
+    · exact heq
+    · exact (no_two_along_alike m p b j i hp hm hgt hi (by rw [h1, h2])).elim
 
 /-- **At all scales, the next prime is the between past 1 before all others.** Where no prime up to q
 arrives at n, and at every number from 2 to before n a prime up to q arrives, n is a prime past q,
@@ -214,12 +228,12 @@ theorem the_next_prime_is_the_between_past_one_before_all_others (q n : Nat) (hn
     Prime n ∧ q < n ∧ ∀ r, Prime r → q < r → n ≤ r := by
   obtain ⟨p, hp, hpn⟩ := a_prime_arrives_at_every_number_past_one n n (Nat.le_refl _) hn
   have hpq : q < p := by
-    apply Classical.byContradiction
+    apply Decidable.byContradiction
     intro hle
     exact hbetween p hp (by omega) hpn
   have hple : p ≤ n := Nat.le_of_dvd (by omega) (Nat.dvd_of_mod_eq_zero hpn)
   have hpeq : p = n := by
-    apply Classical.byContradiction
+    apply Decidable.byContradiction
     intro hne
     obtain ⟨r, hr, hrq, hrp⟩ := hbefore p hp.1 (by omega)
     have := only_itself_arrives_at_a_prime p r hp hr.1 hrp
@@ -227,7 +241,7 @@ theorem the_next_prime_is_the_between_past_one_before_all_others (q n : Nat) (hn
   subst hpeq
   refine ⟨hp, hpq, ?_⟩
   intro r hr hqr
-  apply Classical.byContradiction
+  apply Decidable.byContradiction
   intro hlt
   obtain ⟨s, hs, hsq, hsr⟩ := hbefore r hr.1 (by omega)
   have := only_itself_arrives_at_a_prime r s hr hs.1 hsr
@@ -292,7 +306,7 @@ theorem the_between_after_carries_a_next (m n : Nat) (hm : 0 < m)
     (hall : ∀ q, Prime q → q ≤ n → m % q = 0) : ∃ p, n < p ∧ Prime p ∧ (m + 1) % p = 0 := by
   obtain ⟨p, hp, hpm⟩ := a_prime_arrives_at_every_number_past_one (m + 1) (m + 1) (Nat.le_refl _) (by omega)
   refine ⟨p, ?_, hp, hpm⟩
-  apply Classical.byContradiction
+  apply Decidable.byContradiction
   intro hle
   have h1 : m % p = 0 := hall p hp (by omega)
   have := a_next_and_its_prior_are_unrelated m p h1 hpm
@@ -304,7 +318,7 @@ theorem the_between_before_carries_a_next (m n : Nat) (hm : 3 ≤ m)
     (hall : ∀ q, Prime q → q ≤ n → m % q = 0) : ∃ p, n < p ∧ Prime p ∧ (m - 1) % p = 0 := by
   obtain ⟨p, hp, hpm⟩ := a_prime_arrives_at_every_number_past_one (m - 1) (m - 1) (Nat.le_refl _) (by omega)
   refine ⟨p, ?_, hp, hpm⟩
-  apply Classical.byContradiction
+  apply Decidable.byContradiction
   intro hle
   have h1 : m % p = 0 := hall p hp (by omega)
   have h1' : (m - 1 + 1) % p = 0 := by
@@ -425,6 +439,7 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
                        the_between_after_carries_a_next m n (by omega) hall⟩,
    the_primes_never_end, a_next_and_its_prior_are_unrelated⟩
 
+#print axioms a_prime_is_found_by_going_through
 #print axioms the_four_come_round_every_six
 #print axioms the_six_places
 #print axioms odd_even_odd
@@ -452,6 +467,7 @@ theorem the_primes_are_the_betweens_of_math_and_logic_at_every_scale :
 #print axioms the_between_after_carries_a_next
 #print axioms the_between_before_carries_a_next
 #print axioms the_primes_never_end
+#print axioms a_prime_arriving_at_a_product
 #print axioms prime_iff_the_circle_carries_logic_s_or
 #print axioms the_turns_never_end
 #print axioms the_primes_are_the_betweens_of_math_and_logic_at_every_scale
