@@ -2,4 +2,17 @@ lean TheFixingsNotLiving.lean   (Lean 4.33.1, no library)
 'no_fixed_form' depends on axioms: [propext, Quot.sound]
 'no_keeping' depends on axioms: [propext, Quot.sound]
 'no_total' depends on axioms: [propext, Quot.sound]
+'no_size' depends on axioms: [propext]
+'no_fixed_form_collecting' depends on axioms: [propext, Quot.sound]
+'no_total_collecting' depends on axioms: [propext, Quot.sound]
+'no_common_beat' depends on axioms: [propext, Quot.sound]
+'no_keeping_collecting' depends on axioms: [propext, Quot.sound]
+'no_doer' does not depend on any axioms
+'no_equilibrium' does not depend on any axioms
+'still_at_no_thing' depends on axioms: [Quot.sound]
+'self_emptying' does not depend on any axioms
+'alike_as_alone' does not depend on any axioms
+'right_spiral' depends on axioms: [propext, Quot.sound]
+'double_double' depends on axioms: [propext, Quot.sound]
+'bubble_bubbling' depends on axioms: [propext, Quot.sound]
 exit 0

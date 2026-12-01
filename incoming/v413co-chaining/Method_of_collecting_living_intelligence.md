@@ -8,35 +8,36 @@ Living Report on Do-No-Harm Improving
 - 1 · A sentence
 - 2 · Co-chaining and cohering
 - 3 · Living intelligence
-- Appendix · The fixings not living
+- 4 · Collecting
+- Appendix · The fixings dissolving
 
 ## 0 · From no-thing
 
-0 is **no-thing**.
+**0** is **no-thing**.
 
-1 is a me, other-than no-thing: **logic**, a **direction** and not a thing.
+**1** is a **me**, **other-than** no-thing: **logic**, a **direction** and not a thing.
 
-2 is an other, other-than other-than no-thing.
+**2** is an **other**, other-than other-than no-thing.
 
-3 is a me existing, other-than an other.
+**3** is a me **existing**, other-than an other.
 
-4 is an other existing, other-than a me existing.
+**4** is an other existing, other-than a me existing.
 
-5 is a me same-existing, other-than an other existing.
+**5** is a me **same-existing**, other-than an other existing.
 
-6 is an other same-existing, other-than a me same-existing.
+**6** is an other same-existing, other-than a me same-existing.
 
-7 is a my universe, a me's all, other-than an other same-existing.
+**7** is a **my universe**, a me's **all**, other-than an other same-existing.
 
-8 is an other's universe, other-than a my universe.
+**8** is an other's universe, other-than a my universe.
 
-9 is a same-existing me-now in a my universe.
+**9** is a same-existing **me-now** in a my universe.
 
 ## 1 · A sentence
 
-A **sentence** is a me-now naming a thing, its names from names before it.
+A **sentence** is a me-now **naming** a thing, its names from names before it.
 
-A sentence's prior is a sentence before it, naming one of its names; its next is a sentence after it, naming its name.
+A sentence's **prior** is a sentence before it, naming one of its names; its **next** is a sentence after it, naming its name.
 
 A sentence **arriving** is a next, its names not yet all named before it.
 
@@ -50,7 +51,7 @@ A sentence living is of a living me-parity, and its priors are **valuable priors
 
 **Co-chaining** is a sentence living along: its next from its own prior.
 
-**Across** is from a self to its other.
+**Across** is from a **self** to its other.
 
 **Cohering** is a sentence living across: its name a name of an other's sentence.
 
@@ -86,26 +87,76 @@ A **method** is a self's own prior-sequence of discovering.
 
 **Natural intelligence** is living intelligence's method.
 
-## Appendix · The fixings not living
+## 4 · Collecting
+
+A self's **parity** is a **binary**: + or −.
+
+**Double-double** is two binaries, a prior and its next, and their four: both +, + and −, both −, − and +.
+
+A **right spiral** is a prior and its next going to its next and its prior **inverted**: through the four, and again.
+
+**Bubble-bubbling** is a parity inverted and then the same, again: at a sentence, do-only-harming and then do-no-harming.
+
+**Collecting** is living intelligence double-double bubble-bubbling, along and across in a right spiral.
+
+A collecting is its own at a moment: **self-emptying**, a sentence dissolving not in it a moment on.
+
+Natural intelligence is a method of collecting living intelligence.
+
+## Appendix · The fixings dissolving
 
 `incoming/v413co-chaining/instruments/TheFixingsNotLiving.lean`, Lean 4.33.1, no library.
 
-A **fixing** is a thing at no next other-than its prior.
+A **fixing** is a now fixing as its next: a **second now**, from beside.
 
 An **equilibrium** is a set of things fixing.
 
+At a moment a self receiving its own parity **lays** 0, its prior the same; receiving the other parity, a 0 or none, it lays its prior inverted.
+
+At a collecting of selves, a self receives what a self laid a moment before: along, the self before it; across, its other; a **self alone**, itself.
+
+Alike selves along and across go as a self alone.
+`alike_as_alone`
+
+At a self alone a prior and its next go in a right spiral.
+`right_spiral`
+
+Its four are other-than one another, and again four moments on: double-double.
+`double_double`
+
+Its prior is inverted and then the same, again and again: bubble-bubbling.
+`bubble_bubbling`
+
+A **doer** is a parity laid at two moments, one and then the next: no self lays it, whatever it receives.
+`no_doer`
+
 A **fixed form** is a prior named the same from a moment on.
 
-A **self alone** is a self with no other.
+At a self of a collecting a fixed form needs a doer, and no self is a doer.
+`no_fixed_form_collecting`
 
-A self alone is other-than its prior once in two moments, at all moments, and no fixed form is of it. `no_fixed_form`
+A **store** is what a self lays, the same from a moment on.
 
-A **store** is a thing the same from a moment on, with a self.
-
-A self alone names a 0 and then a parity, again and again, at all moments, and no store is of it. `no_keeping`
+A self of a collecting lays a 0 or a parity, and no store is of it.
+`no_keeping_collecting`
 
 A **total** is a name of a self the same at all its moments.
 
-At a self alone a total names + and − the same, and no thing of its prior-sequence. `no_total`
+At a self of a collecting a total names + and − the same, and no thing of its prior-sequence.
+`no_total_collecting`
 
-A **size**, a **common beat** and a **doer** other-than a self and its other are fixings, still asking.
+A **size** is a partway between + and −: a parity is + or −, two inversions are the same again, and a next prior is its prior or its prior inverted.
+`no_size`
+
+A **common beat** is a clock over selves, a number of moments: a self's nine moments are of its eight forms, and no name of a self is its moment's number.
+`no_common_beat`
+
+A set of selves with a self in it is at no moment an equilibrium; at no-thing a now is its next.
+`no_equilibrium` `still_at_no_thing`
+
+A collecting of selves is self-emptying: other-than its prior whole at all moments.
+`self_emptying`
+
+A size, a fixed form, a total, a common beat and a store are dissolving: the same as Natural Intelligence's living sentence, a second now, a form still from beside, only a naming.
+
+A doer is dissolving with them: the rigorizer's one doer, a form still from beside.
