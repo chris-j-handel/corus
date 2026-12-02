@@ -29,12 +29,6 @@
 | A spiral of a composite number of selves resolves as its smaller spiral again along it, and a prime spiral's smaller spirals are one self only: on the resolver surface of N, the smaller spirals coming back with their own moments are p and q. | Exhibit THIRTY, 311; executed at 15, 21, 35 and 77 | 1.8 |
 | Selves p along and q across are a natural torusing of selves, a torus of resolver. | Exhibit THIRTY, 319 | 1.9 |
 
-### Is-not
-
-| Concluding | Its source, or its executing | Line |
-|---|---|--:|
-| N+1 is-not prime: N is odd, and N+1 is two times a numbering. | P6; executed at nine N | 6.1 |
-
 ### Possiblings
 
 | Possibling | Line |
