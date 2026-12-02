@@ -1,0 +1,13 @@
+'the_prime_of_16_191_is_the_prime_here' depends on axioms: [propext, Quot.sound]
+'a_prime_goes_into_every_number_past_one' depends on axioms: [propext, Quot.sound]
+'below_a_square_free_of_the_smaller_primes_is_a_prime' depends on axioms: [propext, Quot.sound]
+'a_prime_between_two_squares_from_the_one_line_bound' depends on axioms: [propext, Quot.sound]
+'the_primes_to_43' depends on axioms: [propext, Quot.sound]
+'the_list_is_up_to_43' does not depend on any axioms
+'a_run_of_89_at_43' does not depend on any axioms
+'the_one_line_route_closes_at_43' depends on axioms: [propext, Quot.sound]
+'two_primes_add_to_n_from_the_two_line_bound' depends on axioms: [propext, Quot.sound]
+'at_27_360_one_to_fifty_nine_has_seventeen_primes' depends on axioms: [propext, Quot.sound]
+'at_25_347_the_seventeen_primes_add_to_four_hundred_forty' does not depend on any axioms
+'at_27_372_a_prime_from_five_on_is_one_from_a_multiple_of_six' depends on axioms: [propext, Quot.sound]
+'at_27_372_nine_before_and_six_after' does not depend on any axioms

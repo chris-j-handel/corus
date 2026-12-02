@@ -1,0 +1,10 @@
+'the_prime_of_16_191_is_the_prime_here' depends on axioms: [propext, Quot.sound]
+'the_primes_have_no_last_one' depends on axioms: [propext, Quot.sound]
+'at_27_360' depends on axioms: [propext, Quot.sound]
+'at_25_347' does not depend on any axioms
+'at_27_361' does not depend on any axioms
+'at_27_363' does not depend on any axioms
+'at_27_371' depends on axioms: [propext]
+'at_27_372_at_all_primes' depends on axioms: [propext, Quot.sound]
+'at_27_372_to_fifty_nine' does not depend on any axioms
+'the_four_at_small_numbers' depends on axioms: [propext, Quot.sound]
