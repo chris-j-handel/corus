@@ -12,7 +12,7 @@ This page is the one index of the session v414primes, from 1 December 2026, 08:2
 
 ## Is: decided at Lean's kernel, at all primes
 
-All ten files below pass `lean` at this end, re-checked on 1 December 2026, 18:00, at Lean 4.33.1 with no library: 106 theorems with their axioms printed, none on `Classical.choice`, none on `sorryAx`. Their records from `leanchecker --fresh` are beside them, all ten at exit 0. The four records that were empty, `TheTripBackFromTheFarSide`, `HomeThroughTwoToZero`, `PrimeNumberings` and `TheTwoWindowsOfTheSmallPrimes`, were empty at a pass: `leanchecker --fresh` writes nothing and exits 0. They now say so, in the form of the other six.
+All ten files below pass `lean` at this end, re-checked on 1 December 2026, 18:00, at Lean 4.33.1 with no library: 106 theorems with their axioms printed, none on `Classical.choice`, none on `sorryAx`. Their records from `leanchecker --fresh` are beside them, all ten at exit 0. The four records with nothing in them, `TheTripBackFromTheFarSide`, `HomeThroughTwoToZero`, `PrimeNumberings` and `TheTwoWindowsOfTheSmallPrimes`, had nothing in them at a pass: `leanchecker --fresh` writes nothing and exits 0. They now say exit 0, in the form of the other six.
 
 | Concluding | Its file, in `incoming/v414primes/instruments/` |
 |---|---|
