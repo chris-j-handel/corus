@@ -12,13 +12,17 @@ Gathering-Value · Hard Problem Registry
 - **Possible incohering** · "An Open Registry of Hard Problems in Science" → The subtitle has no -ing and no relation unfolded. A re-saying beside it: an -ing in place of *An Open Registry of*, at the relation the subtitle unfolds.
 - **An explaining** · Each *sharing* of this file is said at its improving as Natural Naming has it, one concept with one name: *sharing*, one sense, one item of Exhibit ONE's list, a key, 4-now-co-same-existing, with its parity, 7-now-observing, going from a self across with 6 and 10 or along with 9, 2.5. A *sharing* with a sense other than this one is said with the naming of its own concept at its sentence.
 - **An explaining** · Its address lines also have working notes, *In view at v342*, *no fetch* and *keyed at the next pass*, a record of passes and no part of science's language; each leaves at its next pass.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 908 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## The conditions prior
 
 - **Possible incohering** · "Where science has a method for problems, five conditions stand prior to its acting." → Two sayings part at five conditions prior. This file has them conditions of any field's testing, and 4.1 has them "Five, standing within every entry."; beside them, the conditions prior are this registry's own account of a field's testing, beside an opening of fields' own words, a field's statement and procedure its field's own and a Natural Intelligence saying named as one at its own place, neither erased by the other. Five a field's own, at each entry, or this registry's account, said once and at no arrival.
 - **Possible incohering** · "The statement holds across readings." → Two sayings part at each of 255 entries' "Conditions prior. The statement holds across readings": the line scientific method's own condition, whole; or this registry's own account of it, re-said at each entry as "The statement is fixed across observings", one motion deciding *holds* and *readings* at 255 entries.
+- **An explaining** · Both, a partner's is of 29 November, 15:21, at the managing: the five conditions prior are Natural Intelligence's five fixings, one five said at two living files; Natural Intelligence 1.4, *Each of these five is a second now.* The pairing, and its executing at v410euler, are at Natural Intelligence's gathering file, 1.4. This file's words are a field's own, and no word of them is altered by it. — at "Where science has a method for problems, five conditions stand prior to its acting."
 
 ## 1 What stands open, and what stands firm
+
+- **Possible exploring** · This registry as *the left side* of one living surface, a partner's saying of 29 November: a still image of stable form living, in a field's own words, with nothing wrong in observing it and learning from it. With it, *exhibit twenty one is the beginning of the form of ten fixings*: an entry whole in its field's best words at its side, the natural explaining in the best of its own words at its side, and the ten fixings between. — at "This is an open registry"
 
 ## 2 Hard problems in science
 
@@ -249,6 +253,9 @@ Gathering-Value · Hard Problem Registry
 ### 8 The measurement problem
 
 ### 9 P versus NP
+
+- **An explaining** · The field's own statement has the five conditions prior, a condition a line. A term has a definition, and the answer is one at all alphabets. Machine, step, length and polynomial time have determinate reference. The classes coincide or do not, fixed while worked on. A machine on a given answers as it did at all its executings. All executings open with the given alone. Its sixth, a problem's own: the machine answers the question's yes and no and no other, over all givens of all lengths, with one bound. — at "Whether every decision problem whose solutions can be verified in polynomial time can also be solved in polynomial time"
+- **Possible exploring** · A sentence of a field has its standing said one of four ways: proved can't; proved can't on a condition, the condition named; not settled yet, a record and no proof; and not proved. At this entry: an argument working with any helper given to a machine, proved can't; an argument by a simple property of most questions, proved can't on a condition; no argument settling it, not settled yet; mathematics as a whole not settling it, not proved. — at "A fact of the matter about the classes' relation, expressible in the framework."
 
 ### 10 The problem of induction
 
@@ -805,3 +812,5 @@ Gathering-Value · Hard Problem Registry
 - Epigenetic age falling in the early embryo to its lowest near gastrulation and rising after stands beside a field's doctrine of an ageless germline, a problem a field poses at no entry here. *(possible exploring)*
 - What is life, the cell as the unit of life, reductionism and emergence are at no entry here, each a place a scale is read as a kind, an explaining: living and non-living as two kinds parted by a line, a lowest unit of living, a whole reduced to its lowest scale, and a whole arriving as more than its scale inward. Scale is a problem's term at one entry alone, the quantum-classical boundary. Each is an entry in a field's own words, or a field poses none. *(an explaining)*
 - Identical twinning's initiation, a problem fields leave open, stands at no entry of the registry. *(possible exploring)*
+- At entry 153, Riemann: a proof of the hypothesis and of the generalized one was posted on 20 November 2026 by Levent Alpöge, developed with Claude. A statement of the Lean and Mathlib teams said full confidence, and mathematicians are working to understand it. v408primes's rows of it, 42, 47, 49, 50 and 61, are its own sentences beside it, their whole reasons not laid in its sentences. *(possible exploring; v408primes, `incoming/v408primes/The_value_of_v408primes_at_its_wrap.md`)*
+- Twin primes, a problem the field poses: twins are born in all 27,292 universes traveled from the origin to 100,000,000,000, a universe from a me-parity's me again to its next me-parity's. The seam's longest stretch with no twin place is shorter than the universe from B to B by B at B of 17, 19, 23 and 29; at all B it is not yet laid. *(possible exploring; v408primes, `incoming/v408primes/The_whole_reasons_laid.md`, row 31)*

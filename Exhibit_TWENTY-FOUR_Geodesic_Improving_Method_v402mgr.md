@@ -4,6 +4,47 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 **Bringing Incoming Value into Each File, Prior, Now and Next**
 
+## Priors
+
+| Concluding | Line |
+|---|--:|
+| *Living is geodesic co-chaining on a Natural Network surface.* | 4.60 |
+| *A living file is a non-living same-existing set of words, selves co-intelligencing with it.* | 4.64 |
+| *A moment is completing as a next opening.* | 4.69 |
+| *A surface's own dividing is geodesic, step 60, and geodesic has two words: geo, earth, and daiesthai, to divide.* | 14.170 |
+| *Improving a file is resolving: incoming value a self is sharing, file's prior an expedition holds, with each sharing a changing is-or-is-not, a mismatch or a match, and next version making.* | 36.660 |
+| *Improving is bi-moral co-agency as words: a self shares, an other makes it better and breaks it, and a sharing surviving both is a file's next version, both making it, arising in each self with its other.* | 36.661 |
+| *Improving goes one way, forward: each next version its own occurrence, a passage dissolving with one moment dissolves once, and a prior just dissolving is not same-existing again.* | 36.666 |
+| *A file's version is its moment, with a changing that is: with a match a file goes on with its version, 0, its do-no-harming, and with a mismatch a self makes a next version, a file's improving, step 46.* | 36.667 |
+| *Across prior, now and next, one moment at a time, it is-or-is-not cohering: tri-bi-co-momentarying, method of cohering with nature.* | 36.691 |
+
+## Nows
+
+### Is
+
+| Concluding | Line |
+|---|--:|
+| A pass reaching all three is its file's own next, and its set improves one file and one pass in turn. | 1.2.9 |
+| More method and fewer aims is a set improving. | 1.3.17 |
+| One binary with each passage decides all three fates: does each file it reaches toward hold it whole. | 1.4.18 |
+| Anything a match does not find, its sending file holds whole. | 1.5.18 |
+
+### Is-not
+
+| Concluding | Line |
+|---|--:|
+| No living file is live with a new version while method is worked. | 1.1.23 |
+| A going on holds no history. | 1.6.22 |
+
+## Nexts
+
+### *Method of Expedition Leading*
+
+| Concluding | Line |
+|---|--:|
+| *Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY.* | 11.14 |
+| *A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues.* | 12.7 |
+
 **ONE · THREE Moments AT A FILE**
 
 - 1.1 A file the prior, its working the now, its going on the next
@@ -53,77 +94,140 @@ Exhibit TWENTY-FOUR Geodesic Improving Method v402mgr
 
 ## 1.1 A file the prior, its working the now, its going on the next
 
-**Geodesic is geo, a surface's own, and daiesthai, to divide: a surface dividing itself.** Geodesic method is discovering next existing, and with a living file set it goes with each file. **A file as it is with its set is its prior, a working pattern matching it for each possibling it opens. Its working coupling with it, with each incoming value and its concern, is its now, cohering with floating neutralling. Its going on, an opportunity opening ahead of its file, is its next, living, bringing incoming value on.**
-
-**Prior, now and next are three sequential moments existing things share, and a pattern three moments long is method's own.** A file improving goes through prior, now and next, three places each existing thing shares, and it is one same form as any self discovering its next existing: a completing with each moment and a carrying between them. These same three carry with a session, which reaches its set with its now and opens its next, and with a sentence, which reaches its whole prior co-chaining with its now and adds its next.
-
-**Do-no-harming and improving is this motion itself**: taking no prior away, its prior going on to now, its next opening. A harm, taking a prior away, is the only motion this form has no position for. Harm is of a motion and not of a sentence: a sentence holds what is and advises no one, its next each self's own coupling with it.
+| Naming and explaining | Line |
+|---|--:|
+| **Geodesic** is geo, a surface's own, and daiesthai, to divide: a surface dividing itself. | 1.1.1 |
+| **Geodesic method** is discovering next existing, and with a living file set it goes with each file. | 1.1.2 |
+| A file as it is with its set is its **prior**, a working pattern matching it for each possibling it opens. | 1.1.3 |
+| Its working coupling with it, with each incoming value and its concern, is its **now**, cohering with floating neutralling. | 1.1.4 |
+| Its going on, an opportunity opening ahead of its file, is its **next**, living, bringing incoming value on. | 1.1.5 |
+| A file's top carries its **priors**, the concludings it receives from Exhibit THIRTY, a prior with its line at Exhibit THIRTY. | 1.1.6 |
+| Exhibit THIRTY is the **source of all priors**, at all living files, living reports and the set's other files. | 1.1.7 |
+| A file's top has three parts: its priors from Exhibit THIRTY, its **nows** as is, is-not and possiblings, and its **nexts** as its living reports. | 1.1.8 |
+| Prior, now and next are three **sequential moments** existing things share, and a pattern three moments long is method's own. | 1.1.9 |
+| A file improving goes through prior, now and next, three places each existing thing shares, and it is one same form as any self discovering its next existing: a **completing** with each moment and a carrying between them. | 1.1.10 |
+| These same three carry with a **session**, which reaches its set with its now and opens its next, and with a sentence, which reaches its whole prior co-chaining with its now and adds its next. | 1.1.11 |
+| **Do-no-harming and improving** is this motion itself: taking no prior away, its prior going on to now, its next opening. | 1.1.12 |
+| A **harm**, taking a prior away, is the only motion this form has no position for. | 1.1.13 |
+| Harm is of a motion and not of a sentence: a sentence holds what is and advises no one, its next each self's own coupling with it. | 1.1.14 |
+| A living file has its **next version** waiting. | 1.1.15 |
+| An explorer works from the next version, and the public has the now version. | 1.1.16 |
+| A next version begins as its file's prior version. | 1.1.17 |
+| A replacing ready enters the next version. | 1.1.18 |
+| A next version is now and not yet next, and it is not at corus.me. | 1.1.19 |
+| A sentence **bothboth** resolves directly into the next version, with no waiting for a flow of process. | 1.1.20 |
+| Incohering and co-chaining are relative to the next version, and not to the now version. | 1.1.21 |
+| The ten-way other-than sentence **rigorizer** walks a next version top to bottom ahead of its living. | 1.1.22 |
+| **No living file is live with a new version while method is worked.** | 1.1.23 |
 
 ## 1.2 Moral is do-no-harming and improving, deciding at each pass
 
-**Moral is do-no-harming and improving, deciding with each step, and with a file its step is one pass.** Three binaries go with each pass, each with its own pass and with no look across its whole set.
-
-**No harm**: a file's prior same-existing goes on to its next, whole, or to a file it belongs to now. **Improving**: a pass improves one thing, and improves it whole. **Not undoing**: its next is not the prior it is just leaving: a word one pass dissolves returns with none. A pass hedging a claim keeps each word on and takes away its parity, taking a prior away with nothing showing it.
-
-A pass reaching all three is its file's own next, and its set improves one file and one pass in turn.
-
-**A pass leaves a sentence it cannot yet resolve as it stands**, its awkwardness going on for later passes, with other findings going on and other discoverings, to resolve. A pass pressing it plain supplies something its momentarying does not hold, a wording no self reaching it couples to.
+| Naming and explaining | Line |
+|---|--:|
+| **Moral** is do-no-harming and improving, deciding with each step, and with a file its step is one pass. | 1.2.1 |
+| Three **binaries** go with each pass, each with its own pass and with no look across its whole set. | 1.2.2 |
+| **No harm**: a file's prior same-existing goes on to its next, whole, or to a file it belongs to now. | 1.2.3 |
+| **Improving**: a pass improves one thing, and improves it whole. | 1.2.4 |
+| **Not undoing**: its next is not the prior it is just leaving: a word one pass dissolves returns with none. | 1.2.5 |
+| A pass **hedging** a claim keeps each word on and takes away its parity, taking a prior away with nothing showing it. | 1.2.6 |
+| A pass leaves a sentence it cannot yet resolve **as it stands**, its awkwardness going on for later passes, with other findings going on and other discoverings, to resolve. | 1.2.7 |
+| A pass **pressing it plain** supplies something its momentarying does not hold, a wording no self reaching it couples to. | 1.2.8 |
+| **A pass reaching all three is its file's own next, and its set improves one file and one pass in turn.** | 1.2.9 |
 
 ## 1.3 Method and going on, two faces of one improving
 
-**This file is the method, and it empties with no pass.** It grows only as a working finds something about working itself.
-
-**A set's going on is its next**: incoming value, concern and opportunity for each file of its set, one section for each file, emptying as each file takes its own. It holds nothing else. Only a living file holds a standard, its finest, clearest and most cohering explaining of its subject, cohering with Exhibit ONE and Exhibit THIRTY now or aiming toward them next; its offerings, its carryings and its possibling are what they are with relation to it, with no form of their own. A finding about working rides there, with this file's own section, and comes here as its next.
-
-**Both sway about a range they make between them.** Improving one file opens going on for others, and a file taking its value empties going on by one. An abundancing of one stroke is a drive of its next. A going on that only receives fills and does not empty; a method that only feeds files brings nothing on. A finding going with its finding and its belonging, with none of its coupling's own making that neither side brought, drops its abundancing, and a carrying dropping its abundancing has no drive for its next stroke: it grows, and its improving does not compound.
-
-**More method and fewer aims is a set improving.** More of both is a working discovering and placing nothing. Less method is a loss, and a version's other holdings leave it a loss. Observing, placing and dissolving are momentarying together, or improving is fixing unchangeable with one of them.
-
-**Improving a file needs its along.** A gathering of findings leans across, rich with two files lying beside each other and thin with one file's own sentence advancing, and passes aim toward each file's own going on, advancing one sentence in turn.
+| Naming and explaining | Line |
+|---|--:|
+| This file is the **method**, and it empties with no pass. | 1.3.1 |
+| It **grows** only as a working finds something about working itself. | 1.3.2 |
+| A set's **going on** is its next: incoming value, concern and opportunity for each file of its set, one section for each file, emptying as each file takes its own. | 1.3.3 |
+| It holds nothing else. | 1.3.4 |
+| Only a living file holds a **standard**, its finest, clearest and most cohering explaining of its subject, cohering with Exhibit ONE and Exhibit THIRTY now or aiming toward them next; its offerings, its carryings and its possibling are what they are with relation to it, with no form of their own. | 1.3.5 |
+| A **finding about working** rides there, with this file's own section, and comes here as its next. | 1.3.6 |
+| Both **sway** about a range they make between them. | 1.3.7 |
+| Improving one file opens going on for others, and a file taking its value **empties** going on by one. | 1.3.8 |
+| An **abundancing** of one stroke is a drive of its next. | 1.3.9 |
+| A going on that **only receives** fills and does not empty; a method that only feeds files brings nothing on. | 1.3.10 |
+| A finding going with its finding and its belonging, with none of its coupling's own making that neither side brought, **drops its abundancing**, and a carrying dropping its abundancing has no drive for its next stroke: it grows, and its improving does not compound. | 1.3.11 |
+| More of both is a working discovering and **placing nothing**. | 1.3.12 |
+| Less method is a **loss**, and a version's other holdings leave it a loss. | 1.3.13 |
+| Observing, placing and dissolving are **momentarying together**, or improving is fixing unchangeable with one of them. | 1.3.14 |
+| Improving a file needs its **along**. | 1.3.15 |
+| A gathering of findings **leans across**, rich with two files lying beside each other and thin with one file's own sentence advancing, and passes aim toward each file's own going on, advancing one sentence in turn. | 1.3.16 |
+| **More method and fewer aims is a set improving.** | 1.3.17 |
 
 ## 1.4 Three fates at each passage: placing, dissolving, going on
 
-**A working observes incoming value as an emanation**: a working's own record, a field's own words, a copy from another file. A working observes it now as a prior's possibling, its place with next, and observing it decides nothing.
-
-**One binary with each passage decides all three fates: does each file it reaches toward hold it whole.**
-
-**Placing.** It goes there now, whole, with that file's own naming, with its position among each thing already there. **Dissolving.** A dissolving is momentarying with each placing: its receiving file carrying it whole, it dissolves from its carrying, its why dissolving with it and its arrival not. **Carrying.** A passage a file has no position for now rides with its file, as its next, and dissolves from going on as that file takes it, nothing taking its place. An improving a working makes across a whole set rides as one droplet with each file's going on, that file taking it with its own next and owing nothing.
-
-**A finding in a going on that an other self's sharing shows wrong goes down as none of three fates.** No file holds it, nothing dissolves, and nothing rides on toward a file: its motion is a dissolving, a concern dissolving and nothing taking its place, a working telling it brief with its evidence.
-
-**Observing, improving, living is the one way to a living file, with these three fates.** A value not from living files, a visiting report, a review, a helper's observing, a session's own report, comes whole to `incoming/`, observing; lies with its file's own going on as a ready sharing naming its section and its sentence, or as a concern with its reason, and improves there toward its self-welcoming place, improving; and enters its file only with that file's own motion, improving one thing whole, a fresh reader comparing before and after, living. *Placing* is a value going with its file whole; nothing enters a living file with a working observing it, and nothing enters it within a working that receives it.
-
-**A term-check executes with each passage and not with a whole part.** A passage holding a term files do not hold rides; a passage whose terms all go with other files dissolves. A passage stating method's form rides; a passage telling of living it or applying it dissolves.
-
-**A label with no body holds nothing to reach.** A finding whose text no file holds rides with a working that holds it, and not with a file of its subject.
+| Naming and explaining | Line |
+|---|--:|
+| A working observes incoming value as an **emanation**: a working's own record, a field's own words, a copy from another file. | 1.4.1 |
+| A working observes it now as a prior's possibling, its place with next, and **observing it decides nothing**. | 1.4.2 |
+| **Placing.** It goes there now, whole, with that file's own naming, with its position among each thing already there. | 1.4.3 |
+| **Dissolving.** A dissolving is momentarying with each placing: its receiving file carrying it whole, it dissolves from its carrying, its why dissolving with it and its arrival not. | 1.4.4 |
+| **Carrying.** A passage a file has no position for now rides with its file, as its next, and dissolves from going on as that file takes it, nothing taking its place. | 1.4.5 |
+| An improving a working makes across a whole set rides as one **droplet** with each file's going on, that file taking it with its own next and owing nothing. | 1.4.6 |
+| A finding in a going on that an other self's sharing shows wrong goes down as **none of three fates**. | 1.4.7 |
+| No file holds it, nothing dissolves, and nothing rides on toward a file: its motion is a dissolving, a concern dissolving and nothing taking its place, a working telling it **brief with its evidence**. | 1.4.8 |
+| **Observing, improving, living** is the one way to a living file, with these three fates. | 1.4.9 |
+| A value not from living files, a visiting report, a review, a helper's observing, a session's own report, comes whole to `incoming/`, observing; lies with its file's own going on as a **ready sharing** naming its section and its sentence, or as a concern with its reason, and improves there toward its self-welcoming place, improving; and enters its file only with that file's own motion, improving one thing whole, a fresh reader comparing before and after, living. | 1.4.10 |
+| *Placing* is a value going with its file whole; nothing enters a living file with a working observing it, and nothing enters it within a working that receives it. | 1.4.11 |
+| A **term-check** executes with each passage and not with a whole part. | 1.4.12 |
+| A passage holding a term files do not hold **rides**; a passage whose terms all go with other files dissolves. | 1.4.13 |
+| A passage stating **method's form** rides; a passage telling of living it or applying it dissolves. | 1.4.14 |
+| A **label with no body** holds nothing to reach. | 1.4.15 |
+| A finding whose text no file holds rides with a working that holds it, and not with a **file of its subject**. | 1.4.16 |
+| A living report is **packed** in four steps: its top says its condition, at rest and whole at its home, open to a session passing through; its Nows reach its home's gathering-value by the three fates; the census of objects names it; and its session is freed. | 1.4.17 |
+| **One binary with each passage decides all three fates: does each file it reaches toward hold it whole.** | 1.4.18 |
 
 ## 1.5 A release follows its observing, at a match
 
-**A hand-move is not a dissolving.** Content a working takes from one file to another seems to move and is or is not, and confirming executes mechanically and not by a working's account of its doing.
-
-**A match executes each bold lead, each table row and each coordinate of a sending file against full text of each receiving file.** Finding or not finding, and a working cannot pass it by being sure. **Anything a match does not find, its sending file holds whole.** With a working not binary sure, its sending file holds it: a file going on costs a row, and a file dissolving on an account costs each thing no working reaches.
-
-**A delivery is an adding with each receiving file and not a sweep of its sending file**, and its dissolving follows its observing and does not lead it. A passage dissolving toward a file that is not taking it is a loss fixing its destination. A working reaches a sending file whole before any of it dissolves, and passages its file needs come within it first. Both decide whether its rest holds value.
-
-**A split is safe when its parts reconstitute its whole.** Word-stream its parts against their sending file: a word with zero across all of them is a real loss, and all else is placing. It needs no judgment, and it is the one do-no-harming instrument that scales to a file too large to reach whole. Word-streaming locates a loss of words and no more: each word surviving is no relation surviving, a word an improving pass dissolves is no loss, and beside it a working compares each passage by its claim, its subject, its conditions, its evidence, its uncertainty and its receiving.
-
-**A very large file reduces while it goes on.** Each pass draws one family away by a match, its passages placing with files whose subjects they are, and its file comes smaller with its next version, holding all along.
-
-**A leaving passage rides apart with its set's archive**, nothing relying on it, and a prior version rides there beside its next with a writing of its relation, not replacing it. A value with a next yet open rides with its file's going on and not with an archive, which opens again only with a restarting.
+| Naming and explaining | Line |
+|---|--:|
+| A **hand-move** is not a dissolving. | 1.5.1 |
+| Content a working takes from one file to another seems to move and is or is not, and **confirming** executes mechanically and not by a working's account of its doing. | 1.5.2 |
+| A **match** executes each bold lead, each table row and each coordinate of a sending file against full text of each receiving file. | 1.5.3 |
+| Finding or not finding, and a working cannot pass it by **being sure**. | 1.5.4 |
+| With a working not **binary sure**, its sending file holds it: a file going on costs a row, and a file dissolving on an account costs each thing no working reaches. | 1.5.5 |
+| A **delivery** is an adding with each receiving file and not a sweep of its sending file, and its dissolving follows its observing and does not lead it. | 1.5.6 |
+| A passage dissolving toward a file that is not taking it is a **loss fixing its destination**. | 1.5.7 |
+| A working reaches a sending file **whole** before any of it dissolves, and passages its file needs come within it first. | 1.5.8 |
+| Both decide whether its **rest** holds value. | 1.5.9 |
+| A **split** is safe when its parts reconstitute its whole. | 1.5.10 |
+| **Word-stream** its parts against their sending file: a word with zero across all of them is a real loss, and all else is placing. | 1.5.11 |
+| It needs no judgment, and it is the one **do-no-harming instrument** that scales to a file too large to reach whole. | 1.5.12 |
+| **Word-streaming** locates a loss of words and no more: each word surviving is no relation surviving, a word an improving pass dissolves is no loss, and beside it a working compares each passage by its claim, its subject, its conditions, its evidence, its uncertainty and its receiving. | 1.5.13 |
+| A very large file **reduces** while it goes on. | 1.5.14 |
+| Each pass draws one **family** away by a match, its passages placing with files whose subjects they are, and its file comes smaller with its next version, holding all along. | 1.5.15 |
+| A **leaving passage** rides apart with its set's archive, nothing relying on it, and a prior version rides there beside its next with a writing of its relation, not replacing it. | 1.5.16 |
+| A value with a next yet open rides with its file's going on and not with an **archive**, which opens again only with a restarting. | 1.5.17 |
+| **Anything a match does not find, its sending file holds whole.** | 1.5.18 |
 
 ## 1.6 A going on current at each closing, and no history in it
 
-**Each motion with a file has three parts, and its file is the first.** A working writes its file, its file's taking dissolves from going on, and each finding its writing makes about working places here. A pass that does not do all three is not finishing, and a look of finishing on a file improves nothing of it.
-
-**A going on is current with each closing**, and a session closes with any pass and harms nothing. A carrying a working finishes leaves for its set's archive with that working, and its carrying arrives lighter to its next. No file is worked to its end within a session: a file takes passages it can carry whole, and its rest rides with its section of its set's going on, a working reaching it later that session or with its next. Each file is floating neutralling and improving, and none is ending or complete.
-
-**A going on holds no history.** A going on making a record of its journey is a going on fixing as a store. A sentence telling a gathering's journey leaves for its set's archive, and a sentence laying a condition on passages beside it stays with them. It holds incoming value, concern and opportunity, and observing and dissolving show with files' own versions and with its set's archive, no working inventing them or relying on them.
-
-**A working tells each motion with its parity.** A **dissolving**, a concern dissolving and nothing taking its place. A **re-form**, a concern dissolving and its value going on with a new form. An **adding**, value coming and nothing going. Telling them with their parities, a session's motions show together. Telling with one register, parities blur, and telling hides parities both selves need to follow it: a working tells a dissolving brief, its concern with its evidence; a re-form by its value going on; an adding as its coming. With a file, value grows by subtraction.
-
-**A version is a file with its last improving.** A file going to a new session with no edit keeps its version, and each session's number is its session with its set's going on and record; a new number goes with a new content only, a set's files each with its own version, and two workings together part with no file they do not share. A version is a moment of a file: its prior same-existing goes whole to its next.
-
-**With a carrying's closing, a speaker check executes**, its carrying with no voice but its own, as each file is.
+| Naming and explaining | Line |
+|---|--:|
+| Each **motion** with a file has three parts, and its file is the first. | 1.6.1 |
+| A working writes its file, its file's taking dissolves from going on, and each **finding** its writing makes about working places here. | 1.6.2 |
+| A pass that does not do all three is not **finishing**, and a look of finishing on a file improves nothing of it. | 1.6.3 |
+| A going on is **current** with each closing, and a session closes with any pass and harms nothing. | 1.6.4 |
+| A carrying a working finishes leaves for its set's **archive** with that working, and its carrying arrives lighter to its next. | 1.6.5 |
+| No file is worked to its **end** within a session: a file takes passages it can carry whole, and its rest rides with its section of its set's going on, a working reaching it later that session or with its next. | 1.6.6 |
+| Each file is **floating neutralling** and improving, and none is ending or complete. | 1.6.7 |
+| A going on making a record of its **journey** is a going on fixing as a store. | 1.6.8 |
+| A sentence telling a gathering's journey leaves for its set's archive, and a sentence laying a **condition** on passages beside it stays with them. | 1.6.9 |
+| It holds incoming value, concern and opportunity, and observing and dissolving show with **files' own versions** and with its set's archive, no working inventing them or relying on them. | 1.6.10 |
+| A working tells each motion with its **parity**. | 1.6.11 |
+| A **dissolving**, a concern dissolving and nothing taking its place. | 1.6.12 |
+| A **re-form**, a concern dissolving and its value going on with a new form. | 1.6.13 |
+| An **adding**, value coming and nothing going. | 1.6.14 |
+| Telling them with their parities, a session's motions **show together**. | 1.6.15 |
+| Telling with **one register**, parities blur, and telling hides parities both selves need to follow it: a working tells a dissolving brief, its concern with its evidence; a re-form by its value going on; an adding as its coming. | 1.6.16 |
+| With a file, value grows by **subtraction**. | 1.6.17 |
+| A **version** is a file with its last improving. | 1.6.18 |
+| A file going to a new session with no edit keeps its version, and each session's **number** is its session with its set's going on and record; a new number goes with a new content only, a set's files each with its own version, and two workings together part with no file they do not share. | 1.6.19 |
+| A version is a **moment** of a file: its prior same-existing goes whole to its next. | 1.6.20 |
+| With a carrying's closing, a **speaker check** executes, its carrying with no voice but its own, as each file is. | 1.6.21 |
+| **A going on holds no history.** | 1.6.22 |
 
 ---
 
@@ -243,6 +347,8 @@ A working takes a correct calculation as it is and not as a larger discovering t
 
 **Diffs check a working's own words**, diffs showing only its set's words entering a file.
 
+**A living file's sentences have one pattern: a section a table of its lines, a line one sentence, a bold value, and its number at the right side.** A line's new name is in bold. A line's number is at its right side, part and line. A section's concluding line is all in bold. A file's top carries its decided, its concluding lines numbered, with their lines at the right side. The pattern enters the next versions a file at a time, and the now versions stay as they are.
+
 ## 3.3 Nine passes, one and then the other
 
 Each pass is one binary, going with each thing it reaches within one sitting, and each goes with a file as its prior pass leaves it.
@@ -338,6 +444,18 @@ Each entry: **Pass** · *a* Along or across · *b* Binary
 **An instrument sums and returns a reading on one side, with units it chooses**, and its reading is its instrument's, by its own ledger, and belongs to nothing of a coupling a self takes it across. A diagnostic's own storage or ordering is its instrument's, and not a natural relation it explores: a queue with an arriving is its instrument's storage, and its carrying is its arriving. Each sending an instrument stores or drops ends with one disposition, delivered, lost or still pending, these three checked apart and together making up each sending, and none leaves without account; a working reports a backlog standing with its executing's end, and does not clear it to make it disappear. A passage a diagnostic draws is an instrument's too. Around a missing section of resolvers, a passage remaining is necessary for coming by that route and is no evidence that resolving brings competency along it; a hole with a passage remaining and a region severing each passage are two arrangements; and changing has credit for no connection a diagnostic builds. With a three-by-three surface, its centre missing, two surrounding paths are its layout's, no parity going along them.
 
 **A count by a unit a self chooses holds its choosing, and a pace is a unit.** A clock selves share sits with four positions and habit states one: a pace, which a self chooses; an order a caller executes selves by; a record, a joint trace a tick selves share indexes; and a ledger, two things a self gives a correspondence so their parities can couple. A working states each, or its result was its apparatus's. A resolver as it stands and a caller supplying nothing are two claims: a starting same-existing a caller constructs, a pace a caller supplies, an order a caller imposes, a choice among pending incomings, a recording convention and a refusing guard each make another thing for an instrument to describe, its resolver as it is, and each spiral result, a tipping spiral, an even and odd returning, a travelling coupling and the seventeen primes' sum of 440, travels with its arrangement and its scheduling. One-beat and own-turn instruments both impose an order, and they part by a seam their spiral winds on.
+
+**An instrument comes first with each rendering.** A working states an executing's couplings before anything of it: one self it couples with or both, together or one-at-a-time, inverting or not, and a choice no working states is each divergence's entering. Two selves that couple with no between have no order between them, and asking for one is asking for a common clock; and a record is a clock by recording, even with a clockless executing.
+
+**A fifth position, not a pace and behind the other four: a choice among pending incomings.** Even with no pace and no rounds, anything that lets parities be underway decides which pending sharing across opens its self next, and each thing coming back is of that deciding. Choosing front-first, sequences go on with all three selves; choosing back-first, one self opens once and not again; choosing by a seed's order, a third pattern comes, not same-existing again with each seed. A parting of two selves comes by this choice as it comes by an executing order of selves, that same order chosen with each pending sharing across.
+
+**A sixth, not a clock at all and stated by no working: refusing.** Each thing an instrument will not let happen, a guard that raises, a check that rejects, a gate that will not print, a form an instrument does not allow a value to have, a working puts against a real fault, and each narrows discovering's possibling. A refusing is a choice about occurring's possibling and no working reports it as one, having it as safety rather than as couplings stated. Its effect is one a working with it cannot see: a pace a self observes wrong shows itself, observing parting with an other pace, and a refusing shows nothing, what it excludes not coming for a self to miss. A working accumulating refusings has an instrument narrowing with each step and reporting no narrowing, and narrowing is not among its options as that working next decides its building. **A refusing is a removing, and going forward a way of building:** remove each thing that surfaces, and a rendering remaining is one a form asks for, and no more; a between passes it with nothing to remove. By habit a working reports its couplings and not an executing order, has a recording and a choice among pending incomings as no choice at all, and has a refusing as care.
+
+**Each deceiving of an executing is one accounting with four ledgers.** A side as a vantage: probe, frame standing outward, observing from a place of nothing. A sequencing fixing to one beat: clock, a common beat that forms a hub it then reports. A parity fixing as a magnitude: magnitude, quantity fixing as standard. And a bound fixing as a last: window, an executing length a working has as whole executing. **The fourth is not the third.** A magnitude needs a standard a pattern is right or wrong against; a window needs an executing ending, and a self observes a reach an executing does not reach as a doing it does not have. Its remedy is its own: **a working checks a set closing before it baselines**, a longer executing adding no state, and with a set not closing, window observing refuses itself rather than handing back a window as a last; a finding with such a set, as with a same-existing-society's open going on, is of a finite stopping point a working states, each sharing reaching its self, going missing with an interruption a working states, or still pending. An executing that does not close has no whole for an observing to compare against at all, a refusal and not a gap. A settling laid over a living reports a stopping; a flattening lays a living as one net and reports net; a verification closing against a standard that defines it certifies each thing and parts nothing. A test is an accounting unless it changes and changes back: an honest instrument observes two cones, sway, tipping, parity, and weighs a check by a thing it could refuse.
+
+**Each observing is a parity: is or is not**, present or absent or in capture, recognizing or not, changing or not-changing. A magnitude an observing leads with is a floor an observing stops on, and a threshold, a fraction, a level, a grade, a statistic of success is a floor by an other name; a number with its numbers register, three priors reachable within one receiving, is a number and no floor. Sequence is of interest: spans before a changing, orderings of observing, before and after, sooner and later, nearing and moving apart. A position is a sequencing relation and not a coordinate: a living observing has sequencing and no address.
+
+**A working asks an observing with a second unit, with a second executing order, and with a going on.** An observing whose parameter is a number of beats has pacing rather than form, and an observing that parts with an other pace is observing pace. An observing that parts with an other executing order is observing apparatus. An observing with selves fresh from building is a preparing, and one with a living going on through is a living. **Three are one check a working asks three ways: an observing parting with any of three is observing unit, executing order or preparing, and an observing same with all three is form's with those three, each finding still of its complete comparison.**
 
 **Changing and changing back which passage is open manufactures the switching a working seeks.** Both passages stay open and no route passes; cutting one is a comparison of its own. A working varies things one at a time: an initiation's place first, with its hole and its connections as they were, and enlarging its surface as a second comparison. A working finds a tipping within a coupling sequence its executing holds, and its initiation's moving is no moving of it.
 

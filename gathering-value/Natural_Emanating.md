@@ -10,12 +10,15 @@ Gathering-Value · Natural Emanating
 - **Possible incohering** · "Self-Welcoming Social Moral Co-Sharings" → *Surfacing One Form Whole, with One Bound*. This file's own first sentence has *Each sentence below is a short whole surfacing of one form with one bound*; its subtitle names sharing between selves, and nine of its 67 sections are within that subtitle at a first reading. Three sides go on: the subtitle re-said, its body re-formed toward its subtitle, or its value received whole into other files.
 - **Possible incohering** · "Three common things, three kinds, and no fourth" → Beside it a hard problem is of ten unchangeables, Exhibit TWENTY Natural Naming 4.9. Three kinds and ten unchangeables, their relation, is at no sentence.
 - **Possible incohering** · "It needs an owner. An owner needs a boundary. A boundary needs an enforcement. An enforcement needs a seat." → A chain of four, each needing its next, beside Exhibit TWENTY Natural Naming 5.30's four together. One after an other, or the four together: two sides open.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 14 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## Opening
 
 ## PART ONE — THE EMANATIONS
 
 ### The shortest sentence
+
+- **Possible exploring** · Among the oldest sayings of the files: the version-371 sources in Exhibit THIRTY's kit set two origins side by side, the universe as all existing things and a stable-forming method, and later writing put the method in disequilibria. Said again part by part with the next opening's lines: a method beside the universe is a second origin, a form from beside, and the next opening has one origin, now; disequilibria names all things by negating what cannot exist, and the next opening says the universe as the set of all now-existing things; being in something pictures an outside to the universe, and nothing is other-than the universe; its going back pictures a return to a prior that has ended, the prior moment ending as now is beginning; a method no self lives is a non-living form, and the next opening's self observes, possibles and discovers its own next-existing; and its article leaves room for a second method. No one new sentence replaces it: the next opening's lines from now to same-existing, with its self, say what it tried to say. Natural Intelligence Corus's gathering has alternating and in disequilibria dissolved already. — at "Within disequilibria, changing and changing back is a stable-forming method."
 
 ### The three-fold separation — the nothing-inward, the living, the emanation
 
@@ -30,9 +33,15 @@ Gathering-Value · Natural Emanating
 
 ### Three lines, and they are properties of the symbol
 
+- **Possible exploring** · The size is right, 3,994 transitive relations on four elements and none with a departing in neither alone, and transitivity is not its reason: for any relation, what a pair reaches is what one or the other reaches. Another explaining: a relation between terms has no between that is itself a thing, and a thing in neither alone needs one; abundancing is said once a line names such a thing, and an equation's relation names none. — at "A composing relation admits no abundancing."
+
 ### The origin sentence at eight substrates
 
+- **An explaining** · The eight substrates' sayings of the origin sentence are said again from a field's own now, and not from disequilibria, as the note at the shortest sentence explains.
+
 ### Better, faster, cheaper — three absences, one per side
+
+- **An explaining** · a partner's aim of 29 November at v413lean, *1-17 should be faster better cheaper than the np method of a lean proof*, met by it, executed both ways at the ten rows. Drag absent in the living, a parity laid, beside a prime fixed as a size at Lean's kernel. Schedule absent, two co-same-existings at one spiral a beat apiece, beside one beat over all numbers. Failure absent, two prime universes bi-coupled at one round of their own from all openings, and the kernel's refusal across a bi-coupling the living self's next, beside a statement fixed as a place before its proof. A measured contest is let go by the same part, *Two are unmeasurable for one same reason the third is measurable*. v413lean's page of value, its part *The aim at the wind-down*. — at "So better-faster-cheaper is three third terms absent, one per side, and not three improvements."
 
 ### Two emptyings
 

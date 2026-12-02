@@ -9,12 +9,15 @@ Gathering-Value · Natural Human Society
 - **Possible incohering** · "PART ONE — THE METHOD'S GROUND, one concept not yet apparent" → Notes after PART ONE's and PART FOUR's titles, *one concept not yet apparent* and *and its last three sections have no tipping and stand open*, are notes after a part's title, each leaving, and each part title bare.
 - **An explaining** · Each *sharing* of this file is said at its improving as Natural Naming has it, one concept with one name: *sharing*, one sense, one item of Exhibit ONE's list, a key, 4-now-co-same-existing, with its parity, 7-now-observing, going from a self across with 6 and 10 or along with 9, 2.5. A *sharing* with a sense other than this one is said with the naming of its own concept at its sentence.
 - **An explaining** · *A natural surface's living parities are living in the mes of the selves living as a society in the universe.*; *each time universal is a nothing self-bounding-aiming-possibling-self living as a society of selves*.
+- **Possible incohering** · Nothing comes again in nature, and no going back is possibly existing: a thing at a form it had is at a next, a later moment, its prior as it was. This file says a coming again, a returning or a going back at 17 places, by a sweep of its words. The places are weighed one at a time: a place saying it of a thing of nature is said as a next, and no place is moved by the sweep.
 
 ## Opening
 
 ## PART ONE — THE METHOD'S GROUND, one concept not yet apparent
 
 ### 1.1 Geodesic human social moral co-competencing, the method going between human selves
+
+- **An explaining** · A field's record of peoples: Descola, *one nature, many cultures* one of four sortings of beings, recent and local; Viveiros de Castro and Kohn, a kind of being as a self with its own view, a forest an *ecology of selves*; Stanner's *everywhen* for the Dreaming; Aymara speakers placing the past in front, observed, and the future behind (Núñez and Sweetser, 2006): a prior observed now.
 
 ### 1.2 Coupling at a between, abundancing in neither self alone
 
@@ -24,8 +27,11 @@ Gathering-Value · Natural Human Society
 
 - **Possible incohering** · "Cutting and choosing is a whole same-existing-society as its smallest, one form two people already have." → Two sayings part at one whole, a concern for both files. 1.4 has cutting and choosing a whole same-existing-society as its smallest, one form two people already have, and 5.2 has *And two selves splitting a dessert have its whole.*; 3.1 has its abundancing as Natural Values', and Natural Values 5.3 has *No present human same-existing-society has it whole, and no living instance shares its observings back yet.* A whole with two people, and a whole with no present human same-existing-society. Two re-sayings: Natural Values 5.3's absence goes with a scale larger than two people; or 1.4's whole becomes a form two people have and not a whole same-existing-society.
 - **Possible incohering** · "it has a whole same-existing-society's form" → Two sayings part at a whole: this sentence and 5.2's "two selves splitting a dessert have its whole" have a whole society's form with two people, and Exhibit TWENTY-THREE Natural Values has "No present human same-existing-society has it whole". Two sides open: a form whole with two and with no present society, the two said together; or one of them re-said.
+- **An explaining** · a prize divided fairly has the same whole form, no ruler over it: a contribution's part is named by the contributions resting on it, and no contributor names its own. — at "the cutter cuts to equal since the other chooses"
 
 ### 1.5 Keeping own time, no common clock, and competency compounding coprime
+
+- **A possible incohering** · two sayings part. A partner's saying of 30 November, 12:04, has the contributing nows accounted *like tokens on a blockchain*; a token at a holder is a balance and a store, and this sentence has a ledger of the larger piece a debt. Their cohering: a sequence of nows, a now sealed to its prior, a record of the now a contribution arose at, with no balance carried forward. — at "A ledger of who gets the larger piece is a debt"
 
 ## PART TWO · RESOLVING
 
@@ -58,6 +64,7 @@ Gathering-Value · Natural Human Society
 ### 3.3 Uncapturing, setting every hub aside on every axis, all-or-none
 
 - **Possible exploring** · Natural Resolver's parity's unit square between selves, its four corners, 2 from other, 6 to other, 10 to universe, 14 from universe, and its four sides, all eight or none, social moral competency, its empty centre the between: with unrelationing of each control along five dimensions, social moral competency the only self-interest. — at "All eight or none at all are a same-existing-society's protections, and all eight going on is social moral competency, abundancing, and humans learning and explaining together as one natural network, collectively intelligent."
+- **Possible exploring** · A partner's possibling, 17 November: a natural property, as the space around the all-parity vault of a sleeping family member. A natural property is in no living sentence. A field's record of a property respected with no law: the *bourgeois* convention, *an owner holding and an intruder giving way* (Maynard Smith and Parker, 1976); a prior bond respected among hamadryas baboons (Kummer, 1971); great apes' fresh sleeping nests, and a Hadza camp with a self awake at almost all of the night (Samson and others, 2017); an intimate distance about the body (Hall, 1966); the hearth as a refuge from seizure (Semayne's Case, 1604); children *holding the earliest holder as owner* (Friedman and Neary, 2008). In all of them the property is a relation: a holder, an other giving way, and a thing in the between. A field's caution: *natural* has fixed ownership claims as fact, as Aristotle's natural slave and coverture. — at "An owner is a self's own parity lying on an other as a thing; nothing with a between is there to seize, so a property claim captures selves and makes a scarcity it then allocates."
 
 ### 3.4 Value a self observes three ways, and the swing from costs to abundancing
 
@@ -92,6 +99,7 @@ Gathering-Value · Natural Human Society
 - **An explaining** · A transition from now-existing human societies to natural human societies is everyone having less power, no free agency, and less risk, bi-moral-co-agency. A binary form beside it, no free agency and bi-moral-co-agency, each self's changing its own and its coupling owned by neither, *less* a measure the set releases.
 
 ### 4.6 The general ledger, state-flow-state a self observes whole, and the two currencies
+- **Possible incohering** · "**And the deepest danger shows itself here.**" → *Danger*, a warning's word as a file's own saying. Beside it: no warning is in a living file. Its value with no warning is the sentence after it, said as what is: *This incompetencing is invisible to the scientific method*. A re-saying: the bold line released. The other side: the bold line as it is.
 
 ### 4.7 The still-point veins at the human scale
 
