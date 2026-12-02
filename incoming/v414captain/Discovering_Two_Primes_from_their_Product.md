@@ -15,7 +15,6 @@
 | N is-not other-than p × q. | P5 |
 | N is odd. | P6 |
 | p < q: p names the smaller, a naming choice. | P7 |
-| p is past the living now of 0 to 17, its seventeen primes 2 to 59, named 1 to 17. | P8 |
 
 ## Nows
 
@@ -31,9 +30,8 @@
 | A prime arrives at a number by adding it, again and again, from 0, and from N by N less it, again and again. | *From N to Its Own Two Primes*, 1.4 and 1.5 | 1.6 |
 | p and q are the primes, and the only primes, whose arrivings are the same from 0 and from N. | *From N to Its Own Two Primes*, 1.7 | 1.7 |
 | A spiral of a composite number of selves resolves as its smaller spiral again along it, and a prime spiral's smaller spirals are one self only: on the resolver surface of N, the smaller spirals coming back with their own moments are p and q. | Exhibit THIRTY, 311 | 1.8 |
-| Selves p along and q across are a natural torusing of selves, a torus of resolver. | Exhibit THIRTY, 319 | 1.9 |
-| 0 < 1 < 2 < 3 … < 17 < p < q < N: the seventeen primes of the living now of 0 to 17 below p, p below q, and q below N. | P2, P7 and P8 | 1.11 |
-| p, q and N are in the betweens of the seventeen primes' lines: no line of the seventeen primes arrives at p, at q or at N, and no line of theirs is the same from 0 and from N. | P2, P3, P7 and P8, and 1.7 | 1.12 |
+| Selves pq along and pq across, one and then the other, bothbothing, are a natural torusing of selves, a torus of resolver. | Exhibit THIRTY, 319 and 621 | 1.9 |
+| p and q are on the same surface as 2, 3, 5, 7, 11, 13 and 17, among 1 to 17 and not past it: on the natural torusing surface *a scale is only the bi-folding 1–17's bi-inversioning-co-recursioning, inside and outside itself*, and *each number is within a moment of its span*. | P2 and P3; Exhibit THREE, 1.5, 1.7 and 1.8 | 1.10 |
 
 ### Possiblings
 
