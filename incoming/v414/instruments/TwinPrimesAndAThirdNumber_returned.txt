@@ -1,0 +1,10 @@
+lean TwinPrimesAndAThirdNumber.lean   (Lean 4.33.1, no library)
+'twin_primes_past_three_are_the_two_sides_of_a_sixs_zero' depends on axioms: [propext, Quot.sound]
+'a_twin_pairs_third_odd_is_at_a_sixs_three' depends on axioms: [propext, Quot.sound]
+'twin_primes_with_a_third_two_on_are_three_five_seven' depends on axioms: [propext, Quot.sound]
+'a_third_at_a_step_leaving_four_by_six_comes_beside_three_and_five_alone' depends on axioms: [propext, Quot.sound]
+'a_third_at_an_odd_step_is_never_a_prime' depends on axioms: [propext, Quot.sound]
+'the_twin_pairs_below_a_hundred' does not depend on any axioms
+'a_third_six_on_below_a_hundred' does not depend on any axioms
+'a_third_eight_on_below_a_hundred' does not depend on any axioms
+exit 0
