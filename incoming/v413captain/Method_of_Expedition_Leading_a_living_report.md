@@ -300,6 +300,8 @@ Living Report on Aiming and Supporting Explorer Teams
 | An open ask lives at its object's top, in view at a partner's next visit. | 14.13 |
 | An object has one home, and at its session's close it rests whole, its row in the managing table naming its condition. | 14.14 |
 | **A session closes whole: its value at its homes, its learnings lines here, and no value in the session alone.** | 14.15 |
+| An object squeezed of its value rests as artifact, and the expedition carries only objects valued as objects. | 14.16 |
+| A new aiming starts from its best existing object, found and not written, with the best method of reporting, the best naming and explaining, and a chain from its priors to its concluding line, its aiming decided. | 14.17 |
 
 ## Appendix · Common-meaning words
 
