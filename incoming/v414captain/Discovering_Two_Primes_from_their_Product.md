@@ -2,8 +2,6 @@
 
 ## Living Report on Natural Intelligence and Geodesic Method
 
-## *The problem lies between −1 and N+1*
-
 ## Priors
 
 | Prior | Line |
