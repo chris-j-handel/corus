@@ -43,6 +43,7 @@ Living Report on Aiming and Supporting Explorer Teams
 | Exhibit THIRTY is the source of all priors, and a prior carries its line at Exhibit THIRTY. | 11.14 |
 | A suggesting lives a while and rests, and a needed one recurs to its resolving: the living method continues. | 12.7 |
 | A report's undefined terms rise to its top, and at its top a term dissolves, links to its prior, or is placed among its open priors. | 13.12 |
+| A session closes whole: its value at its homes, its learnings lines here, and no value in the session alone. | 14.15 |
 
 ### Is-not
 
@@ -279,6 +280,26 @@ Living Report on Aiming and Supporting Explorer Teams
 | **Open priors** are a method of placing less than cohering things into the living files. | 13.10 |
 | **Pattern matching** is all the discovering of open priors. | 13.11 |
 | **A report's undefined terms rise to its top, and at its top a term dissolves, links to its prior, or is placed among its open priors.** | 13.12 |
+
+## 14 · A session's learnings at its closing
+
+| Naming and explaining | Line |
+|---|--:|
+| A closing session offers its learnings to the leading method, as lines. | 14.1 |
+| A report's aiming is on its top, and its priors with it. | 14.2 |
+| A line is one sentence, decided or open. | 14.3 |
+| No line is a session's own invention. | 14.4 |
+| A word joins a line for the value it carries, never for its source. | 14.5 |
+| A sentence grows out of its priors toward its nexts, from no prior, a name at a time. | 14.6 |
+| A line is all or none at all. | 14.7 |
+| No line gives how many times a walk did something. | 14.8 |
+| Names are the names we have, and no word is fuzzed. | 14.9 |
+| A line's number stays its number while others draw from it. | 14.10 |
+| A picture renews from its rows at a pass, or rests with a line pointing to them. | 14.11 |
+| A line decided at Lean's kernel is past refuting, and it is new only once the field is searched. | 14.12 |
+| An open ask lives at its object's top, in view at a partner's next visit. | 14.13 |
+| An object has one home, and at its session's close it rests whole, its row in the managing table naming its condition. | 14.14 |
+| **A session closes whole: its value at its homes, its learnings lines here, and no value in the session alone.** | 14.15 |
 
 ## Appendix · Common-meaning words
 
