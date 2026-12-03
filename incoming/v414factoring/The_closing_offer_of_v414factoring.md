@@ -22,6 +22,8 @@ The order they compile in, under Lean 4.33.1, commit 819816b2, as one file, or a
 
 It rests on 1 alone: it uses the report's `no_two_selves_of_N_have_the_same_self_on_p_s_spiral_and_on_q_s_spiral`. Compiled here after 1 alone, and after 1 to 4, exit 0 both; Lean's checker of finished work replays both, exit 0. Its theorems rest on propext, Classical.choice and Quot.sound at most; two rest on none.
 
+The same five theorems open v414 mate's block in *What Remains for the Expedition*, line for line. The living Lean carries them once: with both, Lean refuses the second as already declared.
+
 ## 2. The instruments, a checking apiece, with its output
 
 At `instruments/`. An instrument goes with `python3 -I`, and its output is beside it, at `_output.txt`:

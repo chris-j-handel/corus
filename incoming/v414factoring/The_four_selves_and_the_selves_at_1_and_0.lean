@@ -97,7 +97,7 @@ theorem a_times_itself_at_1_on_a_prime_s_spiral {p x : Nat} (hp : IsPrime p) :
 
 /-- At N = p × q, a self's times itself is at 1 on N's spiral if and only if the self is at 1 or
 at the prime less 1 on p's spiral, and at 1 or at the prime less 1 on q's: four selves, 1, N less
-1, and the two whose places on the two spirals differ. -/
+1, and the two whose selves on the two spirals differ. -/
 theorem the_four_selves_whose_times_itself_is_at_1 {p q x : Nat}
     (hp : IsPrime p) (hq : IsPrime q) (hpq : p < q) :
     x * x % (p * q) = 1 ↔ (x % p = 1 ∨ x % p = p - 1) ∧ (x % q = 1 ∨ x % q = q - 1) := by
