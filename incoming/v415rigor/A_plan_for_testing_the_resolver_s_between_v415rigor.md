@@ -1,6 +1,8 @@
-Incoming · v415rigor · 3 December 2026 · a plan laid for the sessions before any executing
+Incoming · v415rigor · 3 December 2026 · v415 rigor's working, folded into the one plan
 
 # A plan for testing the resolver's between: all-parity across, a small N along
+
+*Folded into the one plan, in v415 captain2's line after the partner's word of 10:04: this page is v415 rigor's working, and no plan beside the one plan. The sessions go by the one plan.*
 
 **The aim, in one sentence.** Test whether Exhibit ONE's resolver, with the all-parity string 010101010101 arriving across moment by moment and a small N's bits arriving along, shows anything that follows N's primes and not only N's bits.
 
