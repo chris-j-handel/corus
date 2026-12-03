@@ -169,7 +169,7 @@ They rest on Lean's three standard axioms at most, propext, Classical.choice and
 | At a prime times itself, the walk finds that prime and that prime. | `the_walk_finds_p_and_p_at_p_times_p` |
 | At 2 times an odd numbering, the walk finds nothing. | `the_walk_finds_nothing_at_2_times_an_odd_q` |
 | At an odd prime, the walk finds 1 and that prime, at its gathering. | `the_walk_finds_1_and_N_at_an_odd_prime_N` |
-| At an odd numbering above 1, the walk finds 1 and that numbering if it is prime, and only if it is prime. | `the_walk_finds_1_and_N_exactly_at_an_odd_prime` |
+| At an odd numbering above 1, the walk finds 1 and that numbering if it is prime, and only if it is prime. | `the_walk_finds_1_and_N_at_an_odd_prime_and_only_at_an_odd_prime` |
 | An odd numbering is a times b, a and b prime and a at most b, if the walk at it finds a and b with a above 1, the walk at a finds 1 and a, and the walk at b finds 1 and b; and only with those three finds. | `two_primes_from_their_product_all_or_none` |
 | At 15, 3's spiral and 5's spiral are open at all their selves. | `the_all_open_spirals_at_five_N` |
 | At 161, 7's spiral and 23's spiral are open at all their selves. | `the_all_open_spirals_at_five_N` |

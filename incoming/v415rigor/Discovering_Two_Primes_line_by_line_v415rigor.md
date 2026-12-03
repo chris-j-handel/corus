@@ -60,7 +60,7 @@ The pass of 3 December went through the current version and v415rigor's own pass
 
 **An odd numbering is a times b, a and b prime and a at most b, if the walk at it finds a and b with a above 1, the walk at a finds 1 and a, and the walk at b finds 1 and b; and only with those three finds.** *( is-or-is-not? )*
 
-- Its is resolves: the title, *Discovering Two Primes from their Product*, is true all or none from N alone. The walk at N finds the pair, and the walk at the pair's two says whether they are prime: at 105, three primes, the walk finds 7 and 15, and the walk at 15 finds 3 and 5, not 1 and 15. The theorems are `the_walk_finds_1_and_N_exactly_at_an_odd_prime` and `two_primes_from_their_product_all_or_none`.
+- Its is resolves: the title, *Discovering Two Primes from their Product*, is true all or none from N alone. The walk at N finds the pair, and the walk at the pair's two says whether they are prime: at 105, three primes, the walk finds 7 and 15, and the walk at 15 finds 3 and 5, not 1 and 15. The theorems are `the_walk_finds_1_and_N_at_an_odd_prime_and_only_at_an_odd_prime` and `two_primes_from_their_product_all_or_none`.
 - Its is-not resolves: the walk's pair is p and q if N is two primes' product, and the document leaves open what the walk says to a reader not knowing whether N is.
 
 ## Prior-existings
@@ -288,6 +288,6 @@ The pass of 3 December went through the current version and v415rigor's own pass
 
 ## How to check it
 
-1. Lean 4.33.1, commit 819816b2: `lean instruments/Discovering_Two_Primes_from_their_Product.lean` prints the axioms of all 104 theorems and nothing else.
+1. Lean 4.33.1, commit 819816b2: `lean instruments/Discovering_Two_Primes_from_their_Product.lean` prints the axioms of all 112 theorems and nothing else.
 2. For a replay, the file compiled as a module, `leanchecker <the module's name>`, and `leanchecker --fresh <the module's name>`.
 3. A sentence's Lean is in the tables at the foot of the suggested version.

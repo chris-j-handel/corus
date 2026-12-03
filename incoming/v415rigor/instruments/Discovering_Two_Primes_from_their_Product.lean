@@ -180,14 +180,125 @@ theorem any_self_on_p_s_spiral_with_any_self_on_q_s_spiral_is_one_self_of_N {p q
   obtain ⟨h1, h2⟩ := two_selves_as_one_numbering (Nat.mod_lt a hq0) hy hga
   exact ⟨a, List.mem_range.1 ha, h2, h1⟩
 
+/-! ## R22: the three together, on N bi-folded, 2 × p × q selves -/
+
+/-- 2 and an odd numbering are together at 0 on 1's spiral alone. -/
+theorem two_and_an_odd_numbering_are_together_at_0_on_1_s_spiral_alone {n : Nat}
+    (hn : n % 2 = 1) : ∀ k, k ∣ 2 → k ∣ n → k = 1 := by
+  intro k h2 hk
+  have hle : k ≤ 2 := Nat.le_of_dvd (by decide) h2
+  have hk0 : k ≠ 0 := by
+    rintro rfl
+    have := Nat.eq_zero_of_zero_dvd h2
+    omega
+  rcases (show k = 1 ∨ k = 2 by omega) with h | h
+  · exact h
+  · subst h
+    have := Nat.mod_eq_zero_of_dvd hk
+    omega
+
+/-- On N bi-folded, 2 × p × q selves, no two selves have the same self on 2's spiral, the same
+self on p's and the same self on q's. -/
+theorem no_two_selves_of_N_bi_folded_have_the_same_selves_on_2_s_p_s_and_q_s_spirals
+    {p q a b : Nat} (hp : IsPrime p) (hq : IsPrime q) (hpq : p < q) (hN : (p * q) % 2 = 1)
+    (ha : a < 2 * (p * q)) (hb : b < 2 * (p * q))
+    (h0 : a % 2 = b % 2) (h1 : a % p = b % p) (h2 : a % q = b % q) : a = b := by
+  have hcop : Nat.gcd p q = 1 := by
+    rcases hp.2 _ (Nat.gcd_dvd_left p q) with h | h
+    · exact h
+    · exfalso
+      have hpq' : p ∣ q := h ▸ Nat.gcd_dvd_right p q
+      rcases hq.2 p hpq' with h' | h'
+      · have := hp.1; omega
+      · omega
+  have hcop2 : Nat.gcd 2 (p * q) = 1 :=
+    two_and_an_odd_numbering_are_together_at_0_on_1_s_spiral_alone hN _
+      (Nat.gcd_dvd_left _ _) (Nat.gcd_dvd_right _ _)
+  have key : ∀ x y, x ≤ y → y < 2 * (p * q) → x % 2 = y % 2 → x % p = y % p →
+      x % q = y % q → x = y := by
+    intro x y hxy hy hx2 hxp hxq
+    have d2 : 2 ∣ y - x := Nat.dvd_of_mod_eq_zero (Nat.sub_mod_eq_zero_of_mod_eq hx2.symm)
+    have dp : p ∣ y - x := Nat.dvd_of_mod_eq_zero (Nat.sub_mod_eq_zero_of_mod_eq hxp.symm)
+    have dq : q ∣ y - x := Nat.dvd_of_mod_eq_zero (Nat.sub_mod_eq_zero_of_mod_eq hxq.symm)
+    have dpq : p * q ∣ y - x := Nat.Coprime.mul_dvd_of_dvd_of_dvd hcop dp dq
+    have d2pq : 2 * (p * q) ∣ y - x := Nat.Coprime.mul_dvd_of_dvd_of_dvd hcop2 d2 dpq
+    have : y - x = 0 := Nat.eq_zero_of_dvd_of_lt d2pq (by omega)
+    omega
+  rcases Nat.le_total a b with h | h
+  · exact key a b h hb h0 h1 h2
+  · exact (key b a h ha h0.symm h1.symm h2.symm).symm
+
+/-- On N bi-folded, 2 × p × q selves, a self on 2's spiral, one on p's and one on q's are one
+self. -/
+theorem a_self_on_2_s_spiral_one_on_p_s_and_one_on_q_s_are_one_self_of_N_bi_folded
+    {p q x y z : Nat} (hp : IsPrime p) (hq : IsPrime q) (hpq : p < q) (hN : (p * q) % 2 = 1)
+    (hx : x < 2) (hy : y < p) (hz : z < q) :
+    ∃ a, a < 2 * (p * q) ∧ a % 2 = x ∧ a % p = y ∧ a % q = z := by
+  obtain ⟨c, hc, hcp, hcq⟩ :=
+    any_self_on_p_s_spiral_with_any_self_on_q_s_spiral_is_one_self_of_N hp hq hpq hy hz
+  by_cases h : c % 2 = x
+  · exact ⟨c, by omega, h, hcp, hcq⟩
+  · refine ⟨c + p * q, by omega, by omega, ?_, ?_⟩
+    · rw [Nat.add_mul_mod_self_left]
+      exact hcp
+    · rw [Nat.add_mul_mod_self_right]
+      exact hcq
+
+/-- R22, the three together: on N bi-folded, 2 × p × q selves, a self on 2's spiral, one on p's
+and one on q's are one self, and no other self has all three the same. -/
+theorem the_three_together_on_N_bi_folded {p q x y z : Nat} (hp : IsPrime p) (hq : IsPrime q)
+    (hpq : p < q) (hN : (p * q) % 2 = 1) (hx : x < 2) (hy : y < p) (hz : z < q) :
+    ∃ a, (a < 2 * (p * q) ∧ a % 2 = x ∧ a % p = y ∧ a % q = z) ∧
+      ∀ b, b < 2 * (p * q) → b % 2 = x → b % p = y → b % q = z → b = a := by
+  obtain ⟨a, ha, h0, h1, h2⟩ :=
+    a_self_on_2_s_spiral_one_on_p_s_and_one_on_q_s_are_one_self_of_N_bi_folded hp hq hpq hN
+      hx hy hz
+  exact ⟨a, ⟨ha, h0, h1, h2⟩, fun b hb b0 b1 b2 =>
+    no_two_selves_of_N_bi_folded_have_the_same_selves_on_2_s_p_s_and_q_s_spirals hp hq hpq hN
+      hb ha (b0.trans h0.symm) (b1.trans h1.symm) (b2.trans h2.symm)⟩
+
+/-- At 15, the three of A19 are 2, 3 and 5: on 30 selves, no two selves have all three the same,
+and any three are one self. -/
+theorem at_15_the_three_together_on_30_selves :
+    (∀ a, a < 30 → ∀ b, b < 30 → a % 2 = b % 2 → a % 3 = b % 3 → a % 5 = b % 5 → a = b) ∧
+    (∀ x, x < 2 → ∀ y, y < 3 → ∀ z, z < 5 →
+      ∃ a, a < 30 ∧ a % 2 = x ∧ a % 3 = y ∧ a % 5 = z) := by
+  refine ⟨?_, ?_⟩ <;> decide +kernel
+
+/-- p other-than q is a Prior-existing of R22: at 3 × 3, on 18 selves, 0 and 6 have all three
+the same. -/
+theorem at_3_times_3_two_selves_have_all_three_the_same :
+    0 % 2 = 6 % 2 ∧ 0 % 3 = 6 % 3 ∧ (0 : Nat) ≠ 6 ∧ 6 < 2 * (3 * 3) := by
+  decide
+
+/-- N odd is a Prior-existing of R22: at 2 × 3, on 12 selves, 0 and 6 have all three the
+same. -/
+theorem at_2_times_3_two_selves_have_all_three_the_same :
+    0 % 2 = 6 % 2 ∧ 0 % 3 = 6 % 3 ∧ (0 : Nat) ≠ 6 ∧ 6 < 2 * (2 * 3) := by
+  decide
+
+/-- R22 rests on less than primes: at 2 × 5 × 9, 9 not prime, on 90 selves, no two selves have
+all three the same, and any three are one self. -/
+theorem at_2_times_5_times_9_the_three_together_on_90_selves :
+    ¬ IsPrime 9 ∧
+    (∀ a, a < 90 → ∀ b, b < 90 → a % 2 = b % 2 → a % 5 = b % 5 → a % 9 = b % 9 → a = b) ∧
+    (∀ x, x < 2 → ∀ y, y < 5 → ∀ z, z < 9 →
+      ∃ a, a < 90 ∧ a % 2 = x ∧ a % 5 = y ∧ a % 9 = z) := by
+  refine ⟨?_, ?_, ?_⟩
+  · rintro ⟨_, h⟩
+    rcases h 3 ⟨3, rfl⟩ with h3 | h3 <;> omega
+  · decide +kernel
+  · decide +kernel
+
 /-- p and q are odd: p + q and q less p are even. -/
 theorem p_plus_q_and_q_less_p_are_even {p q : Nat}
     (hp : p % 2 = 1) (hq : q % 2 = 1) (hpq : p < q) :
     (p + q) % 2 = 0 ∧ (q - p) % 2 = 0 := by
   omega
 
-/-- Two spirals **coupling along**: a's selves, then b's selves after them, the last self's next
-the first self: a spiral of a + b selves. A self is its spiral's tag, 0 or 1, and its self there. -/
+/-- Two spirals **coupling along**: a's selves, then b's selves after them, after the last self,
+the self at the opening again: a spiral of a + b selves. A self is its spiral's tag, 0 or 1, with its
+self on that spiral. -/
 def couplingAlong (a b : Nat) : List (Nat × Nat) :=
   (List.range a).map (fun s => (0, s)) ++ (List.range b).map (fun s => (1, s))
 
@@ -373,7 +484,8 @@ theorem middle_after_middle_the_nows_step_by_2_an_odd_now_between (m : Nat) :
   unfold nowOf
   omega
 
-/-- The middles are at the even nows: a now is even exactly when it is a middle's now. -/
+/-- The middles are at the even nows: a now is even if it is a middle's now, and only
+if it is. -/
 theorem the_middles_are_at_the_even_nows (n : Nat) : n % 2 = 0 ↔ ∃ m, nowOf m = n := by
   constructor
   · intro h
@@ -541,8 +653,8 @@ theorem the_open_selves_are_those_of_N_s_self (N k : Nat) :
   unfold openSelves
   simp only [Nat.mod_add_mod]
 
-/-- N's self on a spiral decides which of its selves are open: a self is open for N exactly when
-it is open for N's self on that spiral. -/
+/-- N's self on a spiral decides which of its selves are open: a self is open for N if it is
+open for N's self on that spiral, and only if it is. -/
 theorem n_s_self_on_a_spiral_decides_its_open_selves (N k m : Nat) :
     isOpenSelf N k m = isOpenSelf (N % k) k m := by
   unfold isOpenSelf
@@ -895,7 +1007,7 @@ theorem the_walk_finds_p_and_q_at_the_middle_of_p_and_q_with_1_added_looks {p q 
     the_walk_from_a_middle_finds_p_and_q hp hq hpq hpo hqo (middle p q) 0 (middle p q + 1)
       (by omega) (by omega)⟩
 
-/-- The middle of p and q times itself is N at least: the walk takes more looks than the square
+/-- The middle of p and q times itself is N at least: the walk needs more looks than the square
 root of N. -/
 theorem the_middle_of_p_and_q_times_itself_is_N_at_least {p q : Nat}
     (hpo : p % 2 = 1) (hqo : q % 2 = 1) (hpq : p < q) :
@@ -944,8 +1056,8 @@ def walkWithTheSpiralsFrom (N : Nat) : Nat → Nat → Option (Nat × Nat)
 def walkWithTheSpirals (N : Nat) : Option (Nat × Nat) :=
   walkWithTheSpiralsFrom N (N + 1) 0
 
-/-- From any middle and with any fuel, the walk with the spirals finds what the walk finds: the
-spirals change no middle the walk reaches and no pair it finds. -/
+/-- From any middle and with any fuel, the walk with the spirals finds what the walk finds: with
+the spirals, the middles the walk reaches and the pair it finds stay the same. -/
 theorem the_walk_with_the_spirals_is_the_walk_from_any_middle_with_any_fuel (N fuel m : Nat) :
     walkWithTheSpiralsFrom N fuel m = walkOfTheMiddlesFrom N fuel m := by
   induction fuel generalizing m with
@@ -998,7 +1110,7 @@ theorem the_look_at_a_middle_finds_its_reach {N m r : Nat} (h : m * m = N + r * 
   rw [if_pos (by omega), hfind]
   rfl
 
-/-- The walk finds what the look finds at the least middle where the look finds anything. -/
+/-- The walk finds what the look finds at the least middle at which the look finds anything. -/
 theorem the_walk_finds_the_least_find {N M : Nat} {pq : Nat × Nat}
     (hbefore : ∀ m, m < M → look N m = none) (hat : look N M = some pq) :
     ∀ k m fuel, m + k = M → k < fuel → walkOfTheMiddlesFrom N fuel m = some pq := by
@@ -1109,7 +1221,7 @@ theorem the_walk_finds_1_and_N_at_an_odd_prime_N {N : Nat} (hN : IsPrime N) (hod
   exact the_walk_finds_the_least_find hbefore hat (middle 1 N) 0 (N + 1) (by omega)
     (by unfold middle; omega)
 
-/-- Where the walk finds a pair, the pair is the look's at the least middle where the look finds
+/-- If the walk finds a pair, the pair is the look's at the least middle at which the look finds
 anything, from the middle the walk starts at. -/
 theorem the_walk_s_find_is_the_least_find {N fuel m : Nat} {y : Nat × Nat}
     (h : walkOfTheMiddlesFrom N fuel m = some y) :
@@ -1132,7 +1244,7 @@ theorem the_walk_s_find_is_the_least_find {N fuel m : Nat} {y : Nat × Nat}
         exact hl
       · exact hM3 j (by omega) hj2
 
-/-- Where the walk finds a and b, a times b is N, and a is at most b. -/
+/-- If the walk finds a and b, a times b is N, and a is at most b. -/
 theorem the_walk_s_pair_times_itself_is_N {N a b : Nat}
     (hw : walkOfTheMiddles N = some (a, b)) : a * b = N ∧ a ≤ b := by
   obtain ⟨M, -, hM, -⟩ := the_walk_s_find_is_the_least_find hw
@@ -1186,8 +1298,8 @@ theorem no_gathering_find_at_a_two_factor_product {N a b : Nat} (hab_eq : a * b 
   unfold middle at hMle
   omega
 
-/-- At an odd N above 1, the walk finds 1 and N exactly when N is prime. -/
-theorem the_walk_finds_1_and_N_exactly_at_an_odd_prime {N : Nat} (hodd : N % 2 = 1) (h1 : 1 < N) :
+/-- At an odd N above 1, the walk finds 1 and N if N is prime, and only if N is prime. -/
+theorem the_walk_finds_1_and_N_at_an_odd_prime_and_only_at_an_odd_prime {N : Nat} (hodd : N % 2 = 1) (h1 : 1 < N) :
     walkOfTheMiddles N = some (1, N) ↔ IsPrime N := by
   constructor
   · intro hw
@@ -1217,8 +1329,8 @@ theorem the_walk_finds_1_and_N_exactly_at_an_odd_prime {N : Nat} (hodd : N % 2 =
     exact the_walk_finds_1_and_N_at_an_odd_prime_N hp hodd
 
 /-- **Two primes from their product, all or none.** At an odd N, a and b are primes, a at most b,
-with a times b equal to N, exactly when the walk at N finds a and b with a above 1, the walk at a
-finds 1 and a, and the walk at b finds 1 and b. -/
+with a times b equal to N, if the walk at N finds a and b with a above 1, the walk at a finds 1
+and a, and the walk at b finds 1 and b, and only with those three finds. -/
 theorem two_primes_from_their_product_all_or_none {N a b : Nat} (hodd : N % 2 = 1) :
     (IsPrime a ∧ IsPrime b ∧ a ≤ b ∧ a * b = N) ↔
     (walkOfTheMiddles N = some (a, b) ∧ 1 < a ∧
@@ -1236,8 +1348,8 @@ theorem two_primes_from_their_product_all_or_none {N a b : Nat} (hodd : N % 2 = 
   · rintro ⟨hw, ha1, hwa, hwb⟩
     obtain ⟨hab_eq, hab⟩ := the_walk_s_pair_times_itself_is_N hw
     have hoddab := p_and_q_are_odd (p := a) (q := b) (by rw [hab_eq]; exact hodd)
-    refine ⟨(the_walk_finds_1_and_N_exactly_at_an_odd_prime hoddab.1 ha1).1 hwa,
-      (the_walk_finds_1_and_N_exactly_at_an_odd_prime hoddab.2 (by omega)).1 hwb, hab, hab_eq⟩
+    refine ⟨(the_walk_finds_1_and_N_at_an_odd_prime_and_only_at_an_odd_prime hoddab.1 ha1).1 hwa,
+      (the_walk_finds_1_and_N_at_an_odd_prime_and_only_at_an_odd_prime hoddab.2 (by omega)).1 hwb, hab, hab_eq⟩
 
 /-! ## At the five N -/
 
@@ -1420,7 +1532,7 @@ end Discovering
 #print axioms Discovering.the_walk_s_pair_times_itself_is_N
 #print axioms Discovering.a_pair_s_middle_times_itself
 #print axioms Discovering.no_gathering_find_at_a_two_factor_product
-#print axioms Discovering.the_walk_finds_1_and_N_exactly_at_an_odd_prime
+#print axioms Discovering.the_walk_finds_1_and_N_at_an_odd_prime_and_only_at_an_odd_prime
 #print axioms Discovering.two_primes_from_their_product_all_or_none
 #print axioms Discovering.at_15
 #print axioms Discovering.at_161
@@ -1433,3 +1545,11 @@ end Discovering
 #print axioms Discovering.at_15997
 #print axioms Discovering.the_least_such_middle_at_five_N
 #print axioms Discovering.at_11041
+#print axioms Discovering.two_and_an_odd_numbering_are_together_at_0_on_1_s_spiral_alone
+#print axioms Discovering.no_two_selves_of_N_bi_folded_have_the_same_selves_on_2_s_p_s_and_q_s_spirals
+#print axioms Discovering.a_self_on_2_s_spiral_one_on_p_s_and_one_on_q_s_are_one_self_of_N_bi_folded
+#print axioms Discovering.the_three_together_on_N_bi_folded
+#print axioms Discovering.at_15_the_three_together_on_30_selves
+#print axioms Discovering.at_3_times_3_two_selves_have_all_three_the_same
+#print axioms Discovering.at_2_times_3_two_selves_have_all_three_the_same
+#print axioms Discovering.at_2_times_5_times_9_the_three_together_on_90_selves
