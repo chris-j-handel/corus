@@ -77,7 +77,7 @@ The middle of p and q times itself is N at least.
 ### The seventeen spirals
 
 The selves of the seventeen spirals are 440, no two the same.
-The 440 selves are 2's spiral's 2 selves and the sixteen odd primes' 438 selves.
+The 440 selves are two's alternating's 2 selves and the sixteen odd primes' 438 selves.
 The seventeen primes are the primes from 2 to 59, none between them missing.
 At a middle, its self on a spiral decides the self of its times itself on that spiral.
 With a middle's times itself N with r times r added, its self on a spiral is that of N with r's self times itself added.
@@ -86,8 +86,8 @@ A middle whose times itself is N with a times-itself added is open on all spiral
 N's self on a spiral decides which of its selves are open.
 A middle's self is open with its times itself at the self of N with a times-itself added on that spiral.
 The spirals of the sixteen odd primes open at all their selves are those with N at 0 on them.
-With N odd, 2's spiral is open at both its selves.
-At N = p × q, the spirals open at all their selves are 2's and those of p and q among the seventeen.
+With N odd, two's alternating is open at both its selves.
+At N = p × q, those open at all their selves are two's alternating and the spirals of p and q among the seventeen.
 With the spirals, the walk reaches the same middles and finds the same pair as with no spirals.
 
 ### At the edges of the hypotheses, a line's own hypotheses said in it
@@ -154,7 +154,7 @@ They rest on Lean's three standard axioms at most, propext, Classical.choice and
 | From the middle 0, the walk finds p and q at its look numbered the middle of p and q with 1 added, and finds nothing with one look fewer. | `the_walk_finds_p_and_q_at_the_middle_of_p_and_q_with_1_added_looks` |
 | The middle of p and q times itself is N at least. | `the_middle_of_p_and_q_times_itself_is_N_at_least` |
 | The selves of the seventeen spirals are 440, no two the same. | naming `selvesOfTheSeventeen`; `the_seventeen_spirals_are_440_selves` |
-| The 440 selves are 2's spiral's 2 selves and the sixteen odd primes' 438 selves. | `the_440_selves_are_2_s_spiral_s_2_and_the_sixteen_odd_primes_438` |
+| The 440 selves are two's alternating's 2 selves and the sixteen odd primes' 438 selves. | `the_440_selves_are_two_s_alternating_s_2_and_the_sixteen_odd_primes_438` |
 | The seventeen primes are the primes from 2 to 59, none between them missing. | `the_seventeen_primes_are_the_primes_from_2_to_59` |
 | At a middle, its self on a spiral decides the self of its times itself on that spiral. | `a_middle_s_self_decides_its_times_itself_s_self` |
 | With a middle's times itself N with r times r added, its self on a spiral is that of N with r's self times itself added. | `a_times_itself_on_all_spirals` |
@@ -163,8 +163,8 @@ They rest on Lean's three standard axioms at most, propext, Classical.choice and
 | N's self on a spiral decides which of its selves are open. | `n_s_self_on_a_spiral_decides_its_open_selves`, `the_open_selves_are_those_of_N_s_self` |
 | A middle's self is open with its times itself at the self of N with a times-itself added on that spiral. | naming `isOpenSelf`, `openSelves` |
 | The spirals of the sixteen odd primes open at all their selves are those with N at 0 on them. | `an_odd_spiral_is_all_open_with_N_at_0_on_it` |
-| With N odd, 2's spiral is open at both its selves. | `two_s_spiral_is_all_open` |
-| At N = p × q, the spirals open at all their selves are 2's and those of p and q among the seventeen. | `the_all_open_spirals_are_2_s_p_s_and_q_s` |
+| With N odd, two's alternating is open at both its selves. | `two_s_alternating_is_all_open` |
+| At N = p × q, those open at all their selves are two's alternating and the spirals of p and q among the seventeen. | `the_all_open_are_two_s_alternating_and_p_s_and_q_s_spirals` |
 | With the spirals, the walk reaches the same middles and finds the same pair as with no spirals. | `the_walk_with_the_spirals_is_the_walk_from_any_middle_with_any_fuel`, `the_walk_with_the_spirals_is_the_walk` |
 | At a prime times itself, the walk finds that prime and that prime. | `the_walk_finds_p_and_p_at_p_times_p` |
 | At 2 times an odd numbering, the walk finds nothing. | `the_walk_finds_nothing_at_2_times_an_odd_q` |

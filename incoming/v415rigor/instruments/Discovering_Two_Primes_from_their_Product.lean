@@ -197,9 +197,9 @@ theorem two_and_an_odd_numbering_are_together_at_0_on_1_s_spiral_alone {n : Nat}
     have := Nat.mod_eq_zero_of_dvd hk
     omega
 
-/-- On N bi-folded, 2 × p × q selves, no two selves have the same self on 2's spiral, the same
-self on p's and the same self on q's. -/
-theorem no_two_selves_of_N_bi_folded_have_the_same_selves_on_2_s_p_s_and_q_s_spirals
+/-- On N bi-folded, 2 × p × q selves, no two selves have the same place in two's alternating, the
+same self on p's spiral and the same self on q's. -/
+theorem no_two_selves_of_N_bi_folded_have_the_same_place_in_two_s_alternating_and_selves_on_p_s_and_q_s_spirals
     {p q a b : Nat} (hp : IsPrime p) (hq : IsPrime q) (hpq : p < q) (hN : (p * q) % 2 = 1)
     (ha : a < 2 * (p * q)) (hb : b < 2 * (p * q))
     (h0 : a % 2 = b % 2) (h1 : a % p = b % p) (h2 : a % q = b % q) : a = b := by
@@ -228,9 +228,9 @@ theorem no_two_selves_of_N_bi_folded_have_the_same_selves_on_2_s_p_s_and_q_s_spi
   · exact key a b h hb h0 h1 h2
   · exact (key b a h ha h0.symm h1.symm h2.symm).symm
 
-/-- On N bi-folded, 2 × p × q selves, a self on 2's spiral, one on p's and one on q's are one
-self. -/
-theorem a_self_on_2_s_spiral_one_on_p_s_and_one_on_q_s_are_one_self_of_N_bi_folded
+/-- On N bi-folded, 2 × p × q selves, a place in two's alternating, a self on p's spiral and one
+on q's are one self. -/
+theorem a_place_in_two_s_alternating_a_self_on_p_s_spiral_and_one_on_q_s_are_one_self_of_N_bi_folded
     {p q x y z : Nat} (hp : IsPrime p) (hq : IsPrime q) (hpq : p < q) (hN : (p * q) % 2 = 1)
     (hx : x < 2) (hy : y < p) (hz : z < q) :
     ∃ a, a < 2 * (p * q) ∧ a % 2 = x ∧ a % p = y ∧ a % q = z := by
@@ -244,17 +244,17 @@ theorem a_self_on_2_s_spiral_one_on_p_s_and_one_on_q_s_are_one_self_of_N_bi_fold
     · rw [Nat.add_mul_mod_self_right]
       exact hcq
 
-/-- R22, the three together: on N bi-folded, 2 × p × q selves, a self on 2's spiral, one on p's
-and one on q's are one self, and no other self has all three the same. -/
+/-- R22, the three together: on N bi-folded, 2 × p × q selves, a place in two's alternating, a
+self on p's spiral and one on q's are one self, and no other self has all three the same. -/
 theorem the_three_together_on_N_bi_folded {p q x y z : Nat} (hp : IsPrime p) (hq : IsPrime q)
     (hpq : p < q) (hN : (p * q) % 2 = 1) (hx : x < 2) (hy : y < p) (hz : z < q) :
     ∃ a, (a < 2 * (p * q) ∧ a % 2 = x ∧ a % p = y ∧ a % q = z) ∧
       ∀ b, b < 2 * (p * q) → b % 2 = x → b % p = y → b % q = z → b = a := by
   obtain ⟨a, ha, h0, h1, h2⟩ :=
-    a_self_on_2_s_spiral_one_on_p_s_and_one_on_q_s_are_one_self_of_N_bi_folded hp hq hpq hN
+    a_place_in_two_s_alternating_a_self_on_p_s_spiral_and_one_on_q_s_are_one_self_of_N_bi_folded hp hq hpq hN
       hx hy hz
   exact ⟨a, ⟨ha, h0, h1, h2⟩, fun b hb b0 b1 b2 =>
-    no_two_selves_of_N_bi_folded_have_the_same_selves_on_2_s_p_s_and_q_s_spirals hp hq hpq hN
+    no_two_selves_of_N_bi_folded_have_the_same_place_in_two_s_alternating_and_selves_on_p_s_and_q_s_spirals hp hq hpq hN
       hb ha (b0.trans h0.symm) (b1.trans h1.symm) (b2.trans h2.symm)⟩
 
 /-- At 15, the three of A19 are 2, 3 and 5: on 30 selves, no two selves have all three the same,
@@ -516,8 +516,8 @@ theorem the_seventeen_spirals_are_440_selves :
 /-- The sixteen odd primes, 3 to 59. -/
 def sixteenOddPrimes : List Nat := [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59]
 
-/-- The 440 selves are 2's spiral's 2 selves and the sixteen odd primes' 438 selves. -/
-theorem the_440_selves_are_2_s_spiral_s_2_and_the_sixteen_odd_primes_438 :
+/-- The 440 selves are two's alternating's 2 selves and the sixteen odd primes' 438 selves. -/
+theorem the_440_selves_are_two_s_alternating_s_2_and_the_sixteen_odd_primes_438 :
     seventeenPrimes = 2 :: sixteenOddPrimes ∧
     (selvesOfTheSeventeen.filter fun ks => ks.1 == 2).length = 2 ∧
     (selvesOfTheSeventeen.filter fun ks => ks.1 != 2).length = 438 := by
@@ -758,7 +758,7 @@ theorem spiral_59_at_all_selves : ∀ n, n < 59 →
 
 /-- The seventeen spirals at all selves of N, worked by the kernel one spiral at a time, all or
 none: an odd spiral of k selves has all k open at 0, the middle of 1 and k open at the self of a
-times-itself, and the reach of 1 and k at an other self; 2's spiral at 1 has both its selves open.
+times-itself, and the reach of 1 and k at an other self; two's alternating at 1 has both its selves open.
 -/
 theorem the_seventeen_spirals_at_all_selves_of_N :
     (∀ k ∈ sixteenOddPrimes, ∀ n, n < k →
@@ -814,14 +814,14 @@ theorem an_odd_spiral_is_all_open_with_N_at_0_on_it {N k : Nat}
     · intro h2
       exact absurd h2 h
 
-/-- 2's spiral is open at both its selves with N odd. -/
-theorem two_s_spiral_is_all_open {N : Nat} (hN : N % 2 = 1) : openSelves N 2 = 2 := by
+/-- Two's alternating is open at both its selves with N odd. -/
+theorem two_s_alternating_is_all_open {N : Nat} (hN : N % 2 = 1) : openSelves N 2 = 2 := by
   rw [the_open_selves_are_those_of_N_s_self, hN]
   exact the_seventeen_spirals_at_all_selves_of_N.2
 
-/-- At N = p × q, the spirals of the seventeen open at all their selves are 2's and those of p and q
-among the seventeen. -/
-theorem the_all_open_spirals_are_2_s_p_s_and_q_s {p q k : Nat} (hp : IsPrime p) (hq : IsPrime q)
+/-- At N = p × q, of the seventeen, those open at all their selves are two's alternating and the
+spirals of p and q. -/
+theorem the_all_open_are_two_s_alternating_and_p_s_and_q_s_spirals {p q k : Nat} (hp : IsPrime p) (hq : IsPrime q)
     (hpo : p % 2 = 1) (hqo : q % 2 = 1) (hk : k ∈ seventeenPrimes) :
     openSelves (p * q) k = k ↔ (k = 2 ∨ k = p ∨ k = q) := by
   have hN : p * q % 2 = 1 := by rw [Nat.mul_mod, hpo, hqo]
@@ -830,7 +830,7 @@ theorem the_all_open_spirals_are_2_s_p_s_and_q_s {p q k : Nat} (hp : IsPrime p) 
   rw [hsplit, List.mem_cons] at hk
   rcases hk with h2 | hk
   · subst h2
-    exact ⟨fun _ => Or.inl rfl, fun _ => two_s_spiral_is_all_open hN⟩
+    exact ⟨fun _ => Or.inl rfl, fun _ => two_s_alternating_is_all_open hN⟩
   · have hk3 : 3 ≤ k := by
       have h : ∀ k ∈ sixteenOddPrimes, 3 ≤ k := by decide
       exact h k hk
@@ -849,8 +849,8 @@ theorem the_all_open_spirals_are_2_s_p_s_and_q_s {p q k : Nat} (hp : IsPrime p) 
       · rw [h]; exact Nat.mod_eq_zero_of_dvd (Nat.dvd_mul_right p q)
       · rw [h]; exact Nat.mod_eq_zero_of_dvd (Nat.dvd_mul_left q p)
 
-/-- At 15, 161, 3,599, 3,027 and 15,997 the spirals open at all their selves are 2's, 3's and
-5's; 2's, 7's and 23's; 2's and 59's; 2's and 3's; 2's and 17's. -/
+/-- At 15, 161, 3,599, 3,027 and 15,997, of the seventeen, those open at all their selves are two's
+alternating with 3's and 5's; with 7's and 23's; with 59's; with 3's; with 17's. -/
 theorem the_all_open_spirals_at_five_N :
     seventeenPrimes.filter (fun k => openSelves 15 k == k) = [2, 3, 5] ∧
     seventeenPrimes.filter (fun k => openSelves 161 k == k) = [2, 7, 23] ∧
@@ -1469,7 +1469,7 @@ end Discovering
 #print axioms Discovering.the_middles_are_at_the_even_nows
 #print axioms Discovering.the_middle_of_p_and_q_is_at_the_p_plus_q_now
 #print axioms Discovering.the_seventeen_spirals_are_440_selves
-#print axioms Discovering.the_440_selves_are_2_s_spiral_s_2_and_the_sixteen_odd_primes_438
+#print axioms Discovering.the_440_selves_are_two_s_alternating_s_2_and_the_sixteen_odd_primes_438
 #print axioms Discovering.four_hundred_thirty_eight_is_16_plus_57_times_2_times_3
 #print axioms Discovering.prime_by_its_check
 #print axioms Discovering.the_seventeen_are_the_primes_short_of_60
@@ -1504,8 +1504,8 @@ end Discovering
 #print axioms Discovering.the_seventeen_spirals_at_all_selves_of_N
 #print axioms Discovering.an_odd_spiral_s_open_selves
 #print axioms Discovering.an_odd_spiral_is_all_open_with_N_at_0_on_it
-#print axioms Discovering.two_s_spiral_is_all_open
-#print axioms Discovering.the_all_open_spirals_are_2_s_p_s_and_q_s
+#print axioms Discovering.two_s_alternating_is_all_open
+#print axioms Discovering.the_all_open_are_two_s_alternating_and_p_s_and_q_s_spirals
 #print axioms Discovering.the_all_open_spirals_at_five_N
 #print axioms Discovering.the_look_finds_a_times_itself_alone
 #print axioms Discovering.the_look_before_the_middle_of_p_and_q
@@ -1546,8 +1546,8 @@ end Discovering
 #print axioms Discovering.the_least_such_middle_at_five_N
 #print axioms Discovering.at_11041
 #print axioms Discovering.two_and_an_odd_numbering_are_together_at_0_on_1_s_spiral_alone
-#print axioms Discovering.no_two_selves_of_N_bi_folded_have_the_same_selves_on_2_s_p_s_and_q_s_spirals
-#print axioms Discovering.a_self_on_2_s_spiral_one_on_p_s_and_one_on_q_s_are_one_self_of_N_bi_folded
+#print axioms Discovering.no_two_selves_of_N_bi_folded_have_the_same_place_in_two_s_alternating_and_selves_on_p_s_and_q_s_spirals
+#print axioms Discovering.a_place_in_two_s_alternating_a_self_on_p_s_spiral_and_one_on_q_s_are_one_self_of_N_bi_folded
 #print axioms Discovering.the_three_together_on_N_bi_folded
 #print axioms Discovering.at_15_the_three_together_on_30_selves
 #print axioms Discovering.at_3_times_3_two_selves_have_all_three_the_same

@@ -215,9 +215,9 @@ The pass of 3 December went through the current version and v415rigor's own pass
 
 *As it is:* The 440 other-thans are the sixteen odd primes' 438 selves, (16 + 57) × 2 × 3, and 2's spiral's two selves, 1 + 1.
 
-**The 440 selves are 2's spiral's 2 selves and the sixteen odd primes' 438 selves.** *( is-or-is-not? )*
+**The 440 selves are two's alternating's 2 selves and the sixteen odd primes' 438 selves.** *( is-or-is-not? )*
 
-- Its is resolves: the theorem is `the_440_selves_are_2_s_spiral_s_2_and_the_sixteen_odd_primes_438`. No line after it needs (16 + 57) × 2 × 3, and the odd primes' sum is (their number with the most of them less 2) × 6 at 59 and at no other prime from 3 to 200,000: a property of 59 alone, not of the method.
+- Its is resolves: the theorem is `the_440_selves_are_two_s_alternating_s_2_and_the_sixteen_odd_primes_438`. No line after it needs (16 + 57) × 2 × 3, and the odd primes' sum is (their number with the most of them less 2) × 6 at 59 and at no other prime from 3 to 200,000: a property of 59 alone, not of the method.
 - Its is-not resolves: the line goes on with (16 + 57) × 2 × 3, and its theorem `four_hundred_thirty_eight_is_16_plus_57_times_2_times_3` stays beside it.
 
 ### Line 59
@@ -266,7 +266,7 @@ The pass of 3 December went through the current version and v415rigor's own pass
 | As it is | As suggested |
 |---|---|
 | `a_now_is_440_other_thans` | `the_seventeen_spirals_are_440_selves` |
-| `the_440_other_thans_are_438_and_2` | `the_440_selves_are_2_s_spiral_s_2_and_the_sixteen_odd_primes_438` |
+| `the_440_other_thans_are_438_and_2` | `the_440_selves_are_two_s_alternating_s_2_and_the_sixteen_odd_primes_438` |
 | `the_natural_torusing_is_self_bounding_at_2_and_59` | `the_seventeen_primes_are_the_primes_from_2_to_59` |
 | `priorSequencing`, `priorSequencingFrom` | `walkOfTheMiddles`, `walkOfTheMiddlesFrom` |
 | `priorSequencingWithSpirals`, `priorSequencingWithSpiralsFrom` | `walkWithTheSpirals`, `walkWithTheSpiralsFrom` |
