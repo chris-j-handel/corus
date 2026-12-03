@@ -4,7 +4,7 @@ Incoming · v415rigor · 2 December 2026, second pass 3 December 2026
 
 **The current version's main theorem is true; eight of its Now-existings sentences are not what their theorem or naming states, lines 34, 49, 50, 53, 56, 57, 59 and 62, and fourteen of its Prior-existings sentences are hypotheses of no theorem. This page lays a suggesting beside all of them, with the Lean that makes the suggested sentence a theorem.**
 
-The current version is the one with the Lean of 1,043 lines, newer than the version of #1711. It is laid beside this page as `Discovering_Two_Primes_from_their_Product_as_given_to_v415rigor.txt`, and this page's line numbers are its line numbers. Its Lean compiles with Lean 4.33.1, commit 819816b2, printing its theorems' axioms and nothing else, `leanchecker` replays it, and its theorems rest on propext, Classical.choice and Quot.sound at most. The suggested version beside this page, `Discovering_Two_Primes_from_their_Product.md`, is the current version with all the suggestings below in it. Its Lean, `instruments/Discovering_Two_Primes_from_their_Product.lean`, compiles the same way: 104 theorems and 21 namings, printing their axioms and nothing else, the same three axioms at most, and `leanchecker` replays it, with `--fresh` too.
+The current version is the one with the Lean of 1,043 lines, newer than the version of #1711. It is laid beside this page as `Discovering_Two_Primes_from_their_Product_as_it_arrived_at_v415rigor.txt`, and this page's line numbers are its line numbers. Its Lean compiles with Lean 4.33.1, commit 819816b2, printing its theorems' axioms and nothing else, `leanchecker` replays it, and its theorems rest on propext, Classical.choice and Quot.sound at most. The suggested version beside this page, `Discovering_Two_Primes_from_their_Product.md`, is the current version with all the suggestings below in it. Its Lean, `instruments/Discovering_Two_Primes_from_their_Product.lean`, compiles the same way: 104 theorems and 21 namings, printing their axioms and nothing else, the same three axioms at most, and `leanchecker` replays it, with `--fresh` too.
 
 A suggesting re-says no line by itself: a line moves with both partners' is.
 
@@ -48,7 +48,7 @@ The pass of 3 December went through the current version and v415rigor's own pass
 
 ### v415rigor's pass of 2 December, said again at its short places
 
-1. **The edge lines named N and p again.** *At N = p × p* and *At N = 2 × q* gave N and p second lines, and the hypotheses name them already. Now: *At a prime times itself, the walk finds that prime and that prime. At 2 times an odd numbering, the walk finds nothing. At an odd prime, the walk finds 1 and that prime, at its gathering.*
+1. **The edge lines named N and p again.** *At N = p × p* and *At N = 2 × q* named N and p a second time, and the hypotheses name them already. Now: *At a prime times itself, the walk finds that prime and that prime. At 2 times an odd numbering, the walk finds nothing. At an odd prime, the walk finds 1 and that prime, at its gathering.*
 2. **The Same-existings' hypotheses were false at the edge lines**, which go with other hypotheses. Now: *The lines at the edges of the hypotheses say their own hypotheses in them.*
 3. **The Same-existings called the namings namings of the Lean**, and N's selves, N's surface and the two walks are namings with no Lean definition. Now: *theorems of the Lean beside this page, or namings*, and *A naming the Lean uses is a Lean definition; the tables say which.*
 4. **The even nows were proved one way.** *The middles are at the even nows* is now proved both ways: a now is even if it is a middle's now, and only if it is.
@@ -116,7 +116,7 @@ The pass of 3 December went through the current version and v415rigor's own pass
 
 **The four lines leave this document.** *( is-or-is-not? )*
 
-- Its is resolves: with line 57 said by selves, no line needs other-than; and one name goes with one line, and lines 18 and 19 give it two.
+- Its is resolves: with line 57 said by selves, no line needs other-than; and one name goes with one line, not with both lines 18 and 19 as now.
 - Its is-not resolves: other-than stays with two lines, and line 57 goes on with a name with no theorem.
 
 ### Lines 22 to 25
