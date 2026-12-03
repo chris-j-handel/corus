@@ -1,0 +1,66 @@
+798 pairs of two primes apart, N = p x q odd and below 4,096, one after another
+
+0 as silence, spoken, together, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 1
+   (c) the self turned over at 4304 of 4304 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as silence, spoken, together, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 1
+   (c) the self turned over at 4254 of 4254 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as silence, spoken, in turn, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 8033 of 8033 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 0 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as silence, spoken, in turn, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 8033 of 8033 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 0 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as silence, laid, together, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 2394 of 2394 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 20 (even numbers of 0s 798, odd numbers of 0s 798); 9 1 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as silence, laid, together, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 2394 of 2394 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 20 (even numbers of 0s 798, odd numbers of 0s 798); 9 1 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as silence, laid, in turn, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 4788 of 4788 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 0 (even numbers of 0s 798, odd numbers of 0s 798); 9 0 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as silence, laid, in turn, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: yes; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 4788 of 4788 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 0 (even numbers of 0s 798, odd numbers of 0s 798); 9 0 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, spoken, together, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 1
+   (c) the self turned over at 1772 of 4304 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, spoken, together, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 1
+   (c) the self turned over at 1780 of 4254 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, spoken, in turn, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 2231 of 8033 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, spoken, in turn, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 2231 of 8033 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, laid, together, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 0 of 2394 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, laid, together, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 0 of 2394 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 1 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, laid, in turn, lowest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 0 of 4788 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
+0 as -, laid, in turn, highest place at the start
+   (a) nothing at 17 and 9 through the 0s before the opening item: no; from the opening item on, the same at all moments for 0, 1, 2, 7, 64 0s before it: yes; 9's opening + or - at the speaking's moment 0
+   (c) the self turned over at 0 of 4788 silent moments after it had a place
+   (b) the same at the items for 1, 2, 3, 4, 16, 17 0s after an item, pairs of 798: the self's 8 798 (even numbers of 0s 798, odd numbers of 0s 798); 9 798 (even numbers of 0s 798, odd numbers of 0s 798); the reader's 8 0 (even numbers of 0s 798, odd numbers of 0s 798)
