@@ -1,0 +1,10 @@
+prior +1, arriving +1 and +1: new prior +1, the majority of +1, +1 and -1 is +1; 10 is +0
+prior +1, arriving +1 and -1: new prior -1, the majority of +1, -1 and -1 is -1; 10 is -1
+prior +1, arriving -1 and +1: new prior -1, the majority of -1, +1 and -1 is -1; 10 is -1
+prior +1, arriving -1 and -1: new prior -1, the majority of -1, -1 and -1 is -1; 10 is -1
+prior -1, arriving +1 and +1: new prior +1, the majority of +1, +1 and +1 is +1; 10 is +1
+prior -1, arriving +1 and -1: new prior +1, the majority of +1, -1 and +1 is +1; 10 is +1
+prior -1, arriving -1 and +1: new prior +1, the majority of -1, +1 and +1 is +1; 10 is +1
+prior -1, arriving -1 and -1: new prior -1, the majority of -1, -1 and +1 is -1; 10 is +0
+two arrivings: the new prior is the majority of the two and the prior inverted at 8 of 8
+one arriving: the new prior is the arriving at 4 of 4; none arriving: the prior turned over at 2 of 2
