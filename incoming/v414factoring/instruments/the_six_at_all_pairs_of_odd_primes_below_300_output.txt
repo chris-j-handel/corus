@@ -1,0 +1,6 @@
+odd primes below 300: 61, from 3 to 293
+pairs p < q: 1830, N from 15 to 82919
+the six, six selves at all N, any one alone giving p and q and all six again: 1830 of 1830 pairs, 10980 selves tried
+the betweens, N with 1 added less their number is p + q: 1830 of 1830 pairs
+at 15: the nine [0, 1, 4, 5, 6, 9, 10, 11, 14], the six [4, 5, 6, 9, 10, 11], the betweens [1, 2, 4, 7, 8, 11, 13, 14], 16 less 8 is 8
+all or none: ALL
