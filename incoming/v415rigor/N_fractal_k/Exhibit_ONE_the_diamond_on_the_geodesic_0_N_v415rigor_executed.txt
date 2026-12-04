@@ -1,0 +1,13 @@
+The ladder's N below 400:
+   15 = 3 x 5: h = 4; along with across by h together at turn 5, by -h at 3; across by u at turn r = 1: 4, the middle m = 4; length along 8, width across 2
+   21 = 3 x 7: h = 8; along with across by h together at turn 3, by -h at 7; across by u at turn r = 2: 5, the middle m = 5; length along 10, width across 4
+   35 = 5 x 7: h = 29; along with across by h together at turn 5, by -h at 7; across by u at turn r = 1: 6, the middle m = 6; length along 12, width across 2
+   77 = 7 x 11: h = 43; along with across by h together at turn 11, by -h at 7; across by u at turn r = 2: 9, the middle m = 9; length along 18, width across 4
+   143 = 11 x 13: h = 12; along with across by h together at turn 13, by -h at 11; across by u at turn r = 1: 12, the middle m = 12; length along 24, width across 2
+   161 = 7 x 23: h = 139; along with across by h together at turn 7, by -h at 23; across by u at turn r = 8: 15, the middle m = 15; length along 30, width across 16
+
+73 N = p x q, two odd primes apart below 400, from N alone:
+   (a) length along q + p and width across q - p: along x along - across x across = 4 N at 73 of 73
+   (b) the walk along and the walks across by h and -h, from 0, in step, come together at p and q: 73 of 73
+   (c) the walk across by u at turn r is at the middle m: 73 of 73
+   moments, all walks and comparings: 33664
