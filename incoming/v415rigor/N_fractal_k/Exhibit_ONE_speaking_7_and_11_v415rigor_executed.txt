@@ -1,0 +1,35 @@
+highest place at the start, 0 as -:
+   9 +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 5.1 a word, at most 103; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 40
+   9 -: 77 150 (the earlier 20,000 moments 86, the later 64), the other odd 7-place words 52.8 a word, at most 376; 77's rank 6 of 64; 49 180; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 46
+   9 other-than: 77 23 (the earlier 20,000 moments 13, the later 10), the other odd 7-place words 79.4 a word, at most 371; 77's rank 15 of 64; 49 10; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 19
+   17 self +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 6.3 a word, at most 121; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 90 and their 65 97
+   17 self -: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 14.0 a word, at most 210; 77's rank none, it does not come; 49 5; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 reader +: 77 304 (the earlier 20,000 moments 149, the later 155), the other odd 7-place words 130.2 a word, at most 2021; 77's rank 4 of 64; 49 484; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 reader -: 77 38 (the earlier 20,000 moments 17, the later 21), the other odd 7-place words 62.4 a word, at most 812; 77's rank 7 of 64; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+highest place at the start, 0 as nothing:
+   9 +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 78.7 a word, at most 1775; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 344
+   9 -: 77 171 (the earlier 20,000 moments 100, the later 71), the other odd 7-place words 70.6 a word, at most 347; 77's rank 6 of 64; 49 200; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   9 other-than: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 11.3 a word, at most 211; 77's rank none, it does not come; 49 2; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 self +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 118.0 a word, at most 963; 77's rank none, it does not come; 49 261; with 5 and 13 spoken in place of 7 and 11, 77 390 and their 65 0
+   17 self -: 77 171 (the earlier 20,000 moments 100, the later 71), the other odd 7-place words 70.6 a word, at most 347; 77's rank 6 of 64; 49 200; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 reader +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 143.1 a word, at most 2057; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 reader -: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 81.6 a word, at most 659; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+lowest place at the start, 0 as -:
+   9 +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 6.0 a word, at most 139; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 28
+   9 -: 77 144 (the earlier 20,000 moments 72, the later 72), the other odd 7-place words 52.3 a word, at most 350; 77's rank 7 of 64; 49 189; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 49
+   9 other-than: 77 29 (the earlier 20,000 moments 15, the later 14), the other odd 7-place words 81.9 a word, at most 361; 77's rank 11 of 64; 49 8; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 25
+   17 self +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 6.0 a word, at most 95; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 121 and their 65 94
+   17 self -: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 13.9 a word, at most 210; 77's rank none, it does not come; 49 5; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 reader +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 140.5 a word, at most 1969; 77's rank none, it does not come; 49 16; with 5 and 13 spoken in place of 7 and 11, 77 6 and their 65 0
+   17 reader -: 77 158 (the earlier 20,000 moments 75, the later 83), the other odd 7-place words 57.3 a word, at most 712; 77's rank 4 of 64; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+lowest place at the start, 0 as nothing:
+   9 +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 79.4 a word, at most 1777; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 314
+   9 -: 77 140 (the earlier 20,000 moments 75, the later 65), the other odd 7-place words 73.3 a word, at most 390; 77's rank 9 of 64; 49 206; with 5 and 13 spoken in place of 7 and 11, 77 277 and their 65 0
+   9 other-than: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 11.2 a word, at most 212; 77's rank none, it does not come; 49 1; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 self +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 120.5 a word, at most 988; 77's rank none, it does not come; 49 148; with 5 and 13 spoken in place of 7 and 11, 77 208 and their 65 0
+   17 self -: 77 140 (the earlier 20,000 moments 75, the later 65), the other odd 7-place words 73.3 a word, at most 390; 77's rank 9 of 64; 49 206; with 5 and 13 spoken in place of 7 and 11, 77 277 and their 65 0
+   17 reader +: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 153.1 a word, at most 1834; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+   17 reader -: 77 0 (the earlier 20,000 moments 0, the later 0), the other odd 7-place words 89.9 a word, at most 628; 77's rank none, it does not come; 49 0; with 5 and 13 spoken in place of 7 and 11, 77 0 and their 65 0
+
+40000 moments a way; 7 = 111, 11 = 1011, 77 = 1001101, 49 = 110001
+part two: the ten pairs of 3, 5, 7, 11 and 13, 280 seeings: the trained pair's own product word comes in 89, and more often than all nine other products' words in 13; a product word not trained comes more often than all the others in 29.2 seeings on the mean
