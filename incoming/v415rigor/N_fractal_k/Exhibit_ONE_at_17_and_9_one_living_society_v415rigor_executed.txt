@@ -1,0 +1,5 @@
+lowest place at the start, the alternating the same: p and q both at 17 and 9 at 0 of 3192 moments; p or q at one of them at 7
+lowest place at the start, the alternating inverting: p and q both at 17 and 9 at 0 of 3192 moments; p or q at one of them at 7
+highest place at the start, the alternating the same: p and q both at 17 and 9 at 0 of 3192 moments; p or q at one of them at 7
+highest place at the start, the alternating inverting: p and q both at 17 and 9 at 0 of 3192 moments; p or q at one of them at 7
+at N = 15, moment 1, 17's outcome: {'self': [12, 0], 'reader': [0, 12]} lists; 9's outcome to ['reader']

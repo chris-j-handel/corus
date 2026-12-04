@@ -1,0 +1,60 @@
+
+=== the alternating the same at all moments ===
+N=  15       3x5 | m1: 13=   5 9=   0 9other=  10 | m2: 13=   5 9=   0 9other=   0 | m3: 13=   5 9=   0 9other=   0
+N=  21       3x7 | m1: 13=  21 9=   0 9other=   0 | m2: 13=  21 9=   0 9other=   0 | m3: 13=  21 9=   0 9other=   0
+N=  35       5x7 | m1: 13=  21 9=  20 9other=  54 | m2: 13=  21 9=   0 9other=   0 | m3: 13=  21 9=   0 9other=   0
+N=  77      7x11 | m1: 13=  85 9=  16 9other=  24 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 143     11x13 | m1: 13=  85 9=  80 9other= 218 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 161      7x23 | m1: 13=  85 9=  84 9other= 244 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 187     11x17 | m1: 13=  85 9=  68 9other= 238 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N=  13        13 | m1: 13=   5 9=   0 9other=   8 | m2: 13=   5 9=   0 9other=   0 | m3: 13=   5 9=   0 9other=   0
+N=  14       2x7 | m1: 13=   5 9=   1 9other=  11 | m2: 13=   5 9=   0 9other=   0 | m3: 13=   5 9=   0 9other=   0
+N= 165    3x5x11 | m1: 13=  85 9=  80 9other= 240 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 166      2x83 | m1: 13=  85 9=  81 9other= 243 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 167       167 | m1: 13=  85 9=  80 9other= 242 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 105     3x5x7 | m1: 13=  85 9=  20 9other=  60 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 231    3x7x11 | m1: 13=  85 9=  16 9other= 178 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 169     13x13 | m1: 13=  85 9=  84 9other= 252 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 101       101 | m1: 13=  85 9=  16 9other=  48 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+N= 251       251 | m1: 13=  85 9=   4 9other= 174 | m2: 13=  85 9=   0 9other=   0 | m3: 13=  85 9=   0 9other=   0
+
+=== the alternating inverting at all moments ===
+N=  15       3x5 | m1: 13=   5 9=   0 9other=  10 | m2: 13=  10 9=  10 9other=  15 | m3: 13=   5 9=   5 9other=  15
+N=  21       3x7 | m1: 13=  21 9=   0 9other=   0 | m2: 13=  10 9=  10 9other=  31 | m3: 13=  21 9=  21 9other=  31
+N=  35       5x7 | m1: 13=  21 9=  20 9other=  54 | m2: 13=  42 9=  42 9other=  63 | m3: 13=  21 9=  21 9other=  63
+N=  77      7x11 | m1: 13=  85 9=  16 9other=  24 | m2: 13=  42 9=  42 9other= 127 | m3: 13=  85 9=  85 9other= 127
+N= 143     11x13 | m1: 13=  85 9=  80 9other= 218 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N= 161      7x23 | m1: 13=  85 9=  84 9other= 244 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N= 187     11x17 | m1: 13=  85 9=  68 9other= 238 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N=  13        13 | m1: 13=   5 9=   0 9other=   8 | m2: 13=  10 9=  10 9other=  15 | m3: 13=   5 9=   5 9other=  15
+N=  14       2x7 | m1: 13=   5 9=   1 9other=  11 | m2: 13=  10 9=  10 9other=  15 | m3: 13=   5 9=   5 9other=  15
+N= 165    3x5x11 | m1: 13=  85 9=  80 9other= 240 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N= 166      2x83 | m1: 13=  85 9=  81 9other= 243 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N= 167       167 | m1: 13=  85 9=  80 9other= 242 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N= 105     3x5x7 | m1: 13=  85 9=  20 9other=  60 | m2: 13=  42 9=  42 9other= 127 | m3: 13=  85 9=  85 9other= 127
+N= 231    3x7x11 | m1: 13=  85 9=  16 9other= 178 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N= 169     13x13 | m1: 13=  85 9=  84 9other= 252 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+N= 101       101 | m1: 13=  85 9=  16 9other=  48 | m2: 13=  42 9=  42 9other= 127 | m3: 13=  85 9=  85 9other= 127
+N= 251       251 | m1: 13=  85 9=   4 9other= 174 | m2: 13= 170 9= 170 9other= 255 | m3: 13=  85 9=  85 9other= 255
+
+798 odd N of two primes apart, short of 4,096; moments 1 to 8; the alternating the same:
+  at 13, + as 1, highest place at the start          :     8 of 6384 numberings come to p or q
+  at 13, + as 1, lowest place at the start           :     0 of 6384 numberings come to p or q
+  at 13, other-than as 1, highest place at the start :     0 of 6384 numberings come to p or q
+  at 13, other-than as 1, lowest place at the start  :     0 of 6384 numberings come to p or q
+  at  9, + as 1, highest place at the start          :     0 of 6384 numberings come to p or q
+  at  9, + as 1, lowest place at the start           :     0 of 6384 numberings come to p or q
+  at  9, other-than as 1, highest place at the start :     0 of 6384 numberings come to p or q
+  at  9, other-than as 1, lowest place at the start  :     9 of 6384 numberings come to p or q
+  13 and 9 together at p and q, at one moment: 0 of 6384 moments
+
+798 odd N of two primes apart, short of 4,096; moments 1 to 8; the alternating inverting:
+  at 13, + as 1, highest place at the start          :     4 of 6384 numberings come to p or q
+  at 13, + as 1, lowest place at the start           :     4 of 6384 numberings come to p or q
+  at 13, other-than as 1, highest place at the start :     0 of 6384 numberings come to p or q
+  at 13, other-than as 1, lowest place at the start  :     0 of 6384 numberings come to p or q
+  at  9, + as 1, highest place at the start          :     3 of 6384 numberings come to p or q
+  at  9, + as 1, lowest place at the start           :     4 of 6384 numberings come to p or q
+  at  9, other-than as 1, highest place at the start :     0 of 6384 numberings come to p or q
+  at  9, other-than as 1, lowest place at the start  :     9 of 6384 numberings come to p or q
+  13 and 9 together at p and q, at one moment: 0 of 6384 moments

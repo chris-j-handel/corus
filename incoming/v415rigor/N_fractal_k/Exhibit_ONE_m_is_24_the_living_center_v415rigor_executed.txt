@@ -1,0 +1,28 @@
+(a) The ladder of m extends by 3 to 24; 24 is the even center, +1 = 25 co-linear along:
+   the +1 along comes to 24 at moment 24: m = 24, the between 2 is 0 (0, even, living), the self living
+   the +1 along comes to 25 at moment 25: 25, co-linear, +1 past the center
+   the m ladder: 6, 9, 12, 15, 18, 21, 24 — a step of 3, 24 the next even rung
+
+(b) The wheel of 24 (the surface of 2 and 3):
+   the eight places (units on 24's spiral): [1, 5, 7, 11, 13, 17, 19, 23]
+   all primes above 3 sit at one of the eight places: True (checked to 2000)
+   primes from 24 to 60: [29, 31, 37, 41, 43, 47, 53, 59] — 8 of them, a span of 36 = 60 - 24
+   their places on 24's spiral: [5, 7, 13, 17, 19, 23, 5, 11]
+
+(c) m = 24 for all prime pairs p + q = 48: N = 24 x 24 - r x r = 576 - r x r
+   5 x 43 = 215: m = 24, r = 19, 576 - 361 = 215; p, q at places 5, 19 on 24
+   7 x 41 = 287: m = 24, r = 17, 576 - 289 = 287; p, q at places 7, 17 on 24
+   11 x 37 = 407: m = 24, r = 13, 576 - 169 = 407; p, q at places 11, 13 on 24
+   17 x 31 = 527: m = 24, r = 7, 576 - 49 = 527; p, q at places 17, 7 on 24
+   19 x 29 = 551: m = 24, r = 5, 576 - 25 = 551; p, q at places 19, 5 on 24
+   5 pairs, all with m = 24; the center is one, the reaches r many
+
+(d) N - 24, for the m = 24 pairs, and the along from 24 to 0:
+   N = 215: N - 24 = 191; m - 24 = 0 (the center at the origin); the +1 along from 24 back to 0 is 24 moments
+   N = 287: N - 24 = 263; m - 24 = 0 (the center at the origin); the +1 along from 24 back to 0 is 24 moments
+   N = 407: N - 24 = 383; m - 24 = 0 (the center at the origin); the +1 along from 24 back to 0 is 24 moments
+   N = 527: N - 24 = 503; m - 24 = 0 (the center at the origin); the +1 along from 24 back to 0 is 24 moments
+   N = 551: N - 24 = 527; m - 24 = 0 (the center at the origin); the +1 along from 24 back to 0 is 24 moments
+   centered at 24: the middle is 0, the self living; N - 24 is N drawn toward 0 along
+
+moments, all the resolver's along walks: 50

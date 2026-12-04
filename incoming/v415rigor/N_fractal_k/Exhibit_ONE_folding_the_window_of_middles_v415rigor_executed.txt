@@ -1,0 +1,34 @@
+(a) The window of middles on 2's and 3's spiral:
+   15 = 3 x 5: window on 2's and 3's spiral [4, 5, 6, 7, 8]..., step 1; m = 4 is in it
+   35 = 5 x 7: window on 2's and 3's spiral [6, 9, 12, 15, 18]..., step 3; m = 6 is in it
+   77 = 7 x 11: window on 2's and 3's spiral [9, 12, 15, 18, 21]..., step 3; m = 9 is in it
+   91 = 7 x 13: window on 2's and 3's spiral [10, 11, 13, 14, 16]..., step a weave; m = 10 is in it
+   143 = 11 x 13: window on 2's and 3's spiral [12, 15, 18, 21, 24]..., step 3; m = 12 is in it
+   161 = 7 x 23: window on 2's and 3's spiral [15, 18, 21, 24, 27]..., step 3; m = 15 is in it
+   221 = 13 x 17: window on 2's and 3's spiral [15, 18, 21, 24, 27]..., step 3; m = 15 is in it
+   391 = 17 x 23: window on 2's and 3's spiral [20, 22, 23, 25, 26]..., step a weave; m = 20 is in it
+   one accordion (a steady step) at 54 of 73 N below 400; a weave of two steps at the rest
+
+(b) 5 15 25, as a patch walk: 5 and 25 = 5 x 5 one bifold apart, 15 the linear middle
+   5, 15, 25 are 5 x 1, 5 x 3, 5 x 5 (the base 5 times the borders 1, 3, 5)
+   from 5 to 25 by squaring: [5, 25] (1 bifold); by the linear step 10: [5, 15, 25] (2 steps). A bifold crosses the scale, the linear step crawls it.
+
+(c) The fold: squaring from the surface, does a leap come to the middle m?
+   77: foot 9, m = 9; squaring from the foot: [9] (reaches m: True)
+   91: foot 10, m = 10; squaring from the foot: [10] (reaches m: True)
+   143: foot 12, m = 12; squaring from the foot: [12] (reaches m: True)
+   161: foot 13, m = 15; squaring from the foot: [13] (reaches m: False)
+   a leap comes to m at 15 of 73 N; the leaps step over the middles between
+
+(d) The window in places over the ladder (40 N a size), the seventeen spirals 2..59:
+   legs' places | places saved by the spirals (mean) | its growth for 8 more places
+   8 | 16.07 | 
+   16 | 16.20 | + 0.13 places
+   24 | 16.33 | + 0.13 places
+   32 | 16.14 | + -0.19 places
+   40 | 16.18 | + 0.04 places
+
+In Exhibit ONE at 77: the window on 2's and 3's spiral is [9, 12, 15, 18, 21]... (the multiples of 3)
+   the 9 self squared by a bifold (walk times 9 from 1, two turns) comes to 4; 9 x 9 mod 77 = 4: together True
+
+moments, all the resolver's walks and comparings: 5

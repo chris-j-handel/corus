@@ -1,0 +1,29 @@
+(a), (b), (c) The ladder of consecutive primes from 5: the opening column r x r, m, the 6-wheel
+   N | p x q | p, q on 6's spiral | gap | m = (p+q)/2 | m on 3's spiral | r | r x r | m x m | m x m - N
+   35 | 5 x 7 | 5 and 1 | 2 | 6  | yes | 1 | 1 | 36 | 1
+   77 | 7 x 11 | 1 and 5 | 4 | 9 step 3 | yes | 2 | 4 | 81 | 4
+   143 | 11 x 13 | 5 and 1 | 2 | 12 step 3 | yes | 1 | 1 | 144 | 1
+   221 | 13 x 17 | 1 and 5 | 4 | 15 step 3 | yes | 2 | 4 | 225 | 4
+   323 | 17 x 19 | 5 and 1 | 2 | 18 step 3 | yes | 1 | 1 | 324 | 1
+   437 | 19 x 23 | 1 and 5 | 4 | 21 step 3 | yes | 2 | 4 | 441 | 4
+   667 | 23 x 29 | 5 and 5 | 6 | 26 step 5 | no | 3 | 9 | 676 | 9  <- off the 1 4 bound
+   899 | 29 x 31 | 5 and 1 | 2 | 30 step 4 | yes | 1 | 1 | 900 | 1  <- off the 1 4 bound
+   1147 | 31 x 37 | 1 and 1 | 6 | 34 step 4 | no | 3 | 9 | 1156 | 9  <- off the 1 4 bound
+   1517 | 37 x 41 | 1 and 5 | 4 | 39 step 5 | yes | 2 | 4 | 1521 | 4  <- off the 1 4 bound
+   1763 | 41 x 43 | 5 and 1 | 2 | 42 step 3 | yes | 1 | 1 | 1764 | 1
+   2021 | 43 x 47 | 1 and 5 | 4 | 45 step 3 | yes | 2 | 4 | 2025 | 4
+
+   the opening six, primes 5..23: r x r is 1 4 1 4 1 4, m steps by 3 (the 2 x 3 = 6 wall);
+   the bound breaks at 23 x 29: the gap is 6, r is 3, r x r is 9, m is 26, off the step of 3
+
+   p + q is 0 on 6's spiral and m a multiple of 3 at 20 of 40 consecutive pairs (all pairs of 1 and 5 on 6's spiral)
+
+(d) The diamond in the resolver, the partner's six N:
+   N = 35: along patch 2m = 12, across patch 2r = 2; along x along - across x across = 140 = 4N: True; +1 along comes to m = 6 at moment 6
+   N = 77: along patch 2m = 18, across patch 2r = 4; along x along - across x across = 308 = 4N: True; +1 along comes to m = 9 at moment 9
+   N = 143: along patch 2m = 24, across patch 2r = 2; along x along - across x across = 572 = 4N: True; +1 along comes to m = 12 at moment 12
+   N = 221: along patch 2m = 30, across patch 2r = 4; along x along - across x across = 884 = 4N: True; +1 along comes to m = 15 at moment 15
+   N = 323: along patch 2m = 36, across patch 2r = 2; along x along - across x across = 1292 = 4N: True; +1 along comes to m = 18 at moment 18
+   N = 437: along patch 2m = 42, across patch 2r = 4; along x along - across x across = 1748 = 4N: True; +1 along comes to m = 21 at moment 21
+
+moments, all the resolver's along walks: 162

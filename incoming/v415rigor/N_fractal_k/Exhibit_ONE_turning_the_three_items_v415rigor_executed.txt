@@ -1,0 +1,13 @@
+The three items 7, 11 and 77, their strings and their selves on the seventeen spirals:
+   p =  7 =     111 | selves: [1, 1, 2, 0, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+   q = 11 =    1011 | selves: [1, 2, 1, 4, 0, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]
+   N = 77 = 1001101 | selves: [1, 2, 2, 0, 0, 12, 9, 1, 8, 19, 15, 3, 36, 34, 30, 24, 18]
+   (A) 7's selves joined by 11's times: turned selves [1, 2, 2, 0, '·', 12, 9, 1, 8, 19, 15, 3, 36, 34, 30, 24, 18]; walked back 77 = 1001101 (is 77)
+   (B) 77's selves joined by 11's over: turned selves [1, 1, 2, 0, '·', 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]; walked back 7 = 111 (is 7)
+   (C) 77's selves joined by 7's over: turned selves [1, 2, 1, '·', 0, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]; walked back 11 = 1011 (is 11)
+
+798 pairs of two primes apart, N odd and below 4,096:
+   (A) p's selves by q's times, walked back to N's string: 798 of 798
+   (B) N's selves by q's over, walked back to p's string: 798 of 798
+   (C) N's selves by p's over, walked back to q's string: 798 of 798
+   (D) N alone, x's over tried for x = 3, 5, 7 and on: p and q found at 798 of 798, in 8706 moments; trying x = 3, 5, 7 and on as a divisor of N is 4353 tries, two moments a try

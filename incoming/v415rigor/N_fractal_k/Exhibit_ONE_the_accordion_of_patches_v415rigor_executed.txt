@@ -1,0 +1,29 @@
+(a), (b) The accordion in the resolver, at N below 400:
+   15 = 3 x 5: 4 bifolds and 1 joinings, 5 walks, to 2 to the 16's self 1; the walk of 4 from the lowest middle 4 crosses 0 middles to m = 4, with 0 together before m
+   77 = 7 x 11: 6 bifolds and 4 joinings, 10 walks, to 2 to the 78's self 36; the walk of 4 from the lowest middle 9 crosses 0 middles to m = 9, with 0 together before m
+   91 = 7 x 13: 6 bifolds and 4 joinings, 10 walks, to 2 to the 92's self 74; the walk of 4 from the lowest middle 10 crosses 0 middles to m = 10, with 0 together before m
+   129 = 3 x 43: 7 bifolds and 2 joinings, 9 walks, to 2 to the 130's self 16; the walk of 4 from the lowest middle 12 crosses 11 middles to m = 23, with 1 together before m
+   143 = 11 x 13: 7 bifolds and 2 joinings, 9 walks, to 2 to the 144's self 27; the walk of 4 from the lowest middle 12 crosses 0 middles to m = 12, with 0 together before m
+   393 = 3 x 131: 8 bifolds and 4 joinings, 12 walks, to 2 to the 394's self 16; the walk of 4 from the lowest middle 20 crosses 47 middles to m = 67, with 0 together before m
+
+73 N = p x q, two odd primes apart below 400:
+   (a) bifolds and joinings come to the self of 2 to the N + 1 at 73 of 73; walks: 5 to 15, 786 in all
+   (b) the walk of 4 from the lowest middle names p and q at 73 of 73; middles crossed, all N: 790; togethers before m, at a middle whose patch less N is no square patch: 19
+   moments, all walks and comparings: 5377
+
+(c) The speaker's arithmetic, 40 N a size, legs of 8 to 32 places:
+   legs' places (N of twice as many, or 1 fewer) | walks of the accordion to 2 to the N + 1, median | middles the walk of 4 crosses, median | its growth for 8 more places of N
+   8 | 23 | 0 | 
+   12 | 34 | 19 | 
+   16 | 46 | 236 | x 12.4
+   20 | 59 | 1042 | x 4.4
+   24 | 72 | 81738 | x 78.4
+   28 | 82 | 919548 | x 11.2
+   32 | 95 | 13523130 | x 14.7
+   (iii) bi-folding the patches, on 2 to the k's spiral, k = 1 to 18:
+   N = 77 (7 places, on 8's spiral at 5): pairs (m, r) at k = 1 to 18: 2 4 8 16 32 64 ... 262144; the part of the middles that stay: 1.0000 0.5000 0.5000 0.2500 0.1250 0.1250 ... 0.1250 0.1250 0.1250 0.1250 0.1250
+   N = 91 (7 places, on 8's spiral at 3): pairs (m, r) at k = 1 to 18: 2 4 8 16 32 64 ... 262144; the part of the middles that stay: 1.0000 0.5000 0.2500 0.2500 0.2500 0.2500 ... 0.2500 0.2500 0.2500 0.2500 0.2500
+   N = 161 (8 places, on 8's spiral at 1): pairs (m, r) at k = 1 to 18: 2 4 8 16 32 64 ... 262144; the part of the middles that stay: 1.0000 0.5000 0.5000 0.2500 0.2500 0.1250 ... 0.0420 0.0419 0.0417 0.0417 0.0417
+   N = 393 (9 places, on 8's spiral at 1): pairs (m, r) at k = 1 to 18: 2 4 8 16 32 64 ... 262144; the part of the middles that stay: 1.0000 0.5000 0.5000 0.2500 0.2500 0.1250 ... 0.0420 0.0419 0.0417 0.0417 0.0417
+   N = 12419983029841954993 (64 places, on 8's spiral at 1): pairs (m, r) at k = 1 to 18: 2 4 8 16 32 64 ... 262144; the part of the middles that stay: 1.0000 0.5000 0.5000 0.2500 0.2500 0.1250 ... 0.0420 0.0419 0.0417 0.0417 0.0417
+   pairs = 2 to the k at all k and all five N: True

@@ -1,0 +1,6 @@
+798 pairs of two primes apart, N = p x q odd and below 4,096, one after another in one living society
+moments spoken: 511129
+the moment 9 is alike at all places is a's moment on N's spiral, the least common to p's and q's (K27): 798 of 798
+p or q named at the parting at the moment over 2, with the opening a (3, or 2 with 3 in N) (K28): 593 of 798
+p or q named with the next a as needed: 798 of 798; how many a's: {1: 593, 2: 125, 3: 49, 4: 21, 5: 8, 6: 2}
+a's passed over: {'the power at the moment over 2 is -1': 231, 'the moment odd': 97}

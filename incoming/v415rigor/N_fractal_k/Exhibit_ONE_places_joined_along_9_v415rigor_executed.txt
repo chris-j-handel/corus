@@ -1,0 +1,37 @@
+798 pairs of two primes apart, N odd and below 4,096; thirteen places; 13 moments a pair
+
+(1) p into 1, q into 2: p x q at 17 or 9
+   chain  | 9 up   | all moments | 0 as -       | seen at 4 pairs, locked in at 1; the next pair's, seen at 2
+   chain  | 9 up   | all moments | 0 as nothing | seen at 11 pairs, locked in at 0; the next pair's, seen at 11
+   chain  | 9 up   | once        | 0 as -       | seen at 3 pairs, locked in at 0; the next pair's, seen at 1
+   chain  | 9 up   | once        | 0 as nothing | seen at 16 pairs, locked in at 0; the next pair's, seen at 17
+   chain  | 9 down | all moments | 0 as -       | seen at 2 pairs, locked in at 2; the next pair's, seen at 2
+   chain  | 9 down | all moments | 0 as nothing | seen at 1 pairs, locked in at 0; the next pair's, seen at 2
+   chain  | 9 down | once        | 0 as -       | seen at 10 pairs, locked in at 0; the next pair's, seen at 1
+   chain  | 9 down | once        | 0 as nothing | seen at 1 pairs, locked in at 0; the next pair's, seen at 3
+   spiral | 9 up   | all moments | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 up   | all moments | 0 as nothing | seen at 19 pairs, locked in at 0; the next pair's, seen at 12
+   spiral | 9 up   | once        | 0 as -       | seen at 2 pairs, locked in at 0; the next pair's, seen at 2
+   spiral | 9 up   | once        | 0 as nothing | seen at 4 pairs, locked in at 0; the next pair's, seen at 4
+   spiral | 9 down | all moments | 0 as -       | seen at 2 pairs, locked in at 1; the next pair's, seen at 1
+   spiral | 9 down | all moments | 0 as nothing | seen at 7 pairs, locked in at 0; the next pair's, seen at 8
+   spiral | 9 down | once        | 0 as -       | seen at 3 pairs, locked in at 0; the next pair's, seen at 2
+   spiral | 9 down | once        | 0 as nothing | seen at 4 pairs, locked in at 0; the next pair's, seen at 4
+
+(2) N into 1, the all-parity alternating into 2: p and q together at 17 or 9
+   chain  | 9 up   | all moments | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   chain  | 9 up   | all moments | 0 as nothing | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   chain  | 9 up   | once        | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   chain  | 9 up   | once        | 0 as nothing | seen at 1 pairs, locked in at 0; the next pair's, seen at 1
+   chain  | 9 down | all moments | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   chain  | 9 down | all moments | 0 as nothing | seen at 0 pairs, locked in at 0; the next pair's, seen at 4
+   chain  | 9 down | once        | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   chain  | 9 down | once        | 0 as nothing | seen at 1 pairs, locked in at 0; the next pair's, seen at 1
+   spiral | 9 up   | all moments | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 up   | all moments | 0 as nothing | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 up   | once        | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 up   | once        | 0 as nothing | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 down | all moments | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 down | all moments | 0 as nothing | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 down | once        | 0 as -       | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
+   spiral | 9 down | once        | 0 as nothing | seen at 0 pairs, locked in at 0; the next pair's, seen at 0
