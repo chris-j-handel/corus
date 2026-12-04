@@ -1,0 +1,24 @@
+(a), (b) The along walk of +1 comes to m at moment m; m's between and self:
+   N = 60 = 6 x 10: m = 8 (r = 2); +1 along comes to m at moment 8; the between leg 2 at m is 0 (0, a living even middle); the self 8 mod 6 is 2, living, no crossing
+   N = 77 = 7 x 11: m = 9 (r = 2); +1 along comes to m at moment 9; the between leg 2 at m is 1 (odd); the self 9 mod 7 is 2, living, no crossing
+   N = 65 = 5 x 13: m = 9 (r = 4); +1 along comes to m at moment 9; the between leg 2 at m is 1 (odd); the self 9 mod 5 is 4, living, no crossing
+   N = 143 = 11 x 13: m = 12 (r = 1); +1 along comes to m at moment 12; the between leg 2 at m is 0 (0, a living even middle); the self 12 mod 11 is 1, living, no crossing
+
+   nothing comes to m by a bifold: squaring the surface foot overshoots
+   N = 60: one bifold from the foot 8 leaps to 64, clear past the whole window up to (N + 1) / 2 = 30; only the +1 along comes to a middle in it, 8 moments to m (about root N)
+   N = 77: one bifold from the foot 9 leaps to 81, clear past the whole window up to (N + 1) / 2 = 39; only the +1 along comes to a middle in it, 9 moments to m (about root N)
+
+(c) N = 60 = 6 x 10, 2N = 120: the along walk, the crossings, place 24 and m = 8
+   x =   2: self 2 on 6, other 2 on 10, between 0: the reach r
+   x =   6: self 0 on 6, other 6 on 10, between 0: a crossing on 6
+   x =   8: self 2 on 6, other 8 on 10, between 0: the middle m, living, no crossing
+   x =  10: self 4 on 6, other 0 on 10, between 0: a crossing on 10
+   x =  12: self 0 on 6, other 2 on 10, between 0: a crossing on 6
+   x =  18: self 0 on 6, other 8 on 10, between 0: a crossing on 6
+   x =  20: self 2 on 6, other 0 on 10, between 0: a crossing on 10
+   x =  24: self 0 on 6, other 4 on 10, between 0: a crossing on 6   <- place 24
+   x =  30: self 0 on 6, other 0 on 10, between 0: N or 2N, all back
+
+   place 24: the self is 0 on 6 (a crossing on the small leg), 24 = 4 x 6; m = 8 is the living middle between the crossings 6 and 12, no leap comes to it
+
+moments, all the resolver's along walks: 136
