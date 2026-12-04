@@ -1,0 +1,7 @@
+798 pairs of two primes apart, N odd and below 4,096; the 440 other-thans of the seventeen spirals
+gaps of 1 zeros | q's moments from 0 again | N's string at 17 or 9: 0 pairs (the next pair's N: 0) | a spiral's one + or - other-than at N's self: 1014 (at the next pair's N's self: 1014)
+gaps of 1 zeros | q's moments going on     | N's string at 17 or 9: 0 pairs (the next pair's N: 0) | a spiral's one + or - other-than at N's self: 1093 (at the next pair's N's self: 1093)
+gaps of 3 zeros | q's moments from 0 again | N's string at 17 or 9: 0 pairs (the next pair's N: 0) | a spiral's one + or - other-than at N's self: 1014 (at the next pair's N's self: 1014)
+gaps of 3 zeros | q's moments going on     | N's string at 17 or 9: 0 pairs (the next pair's N: 0) | a spiral's one + or - other-than at N's self: 1093 (at the next pair's N's self: 1093)
+gaps of 7 zeros | q's moments from 0 again | N's string at 17 or 9: 0 pairs (the next pair's N: 0) | a spiral's one + or - other-than at N's self: 1090 (at the next pair's N's self: 1089)
+gaps of 7 zeros | q's moments going on     | N's string at 17 or 9: 3 pairs (the next pair's N: 1) | a spiral's one + or - other-than at N's self: 1033 (at the next pair's N's self: 1032)
