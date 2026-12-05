@@ -49,3 +49,14 @@ These are hopes, held as is-not-yet — open for a later session to confirm or d
 - That the (6,51) crossing, read under the arithmetic ±1 net rather than the all-parity add, carries a residue that means something for N.
 - That the all-parity surface has a stable form for a two-prime N (a close-prime semiprime) in which the cones genuinely triangulate to a factor — the known-input test under Improvings is how we would first see it.
 - That the same-existing-N returns two universes on at the 600-digit scale — the recurrence named in the session, held as a reading, not yet a verdict.
+
+## Neighboring value on the exchange
+
+As of 2026-12-05, so a pickup session starts with the whole two-primes landscape and not only ours. These are other sessions' own work, in progress — pointers, not our findings, and their claims are theirs to stand behind:
+
+- v414captain — *Discovering Two Primes from their Product*, the clean report (merged to main).
+- PR #1713 — v414factoring: *the closing offer, as asked at the exchange* (a session handing off).
+- PR #1714 — v415rigor: *the rigor of Discovering Two Primes from their Product, line by line, R22's theorem, and a plan for testing the resolver's between*.
+- PR #1717 — v415rigor: *writing N on the spirals and walking back, R27's gate, in Lean*.
+
+Our contribution (PR #1718) and these sit side by side. A pickup session should read across all of them; the method thread for the exchange is issue #933.
