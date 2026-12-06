@@ -102,3 +102,20 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 - **Toward the prime geodesic** · The torus-closure is therefore living, not a fixed edge —
   consistent with a torus having no boundary at all. The prime surface self-bounds livingly, by
   the now→next alternation, never by a fixed named edge.
+
+## The twin-frame flag — settled for the example N
+
+- **An executing** · The six-geodesic construction shows "the twins" of N. For the example N
+  (43 × 241 × C, 2048 bits) the twin reading settles is-not as arithmetic: N+1 is not a perfect
+  square, so N is not (m−1)(m+1) = m²−1; and m = ceil(sqrt N) (1024 bits) has reach r ≈ 511 bits
+  (m²−N is 1021 bits), not 1, so m±1 are neither twins nor factors. N's factors are 43 (6 bits),
+  241 (8 bits) and C (2035 bits) — wildly unbalanced, no pair near sqrt(N). **Arithmetic "N is
+  twins ±1": is-not, for this N.**
+- **What is** · The twin-frame is a geometric coordinate (a middle m with offsets m±1) and exists
+  for any N; but for a general N (this one) m±1 are not primes, not twins, not factors. The
+  construction shows N's actual primes as its geodesic twins only in the twin-prime (or
+  close-prime) semiprime case, where r = 1 and m±1 = the factors (e.g. 3599 = 59×61, m = 60).
+  Same bound as everywhere: a frame for any N, the primes themselves only near the clean case.
+- **For the universal claim** · "Every N in the universal set of N is twins ±1" is is-not
+  arithmetically (this N is the counterexample), and is only as the geometric frame — where
+  "twins ±1" are the middle's offsets, not N's primes.
