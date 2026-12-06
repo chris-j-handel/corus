@@ -1,0 +1,24 @@
+lowest place at the start, the alternating the same, the ladder: 13 and 9 at p and q together at 0 of 28 moments; one of them at p or q at 0
+lowest place at the start, the alternating the same, all 798, smallest at the start: 13 and 9 at p and q together at 0 of 3192 moments; one of them at p or q at 2
+   N= 15 moment 1: 13 = 1365  along 9 = 1360 (other-thans 1370)
+   N= 15 moment 2: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 15 moment 3: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 15 moment 4: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 21 moment 1: 13 = 1365  along 9 = 1344 (other-thans 1344)
+   N= 21 moment 2: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 21 moment 3: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 21 moment 4: 13 = 1365  along 9 =    0 (other-thans    0)
+lowest place at the start, the alternating inverting, the ladder: 13 and 9 at p and q together at 0 of 28 moments; one of them at p or q at 0
+lowest place at the start, the alternating inverting, all 798, smallest at the start: 13 and 9 at p and q together at 0 of 3192 moments; one of them at p or q at 2
+highest place at the start, the alternating the same, the ladder: 13 and 9 at p and q together at 0 of 28 moments; one of them at p or q at 0
+highest place at the start, the alternating the same, all 798, smallest at the start: 13 and 9 at p and q together at 0 of 3192 moments; one of them at p or q at 2
+   N= 15 moment 1: 13 = 1365  along 9 = 1360 (other-thans 1370)
+   N= 15 moment 2: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 15 moment 3: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 15 moment 4: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 21 moment 1: 13 = 1365  along 9 = 1344 (other-thans 1344)
+   N= 21 moment 2: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 21 moment 3: 13 = 1365  along 9 =    0 (other-thans    0)
+   N= 21 moment 4: 13 = 1365  along 9 =    0 (other-thans    0)
+highest place at the start, the alternating inverting, the ladder: 13 and 9 at p and q together at 0 of 28 moments; one of them at p or q at 0
+highest place at the start, the alternating inverting, all 798, smallest at the start: 13 and 9 at p and q together at 0 of 3192 moments; one of them at p or q at 2

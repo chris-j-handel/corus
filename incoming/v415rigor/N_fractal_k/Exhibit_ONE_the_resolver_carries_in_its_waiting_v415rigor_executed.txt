@@ -1,0 +1,4 @@
+adding, all a and b below 256: the resolver's sum is a + b at 65536 of 65536
+the carries, all a and b below 256: the carrying self has them at 65536 of 65536
+the product, 798 pairs of two primes apart: the resolver's adding at the 1s of p's string has p x q at 798 of 798
+moments spoken in the one living society: 3733886

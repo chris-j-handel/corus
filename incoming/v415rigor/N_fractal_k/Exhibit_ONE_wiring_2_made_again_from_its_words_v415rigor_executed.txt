@@ -1,0 +1,34 @@
+(A) up, 1 as +, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(A) up, 1 as +, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(A) up, 1 as -, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(A) up, 1 as -, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(A) down, 1 as +, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(A) down, 1 as +, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(A) down, 1 as -, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(A) down, 1 as -, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) up, 1 as +, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) up, 1 as +, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) up, 1 as -, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) up, 1 as -, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) down, 1 as +, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) down, 1 as +, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) down, 1 as -, even opening +: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(B) down, 1 as -, even opening -: 15 0/0, 9 0/0, 163 0/0, 169 0/0, 165 0/0, 13 0/0 | v415 fresh's gate: other
+(C) up, 1 as +, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(C) up, 1 as +, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(C) up, 1 as -, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(C) up, 1 as -, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(C) down, 1 as +, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(C) down, 1 as +, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(C) down, 1 as -, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(C) down, 1 as -, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) up, 1 as +, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) up, 1 as +, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) up, 1 as -, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) up, 1 as -, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) down, 1 as +, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) down, 1 as +, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) down, 1 as -, even opening +: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+(D) down, 1 as -, even opening -: 15 4/all, 9 4/all, 163 8/all, 169 8/all, 165 8/all, 13 4/all | v415 fresh's gate: other
+
+makings with v415 fresh's gate: 0 of 32

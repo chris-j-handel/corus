@@ -1,0 +1,30 @@
+(a) the bi-fold ratio c(2m) / c(m), the mean over a range of m — does it come to 2?
+   m range | mean c(m) | mean c(2m) | mean ratio c(2m)/c(m)
+   100..199 | 11.5 | 18.9 | 1.680
+   500..599 | 29.2 | 47.6 | 1.641
+   1000..1099 | 46.4 | 77.5 | 1.679
+   2000..2099 | 75.6 | 126.4 | 1.680
+   4000..4099 | 125.2 | 216.2 | 1.736
+   8000..8099 | 215.5 | 365.5 | 1.698
+   the rows about double at a bi-fold: the ratio sits a little under 2, rising toward 2
+
+(b) a bi-fold ladder m, 2m, 4m, 8m from 15 = 3 x 5 (the odd primes, and f, ride along unchanged):
+   m | odd primes | f(m) | c(m) rows | ratio to the fold below
+   15 | [3, 5] | 8/3 | 3 | 
+   30 | [3, 5] | 8/3 | 6 | 2.000
+   60 | [3, 5] | 8/3 | 12 | 2.000
+   120 | [3, 5] | 8/3 | 18 | 1.500
+   240 | [3, 5] | 8/3 | 29 | 1.611
+   480 | [3, 5] | 8/3 | 45 | 1.552
+   960 | [3, 5] | 8/3 | 81 | 1.800
+   1920 | [3, 5] | 8/3 | 128 | 1.580
+   3840 | [3, 5] | 8/3 | 211 | 1.648
+   7680 | [3, 5] | 8/3 | 368 | 1.744
+   15360 | [3, 5] | 8/3 | 618 | 1.679
+
+(c) the shortfall from 2 is the log, not the band:
+   m = 1000: 2 x (log 2m / log 4m)^2 = 1.680; c(2m)/c(m) = 1.806; f(2m) = f(m) = 4/3 = 4/3: the band rides along
+   m = 4000: 2 x (log 2m / log 4m)^2 = 1.724; c(2m)/c(m) = 1.802; f(2m) = f(m) = 4/3 = 4/3: the band rides along
+   m = 8000: 2 x (log 2m / log 4m)^2 = 1.742; c(2m)/c(m) = 1.634; f(2m) = f(m) = 4/3 = 4/3: the band rides along
+
+the rows' climb bi-folds: m to 2m about doubles the rows, short of 2 by the log, the band unchanged

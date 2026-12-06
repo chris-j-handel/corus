@@ -1,0 +1,5 @@
+196 N, two odd primes apart below 1,000, and 3,027 and 3,599; from N alone
+   p and q named: 196 of 196; by base: {2: 142, 3: 23, 5: 14, 7: 9, 11: 7, 13: 1}
+   moments, the walk in longer steps (the opening g places, the strides, the comparings): 14715
+   moments, the plain walk to the moment, the same bases: 70904
+   at N-fractal-2048 the moment can be about 2 to the 2047 turns: the plain walk about that many, the longer steps about 2 to the 1024 places laid and as many strides

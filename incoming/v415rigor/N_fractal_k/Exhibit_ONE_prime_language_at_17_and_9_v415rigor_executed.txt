@@ -1,0 +1,45 @@
+798 pairs of two primes apart, N = p x q odd and below 4,096, spoken one after another
+N, p, q: seen at 17 or 9 in any numbering; N locked in: N at 17 or 9 through the item and the pause after it
+0 as silence | spoken | together | lowest place at the start | N 0 | N locked in 0 | p 0 | q 0 | the next pair's N 0
+0 as silence | spoken | together | highest place at the start | N 1 | N locked in 0 | p 1 | q 1 | the next pair's N 0
+      N 15 seen while 3 and 5 were spoken: 17 self's 8, other-than as 1, the item's moment 1
+0 as silence | spoken | in turn  | lowest place at the start | N 0 | N locked in 0 | p 0 | q 0 | the next pair's N 0
+0 as silence | spoken | in turn  | highest place at the start | N 0 | N locked in 0 | p 1 | q 0 | the next pair's N 0
+0 as silence | laid   | together | lowest place at the start | N 0 | N locked in 0 | p 0 | q 162 | the next pair's N 0
+0 as silence | laid   | together | highest place at the start | N 0 | N locked in 0 | p 0 | q 162 | the next pair's N 0
+0 as silence | laid   | in turn  | lowest place at the start | N 0 | N locked in 0 | p 1 | q 3 | the next pair's N 0
+0 as silence | laid   | in turn  | highest place at the start | N 0 | N locked in 0 | p 1 | q 3 | the next pair's N 0
+0 as -       | spoken | together | lowest place at the start | N 0 | N locked in 0 | p 12 | q 798 | the next pair's N 0
+0 as -       | spoken | together | highest place at the start | N 0 | N locked in 0 | p 1 | q 798 | the next pair's N 0
+0 as -       | spoken | in turn  | lowest place at the start | N 0 | N locked in 0 | p 798 | q 798 | the next pair's N 0
+0 as -       | spoken | in turn  | highest place at the start | N 0 | N locked in 0 | p 798 | q 798 | the next pair's N 0
+0 as -       | laid   | together | lowest place at the start | N 0 | N locked in 0 | p 0 | q 798 | the next pair's N 0
+0 as -       | laid   | together | highest place at the start | N 0 | N locked in 0 | p 0 | q 798 | the next pair's N 0
+0 as -       | laid   | in turn  | lowest place at the start | N 0 | N locked in 0 | p 798 | q 798 | the next pair's N 0
+0 as -       | laid   | in turn  | highest place at the start | N 0 | N locked in 0 | p 798 | q 798 | the next pair's N 0
+
+N = 15 = 3 x 5, spoken, lowest place at the start, the opening pair of a living society; a moment's + - 0 at the one place, . for nothing at it
+0 as silence, together:
+   into 1 : 11000000000000000000000000000000
+   into 2 : 10100000000000000000000000000000
+   17 self's 8   : +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+   17 reader's 8 : ..-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+   9 to the reader: 0-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+0 as silence, in turn:
+   into 1 : 1100000000000000000000000000000000000000000000000000000000000000
+   into 2 : 0000000000000000000000000000000010100000000000000000000000000000
+   17 self's 8   : --+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+   17 reader's 8 : .--+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+   9 to the reader: --+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-
+0 as -, together:
+   into 1 : 11000000000000000000000000000000
+   into 2 : 10100000000000000000000000000000
+   17 self's 8   : +-+-----------------------------
+   17 reader's 8 : ..-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+   9 to the reader: 0-+00000000000000000000000000000
+0 as -, in turn:
+   into 1 : 1100000000000000000000000000000000000000000000000000000000000000
+   into 2 : 0000000000000000000000000000000010100000000000000000000000000000
+   17 self's 8   : --------------------------------+-+-----------------------------
+   17 reader's 8 : .--+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+   9 to the reader: --000000000000000000000000000000+0+00000000000000000000000000000

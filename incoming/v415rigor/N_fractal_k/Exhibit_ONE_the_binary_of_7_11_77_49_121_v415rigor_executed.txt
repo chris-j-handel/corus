@@ -1,0 +1,14 @@
+   7 =     111
+  11 =    1011
+  77 = 1001101
+  49 =  110001
+ 121 = 1111001
+
+7 x 11: 1s at a place, from the highest place down: 1 1 2 2 2 1 | with carrying 1001101 = 77 | without carrying 110001 = 49
+7 x 7: 1s at a place, from the highest place down: 1 2 3 2 1 | with carrying 110001 = 49 | without carrying 10101 = 21
+11 x 11: 1s at a place, from the highest place down: 1 0 2 2 1 2 1 | with carrying 1111001 = 121 | without carrying 1000101 = 69
+
+along^2 = (7 + 11)^2 = 324 = 49 + 2 x 77 + 121
+across^2 = (11 - 7)^2 = 16 = 49 - 2 x 77 + 121
+along^2 - across^2 = 308 = 4 x 77
+77 and 49 are different at the 1s of 1111100, the five places a carry arrives at in 7 x 11

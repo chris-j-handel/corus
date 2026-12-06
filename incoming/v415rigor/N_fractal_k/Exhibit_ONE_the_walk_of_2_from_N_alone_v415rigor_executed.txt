@@ -1,0 +1,12 @@
+7 x 11 = 77, the mark's selves turn by turn, two moments a turn:
+   1 2 4 8 16 32 64 51 25 50 23 46 15 30 60 43 9 18 36 72 67 57 37 74 71 65 53 29 58 39 1
+   the moment: 30; turn 15: 43 = 0101011; turn 16: 9 = 0001001; gcd(u - 1, 77) = 7, gcd(u + 1, 77) = 11
+
+196 N, two odd primes apart below 1,000, and 3,027 and 3,599:
+   the mark at place t of the 0s and 1s, 2 to the t on N's spiral, at all turns: 196 of 196
+   the mark back at 1 at the moment a 1 is born for 2, the least common to p's and q's: 196 of 196
+   at *half the moment*: u 68, -u 74, -1 44; an odd moment 10
+   p and q named by u - 1 and u + 1: 142 of 196
+   moments waited, all N: 50100
+   with the next base walked at the N 2 names nothing at (3, 5, 7, 11, 13, a base not in N): p and q named at 196 of 196; by base: {2: 142, 3: 23, 5: 14, 7: 9, 11: 7, 13: 1}
+   moments waited, all walks: 70904

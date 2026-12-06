@@ -1,0 +1,27 @@
+(a) the opening center past 5, 6, 7, 8, 9 rows (all primes 5 up):
+   past 5 rows: opening at m = 30 (c = 6); odd primes [3, 5], f = 8/3
+   past 6 rows: opening at m = 39 (c = 7); odd primes [3, 13], f = 24/11
+   past 7 rows: opening at m = 42 (c = 8); odd primes [3, 7], f = 12/5
+   past 8 rows: opening at m = 45 (c = 9); odd primes [3, 5], f = 8/3
+   past 9 rows: opening at m = 57 (c = 10); odd primes [3, 19], f = 36/17
+   past 10 rows: opening at m = 60 (c = 12); odd primes [3, 5], f = 8/3
+   past 11 rows: opening at m = 60 (c = 12); odd primes [3, 5], f = 8/3
+
+(b) the climb along the centers 6..60, the rows a center carries:
+   6:1  7:0  8:1  9:2  10:1  11:1  12:3  13:1  14:2  15:3  16:1  17:2  18:4  19:1  20:2  21:4  22:2  23:2  24:5  25:3  26:3  27:5  28:2  29:3  30:6*  31:1  32:4  33:6*  34:2  35:4  36:6*  37:3  38:4  39:7*  40:4  41:3  42:8*  43:3  44:4  45:9*  46:3  47:4  48:7*  49:3  50:5  51:8*  52:4  53:4  54:8*  55:5  56:6*  57:10*  58:5  59:5  60:12*
+   (* marks past 5). The centers that stack highest are rich in small primes:
+   m = 60: 12 rows; odd primes [3, 5]; f = 8/3; 2m = 120
+   m = 75: 12 rows; odd primes [3, 5]; f = 8/3; 2m = 150
+   m = 72: 11 rows; odd primes [3]; f = 2; 2m = 144
+   m = 78: 11 rows; odd primes [3, 13]; f = 24/11; 2m = 156
+   m = 57: 10 rows; odd primes [3, 19]; f = 36/17; 2m = 114
+   m = 63: 10 rows; odd primes [3, 7]; f = 12/5; 2m = 126
+   m = 45: 9 rows; odd primes [3, 5]; f = 8/3; 2m = 90
+   m = 66: 9 rows; odd primes [3, 11]; f = 20/9; 2m = 132
+   m = 42: 8 rows; odd primes [3, 7]; f = 12/5; 2m = 84
+   m = 51: 8 rows; odd primes [3, 17]; f = 32/15; 2m = 102
+   m = 54: 8 rows; odd primes [3]; f = 2; 2m = 108
+   m = 69: 8 rows; odd primes [3, 23]; f = 44/21; 2m = 138
+
+the rows-at-a-center table is written: 55 centers, m = 6..60
+past 5 opens at m = 30 = 2 x 3 x 5, the opening center that carries all of 2, 3 and 5
