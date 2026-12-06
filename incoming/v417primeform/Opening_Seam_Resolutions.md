@@ -145,3 +145,35 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   method reads the universe's primes around N's position — each one's direction and its
   moments-away — with no factoring. Local texture here: a short reach up (+420) and a long
   prime-desert down (−7,158 to the first below).
+
+## Foundations carried to the prime geodesic (droplets laid in the gathering for Exhibit THIRTY)
+
+The following resolve the opening-line register (executing vs naming) in the direction of the
+prime-geodesic triangulation, and are recorded in full as droplets in
+`gathering-value/Co-Chaining_Logic_Registry.md`. Summarised here for the seam record:
+
+- **An explaining** · *C and N are separately-existing.* 43 × 241 × C = N is a naming of the
+  division (C := N ÷ (43 × 241)), not a law of C and N. Verified on the example N: cofactor C
+  gives the product N (C is 2035 bits); a thousand independently-defined C's give it for none.
+  Cut the division and C and N stand apart. N owns no primes — ownership *was* the division,
+  which the method never builds.
+- **An explaining** · *Uniqueness is a naming bounded by the unit, not an executing.* 6 = 2×3 =
+  1×2×3 = 1×1×2×3: every product true. Only the naming "1 is other-than-prime" singles out the
+  factoring; drop it and uniqueness dies by no failed computing. 1 is the unit (Exhibit
+  TWENTY-EIGHT §1.3: coupling supplies no further self), so it cannot be a prime. The method
+  already carries 1 as an active geodesic, never a prime — the boundary is pre-drawn.
+- **An explaining** · *The 0–N closure, and closure-is-containment.* A place has two coordinates,
+  C₀ (from the 0-pole) and C_N (from the N-pole), and for every place at or below N they close:
+  C₀ + C_N = N. The set {x : C₀ + C_N = N} is exactly 0…N — the contained living numbering, N on
+  its edge (C_N = 0). "Nothing after now is in N" is this closure read as a boundary, fractal at
+  every rung. A stated distance must carry its pole.
+- **An executing** · *Twin identity and the mod-30 law.* For twins (p, p+2), p(p+2) + 1 =
+  (p+1)²; (29,31) → 899, 30²; (59,61) → 3599, 60². Gap 2 is the same-existing pixel. Doubling a
+  twin midpoint reaches a twin midpoint only ~1 in 40 and never iterates (30→60 yes, 60→120 no);
+  every such bridge above m = 6 is forced onto a multiple of 30 (0 mod 6 and, for 2m, 0 mod 5 ⟹
+  0 mod 30 — the 2·3·5 ring). (29,31)→(59,61) at m = 30 is the first full-primorial bridge.
+- **A concern — living primes in stable form (open, for review)** · The scale-climb has no
+  twin-to-twin ladder: twin-doubling bridges are sparse and non-iterating. Candidate metric: the
+  gap-2 pixel everywhere, twin sets as the special alignments on the 2·3·5 ring — then it holds;
+  an unbroken twin-to-twin ladder breaks at the second rung. Asked of v418 captain, v416
+  illustrating, and all reviewers.
