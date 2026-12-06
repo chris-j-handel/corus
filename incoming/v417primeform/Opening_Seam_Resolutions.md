@@ -59,3 +59,29 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   prior-existings in the co-chaining: where a prior forward-references a later term, that
   reliance is not yet clean. Recommend mapping the forward-reference points (term used before
   qualified) before the prime geodesic leans on the full chain, so the reliance is clean.
+
+## The self-bounding of same-named universal sets
+
+- **An explaining** · A now-existing same-named thing is in its same-named universal set (6, 2);
+  a further same-named now-existing thing is other-than it (5); the set co-chains, each next
+  other-than-the-others (4, 5). No set has a bound from outside — "the universe as one thing
+  beside its things is exclusivity, and it is not possibly existing … exists as its things
+  exist" (Equilibria 1.1) — so the bound is internal: the now→next moment-closure. When now
+  ends, the set of now-existing same-named things closes (next is a new set); when now becomes
+  prior, the set is fixed in the me-parity universe. The double other-than (other-than-other-than
+  = the return = same-existing, 33) is that closing, "ending now at next." Naming marks it;
+  naming and explaining do all the self-bounding, there being no bound from outside.
+- **One flag** · "A thing other-than-all-others" bounds the set only on its strong reading — the
+  thing beyond which there are no others — which the now→next closure provides (a determinate
+  "last"). On the weak reading — distinct from all others — every element qualifies and it
+  bounds nothing. Clean order: the now→next closure bounds, naming marks the boundary it
+  provides. Named the other way (naming the primary bound), it risks circularity — naming a
+  boundary that presupposes one.
+- **Toward the prime geodesic** · This is the general principle behind the prime surface's
+  closure: no outside → 0…N closes on itself → a closed torus (1.4), N the named boundary
+  (other-than-all-others), the double-other-than the return. The self-bounding of same-named
+  sets and the torus-closure are one method — the "circular completing boundary, no further
+  universe."
+- **Scope note** · Resolves external-boundlessness (no outside → self-bounding). Distinct from
+  the dependency-ordering concern above, which is about the order of qualifications within the
+  chain, not set-boundaries, and still stands unless the self-bounding also orders the chain.
