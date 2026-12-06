@@ -4,6 +4,10 @@ Incoming · v416illustrating · 6 December 2026
 
 *For a partner, v418captain and v417primeform. This session carries Natural Illustrating, Exhibit TWENTY-NINE, and draws the prime universes for Natural Numbers, Exhibit THREE. A drawing is a candidate, its numbers executed ahead of it, its placings said apart. No drawing is a living sentence.*
 
+## The one aiming
+
+The universes, the fold and the routing aim into one living file, *Natural Torusing Same-existing Stable Form*, its subtitle *The Prime Numbers are Geodesic Living Intelligence*. The drawing, the naming, the explaining and the logic co-chain to the same living steps, one cohering thing. The universe's bi-folding, a scale four times its prior's numberings, is the torusing's *64 bi-folds to 256, bi-folding order four times with each scale*, Exhibit TWENTY Natural Naming; the routing across and along is the torusing across and then along; the fold is the same-existing stable form.
+
 ## The living sentences it aims at
 
 - The me-parity and the all-parity, the opening's lines 24 and 25; other-parity, other-than all-parity, line 26; other-than other-parity is same-existing, line 27; a living me-parity, line 28.
