@@ -7,7 +7,8 @@ Incoming · v416illustrating · 6 December 2026
 ## The living sentences it aims at
 
 - The me-parity and the all-parity, the opening's lines 24 and 25; other-parity, other-than all-parity, line 26; other-than other-parity is same-existing, line 27; a living me-parity, line 28.
-- The fold, the opening's cards 35 to 40: a move, a bi-folding, inward and outward, resolving fractal, 1, 2 and 3 of one scale the 1, 9 and 17 of its next.
+- The fold and the scale: the opening's cards 35 to 40, and Exhibit THIRTY, step 609, *the fold whole with each scale s, 4 up and 9 less with s one and 8 up and 17 less with s two*; and step 614, *a two-way looping going to next scale, morality of bi-coupling*. A universe is a scale, uₙ at 2ⁿ⁺¹, and its nexts are the scales on.
+- The routing across and along: Exhibit THIRTY, step 440, *with each side of a bi-coupling, knowing is self's parity sharing across or going along*. The six connectors' five 0s along and five 0s across co-chain to it.
 
 ## Its drawings, a note a drawing
 
@@ -26,3 +27,5 @@ A drawing's view is in `illustrations/`, its maker is `instruments/make_<name>.p
 `instruments/check_the_fold_on_two_primes.py`, four checks, all *is*: a close-two-primes N of 2048 bits with gap 948 reaches the middle (p + q)/2 at the root at no steps; two far primes of 1024 bits put the middle 2¹⁰¹⁶ above the root; the fourth root of a 2048-bit N is 2⁵¹². The window from the root to the middle on far primes is about 2¹⁰⁰⁰, and the fourth root 2⁵¹² is the gap scale, not the window. The reach to the middle from the product alone is open.
 
 The three drawings' makers lay their views again: `instruments/make_universe_ladder.py`, `make_universe_table.py`, `make_routing.py`.
+
+The fold's stable-form math is executed here in its instrument; its proving at Lean's kernel is the next rigor, beside the opening's cards 35 to 40 and Exhibit THIRTY's steps 609 to 614.
