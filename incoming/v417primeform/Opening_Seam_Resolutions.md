@@ -134,3 +134,14 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   should be determined by the method from N's scale/position, so the construction is
   well-defined and reproducible rather than hand-placed. Determined: clean. Under-determined:
   the one spec to fill. No is-not either way.
+
+## The four nearest prime crossings to the example N (forward reading, no factoring)
+
+- **An executing** · Walking outward from N (odd, 43×241×C), the four nearest prime crossings
+  are: above by 420 and by 1,680 moments; below by 7,158 and by 8,630 moments — all odd primes,
+  the nearest crossing +420 (above). Found forward, by primality-testing consecutive odd numbers
+  out from N, never backward from N's factors. The 0–N coupling pairs 0 (even) with N (odd),
+  the odd-even all-parity of a living bi-coupling. These are the prime rails that frame N: the
+  method reads the universe's primes around N's position — each one's direction and its
+  moments-away — with no factoring. Local texture here: a short reach up (+420) and a long
+  prime-desert down (−7,158 to the first below).
