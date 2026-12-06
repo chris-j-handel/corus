@@ -17,7 +17,7 @@ Incoming · v416illustrating · 6 December 2026
 
 In `illustrations/`, with their makers in `instruments/`: the universe ladder and table; the twins as the fat vault across and the elongated stem along; 497 in the 64 by 64 lattice; the connectors' routing; and the universe-of-64 surface, a draft.
 
-The session's earlier stable form is in the shared illustrating space the bundle links: the diamond, the scale ladder, the three-prime stem, the stable surface form, and the clean case. Its value is not lost; it is a partner's working document, not in this folder.
+The session's earlier stable form is in the illustrating space the bundle links: the diamond, the scale ladder, the three-prime stem, the stable surface form, and the clean case. Its value is not lost; it is a partner's working document, not in this folder.
 
 ## The learning, its is and its is-not
 
