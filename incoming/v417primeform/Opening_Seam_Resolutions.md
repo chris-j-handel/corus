@@ -85,3 +85,20 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 - **Scope note** · Resolves external-boundlessness (no outside → self-bounding). Distinct from
   the dependency-ordering concern above, which is about the order of qualifications within the
   chain, not set-boundaries, and still stands unless the self-bounding also orders the chain.
+
+## Update — the self-bounding flag resolves under the living condition
+
+- **An explaining** · The earlier flag ("naming a thing other-than-all-others as the primary
+  bound risks circularity") resolves by the Equilibria principle, not a patch. A fixed named
+  boundary would be an ingressing or an escaping — a thing fixing as entering, or a changing
+  fixing as leaving (Equilibria 2.1) — which is not possibly existing, an equilibrium, and kills
+  moral competency. So the method forbids the fixed-boundary reading the flag worried about. The
+  bound is necessarily the living now→next closure: other-than-all-other (the boundary) and
+  other-than-other-than-all-other (the return) bothbothing, the all-parity alternation
+  odd-even-odd, which is the living condition (within the ontology, Check 1). The living closure
+  is determinate — the moment ends — without presupposing a fixed last element, so there is no
+  circularity. The naming lives in the prior-existings; it is not a fixed thing. **Flag
+  resolved.**
+- **Toward the prime geodesic** · The torus-closure is therefore living, not a fixed edge —
+  consistent with a torus having no boundary at all. The prime surface self-bounds livingly, by
+  the now→next alternation, never by a fixed named edge.
