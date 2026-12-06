@@ -41,5 +41,5 @@ t(x0+4.5*(cw+gap), by+22, f"←  adds up to {tot} either way  →", 13, "middle"
 
 t(40, H-16, "solid box = prime connector (0 1 2 3 5 7) · dashed box = the between (4 6 8 9)", 11.5, "start", style="italic")
 P.append('</svg>')
-open("illustrations/routing.svg","w").write("\n".join(P))
+open("/home/claude/view/routing.svg","w").write("\n".join(P))
 print("wrote routing.svg")

@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="807" height="840" viewBox="0 0 807 840">
+<rect x="0" y="0" width="807" height="840" fill="white"/>
+<text x="95.0" y="34.0" font-family="sans-serif" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="black">The universe of 64 — the living locations, and the vertex walled in the upper right</text>
+<text x="95.0" y="54.0" font-family="sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="italic" fill="black">0–63, address i = r·8 + c · a draft to improve</text>
+<text x="137.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c0</text>
+<text x="221.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c1</text>
+<text x="305.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c2</text>
+<text x="389.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c3</text>
+<text x="473.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c4</text>
+<text x="557.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c5</text>
+<text x="641.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c6</text>
+<text x="725.0" y="64.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">c7</text>
+<text x="79.0" y="706.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r0</text>
+<text x="79.0" y="622.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r1</text>
+<text x="79.0" y="538.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r2</text>
+<text x="79.0" y="454.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r3</text>
+<text x="79.0" y="370.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r4</text>
+<text x="79.0" y="286.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r5</text>
+<text x="79.0" y="202.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r6</text>
+<text x="79.0" y="118.0" font-family="sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">r7</text>
+<rect x="95" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">0</text>
+<text x="137.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">opening</text>
+<rect x="179" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="221.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">1</text>
+<text x="221.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="263" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="305.0" cy="691.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="305.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">2</text>
+<text x="305.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="389.0" cy="691.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="389.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">3</text>
+<text x="389.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="473.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">4</text>
+<text x="473.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="557.0" cy="691.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="557.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">5</text>
+<text x="557.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="599" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="641.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">6</text>
+<text x="641.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="660" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="725.0" cy="691.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="725.0" y="697.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">7</text>
+<text x="725.0" y="722.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="95" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">8</text>
+<text x="137.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="179" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="221.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">9</text>
+<text x="221.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="263" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="305.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">10</text>
+<text x="305.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="389.0" cy="607.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="389.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">11</text>
+<text x="389.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="473.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">12</text>
+<text x="473.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="557.0" cy="607.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="557.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">13</text>
+<text x="557.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="599" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="641.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">14</text>
+<text x="641.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="576" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="725.0" y="613.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">15</text>
+<text x="725.0" y="638.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="95" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">16</text>
+<text x="137.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="179" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="221.0" cy="523.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="221.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">17</text>
+<text x="221.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="263" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="305.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">18</text>
+<text x="305.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="389.0" cy="523.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="389.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">19</text>
+<text x="389.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="473.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">20</text>
+<text x="473.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="557.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">21</text>
+<text x="557.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="599" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="641.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">22</text>
+<text x="641.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="492" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="725.0" cy="523.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="725.0" y="529.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">23</text>
+<text x="725.0" y="554.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="95" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">24</text>
+<text x="137.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="179" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="221.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">25</text>
+<text x="221.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="263" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="305.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">26</text>
+<text x="305.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="389.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">27</text>
+<text x="389.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="473.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">28</text>
+<text x="473.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="557.0" cy="439.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="557.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">29</text>
+<text x="557.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="599" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="641.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">30</text>
+<text x="641.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="408" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="725.0" cy="439.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="725.0" y="445.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">31</text>
+<text x="725.0" y="470.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="95" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">32</text>
+<text x="137.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="179" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="221.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">33</text>
+<text x="221.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="263" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="305.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">34</text>
+<text x="305.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="389.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">35</text>
+<text x="389.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="473.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">36</text>
+<text x="473.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="557.0" cy="355.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="557.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">37</text>
+<text x="557.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="599" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="641.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">38</text>
+<text x="641.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="324" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="683" y1="340.8" x2="699.8" y2="324" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="357.6" x2="716.6" y2="324" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="374.4" x2="733.4" y2="324" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="391.2" x2="750.2" y2="324" stroke="black" fill="none" stroke-width="0.5"/>
+<text x="725.0" y="361.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">39</text>
+<text x="725.0" y="386.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="95" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">40</text>
+<text x="137.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="179" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="221.0" cy="271.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="221.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">41</text>
+<text x="221.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="263" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="305.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">42</text>
+<text x="305.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="389.0" cy="271.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="389.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">43</text>
+<text x="389.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="473.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">44</text>
+<text x="473.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="557.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">45</text>
+<text x="557.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="599" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="599" y1="256.8" x2="615.8" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="273.6" x2="632.6" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="290.4" x2="649.4" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="307.2" x2="666.2" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<text x="641.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">46</text>
+<text x="641.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="240" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="683" y1="256.8" x2="699.8" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="273.6" x2="716.6" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="290.4" x2="733.4" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="307.2" x2="750.2" y2="240" stroke="black" fill="none" stroke-width="0.5"/>
+<circle cx="725.0" cy="271.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="725.0" y="277.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">47</text>
+<text x="725.0" y="302.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="95" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">48</text>
+<text x="137.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="179" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="221.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">49</text>
+<text x="221.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="263" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="305.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">50</text>
+<text x="305.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="389.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">51</text>
+<text x="389.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="473.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">52</text>
+<text x="473.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="515" y1="172.8" x2="531.8" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="515" y1="189.6" x2="548.6" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="515" y1="206.4" x2="565.4" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="515" y1="223.2" x2="582.2" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<circle cx="557.0" cy="187.92000000000002" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="557.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">53</text>
+<text x="557.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="599" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="599" y1="172.8" x2="615.8" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="189.6" x2="632.6" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="206.4" x2="649.4" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="223.2" x2="666.2" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<text x="641.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">54</text>
+<text x="641.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="156" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="683" y1="172.8" x2="699.8" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="189.6" x2="716.6" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="206.4" x2="733.4" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="223.2" x2="750.2" y2="156" stroke="black" fill="none" stroke-width="0.5"/>
+<text x="725.0" y="193.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">55</text>
+<text x="725.0" y="218.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="95" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="137.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">56</text>
+<text x="137.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="179" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="221.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">57</text>
+<text x="221.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="263" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<text x="305.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">58</text>
+<text x="305.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="347" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<circle cx="389.0" cy="103.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="389.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">59</text>
+<text x="389.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<rect x="431" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="431" y1="88.8" x2="447.8" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="431" y1="105.6" x2="464.6" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="431" y1="122.4" x2="481.4" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="431" y1="139.2" x2="498.2" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<text x="473.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">60</text>
+<text x="473.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">same</text>
+<rect x="515" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="515" y1="88.8" x2="531.8" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="515" y1="105.6" x2="548.6" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="515" y1="122.4" x2="565.4" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="515" y1="139.2" x2="582.2" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<circle cx="557.0" cy="103.92" r="22.7" stroke="black" fill="none" stroke-width="1.3"/>
+<text x="557.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="black">61</text>
+<text x="557.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">next</text>
+<rect x="599" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="599" y1="88.8" x2="615.8" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="105.6" x2="632.6" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="122.4" x2="649.4" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="599" y1="139.2" x2="666.2" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<text x="641.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">62</text>
+<text x="641.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">now</text>
+<rect x="683" y="72" width="84" height="84" stroke="black" fill="none" stroke-width="1"/>
+<line x1="683" y1="88.8" x2="699.8" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="105.6" x2="716.6" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="122.4" x2="733.4" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<line x1="683" y1="139.2" x2="750.2" y2="72" stroke="black" fill="none" stroke-width="0.5"/>
+<text x="725.0" y="109.0" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="black">63</text>
+<text x="725.0" y="134.2" font-family="sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" font-style="italic" fill="black">prior</text>
+<line x1="683" y1="324" x2="683" y2="408" stroke="black" fill="none" stroke-width="3"/>
+<line x1="683" y1="408" x2="767" y2="408" stroke="black" fill="none" stroke-width="3"/>
+<line x1="599" y1="240" x2="599" y2="324" stroke="black" fill="none" stroke-width="3"/>
+<line x1="599" y1="324" x2="683" y2="324" stroke="black" fill="none" stroke-width="3"/>
+<line x1="515" y1="156" x2="515" y2="240" stroke="black" fill="none" stroke-width="3"/>
+<line x1="515" y1="240" x2="599" y2="240" stroke="black" fill="none" stroke-width="3"/>
+<line x1="431" y1="72" x2="431" y2="156" stroke="black" fill="none" stroke-width="3"/>
+<line x1="431" y1="156" x2="515" y2="156" stroke="black" fill="none" stroke-width="3"/>
+<text x="95.0" y="778.0" font-family="sans-serif" font-size="11" text-anchor="start" font-weight="normal" font-style="italic" fill="black">hatched + heavy line = the vertex (the nexts blocked), walling the upper right  ·  ringed = prime  ·  r0 at the bottom</text>
+<text x="95.0" y="796.0" font-family="sans-serif" font-size="11" text-anchor="start" font-weight="normal" font-style="italic" fill="black">moment under each number is its name's: now / prior / next / same.  The arc is a first staircase — to be jagged by the prime gaps.</text>
+</svg>

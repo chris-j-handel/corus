@@ -58,5 +58,5 @@ for a,b,c,lab in triples:
     t(mid, by+18, f"{lab}  ·  arm {arm}", 12)
 
 P.append('</svg>')
-open("illustrations/universe_ladder.svg","w").write("\n".join(P))
+open("/home/claude/view/universe_ladder.svg","w").write("\n".join(P))
 print("wrote universe_ladder.svg")

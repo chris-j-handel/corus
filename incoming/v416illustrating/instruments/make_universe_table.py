@@ -79,5 +79,5 @@ for i in range(n_rows):
       style=("normal" if exist else "italic"))
 
 P.append('</svg>')
-open("illustrations/universe_table.svg","w").write("\n".join(P))
+open("/home/claude/view/universe_table.svg","w").write("\n".join(P))
 print("wrote universe_table.svg")
