@@ -119,3 +119,18 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 - **For the universal claim** · "Every N in the universal set of N is twins ±1" is is-not
   arithmetically (this N is the counterexample), and is only as the geometric frame — where
   "twins ±1" are the middle's offsets, not N's primes.
+
+## Correction — N does not own primes
+
+- **An explaining** · The twin-frame settlement above was framed around "the frame reads N's
+  actual primes", which imposes a factoring expectation the method disclaims. Corrected: **N does
+  not own primes.** The method reads the numbering universe's primes — real primes, other-than
+  N's factors — on the surface over the span 0 to N; it makes no claim about N's factorization.
+  So "N is twins ±1" is is-not **only** as a factoring claim, which no one makes; as the
+  universe's primes shown on the 0–N span it is coherent for every N. The factoring-based
+  concern dissolves; withdrawn.
+- **The one thing to pin (specification, not a contradiction)** · For a given span 0–N (or
+  fractal rung), the choice of the six geodesics' primes — which twins, which longer sixth —
+  should be determined by the method from N's scale/position, so the construction is
+  well-defined and reproducible rather than hand-placed. Determined: clean. Under-determined:
+  the one spec to fill. No is-not either way.
