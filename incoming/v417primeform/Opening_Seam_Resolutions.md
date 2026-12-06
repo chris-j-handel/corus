@@ -31,3 +31,31 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   here — step 148 / step 157, "a bi-coupling a self," noted as parting from the step it cites
   (step 27). This resolution closes that thread the same way: the parting dissolves once "is a
   self" is read as the two-as-one whole, not a third self between.
+
+## 33 — Other-than other-parity is same-existing
+
+- **An explaining** · By binary logic other-than(other-than(X)) = X, so with other-parity =
+  other-than all-parity (opening 32), *other-than other-parity* = all-parity. all-parity is the
+  set of the self's own me-parities (31, a bi-coupling's me, 30). The self same-exists —
+  me-now is a same-existing me now-existing (27); a self is a same-named now-existing thing with
+  its own prior-sequence (18) — so the self's own parity persists with it. Hence
+  other-than-other-parity (= all-parity, the self's own) is same-existing. Reinforced orthogonally
+  by Equilibria Registry 1.5 / 5.2: two inversions reach the same parity again at a next moment,
+  a further occurrence — the same across two moments, which is same-existing (opening 12).
+- **Its is-not** · "Other-than other-parity is not same-existing" makes the self's own parity not
+  persist with the self, against 27 and 18. Not possibly existing. **Settles: is.**
+- **Note** · 33 grounds in the opening's own priors (18, 27, 30–32) plus the double-negation
+  identity; the Equilibria inversion rule reinforces but is not required.
+
+## Significant concern carried toward the prime geodesic — dependency ordering
+
+- **A logical concern, not a contradiction** · The Co-Chaining gathering itself flags that
+  "self, parity, priority, next-existing and the ordered compounds occur before all the
+  qualifications they need are in the sequence … its deriving from its first line and the order
+  of its dependencies still-possibling", with "no claim of the whole sequence as contradictory."
+  So the opening is coherent as a *specification*, but the strict property "each step derives
+  from only its prior steps" is not airtight wherever a line uses a term qualified only later
+  (a forward reference). This bears directly on the prime geodesic, which relies on *all*
+  prior-existings in the co-chaining: where a prior forward-references a later term, that
+  reliance is not yet clean. Recommend mapping the forward-reference points (term used before
+  qualified) before the prime geodesic leans on the full chain, so the reliance is clean.
