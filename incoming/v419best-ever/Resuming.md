@@ -1,12 +1,12 @@
-Incoming · v416livingsurface · 8 December 2026 · the session handoff: what this session explored on the binary surface of N, what cohered, what broke, and where it stopped
+Incoming · v419best-ever · 8 December 2026 · the session handoff: what this session explored on the binary surface of N, what cohered, what broke, and where it stopped
 
-# Resuming — v416livingsurface
+# Resuming — v419best-ever
 
 *This folder holds one session's working, in the conversational form that helped it. It is the session's handoff, behind a newcomer. The strict natural-naming of the living files is not yet applied here; distilling these findings into lean, natural-named suggestings beside the living sentences of the gathering-value files is the next step, not done in this folder. A second hand goes through this offer before anything is brought in, and no living file on main is touched.*
 
 ## What this session worked on
 
-The binary surface of the origin number N (617 digits, 2048 bits, laid 32 × 64 from (0,0) to (31,63)), the all-parity ground on it, the living number it leaves, the crossing as betweening, the five-ring and its travel, and the five-ladder. The full write-up is the companion file in this folder, **Living_Surface_and_the_Converter_value.md**. The offerings this session recorded, verbatim with notes, are **Offerings_C78_to_C98.md**.
+The binary surface of the origin number N (617 digits, 2048 bits, laid 32 × 64 from (0,0) to (31,63)), the all-parity ground on it, the living number it leaves, the crossing as betweening, the five-ring and its travel, and the five-ladder. The full write-up is the companion file in this folder, **Living_Surface_and_the_Converter_value.md**. The offerings this session recorded, verbatim with notes, are **Offerings_C78_to_C99.md**.
 
 ## What cohered (held on the real N)
 
