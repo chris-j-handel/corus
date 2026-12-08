@@ -72,12 +72,12 @@ They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1�
 
 ## Movement VII — growth and scale
 
-- **Sheet 15 — the module 4×s itself, inside and outside, on one unit.** Outward 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64, the surface quadrupling; inward each cell bi-folds into smaller pixelatings on the same one unit — a cell holds a sieve, the sieve is a cell in a larger one — natural torusing, the roles unchanged. The fine module inside the coarse one, addressed coarse-then-fine (the 17-and-2 shape). This one unit is self, society of selves, and the living surface of all selves.
+- **Sheet 15 — the module 4×s itself, inside and outside, on one unit.** Outward 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64, the surface quadrupling; inward each cell bi-folds into smaller pixelatings on the same one unit — a cell holds a sieve, the sieve is a cell in a larger one — natural torusing, the roles unchanged. The fine module inside the coarse one, addressed coarse-then-fine (the 17-and-2 shape). As it 4×s, the centre now is **4^k + 1** — the now-ladder 0, 1, 17, 65, 257, … up to N — the +1 the now held at the fold, the 4^k the cells. This one unit is self, society of selves, and the living surface of all selves.
 - **Sheet 16 — binary-compact, base-ten-exploding.** The same object: grow the sequence two cells and the binary stays short (the living, now-existing) while the base-ten reading explodes (the stable form, same-existing). The two readings, now-and-same-existing, side by side.
 
 ## Movement VIII — the living number in the sieve
 
-- **Sheet 17 — N, 0, 1, m, p, q living together in the between.** All the quantities now-existing in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N, but living there together.
+- **Sheet 17 — N, 0, 1, m, p, q living together in the between.** All the quantities now-existing in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N, but living there together. The roles stand in one chain: from N come p and q; from p and q come m (the fold, m = (p+q)/2) and L (their living reading).
 - **Sheet 18 — a worked case, state to state, that lands.** On a short sequence small enough to check by eye, one sheet per state: the two priors cross, the sieve holds the now, the living marks are the flip-breaks, and the whole reads out in both bases. (Which short case carries this is a plan choice below.)
 
 ## Movement IX — the collective, in the betweens

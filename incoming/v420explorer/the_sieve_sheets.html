@@ -211,15 +211,15 @@ const movements = [
  ]},
  {m:"VII — growth and scale", sheets:[
    {n:15,t:"The module 4×s itself — inside and outside, on one unit",
-    p:"The cells grow inside and outside themselves on the same one unit. Outward the surface quadruples — 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64 — and inward each cell bi-folds into smaller pixelatings. A cell holds a sieve; the sieve is a cell in a larger one; the roles are unchanged at every scale. This one unit is natural torusing — the self, the society of selves, and the living surface of all selves.",
-    d:()=> ladderFig()+pixelFig()},
+    p:"The cells grow inside and outside themselves on the same one unit. Outward the surface quadruples — 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64 — and inward each cell bi-folds into smaller pixelatings. A cell holds a sieve; the sieve is a cell in a larger one; the roles are unchanged at every scale. This one unit is natural torusing — the self, the society of selves, and the living surface of all selves. As it 4×s, the centre now is <b>4<sup>k</sup> + 1</b> — the now-ladder 0, 1, 17, 65, 257, … up to N — the +1 the now held at the fold, the 4<sup>k</sup> the cells.",
+    d:()=> ladderFig()+pixelFig()+nowLadderFig()},
    {n:16,t:"Binary-compact, base-ten-exploding",
     p:"The same object: grow the sequence two cells and the binary stays short (the living, now-existing) while the base-ten reading explodes (the stable form, same-existing). Now-and-same-existing, side by side.",
     d:()=> scaleDualFig()},
  ]},
  {m:"VIII — the living number in the sieve", sheets:[
-   {n:17,t:"N, 0, 1, m, p, q living together",
-    p:"All the quantities now-existing in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N, but living there together. Here the roles are filled by a short landing case so the living is visible.",
+   {n:17,t:"N, 0, 1, m, p, q living together — the role-chain",
+    p:"The roles stand in one chain: <b>from N come p and q; from p and q come m</b> (their middle, the fold, m = (p+q)/2) <b>and L</b> (their living reading). All now-existing together in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N by any rule, but living there together. Here the chain is filled by a short landing case so the living is visible.",
     d:()=> rolesFilledFig()},
    {n:18,t:"A worked short case, state to state, that lands",
     p:"On a short near-square the center-straddle lands in a step: m at the root, p = m−1, q = m+1, and p·q closes on N. Shown on the landing ladder, verified live. (Landing is the case's own; the scale sheet shows the flow.)",
@@ -337,6 +337,22 @@ function pixelFig(){
   s+=`</svg>`;
   return `<div class="fig">${s}<div class="cap">inside and outside on one unit: a cell bi-folds into smaller pixelatings, and the whole is itself a cell in a larger unit — natural torusing, self and society of selves.</div></div>`;
 }
+function nowLadderFig(){
+  let out='';
+  const rows=[[2,17,''],[3,65,'at r10,c30 ?'],[4,257,'the now of r6,c51 ?']];
+  rows.forEach(([k,now,addr])=>{
+    const side=2**k, px=Math.max(5,Math.min(14,Math.floor(96/side)));
+    let s=`<svg width="${side*px+2}" height="${side*px+2}" viewBox="0 0 ${side*px+2} ${side*px+2}">`;
+    for(let r=0;r<side;r++)for(let c=0;c<side;c++)
+      s+=`<rect class="cell-line ${((r+c)%2)?'cell-ground':'cell-ground0'}" x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}"/>`;
+    const m=side/2;
+    s+=`<rect class="live-ring" x="${(m-1)*px+1}" y="${(m-1)*px+1}" width="${2*px}" height="${2*px}"/>`;
+    s+=`</svg>`;
+    out+=`<div class="fig">${s}<div class="cap">${side}×${side} = ${4**k} cells + 1 now = <b>${now}</b>${addr?' · '+addr:''}</div></div>`;
+  });
+  out+=`<div class="readout">the now-ladder: at each 4× scale the centre now is 4^k + 1 — 0, 1, 17, 65, 257, … up to N at full scale. The +1 is the now (the seed held at the fold); the 4^k is the cells. The addresses for 65 and 257 are shown to confirm.</div>`;
+  return out;
+}
 function scaleDualFig(){
   let out='';
   [4n,8n,16n,32n].forEach(k=>{
@@ -353,7 +369,10 @@ function rolesFilledFig(){
   const r=nearSquare(16); // 255
   const bits=bitsOf(r.N);
   return fig(gridSVG(bits, bits.length, {px:22}),
-    `N = ${r.N} · m = ${r.m} · p = ${r.p} · q = ${r.q} · L is this read through all-parity. All five roles, living together in one short sieve.`);
+    `N = ${r.N} · m = ${r.m} · p = ${r.p} · q = ${r.q} · L is this read through all-parity. All five roles, living together in one short sieve.`) +
+    `<div class="readout">the role-chain:   N  →  p , q  →  m , L
+N = ${r.N}  →  p = ${r.p} , q = ${r.q}  →  m = (p+q)/2 = ${r.m} , L = N through all-parity
+m is the middle of p and q (the fold); for a landing case it sits at the root.</div>`;
 }
 function landingLadderFig(){
   let out='';
