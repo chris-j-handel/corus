@@ -188,7 +188,7 @@ const movements = [
     d:()=> fig(gridSVG("10101010",8,{px:20}), "all-parity: the chained other-than, the dead even ground.")},
    {n:9,t:"Self and other — two surfaces crossing",
     p:"Two me-universes bi-couple; drawn as two surfaces crossing orthogonally — each one along <em>and</em> across the other, bothbothing, carrying their prior other-thans. The triptych opens: two priors, one between.",
-    d:()=> crossFig()},
+    d:()=> weaveFig(false)},
  ]},
  {m:"V — the favorless ground", sheets:[
    {n:10,t:"The 4×8 all-parity diamond",
@@ -201,7 +201,7 @@ const movements = [
  {m:"VI — the co-sequential sieve", sheets:[
    {n:12,t:"The two surfaces come into the between",
     p:"Each surface is along and across the other; their prior other-thans bothboth into the sieve, and the now lives where they cross. Only the other-than parity decides; nothing else is welcome.",
-    d:()=> crossFig(true)},
+    d:()=> weaveFig(true)},
    {n:13,t:"Adding alongside, multiplying crossing",
     p:"Both are the bothbothing of the two in the between — the pass and the slide doing each. Adding is the two surfaces laid alongside; multiplying is the two crossing. The living content is where the even flip breaks.",
     d:()=> fig(gridSVG("11",2,{px:24})+gridSVG("11",2,{px:24})+gridSVG("1001",4,{px:24}),"two laid alongside; where they bothboth, the living marks appear.")},
@@ -251,9 +251,10 @@ function boundedContextFig(){
   s+=`<text x="224" y="80" text-anchor="middle" font-size="12" fill="var(--living)">now</text>`;
   s+=`<text x="224" y="30" text-anchor="middle" font-size="10.5" fill="var(--accent)">other-than — the only living</text>`;
   s+=`<text x="224" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">now-existing · the sieve</text>`;
-  s+=`<text x="300" y="80" font-size="20" fill="var(--faint)">→</text>`;
-  s+=`<rect class="cell-line cell-ground0" x="344" y="56" width="110" height="40" rx="4"/>`;
-  s+=`<text x="399" y="80" text-anchor="middle" font-size="11" fill="#2b4a5a" font-family="monospace">base ten · 617 digits</text>`;
+  s+=`<polygon points="262,72 342,54 342,98 262,78" fill="var(--ground2)" stroke="var(--faint)" stroke-width="1"/>`;
+  s+=`<text x="302" y="48" text-anchor="middle" font-size="9.5" fill="var(--faint)">explodes</text>`;
+  s+=`<rect class="cell-line cell-ground0" x="342" y="54" width="112" height="44" rx="4"/>`;
+  s+=`<text x="398" y="80" text-anchor="middle" font-size="11" fill="#2b4a5a" font-family="monospace">base ten · 617 digits</text>`;
   s+=`<text x="399" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">same-existing</text>`;
   s+=`</svg>`;
   return fig(s, "the four modes on one picture: prior (the two surfaces crossing) → now (the sieve, the only living) → same (the base-ten reading); other-than is the one operation throughout.");
@@ -266,6 +267,27 @@ function diamondSVG(rows,cols,px){
     out+=`<text x="${c*px+px/2}" y="${r*px+px/2+4}" font-size="${px*0.5}" text-anchor="middle" fill="${lit?'#2b4a5a':'#9aa'}" font-family="monospace">${lit?1:0}</text>`;
   }
   out+=`</svg>`; return out;
+}
+function weaveFig(between){
+  const u=16, n=8;
+  const W=n*u, H=n*u;
+  let s=`<svg width="${W+20}" height="${H+34}" viewBox="0 0 ${W+20} ${H+34}">`;
+  for(let r=0;r<n;r++)for(let c=0;c<n;c++){
+    const inH=(r>=2&&r<=5), inV=(c>=2&&c<=5);
+    if(!inH && !inV) continue;
+    let cls='cell-ground0';
+    if(inH && inV) cls = ((r+c)%2===0)?'cell-ground':'cell-ground0';
+    s+=`<rect class="cell-line ${cls}" x="${c*u+10}" y="${r*u+10}" width="${u}" height="${u}"/>`;
+  }
+  s+=`<text x="${10+u}" y="${4*u+4}" font-size="10" fill="var(--faint)" transform="rotate(-90 ${10+u} ${4*u+4})" text-anchor="middle">along·across</text>`;
+  s+=`<text x="${4*u+10}" y="${H+6}" text-anchor="middle" font-size="10" fill="var(--faint)">along·across</text>`;
+  if(between){
+    s+=`<rect class="live-ring" x="${2*u+10}" y="${2*u+10}" width="${4*u}" height="${4*u}" rx="4"/>`;
+    s+=`<text x="${4*u+10}" y="${4*u+15}" text-anchor="middle" font-size="11" fill="var(--living)">now</text>`;
+  }
+  s+=`<text x="${10+W/2}" y="${H+28}" text-anchor="middle" font-size="11" fill="var(--faint)">the weave is the bothbothing — each strand along and across the other</text>`;
+  s+=`</svg>`;
+  return fig(s, between? "the sieve is the woven centre — the now where N, m, p, q live together." : "two surfaces woven, each along and across the other; the crossing is mutual.");
 }
 function crossFig(between){
   const px=14, rows=4, cols=8;
@@ -337,10 +359,20 @@ function landingLadderFig(){
   let out='';
   [4,16,32].forEach(m=>{
     const r=nearSquare(m);
-    const bits=bitsOf(r.N);
-    out+=`<div class="fig">${gridSVG(bits, bits.length, {px:18})}<div class="cap">N=${r.N} · m=${r.m} · p=${r.p} · q=${r.q} · p·q=${(r.p*r.q).toString()} ${r.lands?'✓ lands':'—'}</div></div>`;
+    const M=Number(r.m), P=Number(r.p), Q=Number(r.q);
+    const u = M<=4?16 : (M<=16?7:4);
+    const W=Q*u+16, H=Q*u+16;
+    let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+    // the m x m square at the root (dashed)
+    s+=`<rect x="8" y="8" width="${M*u}" height="${M*u}" fill="none" stroke="var(--faint)" stroke-width="1" stroke-dasharray="3 3"/>`;
+    // the p x q near-square rectangle (one step off square)
+    s+=`<rect x="8" y="8" width="${P*u}" height="${Q*u}" fill="var(--living-soft)" stroke="var(--living)" stroke-width="1.5"/>`;
+    s+=`<text x="${8+P*u/2}" y="${8+Q*u/2+4}" text-anchor="middle" font-size="11" fill="var(--living)" font-family="monospace">${P}×${Q}</text>`;
+    s+=`<text x="${8+M*u+3}" y="${8+M*u}" font-size="10" fill="var(--faint)" font-family="monospace">m=${M}</text>`;
+    s+=`</svg>`;
+    out+=`<div class="fig">${s}<div class="cap">N=${r.N} · m=${r.m} (the root) · p=${r.p}, q=${r.q} · p·q=${(r.p*r.q).toString()} ${r.lands?'✓':''}</div></div>`;
   });
-  out+=`<div class="readout">center at the root, p and q one step either side; the walk closes in a step. This is the family where the state-to-state flow completes visibly.</div>`;
+  out+=`<div class="readout">the fold m sits at the root (the dashed square m×m); p=m−1 and q=m+1 straddle it, the living rectangle one step off square. Here the walk closes in a step — the family where the state-to-state flow completes visibly.</div>`;
   return out;
 }
 function collectiveFig(){
@@ -358,9 +390,14 @@ function scaleFig(){
   const bits=bitsOf(N); // 2048
   const svg=gridSVG(bits, 64, {px:9});
   const dec = N.toString();
+  // L = N read through all-parity over the 32x64 grid: L_bit = N_bit XOR (r+c)%2
+  const cols=64; let L='';
+  for(let i=0;i<bits.length;i++){ const r=Math.floor(i/cols), c=i%cols; const mask=(r+c)%2; L += ((bits[i]==='1')!==(mask===1))?'1':'0'; }
+  const bothLit = (L[0]==='1' && L[L.length-1]==='1');
   return fig(svg, `32×64 = ${bits.length} cells · base ten ${dec.length} digits.`) +
     `<div class="readout">base ten (${dec.length} digits): ${dec.slice(0,72)}…${dec.slice(-24)}
-binary cells: ${bits.length}   ·   open ${bits.slice(0,8)} … close ${bits.slice(-8)}</div>`;
+N binary (${bits.length} cells):   open ${bits.slice(0,8)} … close ${bits.slice(-8)}
+L, the living number (all-parity taken through):   open ${L.slice(0,8)} … close ${L.slice(-8)}   ${bothLit?'— both ends lit ✓':''}</div>`;
 }
 
 /* ---------- build DOM ---------- */
