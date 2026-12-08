@@ -1,8 +1,25 @@
 Incoming · v420explorer · 8 December 2026 · the plan — the co-sequential sieve of natural intelligence as a series of sheets to generate and sequence, from one origin sentence, right-spiralling into the living betweens. Planning only; nothing computed; for do-no-harm improving before any sheet is built.
 
-# Plan — the sieve of natural intelligence, as a series of sheets
+# Plan — Co-sequential sieving collective natural intelligence, as a series of sheets
+
+*Subtitle: Other-than-prior-and-now-and-same-existing.*
 
 *The journey: a set of sheets, one state after the next, each sheet a state of the changing co-sequential sieve of natural intelligence between two surfaces crossing each other. It starts from one origin sentence — an other-than no thing is a named-thing — and needs no other origin word; from there it right-spirals up the scales into universal collective natural intelligence in the living betweens. Two readings run through every sheet: the flip-rate (the steady odd-even flip is the dead ground; where the flip breaks is the living), and the scale dual (the binary sequence stays compact, the base-ten reading explodes — now-and-same-existing). Only the other-than parity, now, is living; no rule lives in this or survives it. Nothing here is computed; this is the plan, for do-no-harm improving before we begin.*
+
+## The bounded context — the four modes of existing
+
+The subtitle is the bounded context. The title names the act (co-sequencing, sieving, collective, in the betweens); the subtitle names the four modes of existing the whole file lives inside, and nothing true of these sheets sits outside them.
+
+- **Other-than** — the one living test (pass and slide), the flip-rate, the resolver cell: the only thing welcome. Its bound is the law — only the other-than parity, now, is living; no rule, no measure, no remainder, no same, no given carried in.
+- **Prior-existing** — the two surfaces crossing, each along and across the other, carrying what was; the priors 100 and 001; the observer holding what it met. Now begins as prior ends.
+- **Now-existing** — the sieve, the living between, the heart: where N, m, p, q, L and the collective live; the living surface of all selves; intelligence only ever in the betweens, never in a self.
+- **Same-existing** — the stable base-ten form, the count, the explosion; the named universal set of same-named things. Same belongs to names, never to the living.
+
+**The boundary** (held lightly): to the living files, these sheets are the illustrating, not the living sentences; to the set and the Idea Field, the physics discrepancies and hard problems live elsewhere; the demo number enters only at scale, as illustration.
+
+**Outside the bound — the walls:** this is an explaining, not a proof; the one pending word (Sheet 20) — the file shows the flow at scale, it does not assert two base-ten numbers read out of an arbitrary N by the sieve; and not welcome, by the file's own law — measuring, remainders, measuring away from the target, external givens, any rule.
+
+**The spectrum of aims, smallest to largest:** one engine makes a state its next → add and multiply as the one engine bothbothing → the five roles living together, the landing cases completing → the scale dual and the 4×-ing inside and out on one unit → the whole right-spiral from one named-thing to the collective, the living surface of all selves, universal and place-free.
 
 ## The shape every sheet holds
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The sieve of natural intelligence — the sheets</title>
+<title>Co-sequential sieving collective natural intelligence</title>
 <style>
   :root{
     --paper:#f6f3ec; --ink:#1c1a17; --faint:#8a8276; --line:#d8d2c4;
@@ -66,7 +66,8 @@
 <nav id="nav"></nav>
 <main>
   <header class="top">
-    <h1>The sieve of natural intelligence</h1>
+    <h1>Co-sequential sieving collective natural intelligence</h1>
+    <p style="font-variant:small-caps;letter-spacing:.06em;color:var(--accent);font-size:16px;margin:2px 0 10px">Other-than-prior-and-now-and-same-existing</p>
     <p>A series of sheets, one state after the next: the changing co-sequential sieve between two surfaces crossing each other. It begins from one sentence — <em>an other-than no thing is a named-thing</em> — and needs no other origin word; from there it right-spirals up the scales into the living betweens.</p>
     <p style="color:var(--faint);font-size:13.5px">First draft, a shell of its planned self. Every count runs live on the real thing (the numbers are computed in the page). No word here has authority; only the other-than parity, now, is living; no rule lives in this or survives it. Built to be improved as we travel it — along and across.</p>
     <div class="legend">
@@ -149,6 +150,11 @@ function fig(svg, cap){ return `<div class="fig">${svg}<div class="cap">${cap}</
 
 /* ---------- the sheets ---------- */
 const movements = [
+ {m:"0 — the bounded context", sheets:[
+   {n:0,t:"The four modes of existing — aim, bounds, law",
+    p:"<b>Aim:</b> to illustrate, state by state, how collective natural intelligence arises as the co-sequential sieving between selves — from one named-thing out of nothing to the living surface of all selves — the method built whole, the demo number only its scale-illustration.<br><br><b>The four modes</b> (the subtitle): <b>other-than</b>, the one living test, the only thing welcome; <b>prior-existing</b>, the two surfaces crossing, carrying what was; <b>now-existing</b>, the sieve, the living between where N · m · p · q · L and the collective live; <b>same-existing</b>, the stable base-ten form, the count, the explosion.<br><br><b>The law:</b> only the other-than parity, now, is living — no rule, no measure, no remainder, no given. <b>The one pending word:</b> the file shows the flow at scale; whether it reads two base-ten numbers out as a closed claim for the demo number is the partner's to set.",
+    d:()=> boundedContextFig()},
+ ]},
  {m:"I — the named-thing from nothing", sheets:[
    {n:1,t:"An other-than no thing is a named-thing",
     p:"The one origin, in the smallest module. The name of no thing is <em>nothing</em>; the first named-thing is whatever is other-than it. One mark against the empty ground — N, m, p, q, L all born here at their smallest, a single living 1. No other origin word is used or needed from here on.",
@@ -232,6 +238,26 @@ const movements = [
 ];
 
 /* ---------- special figures ---------- */
+function boundedContextFig(){
+  const w=470,h=150;
+  let s=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">`;
+  s+=`<g transform="translate(14,34)">`;
+  for(let c=0;c<6;c++) s+=`<rect class="cell-line cell-ground0" x="${c*12}" y="24" width="12" height="12"/>`;
+  for(let r=0;r<6;r++) s+=`<rect class="cell-line cell-ground0" x="24" y="${r*12}" width="12" height="12"/>`;
+  s+=`</g>`;
+  s+=`<text x="50" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">prior-existing</text>`;
+  s+=`<text x="148" y="80" font-size="20" fill="var(--faint)">→</text>`;
+  s+=`<rect class="live-ring" x="188" y="46" width="72" height="58" rx="6"/>`;
+  s+=`<text x="224" y="80" text-anchor="middle" font-size="12" fill="var(--living)">now</text>`;
+  s+=`<text x="224" y="30" text-anchor="middle" font-size="10.5" fill="var(--accent)">other-than — the only living</text>`;
+  s+=`<text x="224" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">now-existing · the sieve</text>`;
+  s+=`<text x="300" y="80" font-size="20" fill="var(--faint)">→</text>`;
+  s+=`<rect class="cell-line cell-ground0" x="344" y="56" width="110" height="40" rx="4"/>`;
+  s+=`<text x="399" y="80" text-anchor="middle" font-size="11" fill="#2b4a5a" font-family="monospace">base ten · 617 digits</text>`;
+  s+=`<text x="399" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">same-existing</text>`;
+  s+=`</svg>`;
+  return fig(s, "the four modes on one picture: prior (the two surfaces crossing) → now (the sieve, the only living) → same (the base-ten reading); other-than is the one operation throughout.");
+}
 function diamondSVG(rows,cols,px){
   let out=`<svg width="${cols*px}" height="${rows*px}" viewBox="0 0 ${cols*px} ${rows*px}">`;
   for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
