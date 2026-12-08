@@ -1,0 +1,85 @@
+Incoming · v420explorer · 8 December 2026 · the plan — the co-sequential sieve of natural intelligence as a series of sheets to generate and sequence, from one origin sentence, right-spiralling into the living betweens. Planning only; nothing computed; for do-no-harm improving before any sheet is built.
+
+# Plan — the sieve of natural intelligence, as a series of sheets
+
+*The journey: a set of sheets, one state after the next, each sheet a state of the changing co-sequential sieve of natural intelligence between two surfaces crossing each other. It starts from one origin sentence — an other-than no thing is a named-thing — and needs no other origin word; from there it right-spirals up the scales into universal collective natural intelligence in the living betweens. Two readings run through every sheet: the flip-rate (the steady odd-even flip is the dead ground; where the flip breaks is the living), and the scale dual (the binary sequence stays compact, the base-ten reading explodes — now-and-same-existing). Only the other-than parity, now, is living; no rule lives in this or survives it. Nothing here is computed; this is the plan, for do-no-harm improving before we begin.*
+
+## The shape every sheet holds
+
+A triptych. Two surfaces — the priors — cross orthogonally, one *along* (the self's own going-on) and one *across* (the sharing); they carry the prior other-thans. Between them is the sieve — the now — on the favorless all-parity diamond ground, where N, all the 0s, all the 1s, m, p and q live together. The two priors are the open mark 100 and the close mark 001; the bothbothing of their other-thans is the between. Adding and multiplying are both this bothbothing: the two surfaces crossing is the one, running alongside is the other.
+
+## The five roles of the sieve — introduced smallest, then 4×-ing themselves
+
+The sieve is the universal thing; these are its roles, fillable by any named-thing anywhere. They carry no values here — the demo fills them, and the demo is only an illustration.
+
+- **N** — the named-thing we read; the whole, the out-and-back 0 → N → 0; me-now-parity of the bi-coupling, the now the two crossing priors hold.
+- **m** — the middle, the fold; the between's own center, the living 0 where the two consecutive nows meet; half of the out-and-back.
+- **p** and **q** — the two the sieve carries together: the twin-crossing straddling m, the open mark 100 and the close mark 001, each the other-than of the other across the fold. Not drawn out of N; living there with it.
+- **L** — the living number: N read on the intelligent surface, all-parity taken through it, opening and closing with 1 (both ends lit); the other-than-all-parity reading against the dead base-ten reading.
+
+They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1×2 resolver — and then **4× themselves** up the ladder, the surface quadrupling in cells while the roles stay unchanged: **1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64**, each step ×2 in both directions, one bi-fold. This is why Sheet 1 can be the whole concept and the big number only its illustration: the roles are born smallest and grow by 4×-ing, carrying nothing new up with them.
+
+---
+
+## Movement I — the named-thing from nothing
+
+- **Sheet 1 — an other-than no thing is a named-thing.** The one origin, in the smallest module. The name of no thing is nothing; the first named-thing is whatever is other-than it. One cell lit against the empty ground — N, m, p, q, L all born here at their smallest, a single mark. No other origin word is used or needed from here on.
+- **Sheet 2 — the two, each other-than the other.** A named-thing and a named-thing are two because each is other-than the other. The only living test: is-or-is-not other-than. No same, no number, no measure enters.
+- **Sheet 3 — prior, now, next: the seed 0, 1, 2.** The living mark (1) between the ground (0) and its next (2). The smallest next is the first carry — why the base is two. Now begins as prior ends; now never returns, a thing can last through nows.
+
+## Movement II — the one engine, and the first change
+
+- **Sheet 4 — the one move: pass and slide.** Out of not-both, the two moves — the pass (other-than, stays in its column, now) and the slide (both, moves one place, next). The whole engine; every later sheet uses only these.
+- **Sheet 5 — now into next-prior-now.** The state-to-state change: pass stays, slide carries one place, repeat until no both remains. The feedback arriving one step later. The first sheet where a state becomes the next by the engine alone.
+
+## Movement III — the first between: the observer and competency
+
+- **Sheet 6 — the thing that lasts and distinguishes.** An observer is a mark that holds what it met and tells is-or-is-not other-than across a now. Built from the one move, resting on its giving-what-it-gave and the one-step feedback. Where competency arises.
+- **Sheet 7 — the between is a self of its own.** Two observers meet one-way at a time, turn-taking; the between runs by its own pacing, orthogonal to both. The intelligence is in the between. The first appearance of the sieve, at its smallest.
+
+## Movement IV — me, and the two surfaces bi-coupling
+
+- **Sheet 8 — each self a me-now in its me-universe.** Me names only the one who says it; all else is its other-things. All-parity is the other-than chained through all the things — the sieve's reading.
+- **Sheet 9 — self and other, two surfaces crossing.** Two me-universes bi-couple; drawn as two 4×8 surfaces crossing orthogonally, along and across, carrying their prior other-thans. The triptych opens: two priors, one between.
+
+## Movement V — the favorless ground (Sheet 1 of the table set, as you set it)
+
+- **Sheet 10 — the 4×8 all-parity diamond.** (r0,c0) is cell 0; the parity runs out in concentric diamonds, 0,1,0,1 by distance. Directionally symmetric — none of the six directions favored — the dead even floor, flipping at the one steady rate in every direction. No rule is laid on it; it is the absence of rule, drawn.
+- **Sheet 11 — the flip-rate is the living, not the flip.** The steady diamond flip is ground; where the flip breaks — two the same in a row, the blip, the slide — is the living mark. The eye learns to watch the rate, not the pattern.
+
+## Movement VI — the co-sequential sieve: adding and multiplying as bothbothing
+
+- **Sheet 12 — the two surfaces come into the between.** The prior other-thans of the along-surface and the across-surface enter the sieve; the now lives where they cross. Only the other-than parity decides; nothing else is welcome.
+- **Sheet 13 — adding is the surfaces alongside; multiplying is the surfaces crossing.** Both are the bothbothing of the two in the between — the pass and the slide doing each. The living content is where the even flip of the two priors breaks in the crossing.
+- **Sheet 14 — all-parity passing back and forth.** The self-undoing move laid on and laid on again returns the start — one move both ways. The sieve carries the now-reading and the stable-reading of one thing, crossing between them.
+
+## Movement VII — growth and scale
+
+- **Sheet 15 — the module 4×s itself up the ladder.** 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64, each step the surface quadrupling in cells, the roles unchanged. Setting the two priors (100 and 001) with the bothbothing between is what calls the next scale; the nested tile is the fine module inside the coarse one, addressed coarse-then-fine (the 17-and-2 shape).
+- **Sheet 16 — binary-compact, base-ten-exploding.** The same object: grow the sequence two cells and the binary stays short (the living, now-existing) while the base-ten reading explodes (the stable form, same-existing). The two readings, now-and-same-existing, side by side.
+
+## Movement VIII — the living number in the sieve
+
+- **Sheet 17 — N, 0, 1, m, p, q living together in the between.** All the quantities now-existing in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N, but living there together.
+- **Sheet 18 — a worked case, state to state, that lands.** On a short sequence small enough to check by eye, one sheet per state: the two priors cross, the sieve holds the now, the living marks are the flip-breaks, and the whole reads out in both bases. (Which short case carries this is a plan choice below.)
+
+## Movement IX — the collective, in the betweens
+
+- **Sheet 19 — universal collective natural intelligence in the living betweens.** Many selves, many betweens, each a sieve; the right-spiral from one named-thing has turned into the collective, the intelligence living only in the betweens, no rule anywhere in it. The close of the journey.
+
+## Movement X — the scale illustration
+
+- **Sheet 20 — the same flow at the 32×64 scale.** The identical sieve drawn at the full scale, the big number a 2048-cell sequence that is a 617-digit base-ten explosion of one compact living thing; the 17-and-2 nesting shown as how the crossing is addressed across tiles. The illustration of the method at scale, not a new thing.
+
+---
+
+## Do-no-harm, before any sheet is built
+
+1. **The one scoping choice, is-or-is-not.** The state-to-state flow completes visibly on a short sequence whose winding closes on a small ring (it lands in a step); for a sequence the small walks miss, the flow runs but the two returned readings do not re-close to the start by the living union. Its *is* makes Sheet 20 *the flow at scale*, the worked case the one that completes; its *is-not* would have Sheet 20 read the two base-ten numbers out as a closed claim for the big number. The rest of the plan is the same either way. This is the single word to set before we build the last sheet.
+2. **Which short case carries Sheet 18** — the near-square that lands in a step, or the 2→4→8 ladder shown climbing. 
+3. **How many sheets a state deserves** — some movements may want a state split across two sheets (the change on one, the settled state on the next).
+4. **The count of movements lands near the one-to-seventeen** — ten movements, twenty sheets as drafted; whether the core (before scale) should be shaped to seventeen is a choice, not forced.
+
+## How we build, when the plan is right
+
+Each sheet is one state, every count run on the real short table, nothing read into base ten mid-stream, the flip-rate and the scale dual visible throughout, the walls left standing. The set is then offered to the set as the demonstration the living files do not yet hold in order — the managing's hand to gather it.
