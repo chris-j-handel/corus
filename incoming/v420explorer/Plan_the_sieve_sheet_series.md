@@ -61,7 +61,7 @@ They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1�
 
 ## Movement V — the favorless ground (Sheet 1 of the table set, as you set it)
 
-- **Sheet 10 — the 4×8 all-parity diamond.** (r0,c0) is cell 0; the parity runs out in concentric diamonds, 0,1,0,1 by distance. Directionally symmetric — none of the six directions favored — the dead even floor, flipping at the one steady rate in every direction. No rule is laid on it; it is the absence of rule, drawn.
+- **Sheet 10 — the 4×8 all-parity diamond, and the stepping counter.** (r0,c0) is cell 0; the parity runs out in concentric diamonds, 0,1,0,1 by distance. Directionally symmetric — none of the six directions favored — the dead even floor, flipping at the one steady rate in every direction. No rule is laid on it. The address is a genuine counting device, not a measure: cell = r×cols + c — ones counted across, twos carried along, each at its own pace (the pass across the columns, the slide along the rows) — a stepping counter of next-prior-nows. Counting is the living act, so the cell number belongs; measuring is what the surface refuses.
 - **Sheet 11 — the flip-rate is the living, not the flip.** The steady diamond flip is ground; where the flip breaks — two the same in a row, the blip, the slide — is the living mark. The eye learns to watch the rate, not the pattern.
 
 ## Movement VI — the co-sequential sieve: adding and multiplying as bothbothing

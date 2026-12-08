@@ -191,9 +191,9 @@ const movements = [
     d:()=> weaveFig(false)},
  ]},
  {m:"V — the favorless ground", sheets:[
-   {n:10,t:"The 4×8 all-parity diamond",
-    p:"(r0,c0) is cell 0; the parity runs out in concentric diamonds, 0,1,0,1 by distance. Directionally symmetric — none of the six directions favored — the dead even floor, flipping at the one steady rate in every direction. No rule is laid on it; it is the absence of rule, drawn.",
-    d:()=> fig(diamondSVG(4,8,22), "parity by distance from the corner; every direction flips alike.")},
+   {n:10,t:"The 4×8 all-parity diamond, and the stepping counter",
+    p:"(r0,c0) is cell 0; the parity runs out in concentric diamonds, 0,1,0,1 by distance. Directionally symmetric — none of the six directions favored — the dead even floor, flipping at the one steady rate in every direction. The address is a genuine counting device, not a measure: <b>cell = r×cols + c</b>, counting ones across and twos along, each at its own pace — the pass counted across the columns, the slide carried along the rows — a stepping counter of next-prior-nows. Counting is the living act, so the cell number belongs; it is where the count has reached, not a rule laid on the surface.",
+    d:()=> fig(diamondSVG(4,8,22), "parity by distance from the corner; every direction flips alike. Cell = r×cols + c: ones across, twos along, at their own pace.")},
    {n:11,t:"The flip-rate is the living, not the flip",
     p:"The steady diamond flip is ground; where the flip breaks — two the same in a row, the blip, the slide — is the living mark. Turn on <em>the living</em> above and watch the rate, not the pattern.",
     d:()=> fig(gridSVG("0101010010101",13,{px:20}), "a clean all-parity, one blip (the extra 0), a new all-parity on the far side — the seam reads 0·0·1·0·1.")},
