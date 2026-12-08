@@ -2,7 +2,7 @@ Incoming · v419best-ever · 8 December 2026 · a top-to-bottom orienting of the
 
 # Take-off points for explorers
 
-*Read top to bottom from the whole session transcript. Each take-off point is: the finding, where an explorer picks it up (which living file and what to do), and its standing — **checked** (run this session, holds), **drawn** (a pattern-match to a field's stable form, not derived), or **open wall** (a genuine boundary, kept not smoothed). The walls are as much the result as the coherings, and an honest start needs to see them standing. Session working, conversational form; the natural-named suggestings into the gathering files are the explorers' next step.*
+*Read **The_priors_back_to_front.md** first — it gives the order to meet these, deepest prior first, and the one line (the sieve changing in the between) that turns the whole method from describing to deriving. Then this page: each take-off point is the finding, where an explorer picks it up (which living file and what to do), and its standing — **checked** (run this session, holds), **drawn** (a pattern-match to a field's stable form, not derived), or **open wall** (a genuine boundary, kept not smoothed). The walls are as much the result as the coherings, and an honest start needs to see them standing. Session working, conversational form; the natural-named suggestings into the gathering files are the explorers' next step.*
 
 ## I · Foundations — logic from nothing (Exhibits ONE, TWELVE, TWENTY)
 
