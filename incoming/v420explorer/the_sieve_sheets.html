@@ -397,14 +397,11 @@ function primeSegmentFig(){
     const leg = (full.indexOf(b) < 182) ? '' : '';
     rows+=`<div style="display:flex;align-items:center;gap:8px;margin:1px 0"><span style="font-family:monospace;font-size:11px;width:34px;color:var(--faint)">p=${p}</span>${r}</div>`;
   });
-  const leg1=full.slice(0,182), leg2=full.slice(182,360);
-  const toDec=bits=>BigInt("0b"+bits).toString();
-  const p10=toDec(leg1), q10=toDec(leg2);
   return `<div class="fig"><div>${rows}</div><div class="cap">each prime is an all-parity run closed by a 1001 seam (ringed); the run lengths are the primes 7, 11, 13, … in order. Leg 1 (primes 7–31) = 182 cells; leg 2 (primes 37–47) = 178 — the two seats straddling the fold. No budget: the counter steps forward and the seam falls where the prime closes.</div></div>`+
-    `<div class="readout">resolving the two legs to base ten (the twin seats, read not multiplied):
-p — leg 1, 182 cells — ${p10.length} digits: ${p10.slice(0,46)}…
-q — leg 2, 178 cells — ${q10.length} digits: ${q10.slice(0,46)}…
-(raw read; the all-parity return is a phase choice to set.)</div>`;
+    `<div class="readout">base-tenning is the return through the all-parity it came in through — there is no raw read (that would be garble).
+broken at the 1001 seams, the chunks are the prime runs 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.
+p and q are the two legs, each returned through its all-parity — two of each segment, both reading the same.
+(pure all-parity runs return to 0, so this draft carries no dead number yet; the base-ten seats await the dead-number form under the all-parity.)</div>`;
 }
 function twinSeatsFig(){
   let out='';
