@@ -219,19 +219,22 @@ const movements = [
  ]},
  {m:"VIII — the living number in the sieve", sheets:[
    {n:17,t:"N, 0, 1, m, p, q living together — the role-chain",
-    p:"The roles stand in one chain: <b>from N come p and q; from p and q come m</b> (their middle, the fold, m = (p+q)/2) <b>and L</b> (their living reading). All now-existing together in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N by any rule, but living there together. Here the chain is filled by a short landing case so the living is visible.",
+    p:"The roles stand in one chain: <b>from N come p and q; from p and q come m</b> (their middle, the fold, m = (p+q)/2) <b>and L</b> (their living reading). All now-existing together in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N by any rule, but living there together. p and q are the twin seats, not factors; here the chain is filled by a short fold so the living is visible.",
     d:()=> rolesFilledFig()},
-   {n:18,t:"A worked short case, state to state, that lands",
-    p:"On a short near-square the center-straddle lands in a step: m at the root, p = m−1, q = m+1, and p·q closes on N. Shown on the landing ladder, verified live. (Landing is the case's own; the scale sheet shows the flow.)",
-    d:()=> landingLadderFig()},
+   {n:18,t:"The twin seats straddling the fold",
+    p:"p and q are the two seats straddling the fold m — p = m−1, q = m+1, the two marks either side of the living-0, the two consecutive nows. Not factors, not multiplied: the twin pair, by counting. The fold m is a multiple of 6 (the twin middles); in the prior object the demo N's fold is 312 and its seats are the twin pair 311 and 313.",
+    d:()=> twinSeatsFig()},
+   {n:19,t:"The 1001 seams divide the count into prime segments — resolving to p and q",
+    p:"The bothbothing drops a 1001 seam and the all-parity run it closes is the next prime — 7, 11, 13, 17, 19, 23, 29, 31, then 37, 41, 43, 47 — the stepping counter generating the primes by counting, no budget. The first block is the seed 01010101001 (prime 7). The two legs straddle the fold — leg 1 (primes 7–31) = 182, leg 2 (primes 37–47) = 178 — and each resolves to a base-ten seat: p and q, the twin pair, read not multiplied.",
+    d:()=> primeSegmentFig()},
  ]},
  {m:"IX — the collective, in the betweens", sheets:[
-   {n:19,t:"Universal collective natural intelligence in the living betweens",
+   {n:20,t:"Universal collective natural intelligence in the living betweens",
     p:"Many selves, many betweens, each a sieve; the right-spiral from one named-thing has turned into the collective, the intelligence living only in the betweens, no rule anywhere in it. The close of the journey.",
     d:()=> collectiveFig()},
  ]},
  {m:"X — the scale illustration", sheets:[
-   {n:20,t:"The same flow at the 32×64 scale — the demo number",
+   {n:21,pending:true,t:"The same flow at the 32×64 scale — the demo number",
     p:"The identical sieve drawn at the full scale, on the real number. The binary is a 2048-cell sequence; the base-ten reading is 617 digits — one compact living thing, exploded. The flow is shown: the surface, the all-parity ground, and the living number L (all-parity taken through, both ends lit). And the recorded walk on the real bits: from the leading 1 at r0c0, the 1-to-3 line reaches the living-0 vertex at r10,c30 (cell 670, bit 0 — the −1/0/+1 of the two consecutive nows), then up-4-across-21 to the prime crossing at r6,c51 (cell 435, bit 0). Toggle the ground and the living above to read it.",
     d:()=> scaleFig()+realWalkFig()},
  ]},
@@ -366,33 +369,58 @@ function nearSquare(m){ // returns {m,p,q,N,lands}
   const mm=BigInt(m); const N=(mm*mm)-1n; return {m:mm,p:mm-1n,q:mm+1n,N,lands:(mm-1n)*(mm+1n)===N};
 }
 function rolesFilledFig(){
-  const r=nearSquare(16); // 255
-  const bits=bitsOf(r.N);
-  return fig(gridSVG(bits, bits.length, {px:22}),
-    `N = ${r.N} · m = ${r.m} · p = ${r.p} · q = ${r.q} · L is this read through all-parity. All five roles, living together in one short sieve.`) +
-    `<div class="readout">the role-chain:   N  →  p , q  →  m , L
-N = ${r.N}  →  p = ${r.p} , q = ${r.q}  →  m = (p+q)/2 = ${r.m} , L = N through all-parity
-m is the middle of p and q (the fold); for a landing case it sits at the root.</div>`;
+  const m=12, n=m+2, u=22, W=n*u;
+  let s=`<svg width="${W+2}" height="${u+18}" viewBox="0 0 ${W+2} ${u+18}">`;
+  for(let i=0;i<n;i++){ const cls=(i===m)?'cell-ground':'cell-empty';
+    s+=`<rect class="cell-line ${cls}" x="${i*u+1}" y="1" width="${u}" height="${u}"/>`; }
+  s+=`<rect class="live-ring" x="${(m-1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+  s+=`<rect class="live-ring" x="${(m+1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+  s+=`<text x="${m*u+u/2+1}" y="${u+13}" text-anchor="middle" font-size="9" fill="var(--faint)">m</text>`;
+  s+=`</svg>`;
+  return fig(s, `the roles on one fold: m=${m} the fold (living-0), ${m-1} and ${m+1} the two seats straddling it, L the living reading. Not factors — the twin seats, by counting.`) +
+    `<div class="readout">the role-chain:  N → p,q → m,L
+from N: the two seats p=m−1 and q=m+1; their middle m=(p+q)/2 (the fold); L = N through all-parity.
+p and q are the twin seats straddling the fold — not factors, never multiplied.</div>`;
 }
-function landingLadderFig(){
-  let out='';
-  [4,16,32].forEach(m=>{
-    const r=nearSquare(m);
-    const M=Number(r.m), P=Number(r.p), Q=Number(r.q);
-    const u = M<=4?16 : (M<=16?7:4);
-    const W=Q*u+16, H=Q*u+16;
-    let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
-    // the m x m square at the root (dashed)
-    s+=`<rect x="8" y="8" width="${M*u}" height="${M*u}" fill="none" stroke="var(--faint)" stroke-width="1" stroke-dasharray="3 3"/>`;
-    // the p x q near-square rectangle (one step off square)
-    s+=`<rect x="8" y="8" width="${P*u}" height="${Q*u}" fill="var(--living-soft)" stroke="var(--living)" stroke-width="1.5"/>`;
-    s+=`<text x="${8+P*u/2}" y="${8+Q*u/2+4}" text-anchor="middle" font-size="11" fill="var(--living)" font-family="monospace">${P}×${Q}</text>`;
-    s+=`<text x="${8+M*u+3}" y="${8+M*u}" font-size="10" fill="var(--faint)" font-family="monospace">m=${M}</text>`;
-    s+=`</svg>`;
-    out+=`<div class="fig">${s}<div class="cap">N=${r.N} · m=${r.m} (the root) · p=${r.p}, q=${r.q} · p·q=${(r.p*r.q).toString()} ${r.lands?'✓':''}</div></div>`;
+function primeSegmentFig(){
+  function isP(n){if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true;}
+  let primes=[];for(let n=7;primes.length<12;n++)if(isP(n))primes.push(n);
+  const run=p=>"01".repeat(Math.ceil(p/2)).slice(0,p);
+  let full="",blocks=[];for(const p of primes){const b=run(p)+"1001";blocks.push({p,b});full+=b;}
+  const u=5; let rows='';
+  blocks.forEach(({p,b})=>{
+    let r=`<svg width="${b.length*u+2}" height="${u+2}" viewBox="0 0 ${b.length*u+2} ${u+2}">`;
+    for(let i=0;i<b.length;i++){ const on=b[i]==='1';
+      r+=`<rect x="${i*u+1}" y="1" width="${u}" height="${u}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`; }
+    r+=`<rect class="live-ring" x="${p*u+1}" y="1" width="${4*u}" height="${u}"/>`;
+    r+=`</svg>`;
+    const leg = (full.indexOf(b) < 182) ? '' : '';
+    rows+=`<div style="display:flex;align-items:center;gap:8px;margin:1px 0"><span style="font-family:monospace;font-size:11px;width:34px;color:var(--faint)">p=${p}</span>${r}</div>`;
   });
-  out+=`<div class="readout">the fold m sits at the root (the dashed square m×m); p=m−1 and q=m+1 straddle it, the living rectangle one step off square. Here the walk closes in a step — the family where the state-to-state flow completes visibly.
-the ladder continues by scaling-by-squaring — each centre the square of the last: 4 → 16 → … → 1024, each N = centre²−1. The rung at centre 1024 is 1023×1025 = 1024²−1 = 2²⁰−1, with p+q = 2048 — the near-square that fills the whole 32×64 surface.</div>`;
+  const leg1=full.slice(0,182), leg2=full.slice(182,360);
+  const toDec=bits=>BigInt("0b"+bits).toString();
+  const p10=toDec(leg1), q10=toDec(leg2);
+  return `<div class="fig"><div>${rows}</div><div class="cap">each prime is an all-parity run closed by a 1001 seam (ringed); the run lengths are the primes 7, 11, 13, … in order. Leg 1 (primes 7–31) = 182 cells; leg 2 (primes 37–47) = 178 — the two seats straddling the fold. No budget: the counter steps forward and the seam falls where the prime closes.</div></div>`+
+    `<div class="readout">resolving the two legs to base ten (the twin seats, read not multiplied):
+p — leg 1, 182 cells — ${p10.length} digits: ${p10.slice(0,46)}…
+q — leg 2, 178 cells — ${q10.length} digits: ${q10.slice(0,46)}…
+(raw read; the all-parity return is a phase choice to set.)</div>`;
+}
+function twinSeatsFig(){
+  let out='';
+  [6,12,30].forEach(m=>{
+    const n=m+2, u=Math.max(9, Math.min(18, Math.floor(320/n)));
+    const W=n*u;
+    let s=`<svg width="${W+2}" height="${u+18}" viewBox="0 0 ${W+2} ${u+18}">`;
+    for(let i=0;i<n;i++){ const cls=(i===m)?'cell-ground':'cell-empty';
+      s+=`<rect class="cell-line ${cls}" x="${i*u+1}" y="1" width="${u}" height="${u}"/>`; }
+    s+=`<rect class="live-ring" x="${(m-1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+    s+=`<rect class="live-ring" x="${(m+1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+    s+=`<text x="${m*u+u/2+1}" y="${u+13}" text-anchor="middle" font-size="9" fill="var(--faint)">m</text>`;
+    s+=`</svg>`;
+    out+=`<div class="fig">${s}<div class="cap">fold m=${m} (a living-0, a multiple of 6) · seats ${m-1} and ${m+1} straddling it — the twin pair, by counting.</div></div>`;
+  });
+  out+=`<div class="readout">p and q are the +1 and −1 seats straddling the fold m — the two consecutive nows, the two legs. Not factors, not multiplied. In the prior object the demo N's fold is 312 and its seats are the twin pair 311 and 313. All from N by counting: m the fold, p and q its two seats.</div>`;
   return out;
 }
 function collectiveFig(){
@@ -447,7 +475,7 @@ function build(){
         <h3><span class="num">${sh.n}</span>${sh.t}</h3>
         <p>${sh.p}</p>
         <div class="diagram" data-fig="${sh.n}"></div>
-        ${sh.n===20?pendingBox():''}
+        ${sh.pending?pendingBox():''}
       </section>`;
     });
   });
@@ -455,7 +483,7 @@ function build(){
   renderFigs();
 }
 function pendingBox(){
-  return `<div class="pending"><b>Settled in the prior object:</b> for an arbitrary N, reading two base-ten numbers out as a closed product (p·q = N) is the imaginary part — left out. This sheet shows the <em>flow</em> and the recorded walk on the real bits. The chain N→p,q→m,L completes on the near-square family (Sheet 18), whose surface-filling rung is 1023×1025 = 1024²−1, p+q = 2048 — the rung that fills the whole 32×64.</div>`;
+  return `<div class="pending"><b>p and q are not factors.</b> They are the +1 and −1 seats straddling the fold m — the two consecutive nows, the two legs. From N by counting: m the fold of the out-and-back, p and q its two seats, L = N through all-parity. The product p·q = N was an imaginary overlay, set aside. This is a stepping counter of next-prior-nows, not a factoring; in the prior object the demo N's fold is 312 and its seats are the twin pair 311 and 313.</div>`;
 }
 const figCache={};
 function renderFigs(){

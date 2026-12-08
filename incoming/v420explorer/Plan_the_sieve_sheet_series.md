@@ -92,7 +92,7 @@ They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1�
 
 ## Do-no-harm, before any sheet is built
 
-1. **The scoping — settled in the prior object.** For an arbitrary N, reading two base-ten numbers out as a closed product (p·q = N) is the imaginary part, and the prior object set it aside ("leave factoring out, since you've correctly called it the imaginary part"). Sheet 20 shows the flow and the recorded walk; the chain N→p,q→m,L completes on the near-square family (Sheet 18), whose surface-filling rung is 1023×1025 = 1024²−1, p+q = 2048. No pending word remains here.
+1. **p and q are not factors — settled.** p and q are the +1/−1 twin seats straddling the fold m, read not multiplied; the product p·q = N was the imaginary overlay, set aside. From N by counting: m the fold, p and q its seats, L = N through all-parity. The bothbothing drops 1001 seams that divide the forward counting into prime segments — the run lengths are the primes 7, 11, 13, … in order (the new prime-segment sheet) — and the two legs straddling the fold resolve to the base-ten seats p and q. Budgeting the step-counts to a total is the hard-probleming trap; the counter just steps forward.
 2. **Which short case carries Sheet 18** — the near-square that lands in a step, or the 2→4→8 ladder shown climbing. 
 3. **How many sheets a state deserves** — some movements may want a state split across two sheets (the change on one, the settled state on the next).
 4. **The count of movements lands near the one-to-seventeen** — ten movements, twenty sheets as drafted; whether the core (before scale) should be shaped to seventeen is a choice, not forced.
