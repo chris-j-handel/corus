@@ -86,13 +86,13 @@ They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1�
 
 ## Movement X — the scale illustration
 
-- **Sheet 20 — the same flow at the 32×64 scale.** The identical sieve drawn at the full scale, the big number a 2048-cell sequence that is a 617-digit base-ten explosion of one compact living thing; the 17-and-2 nesting shown as how the crossing is addressed across tiles. The illustration of the method at scale, not a new thing.
+- **Sheet 20 — the same flow at the 32×64 scale.** The identical sieve drawn at the full scale, the big number a 2048-cell sequence that is a 617-digit base-ten explosion of one compact living thing. The recorded walk on the real bits (from the prior object, verified live): r0c0 the leading 1 → r10,c30 = cell 670, bit 0, the living-0 vertex (10 down 30 across, 40 steps, 80 out-and-back) → r6,c51 = cell 435, bit 0, the prime crossing (up 4 across 21, 25 steps, 50 out-and-back). The addressing is r×64+c, top-left biggest. The illustration of the method at scale, not a new thing.
 
 ---
 
 ## Do-no-harm, before any sheet is built
 
-1. **The one scoping choice, is-or-is-not.** The state-to-state flow completes visibly on a short sequence whose winding closes on a small ring (it lands in a step); for a sequence the small walks miss, the flow runs but the two returned readings do not re-close to the start by the living union. Its *is* makes Sheet 20 *the flow at scale*, the worked case the one that completes; its *is-not* would have Sheet 20 read the two base-ten numbers out as a closed claim for the big number. The rest of the plan is the same either way. This is the single word to set before we build the last sheet.
+1. **The scoping — settled in the prior object.** For an arbitrary N, reading two base-ten numbers out as a closed product (p·q = N) is the imaginary part, and the prior object set it aside ("leave factoring out, since you've correctly called it the imaginary part"). Sheet 20 shows the flow and the recorded walk; the chain N→p,q→m,L completes on the near-square family (Sheet 18), whose surface-filling rung is 1023×1025 = 1024²−1, p+q = 2048. No pending word remains here.
 2. **Which short case carries Sheet 18** — the near-square that lands in a step, or the 2→4→8 ladder shown climbing. 
 3. **How many sheets a state deserves** — some movements may want a state split across two sheets (the change on one, the settled state on the next).
 4. **The count of movements lands near the one-to-seventeen** — ten movements, twenty sheets as drafted; whether the core (before scale) should be shaped to seventeen is a choice, not forced.

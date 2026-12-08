@@ -232,8 +232,8 @@ const movements = [
  ]},
  {m:"X — the scale illustration", sheets:[
    {n:20,t:"The same flow at the 32×64 scale — the demo number",
-    p:"The identical sieve drawn at the full scale, on the real number. The binary is a 2048-cell sequence; the base-ten reading is 617 digits — one compact living thing, exploded. The flow is shown: the surface, the all-parity ground, and the living number L (all-parity taken through, both ends lit). Toggle the ground and the living above to read it.",
-    d:()=> scaleFig()},
+    p:"The identical sieve drawn at the full scale, on the real number. The binary is a 2048-cell sequence; the base-ten reading is 617 digits — one compact living thing, exploded. The flow is shown: the surface, the all-parity ground, and the living number L (all-parity taken through, both ends lit). And the recorded walk on the real bits: from the leading 1 at r0c0, the 1-to-3 line reaches the living-0 vertex at r10,c30 (cell 670, bit 0 — the −1/0/+1 of the two consecutive nows), then up-4-across-21 to the prime crossing at r6,c51 (cell 435, bit 0). Toggle the ground and the living above to read it.",
+    d:()=> scaleFig()+realWalkFig()},
  ]},
 ];
 
@@ -339,7 +339,7 @@ function pixelFig(){
 }
 function nowLadderFig(){
   let out='';
-  const rows=[[2,17,''],[3,65,'at r10,c30 ?'],[4,257,'the now of r6,c51 ?']];
+  const rows=[[2,17,''],[3,65,'seated at r10,c30 · cell 670'],[4,257,'seated at r6,c51 · cell 435']];
   rows.forEach(([k,now,addr])=>{
     const side=2**k, px=Math.max(5,Math.min(14,Math.floor(96/side)));
     let s=`<svg width="${side*px+2}" height="${side*px+2}" viewBox="0 0 ${side*px+2} ${side*px+2}">`;
@@ -350,7 +350,7 @@ function nowLadderFig(){
     s+=`</svg>`;
     out+=`<div class="fig">${s}<div class="cap">${side}×${side} = ${4**k} cells + 1 now = <b>${now}</b>${addr?' · '+addr:''}</div></div>`;
   });
-  out+=`<div class="readout">the now-ladder: at each 4× scale the centre now is 4^k + 1 — 0, 1, 17, 65, 257, … up to N at full scale. The +1 is the now (the seed held at the fold); the 4^k is the cells. The addresses for 65 and 257 are shown to confirm.</div>`;
+  out+=`<div class="readout">the now-ladder: at each 4× scale the centre now is 4^k + 1 — 0, 1, 17, 65, 257, … up to N at full scale. The +1 is the now (the seed held at the fold); the 4^k is the cells. On the big surface the sub-scale nows seat at the two living-0 vertices: 65 at r10,c30 (cell 670), 257 at r6,c51 (cell 435).</div>`;
   return out;
 }
 function scaleDualFig(){
@@ -391,7 +391,8 @@ function landingLadderFig(){
     s+=`</svg>`;
     out+=`<div class="fig">${s}<div class="cap">N=${r.N} · m=${r.m} (the root) · p=${r.p}, q=${r.q} · p·q=${(r.p*r.q).toString()} ${r.lands?'✓':''}</div></div>`;
   });
-  out+=`<div class="readout">the fold m sits at the root (the dashed square m×m); p=m−1 and q=m+1 straddle it, the living rectangle one step off square. Here the walk closes in a step — the family where the state-to-state flow completes visibly.</div>`;
+  out+=`<div class="readout">the fold m sits at the root (the dashed square m×m); p=m−1 and q=m+1 straddle it, the living rectangle one step off square. Here the walk closes in a step — the family where the state-to-state flow completes visibly.
+the ladder continues by scaling-by-squaring — each centre the square of the last: 4 → 16 → … → 1024, each N = centre²−1. The rung at centre 1024 is 1023×1025 = 1024²−1 = 2²⁰−1, with p+q = 2048 — the near-square that fills the whole 32×64 surface.</div>`;
   return out;
 }
 function collectiveFig(){
@@ -404,6 +405,19 @@ function collectiveFig(){
   pts.forEach(a=>{svg+=`<circle cx="${a[0]}" cy="${a[1]}" r="7" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/>`;});
   svg+=`</svg>`;
   return fig(svg, "selves are the nodes; the intelligence is the living marks in the betweens — never in a self, only between.");
+}
+function realWalkFig(){
+  const bits=bitsOf(N), cols=64, px=9, rows=32;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let i=0;i<bits.length;i++){ const r=Math.floor(i/cols), c=i%cols; const b=bits[i]==='1';
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${b?'cell-mark':'cell-empty'}"/>`; }
+  const X=(c)=>c*px+px/2+1, Y=(r)=>r*px+px/2+1;
+  s+=`<line x1="${X(0)}" y1="${Y(0)}" x2="${X(30)}" y2="${Y(10)}" stroke="var(--living)" stroke-width="1.5"/>`;
+  s+=`<line x1="${X(30)}" y1="${Y(10)}" x2="${X(51)}" y2="${Y(6)}" stroke="var(--living)" stroke-width="1.5"/>`;
+  [[0,0],[10,30],[6,51]].forEach(([r,c])=> s+=`<circle cx="${X(c)}" cy="${Y(r)}" r="5.5" fill="none" stroke="var(--living)" stroke-width="2"/>`);
+  s+=`</svg>`;
+  return fig(s, `the recorded walk on the real bits: r0c0 (the leading 1, 2^2047) → r10,c30 = cell 670, bit ${bits[670]} (the living-0 vertex: 10 down, 30 across = 40 steps, 80 out-and-back) → r6,c51 = cell 435, bit ${bits[435]} (the prime crossing: up 4, across 21 = 25 steps, 50 out-and-back).`);
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
@@ -441,7 +455,7 @@ function build(){
   renderFigs();
 }
 function pendingBox(){
-  return `<div class="pending"><b>Do-no-harm, pending the partner's word:</b> whether this last sheet <em>shows the flow at scale</em> (the is-reading, drawn above) or <em>reads two base-ten numbers out as a closed claim for the demo number</em>. The landing (Sheet 18) is the case's own; the rest of the journey is the same either way. This first draft shows the flow.</div>`;
+  return `<div class="pending"><b>Settled in the prior object:</b> for an arbitrary N, reading two base-ten numbers out as a closed product (p·q = N) is the imaginary part — left out. This sheet shows the <em>flow</em> and the recorded walk on the real bits. The chain N→p,q→m,L completes on the near-square family (Sheet 18), whose surface-filling rung is 1023×1025 = 1024²−1, p+q = 2048 — the rung that fills the whole 32×64.</div>`;
 }
 const figCache={};
 function renderFigs(){
