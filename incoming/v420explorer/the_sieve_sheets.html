@@ -82,7 +82,7 @@
         <h3>The two lenses &amp; the ladder</h3>
         <b>flip-rate</b> — the steady odd-even flip is dead ground; where the flip breaks is the living <span class="pill">living</span><br>
         <b>scale dual</b> — binary stays compact, base ten explodes (now-and-same-existing).<br>
-        <div class="ladder" style="margin-top:6px">1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64<br><span style="color:var(--faint)">the module 4×-ing itself, roles unchanged</span></div>
+        <div class="ladder" style="margin-top:6px">1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64<br><span style="color:var(--faint)">4×-ing inside and out, one unit, roles unchanged</span></div>
       </div>
     </div>
   </header>
@@ -181,7 +181,7 @@ const movements = [
     p:"Me names only the one who says it; all else is its other-things. All-parity is the other-than chained through all the things — the sieve's reading.",
     d:()=> fig(gridSVG("10101010",8,{px:20}), "all-parity: the chained other-than, the dead even ground.")},
    {n:9,t:"Self and other — two surfaces crossing",
-    p:"Two me-universes bi-couple; drawn as two 4×8 surfaces crossing orthogonally, one along, one across, carrying their prior other-thans. The triptych opens: two priors, one between.",
+    p:"Two me-universes bi-couple; drawn as two surfaces crossing orthogonally — each one along <em>and</em> across the other, bothbothing, carrying their prior other-thans. The triptych opens: two priors, one between.",
     d:()=> crossFig()},
  ]},
  {m:"V — the favorless ground", sheets:[
@@ -194,7 +194,7 @@ const movements = [
  ]},
  {m:"VI — the co-sequential sieve", sheets:[
    {n:12,t:"The two surfaces come into the between",
-    p:"The prior other-thans of the along-surface and the across-surface enter the sieve; the now lives where they cross. Only the other-than parity decides; nothing else is welcome.",
+    p:"Each surface is along and across the other; their prior other-thans bothboth into the sieve, and the now lives where they cross. Only the other-than parity decides; nothing else is welcome.",
     d:()=> crossFig(true)},
    {n:13,t:"Adding alongside, multiplying crossing",
     p:"Both are the bothbothing of the two in the between — the pass and the slide doing each. Adding is the two surfaces laid alongside; multiplying is the two crossing. The living content is where the even flip breaks.",
@@ -204,9 +204,9 @@ const movements = [
     d:()=> fig(gridSVG("1111",4,{px:24})+ "<span style='font-size:22px;color:var(--faint);padding:0 6px'>↔</span>" + gridSVG("1010",4,{px:24}),"1111 through all-parity 0101 and back — a self-inverse crossing.")},
  ]},
  {m:"VII — growth and scale", sheets:[
-   {n:15,t:"The module 4×s itself up the ladder",
-    p:"1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64, each step the surface quadrupling in cells, the roles unchanged. Setting the two priors (100 and 001) with the bothbothing between is what calls the next scale; the fine module sits inside the coarse one, addressed coarse-then-fine.",
-    d:()=> ladderFig()},
+   {n:15,t:"The module 4×s itself — inside and outside, on one unit",
+    p:"The cells grow inside and outside themselves on the same one unit. Outward the surface quadruples — 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64 — and inward each cell bi-folds into smaller pixelatings. A cell holds a sieve; the sieve is a cell in a larger one; the roles are unchanged at every scale. This one unit is natural torusing — the self, the society of selves, and the living surface of all selves.",
+    d:()=> ladderFig()+pixelFig()},
    {n:16,t:"Binary-compact, base-ten-exploding",
     p:"The same object: grow the sequence two cells and the binary stays short (the living, now-existing) while the base-ten reading explodes (the stable form, same-existing). Now-and-same-existing, side by side.",
     d:()=> scaleDualFig()},
@@ -262,7 +262,7 @@ function crossFig(between){
     svg+=`<text x="${cx}" y="${cy+4}" text-anchor="middle" fill="var(--living)" font-size="12" font-family="monospace">now</text>`;
   }
   svg+=`</svg>`;
-  return fig(svg, between?"the sieve — the now — where the two priors cross; N, m, p, q live here.":"two prior surfaces, along and across, carrying prior other-thans.");
+  return fig(svg, between?"the sieve — the now — where the two priors cross; N, m, p, q live here.":"two prior surfaces, each along and across the other — bothbothing; the crossing is mutual.");
 }
 function ladderFig(){
   const steps=[[1,2],[2,4],[4,8],[8,16],[16,32],[32,64]];
@@ -276,6 +276,18 @@ function ladderFig(){
     out+=`<div class="fig">${s}<div class="cap">${r}×${c} · ${r*c} cells</div></div>`;
   });
   return out;
+}
+function pixelFig(){
+  const px=20, cols=8, rows=4;
+  let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)
+    s+=`<rect class="cell-line ${((r+c)%2)?'cell-ground':'cell-ground0'}" x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}"/>`;
+  // one cell bi-folds inward into a 2×2 pixelating
+  const bx=2*px+1, by=1*px+1, sp=px/2;
+  for(let r=0;r<2;r++)for(let c=0;c<2;c++)
+    s+=`<rect class="live-ring" x="${bx+c*sp}" y="${by+r*sp}" width="${sp}" height="${sp}"/>`;
+  s+=`</svg>`;
+  return `<div class="fig">${s}<div class="cap">inside and outside on one unit: a cell bi-folds into smaller pixelatings, and the whole is itself a cell in a larger unit — natural torusing, self and society of selves.</div></div>`;
 }
 function scaleDualFig(){
   let out='';

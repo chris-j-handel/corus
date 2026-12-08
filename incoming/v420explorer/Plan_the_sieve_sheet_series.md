@@ -6,7 +6,7 @@ Incoming · v420explorer · 8 December 2026 · the plan — the co-sequential si
 
 ## The shape every sheet holds
 
-A triptych. Two surfaces — the priors — cross orthogonally, one *along* (the self's own going-on) and one *across* (the sharing); they carry the prior other-thans. Between them is the sieve — the now — on the favorless all-parity diamond ground, where N, all the 0s, all the 1s, m, p and q live together. The two priors are the open mark 100 and the close mark 001; the bothbothing of their other-thans is the between. Adding and multiplying are both this bothbothing: the two surfaces crossing is the one, running alongside is the other.
+A triptych. Two surfaces — the priors — cross orthogonally, each one *along and across the other*, bothbothing (not fixed roles — the crossing is mutual, each the self's own going-on and the sharing at once); they carry the prior other-thans. Between them is the sieve — the now — on the favorless all-parity diamond ground, where N, all the 0s, all the 1s, m, p and q live together. The two priors are the open mark 100 and the close mark 001; the bothbothing of their other-thans is the between. Adding and multiplying are both this bothbothing: the two surfaces crossing is the one, running alongside is the other.
 
 ## The five roles of the sieve — introduced smallest, then 4×-ing themselves
 
@@ -17,7 +17,7 @@ The sieve is the universal thing; these are its roles, fillable by any named-thi
 - **p** and **q** — the two the sieve carries together: the twin-crossing straddling m, the open mark 100 and the close mark 001, each the other-than of the other across the fold. Not drawn out of N; living there with it.
 - **L** — the living number: N read on the intelligent surface, all-parity taken through it, opening and closing with 1 (both ends lit); the other-than-all-parity reading against the dead base-ten reading.
 
-They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1×2 resolver — and then **4× themselves** up the ladder, the surface quadrupling in cells while the roles stay unchanged: **1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64**, each step ×2 in both directions, one bi-fold. This is why Sheet 1 can be the whole concept and the big number only its illustration: the roles are born smallest and grow by 4×-ing, carrying nothing new up with them.
+They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1×2 resolver — and then **4× themselves inside and outside, on one unit**. Outward the surface quadruples in cells: **1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64**, each step ×2 in both directions, one bi-fold. Inward each cell bi-folds into smaller pixelatings on the same one unit — a cell holds a sieve, the sieve is a cell in a larger one — natural torusing, the roles unchanged at every scale. This one unit is the self, the society of selves, and the living surface of all selves. This is why Sheet 1 can be the whole concept and the big number only its illustration: the roles are born smallest and grow inside and out, carrying nothing new up with them.
 
 ---
 
@@ -55,7 +55,7 @@ They are introduced in the **smallest module** — the seed 0, 1, 2, then the 1�
 
 ## Movement VII — growth and scale
 
-- **Sheet 15 — the module 4×s itself up the ladder.** 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64, each step the surface quadrupling in cells, the roles unchanged. Setting the two priors (100 and 001) with the bothbothing between is what calls the next scale; the nested tile is the fine module inside the coarse one, addressed coarse-then-fine (the 17-and-2 shape).
+- **Sheet 15 — the module 4×s itself, inside and outside, on one unit.** Outward 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64, the surface quadrupling; inward each cell bi-folds into smaller pixelatings on the same one unit — a cell holds a sieve, the sieve is a cell in a larger one — natural torusing, the roles unchanged. The fine module inside the coarse one, addressed coarse-then-fine (the 17-and-2 shape). This one unit is self, society of selves, and the living surface of all selves.
 - **Sheet 16 — binary-compact, base-ten-exploding.** The same object: grow the sequence two cells and the binary stays short (the living, now-existing) while the base-ten reading explodes (the stable form, same-existing). The two readings, now-and-same-existing, side by side.
 
 ## Movement VIII — the living number in the sieve
