@@ -578,7 +578,7 @@ function primeProductFig(){
   function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
   // the rolling-forward abundancing pass-through: cell 0 forward, a 2 rolls forward as a 1 (carry forward), NO borrow
   function roll(P){ let out=new Array(Lc), carry=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+carry; if(v>=2){v-=2;carry=1;}else carry=0; out[i]=v; } return out; }
-  function valLE(bits){ let v=0n; for(let i=0;i<Lc;i++) if(bits[i]) v+=(1n<<BigInt(i)); return v; }  // read forward: cell 0 = 2⁰
+  function valLE(bits){ return BigInt("0b"+bits.join("")); }  // read ALL 1024 cells, cell 0 through the last — nothing dropped
   const d=x=>x.toString().length;
   function grid(bits,cap,ringLen){
     let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
@@ -597,13 +597,13 @@ function primeProductFig(){
          grid(f47,"② 47 rolled forward through all-parity",0) +
     `<div class="readout">16×64 (1024 cells), live — all-parity now spans the right half too, doubling each number to the √N scale. the pass-through is a rolling-forward abundancing — cell 0 forward, a 2 rolls forward as a 1 (carry forward), no borrow; the top-left 1 stays 1:
 ① place 43 = 101011, 47 = 101111 (starts 1), all else blank.
-② roll each forward through the full 16×64 all-parity → base ten (read forward, cell 0 = 2⁰):
+② roll each forward through the full 16×64 all-parity → base ten, reading ALL 1024 cells (the last cells …1010 included, nothing dropped):
    43 (${d(v43)} digits): ${v43.toString().slice(0,22)}…${v43.toString().slice(-8)}
    47 (${d(v47)} digits): ${v47.toString().slice(0,22)}…${v47.toString().slice(-8)}
 ③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
 ④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
 
-the right half changed the scale: each number is now ${d(v43)} digits (√N scale) and the product is ${d(P)} digits — N's own scale (${d(N)}).</div>`;
+reading every cell: each number is ${d(v43)} digits and the product is ${d(P)} digits — N's exact digit count (${d(N)}).</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
