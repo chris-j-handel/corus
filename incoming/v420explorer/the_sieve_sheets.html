@@ -260,8 +260,8 @@ const movements = [
     d:()=> reAppearFig()},
  ]},
  {m:"XIV — two prime-surfaces · the scale", sheets:[
-   {n:27,t:"Prime 43 and 47 raw, each taken back through all-parity — the scale",
-    p:"Your construction, computed on the real surface: write prime <b>43</b> raw (<b>101011</b>) at the top-left of a 32×64 in <b>no parity</b>, all <b>blank after</b>; then take that surface <b>back through all-parity one time</b> — bothbothing (binary addition) — for reading into base ten. The same for prime <b>47</b> (<b>101111</b>), separately. The finding is the <b>scale</b>: each is <b>617 digits — N's scale</b> (the addition carries out to a 2049th place, the slide to the next). Their product is <b>1234 digits — N²-scale</b>; N sits at the √ of it (1234 ÷ 2 ≈ 617). So if these two are p and q, each is itself N-scale and <b>p×q is N²-scale</b> — which is the reason p and q can't be the √N factors. The operation taken for \"through all-parity\" is binary addition (bothbothing); say the word for subtraction or other-than instead. Nothing here is asserted beyond the counts.",
+   {n:27,t:"Prime 43 and 47 with a leading 0, minus all-parity — the base tens",
+    p:"Your construction, computed on the real surface: write prime <b>43</b> with a <b>leading 0</b> (<b>0101011</b>) on a blank 32×64, blank after; then <b>subtract the all-parity mask</b> — the mask only ever subtracts, same as pass one at Sheet 24. The same for prime <b>47</b> (<b>0101111</b>), separately. The blank region floods into <b>inverse all-parity</b>, resolving back into all-parity — the bi-inversioning, all-parity living inside. Read each result into base ten: the two figures show the flooded surfaces, and the readout gives the two base tens (614 and 616 digits). Borrow direction in this build resolves toward the top-left (ones place at the bottom-right); it can be rolled forward instead. Nothing here is asserted beyond the counts; redo it and the digits stand.",
     d:()=> primeScaleFig()},
  ]},
 ];
@@ -572,8 +572,8 @@ function reAppearFig(){
   s+=`</svg>`;
   return fig(s, "pass two as binary math: the all-parity of the up-right cone (apex at the 65 seat, opening up ↗ and right, r ≤ 10, c ≥ 30) added back onto pass one. In the cone the surface was subtracted then added here, so the raw N re-appears: 361 of the 374 cone cells match raw N exactly — the appearings. The 13 that don't (accent outlines) are the carry edge-slides — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows (65 at r10,c30, 257 at r6,c51) sit on raw 0s.");
 }
-function primeRawBits(p){   // prime p at the top-left in no parity, all blank (0) after
-  const L=2048, pb=p.toString(2); let bits=new Array(L).fill("0");
+function primeRawBits(p){   // prime p with a leading 0 at the top-left on a blank surface, all blank (0) after
+  const L=2048, pb="0"+p.toString(2); let bits=new Array(L).fill("0");
   for(let i=0;i<pb.length;i++) bits[i]=pb[i];
   return bits.join("");
 }
@@ -583,28 +583,27 @@ function allParityInt(){
   return a;
 }
 function primeScaleFig(){
-  const cols=64, rows=32, px=6;
+  const cols=64, rows=32, px=6, L=2048, MOD=1n<<BigInt(L);
   const rawA=primeRawBits(43), rawB=primeRawBits(47);
   const A0=BigInt("0b"+rawA), B0=BigInt("0b"+rawB), allP=allParityInt();
-  const A=A0+allP, B=B0+allP, P=A*B;   // through all-parity once = bothbothing (binary addition)
+  const sub=x=>((x-allP)%MOD+MOD)%MOD;   // through the mask = subtract all-parity (the mask only ever subtracts)
+  const A=sub(A0), B=sub(B0), P=A*B;
+  const pad=x=>x.toString(2).padStart(L,"0");
   function grid(bits,label){
     const W=cols*px,H=rows*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
     for(let i=0;i<bits.length;i++){const r=(i/cols)|0,c=i%cols;const on=bits[i]==="1";
       s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
-    s+=`<rect class="live-ring" x="1" y="1" width="${6*px}" height="${px}"/>`;
     s+=`</svg>`;
     return `<div class="fig">${s}<div class="cap">${label}</div></div>`;
   }
-  const d=x=>x.toString().length, bl=x=>x.toString(2).length;
-  return grid(rawA,"43 = 101011 (ringed) in no parity, all blank after") + grid(rawB,"47 = 101111 (ringed) in no parity, all blank after") +
-    `<div class="readout">each prime written raw at the top-left, blank after, then taken back through all-parity one time (bothbothing = binary addition) for reading into base ten:
-surface(43) = 43-raw + all-parity = ${A.toString().slice(0,16)}…${A.toString().slice(-6)}   (${bl(A)} bits, ${d(A)} digits)
-surface(47) = 47-raw + all-parity = ${B.toString().slice(0,16)}…${B.toString().slice(-6)}   (${bl(B)} bits, ${d(B)} digits)
-N                                 = ${N.toString().slice(0,16)}…${N.toString().slice(-6)}   (${bl(N)} bits, ${d(N)} digits)
-
-each is N's scale: ${d(A)} digits (the add carries out to a ${bl(A)}th place — the slide to the next).
-surface(43) × surface(47) = ${bl(P)} bits, ${d(P)} digits — N²-scale; N at √(A×B): ${d(P)}÷2 ≈ ${d(N)}.
-operation used for "through all-parity": binary addition (bothbothing). Say the word for subtraction or other-than instead.</div>`;
+  const d=x=>x.toString().length;
+  return grid(pad(A),"surface(43) = 0101011 raw − all-parity (blank floods into inverse all-parity)") +
+         grid(pad(B),"surface(47) = 0101111 raw − all-parity") +
+    `<div class="readout">each prime written with a leading 0 on a blank surface, then the all-parity mask subtracted (the mask only ever subtracts) — the blank region floods into inverse all-parity, resolving into all-parity again:
+surface(43) base ten (${d(A)} digits): ${A.toString().slice(0,26)}…${A.toString().slice(-12)}
+surface(47) base ten (${d(B)} digits): ${B.toString().slice(0,26)}…${B.toString().slice(-12)}
+product: ${d(P)} digits.
+borrow direction in this build: resolves toward the top-left (ones place at the bottom-right). Say if it should roll forward (rightward) instead.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
