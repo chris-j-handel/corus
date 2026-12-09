@@ -260,8 +260,8 @@ const movements = [
     d:()=> reAppearFig()},
  ]},
  {m:"XIV — the primes on the 16×32 surface · is-or-is-not N", sheets:[
-   {n:27,t:"16×32 — both primes, all the way to the base-ten product against N",
-    p:"Shown in the window, computed live, the whole way through on the <b>16×32</b> surface — both primes, both figures. The prime <b>starts 1</b> (no leading 0): place 43 = <b>101011</b> and 47 = <b>101111</b>, each on a blank 16×32, all else blank. Subtract all-parity from each (the mask only subtracts), read to base ten, and <b>multiply the two</b>. The readout runs ①→④: place, subtract, multiply, then <b>is-or-is-not N</b> all-or-none. Honest scale: two 16×32 surfaces multiply to ~305 digits — √N scale, half of N's 617 — so a 16×32 product cannot reach N's size; that needs a 1024-cell surface. Every number is computed in the page so you can redo it.",
+   {n:27,t:"16×32 — placement, the all-parity pass-through, base ten, product against N",
+    p:"Shown in the window, computed live on the <b>16×32</b> surface — both primes, and the <b>all-parity pass-through shown</b>, not skipped. For each prime: ① place it (starts 1, no leading 0): 43 = <b>101011</b>, 47 = <b>101111</b>, all else blank; ② <b>pass it through all-parity</b> (minus all-parity, the mask only subtracts) — the living surface, read to base ten. Then ③ <b>multiply the two base tens</b> and ④ check <b>is-or-is-not N</b>, all-or-none. Honest scale ceiling: a 16×32 holds at most 512 bits (~154 digits), so its product tops out near 309 digits — short of N's 617, whatever the two numbers; reaching N needs 1024-cell surfaces. Every number is computed in the page so you can redo it.",
     d:()=> primeProductFig()},
  ]},
 ];
@@ -573,30 +573,34 @@ function reAppearFig(){
   return fig(s, "pass two as binary math: the all-parity of the up-right cone (apex at the 65 seat, opening up ↗ and right, r ≤ 10, c ≥ 30) added back onto pass one. In the cone the surface was subtracted then added here, so the raw N re-appears: 361 of the 374 cone cells match raw N exactly — the appearings. The 13 that don't (accent outlines) are the carry edge-slides — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows (65 at r10,c30, 257 at r6,c51) sit on raw 0s.");
 }
 function primeProductFig(){
-  const rows=16, cols=32, Lc=rows*cols, px=10;
+  const rows=16, cols=32, Lc=rows*cols, px=9;
   let allP=0n; for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; if((r+c)%2===1) allP+=(1n<<BigInt(Lc-1-i));}
   const rawOf=p=>{ const s=p.toString(2); return BigInt("0b"+s+"0".repeat(Lc-s.length)); };  // prime starts 1, blank after
+  const pad=x=>x.toString(2).padStart(Lc,"0");
   const d=x=>x.toString().length;
-  function placement(p){
-    const pb=p.toString(2);
+  function grid(bits,cap,ringLen){
     let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
-    for(let i=0;i<Lc;i++){const r=(i/cols)|0,cc=i%cols; const on=(i<pb.length&&pb[i]==="1");
+    for(let i=0;i<Lc;i++){const r=(i/cols)|0,cc=i%cols; const on=bits[i]==="1";
       s+=`<rect x="${cc*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
-    s+=`<rect class="live-ring" x="1" y="1" width="${pb.length*px}" height="${px}"/></svg>`;
-    return `<div class="fig">${s}<div class="cap">prime ${p} = ${pb} in row 0 (ringed) on the 16×32 surface, all else blank</div></div>`;
+    if(ringLen) s+=`<rect class="live-ring" x="1" y="1" width="${ringLen*px}" height="${px}"/>`;
+    s+=`</svg>`;
+    return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
   }
-  const s43=rawOf(43)-allP, s47=rawOf(47)-allP, P=s43*s47;   // minus all-parity, then multiply the two base tens
-  return placement(43) + placement(47) +
-    `<div class="readout">16×32 surface (512 cells), computed live in the window — the whole way through:
-① place 43 = 101011 and 47 = 101111 (each starts 1), all else blank.
-② subtract all-parity from each (the mask only subtracts):
-   surface(43) base ten (${d(s43)} digits): ${s43.toString().slice(0,22)}…${s43.toString().slice(-8)}
-   surface(47) base ten (${d(s47)} digits): ${s47.toString().slice(0,22)}…${s47.toString().slice(-8)}
-③ multiply the two base tens:
-   product (${d(P)} digits): ${P.toString().slice(0,22)}…${P.toString().slice(-8)}
+  const r43=rawOf(43), r47=rawOf(47), s43=r43-allP, s47=r47-allP, P=s43*s47;
+  const pb43=(43).toString(2), pb47=(47).toString(2);
+  return grid(pad(r43),"① 43 = 101011 placed (ringed), all else blank — the origin",pb43.length) +
+         grid(pad(s43),"② 43 passed through all-parity (minus all-parity) — the living surface, read to base ten") +
+         grid(pad(r47),"① 47 = 101111 placed (ringed), all else blank — the origin",pb47.length) +
+         grid(pad(s47),"② 47 passed through all-parity") +
+    `<div class="readout">16×32 (512 cells), live. the all-parity pass-through is step ②, not skipped:
+① place 43 = 101011, 47 = 101111 (starts 1), all else blank.
+② pass each through all-parity (minus all-parity — the mask only subtracts) → base ten:
+   surface(43) (${d(s43)} digits): ${s43.toString().slice(0,22)}…${s43.toString().slice(-8)}
+   surface(47) (${d(s47)} digits): ${s47.toString().slice(0,22)}…${s47.toString().slice(-8)}
+③ multiply the two base tens → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
 ④ is-or-is-not N (N is ${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
 
-honest scale: two 16×32 surfaces multiply to ${d(P)} digits — √N scale, half of N's ${d(N)}. a 16×32 product cannot reach N's size; that would need a 1024-cell surface.</div>`;
+scale ceiling: a 16×32 holds at most 512 bits (~154 digits), so its product tops out near 309 digits — short of N's ${d(N)}, whatever the two numbers. reaching N needs 1024-cell surfaces.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
