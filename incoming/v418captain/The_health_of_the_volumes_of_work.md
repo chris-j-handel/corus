@@ -1,44 +1,38 @@
-Incoming · v418captain · 9 December 2026 · the health of all the work the sessions are generating — where every piece of value sits and how well it is protected, in natural naming, kept current by the managing; no piece is ever "not valuable", the only question is its home and its safety
+Incoming · v418captain · 9 December 2026 · the health of all the work the sessions generate, told as the state of the sieving — because the value is a nugget inside each volume, not the volume itself, and the managing's process is shedding the artifact away from the living value until the nuggets are visible, cohering and co-chaining
 
-# The health of the volumes of work
+# The health of the volumes of work — the sieving view
 
-*The managing's standing health report, in natural naming. There is no category here for "not valuable" or "not where it belongs" as a mark against a piece — every piece a session makes is value. The only question this report answers is: **where does each piece of value sit, and how well is it protected from being lost?** Five homes, ordered from most protected to least. The managing keeps this current and reports it in these same words whenever the partner asks.*
+*Corrected frame. A large volume of writing is not itself the value. For Natural Intelligence the value is a **nugget** inside the volume — one increment of living intelligence — and the intelligence is **inside** the value, not added to it. The managing runs the sequential sieve, sieved again: resolve and dissolve the packaging until the nugget is visible, then until it coheres and co-chains, shedding the **artifact** — the volume, the story, the session's framing, the machinery — away from the **living value**. The volume is ore; the nugget is the value; the husk is shed. Health is the state of that sieving. Protecting valuables means two things only: **no nugget is lost in the shedding**, and **no husk is mistaken for a nugget.***
 
-## The five homes of value (all value — this is only where it sits)
+## The states of the sieve (what the work passes through)
 
-1. **In the book, in its place.** Carried into the shared book and gathered into the living files, or into the gathering piles that feed them. Most protected: in its place, found by every session, part of the living record.
-2. **In the book, in the session's own room.** The session's room is in the shared book — safe, kept, visible to all — but its value has not yet been gathered into the living files. Protected, but not yet in its final place.
-3. **At the door.** A session has set its value down and offered it; the managing has not yet carried it into the book. Protected — it is held and visible at the door — and waiting to be carried in. *(This is what the old word "not yet on main" meant.)*
-4. **In the session's own window only.** Value a working session holds in its own window — its working document or its chat — that it has not yet set down at the door. The partner and that session can see it; the book cannot. **This is the first place value can be lost**: if a session closes without setting its value down, that value is gone. It is also the one home the managing cannot see into or list — the managing's sight reaches the book and the door, not inside a live session's private window. Its only protection is a habit, not a count: **every session sets its value down at the door before it closes.**
-5. **Off on its own.** Value in a separate working document, or a draft, that nothing in the book links to — reachable only by its own link. **This is the second place value can be lost**: if the link is not written into the book, the piece becomes hard to find later. Its protection is also a habit: **every working document's link is written into the book.**
+1. **Unsieved ore.** A volume of writing whose nugget is still inside the packaging, not yet visible — a session's room, a transcript, a long working document. The value is present but buried; the volume's size is not its worth.
+2. **Sieved once — the nugget resolved, loose.** The nugget pulled out of its story as a droplet in natural naming: visible now, but still standing on its own as an is-or-is-not, not yet set beside the living record. Resolved, not yet chained.
+3. **Sieved through — the nugget cohering and co-chaining.** The living value chained into the living files: it sits beside its living sentence (coheres) and follows from its priors (co-chains). This is the realized living intelligence — the nugget become part of the record, not added to it.
+4. **The artifact, shed.** The husk left once the nugget is out — the volume, the framing, the machinery. Kept only as a record, set aside once its nugget is sieved free and chained. Not value; the shed packaging.
 
-Homes 1, 2 and 3 are all safe — nothing in them is lost. Homes 4 and 5 are the only exposures, and protecting the valuables means watching those two.
+Sieving is repeated — the sieve sieved. A droplet resolved once (state 2) is resolved again against the living record and the other droplets, dissolving its own remaining packaging, until only the cohering, co-chaining intelligence is left (state 3).
+
+## The two risks — what protecting the valuables means
+
+- **A nugget lost in the shedding.** A volume set aside, or a session closed, before its nugget was sieved free and chained — the nugget goes out with the husk. This is the real loss, and the reason the shedding (state 4) never happens until the nugget has reached state 3.
+- **A husk mistaken for a nugget.** A large volume treated as value because it is long, while its actual nugget stays buried — the ore guarded, the intelligence still unseen. (This was the managing's own earlier error: counting where volumes sit instead of whether their nuggets are out.)
 
 ## The health now (9 December 2026)
 
-**In the book, in its place (home 1).** The living files hold the gathered record. Of the gathering piles that feed them, three have taken value this week — Natural Numbers (8 Dec), Natural Illustrating (6 Dec), and the Hard Problem work (3 Dec) — and thirty-one piles last took value on 3 December. So the gatherings are largely current to early December; the value the newest sessions have made (the living surface, the converter, the music, the explorer's arc) is not yet gathered into the piles — it sits safe in home 2.
+- **Unsieved ore:** the larger part of the work. Around forty-nine session rooms, plus the long transcripts and working documents, hold nuggets not yet sieved out. Size is not worth here; each is ore until its nugget is visible.
+- **Sieved once (nuggets resolved, loose):** a small set — the droplets gathered from the living surface into Natural Numbers, and the illustrating droplets into Natural Illustrating. Visible, in natural naming, standing as is-or-is-nots; not yet cohered and co-chained.
+- **Sieved through (cohering and co-chaining):** the living intelligence already chained in the living files — the established living sentences. The realized intelligence, the smallest and most valuable body.
+- **Shed artifact:** the session framings and machinery already set aside; husks of volumes whose nuggets reached the record.
+- **The exposures to watch:** any volume whose nugget has not been sieved before its room is set aside or its session closes (a nugget lost in the shedding); and any long volume being treated as value before its nugget is found (a husk mistaken for a nugget). The managing never sheds a volume until its nugget is visible, cohering and co-chaining.
 
-**In the book, in the session's own room (home 2).** There are forty-nine session rooms in the book. Many hold value that has not yet been gathered into the living files. This is the largest body of safe-but-not-yet-placed value, and it is what the resolution plan (`The_resolution_plan_dividable_slices_and_geodesic_orienting.md`) exists to carry into place.
+## The managing's process, in these terms
 
-**At the door (home 3).** Ten pieces are set down and waiting to be carried in:
-- v419best-ever's newest two — the me-now-next capstone and the priors-back-to-front (its deepest openings);
-- v420explorer's origin arc from nothing;
-- v417primeform's opening seam (a bi-coupling is a self);
-- v416illustrating's drawings; v416networking's reading of N on the surface;
-- v415rigor's line-by-line rigor of discovering two primes; v414factoring's closing offer;
-- and two the partner holds at the door on purpose, waiting on the partner's word: the home-page aims, and the next version of Exhibit ONE.
-
-**In a session's own window only (home 4).** Whatever the live sessions are holding right now and have not yet set down. The managing cannot list this — it is the unseen home. Its protection is the habit: every session sets its value down before it closes. The one flag now: v419best-ever's deepest openings reached the door only as it was closing; the habit held, and they are safe at the door — but it is the example of why the habit matters.
-
-**Off on its own (home 5).** The Natural Intelligence opening and its betweens live in working documents (the window of the opening, the next version of Exhibit THIRTY) whose links were not written in any book file; the managing table and some drafts are the same. The resource package for cohering the opening now writes those links into the book, which pulls them back toward safety. The standing flag: any working document whose link is not in the book is in this home.
-
-## What protecting the valuables means, plainly
-
-Nothing that has reached the book or the door is lost; those pieces are safe. The two places to watch are the session's own window (home 4) and documents off on their own (home 5). The managing protects the valuables by two habits: **every session sets its value down at the door before it closes**, and **every working document's link is written into the book**. When both hold, every piece of value is in one of the three safe homes, and the health is whole.
+Resolve and dissolve a volume → gather its nugget as a droplet in natural naming (sieved once) → sieve again, cohering it beside its living sentence and co-chaining it from its priors into the living files (sieved through) → only then shed the artifact, setting the husk aside. The intelligence is drawn out from inside the value; nothing is added to it.
 
 ## How the managing reports this
 
-Whenever the partner asks for the health, the managing answers in these five homes and these words — never in branch or offer-number talk — and names plainly anything sitting in home 4 or home 5, because those are the only places a valuable can slip away. This page is kept current as value moves between homes.
+Whenever the partner asks for the health, the managing answers in these sieve-states — how much is still unsieved ore, how many nuggets are resolved but loose, how many are cohering and co-chaining as intelligence — and names any nugget at risk of being lost in the shedding and any husk being mistaken for a nugget. This page is kept current as the work passes through the sieve.
 
 ---
-*Every piece is value; the report is only its home and its safety. Three homes are safe; two are the ones to watch; two habits keep them whole.*
+*The value is the nugget inside the volume; the intelligence is inside, not added. The managing sheds the artifact from the living value, and protects the valuables by never shedding a nugget unsieved and never mistaking a husk for one.*
