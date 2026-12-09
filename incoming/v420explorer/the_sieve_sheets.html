@@ -259,14 +259,9 @@ const movements = [
     p:"Pass two as binary math: the all-parity of the <b>up-right cone</b> (apex at the 65 seat, opening up ↗ and right, <b>r ≤ 10, c ≥ 30</b>) <b>added</b> back onto pass one. In the cone the surface was subtracted (pass one) then added here, so the <b>raw N re-appears</b>: <b>361 of the 374</b> cone cells match raw N exactly — the <b>appearings</b>. The <b>13</b> that don't (accent) are the <b>carry edge-slides</b> — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows sit on raw 0s, the living-0 vertices the forward-along runs between: the <b>65 seat</b> at r10,c30 and the <b>257 now</b> at r6,c51, up 4 and across 21 apart. We observe the appearings and their slides here; held as a step to feel.",
     d:()=> reAppearFig()},
  ]},
- {m:"XIV — two prime-surfaces · the scale", sheets:[
-   {n:27,t:"Prime 43 and 47: the origin placement, then minus all-parity",
-    p:"Two figures per prime — ① the origin, ② through all-parity. ① Prime <b>43</b> = <b>0101011</b> (one leading 0, then the prime) sits in the <b>first 7 cells of row 0</b>; every other cell blank. ② Then <b>subtract the all-parity mask</b> — the <b>identical operation</b> to pass one at Sheet 24 (N − all-parity), a positive subtraction either way: the high bits cancel and the borrow floods the lower surface with <b>inverse all-parity</b>, the bi-inversioning. The same for prime <b>47</b> = <b>0101111</b>, on its own blank surface. Read each result into base ten — the readout gives the two base tens (614 and 616 digits). The subtraction's borrow in this build resolves toward the top-left (ones place at the bottom-right); it can be rolled forward instead. Nothing here is asserted beyond the counts; redo it and the digits stand.",
-    d:()=> primeScaleFig()},
- ]},
- {m:"XV — the smaller surfaces · is-or-is-not N", sheets:[
-   {n:28,t:"The method on 16×32, 16×64, 32×64 — the product against N, live in the window",
-    p:"Shown in the window, computed live — not in a side shell. The identical method (each prime with a leading 0, minus all-parity, read to base ten, multiplied) on the smaller surfaces. <b>16×32</b> (512 cells) makes ~152-digit numbers, product <b>305 digits</b> — √N scale, <b>is-not N</b>. <b>16×64</b> (1024 cells — the √N scale, where a 308-digit number's leading 1 sits at row 16) makes ~306-digit numbers, product <b>613 digits</b> — N's own digit-scale (617), the closest — still <b>is-not N</b>. <b>32×64</b> (2048 cells) makes N-scale numbers, product 1229 digits — <b>is-not N</b>. The checkproducter resolves all-or-none: is-not at every size. Figure and numbers are computed in the page so you can redo them.",
+ {m:"XIV — the primes on the smaller surfaces · is-or-is-not N", sheets:[
+   {n:27,t:"The method on 16×32, 16×64, 32×64 — the product against N, live in the window",
+    p:"Shown in the window, computed live — not in a side shell. On this surface the prime <b>starts 1</b> (no leading 0): 43 = <b>101011</b>, 47 = <b>101111</b>, placed on a blank surface, minus all-parity, read to base ten, multiplied — the identical method. <b>16×32</b> (512 cells) makes ~152-digit numbers, product <b>305 digits</b> — √N scale, <b>is-not N</b>. <b>16×64</b> (1024 cells — the √N scale, where a 308-digit number's leading 1 sits at row 16) makes ~306-digit numbers, product <b>613 digits</b> — N's own digit-scale (617), the closest — still <b>is-not N</b>. <b>32×64</b> (2048 cells) makes N-scale numbers, product ~1229 digits — <b>is-not N</b>. The checkproducter resolves all-or-none: is-not at every size. Figure and numbers are computed in the page so you can redo them.",
     d:()=> primeProductFig()},
  ]},
 ];
@@ -577,50 +572,16 @@ function reAppearFig(){
   s+=`</svg>`;
   return fig(s, "pass two as binary math: the all-parity of the up-right cone (apex at the 65 seat, opening up ↗ and right, r ≤ 10, c ≥ 30) added back onto pass one. In the cone the surface was subtracted then added here, so the raw N re-appears: 361 of the 374 cone cells match raw N exactly — the appearings. The 13 that don't (accent outlines) are the carry edge-slides — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows (65 at r10,c30, 257 at r6,c51) sit on raw 0s.");
 }
-function primeRawBits(p){   // prime p with a leading 0 at the top-left on a blank surface, all blank (0) after
-  const L=2048, pb="0"+p.toString(2); let bits=new Array(L).fill("0");
-  for(let i=0;i<pb.length;i++) bits[i]=pb[i];
-  return bits.join("");
-}
-function allParityInt(){
-  const cols=64, L=2048; let a=0n;
-  for(let i=0;i<L;i++){ const r=(i/cols)|0, c=i%cols; if((r+c)%2===1) a+=(1n<<BigInt(L-1-i)); }
-  return a;
-}
-function primeScaleFig(){
-  const cols=64, rows=32, px=6, L=2048;
-  const rawA=primeRawBits(43), rawB=primeRawBits(47);   // 0101011..., 0101111..., blank after
-  const A0=BigInt("0b"+rawA), B0=BigInt("0b"+rawB), allP=allParityInt();
-  const sub=x=>x-allP;   // identical operation to Sheet 24 (N − all-parity); stays positive, no wrap
-  const A=sub(A0), B=sub(B0);
-  const pad=x=>x.toString(2).padStart(L,"0");
-  const d=x=>x.toString().length;
-  function gridFig(bits,cap,ringLen){
-    const W=cols*px,H=rows*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
-    for(let i=0;i<bits.length;i++){const r=(i/cols)|0,c=i%cols;const on=bits[i]==="1";
-      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
-    if(ringLen) s+=`<rect class="live-ring" x="1" y="1" width="${ringLen*px}" height="${px}"/>`;
-    s+=`</svg>`;
-    return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
-  }
-  return gridFig(rawA,"① 43 placed: 0101011 in the first 7 cells of row 0 (ringed), all else blank — the origin",7) +
-         gridFig(pad(A),"② 43 after − all-parity (identical operation to Sheet 24) — the flood into inverse all-parity") +
-         gridFig(rawB,"① 47 placed: 0101111 in the first 7 cells of row 0 (ringed), all else blank — the origin",7) +
-         gridFig(pad(B),"② 47 after − all-parity — the flood") +
-    `<div class="readout">origin: the prime with a leading 0 in the first 7 cells of row 0, all else blank. method: subtract the all-parity mask — the identical operation to pass one at Sheet 24 (N − all-parity), a positive subtraction either way (no wrap). the high bits cancel and the borrow floods the lower surface with inverse all-parity — the bi-inversioning. base ten:
-surface(43) (${d(A)} digits): ${A.toString().slice(0,24)}…${A.toString().slice(-10)}
-surface(47) (${d(B)} digits): ${B.toString().slice(0,24)}…${B.toString().slice(-10)}</div>`;
-}
 function primeProductFig(){
-  function surf(rows,cols,p){            // prime p (leading 0) on a rows×cols surface, minus all-parity — identical method
+  function surf(rows,cols,p){            // prime p starts 1 (no leading 0) on a rows×cols surface, minus all-parity — identical method
     const Lc=rows*cols; let allP=0n;
     for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; if((r+c)%2===1) allP+=(1n<<BigInt(Lc-1-i));}
-    const s="0"+p.toString(2); const raw=BigInt("0b"+s+"0".repeat(Lc-s.length));
+    const s=p.toString(2); const raw=BigInt("0b"+s+"0".repeat(Lc-s.length));
     return raw-allP;
   }
   const d=x=>x.toString().length;
   // placement of 43 on the 16×32 surface
-  const px=10, rows=16, cols=32, pb="0"+(43).toString(2);
+  const px=10, rows=16, cols=32, pb=(43).toString(2);
   let g=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
   for(let i=0;i<rows*cols;i++){const r=(i/cols)|0,cc=i%cols; const on=(i<pb.length&&pb[i]==="1");
     g+=`<rect x="${cc*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
@@ -631,7 +592,7 @@ function primeProductFig(){
     const s43=surf(r,c,43), s47=surf(r,c,47), P=s43*s47;
     tbl += `${r}×${c} (${r*c} cells):  surface(43) ${d(s43)}d · surface(47) ${d(s47)}d · product ${d(P)}d · ${P===N?"IS N":"is-not N"}\n`;
   }
-  return `<div class="fig">${g}<div class="cap">43 = 0101011 on the 16×32 surface (ringed), all else blank — the smaller surface, less all-parity between</div></div>` +
+  return `<div class="fig">${g}<div class="cap">43 = 101011 (starts 1) on the 16×32 surface (ringed), all else blank — the smaller surface, less all-parity between</div></div>` +
     `<div class="readout">computed here in the window, live. N is ${d(N)} digits.
 16×32 base tens (the two numbers multiplied):
   surface(43) (${d(a)}d): ${a.toString().slice(0,22)}…${a.toString().slice(-8)}
