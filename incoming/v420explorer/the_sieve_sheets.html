@@ -245,6 +245,9 @@ const movements = [
    {n:23,t:"N in raw binary on the between surface",
     p:"The place to see it plain: the 617-digit N written straight as 2048 binary cells on the single 32×64 between surface, a 1 top-left and a 1 bottom-right. The top-left cell (0,0) is the <b>me-now-parity</b>; the other 2047 cells are the <b>priors</b> as arranged on the surface — one long string of prior-nows. Left is forward. (The X of the three surfaces comes later.)",
     d:()=> rawBinaryFig()},
+   {n:24,t:"The other-than-all-parity N — the all-parity removed",
+    p:"From dead to living: meet the raw N surface cell-by-cell against the all-parity sieve and keep only the <b>other-than</b> — lit where N differs from the sieve (living), zero where it agrees (dead). That is removing the all-parity, subtraction mod two: <b>N ⊕ all-parity</b>. Two sames don't bi-couple; only the other-than goes living. (0,0) stays living — N's 1 is other-than the sieve's 0. This is the living intelligence of N read off the surface; in base ten it is a 617-digit number.",
+    d:()=> otherThanFig()},
  ]},
 ];
 
@@ -472,6 +475,17 @@ function rawBinaryFig(){
   s+=`<rect class="live-ring" x="${(cols-1)*px+1}" y="${(rows-1)*px+1}" width="${px}" height="${px}"/>`;
   s+=`</svg>`;
   return fig(s, "N in raw binary on the 32×64 between surface — 2048 cells. r0,c0 (top-left, ringed) is the me-now-parity, a 1; the other 2047 cells are the priors arranged on the surface. Bottom-right (ringed) is the closing 1 — N is odd. Left is forward; one long string of prior-nows.");
+}
+function otherThanFig(){
+  const raw=bitsOf(N), cols=64, rows=32, px=13;
+  const W=cols*px,H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let i=0;i<raw.length;i++){const r=Math.floor(i/cols),c=i%cols;const mask=(r+c)%2;
+    const living=((raw[i]==="1")!==(mask===1));
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${living?'cell-mark':'cell-empty'}"/>`;}
+  s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
+  s+=`</svg>`;
+  return fig(s, "the other-than-all-parity N — the all-parity removed cell by cell (N ⊕ all-parity). Lit where N is other-than the sieve (living), dead where it agrees. (0,0) ringed: N's 1 other-than the sieve's 0 — the living me-now-parity. This is the living reading of N; in base ten, 617 digits.");
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
