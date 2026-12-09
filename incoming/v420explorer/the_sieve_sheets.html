@@ -187,7 +187,7 @@ const movements = [
     p:"Me names only the one who says it; all else is its other-things. All-parity is the other-than chained through all the things — the sieve's reading.",
     d:()=> fig(gridSVG("10101010",8,{px:20}), "all-parity: the chained other-than, the dead even ground.")},
    {n:9,t:"Self and other — two surfaces crossing",
-    p:"Two me-universes bi-couple; drawn as two surfaces crossing orthogonally — each one along <em>and</em> across the other, bothbothing, carrying their prior other-thans. The triptych opens: two priors, one between.",
+    p:"Two me-universes bi-couple; drawn as two surfaces crossing on the diagonal as an <b>X</b> — each one along <em>and</em> across the other, bothbothing, carrying their prior other-thans. Where they cross is the <b>third surface</b> — the between. The triptych opens: two priors, one between.",
     d:()=> weaveFig(false)},
  ]},
  {m:"V — the favorless ground", sheets:[
@@ -200,7 +200,7 @@ const movements = [
  ]},
  {m:"VI — the co-sequential sieve", sheets:[
    {n:12,t:"The two surfaces come into the between",
-    p:"Each surface is along and across the other; their prior other-thans bothboth into the sieve, and the now lives where they cross. Only the other-than parity decides; nothing else is welcome.",
+    p:"Each surface is along and across the other; the two cross as an X, and their prior other-thans bothboth into the <b>third surface</b> between them — the sieve, where the now lives. Only the other-than parity decides; nothing else is welcome.",
     d:()=> weaveFig(true)},
    {n:13,t:"Adding alongside, multiplying crossing",
     p:"Both are the bothbothing of the two in the between — the pass and the slide doing each. Adding is the two surfaces laid alongside; multiplying is the two crossing. The living content is where the even flip breaks.",
@@ -272,25 +272,23 @@ function diamondSVG(rows,cols,px){
   out+=`</svg>`; return out;
 }
 function weaveFig(between){
-  const u=16, n=8;
-  const W=n*u, H=n*u;
-  let s=`<svg width="${W+20}" height="${H+34}" viewBox="0 0 ${W+20} ${H+34}">`;
-  for(let r=0;r<n;r++)for(let c=0;c<n;c++){
-    const inH=(r>=2&&r<=5), inV=(c>=2&&c<=5);
-    if(!inH && !inV) continue;
-    let cls='cell-ground0';
-    if(inH && inV) cls = ((r+c)%2===0)?'cell-ground':'cell-ground0';
-    s+=`<rect class="cell-line ${cls}" x="${c*u+10}" y="${r*u+10}" width="${u}" height="${u}"/>`;
+  const W=280,H=250,cx=140,cy=120,u=22,n=8,bandLen=n*u;
+  let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  // two surfaces crossing as an X — each a row of cells rotated to a diagonal
+  for(const ang of [-45,45]){
+    s+=`<g transform="rotate(${ang} ${cx} ${cy})">`;
+    for(let i=0;i<n;i++)
+      s+=`<rect class="cell-line cell-ground0" x="${cx-bandLen/2+i*u}" y="${cy-u/2}" width="${u}" height="${u}"/>`;
+    s+=`</g>`;
   }
-  s+=`<text x="${10+u}" y="${4*u+4}" font-size="10" fill="var(--faint)" transform="rotate(-90 ${10+u} ${4*u+4})" text-anchor="middle">along·across</text>`;
-  s+=`<text x="${4*u+10}" y="${H+6}" text-anchor="middle" font-size="10" fill="var(--faint)">along·across</text>`;
-  if(between){
-    s+=`<rect class="live-ring" x="${2*u+10}" y="${2*u+10}" width="${4*u}" height="${4*u}" rx="4"/>`;
-    s+=`<text x="${4*u+10}" y="${4*u+15}" text-anchor="middle" font-size="11" fill="var(--living)">now</text>`;
-  }
-  s+=`<text x="${10+W/2}" y="${H+28}" text-anchor="middle" font-size="11" fill="var(--faint)">the weave is the bothbothing — each strand along and across the other</text>`;
+  // the third surface — the between — where the two cross (a diamond at the centre)
+  s+=`<rect class="live-ring" x="${cx-u}" y="${cy-u}" width="${2*u}" height="${2*u}" transform="rotate(45 ${cx} ${cy})"/>`;
+  if(between) s+=`<text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="12" fill="var(--living)">now</text>`;
+  s+=`<text x="${cx-bandLen/2*0.72-2}" y="${cy-bandLen/2*0.72+2}" font-size="10" fill="var(--faint)" text-anchor="middle">along·across</text>`;
+  s+=`<text x="${cx+bandLen/2*0.72+2}" y="${cy-bandLen/2*0.72+2}" font-size="10" fill="var(--faint)" text-anchor="middle">along·across</text>`;
+  s+=`<text x="${cx}" y="${H-10}" text-anchor="middle" font-size="11" fill="var(--faint)">the crossing is an X — the third surface, the between, sits where the two meet</text>`;
   s+=`</svg>`;
-  return fig(s, between? "the sieve is the woven centre — the now where N, m, p, q live together." : "two surfaces woven, each along and across the other; the crossing is mutual.");
+  return fig(s, between? "the X-crossing: two surfaces cross on the diagonal, and the third surface between them — the now, the sieve — is where N, m, p, q live." : "two surfaces crossing as an X; the third surface is the between, where they cross.");
 }
 function crossFig(between){
   const px=14, rows=4, cols=8;
