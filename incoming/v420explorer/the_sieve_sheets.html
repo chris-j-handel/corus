@@ -260,8 +260,8 @@ const movements = [
     d:()=> reAppearFig()},
  ]},
  {m:"XIV — two prime-surfaces · the scale", sheets:[
-   {n:27,t:"Prime 43 and 47 placed on the blank surface, minus all-parity",
-    p:"The placement, shown plainly: prime <b>43</b> = <b>0101011</b> (one leading 0, then the prime) sits in the <b>first 7 cells of row 0</b>; every other cell is blank. The same for prime <b>47</b> = <b>0101111</b>, on its own blank surface. Nothing is anywhere else — the figures above ring the 7-cell seed. Then <b>subtract the all-parity mask</b> (the mask only ever subtracts, same as pass one at Sheet 24) and read each into base ten; the readout gives the two base tens (614 and 616 digits). The subtraction's borrow in this build resolves toward the top-left (ones place at the bottom-right); it can be rolled forward instead. Nothing here is asserted beyond the counts; redo it and the digits stand.",
+   {n:27,t:"Prime 43 and 47: the origin placement, then minus all-parity",
+    p:"Two figures per prime — ① the origin, ② through all-parity. ① Prime <b>43</b> = <b>0101011</b> (one leading 0, then the prime) sits in the <b>first 7 cells of row 0</b>; every other cell blank. ② Then <b>subtract the all-parity mask</b> — the <b>identical operation</b> to pass one at Sheet 24 (N − all-parity), a positive subtraction either way: the high bits cancel and the borrow floods the lower surface with <b>inverse all-parity</b>, the bi-inversioning. The same for prime <b>47</b> = <b>0101111</b>, on its own blank surface. Read each result into base ten — the readout gives the two base tens (614 and 616 digits). The subtraction's borrow in this build resolves toward the top-left (ones place at the bottom-right); it can be rolled forward instead. Nothing here is asserted beyond the counts; redo it and the digits stand.",
     d:()=> primeScaleFig()},
  ]},
 ];
@@ -583,25 +583,28 @@ function allParityInt(){
   return a;
 }
 function primeScaleFig(){
-  const cols=64, rows=32, px=7, L=2048, MOD=1n<<BigInt(L);
+  const cols=64, rows=32, px=6, L=2048;
   const rawA=primeRawBits(43), rawB=primeRawBits(47);   // 0101011..., 0101111..., blank after
   const A0=BigInt("0b"+rawA), B0=BigInt("0b"+rawB), allP=allParityInt();
-  const sub=x=>((x-allP)%MOD+MOD)%MOD;   // the mask only ever subtracts
+  const sub=x=>x-allP;   // identical operation to Sheet 24 (N − all-parity); stays positive, no wrap
   const A=sub(A0), B=sub(B0);
+  const pad=x=>x.toString(2).padStart(L,"0");
   const d=x=>x.toString().length;
-  function placement(bits,p,seed){
+  function gridFig(bits,cap,ringLen){
     const W=cols*px,H=rows*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
     for(let i=0;i<bits.length;i++){const r=(i/cols)|0,c=i%cols;const on=bits[i]==="1";
       s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
-    s+=`<rect class="live-ring" x="1" y="1" width="${seed.length*px}" height="${px}"/>`;
+    if(ringLen) s+=`<rect class="live-ring" x="1" y="1" width="${ringLen*px}" height="${px}"/>`;
     s+=`</svg>`;
-    return `<div class="fig">${s}<div class="cap">prime ${p} = <b>${seed}</b> in the first ${seed.length} cells of row 0 (ringed); every other cell blank</div></div>`;
+    return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
   }
-  return placement(rawA,43,"0101011") + placement(rawB,47,"0101111") +
-    `<div class="readout">the placement, nothing fuzzed: 43 = 0101011 and 47 = 0101111 each sit in the first 7 cells of row 0 — one leading 0, then the prime — and all 2041 cells after are blank. nothing anywhere else on the surface.
-then subtract the all-parity mask (the mask only subtracts) and read into base ten:
-surface(43) base ten (${d(A)} digits): ${A.toString().slice(0,24)}…${A.toString().slice(-10)}
-surface(47) base ten (${d(B)} digits): ${B.toString().slice(0,24)}…${B.toString().slice(-10)}</div>`;
+  return gridFig(rawA,"① 43 placed: 0101011 in the first 7 cells of row 0 (ringed), all else blank — the origin",7) +
+         gridFig(pad(A),"② 43 after − all-parity (identical operation to Sheet 24) — the flood into inverse all-parity") +
+         gridFig(rawB,"① 47 placed: 0101111 in the first 7 cells of row 0 (ringed), all else blank — the origin",7) +
+         gridFig(pad(B),"② 47 after − all-parity — the flood") +
+    `<div class="readout">origin: the prime with a leading 0 in the first 7 cells of row 0, all else blank. method: subtract the all-parity mask — the identical operation to pass one at Sheet 24 (N − all-parity), a positive subtraction either way (no wrap). the high bits cancel and the borrow floods the lower surface with inverse all-parity — the bi-inversioning. base ten:
+surface(43) (${d(A)} digits): ${A.toString().slice(0,24)}…${A.toString().slice(-10)}
+surface(47) (${d(B)} digits): ${B.toString().slice(0,24)}…${B.toString().slice(-10)}</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
