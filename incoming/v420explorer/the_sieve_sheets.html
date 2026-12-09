@@ -239,8 +239,11 @@ const movements = [
     d:()=> scaleFig()+realWalkFig()},
  ]},
  {m:"XI — the between surface (working view)", sheets:[
-   {n:22,t:"N in raw binary on the between surface",
-    p:"The place to see it plain: the 617-digit N written straight as 2048 binary cells on the single 32×64 between surface, a 1 top-left and a 1 bottom-right. The top-left cell (0,0) is the <b>me-now-parity</b>; the other 2047 cells are the <b>priors</b> as arranged on the surface — one long string of prior-nows. Left is forward. (The all-parity version of this same shape comes next; the X of the three surfaces later.)",
+   {n:22,t:"The all-parity sieve on the between surface",
+    p:"All-parity is a <b>sieve</b>: the diamond running out from (0,0), a cell lit where r+c is odd. Directionally even — none of the six directions favored — the dead ground the number is sieved against. This is the sieve first, shown before any number is laid in it.",
+    d:()=> allParityFig()},
+   {n:23,t:"N in raw binary on the between surface",
+    p:"The place to see it plain: the 617-digit N written straight as 2048 binary cells on the single 32×64 between surface, a 1 top-left and a 1 bottom-right. The top-left cell (0,0) is the <b>me-now-parity</b>; the other 2047 cells are the <b>priors</b> as arranged on the surface — one long string of prior-nows. Left is forward. (The X of the three surfaces comes later.)",
     d:()=> rawBinaryFig()},
  ]},
 ];
@@ -446,6 +449,18 @@ function realWalkFig(){
   [[0,0],[10,30],[6,51]].forEach(([r,c])=> s+=`<circle cx="${X(c)}" cy="${Y(r)}" r="5.5" fill="none" stroke="var(--living)" stroke-width="2"/>`);
   s+=`</svg>`;
   return fig(s, `the recorded walk on the real bits: r0c0 (the leading 1, 2^2047) → r10,c30 = cell 670, bit ${bits[670]} (the living-0 vertex: 10 down, 30 across = 40 steps, 80 out-and-back) → r6,c51 = cell 435, bit ${bits[435]} (the prime crossing: up 4, across 21 = 25 steps, 50 out-and-back).`);
+}
+function allParityFig(){
+  const cols=64, rows=32, px=13;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+    const lit=((r+c)%2===1);
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${lit?'cell-ground':'cell-ground0'}"/>`;
+  }
+  s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
+  s+=`</svg>`;
+  return fig(s, "the all-parity sieve on the 32×64 — a cell lit where r+c is odd, the diamond running out from (0,0). Directionally even, none of the six directions favored: the dead ground the number is sieved against, before any number is laid in it.");
 }
 function rawBinaryFig(){
   const bits=bitsOf(N), cols=64, rows=32, px=13;
