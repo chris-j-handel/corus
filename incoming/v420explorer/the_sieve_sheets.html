@@ -260,8 +260,8 @@ const movements = [
     d:()=> reAppearFig()},
  ]},
  {m:"XIV — the primes on the 16×32 surface · is-or-is-not N", sheets:[
-   {n:27,t:"16×32 — placement, the all-parity pass-through, base ten, product against N",
-    p:"Shown in the window, computed live on the <b>16×32</b> surface — both primes, and the <b>all-parity pass-through shown</b>, not skipped. For each prime: ① place it (starts 1, no leading 0): 43 = <b>101011</b>, 47 = <b>101111</b>, all else blank; ② <b>pass it through all-parity</b> (minus all-parity, the mask only subtracts) — the living surface, read to base ten. Then ③ <b>multiply the two base tens</b> and ④ check <b>is-or-is-not N</b>, all-or-none. Honest scale ceiling: a 16×32 holds at most 512 bits (~154 digits), so its product tops out near 309 digits — short of N's 617, whatever the two numbers; reaching N needs 1024-cell surfaces. Every number is computed in the page so you can redo it.",
+   {n:27,t:"16×32 — placement, the rolling-forward pass-through, base ten, product against N",
+    p:"Shown in the window, computed live on the <b>16×32</b> surface — both primes. The pass-through is a <b>rolling-forward abundancing</b>, not a subtraction: cell 0 forward, a 2 rolls forward as a 1 (the abundance carries forward), <b>no borrow</b> — so a leading top-left 1 passed through all-parity <b>stays 1</b>. For each prime: ① place it (starts 1): 43 = <b>101011</b>, 47 = <b>101111</b>, all else blank; ② <b>roll it forward through all-parity</b>, read to base ten (forward, cell 0 = 2⁰). Then ③ <b>multiply the two base tens</b> and ④ check <b>is-or-is-not N</b>, all-or-none. Honest scale ceiling: a 16×32 holds at most 512 bits (~154 digits), so its product tops out near 309 digits — short of N's 617, whatever the two numbers; reaching N needs 1024-cell surfaces. Every number is computed in the page so you can redo it.",
     d:()=> primeProductFig()},
  ]},
 ];
@@ -574,33 +574,36 @@ function reAppearFig(){
 }
 function primeProductFig(){
   const rows=16, cols=32, Lc=rows*cols, px=9;
-  let allP=0n; for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; if((r+c)%2===1) allP+=(1n<<BigInt(Lc-1-i));}
-  const rawOf=p=>{ const s=p.toString(2); return BigInt("0b"+s+"0".repeat(Lc-s.length)); };  // prime starts 1, blank after
-  const pad=x=>x.toString(2).padStart(Lc,"0");
+  const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
+  function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
+  // the rolling-forward abundancing pass-through: cell 0 forward, a 2 rolls forward as a 1 (carry forward), NO borrow
+  function roll(P){ let out=new Array(Lc), carry=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+carry; if(v>=2){v-=2;carry=1;}else carry=0; out[i]=v; } return out; }
+  function valLE(bits){ let v=0n; for(let i=0;i<Lc;i++) if(bits[i]) v+=(1n<<BigInt(i)); return v; }  // read forward: cell 0 = 2⁰
   const d=x=>x.toString().length;
   function grid(bits,cap,ringLen){
     let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
-    for(let i=0;i<Lc;i++){const r=(i/cols)|0,cc=i%cols; const on=bits[i]==="1";
+    for(let i=0;i<Lc;i++){const r=(i/cols)|0,cc=i%cols; const on=!!bits[i];
       s+=`<rect x="${cc*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
     if(ringLen) s+=`<rect class="live-ring" x="1" y="1" width="${ringLen*px}" height="${px}"/>`;
     s+=`</svg>`;
     return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
   }
-  const r43=rawOf(43), r47=rawOf(47), s43=r43-allP, s47=r47-allP, P=s43*s47;
+  const r43=rawBits(43), r47=rawBits(47), f43=roll(r43), f47=roll(r47);
+  const v43=valLE(f43), v47=valLE(f47), P=v43*v47;
   const pb43=(43).toString(2), pb47=(47).toString(2);
-  return grid(pad(r43),"① 43 = 101011 placed (ringed), all else blank — the origin",pb43.length) +
-         grid(pad(s43),"② 43 passed through all-parity (minus all-parity) — the living surface, read to base ten") +
-         grid(pad(r47),"① 47 = 101111 placed (ringed), all else blank — the origin",pb47.length) +
-         grid(pad(s47),"② 47 passed through all-parity") +
-    `<div class="readout">16×32 (512 cells), live. the all-parity pass-through is step ②, not skipped:
+  return grid(r43,"① 43 = 101011 placed (ringed), all else blank — the origin",pb43.length) +
+         grid(f43,"② 43 rolled forward through all-parity (abundancing, no borrow) — top-left 1 stays 1",0) +
+         grid(r47,"① 47 = 101111 placed (ringed), all else blank",pb47.length) +
+         grid(f47,"② 47 rolled forward through all-parity",0) +
+    `<div class="readout">16×32 (512 cells), live. the pass-through is a rolling-forward abundancing — cell 0 forward, a 2 rolls forward as a 1 (carry forward), no borrow; the top-left 1 stays 1:
 ① place 43 = 101011, 47 = 101111 (starts 1), all else blank.
-② pass each through all-parity (minus all-parity — the mask only subtracts) → base ten:
-   surface(43) (${d(s43)} digits): ${s43.toString().slice(0,22)}…${s43.toString().slice(-8)}
-   surface(47) (${d(s47)} digits): ${s47.toString().slice(0,22)}…${s47.toString().slice(-8)}
-③ multiply the two base tens → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
-④ is-or-is-not N (N is ${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
+② roll each forward through all-parity → base ten (read forward, cell 0 = 2⁰):
+   43 (${d(v43)} digits): ${v43.toString().slice(0,22)}…${v43.toString().slice(-8)}
+   47 (${d(v47)} digits): ${v47.toString().slice(0,22)}…${v47.toString().slice(-8)}
+③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
+④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
 
-scale ceiling: a 16×32 holds at most 512 bits (~154 digits), so its product tops out near 309 digits — short of N's ${d(N)}, whatever the two numbers. reaching N needs 1024-cell surfaces.</div>`;
+scale ceiling: 16×32 = 512 bits, product ≤ ~309 digits, short of N's ${d(N)} — reaching N needs 1024-cell surfaces.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
