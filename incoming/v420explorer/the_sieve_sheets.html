@@ -602,6 +602,7 @@ function primeProductFig(){
    47 (${d(v47)} digits): ${v47.toString().slice(0,22)}…${v47.toString().slice(-8)}
 ③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
 ④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
+⑤ difference product − N (${d(P>N?P-N:N-P)} digits, product ${P>N?">":"<"} N): ${(P>N?P-N:N-P).toString().slice(0,20)}…${(P>N?P-N:N-P).toString().slice(-8)}
 
 reading every cell: each number is ${d(v43)} digits and the product is ${d(P)} digits — N's exact digit count (${d(N)}).</div>`;
 }
