@@ -578,6 +578,7 @@ function primeProductFig(){
   function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
   // the rolling-forward abundancing pass-through: cell 0 forward, a 2 rolls forward as a 1 (carry forward), NO borrow
   function roll(P){ let out=new Array(Lc), carry=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+carry; if(v>=2){v-=2;carry=1;}else carry=0; out[i]=v; } return out; }
+  function keep7(b){ let o=b.slice(); for(let i=7;i<Lc;i++) o[i]=0; return o; }  // keep the first 7 cells (the inversions), blank from the first 1010 to the end
   function valLE(bits){ return BigInt("0b"+bits.join("")); }  // read ALL 1024 cells, cell 0 through the last — nothing dropped
   const d=x=>x.toString().length;
   function grid(bits,cap,ringLen){
@@ -588,23 +589,22 @@ function primeProductFig(){
     s+=`</svg>`;
     return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
   }
-  const r43=rawBits(43), r47=rawBits(47), f43=roll(r43), f47=roll(r47);
-  const v43=valLE(f43), v47=valLE(f47), P=v43*v47;
+  const r43=rawBits(43), r47=rawBits(47);
+  const i43=keep7(roll(r43)), i47=keep7(roll(r47));   // rolled, then kept to the first 1010
+  const v43=valLE(i43), v47=valLE(i47), P=v43*v47, diff=P>N?P-N:N-P;
   const pb43=(43).toString(2), pb47=(47).toString(2);
   return grid(r43,"① 43 = 101011 placed (ringed), all else blank — the origin",pb43.length) +
-         grid(f43,"② 43 rolled forward through all-parity (abundancing, no borrow) — top-left 1 stays 1",0) +
+         grid(i43,"② 43 rolled through all-parity, kept to the first 1010 → 1111101 (7 cells), blank from there",7) +
          grid(r47,"① 47 = 101111 placed (ringed), all else blank",pb47.length) +
-         grid(f47,"② 47 rolled forward through all-parity",0) +
-    `<div class="readout">16×64 (1024 cells), live — all-parity now spans the right half too, doubling each number to the √N scale. the pass-through is a rolling-forward abundancing — cell 0 forward, a 2 rolls forward as a 1 (carry forward), no borrow; the top-left 1 stays 1:
+         grid(i47,"② 47 rolled, kept → 1110011 (7 cells), blank from there",7) +
+    `<div class="readout">16×64 (1024 cells), live. rolling-forward abundancing — the inversions land only in the first 7 cells; from the first 1010 all-parity on, left blank:
 ① place 43 = 101011, 47 = 101111 (starts 1), all else blank.
-② roll each forward through the full 16×64 all-parity → base ten, reading ALL 1024 cells (the last cells …1010 included, nothing dropped):
+② roll forward through all-parity, keep only to the first 1010 (7 filled top-left, blank to the end): 43 → 1111101, 47 → 1110011. read to base ten (all cells):
    43 (${d(v43)} digits): ${v43.toString().slice(0,22)}…${v43.toString().slice(-8)}
    47 (${d(v47)} digits): ${v47.toString().slice(0,22)}…${v47.toString().slice(-8)}
 ③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
 ④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
-⑤ difference product − N (${d(P>N?P-N:N-P)} digits, product ${P>N?">":"<"} N): ${(P>N?P-N:N-P).toString().slice(0,20)}…${(P>N?P-N:N-P).toString().slice(-8)}
-
-reading every cell: each number is ${d(v43)} digits and the product is ${d(P)} digits — N's exact digit count (${d(N)}).</div>`;
+⑤ N ${P>N?"<":">"} p×q · difference (${d(diff)} digits): ${diff.toString().slice(0,20)}…${diff.toString().slice(-8)}</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
