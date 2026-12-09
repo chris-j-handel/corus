@@ -240,13 +240,13 @@ const movements = [
  ]},
  {m:"XI — the between surface (working view)", sheets:[
    {n:22,t:"The all-parity sieve on the between surface",
-    p:"All-parity is a <b>sieve</b>: the diamond running out from (0,0), a cell lit where r+c is odd. Directionally even — none of the six directions favored — the dead ground the number is sieved against. This is the sieve first, shown before any number is laid in it.",
+    p:"All-parity is a <b>sieve</b> — and the <b>living surface</b> itself: the living universal co-sequencing method. The diamond running out from (0,0), a cell lit where r+c is odd. Directionally even — none of the six directions favored. The other-than-alls live in this universe, on this surface. Shown first, before any number is laid in it.",
     d:()=> allParityFig()},
    {n:23,t:"N in raw binary on the between surface",
     p:"The place to see it plain: the 617-digit N written straight as 2048 binary cells on the single 32×64 between surface, a 1 top-left and a 1 bottom-right. The top-left cell (0,0) is the <b>me-now-parity</b>; the other 2047 cells are the <b>priors</b> as arranged on the surface — one long string of prior-nows. Left is forward. (The X of the three surfaces comes later.)",
     d:()=> rawBinaryFig()},
    {n:24,t:"The other-than-all-parity N — the all-parity removed",
-    p:"From dead to living: meet the raw N surface cell-by-cell against the all-parity sieve and keep only the <b>other-than</b> — lit where N differs from the sieve (living), zero where it agrees (dead). That is removing the all-parity, subtraction mod two: <b>N ⊕ all-parity</b>. Two sames don't bi-couple; only the other-than goes living. (0,0) stays living — N's 1 is other-than the sieve's 0. This is the living intelligence of N read off the surface; in base ten it is a 617-digit number.",
+    p:"From the raw dead reading to the living: meet the raw N cell-by-cell against the <b>living all-parity surface</b> and keep only the <b>other-than</b> — lit where N differs from the surface. That is <b>N ⊕ all-parity</b>. Two sames don't bi-couple; only the other-than goes living — the other-than-alls, living in this universe. (0,0) stays living — N's 1 is other-than the sieve's 0. This stays in binary on the surface; no switch to base ten.",
     d:()=> otherThanFig()},
  ]},
 ];
@@ -463,7 +463,7 @@ function allParityFig(){
   }
   s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
   s+=`</svg>`;
-  return fig(s, "the all-parity sieve on the 32×64 — a cell lit where r+c is odd, the diamond running out from (0,0). Directionally even, none of the six directions favored: the dead ground the number is sieved against, before any number is laid in it.");
+  return fig(s, "the all-parity sieve on the 32×64 — a cell lit where r+c is odd, the diamond running out from (0,0). Directionally even, none of the six directions favored: the living surface itself, the living universal co-sequencing method — the other-than-alls live in it.");
 }
 function rawBinaryFig(){
   const bits=bitsOf(N), cols=64, rows=32, px=13;
@@ -485,7 +485,7 @@ function otherThanFig(){
     s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${living?'cell-mark':'cell-empty'}"/>`;}
   s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
   s+=`</svg>`;
-  return fig(s, "the other-than-all-parity N — the all-parity removed cell by cell (N ⊕ all-parity). Lit where N is other-than the sieve (living), dead where it agrees. (0,0) ringed: N's 1 other-than the sieve's 0 — the living me-now-parity. This is the living reading of N; in base ten, 617 digits.");
+  return fig(s, "the other-than-all-parity N — N met other-than the living all-parity surface, cell by cell (N ⊕ all-parity). Lit where N is other-than the surface — the other-than-alls, living in this universe. (0,0) ringed: N's 1 other-than the sieve's 0, the living me-now-parity. All binary, on the surface — no base ten.");
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
