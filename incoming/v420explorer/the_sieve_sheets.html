@@ -259,9 +259,9 @@ const movements = [
     p:"Pass two as binary math: the all-parity of the <b>up-right cone</b> (apex at the 65 seat, opening up ↗ and right, <b>r ≤ 10, c ≥ 30</b>) <b>added</b> back onto pass one. In the cone the surface was subtracted (pass one) then added here, so the <b>raw N re-appears</b>: <b>361 of the 374</b> cone cells match raw N exactly — the <b>appearings</b>. The <b>13</b> that don't (accent) are the <b>carry edge-slides</b> — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows sit on raw 0s, the living-0 vertices the forward-along runs between: the <b>65 seat</b> at r10,c30 and the <b>257 now</b> at r6,c51, up 4 and across 21 apart. We observe the appearings and their slides here; held as a step to feel.",
     d:()=> reAppearFig()},
  ]},
- {m:"XIV — the primes on the 16×32 surface · is-or-is-not N", sheets:[
-   {n:27,t:"16×32 — placement, the rolling-forward pass-through, base ten, product against N",
-    p:"Shown in the window, computed live on the <b>16×32</b> surface — both primes. The pass-through is a <b>rolling-forward abundancing</b>, not a subtraction: cell 0 forward, a 2 rolls forward as a 1 (the abundance carries forward), <b>no borrow</b> — so a leading top-left 1 passed through all-parity <b>stays 1</b>. For each prime: ① place it (starts 1): 43 = <b>101011</b>, 47 = <b>101111</b>, all else blank; ② <b>roll it forward through all-parity</b>, read to base ten (forward, cell 0 = 2⁰). Then ③ <b>multiply the two base tens</b> and ④ check <b>is-or-is-not N</b>, all-or-none. Honest scale ceiling: a 16×32 holds at most 512 bits (~154 digits), so its product tops out near 309 digits — short of N's 617, whatever the two numbers; reaching N needs 1024-cell surfaces. Every number is computed in the page so you can redo it.",
+ {m:"XIV — the primes on the 16×64 surface · is-or-is-not N", sheets:[
+   {n:27,t:"16×64 — the rolling-forward pass-through, base ten, product against N",
+    p:"Shown in the window, computed live on the <b>16×64</b> surface (1024 cells) — both primes. <b>Adding the right half to all-parity</b> doubles each number from 512 to 1024 bits, the <b>√N scale</b> — the scale whose product can reach N. The pass-through is a <b>rolling-forward abundancing</b>, not a subtraction: cell 0 forward, a 2 rolls forward as a 1 (the abundance carries forward), <b>no borrow</b> — so a leading top-left 1 <b>stays 1</b>. For each prime: ① place it (starts 1): 43 = <b>101011</b>, 47 = <b>101111</b>, all else blank; ② <b>roll it forward through the full 16×64 all-parity</b>, read to base ten (forward, cell 0 = 2⁰). Then ③ <b>multiply the two base tens</b> and ④ check <b>is-or-is-not N</b>, all-or-none. With the right half the numbers are now ~308 digits and the product ~616 digits — N's own scale (617). Every number is computed in the page so you can redo it.",
     d:()=> primeProductFig()},
  ]},
 ];
@@ -573,7 +573,7 @@ function reAppearFig(){
   return fig(s, "pass two as binary math: the all-parity of the up-right cone (apex at the 65 seat, opening up ↗ and right, r ≤ 10, c ≥ 30) added back onto pass one. In the cone the surface was subtracted then added here, so the raw N re-appears: 361 of the 374 cone cells match raw N exactly — the appearings. The 13 that don't (accent outlines) are the carry edge-slides — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows (65 at r10,c30, 257 at r6,c51) sit on raw 0s.");
 }
 function primeProductFig(){
-  const rows=16, cols=32, Lc=rows*cols, px=9;
+  const rows=16, cols=64, Lc=rows*cols, px=7;   // 16×64 = 1024 cells; all-parity spans the right half too, doubling the scale
   const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
   function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
   // the rolling-forward abundancing pass-through: cell 0 forward, a 2 rolls forward as a 1 (carry forward), NO borrow
@@ -595,15 +595,15 @@ function primeProductFig(){
          grid(f43,"② 43 rolled forward through all-parity (abundancing, no borrow) — top-left 1 stays 1",0) +
          grid(r47,"① 47 = 101111 placed (ringed), all else blank",pb47.length) +
          grid(f47,"② 47 rolled forward through all-parity",0) +
-    `<div class="readout">16×32 (512 cells), live. the pass-through is a rolling-forward abundancing — cell 0 forward, a 2 rolls forward as a 1 (carry forward), no borrow; the top-left 1 stays 1:
+    `<div class="readout">16×64 (1024 cells), live — all-parity now spans the right half too, doubling each number to the √N scale. the pass-through is a rolling-forward abundancing — cell 0 forward, a 2 rolls forward as a 1 (carry forward), no borrow; the top-left 1 stays 1:
 ① place 43 = 101011, 47 = 101111 (starts 1), all else blank.
-② roll each forward through all-parity → base ten (read forward, cell 0 = 2⁰):
+② roll each forward through the full 16×64 all-parity → base ten (read forward, cell 0 = 2⁰):
    43 (${d(v43)} digits): ${v43.toString().slice(0,22)}…${v43.toString().slice(-8)}
    47 (${d(v47)} digits): ${v47.toString().slice(0,22)}…${v47.toString().slice(-8)}
 ③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
 ④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
 
-scale ceiling: 16×32 = 512 bits, product ≤ ~309 digits, short of N's ${d(N)} — reaching N needs 1024-cell surfaces.</div>`;
+the right half changed the scale: each number is now ${d(v43)} digits (√N scale) and the product is ${d(P)} digits — N's own scale (${d(N)}).</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
