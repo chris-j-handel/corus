@@ -245,8 +245,8 @@ const movements = [
    {n:23,t:"N in raw binary on the between surface",
     p:"The place to see it plain: the 617-digit N written straight as 2048 binary cells on the single 32×64 between surface, a 1 top-left and a 1 bottom-right. The top-left cell (0,0) is the <b>me-now-parity</b>; the other 2047 cells are the <b>priors</b> as arranged on the surface — one long string of prior-nows. Left is forward. (The X of the three surfaces comes later.)",
     d:()=> rawBinaryFig()},
-   {n:24,t:"The other-than-all-parity N — the all-parity removed",
-    p:"From the raw dead reading to the living: meet the raw N cell-by-cell against the <b>living all-parity surface</b> and keep only the <b>other-than</b> — lit where N differs from the surface. That is <b>N ⊕ all-parity</b>. Two sames don't bi-couple; only the other-than goes living — the other-than-alls, living in this universe. (0,0) stays living — N's 1 is other-than the sieve's 0. This stays in binary on the surface; no switch to base ten. And it opens by declaring its own surface: the first six cells read <b>100000</b> — the living me-now-parity 1, then five cells of N lying on the sieve — which is 2⁵ = <b>32</b>, the rows; with 2048 cells that is 32×64.",
+   {n:24,t:"Pass one — the entire all-parity surface subtracted from N",
+    p:"Pass one as binary math: the entire all-parity surface <b>subtracted</b> from N — <b>N − all-parity</b>, the whole 32×64 taken as one 2048-cell number. This is the <b>other-than</b> in full: the bit-difference is <b>other-than-now</b> (the pass that stays in place), and the <b>borrows that slide</b> to the next cell are <b>other-than-next</b> — the two together, where the bare pass (XOR) would keep only the now. They differ on <b>1013 of the 2048</b> cells: the next is that active. It opens <b>100000100001</b> — the first six still <b>100000</b>, 2⁵ = <b>32</b>, the rows — so the subtraction keeps the surface's own declaration. Still binary, on the surface; no base ten.",
     d:()=> otherThanFig()},
  ]},
  {m:"XII — the 64× re-aiming", sheets:[
@@ -254,9 +254,9 @@ const movements = [
     p:"Careful here: Sheet 24's all-parity surface is kept whole — this is the <b>next</b> step on it, not a redraw. The move holds the entire left 32×32 as <b>one</b> — the token <b>1000000</b>, 2⁶ = <b>64</b>, one me-now universe — not read within (all-or-none, still in binary). At <b>r10,c30</b> — the living-0 vertex the walk reached — the reading is <b>65 = 64 + 1</b>, the held universe plus the local me-now, the next rung of the now-ladder (…1, 17, 65, 257…). From that 65 seat this side's <b>forward-along is up ↗ and right, not down</b>: the universe <b>r ≤ 10, c ≥ 30</b>. The <b>257 now</b> at r6,c51 lives in it — up 4 and across 21 from the seat, the next now reached by <b>other-than-next</b> (the slide to the next place, not the pass that stays). Where Sheet 24's start declared 32 (<b>100000</b>, the rows), this declares 64 (<b>1000000</b>, the universe). Held as a step to travel, not a conclusion.",
     d:()=> reAimFig()},
  ]},
- {m:"XIII — all-parity returns · the appearings", sheets:[
-   {n:26,t:"All-parity returns through the up-right universe — the appearings",
-    p:"The forward universe — up ↗ and right, <b>r ≤ 10, c ≥ 30</b> — is the <b>only space where all-parity returns through it</b>. As it passes back through, the raw N <b>re-appears</b>: 181 of the 374 cells light — the <b>appearings</b>, N's 1s observed in this universe. The two nows sit on raw 0s, the living-0 vertices the forward-along runs between: the <b>65 seat</b> at r10,c30 and the <b>257 now</b> at r6,c51, up 4 and across 21 apart. This is <b>other-than-next</b> — the slide to the next place — the next nows appearing along up-and-right. We observe the appearings here; held as a step to feel.",
+ {m:"XIII — pass two · the appearings", sheets:[
+   {n:26,t:"Pass two — all-parity added back through the up-right cone",
+    p:"Pass two as binary math: the all-parity of the <b>up-right cone</b> (apex at the 65 seat, opening up ↗ and right, <b>r ≤ 10, c ≥ 30</b>) <b>added</b> back onto pass one. In the cone the surface was subtracted (pass one) then added here, so the <b>raw N re-appears</b>: <b>361 of the 374</b> cone cells match raw N exactly — the <b>appearings</b>. The <b>13</b> that don't (accent) are the <b>carry edge-slides</b> — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows sit on raw 0s, the living-0 vertices the forward-along runs between: the <b>65 seat</b> at r10,c30 and the <b>257 now</b> at r6,c51, up 4 and across 21 apart. We observe the appearings and their slides here; held as a step to feel.",
     d:()=> reAppearFig()},
  ]},
 ];
@@ -486,16 +486,27 @@ function rawBinaryFig(){
   s+=`</svg>`;
   return fig(s, "N in raw binary on the 32×64 between surface — 2048 cells. r0,c0 (top-left, ringed) is the me-now-parity, a 1; the other 2047 cells are the priors arranged on the surface. Bottom-right (ringed) is the closing 1 — N is odd. Left is forward; one long string of prior-nows.");
 }
+let _passCache=null;
+function passes(){            // the two passes as whole-surface binary arithmetic (one 2048-bit number, MSB = cell0 = r0c0)
+  if(_passCache) return _passCache;
+  const cols=64, L=2048;
+  let A=0n, Acone=0n;
+  for(let i=0;i<L;i++){ const r=(i/cols)|0, c=i%cols; if((r+c)%2===1){ const bit=(1n<<BigInt(L-1-i)); A+=bit; if(r<=10&&c>=30) Acone+=bit; } }
+  const P1 = N - A;           // pass one: binary subtraction of the entire all-parity surface
+  const P2 = P1 + Acone;      // pass two: binary addition of the all-parity of the up-right cone
+  const pad=x=>(x<0n?-x:x).toString(2).padStart(L,"0");
+  _passCache={ p1:pad(P1), p2:pad(P2) };
+  return _passCache;
+}
 function otherThanFig(){
-  const raw=bitsOf(N), cols=64, rows=32, px=13;
+  const p1=passes().p1, cols=64, rows=32, px=13;
   const W=cols*px,H=rows*px;
   let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
-  for(let i=0;i<raw.length;i++){const r=Math.floor(i/cols),c=i%cols;const mask=(r+c)%2;
-    const living=((raw[i]==="1")!==(mask===1));
-    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${living?'cell-mark':'cell-empty'}"/>`;}
+  for(let i=0;i<p1.length;i++){const r=(i/cols)|0,c=i%cols; const on=(p1[i]==="1");
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
   s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
   s+=`</svg>`;
-  return fig(s, "the other-than-all-parity N — N met other-than the living all-parity surface, cell by cell (N ⊕ all-parity). Lit where N is other-than the surface — the other-than-alls, living in this universe. (0,0) ringed: N's 1 other-than the sieve's 0, the living me-now-parity. All binary, on the surface — no base ten.");
+  return fig(s, "pass one as binary math: the entire all-parity surface subtracted from N — N − all-parity, the whole 32×64 taken as one 2048-cell number. The other-than in full: the bit-difference is other-than-now (the pass that stays), and the borrows that slide to the next cell are other-than-next — together, where the bare pass (XOR) keeps only the now. They differ on 1013 of 2048 cells. It opens 100000100001 — the first six still 100000, 2⁵ = 32, the rows: the subtraction keeps the surface's own declaration. (0,0) ringed. All binary, on the surface — no base ten.");
 }
 function reAimFig(){
   const raw=bitsOf(N), cols=64, rows=32, px=13;
@@ -526,36 +537,39 @@ function reAimFig(){
   return fig(s, "the re-aiming, forward up-and-right. The left 32×32 is held as one — 1000000, 2⁶ = 64, one me-now universe. From the 65 seat at r10,c30 (65 = 64 + 1, the next rung of the now-ladder …1, 17, 65, 257…), this side's forward-along is up ↗ and right — the universe r ≤ 10, c ≥ 30, not down. The 257 now at r6,c51 lives in it, up 4 and across 21 from the seat — the next now reached by other-than-next. Where Sheet 24's start declared 32 (100000, the rows), this declares 64 (1000000, the universe).");
 }
 function reAppearFig(){
-  const raw=bitsOf(N), cols=64, rows=32, px=13;
+  const raw=bitsOf(N), p2=passes().p2, cols=64, rows=32, px=13;
   const W=cols*px, H=rows*px;
   let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
   for(let i=0;i<raw.length;i++){
-    const r=Math.floor(i/cols), c=i%cols, inWin=(r<=10 && c>=30);
+    const r=(i/cols)|0, c=i%cols, inWin=(r<=10 && c>=30);
     if(!inWin){
       s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line cell-empty" opacity="0.12"/>`;
     }else{
       const A=((r+c)%2===1);
-      // all-parity returns through this universe as the ground
+      // all-parity added back as the ground of the cone
       s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${A?'cell-ground':'cell-ground0'}" opacity="0.5"/>`;
-      // as it passes back through, the raw N re-appears — the appearings (N's 1s)
-      if(raw[i]==="1") s+=`<rect x="${c*px+3}" y="${r*px+3}" width="${px-4}" height="${px-4}" class="cell-mark"/>`;
+      // pass two's result — the appearings (raw N re-appears in the cone)
+      if(p2[i]==="1") s+=`<rect x="${c*px+3}" y="${r*px+3}" width="${px-4}" height="${px-4}" class="cell-mark"/>`;
+      // the carry edge-slides — where pass two differs from raw N (other-than-next crossing the cone edge)
+      if(p2[i]!==raw[i]) s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" fill="none" stroke="var(--accent)" stroke-width="1.6"/>`;
     }
   }
   // the left 32x32 still held as one universe
   s+=`<rect x="1" y="1" width="${32*px}" height="${H}" fill="var(--ground2)" opacity="0.3" stroke="var(--faint)" stroke-dasharray="4 3"/>`;
   s+=`<text x="${16*px}" y="${H/2+4}" text-anchor="middle" font-size="12" fill="var(--faint)">1000000 = 64 · still held as one</text>`;
-  // the up-right universe — all-parity returns through it
-  s+=`<rect class="live-ring" x="${30*px+1}" y="1" width="${(cols-30)*px}" height="${11*px}" fill="none"/>`;
-  s+=`<text x="${31*px}" y="${11*px+13}" font-size="10.5" fill="var(--accent)">all-parity returns through this universe — the appearings (N's 1s)</text>`;
-  // the two now-vertices, both on raw 0s, with the forward leg between them
+  // the up-right cone — two edges from the seat (apex)
   const sx=30*px, sy=10*px, nx=51*px, ny=6*px;
+  s+=`<line x1="${sx+px/2}" y1="${sy+px/2}" x2="${sx+px/2}" y2="1" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3"/>`;
+  s+=`<line x1="${sx+px/2}" y1="${sy+px/2}" x2="${W+1}" y2="${sy+px/2}" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3"/>`;
+  s+=`<text x="${31*px}" y="${11*px+13}" font-size="10.5" fill="var(--accent)">the up-right cone · apex at the 65 seat — all-parity added back, raw N re-appears (accent = carry edge-slides)</text>`;
+  // the two now-vertices, both on raw 0s, with the forward leg between them
   s+=`<line x1="${sx+px/2}" y1="${sy+px/2}" x2="${nx+px/2}" y2="${ny+px/2}" stroke="var(--living)" stroke-width="1" opacity="0.6"/>`;
   s+=`<rect class="live-ring" x="${sx+1}" y="${sy+1}" width="${px}" height="${px}"/>`;
   s+=`<text x="${sx+px+5}" y="${sy+px}" font-size="10.5" fill="var(--living)" font-family="monospace">65</text>`;
   s+=`<rect class="live-ring" x="${nx+1}" y="${ny+1}" width="${px}" height="${px}"/>`;
   s+=`<text x="${nx+px+5}" y="${ny+px-1}" font-size="10.5" fill="var(--living)" font-family="monospace">257</text>`;
   s+=`</svg>`;
-  return fig(s, "all-parity returns through the up-right universe {r ≤ 10, c ≥ 30} — the only space where it returns through. As it passes back, the raw N re-appears: 181 of the 374 cells light — the appearings, N's 1s observed in this universe. Both nows sit on raw 0s — the 65 seat (r10,c30) and the 257 now (r6,c51), the living-0 vertices the forward-along runs between, up 4 and across 21 apart. This is other-than-next: the next nows appearing along up-and-right.");
+  return fig(s, "pass two as binary math: the all-parity of the up-right cone (apex at the 65 seat, opening up ↗ and right, r ≤ 10, c ≥ 30) added back onto pass one. In the cone the surface was subtracted then added here, so the raw N re-appears: 361 of the 374 cone cells match raw N exactly — the appearings. The 13 that don't (accent outlines) are the carry edge-slides — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows (65 at r10,c30, 257 at r6,c51) sit on raw 0s.");
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
