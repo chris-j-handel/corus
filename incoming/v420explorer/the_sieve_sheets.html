@@ -249,6 +249,11 @@ const movements = [
     p:"From the raw dead reading to the living: meet the raw N cell-by-cell against the <b>living all-parity surface</b> and keep only the <b>other-than</b> — lit where N differs from the surface. That is <b>N ⊕ all-parity</b>. Two sames don't bi-couple; only the other-than goes living — the other-than-alls, living in this universe. (0,0) stays living — N's 1 is other-than the sieve's 0. This stays in binary on the surface; no switch to base ten. And it opens by declaring its own surface: the first six cells read <b>100000</b> — the living me-now-parity 1, then five cells of N lying on the sieve — which is 2⁵ = <b>32</b>, the rows; with 2048 cells that is 32×64.",
     d:()=> otherThanFig()},
  ]},
+ {m:"XII — the 64× re-aiming", sheets:[
+   {n:25,t:"The 64× move — the left universe held as one, the reading re-aimed",
+    p:"Careful here: Sheet 24's all-parity surface is kept whole — this is the <b>next</b> step on it, not a redraw. The move holds the entire left 32×32 as <b>one</b> — the token <b>1000000</b>, which is 2⁶ = <b>64</b>, one me-now universe — so no cell inside it is read; it is one settled thing, not measured within (all-or-none, still in binary). The me-now 1 at (0,0) <b>looks one universe ahead</b>, and at <b>r10,c30</b> — the living-0 vertex the walk reached — the reading is <b>65 = 64 + 1</b>: the held universe plus the local me-now, the next rung of the now-ladder (…1, 17, 65, 257…). From there only <b>r ≥ 10, c ≥ 30</b> is read on. Where the start of Sheet 24 declared 32 (<b>100000</b>, the rows), this declares 64 (<b>1000000</b>, the universe) — one more zero. And it looks ahead knowing the <b>mid re-aiming</b> is coming: the fold m, where the out-and-back turns and the possiblings are born. Held as a step to travel, not a conclusion.",
+    d:()=> reAimFig()},
+ ]},
 ];
 
 /* ---------- special figures ---------- */
@@ -486,6 +491,35 @@ function otherThanFig(){
   s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
   s+=`</svg>`;
   return fig(s, "the other-than-all-parity N — N met other-than the living all-parity surface, cell by cell (N ⊕ all-parity). Lit where N is other-than the surface — the other-than-alls, living in this universe. (0,0) ringed: N's 1 other-than the sieve's 0, the living me-now-parity. All binary, on the surface — no base ten.");
+}
+function reAimFig(){
+  const raw=bitsOf(N), cols=64, rows=32, px=13;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  // the same other-than-all-parity surface as Sheet 24 — left held as one, read window bright
+  for(let i=0;i<raw.length;i++){const r=Math.floor(i/cols),c=i%cols;const mask=(r+c)%2;
+    const living=((raw[i]==="1")!==(mask===1)); const inWin=(r>=10 && c>=30);
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${living?'cell-mark':'cell-empty'}" opacity="${inWin?0.92:0.15}"/>`;}
+  // the left 32×32 held as one me-now universe — the token 1000000 = 64
+  s+=`<rect x="1" y="1" width="${32*px}" height="${H}" fill="var(--ground2)" opacity="0.45" stroke="var(--faint)" stroke-dasharray="4 3"/>`;
+  s+=`<text x="${16*px}" y="${H/2-4}" text-anchor="middle" font-size="22" font-family="monospace" fill="#2b4a5a">1000000</text>`;
+  s+=`<text x="${16*px}" y="${H/2+15}" text-anchor="middle" font-size="11.5" fill="var(--faint)">= 2⁶ = 64 · one me-now universe · the left 32×32 held as one, not read within</text>`;
+  // the mid — the re-aiming, the fold
+  s+=`<line x1="${32*px+1}" y1="1" x2="${32*px+1}" y2="${H+1}" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="3 3"/>`;
+  s+=`<text x="${32*px+5}" y="14" font-size="10.5" fill="var(--accent)">the mid — the re-aiming, the fold m</text>`;
+  // the read window r≥10, c≥30
+  s+=`<rect class="live-ring" x="${30*px+1}" y="${10*px+1}" width="${(cols-30)*px}" height="${(rows-10)*px}" fill="none"/>`;
+  s+=`<text x="${31*px}" y="${H-6}" font-size="10.5" fill="var(--living)">read on from here — r ≥ 10, c ≥ 30</text>`;
+  // me-now at (0,0), looking a universe ahead
+  s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
+  s+=`<text x="${px+6}" y="${px-2}" font-size="10.5" fill="var(--living)">me-now 1 — looks one universe ahead</text>`;
+  s+=`<line x1="${px+1}" y1="${px+1}" x2="${30*px+1}" y2="${10*px+1}" stroke="var(--living)" stroke-width="1" opacity="0.55"/>`;
+  // the 65 seat at r10,c30
+  const rx=30*px+1, ry=10*px+1;
+  s+=`<rect class="live-ring" x="${rx}" y="${ry}" width="${px}" height="${px}"/>`;
+  s+=`<text x="${rx+px+5}" y="${ry-3}" font-size="12" fill="var(--living)" font-family="monospace">65 = 64 + 1</text>`;
+  s+=`</svg>`;
+  return fig(s, "the 64× re-aiming on the Sheet-24 surface. The left 32×32 is held as one — the token 1000000, 2⁶ = 64, one whole me-now universe — so no cell inside it is read. The me-now 1 at (0,0) looks one universe ahead; at r10,c30, the living-0 vertex the walk reached, the reading is 65 = 64 + 1 — the held universe plus the local me-now, the next rung of the now-ladder (…1, 17, 65, 257…). From there only r ≥ 10, c ≥ 30 is read on. Where the start declared 32 (100000, the rows), this declares 64 (1000000, the universe) — one more zero. Held as one, not measured within.");
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
