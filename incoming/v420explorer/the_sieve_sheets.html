@@ -631,7 +631,7 @@ function primeProductFig28(){
   const r1=rawBits(pair[0]), r2=rawBits(pair[1]), f1=roll(r1), f2=roll(r2);
   const v1=val(f1), v2=val(f2), P=v1*v2, diff=P>N?P-N:N-P;
   const sign = P>N? "N < p×q" : (P<N? "N > p×q" : "N = p×q");
-  let cmp="", prev=null; for(const [a,b] of [[43,47],[41,47],[41,43],[43,37]]){ const pp=val(roll(rawBits(a)))*val(roll(rawBits(b))); const s=pp>N?"N < p×q":"N > p×q"; const cross=(prev!==null&&s!==prev)?"   ← CROSSED":""; cmp += `   ${a}/${b}: ${s}, diff ${d(pp>N?pp-N:N-pp)} digits${cross}\n`; prev=s; }
+  let cmp="", prev=null; for(const [a,b] of [[43,47],[41,47],[41,43],[43,37]]){ const pp=val(roll(rawBits(a)))*val(roll(rawBits(b))); const signed=pp-N; const s=signed>0n?"+":"−"; const mag=signed<0n?-signed:signed; const cross=(prev!==null&&s!==prev)?"   ← SIGN CROSSED":""; cmp += `   ${a}/${b}:  ${s} (${signed>0n?"N < p×q":"N > p×q"})  ·  gap ${d(mag)} digits  ·  ${mag.toString().slice(0,8)}…${cross}\n`; prev=s; }
   return grid(r1,`① ${pair[0]} = ${bin(pair[0])} placed (ringed), all else blank`,bin(pair[0]).length) +
          grid(f1,`② ${pair[0]} rolled forward through all-parity — all-parity left in (full surface)`,0) +
          grid(r2,`① ${pair[1]} = ${bin(pair[1])} placed (ringed), all else blank`,bin(pair[1]).length) +
@@ -643,9 +643,9 @@ function primeProductFig28(){
    ${pair[1]} (${d(v2)} digits): ${v2.toString().slice(0,22)}…${v2.toString().slice(-8)}
 ③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
 ④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
-⑤ the <> : ${sign} · difference (${d(diff)} digits): ${diff.toString().slice(0,20)}…${diff.toString().slice(-8)}
+⑤ the <> : ${sign} · gap ${d(diff)} digits · ${diff.toString().slice(0,12)}…
 
-pairs tried (difference scale), all is-not N:
+the walk — bothboth, the sign (+ = N<p×q, − = N>p×q) and the gap size together:
 ${cmp}</div>`;
 }
 function scaleFig(){
