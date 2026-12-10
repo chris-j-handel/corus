@@ -279,6 +279,11 @@ const movements = [
     p:"The two-column pattern seeking, computed live: prime <b>p</b> on the rows, prime <b>q</b> on the columns, each cell the <b>&lt;&gt;</b> of that pair — <b>filled</b> where N &lt; p×q (product above N), <b>empty</b> where N &gt; p×q (below). Most pairs sit below N; the <b>above-N cells form a small island centred on 41 and 43</b>. The crossing — the pairs whose product would land on N — runs along the edge of that island. As more primes are added the island holds its place around 41/43, so the seeing sharpens rather than scatters.",
     d:()=> primeMatrixFig()},
  ]},
+ {m:"XVIII — p and q as binary strips · the bi-folding at 40", sheets:[
+   {n:31,t:"37 and 43 as binary strips — p and q in base ten, one return and two",
+    p:"The parts diagram brought to the strips: the two primes as sequential 1s and 0s that read as <b>p = 37</b> (100101) and <b>q = 43</b> (101011) in base ten. The bi-folding at 40: <b>37 is one universe from me</b> and returns to now through <b>one</b> all-parity; <b>43 is two universes from me</b> and returns through <b>two</b>. The beauty is that <b>all-parity in stable form is identical to the same-existing me-parity</b>, so 43's second return is free — no real second inversioning. Ordinary math, lacking this, would need two impossible inversionings (take N, find q, then p, then back to 0) — so hard it would invent polynomials — all to avoid keeping the +1 living between the rings (1–2, 2–3, 3–5) as a same-existing thing. And <b>37 + 43 = 80 = N</b>: p and q together keep the 1s living, which is the only reason N is here at all.",
+    d:()=> primeStripsFig()},
+ ]},
 ];
 
 /* ---------- special figures ---------- */
@@ -702,6 +707,26 @@ what the comparison shows:
  • for every pair, IN and OUT agree on the <> sign and on the gap scale (digit count); they differ only in the gap's leading digits.
  • the crossing (43/37: N > p×q) is the same in both readings.
  • every pair is is-not N. the sign is not monotonic in prime size — the rolled number is dominated by all-parity, so the small prime only nudges the first 7 cells.</div>`;
+}
+function primeStripsFig(){
+  const b6=n=>n.toString(2).padStart(6,"0");
+  const px=36, n=6, W=n*px;
+  function strip(bitstr){
+    let s=`<svg width="${W+2}" height="${px+2}" viewBox="0 0 ${W+2} ${px+2}">`;
+    for(let i=0;i<n;i++){ const on=bitstr[i]==="1";
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" class="cell-line cell-empty"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+6}" text-anchor="middle" font-size="18" font-family="monospace" font-weight="${on?'bold':'normal'}" fill="${on?'var(--living)':'var(--faint)'}">${bitstr[i]}</text>`;
+    }
+    s+=`</svg>`; return s;
+  }
+  return `<div class="fig">${strip(b6(37))}<div class="cap">p = 100101 = <b>37</b> in base ten · one universe from me · returns to now through <b>one</b> all-parity (odd parity, three 1s)</div></div>` +
+         `<div class="fig">${strip("010101")}<div class="cap">all-parity 010101 · identical in stable form to the same-existing me-parity (the 0s throughout, wherever the 1s are self-welcoming)</div></div>` +
+         `<div class="fig">${strip(b6(43))}<div class="cap">q = 101011 = <b>43</b> in base ten · two universes from me · returns through <b>two</b> all-parity (even parity, four 1s) — and the second return is <b>free</b>, because all-parity ≡ me-parity</div></div>` +
+    `<div class="readout">the two binary strips read as p and q in base ten: 100101 = 37, 101011 = 43. this is the bi-folding at 40.
+ • 37 is one universe from me — one trip through all-parity returns it to now.
+ • 43 is two universes from me — two trips. but all-parity in stable form is identical to the same-existing me-parity, so 43's second return costs nothing; it needs no real second inversioning.
+ • in ordinary math this would be two impossible inversionings — take N, find one q, then another p, then back to 0 — so hard the universe would invent polynomials to avoid it. all of that only to avoid keeping the +1 living between 1 and 2, then 2 and 3, then 3 and 5, as a same-existing thing.
+ • p + q = 37 + 43 = 80 = N. p and q together keep the 1s living — which is the only reason N is here at all.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
