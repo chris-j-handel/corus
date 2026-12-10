@@ -722,18 +722,16 @@ function primeStripsFig(){
     s+=`</svg>`; return s;
   }
   return `<div class="fig">${strip(invAP,0)}<div class="cap">inverse all-parity · the ground: 1 on even, 0 on odd (1010…) — the other-than of all-parity</div></div>` +
-         `<div class="fig">${strip(build(37),7)}<div class="cap">p on inverse all-parity: <b>0100101</b> (ringed, leading-0 37) then inverse all-parity → the first 7 cells read <b>37</b> in base ten · one universe · one all-parity return (odd parity)</div></div>` +
-         `<div class="fig">${strip(build(43),7)}<div class="cap">q on inverse all-parity: <b>0101011</b> (ringed, leading-0 43) then inverse all-parity → the first 7 cells read <b>43</b> in base ten · two universes · two returns, the 2nd free (all-parity ≡ me-parity)</div></div>` +
-    `<div class="readout">the two strips placed on inverse all-parity — each a leading-0 prime in the first 7 cells, then inverse all-parity (1 on even, 0 on odd) running on:
- 37 → 0100101 0101010…  reads <b>37</b>     43 → 0101011 0101010…  reads <b>43</b>   (the first 7 cells, base ten)
- • 37 is one universe from me — one trip through all-parity returns it to now (odd parity).
- • 43 is two universes from me — two trips (even parity); the second return is free, because all-parity in stable form is identical to the same-existing me-parity.
- • no impossible double-inversioning, no need for polynomials — only the +1 kept living between the rings (1–2, 2–3, 3–5).
-
-the all-or-none check, both ways:
- • multiply: p × q = 37 × 43 = ${37*43} · is-or-is-not N (= 80): ${37*43===80?"IS N":"IS NOT N"}.
- • add:      p + q = 37 + 43 = ${37+43} · is-or-is-not N (= 80): ${37+43===80?"IS N":"IS NOT N"}.
-the sum is N, the product is not — the method is addition (the two seats summing to N = 2m), and p and q together keep the 1s living, which is the only reason N is here at all.</div>`;
+         `<div class="fig">${strip(build(37),7)}<div class="cap">p-strip: <b>0100101</b> (ringed, leading-0 37 — the seat) then inverse all-parity carrying on · one universe · one all-parity return (odd parity)</div></div>` +
+         `<div class="fig">${strip(build(43),7)}<div class="cap">q-strip: <b>0101011</b> (ringed, leading-0 43 — the seat) then inverse all-parity carrying on · two universes · two returns, the 2nd free (all-parity ≡ me-parity)</div></div>` +
+    `<div class="readout">the two strips on inverse all-parity, read ENTIRE — all ${nCells} cells, cell 0 = 2^${nCells-1} down to cell ${nCells-1} = 2^0, nothing dropped:
+ p-strip  ${build(37)}  →  ${BigInt("0b"+build(37))}
+ q-strip  ${build(43)}  →  ${BigInt("0b"+build(43))}
+the ringed seats carry the primes: p = 37 (leading-0 0100101), q = 43 (leading-0 0101011); the inverse all-parity carries on after — the same-existing ground (1s self-welcoming, 0s throughout).
+ • p and q straddle the fold m = 40: p = 40 − 3 = 37, q = 40 + 3 = 43.
+ • p + q = 37 + 43 = 80 = 2m = N · is-or-is-not N: ${37+43===80?"IS N":"IS NOT N"}. the two seats summing — addition, no product.
+ • 37 is one universe from me — one trip through all-parity returns it to now (odd parity). 43 is two universes — two trips (even parity), the second free, all-parity in stable form being the same-existing me-parity.
+ • the drawing holds p, q, 0 and N with no multiplying: multiplication is incompetent in the primes — the product p·q was the imaginary overlay, set aside.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
