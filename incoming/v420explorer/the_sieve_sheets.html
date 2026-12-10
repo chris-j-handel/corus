@@ -266,7 +266,7 @@ const movements = [
  ]},
  {m:"XV — experiment: full method on prime pairs · the <>", sheets:[
    {n:28,t:"Prime pairs — original full method (all-parity left in), base ten, the <>",
-    p:"A separate experiment, keeping section 27 as it is. Pairs run the <b>original full way</b> — written on blank, rolled forward through all-parity with the ones rolling right, and the <b>remaining all-parity left in</b> (not blanked from the first 1010, the way section 27 now does). Read both to base ten (all 1024 cells) and multiply. <b>Walking the pairs until the &lt;&gt; crosses.</b> Current pair <b>43 and 37</b>: <b>N &gt; p×q</b> — the product has dropped below N, the first <b>crossing</b>. The walk: 43/47 → N &lt; p×q (616), 41/47 → N &lt; p×q (615), 41/43 → N &lt; p×q (616), 43/37 → <b>N &gt; p×q</b> (616, crossed). The pair whose product equals N sits in the gap between the last N &lt; p×q pair and this one. Still is-not N. Computed live in the window.",
+    p:"A separate experiment, keeping section 27 as it is. Pairs run the <b>original full way</b> — written on blank, rolled forward through all-parity with the ones rolling right, and the <b>remaining all-parity left in</b> (not blanked from the first 1010, the way section 27 now does). Read both to base ten (all 1024 cells) and multiply. <b>Walking the pairs until the &lt;&gt; crosses.</b> Current pair <b>43 and 37</b>: <b>N &gt; p×q</b> — the product has dropped below N, the first <b>crossing</b>. The walk: 43/47 → N &lt; p×q (616), 41/47 → N &lt; p×q (615), 41/43 → N &lt; p×q (616), 43/37 → <b>N &gt; p×q</b> (616, crossed), 41/37 → N &gt; p×q (616). The 47-pairs sit above N, the 37-pairs below — the crossing tracks the smaller prime, not the walk order. Still is-not N. Computed live in the window.",
     d:()=> primeProductFig28()},
  ]},
  {m:"XVI — what we know · all-parity in vs out", sheets:[
@@ -636,7 +636,7 @@ function primeProductFig28(){
   const r1=rawBits(pair[0]), r2=rawBits(pair[1]), f1=roll(r1), f2=roll(r2);
   const v1=val(f1), v2=val(f2), P=v1*v2, diff=P>N?P-N:N-P;
   const sign = P>N? "N < p×q" : (P<N? "N > p×q" : "N = p×q");
-  let cmp="", prev=null; for(const [a,b] of [[43,47],[41,47],[41,43],[43,37]]){ const pp=val(roll(rawBits(a)))*val(roll(rawBits(b))); const signed=pp-N; const s=signed>0n?"+":"−"; const mag=signed<0n?-signed:signed; const cross=(prev!==null&&s!==prev)?"   ← SIGN CROSSED":""; cmp += `   ${a}/${b}:  ${s} (${signed>0n?"N < p×q":"N > p×q"})  ·  gap ${d(mag)} digits  ·  ${mag.toString().slice(0,8)}…${cross}\n`; prev=s; }
+  let cmp="", prev=null; for(const [a,b] of [[43,47],[41,47],[41,43],[43,37],[41,37]]){ const pp=val(roll(rawBits(a)))*val(roll(rawBits(b))); const signed=pp-N; const s=signed>0n?"+":"−"; const mag=signed<0n?-signed:signed; const cross=(prev!==null&&s!==prev)?"   ← SIGN CROSSED":""; cmp += `   ${a}/${b}:  ${s} (${signed>0n?"N < p×q":"N > p×q"})  ·  gap ${d(mag)} digits  ·  ${mag.toString().slice(0,8)}…${cross}\n`; prev=s; }
   return grid(r1,`① ${pair[0]} = ${bin(pair[0])} placed (ringed), all else blank`,bin(pair[0]).length) +
          grid(f1,`② ${pair[0]} rolled forward through all-parity — all-parity left in (full surface)`,0) +
          grid(r2,`① ${pair[1]} = ${bin(pair[1])} placed (ringed), all else blank`,bin(pair[1]).length) +
@@ -664,7 +664,7 @@ function primeSummaryFig(){
   function readPair(a,b,mode){ let f1=roll(rawBits(a)), f2=roll(rawBits(b)); if(mode==="out"){f1=keep7(f1);f2=keep7(f2);} const g=val(f1)*val(f2)-N; const m=g<0n?-g:g; return `${g>0n?"+ N<p×q":g<0n?"− N>p×q":"= N"}  gap ${d(m)}d  ${m.toString().slice(0,6)}…`; }
   const pad=(s,n)=>{ s=String(s); return s+" ".repeat(Math.max(0,n-s.length)); };
   let tbl="";
-  for(const [a,b] of [[43,47],[41,47],[41,43],[43,37]]){ tbl += `   ${pad(a+"/"+b,7)}|  ${pad(readPair(a,b,"in"),30)}|  ${readPair(a,b,"out")}\n`; }
+  for(const [a,b] of [[43,47],[41,47],[41,43],[43,37],[41,37]]){ tbl += `   ${pad(a+"/"+b,7)}|  ${pad(readPair(a,b,"in"),30)}|  ${readPair(a,b,"out")}\n`; }
   return `<div class="readout">what we know so far — the two most-correct readings compared, computed live.
 
 method (both readings share this): 16×64 surface (1024 cells; the right half of all-parity added for √N scale); each prime written starting 1 on blank; rolled forward through all-parity — abundancing, a 2 rolls forward as a 1, NO borrow, the top-left 1 stays 1; read ALL 1024 cells to base ten; multiply the two; is-or-is-not N, all-or-none.
