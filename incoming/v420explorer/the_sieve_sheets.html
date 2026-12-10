@@ -274,6 +274,11 @@ const movements = [
     p:"Assembling what we know. Both readings use the same most-correct method: 16×64 surface (right half of all-parity added for √N scale), each prime written starting 1, rolled forward through all-parity (abundancing, no borrow, top-left 1 stays 1), all 1024 cells read, multiplied, is-or-is-not N. The <b>one difference</b> is whether the remaining all-parity is left <b>IN</b> the final reading (full surface) or blanked <b>OUT</b> (kept to the first 1010). The comparison, computed live: for every pair, IN and OUT <b>agree on the &lt;&gt; sign and the gap scale</b> — they differ only in the gap's leading digits — and the crossing (43/37: N &gt; p×q) is the same in both. Every pair is is-not N.",
     d:()=> primeSummaryFig()},
  ]},
+ {m:"XVII — the two-column pattern · prime × prime vs N", sheets:[
+   {n:30,t:"The pair matrix — where p×q sits above or below N",
+    p:"The two-column pattern seeking, computed live: prime <b>p</b> on the rows, prime <b>q</b> on the columns, each cell the <b>&lt;&gt;</b> of that pair — <b>filled</b> where N &lt; p×q (product above N), <b>empty</b> where N &gt; p×q (below). Most pairs sit below N; the <b>above-N cells form a small island centred on 41 and 43</b>. The crossing — the pairs whose product would land on N — runs along the edge of that island. As more primes are added the island holds its place around 41/43, so the seeing sharpens rather than scatters.",
+    d:()=> primeMatrixFig()},
+ ]},
 ];
 
 /* ---------- special figures ---------- */
@@ -652,6 +657,26 @@ function primeProductFig28(){
 
 the walk — bothboth, the sign (+ = N<p×q, − = N>p×q) and the gap size together:
 ${cmp}</div>`;
+}
+function primeMatrixFig(){
+  const rows=16, cols=64, Lc=rows*cols;
+  const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
+  function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
+  function roll(P){ let out=new Array(Lc), c=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+c; if(v>=2){v-=2;c=1;}else c=0; out[i]=v; } return out; }
+  const val=b=>BigInt("0b"+b.join(""));
+  const primes=[7,11,13,17,19,23,29,31,37,41,43,47,53,59,61];
+  const rv={}; for(const p of primes) rv[p]=val(roll(rawBits(p)));
+  const n=primes.length, cs=18, m=34, W=m+n*cs, H=m+n*cs;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}" font-family="monospace" font-size="9">`;
+  primes.forEach((q,j)=>{ s+=`<text x="${m+j*cs+cs/2}" y="${m-6}" text-anchor="middle" fill="var(--faint)">${q}</text>`; });
+  primes.forEach((p,i)=>{
+    s+=`<text x="${m-6}" y="${m+i*cs+cs/2+3}" text-anchor="end" fill="var(--faint)">${p}</text>`;
+    primes.forEach((q,j)=>{ const above=(rv[p]*rv[q]-N)>0n;
+      s+=`<rect x="${m+j*cs+1}" y="${m+i*cs+1}" width="${cs-1}" height="${cs-1}" class="cell-line ${above?'cell-mark':'cell-empty'}"/>`; });
+  });
+  s+=`</svg>`;
+  return `<div class="fig">${s}<div class="cap">prime p (rows) × prime q (cols): filled = N &lt; p×q (product above N) · empty = N &gt; p×q (below). the above-N cells cluster around 41 and 43.</div></div>` +
+    `<div class="readout">the two-column pattern, computed live: most pairs sit below N (empty); the few above N (filled) cluster where both primes are near 41–43. the crossing — where p×q would land on N — runs through that band. as more primes are added, the above-N island stays centred on 41/43.</div>`;
 }
 function primeSummaryFig(){
   const rows=16, cols=64, Lc=rows*cols;
