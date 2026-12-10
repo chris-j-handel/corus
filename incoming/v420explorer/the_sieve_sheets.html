@@ -283,8 +283,8 @@ const movements = [
    {n:31,t:"37 and 43 top-left on the 2048-cell inverse all-parity ground — p and q in base ten",
     p:"The ground is the full <b>32×64 = 2048-cell</b> surface of <b>inverse all-parity</b> — a <b>diamond</b>: parity is (r+c), so the between-rows alternate (1010 / 0101 / 1010 …), in every version of parity, odd or even origin. This is the N-scale canvas. Each prime is laid as sequential 1s and 0s <b>top-left</b> on that ground, <b>both starting 0</b> (leading-0 prime): <b>p = 0100101</b> and <b>q = 0101011</b>. Read in base ten, the ringed strip gives <b>p = 37</b> and <b>q = 43</b> (leading zeros don't change the value); the diamond everywhere else is the same-existing ground the figure is read against. The bi-folding at 40: <b>37 is one universe from me</b> and returns to now through <b>one</b> all-parity; <b>43 is two universes from me</b> and returns through <b>two</b>. The beauty is that <b>all-parity in stable form is identical to the same-existing me-parity</b>, so 43's second return is free — no real second inversioning. Ordinary math, lacking this, would need two impossible inversionings (take N, find q, then p, then back to 0) — so hard it would invent polynomials — all to avoid keeping the +1 living between the rings (1–2, 2–3, 3–5) as a same-existing thing. And <b>37 + 43 = 80 = N</b>: p and q together keep the 1s living, which is the only reason N is here at all. No product — multiplication is incompetent in the primes.",
     d:()=> primeStripsFig()},
-   {n:32,t:"the two full 2048-cell surfaces read to base ten, multiplied — is-or-is-not N",
-    p:"Reading each full <b>2048-cell</b> surface (the diamond ground carrying its leading-0 prime top-left) to base ten the <b>same way as before</b> — left to right in rows, top to bottom, top-left the most significant — gives a <b>616-digit</b> number for p and a <b>617-digit</b> number for q, each already at N's own scale (N is 617 digits). <b>Multiplying</b> the two gives a <b>1233-digit</b> product. <b>Is-or-is-not N: is-not.</b> Two N-scale numbers multiplied land at twice the scale. The seats <b>added</b> — 37 + 43 = 80 = 2m — are N; the full surfaces <b>multiplied</b> are not. Multiplication is incompetent in the primes. Computed live in the window (BigInt).",
+   {n:32,t:"the two 16×64 strips read to base ten, multiplied — is-or-is-not N",
+    p:"Reading each <b>16×64 = 1024-cell</b> strip (the diamond ground carrying its leading-0 prime top-left) to base ten the <b>same way as before</b> — left to right in rows, top to bottom, top-left the most significant — gives a <b>308-digit</b> number for each of p and q. 1024 cells is the <b>√N scale</b>, so their product reaches N's own scale: <b>616 digits</b> (N is 617). <b>Is-or-is-not N: is-not</b> — the product is below N. Even at the one scale where the product <i>can</i> reach N, it does not. The seats <b>added</b> — 37 + 43 = 80 = 2m — are N; the strips <b>multiplied</b> are not. Multiplication is incompetent in the primes. Computed live in the window (BigInt).",
     d:()=> fullSurfaceProductFig()},
  ]},
 ];
@@ -745,24 +745,24 @@ the diamond 1010/0101… is the ground — the same-existing; the prime strip at
  • multiplication is incompetent in the primes — the product p·q was the imaginary overlay, set aside.</div>`;
 }
 function fullSurfaceProductFig(){
-  const COLS=64, ROWS=32, NC=ROWS*COLS;
+  const COLS=64, ROWS=16, NC=ROWS*COLS;   // 16x64 = 1024 cells, the sqrt(N) scale
   function surface(prime){ const pb="0"+prime.toString(2); const cells=new Array(NC);
     for(let i=0;i<NC;i++){ const r=Math.floor(i/COLS), c=i%COLS; cells[i]=((r+c)%2===0)?1:0; } // diamond ground
     for(let i=0;i<pb.length;i++) cells[i]=(pb[i]==="1")?1:0; return cells; }                   // prime top-left
   const read=cells=>BigInt("0b"+cells.join(""));   // row-major, left→right in rows, top→bottom, top-left = MSB — the same way as before
   const v37=read(surface(37)), v43=read(surface(43));
   const d37=v37.toString(), d43=v43.toString(), dN=N.toString();
-  const P=v37*v43, dP=P.toString(), isN=(P===N);
-  return `<div class="readout">each full 2048-cell surface (diamond ground + its prime top-left) read to base ten — left to right in rows, top to bottom, top-left = most significant (the same way as before):
- p-surface  →  ${d37.length} digits   ${d37.slice(0,18)}…${d37.slice(-12)}
- q-surface  →  ${d43.length} digits   ${d43.slice(0,18)}…${d43.slice(-12)}
- N          →  ${dN.length} digits
+  const P=v37*v43, dP=P.toString(), isN=(P===N), sign=(P>N?"product > N":"product < N");
+  return `<div class="readout">each 16×64 = 1024-cell strip (diamond ground + its prime top-left) read to base ten — left to right in rows, top to bottom, top-left = most significant (the same way as before). 1024 cells is the √N scale, so the product can reach N's scale:
+ p-strip  →  ${d37.length} digits   ${d37.slice(0,18)}…${d37.slice(-10)}
+ q-strip  →  ${d43.length} digits   ${d43.slice(0,18)}…${d43.slice(-10)}
+ N        →  ${dN.length} digits
 
 multiply the two:
- p-surface × q-surface  →  ${dP.length} digits   ${dP.slice(0,18)}…${dP.slice(-12)}
- is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (product ${dP.length} digits, N ${dN.length} digits)
+ p-strip × q-strip  →  ${dP.length} digits   ${dP.slice(0,18)}…${dP.slice(-10)}
+ is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
-the two full reads are each already N-scale (${d37.length}/${d43.length} digits), so their product is twice that scale. the seats added — 37 + 43 = 80 = 2m — are N; the full surfaces multiplied are not. multiplication is incompetent in the primes.</div>`;
+at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
