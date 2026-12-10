@@ -729,7 +729,11 @@ function primeStripsFig(){
  • 37 is one universe from me — one trip through all-parity returns it to now (odd parity).
  • 43 is two universes from me — two trips (even parity); the second return is free, because all-parity in stable form is identical to the same-existing me-parity.
  • no impossible double-inversioning, no need for polynomials — only the +1 kept living between the rings (1–2, 2–3, 3–5).
- • 37 + 43 = 80 = N: p and q together keep the 1s living, which is the only reason N is here at all.</div>`;
+
+the all-or-none check, both ways:
+ • multiply: p × q = 37 × 43 = ${37*43} · is-or-is-not N (= 80): ${37*43===80?"IS N":"IS NOT N"}.
+ • add:      p + q = 37 + 43 = ${37+43} · is-or-is-not N (= 80): ${37+43===80?"IS N":"IS NOT N"}.
+the sum is N, the product is not — the method is addition (the two seats summing to N = 2m), and p and q together keep the 1s living, which is the only reason N is here at all.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
