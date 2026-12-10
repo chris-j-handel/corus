@@ -281,7 +281,7 @@ const movements = [
  ]},
  {m:"XVIII — p and q as binary strips · the bi-folding at 40", sheets:[
    {n:31,t:"37 and 43 top-left on the 2048-cell inverse all-parity ground — p and q in base ten",
-    p:"The ground is the full <b>32×64 = 2048-cell</b> surface of <b>inverse all-parity (1010…)</b> — the N-scale canvas. Each prime is laid as sequential 1s and 0s <b>top-left</b> on that ground, <b>starting 1</b> (not 0): <b>p = 100101</b> and <b>q = 101011</b>. Read in base ten, the ringed strip gives <b>p = 37</b> and <b>q = 43</b>; the inverse all-parity everywhere else is the same-existing ground the figure is read against. The bi-folding at 40: <b>37 is one universe from me</b> and returns to now through <b>one</b> all-parity; <b>43 is two universes from me</b> and returns through <b>two</b>. The beauty is that <b>all-parity in stable form is identical to the same-existing me-parity</b>, so 43's second return is free — no real second inversioning. Ordinary math, lacking this, would need two impossible inversionings (take N, find q, then p, then back to 0) — so hard it would invent polynomials — all to avoid keeping the +1 living between the rings (1–2, 2–3, 3–5) as a same-existing thing. And <b>37 + 43 = 80 = N</b>: p and q together keep the 1s living, which is the only reason N is here at all. No product — multiplication is incompetent in the primes.",
+    p:"The ground is the full <b>32×64 = 2048-cell</b> surface of <b>inverse all-parity</b> — a <b>diamond</b>: parity is (r+c), so the between-rows alternate (1010 / 0101 / 1010 …), in every version of parity, odd or even origin. This is the N-scale canvas. Each prime is laid as sequential 1s and 0s <b>top-left</b> on that ground, <b>both starting 0</b> (leading-0 prime): <b>p = 0100101</b> and <b>q = 0101011</b>. Read in base ten, the ringed strip gives <b>p = 37</b> and <b>q = 43</b> (leading zeros don't change the value); the diamond everywhere else is the same-existing ground the figure is read against. The bi-folding at 40: <b>37 is one universe from me</b> and returns to now through <b>one</b> all-parity; <b>43 is two universes from me</b> and returns through <b>two</b>. The beauty is that <b>all-parity in stable form is identical to the same-existing me-parity</b>, so 43's second return is free — no real second inversioning. Ordinary math, lacking this, would need two impossible inversionings (take N, find q, then p, then back to 0) — so hard it would invent polynomials — all to avoid keeping the +1 living between the rings (1–2, 2–3, 3–5) as a same-existing thing. And <b>37 + 43 = 80 = N</b>: p and q together keep the 1s living, which is the only reason N is here at all. No product — multiplication is incompetent in the primes.",
     d:()=> primeStripsFig()},
  ]},
 ];
@@ -712,10 +712,11 @@ function primeStripsFig(){
   const ROWS=32, COLS=64, NC=ROWS*COLS, px=7;   // 32x64 = 2048 cells, the N-scale surface
   // the ground: inverse all-parity over all 2048 cells -> cell i is 1 on even i, 0 on odd i (1010...)
   function surface(prime){
-    const pb=prime.toString(2);                 // prime starts with 1 (no leading 0 on this surface)
+    const pb="0"+prime.toString(2);             // both numbers start with 0 (leading-0 prime); 0100101 reads 37, 0101011 reads 43
     const cells=new Array(NC);
-    for(let i=0;i<NC;i++) cells[i]=(i%2===0)?1:0; // inverse all-parity ground
-    for(let i=0;i<pb.length;i++) cells[i]=(pb[i]==="1")?1:0; // place the prime strip top-left
+    // inverse all-parity ground = (r+c) parity -> a DIAMOND (checkerboard): rows alternate 1010 / 0101 / 1010 …
+    for(let i=0;i<NC;i++){ const r=Math.floor(i/COLS), c=i%COLS; cells[i]=((r+c)%2===0)?1:0; }
+    for(let i=0;i<pb.length;i++) cells[i]=(pb[i]==="1")?1:0; // place the prime strip top-left on row 0
     return {cells, pb};
   }
   function grid(sf){
@@ -729,12 +730,12 @@ function primeStripsFig(){
   }
   const s37=surface(37), s43=surface(43);
   const p=parseInt(s37.pb,2), q=parseInt(s43.pb,2);   // read the ringed strip, base ten
-  return `<div class="fig">${grid(s37)}<div class="cap">32×64 = 2048 cells, inverse all-parity ground (1010…). <b>p</b> placed top-left: <b>${s37.pb}</b> (starts 1), ringed — reads <b>${p}</b> in base ten.</div></div>` +
-         `<div class="fig">${grid(s43)}<div class="cap">same 2048-cell ground. <b>q</b> top-left: <b>${s43.pb}</b> (starts 1), ringed — reads <b>${q}</b> in base ten.</div></div>` +
-    `<div class="readout">the strips placed top-left on the 2048-cell (32×64) inverse all-parity ground (1010…), read in base ten:
- p-strip  ${s37.pb}  →  p = ${p}
+  return `<div class="fig">${grid(s37)}<div class="cap">32×64 = 2048 cells, inverse all-parity ground — a <b>diamond</b> (rows alternate 1010 / 0101 …). <b>p</b> placed top-left: <b>${s37.pb}</b> (starts 0), ringed — reads <b>${p}</b> in base ten.</div></div>` +
+         `<div class="fig">${grid(s43)}<div class="cap">same 2048-cell diamond ground. <b>q</b> top-left: <b>${s43.pb}</b> (starts 0), ringed — reads <b>${q}</b> in base ten.</div></div>` +
+    `<div class="readout">the strips placed top-left on the 2048-cell (32×64) inverse all-parity ground, read in base ten. the ground is a <b>diamond</b>: parity is (r+c), so the between-rows alternate (1010 / 0101 / 1010 …), in every version of parity, odd or even origin:
+ p-strip  ${s37.pb}  →  p = ${p}      (both numbers start with 0)
  q-strip  ${s43.pb}  →  q = ${q}
-the inverse all-parity 1010… is the ground — the same-existing; the prime strip at top-left is the figure read against it.
+the diamond 1010/0101… is the ground — the same-existing; the prime strip at top-left is the figure read against it, its leading 0 other-than-ing the ground's top-left 1.
  • p and q straddle the fold m = 40: p = 40 − 3 = 37, q = 40 + 3 = 43.
  • p + q = ${p} + ${q} = ${p+q} = 2m = N · is-or-is-not N(=80): ${p+q===80?"IS N":"IS NOT N"}. the two seats summing — addition, no product.
  • 37 is one universe from me — one trip through all-parity returns it to now (odd parity). 43 is two universes — two trips (even parity), the second free, all-parity in stable form being the same-existing me-parity.
