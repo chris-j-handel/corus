@@ -266,7 +266,7 @@ const movements = [
  ]},
  {m:"XV — experiment: full method on prime pairs · the <>", sheets:[
    {n:28,t:"Prime pairs — original full method (all-parity left in), base ten, the <>",
-    p:"A separate experiment, keeping section 27 as it is. Pairs run the <b>original full way</b> — written on blank, rolled forward through all-parity with the ones rolling right, and the <b>remaining all-parity left in</b> (not blanked from the first 1010, the way section 27 now does). Read both to base ten (all 1024 cells) and multiply. Current pair <b>41 and 43</b>: <b>N &lt; p×q</b>, difference <b>616 digits</b>. Pairs tried so far, all is-not N and all N &lt; p×q: 43/47 → 616, 41/47 → <b>615</b> (smallest), 41/43 → 616. Computed live in the window.",
+    p:"A separate experiment, keeping section 27 as it is. Pairs run the <b>original full way</b> — written on blank, rolled forward through all-parity with the ones rolling right, and the <b>remaining all-parity left in</b> (not blanked from the first 1010, the way section 27 now does). Read both to base ten (all 1024 cells) and multiply. <b>Walking the pairs until the &lt;&gt; crosses.</b> Current pair <b>43 and 37</b>: <b>N &gt; p×q</b> — the product has dropped below N, the first <b>crossing</b>. The walk: 43/47 → N &lt; p×q (616), 41/47 → N &lt; p×q (615), 41/43 → N &lt; p×q (616), 43/37 → <b>N &gt; p×q</b> (616, crossed). The pair whose product equals N sits in the gap between the last N &lt; p×q pair and this one. Still is-not N. Computed live in the window.",
     d:()=> primeProductFig28()},
  ]},
 ];
@@ -627,11 +627,11 @@ function primeProductFig28(){
     return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
   }
   const bin=p=>p.toString(2);
-  const pair=[41,43];   // current experiment pair
+  const pair=[43,37];   // current experiment pair
   const r1=rawBits(pair[0]), r2=rawBits(pair[1]), f1=roll(r1), f2=roll(r2);
   const v1=val(f1), v2=val(f2), P=v1*v2, diff=P>N?P-N:N-P;
   const sign = P>N? "N < p×q" : (P<N? "N > p×q" : "N = p×q");
-  let cmp=""; for(const [a,b] of [[43,47],[41,47],[41,43]]){ const pp=val(roll(rawBits(a)))*val(roll(rawBits(b))); cmp += `   ${a}/${b}: ${pp>N?"N < p×q":"N > p×q"}, diff ${d(pp>N?pp-N:N-pp)} digits\n`; }
+  let cmp="", prev=null; for(const [a,b] of [[43,47],[41,47],[41,43],[43,37]]){ const pp=val(roll(rawBits(a)))*val(roll(rawBits(b))); const s=pp>N?"N < p×q":"N > p×q"; const cross=(prev!==null&&s!==prev)?"   ← CROSSED":""; cmp += `   ${a}/${b}: ${s}, diff ${d(pp>N?pp-N:N-pp)} digits${cross}\n`; prev=s; }
   return grid(r1,`① ${pair[0]} = ${bin(pair[0])} placed (ringed), all else blank`,bin(pair[0]).length) +
          grid(f1,`② ${pair[0]} rolled forward through all-parity — all-parity left in (full surface)`,0) +
          grid(r2,`① ${pair[1]} = ${bin(pair[1])} placed (ringed), all else blank`,bin(pair[1]).length) +
