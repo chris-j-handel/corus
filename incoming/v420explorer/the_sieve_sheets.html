@@ -264,6 +264,11 @@ const movements = [
     p:"Shown in the window, computed live on the <b>16×64</b> surface (1024 cells) — both primes. <b>Adding the right half to all-parity</b> doubles each number from 512 to 1024 bits, the <b>√N scale</b> — the scale whose product can reach N. The pass-through is a <b>rolling-forward abundancing</b>, not a subtraction: cell 0 forward, a 2 rolls forward as a 1 (the abundance carries forward), <b>no borrow</b> — so a leading top-left 1 <b>stays 1</b>. For each prime: ① place it (starts 1): 43 = <b>101011</b>, 47 = <b>101111</b>, all else blank; ② <b>roll it forward through the full 16×64 all-parity</b>, read to base ten (forward, cell 0 = 2⁰). Then ③ <b>multiply the two base tens</b> and ④ check <b>is-or-is-not N</b>, all-or-none. With the right half the numbers are now ~308 digits and the product ~616 digits — N's own scale (617). Every number is computed in the page so you can redo it.",
     d:()=> primeProductFig()},
  ]},
+ {m:"XV — experiment: 41 and 47, full method · the new <>", sheets:[
+   {n:28,t:"41 and 47 — original full method (all-parity left in), base ten, the <>",
+    p:"A separate experiment, keeping section 27 as it is. Here the pair is <b>41</b> and <b>47</b>, run the <b>original full way</b> — written on blank, rolled forward through all-parity with the ones rolling right, and the <b>remaining all-parity left in</b> (not blanked from the first 1010, the way section 27 now does). Read both to base ten (all 1024 cells) and multiply. The new <b>&lt;&gt;</b>: <b>N &lt; p×q</b>, and the difference is <b>615 digits</b> — one digit scale smaller than 43/47's 616. Still is-not N. Computed live in the window.",
+    d:()=> primeProductFig28()},
+ ]},
 ];
 
 /* ---------- special figures ---------- */
@@ -605,6 +610,40 @@ function primeProductFig(){
 ③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
 ④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
 ⑤ N ${P>N?"<":">"} p×q · difference (${d(diff)} digits): ${diff.toString().slice(0,20)}…${diff.toString().slice(-8)}</div>`;
+}
+function primeProductFig28(){
+  const rows=16, cols=64, Lc=rows*cols, px=7;
+  const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
+  function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
+  function roll(P){ let out=new Array(Lc), c=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+c; if(v>=2){v-=2;c=1;}else c=0; out[i]=v; } return out; }  // all-parity left in
+  const val=b=>BigInt("0b"+b.join(""));
+  const d=x=>x.toString().length;
+  function grid(bits,cap,ringLen){
+    let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
+    for(let i=0;i<Lc;i++){const r=(i/cols)|0,cc=i%cols; const on=!!bits[i];
+      s+=`<rect x="${cc*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
+    if(ringLen) s+=`<rect class="live-ring" x="1" y="1" width="${ringLen*px}" height="${px}"/>`;
+    s+=`</svg>`;
+    return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
+  }
+  const r41=rawBits(41), r47=rawBits(47), f41=roll(r41), f47=roll(r47);
+  const v41=val(f41), v47=val(f47), P=v41*v47, diff=P>N?P-N:N-P;
+  const sign = P>N? "N < p×q" : (P<N? "N > p×q" : "N = p×q");
+  const pb41=(41).toString(2), pb47=(47).toString(2);
+  return grid(r41,"① 41 = 101001 placed (ringed), all else blank",pb41.length) +
+         grid(f41,"② 41 rolled forward through all-parity — all-parity left in (full surface)",0) +
+         grid(r47,"① 47 = 101111 placed (ringed), all else blank",pb47.length) +
+         grid(f47,"② 47 rolled forward through all-parity — all-parity left in",0) +
+    `<div class="readout">section 28 — the original full method on 41 and 47 (all-parity left in, not blanked). 16×64, live:
+① place 41 = 101001, 47 = 101111 (starts 1), all else blank.
+② roll each forward through all-parity (abundancing, no borrow), leave the remaining all-parity in → read all 1024 cells to base ten:
+   41 (${d(v41)} digits): ${v41.toString().slice(0,22)}…${v41.toString().slice(-8)}
+   47 (${d(v47)} digits): ${v47.toString().slice(0,22)}…${v47.toString().slice(-8)}
+③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
+④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
+⑤ the <> : ${sign} · difference (${d(diff)} digits): ${diff.toString().slice(0,20)}…${diff.toString().slice(-8)}
+
+for reference, 43/47 full gives a 616-digit difference; 41/47 gives ${d(diff)} digits.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
