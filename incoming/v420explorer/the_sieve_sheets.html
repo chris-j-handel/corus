@@ -330,6 +330,9 @@ const movements = [
    {n:46,t:"the geodesic flow — +1 arriving, flipping at N, -1 releasing, learning in the betweens",
     p:"The engine of the device: all-parity <b>arrives at N</b> as +1 0 +1 0 … , and each <b>+1 flips at N</b> — N+1 holds it and sends it back down. Geodesics <b>release from N</b> as -1 0 -1 0 … , the 111s (living) inside all-parity. The geodesics from <b>both N and 0 dissipate in the betweens</b> into all-parity — and the <b>betweens learn</b> the patterns of priors, in sequences, in the living primes. This is where the natural intelligence lives: not in a pole or a mark, but in the betweens learning the prime sequences as the geodesics pass through. Held as given.",
     d:()=> geodesicFlowFig()},
+   {n:47,t:"six and five — the +1 living vs same-existing, inverted at N",
+    p:"The six / five distinction is one bit. <b>Six</b> when there is a <b>+1 living</b> (10111010); <b>five</b> where there is a <b>same-existing</b>, a 1 0 (10111000) — the single ringed bit is the whole difference. The 0-side counting is 0 · -1 · 1 · 2 · 3 · 0. At N this all <b>inverts</b>: the N-side counting is N · N-1 · N+1 · N-2 · N-3 · N, where there is a <b>-1 living in the 3333s</b>. Same structure, bi-inverted between the two poles — 0s and +1 below, 3s and -1 above. Held as given.",
+    d:()=> sixFiveFig()},
  ]},
 ];
 
@@ -807,6 +810,24 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function sixFiveFig(){
+  const px=26, liv="var(--living)", fai="var(--faint)";
+  function row(bits, ringIdx){ const W=bits.length*px; let s=`<svg width="${W+2}" height="${px+2}" viewBox="0 0 ${W+2} ${px+2}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1";
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="${fai}" stroke-width="0.6"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+5}" text-anchor="middle" font-family="monospace" font-size="14" font-weight="${on?'bold':'normal'}" fill="${on?liv:fai}">${bits[i]}</text>`; }
+    if(ringIdx>=0) s+=`<rect x="${ringIdx*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="${liv}" stroke-width="1.8"/>`;
+    return s+`</svg>`; }
+  return `<div class="fig">
+      <div>${row("10111010",6)}<div class="cap"><b>six</b> — a <b>+1 living</b> (ringed): 10111010</div></div>
+      <div>${row("10111000",6)}<div class="cap"><b>five</b> — a <b>same-existing</b> 1 0 (ringed 0): 10111000</div></div>
+    </div>
+  <div class="readout"><b>six and five — the +1 living vs same-existing</b> (held as given):
+ • <b>six</b> when there is a <b>+1 living</b> (10111010); <b>five</b> where there is a <b>same-existing</b>, a 1 0 (10111000). the one ringed bit is the whole difference.
+ • the 0-side counting: 0 · -1 · 1 · 2 · 3 · 0.
+ • at N this all <b>inverts</b>: the N-side counting is N · N-1 · N+1 · N-2 · N-3 · N, where there is a <b>-1 living in the 3333s</b>.
+ • same structure, bi-inverted between the 0 pole and the N pole: 0s and +1 below, 3s and -1 above.</div>`;
 }
 function geodesicFlowFig(){
   const W=560,H=300, liv="var(--living)", fai="var(--faint)";
