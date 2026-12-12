@@ -294,6 +294,9 @@ const movements = [
    {n:34,t:"the small sandbox — trial-and-error at 8×16, and how the cost grows",
     p:"Everything up to here runs <b>forward</b>: given the primes, build the number. Factoring is the <b>inverse</b> — given only N, find the primes — and that is the real test of the method. This sandbox goes small so the bits are visible. <b>Forward</b> (top): place the <i>known</i> factors p = 53 and q = 61 (p &lt; q) of the RSA-paper number 3233 as strips on 8×16 / 4×16 — their product is 3233 = N, trivially, because we already had the factors. That is encoding, not factoring. <b>Inverse</b> (table, computed live): given only N, search candidates until one divides it, and count the trials. Every 4 bits added to each factor multiplies the trials by about 16 — exponential. Carried to the challenge (617 digits, factors ~309 digits), that is ~10^308 trials, against ~10^80 atoms in the universe and ~10^17 seconds since the Big Bang. <b>The honest criterion:</b> the surface method is real only if, as we grow the rectangle, its trial count grows far <i>below</i> this curve. If each few extra bits multiplies the flips to try by ~16, it is this same search in another costume and dies around 15–20 digits. Breaking this curve is the whole game — and what to watch as we scale the sandbox up.",
     d:()=> factorSandboxFig()},
+   {n:35,t:"the all-parity adding recipe on 53 and 61 — is-or-is-not 3233",
+    p:"Testing the recipe directly, in the window: bring <b>p</b> through an 8-wide all-parity (<b>01010101</b> = 85) <b>once</b> and <b>q</b> through it <b>twice</b>, then add the two 8-wide numbers. Result: 138 + 231 = <b>369</b> — <b>is-not</b> N = 3233. The recipe only ever adds (p, q, and copies of all-parity), so its answer sits near the sum, in the hundreds; N = 3233 is the <b>product</b> 53 · 61, and adding cannot reach a product (138 + 231 maxes at 369, while 53 · 61 = 3233). This is the same wall from the other side: the exact additive identity is N = 2m (37 + 43 = 80), but the RSA N is multiplication, and recovering its two seats is the factoring problem of Section 34. Computed live.",
+    d:()=> additiveParityFig()},
  ]},
 ];
 
@@ -771,6 +774,27 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function additiveParityFig(){
+  const AP=parseInt("01010101",2);          // 8-wide all-parity = 85
+  const p=53, q=61, Nmul=p*q, b=n=>n.toString(2);
+  const p1=p+AP;                              // p through all-parity once
+  const q1=q+AP, q2=q1+AP;                    // q through all-parity twice
+  const sum=p1+q2;
+  return `<div class="readout"><b>the all-parity adding recipe, on p = 53, q = 61 · 8-wide all-parity = 01010101 = ${AP}:</b>
+
+ p through all-parity once:   ${p} + ${AP} = ${p1}   (${b(p1).padStart(8,"0")})
+ q through all-parity twice:  ${q} + ${AP} + ${AP} = ${q2}   (${b(q2).padStart(8,"0")})
+ add the two:                 ${p1} + ${q2} = <b>${sum}</b>   (${b(sum)})
+
+ is-or-is-not N = 3233: <b>${sum===Nmul?"IS N":"IS NOT N"}</b>.
+
+at this scale, side by side:
+ • p + q        = ${p+q}
+ • this recipe  = ${sum}        (p and q added, plus three all-parity trips of ${AP})
+ • p · q        = ${Nmul}   ← this is N = 3233, the PRODUCT
+
+the recipe only ever ADDS — p, q, and copies of all-parity — so its answer lives near the sum (hundreds). N = 3233 is the PRODUCT 53 · 61, and no amount of adding reaches a product: 138 + 231 can be at most ${p1+q2}, while 53 · 61 is ${Nmul}. the one exact additive identity is the other model, N = 2m (37 + 43 = 80). reaching 3233 is multiplication — and recovering 53 and 61 from it is the factoring wall of Section 34, not an addition.</div>`;
 }
 function problemStatementFig(){
   const p=53, q=61, Nn=p*q, b=n=>n.toString(2);   // p < q, the stable form of 3233
