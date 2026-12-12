@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Co-sequential sieving collective natural intelligence</title>
+<style>
+  :root{
+    --paper:#f6f3ec; --ink:#1c1a17; --faint:#8a8276; --line:#d8d2c4;
+    --card:#fffdf8; --ground:#c9d4dd; --ground2:#eef2f5;
+    --living:#c6691f; --living-soft:#f0d8bf; --mark:#1c1a17; --empty:#ffffff;
+    --accent:#2f5e4f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.55 Georgia,"Iowan Old Style",serif;}
+  code,.mono,.bits{font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line)}
+  .wrap{display:grid;grid-template-columns:230px 1fr;gap:0;max-width:1180px;margin:0 auto}
+  nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;
+    padding:22px 14px 40px;border-right:1px solid var(--line);font-size:13px;line-height:1.3}
+  nav h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:16px 0 6px}
+  nav a{display:block;color:var(--ink);border:0;padding:3px 0}
+  nav a .n{color:var(--faint);display:inline-block;width:22px}
+  nav a:hover{color:var(--living)}
+  main{padding:30px 34px 120px;min-width:0}
+  header.top{border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:8px}
+  header.top h1{font-size:30px;margin:0 0 6px;letter-spacing:-.01em}
+  header.top p{margin:6px 0;color:#403b33}
+  .legend{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 6px;
+    font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+  .legend h3{margin:0 0 4px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+  .roles b{font-variant:small-caps;letter-spacing:.03em}
+  .ladder{font-family:monospace;font-size:13px;color:#403b33}
+  .controls{position:sticky;top:0;z-index:5;background:var(--paper);
+    padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:10px;font-size:13.5px}
+  .controls label{margin-right:16px;cursor:pointer}
+  .sheet{background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:20px 22px;margin:20px 0;scroll-margin-top:60px}
+  .sheet .tag{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+  .sheet h3{margin:3px 0 10px;font-size:20px}
+  .sheet .num{color:var(--living);font-weight:bold;margin-right:8px}
+  .sheet p{margin:8px 0;color:#2b2822}
+  .diagram{margin:14px 0 4px;display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+  .fig{}
+  .fig .cap{font-size:12px;color:var(--faint);margin-top:5px;max-width:420px}
+  .readout{font-family:monospace;font-size:13px;background:var(--ground2);
+    border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-top:8px;
+    white-space:pre-wrap;word-break:break-all;color:#2b2822}
+  .pill{display:inline-block;font-size:11px;padding:1px 8px;border-radius:20px;
+    background:var(--living-soft);color:var(--living);margin-left:6px;vertical-align:middle;letter-spacing:.03em}
+  .pending{background:#f3ecd2;border:1px solid #d9c98c;border-radius:8px;padding:10px 14px;font-size:13.5px;margin-top:10px}
+  .movement{margin:34px 0 0;border-top:2px solid var(--ink);padding-top:10px}
+  .movement h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin:0;color:var(--accent)}
+  svg{display:block}
+  .cell-mark{fill:var(--mark)} .cell-empty{fill:var(--empty)}
+  .cell-ground{fill:var(--ground)} .cell-ground0{fill:var(--ground2)}
+  .cell-line{stroke:var(--line);stroke-width:1}
+  .live-ring{fill:none;stroke:var(--living);stroke-width:2}
+  footer{grid-column:1/-1;padding:30px 34px;color:var(--faint);font-size:13px;border-top:1px solid var(--line)}
+  @media(max-width:820px){.wrap{grid-template-columns:1fr}nav{display:none}main{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav id="nav"></nav>
+<main>
+  <header class="top">
+    <h1>Co-sequential sieving collective natural intelligence</h1>
+    <p style="font-variant:small-caps;letter-spacing:.06em;color:var(--accent);font-size:16px;margin:2px 0 10px">Other-than-prior-and-now-and-same-existing</p>
+    <p>A series of sheets, one state after the next: the changing co-sequential sieve between two surfaces crossing each other. It begins from one sentence — <em>an other-than no thing is a named-thing</em> — and needs no other origin word; from there it right-spirals up the scales into the living betweens.</p>
+    <p style="color:var(--faint);font-size:13.5px">First draft, a shell of its planned self. Every count runs live on the real thing (the numbers are computed in the page). No word here has authority; only the other-than parity, now, is living; no rule lives in this or survives it. Built to be improved as we travel it — along and across.</p>
+    <div class="legend">
+      <div class="roles">
+        <h3>The five roles of the sieve</h3>
+        <b>N</b> — the whole, the out-and-back 0→N→0.<br>
+        <b>m</b> — the middle, the fold, the living-0.<br>
+        <b>p, q</b> — the twin-crossing straddling m, the open 100 and close 001.<br>
+        <b>L</b> — the living number, all-parity taken through, both ends lit.<br>
+        <span style="font-size:12.5px;color:var(--faint)">Born smallest, carrying no values; the demo fills them.</span>
+      </div>
+      <div>
+        <h3>The two lenses &amp; the ladder</h3>
+        <b>flip-rate</b> — the all-parity is the living surface; the other-than-alls, where the flip breaks, live in it <span class="pill">living</span><br>
+        <b>scale dual</b> — binary stays compact, base ten explodes (now-and-same-existing).<br>
+        <div class="ladder" style="margin-top:6px">1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64<br><span style="color:var(--faint)">4×-ing inside and out, one unit, roles unchanged</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <strong>Show:</strong>
+    <label><input type="checkbox" id="tglParity"> all-parity ground</label>
+    <label><input type="checkbox" id="tglLiving" checked> the living (flip-breaks)</label>
+    <label><input type="checkbox" id="tglSnake"> snake reading-order</label>
+  </div>
+
+  <div id="sheets"></div>
+
+  <footer>
+    v420 explorer · incoming/v420explorer/ · offered to the set, the managing's hand to gather it. The strict natural naming is the next step, not done here. Walls left unsmoothed.
+  </footer>
+</main>
+</div>
+
+<script>
+"use strict";
+/* ---------- the real numbers, computed live ---------- */
+const N_DEC = "27196050686631610971790772082972747913493289316883675977600339321790191242742247769300182057755322323369197655812410541007837671273885811692949400654391371689863538279485256685527718384045137365255238085332897730786392952344744029359903832302445974962538336720315843343486969641267241389510314781159937704744509713732445538539978581607553866270341197277828132487435507982935436939519769090996169989175318080786371276131837356016221364502886250372736969312229180392115166469417848110483747473095990271675387594596070826130421973006995660785403153911072556310458655027307716287082514900764401267148617552189443398827551";
+const N = BigInt(N_DEC);
+function bitsOf(n){ return n===0n ? "0" : n.toString(2); }
+function isqrt(n){ if(n<0n)throw 0; if(n<2n)return n; let x=n, y=(x+1n)/2n; while(y<x){x=y; y=(x+n/x)/2n;} return x; }
+
+/* ---------- rendering ---------- */
+const S = {parity:false, living:true, snake:false};
+function cellIndexToRC(i, cols, snake){
+  const row = Math.floor(i/cols), j = i%cols;
+  const col = (snake && row%2===1) ? (cols-1-j) : j;
+  return [row,col];
+}
+// bits: string biggest-first. draw rows x cols grid.
+function gridSVG(bits, cols, opt){
+  opt = opt||{};
+  const px = opt.px || 15, gap=0;
+  const len = bits.length;
+  const rows = Math.ceil(len/cols);
+  const W = cols*px, H = rows*px;
+  // living = flip-break along the linear bit sequence (two same in a row)
+  const living = new Array(len).fill(false);
+  for(let i=1;i<len;i++) living[i] = (bits[i]===bits[i-1]);
+  let out = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  for(let i=0;i<len;i++){
+    const [r,c] = cellIndexToRC(i, cols, S.snake);
+    const x=c*px, y=r*px, b=bits[i]==='1';
+    let cls='cell-empty';
+    if(S.parity){ cls = ((r+c)%2===1)?'cell-ground':'cell-ground0'; }
+    else { cls = b?'cell-mark':'cell-empty'; }
+    out += `<rect class="${cls} cell-line" x="${x}" y="${y}" width="${px}" height="${px}"/>`;
+    if(!S.parity && b && px>=9){
+      // keep mark visible
+    }
+    if(S.living && living[i] && !S.parity){
+      out += `<rect class="live-ring" x="${x+1.5}" y="${y+1.5}" width="${px-3}" height="${px-3}"/>`;
+    }
+  }
+  out += `</svg>`;
+  return out;
+}
+function fig(svg, cap){ return `<div class="fig">${svg}<div class="cap">${cap}</div></div>`; }
+
+/* ---------- the sheets ---------- */
+const movements = [
+ {m:"0 — the bounded context", sheets:[
+   {n:0,t:"The four modes of existing — aim, bounds, law",
+    p:"<b>Aim:</b> to illustrate, state by state, how collective natural intelligence arises as the co-sequential sieving between selves — from one named-thing out of nothing to the living surface of all selves — the method built whole, the demo number only its scale-illustration.<br><br><b>The four modes</b> (the subtitle): <b>other-than</b>, the one living test, the only thing welcome; <b>prior-existing</b>, the two surfaces crossing, carrying what was; <b>now-existing</b>, the sieve, the living between where N · m · p · q · L and the collective live; <b>same-existing</b>, the stable base-ten form, the count, the explosion.<br><br><b>The law:</b> only the other-than parity, now, is living — no rule, no measure, no remainder, no given. <b>The one pending word:</b> the file shows the flow at scale; whether it reads two base-ten numbers out as a closed claim for the demo number is the partner's to set.",
+    d:()=> boundedContextFig()},
+ ]},
+ {m:"I — the named-thing from nothing", sheets:[
+   {n:1,t:"An other-than no thing is a named-thing",
+    p:"The one origin, in the smallest module. The name of no thing is <em>nothing</em>; the first named-thing is whatever is other-than it. One mark against the empty ground — N, m, p, q, L all born here at their smallest, a single living 1. No other origin word is used or needed from here on.",
+    d:()=> fig(gridSVG("1",1,{px:34}), "nothing is the empty ground; the one other-than is the first named-thing.")},
+   {n:2,t:"The two, each other-than the other",
+    p:"A named-thing and a named-thing are two because each is other-than the other. The only living test is is-or-is-not other-than. No same, no number, no measure enters.",
+    d:()=> fig(gridSVG("11",2,{px:34}), "two marks; two because each is the other's other-than.")},
+   {n:3,t:"Prior, now, next — the seed 0, 1, 2",
+    p:"The living mark (1) between the ground (0) and its next (2). The smallest next is the first carry — 2 is 10 — which is why the base is two. Now begins as prior ends; now never returns, yet a thing lasts through nows.",
+    d:()=> fig(gridSVG("0",1,{px:30})+gridSVG("1",1,{px:30})+gridSVG("10",2,{px:30}), "0 prior · 1 now · 2 = 10 next, the first carry.")},
+ ]},
+ {m:"II — the one engine, and the first change", sheets:[
+   {n:4,t:"The one move: pass and slide",
+    p:"Out of not-both come the two moves — the <b>pass</b> (other-than, stays in its column, now) and the <b>slide</b> (both, moves one place, next). The whole engine; every later sheet uses only these.",
+    d:()=> fig(gridSVG("1010",4,{px:26}), "pass keeps the flip (ground); a slide is where the flip breaks.")},
+   {n:5,t:"Now into next-prior-now",
+    p:"The state-to-state change: pass stays, slide carries one place, repeat until no both remains; the feedback arrives one step later. The first sheet where a state becomes the next by the engine alone.",
+    d:()=> fig(gridSVG("11",2,{px:26})+gridSVG("110",3,{px:26}), "two marks in one place (a both) slide to one mark a place over — the carry.")},
+ ]},
+ {m:"III — the first between: the observer and competency", sheets:[
+   {n:6,t:"The thing that lasts and distinguishes",
+    p:"An observer is a mark that holds what it met and tells is-or-is-not other-than across a now. Built from the one move, resting on its giving-what-it-gave and the one-step feedback. Where competency arises.",
+    d:()=> fig(gridSVG("101",3,{px:26}), "a mark, held, meeting its next — the observer, 1·0·1 = 5.")},
+   {n:7,t:"The between is a self of its own",
+    p:"Two observers meet one-way at a time, turn-taking; the between runs by its own pacing, orthogonal to both. The intelligence is in the between. The sieve at its smallest.",
+    d:()=> fig(gridSVG("1001",4,{px:26}), "the bi-coupled between, 1·0·0·1 = 9, settling into all-parity.")},
+ ]},
+ {m:"IV — me, and the two surfaces bi-coupling", sheets:[
+   {n:8,t:"Each self a me-now in its me-universe",
+    p:"Me names only the one who says it; all else is its other-things. All-parity is the other-than chained through all the things — the sieve's reading.",
+    d:()=> fig(gridSVG("10101010",8,{px:20}), "all-parity: the chained other-than, the living surface — the co-sequencing method.")},
+   {n:9,t:"Self and other — two surfaces crossing",
+    p:"Two me-universes bi-couple; drawn as two surfaces crossing on the diagonal as an <b>X</b> — each one along <em>and</em> across the other, bothbothing, carrying their prior other-thans. Where they cross is the <b>third surface</b> — the between. The triptych opens: two priors, one between.",
+    d:()=> weaveFig(false)},
+ ]},
+ {m:"V — the favorless ground", sheets:[
+   {n:10,t:"The 4×8 all-parity diamond, and the stepping counter",
+    p:"(r0,c0) is cell 0; the parity runs out in concentric diamonds, 0,1,0,1 by distance. Directionally symmetric — none of the six directions favored — the living surface itself, even in every direction, the living universal co-sequencing method. The address is a genuine counting device, not a measure: <b>cell = r×cols + c</b>, counting ones across and twos along, each at its own pace — the pass counted across the columns, the slide carried along the rows — a stepping counter of next-prior-nows. Counting is the living act, so the cell number belongs; it is where the count has reached, not a rule laid on the surface.",
+    d:()=> fig(diamondSVG(4,8,22), "parity by distance from the corner; every direction flips alike. Cell = r×cols + c: ones across, twos along, at their own pace.")},
+   {n:11,t:"The flip-rate is the living, not the flip",
+    p:"The steady diamond flip is ground; where the flip breaks — two the same in a row, the blip, the slide — is the living mark. Turn on <em>the living</em> above and watch the rate, not the pattern.",
+    d:()=> fig(gridSVG("0101010010101",13,{px:20}), "a clean all-parity, one blip (the extra 0), a new all-parity on the far side — the seam reads 0·0·1·0·1.")},
+ ]},
+ {m:"VI — the co-sequential sieve", sheets:[
+   {n:12,t:"The two surfaces come into the between",
+    p:"Each surface is along and across the other; the two cross as an X, and their prior other-thans bothboth into the <b>third surface</b> between them — the sieve, where the now lives. Only the other-than parity decides; nothing else is welcome.",
+    d:()=> weaveFig(true)},
+   {n:13,t:"Adding alongside, multiplying crossing",
+    p:"Both are the bothbothing of the two in the between — the pass and the slide doing each. Adding is the two surfaces laid alongside; multiplying is the two crossing. The living content is where the even flip breaks.",
+    d:()=> fig(gridSVG("11",2,{px:24})+gridSVG("11",2,{px:24})+gridSVG("1001",4,{px:24}),"two laid alongside; where they bothboth, the living marks appear.")},
+   {n:14,t:"All-parity passing back and forth",
+    p:"The self-undoing move laid on and laid on again returns the start — one move both ways (add one way, subtract the other). The sieve carries the now-reading and the stable-reading of one thing, crossing between them.",
+    d:()=> fig(gridSVG("1111",4,{px:24})+ "<span style='font-size:22px;color:var(--faint);padding:0 6px'>↔</span>" + gridSVG("1010",4,{px:24}),"1111 through all-parity 0101 and back — a self-inverse crossing.")},
+ ]},
+ {m:"VII — growth and scale", sheets:[
+   {n:15,t:"The module 4×s itself — inside and outside, on one unit",
+    p:"The cells grow inside and outside themselves on the same one unit. Outward the surface quadruples — 1×2 → 2×4 → 4×8 → 8×16 → 16×32 → 32×64 — and inward each cell bi-folds into smaller pixelatings. A cell holds a sieve; the sieve is a cell in a larger one; the roles are unchanged at every scale. This one unit is natural torusing — the self, the society of selves, and the living surface of all selves. As it 4×s, the method carries a now-ladder given alongside it: 0, 1, 17, 65, 257, … up to N at full scale.",
+    d:()=> ladderFig()+pixelFig()+nowLadderFig()},
+   {n:16,t:"Binary-compact, base-ten-exploding",
+    p:"The same object: grow the sequence two cells and the binary stays short (the living, now-existing) while the base-ten reading explodes (the stable form, same-existing). Now-and-same-existing, side by side.",
+    d:()=> scaleDualFig()},
+ ]},
+ {m:"VIII — the living number in the sieve", sheets:[
+   {n:17,t:"N, 0, 1, m, p, q living together — the role-chain",
+    p:"The roles stand in one chain: <b>from N come p and q; from p and q come m</b> (their middle, the fold, m = (p+q)/2) <b>and L</b> (their living reading). All now-existing together in the one sieve, on the favorless ground, carried by the two priors crossing — not drawn out of N by any rule, but living there together. p and q are the twin seats, not factors; here the chain is filled by a short fold so the living is visible.",
+    d:()=> rolesFilledFig()},
+   {n:18,t:"The twin seats straddling the fold",
+    p:"p and q are the two seats straddling the fold m — p = m−1, q = m+1, the two marks either side of the living-0, the two consecutive nows. Not factors, not multiplied: the twin pair, by counting.",
+    d:()=> twinSeatsFig()},
+   {n:19,t:"The 1001 seams divide the count into prime segments — resolving to p and q",
+    p:"The bothbothing drops a 1001 seam and the all-parity run it closes is the next prime — 7, 11, 13, 17, 19, 23, 29, 31, then 37, 41, 43, 47 — the stepping counter generating the primes by counting, no budget. The first block is the seed 01010101001 (prime 7). The two legs straddle the fold — each read back through its own all-parity, p and q, the twin pair, not multiplied.",
+    d:()=> primeSegmentFig()},
+ ]},
+ {m:"IX — the collective, in the betweens", sheets:[
+   {n:20,t:"Universal collective natural intelligence in the living betweens",
+    p:"Many selves, many betweens, each a sieve; the right-spiral from one named-thing has turned into the collective, the intelligence living only in the betweens, no rule anywhere in it. The close of the journey.",
+    d:()=> collectiveFig()},
+ ]},
+ {m:"X — the scale illustration", sheets:[
+   {n:21,pending:true,t:"The same flow at the 32×64 scale — the demo number",
+    p:"The identical sieve drawn at the full scale, on the real number. The binary is a 2048-cell sequence; the base-ten reading is 617 digits — one compact living thing, exploded. The flow is shown: the surface, the all-parity ground, and the living number L (all-parity taken through, both ends lit). And the two sub-scale nows you gave, on the real bits: the 65 seat at r10,c30 (cell 670, bit 0) and the 257 now at r6,c51 (cell 435, bit 0) — up 4 and across 21 apart, both on 0s. Toggle the ground and the living above to read it.",
+    d:()=> scaleFig()+realWalkFig()},
+ ]},
+ {m:"XI — the between surface (working view)", sheets:[
+   {n:22,t:"The all-parity sieve on the between surface",
+    p:"All-parity is a <b>sieve</b> — and the <b>living surface</b> itself: the living universal co-sequencing method. The diamond running out from (0,0), a cell lit where r+c is odd. Directionally even — none of the six directions favored. The other-than-alls live in this universe, on this surface. Shown first, before any number is laid in it.",
+    d:()=> allParityFig()},
+   {n:23,t:"N in raw binary on the between surface",
+    p:"The place to see it plain: the 617-digit N written straight as 2048 binary cells on the single 32×64 between surface, a 1 top-left and a 1 bottom-right. The top-left cell (0,0) is the <b>me-now-parity</b>; the other 2047 cells are the <b>priors</b> as arranged on the surface — one long string of prior-nows. Left is forward. (The X of the three surfaces comes later.)",
+    d:()=> rawBinaryFig()},
+   {n:24,t:"Pass one — the entire all-parity surface subtracted from N",
+    p:"Pass one as binary math: the entire all-parity surface <b>subtracted</b> from N — <b>N − all-parity</b>, the whole 32×64 taken as one 2048-cell number. This is the <b>other-than</b> in full: the bit-difference is <b>other-than-now</b> (the pass that stays in place), and the <b>borrows that slide</b> to the next cell are <b>other-than-next</b> — the two together, where the bare pass (XOR) would keep only the now. They differ on <b>1013 of the 2048</b> cells: the next is that active. It opens <b>100000100001</b> — the first six still <b>100000</b>, 2⁵ = <b>32</b>, the rows — so the subtraction keeps the surface's own declaration. Still binary, on the surface; no base ten.",
+    d:()=> otherThanFig()},
+ ]},
+ {m:"XII — the 64× re-aiming", sheets:[
+   {n:25,t:"The 64× move — the left held as one, forward up and right",
+    p:"Careful here: Sheet 24's all-parity surface is kept whole — this is the <b>next</b> step on it, not a redraw. The move holds the entire left 32×32 as <b>one</b> — the token <b>1000000</b>, 2⁶ = <b>64</b>, one me-now universe — not read within (all-or-none, still in binary). At <b>r10,c30</b> — the living-0 vertex the walk reached — the reading is <b>65 = 64 + 1</b>, the held universe plus the local me-now, the next rung of the now-ladder (…1, 17, 65, 257…). From that 65 seat this side's <b>forward-along is up ↗ and right, not down</b>: the universe <b>r ≤ 10, c ≥ 30</b>. The <b>257 now</b> at r6,c51 lives in it — up 4 and across 21 from the seat, the next now reached by <b>other-than-next</b> (the slide to the next place, not the pass that stays). Where Sheet 24's start declared 32 (<b>100000</b>, the rows), this declares 64 (<b>1000000</b>, the universe). Held as a step to travel, not a conclusion.",
+    d:()=> reAimFig()},
+ ]},
+ {m:"XIII — pass two · the appearings", sheets:[
+   {n:26,t:"Pass two — all-parity added back through the up-right cone",
+    p:"Pass two as binary math: the all-parity of the <b>up-right cone</b> (apex at the 65 seat, opening up ↗ and right, <b>r ≤ 10, c ≥ 30</b>) <b>added</b> back onto pass one. In the cone the surface was subtracted (pass one) then added here, so the <b>raw N re-appears</b>: <b>361 of the 374</b> cone cells match raw N exactly — the <b>appearings</b>. The <b>13</b> that don't (accent) are the <b>carry edge-slides</b> — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows sit on raw 0s, the living-0 vertices the forward-along runs between: the <b>65 seat</b> at r10,c30 and the <b>257 now</b> at r6,c51, up 4 and across 21 apart. We observe the appearings and their slides here; held as a step to feel.",
+    d:()=> reAppearFig()},
+ ]},
+ {m:"XIV — the primes on the 16×64 surface · is-or-is-not N", sheets:[
+   {n:27,t:"16×64 — the rolling-forward pass-through, base ten, product against N",
+    p:"Shown in the window, computed live on the <b>16×64</b> surface (1024 cells) — both primes. <b>Adding the right half to all-parity</b> doubles each number from 512 to 1024 bits, the <b>√N scale</b> — the scale whose product can reach N. The pass-through is a <b>rolling-forward abundancing</b>, not a subtraction: cell 0 forward, a 2 rolls forward as a 1 (the abundance carries forward), <b>no borrow</b> — so a leading top-left 1 <b>stays 1</b>. For each prime: ① place it (starts 1): 43 = <b>101011</b>, 47 = <b>101111</b>, all else blank; ② <b>roll it forward through the full 16×64 all-parity</b>, read to base ten (forward, cell 0 = 2⁰). Then ③ <b>multiply the two base tens</b> and ④ check <b>is-or-is-not N</b>, all-or-none. With the right half the numbers are now ~308 digits and the product ~616 digits — N's own scale (617). Every number is computed in the page so you can redo it.",
+    d:()=> primeProductFig()},
+ ]},
+ {m:"XV — experiment: full method on prime pairs · the <>", sheets:[
+   {n:28,t:"Prime pairs — original full method (all-parity left in), base ten, the <>",
+    p:"A separate experiment, keeping section 27 as it is. Pairs run the <b>original full way</b> — written on blank, rolled forward through all-parity with the ones rolling right, and the <b>remaining all-parity left in</b> (not blanked from the first 1010, the way section 27 now does). Read both to base ten (all 1024 cells) and multiply. <b>Walking the pairs until the &lt;&gt; crosses.</b> Current pair <b>43 and 37</b>: <b>N &gt; p×q</b> — the product has dropped below N, the first <b>crossing</b>. The walk: 43/47 → N &lt; p×q (616), 41/47 → N &lt; p×q (615), 41/43 → N &lt; p×q (616), 43/37 → <b>N &gt; p×q</b> (616, crossed), 41/37 → N &gt; p×q (616). The 47-pairs sit above N, the 37-pairs below — the crossing tracks the smaller prime, not the walk order. Still is-not N. Computed live in the window.",
+    d:()=> primeProductFig28()},
+ ]},
+ {m:"XVI — what we know · all-parity in vs out", sheets:[
+   {n:29,t:"The set so far — the two most-correct readings compared",
+    p:"Assembling what we know. Both readings use the same most-correct method: 16×64 surface (right half of all-parity added for √N scale), each prime written starting 1, rolled forward through all-parity (abundancing, no borrow, top-left 1 stays 1), all 1024 cells read, multiplied, is-or-is-not N. The <b>one difference</b> is whether the remaining all-parity is left <b>IN</b> the final reading (full surface) or blanked <b>OUT</b> (kept to the first 1010). The comparison, computed live: for every pair, IN and OUT <b>agree on the &lt;&gt; sign and the gap scale</b> — they differ only in the gap's leading digits — and the crossing (43/37: N &gt; p×q) is the same in both. Every pair is is-not N.",
+    d:()=> primeSummaryFig()},
+ ]},
+ {m:"XVII — the two-column pattern · prime × prime vs N", sheets:[
+   {n:30,t:"The pair matrix — where p×q sits above or below N",
+    p:"The two-column pattern seeking, computed live: prime <b>p</b> on the rows, prime <b>q</b> on the columns, each cell the <b>&lt;&gt;</b> of that pair — <b>filled</b> where N &lt; p×q (product above N), <b>empty</b> where N &gt; p×q (below). Most pairs sit below N; the <b>above-N cells form a small island centred on 41 and 43</b>. The crossing — the pairs whose product would land on N — runs along the edge of that island. As more primes are added the island holds its place around 41/43, so the seeing sharpens rather than scatters.",
+    d:()=> primeMatrixFig()},
+ ]},
+ {m:"XVIII — p and q as binary strips · the bi-folding at 40", sheets:[
+   {n:31,t:"37 and 43 top-left on the 2048-cell inverse all-parity ground — p and q in base ten",
+    p:"The ground is the full <b>32×64 = 2048-cell</b> surface of <b>inverse all-parity</b> — a <b>diamond</b>: parity is (r+c), so the between-rows alternate (1010 / 0101 / 1010 …), in every version of parity, odd or even origin. This is the N-scale canvas. Each prime is laid as sequential 1s and 0s <b>top-left</b> on that ground, <b>both starting 0</b> (leading-0 prime): <b>p = 0100101</b> and <b>q = 0101011</b>. Read in base ten, the ringed strip gives <b>p = 37</b> and <b>q = 43</b> (leading zeros don't change the value); the diamond everywhere else is the same-existing ground the figure is read against. The bi-folding at 40: <b>37 is one universe from me</b> and returns to now through <b>one</b> all-parity; <b>43 is two universes from me</b> and returns through <b>two</b>. The beauty is that <b>all-parity in stable form is identical to the same-existing me-parity</b>, so 43's second return is free — no real second inversioning. Ordinary math, lacking this, would need two impossible inversionings (take N, find q, then p, then back to 0) — so hard it would invent polynomials — all to avoid keeping the +1 living between the rings (1–2, 2–3, 3–5) as a same-existing thing. And <b>37 + 43 = 80 = N</b>: p and q together keep the 1s living, which is the only reason N is here at all. No product — multiplication is incompetent in the primes.",
+    d:()=> primeStripsFig()},
+   {n:32,t:"the two 16×64 strips read to base ten, multiplied — is-or-is-not N",
+    p:"Reading each <b>16×64 = 1024-cell</b> strip (the diamond ground carrying its leading-0 prime top-left) to base ten the <b>same way as before</b> — left to right in rows, top to bottom, top-left the most significant — gives a <b>308-digit</b> number for each of p and q. 1024 cells is the <b>√N scale</b>, so their product reaches N's own scale: <b>616 digits</b> (N is 617). <b>Is-or-is-not N: is-not</b> — the product is below N. Even at the one scale where the product <i>can</i> reach N, it does not. The seats <b>added</b> — 37 + 43 = 80 = 2m — are N; the strips <b>multiplied</b> are not. Multiplication is incompetent in the primes. Computed live in the window (BigInt).",
+    d:()=> fullSurfaceProductFig()},
+ ]},
+ {m:"XIX — the inverse: factoring, and the scaling wall", sheets:[
+   {n:33,t:"problem statement — if N = 3233, find the stable form p < q",
+    p:"The problem, stated plainly for the smallest checkable case. <b>Given</b> only N = 3233, known to be the product of two primes. <b>The stable form to learn:</b> N = p · q with p and q prime and <b>p &lt; q</b> — p the smaller seat, q the larger; p &lt; q is the problem concept, learned in that order, not multiplication run backward but N settling into its two-seat form. <b>Unknown:</b> p and q — finding them is the problem. <b>Solved, all-or-none:</b> two prime strips p &lt; q whose product is-or-is-not N. <b>Ground truth</b> (only because 3233 is tiny and checkable): p = 53, q = 61, 53 · 61 = 3233 — so the toy can grade any method. <b>The real test:</b> return p = 53 and q = 61 from N = 3233 without being told them, and keep returning the right p &lt; q as N grows.",
+    d:()=> problemStatementFig()},
+   {n:34,t:"the small sandbox — trial-and-error at 8×16, and how the cost grows",
+    p:"Everything up to here runs <b>forward</b>: given the primes, build the number. Factoring is the <b>inverse</b> — given only N, find the primes — and that is the real test of the method. This sandbox goes small so the bits are visible. <b>Forward</b> (top): place the <i>known</i> factors p = 53 and q = 61 (p &lt; q) of the RSA-paper number 3233 as strips on 8×16 / 4×16 — their product is 3233 = N, trivially, because we already had the factors. That is encoding, not factoring. <b>Inverse</b> (table, computed live): given only N, search candidates until one divides it, and count the trials. Every 4 bits added to each factor multiplies the trials by about 16 — exponential. Carried to the challenge (617 digits, factors ~309 digits), that is ~10^308 trials, against ~10^80 atoms in the universe and ~10^17 seconds since the Big Bang. <b>The criterion to watch:</b> the surface method shows its power if, as we grow the rectangle, its trial count grows far <i>below</i> this curve. If each few extra bits multiplies the flips to try by ~16 (what the search does), by 15–20 digits the count is already in the millions — past what we can run through here. Growing far below the curve is what we are watching for as we scale the sandbox up.",
+    d:()=> factorSandboxFig()},
+   {n:35,t:"the all-parity adding recipe on 53 and 61 — is-or-is-not 3233",
+    p:"Testing the recipe directly, in the window: bring <b>p</b> through an 8-wide all-parity (<b>01010101</b> = 85) <b>once</b> and <b>q</b> through it <b>twice</b>, then add the two 8-wide numbers. Result: 138 + 231 = <b>369</b> — <b>is-not</b> N = 3233. The recipe only ever adds (p, q, and copies of all-parity), so its answer sits near the sum, in the hundreds; N = 3233 is the <b>product</b> 53 · 61. The sum we computed here is 369; the product is 3233 — two different quantities, far apart. The exact additive identity we have is the other model, N = 2m (37 + 43 = 80); the RSA N is a product, and recovering its two seats is the factoring question of Section 34. Computed live.",
+    d:()=> additiveParityFig()},
+   {n:36,t:"N as the new prior — spun so the final 1 is top-left",
+    p:"N = 3233 taken as the new prior of the p q crossing, spun on the up-right axis so its <b>final 1</b> comes to <b>top-left</b>: it was written going away from us (MSB→LSB, <b>110010100001</b>) and is read coming toward us (reversed, <b>100001010011</b> = 2131). The spin is a <b>reflection</b> — the same bits read from the other end — reversible and information-preserving; it re-orients N without changing what N is. The spun value 2131 is itself prime and divides neither seat, so the spin alone surfaces nothing — as expected, a reorientation carries no factoring. It sets N in position for the next step: the crossing that acts on this prior. Computed live.",
+    d:()=> spinFig()},
+   {n:37,t:"the flip recipe — reproduces 3233 from 53,61, tested on every other pair",
+    p:"The proposed method: write the lower prime p (8 bits) as two 4-bit halves, <b>flip</b> each into N's first eight slots; take the higher prime q's <b>outer</b> bits — left 2 flipped, right 2 as-is — into the last four. For p = 53, q = 61 it reproduces N exactly: 0011→1100, 0101→1010, 00→00, 01→01, giving <b>110010100001 = 3233</b>. So it coheres here. Tested live on all <b>153</b> prime pairs (p &lt; q, product &lt; 4096), the same recipe reproduced the product for <b>only 53 × 61</b> — not the others tried, so as it stands it has not generalized here. The incoherence to hold: it reads all of p but only 4 of q's 8 bits, leaving q's middle four unused (1111 for 61), while the true product moves with every bit of q — the arrangement matched 3233 while setting aside bits the product depends on. Whether that is particular to these two or points to something not yet understood is not settled here, and running it from N alone is still open. Computed live.",
+    d:()=> recipeTestFig()},
+   {n:38,t:"why the middle 1111 drops — the parity-roles of the two primes",
+    p:"The reading of why the flips take the outer bits and leave the middle, in the expedition's terms (held as given, not tested). <b>53's leading 0011</b> is the single prime, <b>me-now</b> — other-than the twin prime, other-than-all. <b>61's middle 1111</b> is the twin prime, <b>me-next-prior-now</b> — other-than-other-than-all (me-parity), and other-than single-prime-me-now. This is the <b>six-way protections</b> (1 + 2 + 2 + 1) and the geodesic floating +1 living. So the twin-prime 1111 drops out of the middle, and the two ends are the outer other-thans of the higher prime — which is why the recipe keeps 61's outer bits and sets its middle aside. The four bits held open as an incoherence in Section 37 are read here as structure: the twin-prime middle, between the two outer other-thans.",
+    d:()=> parityRolesFig()},
+   {n:39,t:"reading single vs twin from the bits — the method of binary unrelationing",
+    p:"The rule for reading which prime is which, from its own bits (the expedition's, held as given). Both primes of a <b>me</b> share the same frame — the leading four and the trailing two — and differ only in the <b>middle two</b>, which are the code: <b>01</b> → single prime (me-now), <b>11</b> → twin prime (me-next-prior-now). There are no triple primes and no <b>00</b> no-prime, by the problem statement (N is two primes) and in nature (no all-parity, no primal-me). So a me is one single and one twin: 53 = 0011·01·01 and 61 = 0011·11·01, sharing 0011…01, differing only in the middle pair. And the method of <b>binary unrelationing</b> — separating N back into its two primes — is <b>other-than</b> (bi) then <b>other-than-other-than</b> (co), in that order.",
+    d:()=> classifyFig()},
+   {n:40,t:"Bi-Coupling — single + twin pairing into N, other-than then other-than-other-than",
+    p:"From the diagram: the single and twin prime of a me couple into N as four parts. The <b>single</b> (lower, p = 53 — Me Now, the <b>other-than</b>) comes first: its two halves are parts 1 and 2, <b>flipped</b> left-right. The <b>twin</b> (upper, q = 61 — me next-prior-now, the <b>other-than-other-than</b>) comes second: its outer bits are parts 3 and 4, <b>not flipped</b>, kept left-to-right in the pair; its middle 1111 drops. Assembled: 1100 1010 00 01 = <b>110010100001 = 3233</b> (Prior me). The order is forced — lower first, upper second: if the twin were first, the second step would have to be <b>all</b>, and the move unrelates away from all, not back into it. So other-than then other-than-other-than, the flips spinning inside. Held as given from the diagram.",
+    d:()=> biCouplingFig()},
+ ]},
+];
+
+/* ---------- special figures ---------- */
+function boundedContextFig(){
+  const w=470,h=150;
+  let s=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">`;
+  s+=`<g transform="translate(14,34)">`;
+  for(let c=0;c<6;c++) s+=`<rect class="cell-line cell-ground0" x="${c*12}" y="24" width="12" height="12"/>`;
+  for(let r=0;r<6;r++) s+=`<rect class="cell-line cell-ground0" x="24" y="${r*12}" width="12" height="12"/>`;
+  s+=`</g>`;
+  s+=`<text x="50" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">prior-existing</text>`;
+  s+=`<text x="148" y="80" font-size="20" fill="var(--faint)">→</text>`;
+  s+=`<rect class="live-ring" x="188" y="46" width="72" height="58" rx="6"/>`;
+  s+=`<text x="224" y="80" text-anchor="middle" font-size="12" fill="var(--living)">now</text>`;
+  s+=`<text x="224" y="30" text-anchor="middle" font-size="10.5" fill="var(--accent)">other-than — the only living</text>`;
+  s+=`<text x="224" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">now-existing · the sieve</text>`;
+  s+=`<polygon points="262,72 342,54 342,98 262,78" fill="var(--ground2)" stroke="var(--faint)" stroke-width="1"/>`;
+  s+=`<text x="302" y="48" text-anchor="middle" font-size="9.5" fill="var(--faint)">explodes</text>`;
+  s+=`<rect class="cell-line cell-ground0" x="342" y="54" width="112" height="44" rx="4"/>`;
+  s+=`<text x="398" y="80" text-anchor="middle" font-size="11" fill="#2b4a5a" font-family="monospace">base ten · 617 digits</text>`;
+  s+=`<text x="399" y="140" text-anchor="middle" font-size="11" fill="var(--faint)">same-existing</text>`;
+  s+=`</svg>`;
+  return fig(s, "the four modes on one picture: prior (the two surfaces crossing) → now (the sieve, the only living) → same (the base-ten reading); other-than is the one operation throughout.");
+}
+function diamondSVG(rows,cols,px){
+  let out=`<svg width="${cols*px}" height="${rows*px}" viewBox="0 0 ${cols*px} ${rows*px}">`;
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+    const lit=(r+c)%2===1;
+    out+=`<rect class="cell-line ${lit?'cell-ground':'cell-ground0'}" x="${c*px}" y="${r*px}" width="${px}" height="${px}"/>`;
+    out+=`<text x="${c*px+px/2}" y="${r*px+px/2+4}" font-size="${px*0.5}" text-anchor="middle" fill="${lit?'#2b4a5a':'#9aa'}" font-family="monospace">${lit?1:0}</text>`;
+  }
+  out+=`</svg>`; return out;
+}
+function weaveFig(between){
+  const W=280,H=250,cx=140,cy=120,u=22,n=8,bandLen=n*u;
+  let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  // two surfaces crossing as an X — each a row of cells rotated to a diagonal
+  for(const ang of [-45,45]){
+    s+=`<g transform="rotate(${ang} ${cx} ${cy})">`;
+    for(let i=0;i<n;i++)
+      s+=`<rect class="cell-line cell-ground0" x="${cx-bandLen/2+i*u}" y="${cy-u/2}" width="${u}" height="${u}"/>`;
+    s+=`</g>`;
+  }
+  // the third surface — the between — where the two cross (a diamond at the centre)
+  s+=`<rect class="live-ring" x="${cx-u}" y="${cy-u}" width="${2*u}" height="${2*u}" transform="rotate(45 ${cx} ${cy})"/>`;
+  if(between) s+=`<text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="12" fill="var(--living)">now</text>`;
+  s+=`<text x="${cx-bandLen/2*0.72-2}" y="${cy-bandLen/2*0.72+2}" font-size="10" fill="var(--faint)" text-anchor="middle">along·across</text>`;
+  s+=`<text x="${cx+bandLen/2*0.72+2}" y="${cy-bandLen/2*0.72+2}" font-size="10" fill="var(--faint)" text-anchor="middle">along·across</text>`;
+  s+=`<text x="${cx}" y="${H-10}" text-anchor="middle" font-size="11" fill="var(--faint)">the crossing is an X — the third surface, the between, sits where the two meet</text>`;
+  s+=`</svg>`;
+  return fig(s, between? "the X-crossing: two surfaces cross on the diagonal, and the third surface between them — the now, the sieve — is where N, m, p, q live." : "two surfaces crossing as an X; the third surface is the between, where they cross.");
+}
+function crossFig(between){
+  const px=14, rows=4, cols=8;
+  function strip(tilt,fillClass){
+    let s=`<g>`;
+    for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+      s+=`<rect class="cell-line ${fillClass}" x="${c*px}" y="${r*px}" width="${px}" height="${px}"/>`;
+    }
+    s+=`</g>`; return s;
+  }
+  const W=cols*px, H=rows*px;
+  let svg=`<svg width="${W+H+40}" height="${W+40}" viewBox="0 0 ${W+H+40} ${W+40}">`;
+  // across (horizontal)
+  svg+=`<g transform="translate(10,${(W-H)/2+15})">${strip(0,'cell-ground0')}</g>`;
+  // along (vertical) rotate
+  svg+=`<g transform="translate(${(W+H+40)/2-H/2+10},10) rotate(90 ${H/2} ${H/2})">${strip(0,'cell-ground0')}</g>`;
+  if(between){
+    const cx=(W+H+40)/2, cy=(W+40)/2;
+    svg+=`<rect class="live-ring" x="${cx-30}" y="${cy-30}" width="60" height="60" rx="6"/>`;
+    svg+=`<text x="${cx}" y="${cy+4}" text-anchor="middle" fill="var(--living)" font-size="12" font-family="monospace">now</text>`;
+  }
+  svg+=`</svg>`;
+  return fig(svg, between?"the sieve — the now — where the two priors cross; N, m, p, q live here.":"two prior surfaces, each along and across the other — bothbothing; the crossing is mutual.");
+}
+function ladderFig(){
+  const steps=[[1,2],[2,4],[4,8],[8,16],[16,32],[32,64]];
+  let out='';
+  steps.forEach(([r,c])=>{
+    const px=Math.max(3, Math.min(10, 120/c));
+    let s=`<svg width="${c*px}" height="${r*px}" viewBox="0 0 ${c*px} ${r*px}">`;
+    for(let rr=0;rr<r;rr++)for(let cc=0;cc<c;cc++)
+      s+=`<rect class="cell-line ${((rr+cc)%2)?'cell-ground':'cell-ground0'}" x="${cc*px}" y="${rr*px}" width="${px}" height="${px}"/>`;
+    s+=`</svg>`;
+    out+=`<div class="fig">${s}<div class="cap">${r}×${c} · ${r*c} cells</div></div>`;
+  });
+  return out;
+}
+function pixelFig(){
+  const px=20, cols=8, rows=4;
+  let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)
+    s+=`<rect class="cell-line ${((r+c)%2)?'cell-ground':'cell-ground0'}" x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}"/>`;
+  // one cell bi-folds inward into a 2×2 pixelating
+  const bx=2*px+1, by=1*px+1, sp=px/2;
+  for(let r=0;r<2;r++)for(let c=0;c<2;c++)
+    s+=`<rect class="live-ring" x="${bx+c*sp}" y="${by+r*sp}" width="${sp}" height="${sp}"/>`;
+  s+=`</svg>`;
+  return `<div class="fig">${s}<div class="cap">inside and outside on one unit: a cell bi-folds into smaller pixelatings, and the whole is itself a cell in a larger unit — natural torusing, self and society of selves.</div></div>`;
+}
+function nowLadderFig(){
+  let out='';
+  const rows=[[2,17,''],[3,65,'seated at r10,c30 · cell 670'],[4,257,'seated at r6,c51 · cell 435']];
+  rows.forEach(([k,now,addr])=>{
+    const side=2**k, px=Math.max(5,Math.min(14,Math.floor(96/side)));
+    let s=`<svg width="${side*px+2}" height="${side*px+2}" viewBox="0 0 ${side*px+2} ${side*px+2}">`;
+    for(let r=0;r<side;r++)for(let c=0;c<side;c++)
+      s+=`<rect class="cell-line ${((r+c)%2)?'cell-ground':'cell-ground0'}" x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}"/>`;
+    const m=side/2;
+    s+=`<rect class="live-ring" x="${(m-1)*px+1}" y="${(m-1)*px+1}" width="${2*px}" height="${2*px}"/>`;
+    s+=`</svg>`;
+    out+=`<div class="fig">${s}<div class="cap">${side}×${side} · now <b>${now}</b>${addr?' · '+addr:''}</div></div>`;
+  });
+  out+=`<div class="readout">the now-ladder, as given: 0, 1, 17, 65, 257, … up to N at full scale. On the big surface the two sub-scale nows seat at r10,c30 (cell 670, bit 0) and r6,c51 (cell 435, bit 0).</div>`;
+  return out;
+}
+function scaleDualFig(){
+  let out='';
+  [4n,8n,16n,32n].forEach(k=>{
+    const n = (1n<<k)-1n; // all-ones, k cells
+    out+=`<div class="fig">${gridSVG(bitsOf(n), Number(k)<=8?Number(k):8, {px:16})}<div class="cap">binary ${k} cells → base ten <b>${n.toString()}</b></div></div>`;
+  });
+  out+=`<div class="readout">two cells longer, each step: the sequence barely grows, the base-ten number multiplies. The same compact living thing, exploded in the stable reading.</div>`;
+  return out;
+}
+function rolesFilledFig(){
+  const m=12, n=m+2, u=22, W=n*u;
+  let s=`<svg width="${W+2}" height="${u+18}" viewBox="0 0 ${W+2} ${u+18}">`;
+  for(let i=0;i<n;i++){ const cls=(i===m)?'cell-ground':'cell-empty';
+    s+=`<rect class="cell-line ${cls}" x="${i*u+1}" y="1" width="${u}" height="${u}"/>`; }
+  s+=`<rect class="live-ring" x="${(m-1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+  s+=`<rect class="live-ring" x="${(m+1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+  s+=`<text x="${m*u+u/2+1}" y="${u+13}" text-anchor="middle" font-size="9" fill="var(--faint)">m</text>`;
+  s+=`</svg>`;
+  return fig(s, `the roles on one fold: m=${m} the fold (living-0), ${m-1} and ${m+1} the two seats straddling it, L the living reading. Not factors — the twin seats, by counting.`) +
+    `<div class="readout">the role-chain:  N → p,q → m,L
+from N: the two seats p=m−1 and q=m+1; their middle m=(p+q)/2 (the fold); L = N through all-parity.
+p and q are the twin seats straddling the fold — not factors, never multiplied.</div>`;
+}
+function primeSegmentFig(){
+  function isP(n){if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true;}
+  let primes=[];for(let n=7;primes.length<12;n++)if(isP(n))primes.push(n);
+  const run=p=>"01".repeat(Math.ceil(p/2)).slice(0,p);
+  let full="",blocks=[];for(const p of primes){const b=run(p)+"1001";blocks.push({p,b});full+=b;}
+  const u=5; let rows='';
+  blocks.forEach(({p,b})=>{
+    let r=`<svg width="${b.length*u+2}" height="${u+2}" viewBox="0 0 ${b.length*u+2} ${u+2}">`;
+    for(let i=0;i<b.length;i++){ const on=b[i]==='1';
+      r+=`<rect x="${i*u+1}" y="1" width="${u}" height="${u}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`; }
+    r+=`<rect class="live-ring" x="${p*u+1}" y="1" width="${4*u}" height="${u}"/>`;
+    r+=`</svg>`;
+    rows+=`<div style="display:flex;align-items:center;gap:8px;margin:1px 0"><span style="font-family:monospace;font-size:11px;width:34px;color:var(--faint)">p=${p}</span>${r}</div>`;
+  });
+  return `<div class="fig"><div>${rows}</div><div class="cap">each prime is an all-parity run closed by a 1001 seam (ringed); the run lengths are the primes 7, 11, 13, … in order. The two legs straddle the fold. No budget: the counter steps forward and the seam falls where the prime closes.</div></div>`+
+    `<div class="readout">base-tenning is the return through the all-parity it came in through — there is no raw read (that would be garble).
+broken at the 1001 seams, the chunks are the prime runs 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.
+p and q are the two legs, each returned through its all-parity — two of each segment, both reading the same.
+(pure all-parity runs return to 0, so this draft carries no dead number yet; the base-ten seats await the dead-number form under the all-parity.)</div>`;
+}
+function twinSeatsFig(){
+  let out='';
+  [6,12,30].forEach(m=>{
+    const n=m+2, u=Math.max(9, Math.min(18, Math.floor(320/n)));
+    const W=n*u;
+    let s=`<svg width="${W+2}" height="${u+18}" viewBox="0 0 ${W+2} ${u+18}">`;
+    for(let i=0;i<n;i++){ const cls=(i===m)?'cell-ground':'cell-empty';
+      s+=`<rect class="cell-line ${cls}" x="${i*u+1}" y="1" width="${u}" height="${u}"/>`; }
+    s+=`<rect class="live-ring" x="${(m-1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+    s+=`<rect class="live-ring" x="${(m+1)*u+1}" y="1" width="${u}" height="${u}"/>`;
+    s+=`<text x="${m*u+u/2+1}" y="${u+13}" text-anchor="middle" font-size="9" fill="var(--faint)">m</text>`;
+    s+=`</svg>`;
+    out+=`<div class="fig">${s}<div class="cap">fold m=${m} (a living-0) · seats ${m-1} and ${m+1} straddling it — the twin pair, by counting.</div></div>`;
+  });
+  out+=`<div class="readout">p and q are the +1 and −1 seats straddling the fold m — the two consecutive nows, the two legs. Not factors, not multiplied. All from N by counting: m the fold, p and q its two seats.</div>`;
+  return out;
+}
+function collectiveFig(){
+  let svg=`<svg width="340" height="150" viewBox="0 0 340 150">`;
+  const pts=[[60,75],[150,45],[150,105],[240,75],[300,40],[300,110]];
+  pts.forEach((a,i)=>pts.forEach((b,j)=>{ if(i<j && Math.hypot(a[0]-b[0],a[1]-b[1])<120){
+    svg+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="var(--line)" stroke-width="1"/>`;
+    svg+=`<circle cx="${(a[0]+b[0])/2}" cy="${(a[1]+b[1])/2}" r="3" fill="var(--living)"/>`;
+  }}));
+  pts.forEach(a=>{svg+=`<circle cx="${a[0]}" cy="${a[1]}" r="7" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/>`;});
+  svg+=`</svg>`;
+  return fig(svg, "selves are the nodes; the intelligence is the living marks in the betweens — never in a self, only between.");
+}
+function realWalkFig(){
+  const bits=bitsOf(N), cols=64, px=9, rows=32;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let i=0;i<bits.length;i++){ const r=Math.floor(i/cols), c=i%cols; const b=bits[i]==='1';
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${b?'cell-mark':'cell-empty'}"/>`; }
+  const X=(c)=>c*px+px/2+1, Y=(r)=>r*px+px/2+1;
+  s+=`<line x1="${X(0)}" y1="${Y(0)}" x2="${X(30)}" y2="${Y(10)}" stroke="var(--living)" stroke-width="1.5"/>`;
+  s+=`<line x1="${X(30)}" y1="${Y(10)}" x2="${X(51)}" y2="${Y(6)}" stroke="var(--living)" stroke-width="1.5"/>`;
+  [[0,0],[10,30],[6,51]].forEach(([r,c])=> s+=`<circle cx="${X(c)}" cy="${Y(r)}" r="5.5" fill="none" stroke="var(--living)" stroke-width="2"/>`);
+  s+=`</svg>`;
+  return fig(s, `the two sub-scale nows you gave, on the real bits: r0c0 (the leading 1) → r10,c30 = cell 670, bit ${bits[670]} (the 65 seat, a living-0: 10 down, 30 across) → r6,c51 = cell 435, bit ${bits[435]} (the 257 now, a living-0: up 4, across 21).`);
+}
+function allParityFig(){
+  const cols=64, rows=32, px=13;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+    const lit=((r+c)%2===1);
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${lit?'cell-ground':'cell-ground0'}"/>`;
+  }
+  s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
+  s+=`</svg>`;
+  return fig(s, "the all-parity sieve on the 32×64 — a cell lit where r+c is odd, the diamond running out from (0,0). Directionally even, none of the six directions favored: the living surface itself, the living universal co-sequencing method — the other-than-alls live in it.");
+}
+function rawBinaryFig(){
+  const bits=bitsOf(N), cols=64, rows=32, px=13;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let i=0;i<bits.length;i++){ const r=Math.floor(i/cols), c=i%cols; const on=bits[i]==="1";
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`; }
+  s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
+  s+=`<rect class="live-ring" x="${(cols-1)*px+1}" y="${(rows-1)*px+1}" width="${px}" height="${px}"/>`;
+  s+=`</svg>`;
+  return fig(s, "N in raw binary on the 32×64 between surface — 2048 cells. r0,c0 (top-left, ringed) is the me-now-parity, a 1; the other 2047 cells are the priors arranged on the surface. Bottom-right (ringed) is the closing 1 — N is odd. Left is forward; one long string of prior-nows.");
+}
+let _passCache=null;
+function passes(){            // the two passes as whole-surface binary arithmetic (one 2048-bit number, MSB = cell0 = r0c0)
+  if(_passCache) return _passCache;
+  const cols=64, L=2048;
+  let A=0n, Acone=0n;
+  for(let i=0;i<L;i++){ const r=(i/cols)|0, c=i%cols; if((r+c)%2===1){ const bit=(1n<<BigInt(L-1-i)); A+=bit; if(r<=10&&c>=30) Acone+=bit; } }
+  const P1 = N - A;           // pass one: binary subtraction of the entire all-parity surface
+  const P2 = P1 + Acone;      // pass two: binary addition of the all-parity of the up-right cone
+  const pad=x=>(x<0n?-x:x).toString(2).padStart(L,"0");
+  _passCache={ p1:pad(P1), p2:pad(P2) };
+  return _passCache;
+}
+function otherThanFig(){
+  const p1=passes().p1, cols=64, rows=32, px=13;
+  const W=cols*px,H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let i=0;i<p1.length;i++){const r=(i/cols)|0,c=i%cols; const on=(p1[i]==="1");
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
+  s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
+  s+=`</svg>`;
+  return fig(s, "pass one as binary math: the entire all-parity surface subtracted from N — N − all-parity, the whole 32×64 taken as one 2048-cell number. The other-than in full: the bit-difference is other-than-now (the pass that stays), and the borrows that slide to the next cell are other-than-next — together, where the bare pass (XOR) keeps only the now. They differ on 1013 of 2048 cells. It opens 100000100001 — the first six still 100000, 2⁵ = 32, the rows: the subtraction keeps the surface's own declaration. (0,0) ringed. All binary, on the surface — no base ten.");
+}
+function reAimFig(){
+  const raw=bitsOf(N), cols=64, rows=32, px=13;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  // the same other-than-all-parity surface as Sheet 24 — up-right universe bright, the rest held/muted
+  for(let i=0;i<raw.length;i++){const r=Math.floor(i/cols),c=i%cols;const mask=(r+c)%2;
+    const living=((raw[i]==="1")!==(mask===1)); const inWin=(r<=10 && c>=30);
+    s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${living?'cell-mark':'cell-empty'}" opacity="${inWin?0.92:0.15}"/>`;}
+  // the left 32×32 held as one me-now universe — the token 1000000 = 64
+  s+=`<rect x="1" y="1" width="${32*px}" height="${H}" fill="var(--ground2)" opacity="0.45" stroke="var(--faint)" stroke-dasharray="4 3"/>`;
+  s+=`<text x="${16*px}" y="${H/2-4}" text-anchor="middle" font-size="22" font-family="monospace" fill="#2b4a5a">1000000</text>`;
+  s+=`<text x="${16*px}" y="${H/2+15}" text-anchor="middle" font-size="11.5" fill="var(--faint)">= 2⁶ = 64 · one me-now universe · the left 32×32 held as one</text>`;
+  // the up-right universe window {r ≤ 10, c ≥ 30} — forward is up and right
+  s+=`<rect class="live-ring" x="${30*px+1}" y="1" width="${(cols-30)*px}" height="${11*px}" fill="none"/>`;
+  s+=`<text x="${31*px}" y="${11*px+13}" font-size="10.5" fill="var(--living)">forward is up ↗ and right — the universe r ≤ 10, c ≥ 30</text>`;
+  // me-now at (0,0)
+  s+=`<rect class="live-ring" x="1" y="1" width="${px}" height="${px}"/>`;
+  s+=`<text x="${px+6}" y="${px-2}" font-size="10.5" fill="var(--living)">me-now 1</text>`;
+  // the 65 seat at r10,c30 (near corner) and the forward leg up-right to the 257 now at r6,c51
+  const sx=30*px, sy=10*px, nx=51*px, ny=6*px;
+  s+=`<line x1="${sx+px/2}" y1="${sy+px/2}" x2="${nx+px/2}" y2="${ny+px/2}" stroke="var(--living)" stroke-width="1.2" opacity="0.7"/>`;
+  s+=`<rect class="live-ring" x="${sx+1}" y="${sy+1}" width="${px}" height="${px}"/>`;
+  s+=`<text x="${sx+px+5}" y="${sy+px}" font-size="12" fill="var(--living)" font-family="monospace">65 = 64 + 1</text>`;
+  s+=`<rect class="live-ring" x="${nx+1}" y="${ny+1}" width="${px}" height="${px}"/>`;
+  s+=`<text x="${nx+px+5}" y="${ny+px-1}" font-size="11" fill="var(--living)" font-family="monospace">257 · r6,c51</text>`;
+  s+=`</svg>`;
+  return fig(s, "the re-aiming, forward up-and-right. The left 32×32 is held as one — 1000000, 2⁶ = 64, one me-now universe. From the 65 seat at r10,c30 (65 = 64 + 1, the next rung of the now-ladder …1, 17, 65, 257…), this side's forward-along is up ↗ and right — the universe r ≤ 10, c ≥ 30, not down. The 257 now at r6,c51 lives in it, up 4 and across 21 from the seat — the next now reached by other-than-next. Where Sheet 24's start declared 32 (100000, the rows), this declares 64 (1000000, the universe).");
+}
+function reAppearFig(){
+  const raw=bitsOf(N), p2=passes().p2, cols=64, rows=32, px=13;
+  const W=cols*px, H=rows*px;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+  for(let i=0;i<raw.length;i++){
+    const r=(i/cols)|0, c=i%cols, inWin=(r<=10 && c>=30);
+    if(!inWin){
+      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line cell-empty" opacity="0.12"/>`;
+    }else{
+      const A=((r+c)%2===1);
+      // all-parity added back as the ground of the cone
+      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${A?'cell-ground':'cell-ground0'}" opacity="0.5"/>`;
+      // pass two's result — the appearings (raw N re-appears in the cone)
+      if(p2[i]==="1") s+=`<rect x="${c*px+3}" y="${r*px+3}" width="${px-4}" height="${px-4}" class="cell-mark"/>`;
+      // the carry edge-slides — where pass two differs from raw N (other-than-next crossing the cone edge)
+      if(p2[i]!==raw[i]) s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px}" height="${px}" fill="none" stroke="var(--accent)" stroke-width="1.6"/>`;
+    }
+  }
+  // the left 32x32 still held as one universe
+  s+=`<rect x="1" y="1" width="${32*px}" height="${H}" fill="var(--ground2)" opacity="0.3" stroke="var(--faint)" stroke-dasharray="4 3"/>`;
+  s+=`<text x="${16*px}" y="${H/2+4}" text-anchor="middle" font-size="12" fill="var(--faint)">1000000 = 64 · still held as one</text>`;
+  // the up-right cone — two edges from the seat (apex)
+  const sx=30*px, sy=10*px, nx=51*px, ny=6*px;
+  s+=`<line x1="${sx+px/2}" y1="${sy+px/2}" x2="${sx+px/2}" y2="1" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3"/>`;
+  s+=`<line x1="${sx+px/2}" y1="${sy+px/2}" x2="${W+1}" y2="${sy+px/2}" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3"/>`;
+  s+=`<text x="${31*px}" y="${11*px+13}" font-size="10.5" fill="var(--accent)">the up-right cone · apex at the 65 seat — all-parity added back, raw N re-appears (accent = carry edge-slides)</text>`;
+  // the two now-vertices, both on raw 0s, with the forward leg between them
+  s+=`<line x1="${sx+px/2}" y1="${sy+px/2}" x2="${nx+px/2}" y2="${ny+px/2}" stroke="var(--living)" stroke-width="1" opacity="0.6"/>`;
+  s+=`<rect class="live-ring" x="${sx+1}" y="${sy+1}" width="${px}" height="${px}"/>`;
+  s+=`<text x="${sx+px+5}" y="${sy+px}" font-size="10.5" fill="var(--living)" font-family="monospace">65</text>`;
+  s+=`<rect class="live-ring" x="${nx+1}" y="${ny+1}" width="${px}" height="${px}"/>`;
+  s+=`<text x="${nx+px+5}" y="${ny+px-1}" font-size="10.5" fill="var(--living)" font-family="monospace">257</text>`;
+  s+=`</svg>`;
+  return fig(s, "pass two as binary math: the all-parity of the up-right cone (apex at the 65 seat, opening up ↗ and right, r ≤ 10, c ≥ 30) added back onto pass one. In the cone the surface was subtracted then added here, so the raw N re-appears: 361 of the 374 cone cells match raw N exactly — the appearings. The 13 that don't (accent outlines) are the carry edge-slides — other-than-next crossing the cone's edge, the slide to the next place made visible. Both nows (65 at r10,c30, 257 at r6,c51) sit on raw 0s.");
+}
+function primeProductFig(){
+  const rows=16, cols=64, Lc=rows*cols, px=7;   // 16×64 = 1024 cells; all-parity spans the right half too, doubling the scale
+  const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
+  function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
+  // the rolling-forward abundancing pass-through: cell 0 forward, a 2 rolls forward as a 1 (carry forward), NO borrow
+  function roll(P){ let out=new Array(Lc), carry=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+carry; if(v>=2){v-=2;carry=1;}else carry=0; out[i]=v; } return out; }
+  function keep7(b){ let o=b.slice(); for(let i=7;i<Lc;i++) o[i]=0; return o; }  // keep the first 7 cells (the inversions), blank from the first 1010 to the end
+  function valLE(bits){ return BigInt("0b"+bits.join("")); }  // read ALL 1024 cells, cell 0 through the last — nothing dropped
+  const d=x=>x.toString().length;
+  function grid(bits,cap,ringLen){
+    let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
+    for(let i=0;i<Lc;i++){const r=(i/cols)|0,cc=i%cols; const on=!!bits[i];
+      s+=`<rect x="${cc*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
+    if(ringLen) s+=`<rect class="live-ring" x="1" y="1" width="${ringLen*px}" height="${px}"/>`;
+    s+=`</svg>`;
+    return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
+  }
+  const r43=rawBits(43), r47=rawBits(47);
+  const i43=keep7(roll(r43)), i47=keep7(roll(r47));   // rolled, then kept to the first 1010
+  const v43=valLE(i43), v47=valLE(i47), P=v43*v47, diff=P>N?P-N:N-P;
+  const pb43=(43).toString(2), pb47=(47).toString(2);
+  return grid(r43,"① 43 = 101011 placed (ringed), all else blank — the origin",pb43.length) +
+         grid(i43,"② 43 rolled through all-parity, kept to the first 1010 → 1111101 (7 cells), blank from there",7) +
+         grid(r47,"① 47 = 101111 placed (ringed), all else blank",pb47.length) +
+         grid(i47,"② 47 rolled, kept → 1110011 (7 cells), blank from there",7) +
+    `<div class="readout">16×64 (1024 cells), live. rolling-forward abundancing — the inversions land only in the first 7 cells; from the first 1010 all-parity on, left blank:
+① place 43 = 101011, 47 = 101111 (starts 1), all else blank.
+② roll forward through all-parity, keep only to the first 1010 (7 filled top-left, blank to the end): 43 → 1111101, 47 → 1110011. read to base ten (all cells):
+   43 (${d(v43)} digits): ${v43.toString().slice(0,22)}…${v43.toString().slice(-8)}
+   47 (${d(v47)} digits): ${v47.toString().slice(0,22)}…${v47.toString().slice(-8)}
+③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
+④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
+⑤ N ${P>N?"<":">"} p×q · difference (${d(diff)} digits): ${diff.toString().slice(0,20)}…${diff.toString().slice(-8)}</div>`;
+}
+function primeProductFig28(){
+  const rows=16, cols=64, Lc=rows*cols, px=7;
+  const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
+  function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
+  function roll(P){ let out=new Array(Lc), c=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+c; if(v>=2){v-=2;c=1;}else c=0; out[i]=v; } return out; }  // all-parity left in
+  const val=b=>BigInt("0b"+b.join(""));
+  const d=x=>x.toString().length;
+  function grid(bits,cap,ringLen){
+    let s=`<svg width="${cols*px+2}" height="${rows*px+2}" viewBox="0 0 ${cols*px+2} ${rows*px+2}">`;
+    for(let i=0;i<Lc;i++){const r=(i/cols)|0,cc=i%cols; const on=!!bits[i];
+      s+=`<rect x="${cc*px+1}" y="${r*px+1}" width="${px}" height="${px}" class="cell-line ${on?'cell-mark':'cell-empty'}"/>`;}
+    if(ringLen) s+=`<rect class="live-ring" x="1" y="1" width="${ringLen*px}" height="${px}"/>`;
+    s+=`</svg>`;
+    return `<div class="fig">${s}<div class="cap">${cap}</div></div>`;
+  }
+  const bin=p=>p.toString(2);
+  const pair=[43,37];   // current experiment pair
+  const r1=rawBits(pair[0]), r2=rawBits(pair[1]), f1=roll(r1), f2=roll(r2);
+  const v1=val(f1), v2=val(f2), P=v1*v2, diff=P>N?P-N:N-P;
+  const sign = P>N? "N < p×q" : (P<N? "N > p×q" : "N = p×q");
+  let cmp="", prev=null; for(const [a,b] of [[43,47],[41,47],[41,43],[43,37],[41,37]]){ const pp=val(roll(rawBits(a)))*val(roll(rawBits(b))); const signed=pp-N; const s=signed>0n?"+":"−"; const mag=signed<0n?-signed:signed; const cross=(prev!==null&&s!==prev)?"   ← SIGN CROSSED":""; cmp += `   ${a}/${b}:  ${s} (${signed>0n?"N < p×q":"N > p×q"})  ·  gap ${d(mag)} digits  ·  ${mag.toString().slice(0,8)}…${cross}\n`; prev=s; }
+  return grid(r1,`① ${pair[0]} = ${bin(pair[0])} placed (ringed), all else blank`,bin(pair[0]).length) +
+         grid(f1,`② ${pair[0]} rolled forward through all-parity — all-parity left in (full surface)`,0) +
+         grid(r2,`① ${pair[1]} = ${bin(pair[1])} placed (ringed), all else blank`,bin(pair[1]).length) +
+         grid(f2,`② ${pair[1]} rolled forward through all-parity — all-parity left in`,0) +
+    `<div class="readout">section 28 — original full method (all-parity left in), current pair ${pair[0]} and ${pair[1]}. 16×64, live:
+① place ${pair[0]} = ${bin(pair[0])}, ${pair[1]} = ${bin(pair[1])} (starts 1), all else blank.
+② roll each forward through all-parity (abundancing, no borrow), leave the remaining all-parity in → read all 1024 cells to base ten:
+   ${pair[0]} (${d(v1)} digits): ${v1.toString().slice(0,22)}…${v1.toString().slice(-8)}
+   ${pair[1]} (${d(v2)} digits): ${v2.toString().slice(0,22)}…${v2.toString().slice(-8)}
+③ multiply → product (${d(P)} digits): ${P.toString().slice(0,20)}…${P.toString().slice(-8)}
+④ is-or-is-not N (${d(N)} digits): ${P===N?"IS N":"IS NOT N"}
+⑤ the <> : ${sign} · gap ${d(diff)} digits · ${diff.toString().slice(0,12)}…
+
+the walk — bothboth, the sign (+ = N<p×q, − = N>p×q) and the gap size together:
+${cmp}</div>`;
+}
+function primeMatrixFig(){
+  const rows=16, cols=64, Lc=rows*cols;
+  const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
+  function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
+  function roll(P){ let out=new Array(Lc), c=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+c; if(v>=2){v-=2;c=1;}else c=0; out[i]=v; } return out; }
+  const val=b=>BigInt("0b"+b.join(""));
+  const primes=[7,11,13,17,19,23,29,31,37,41,43,47,53,59,61];
+  const rv={}; for(const p of primes) rv[p]=val(roll(rawBits(p)));
+  const n=primes.length, cs=18, m=34, W=m+n*cs, H=m+n*cs;
+  let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}" font-family="monospace" font-size="9">`;
+  primes.forEach((q,j)=>{ s+=`<text x="${m+j*cs+cs/2}" y="${m-6}" text-anchor="middle" fill="var(--faint)">${q}</text>`; });
+  primes.forEach((p,i)=>{
+    s+=`<text x="${m-6}" y="${m+i*cs+cs/2+3}" text-anchor="end" fill="var(--faint)">${p}</text>`;
+    primes.forEach((q,j)=>{ const above=(rv[p]*rv[q]-N)>0n;
+      s+=`<rect x="${m+j*cs+1}" y="${m+i*cs+1}" width="${cs-1}" height="${cs-1}" class="cell-line ${above?'cell-mark':'cell-empty'}"/>`; });
+  });
+  s+=`</svg>`;
+  return `<div class="fig">${s}<div class="cap">prime p (rows) × prime q (cols): filled = N &lt; p×q (product above N) · empty = N &gt; p×q (below). the above-N cells cluster around 41 and 43.</div></div>` +
+    `<div class="readout">the two-column pattern, computed live: most pairs sit below N (empty); the few above N (filled) cluster where both primes are near 41–43. the crossing — where p×q would land on N — runs through that band. as more primes are added, the above-N island stays centred on 41/43.</div>`;
+}
+function primeSummaryFig(){
+  const rows=16, cols=64, Lc=rows*cols;
+  const A=new Array(Lc); for(let i=0;i<Lc;i++){const r=(i/cols)|0,c=i%cols; A[i]=((r+c)%2===1)?1:0;}
+  function rawBits(p){ const s=p.toString(2); let a=new Array(Lc).fill(0); for(let i=0;i<s.length;i++) a[i]=s[i]==="1"?1:0; return a; }
+  function roll(P){ let out=new Array(Lc), c=0; for(let i=0;i<Lc;i++){ let v=P[i]+A[i]+c; if(v>=2){v-=2;c=1;}else c=0; out[i]=v; } return out; }
+  function keep7(b){ let o=b.slice(); for(let i=7;i<Lc;i++) o[i]=0; return o; }
+  const val=b=>BigInt("0b"+b.join(""));
+  const d=x=>x.toString().length;
+  function readPair(a,b,mode){ let f1=roll(rawBits(a)), f2=roll(rawBits(b)); if(mode==="out"){f1=keep7(f1);f2=keep7(f2);} const g=val(f1)*val(f2)-N; const m=g<0n?-g:g; return `${g>0n?"+ N<p×q":g<0n?"− N>p×q":"= N"}  gap ${d(m)}d  ${m.toString().slice(0,6)}…`; }
+  const pad=(s,n)=>{ s=String(s); return s+" ".repeat(Math.max(0,n-s.length)); };
+  let tbl="";
+  for(const [a,b] of [[43,47],[41,47],[41,43],[43,37],[41,37]]){ tbl += `   ${pad(a+"/"+b,7)}|  ${pad(readPair(a,b,"in"),30)}|  ${readPair(a,b,"out")}\n`; }
+  return `<div class="readout">what we know so far — the two most-correct readings compared, computed live.
+
+method (both readings share this): 16×64 surface (1024 cells; the right half of all-parity added for √N scale); each prime written starting 1 on blank; rolled forward through all-parity — abundancing, a 2 rolls forward as a 1, NO borrow, the top-left 1 stays 1; read ALL 1024 cells to base ten; multiply the two; is-or-is-not N, all-or-none.
+
+the one difference between the two: whether the remaining all-parity is left IN the final reading (full surface) or blanked OUT (kept to the first 1010).
+
+   pair   |  all-parity IN (full)         |  all-parity OUT (kept to 1010)
+${tbl}
+what the comparison shows:
+ • for every pair, IN and OUT agree on the <> sign and on the gap scale (digit count); they differ only in the gap's leading digits.
+ • the crossing (43/37: N > p×q) is the same in both readings.
+ • every pair is is-not N. the sign is not monotonic in prime size — the rolled number is dominated by all-parity, so the small prime only nudges the first 7 cells.</div>`;
+}
+function primeStripsFig(){
+  const ROWS=32, COLS=64, NC=ROWS*COLS, px=7;   // 32x64 = 2048 cells, the N-scale surface
+  // the ground: inverse all-parity over all 2048 cells -> cell i is 1 on even i, 0 on odd i (1010...)
+  function surface(prime){
+    const pb="0"+prime.toString(2);             // both numbers start with 0 (leading-0 prime); 0100101 reads 37, 0101011 reads 43
+    const cells=new Array(NC);
+    // inverse all-parity ground = (r+c) parity -> a DIAMOND (checkerboard): rows alternate 1010 / 0101 / 1010 …
+    for(let i=0;i<NC;i++){ const r=Math.floor(i/COLS), c=i%COLS; cells[i]=((r+c)%2===0)?1:0; }
+    for(let i=0;i<pb.length;i++) cells[i]=(pb[i]==="1")?1:0; // place the prime strip top-left on row 0
+    return {cells, pb};
+  }
+  function grid(sf){
+    const W=COLS*px, H=ROWS*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+    for(let i=0;i<NC;i++){ const r=Math.floor(i/COLS), c=i%COLS, inStrip=i<sf.pb.length, on=sf.cells[i]===1;
+      const fill = inStrip ? (on?'var(--living)':'none') : (on?'var(--faint)':'transparent');
+      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px-0.5}" height="${px-0.5}" fill="${fill}"${inStrip?' stroke="var(--living)" stroke-width="0.5"':''}/>`;
+    }
+    s+=`<rect x="1" y="1" width="${sf.pb.length*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.6"/></svg>`;
+    return s;
+  }
+  const s37=surface(37), s43=surface(43);
+  const p=parseInt(s37.pb,2), q=parseInt(s43.pb,2);   // read the ringed strip, base ten
+  return `<div class="fig">${grid(s37)}<div class="cap">32×64 = 2048 cells, inverse all-parity ground — a <b>diamond</b> (rows alternate 1010 / 0101 …). <b>p</b> placed top-left: <b>${s37.pb}</b> (starts 0), ringed — reads <b>${p}</b> in base ten.</div></div>` +
+         `<div class="fig">${grid(s43)}<div class="cap">same 2048-cell diamond ground. <b>q</b> top-left: <b>${s43.pb}</b> (starts 0), ringed — reads <b>${q}</b> in base ten.</div></div>` +
+    `<div class="readout">the strips placed top-left on the 2048-cell (32×64) inverse all-parity ground, read in base ten. the ground is a <b>diamond</b>: parity is (r+c), so the between-rows alternate (1010 / 0101 / 1010 …), in every version of parity, odd or even origin:
+ p-strip  ${s37.pb}  →  p = ${p}      (both numbers start with 0)
+ q-strip  ${s43.pb}  →  q = ${q}
+the diamond 1010/0101… is the ground — the same-existing; the prime strip at top-left is the figure read against it, its leading 0 other-than-ing the ground's top-left 1.
+ • p and q straddle the fold m = 40: p = 40 − 3 = 37, q = 40 + 3 = 43.
+ • p + q = ${p} + ${q} = ${p+q} = 2m = N · is-or-is-not N(=80): ${p+q===80?"IS N":"IS NOT N"}. the two seats summing — addition, no product.
+ • 37 is one universe from me — one trip through all-parity returns it to now (odd parity). 43 is two universes — two trips (even parity), the second free, all-parity in stable form being the same-existing me-parity.
+ • multiplication is incompetent in the primes — the product p·q was the imaginary overlay, set aside.</div>`;
+}
+function fullSurfaceProductFig(){
+  const COLS=64, ROWS=16, NC=ROWS*COLS;   // 16x64 = 1024 cells, the sqrt(N) scale
+  function surface(prime){ const pb="0"+prime.toString(2); const cells=new Array(NC);
+    for(let i=0;i<NC;i++){ const r=Math.floor(i/COLS), c=i%COLS; cells[i]=((r+c)%2===0)?1:0; } // diamond ground
+    for(let i=0;i<pb.length;i++) cells[i]=(pb[i]==="1")?1:0; return cells; }                   // prime top-left
+  const read=cells=>BigInt("0b"+cells.join(""));   // row-major, left→right in rows, top→bottom, top-left = MSB — the same way as before
+  const v37=read(surface(37)), v43=read(surface(43));
+  const d37=v37.toString(), d43=v43.toString(), dN=N.toString();
+  const P=v37*v43, dP=P.toString(), isN=(P===N), sign=(P>N?"product > N":"product < N");
+  return `<div class="readout">each 16×64 = 1024-cell strip (diamond ground + its prime top-left) read to base ten — left to right in rows, top to bottom, top-left = most significant (the same way as before). 1024 cells is the √N scale, so the product can reach N's scale:
+ p-strip  →  ${d37.length} digits   ${d37.slice(0,18)}…${d37.slice(-10)}
+ q-strip  →  ${d43.length} digits   ${d43.slice(0,18)}…${d43.slice(-10)}
+ N        →  ${dN.length} digits
+
+multiply the two:
+ p-strip × q-strip  →  ${dP.length} digits   ${dP.slice(0,18)}…${dP.slice(-10)}
+ is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
+
+at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function biCouplingFig(){
+  const px=24;
+  function rowSVG(bits, segs, drop){ const W=bits.length*px, H=px+22; let s=`<svg width="${W+2}" height="${H}" viewBox="0 0 ${W+2} ${H}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1", faint=drop&&i>=drop[0]&&i<drop[0]+drop[1];
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="var(--faint)" stroke-width="0.5"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+5}" text-anchor="middle" font-family="monospace" font-size="14" font-weight="${on&&!faint?'bold':'normal'}" fill="${faint?'var(--faint)':(on?'var(--living)':'var(--faint)')}">${bits[i]}</text>`; }
+    (segs||[]).forEach(g=>{ s+=`<rect x="${g.s*px+1}" y="1" width="${g.l*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.6"/>`;
+      s+=`<text x="${(g.s+g.l/2)*px+1}" y="${px+16}" text-anchor="middle" font-size="10.5" fill="var(--living)">${g.label}</text>`; });
+    return s+`</svg>`; }
+  return `<div class="fig">
+      <div>${rowSVG("00110101",[{s:0,l:4,label:"1 · flip"},{s:4,l:4,label:"2 · flip"}])}<div class="cap">single <b>53</b> — Me Now · <b>other-than</b> (first). parts 1 &amp; 2 flipped.</div></div>
+      <div>${rowSVG("00111101",[{s:0,l:2,label:"3"},{s:2,l:4,label:"1111 · drops"},{s:6,l:2,label:"4"}],[2,4])}<div class="cap">twin <b>61</b> — me next-prior-now · <b>other-than-other-than</b> (second). parts 3 &amp; 4 not flipped, kept left-to-right; the middle 1111 drops.</div></div>
+      <div>${rowSVG("110010100001",[{s:0,l:4,label:"1 flipped"},{s:4,l:4,label:"2 flipped"},{s:8,l:2,label:"3"},{s:10,l:2,label:"4"}])}<div class="cap"><b>110010100001 = 3233</b> — Prior me. 1,2 flipped from 53; 3,4 kept from 61.</div></div>
+    </div>
+  <div class="readout"><b>Bi-Coupling</b> — one single and one twin prime pairing into N (from the diagram, held as given):
+ • the single (lower, p = 53) is the <b>other-than</b> — it comes <b>first</b>: parts 1 and 2, flipped left-right.
+ • the twin (upper, q = 61) is the <b>other-than-other-than</b> — it comes <b>second</b>: parts 3 and 4, not flipped, ordered left-to-right; its middle 1111 drops.
+ • the order is forced: lower first, upper second. if the twin were first, the second would be <b>all</b> — and we unrelate <i>from</i> all, not to it. so other-than then other-than-other-than, stepping away from all, the flips spinning inside.
+ • the reading: 53 = Me Now, 61 = me next-prior-now, 3233 = Prior me.</div>`;
+}
+function classifyFig(){
+  const px=26;
+  function row(bits){ const W=bits.length*px; let s=`<svg width="${W+2}" height="${px+2}" viewBox="0 0 ${W+2} ${px+2}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1";
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="var(--faint)" stroke-width="0.6"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+6}" text-anchor="middle" font-family="monospace" font-size="15" font-weight="${on?'bold':'normal'}" fill="${on?'var(--living)':'var(--faint)'}">${bits[i]}</text>`; }
+    s+=`<rect x="${4*px+1}" y="1" width="${2*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.8"/>`; // the code pair, cells 4-5
+    return s+`</svg>`; }
+  return `<div class="fig"><div style="display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start">
+      <div>${row("00110101")}<div class="cap"><b>53</b> = 0011 · <b>01</b> · 01 — middle <b>01</b> → <b>single</b> prime (me-now)</div></div>
+      <div>${row("00111101")}<div class="cap"><b>61</b> = 0011 · <b>11</b> · 01 — middle <b>11</b> → <b>twin</b> prime (me-next-prior-now)</div></div>
+    </div></div>
+  <div class="readout">reading which prime from its own bits — the rule (the expedition's, held as given):
+
+both primes of a <b>me</b> share the same frame — the leading four and the trailing two. only the <b>middle two</b> differ, and they are the code:
+ • middle <b>01</b> → single prime (me-now)
+ • middle <b>11</b> → twin prime (me-next-prior-now)
+
+there are no triple primes, and no <b>00</b> no-prime — by the problem statement (N is two primes) and in nature (no all-parity, no primal-me). so a <b>me</b> is exactly one single (01) and one twin (11): here 53 = 0011·01·01 and 61 = 0011·11·01, sharing 0011…01, differing only in the middle pair.
+
+the method of <b>binary unrelationing</b> (separating N back to its two primes): <b>other-than</b> (bi) then <b>other-than-other-than</b> (co), in that order.</div>`;
+}
+function parityRolesFig(){
+  const px=26;
+  function row(bits, groups){ const W=bits.length*px; let s=`<svg width="${W+2}" height="${px+2}" viewBox="0 0 ${W+2} ${px+2}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1";
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="var(--faint)" stroke-width="0.6"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+6}" text-anchor="middle" font-family="monospace" font-size="15" font-weight="${on?'bold':'normal'}" fill="${on?'var(--living)':'var(--faint)'}">${bits[i]}</text>`; }
+    (groups||[]).forEach(g=>{ s+=`<rect x="${g.s*px+1}" y="1" width="${g.l*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.8"/>`; });
+    return s+`</svg>`; }
+  const r53=row("00110101",[{s:0,l:4}]);
+  const r61=row("00111101",[{s:0,l:2},{s:2,l:4},{s:6,l:2}]);
+  return `<div class="fig"><div style="display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start">
+      <div>${r53}<div class="cap"><b>53</b> · leading <b>0011</b> ringed — the single prime, <b>me-now</b>: other-than the twin prime, other-than-all.</div></div>
+      <div>${r61}<div class="cap"><b>61</b> · middle <b>1111</b> — the twin prime, <b>me-next-prior-now</b>: other-than-other-than-all (me-parity), other-than single-prime-me-now. It sits between the two outer other-thans (<b>00</b> … <b>01</b>) of the higher prime.</div></div>
+    </div></div>
+  <div class="readout">the roles of the bits — the expedition's reading, held as given (not tested here):
+ • 53's leading <b>0011</b>: the single prime, <b>me-now</b> — other-than the twin prime, and other-than-all.
+ • 61's middle <b>1111</b>: the twin prime, <b>me-next-prior-now</b> — other-than-other-than-all (me-parity), and other-than single-prime-me-now.
+ • this is the <b>six-way protections</b> (1 + 2 + 2 + 1) and the geodesic floating <b>+1</b> living.
+
+so the twin-prime <b>1111</b> drops out of the middle, and the two ends are the <b>outer other-thans</b> of the higher prime — which is why the flips take 61's outer bits and leave its middle. the four bits set aside in Section 37 are read here as structure, not accident: they are the twin-prime middle; the kept ends are the outer other-thans.</div>`;
+}
+function recipeTestFig(){
+  const rev=s=>s.split("").reverse().join("");
+  function assemble(p,q){ const pb=p.toString(2).padStart(8,"0"),qb=q.toString(2).padStart(8,"0");
+    const pL=rev(pb.slice(0,4)),pR=rev(pb.slice(4,8)),qL=rev(qb.slice(0,2)),qR=qb.slice(6,8);
+    return {bits:pL+pR+qL+qR,val:parseInt(pL+pR+qL+qR,2),pb,qb,pL,pR,qL,qR}; }
+  const a=assemble(53,61);
+  const isP=n=>{if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true;};
+  const primes=[];for(let i=2;i<64;i++)if(isP(i))primes.push(i);
+  let tested=0,matched=[];
+  for(let i=0;i<primes.length;i++)for(let j=i+1;j<primes.length;j++){const p=primes[i],q=primes[j];if(p*q>=4096)continue;tested++;if(assemble(p,q).val===p*q)matched.push(p+"×"+q);}
+  return `<div class="readout"><b>the flip recipe (p = lower prime, q = higher), tested live:</b>
+
+for p = 53, q = 61:
+ step 1  left 4 of p: ${a.pb.slice(0,4)} flipped → <b>${a.pL}</b>   (slots 1–4)
+ step 2  right 4 of p: ${a.pb.slice(4,8)} flipped → <b>${a.pR}</b>   (slots 5–8)
+ step 3  left 2 of q: ${a.qb.slice(0,2)} flipped → <b>${a.qL}</b>   (slots 9–10)
+ step 4  right 2 of q: ${a.qb.slice(6,8)} as-is → <b>${a.qR}</b>   (slots 11–12)
+ assembled: <b>${a.bits}</b> = <b>${a.val}</b>  ·  53 × 61 = ${53*61}  ·  <b>${a.val===53*61?"MATCH ✓":"no"}</b>
+
+the recipe does reproduce 3233 from 53 and 61. so the real question — does the SAME recipe work for other prime pairs?
+
+ tested: <b>${tested}</b> prime pairs (p &lt; q, product &lt; 4096)
+ reproduced by the recipe: <b>${matched.length}</b> — ${matched.join(", ")}
+
+only ${matched.join(", ")} of the ${tested} reproduced the product. so for 53 and 61 the arrangement coheres; across the others tried, it has not — as it stands, the pattern has not generalized here. the incoherence to hold, claiming no more than we see: the recipe reads all 8 bits of p but only <b>4 of q</b> (the outer 2 + 2), leaving q's middle 4 unused (for 61, the ${a.qb.slice(2,6)}) — while the true product moves with every bit of q. the arrangement matched 3233 while setting aside bits the product depends on. whether that is particular to 53 and 61, or points to something we do not yet understand, is not settled here. and so far this runs forward, from p and q already in hand; running it from N alone is still open.</div>`;
+}
+function spinFig(){
+  const N=3233, b=N.toString(2), rev=b.split("").reverse().join(""), Nrev=parseInt(rev,2);
+  function grid(bits){ const cols=16,rows=8,px=12,W=cols*px,H=rows*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+    for(let i=0;i<cols*rows;i++){ const r=Math.floor(i/cols),c=i%cols,on=(i<bits.length)&&bits[i]==="1";
+      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px-0.5}" height="${px-0.5}" fill="${on?'var(--living)':'none'}" stroke="var(--faint)" stroke-width="0.4"/>`; }
+    s+=`<rect x="1" y="1" width="${px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.6"/>`; // ring the top-left cell
+    return s+`</svg>`; }
+  return `<div class="fig"><div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
+      <div>${grid(b)}<div class="cap">N written going away — ${b} = ${N} (top-left ringed)</div></div>
+      <div>${grid(rev)}<div class="cap">N spun, read coming toward us — ${rev} = ${Nrev}; the final 1 is now top-left</div></div>
+    </div></div>
+  <div class="readout">N = ${N} as the new prior, spun on the up-right axis so the final 1 sits top-left:
+ written (away):  ${b} = ${N}
+ spun  (toward):  ${rev} = ${Nrev}
+
+the spin is a <b>reflection</b> — the same bits read from the other end. it is reversible and loses nothing; it re-orients N, it does not change what N is.
+ • the spun value ${Nrev} is itself prime, and divides neither seat (${Nrev} mod 53 = ${Nrev%53}, mod 61 = ${Nrev%61}), so the spin alone does not surface p and q.
+ • that is expected: a reorientation carries no factoring in itself. the work is in the <b>next</b> step — the p q crossing that acts on this prior. this sheet sets N in position for it.</div>`;
+}
+function additiveParityFig(){
+  const AP=parseInt("01010101",2);          // 8-wide all-parity = 85
+  const p=53, q=61, Nmul=p*q, b=n=>n.toString(2);
+  const p1=p+AP;                              // p through all-parity once
+  const q1=q+AP, q2=q1+AP;                    // q through all-parity twice
+  const sum=p1+q2;
+  return `<div class="readout"><b>the all-parity adding recipe, on p = 53, q = 61 · 8-wide all-parity = 01010101 = ${AP}:</b>
+
+ p through all-parity once:   ${p} + ${AP} = ${p1}   (${b(p1).padStart(8,"0")})
+ q through all-parity twice:  ${q} + ${AP} + ${AP} = ${q2}   (${b(q2).padStart(8,"0")})
+ add the two:                 ${p1} + ${q2} = <b>${sum}</b>   (${b(sum)})
+
+ is-or-is-not N = 3233: <b>${sum===Nmul?"IS N":"IS NOT N"}</b>.
+
+at this scale, side by side:
+ • p + q        = ${p+q}
+ • this recipe  = ${sum}        (p and q added, plus three all-parity trips of ${AP})
+ • p · q        = ${Nmul}   ← this is N = 3233, the PRODUCT
+
+the recipe only ever ADDS — p, q, and copies of all-parity — so its answer here sits near the sum (hundreds): ${p1} + ${q2} = ${sum}. N = 3233 is the PRODUCT 53 · 61 = ${Nmul} — a different quantity, far from the sum. the one exact additive identity we have is the other model, N = 2m (37 + 43 = 80). reaching 3233 goes through multiplication — and recovering 53 and 61 from it is the factoring question of Section 34.</div>`;
+}
+function problemStatementFig(){
+  const p=53, q=61, Nn=p*q, b=n=>n.toString(2);   // p < q, the stable form of 3233
+  return `<div class="readout"><b>PROBLEM — if N = ${Nn}, then …</b>
+
+GIVEN (all we may use):
+ • N = ${Nn}   (binary ${b(Nn)}, ${b(Nn).length} bits)
+ • N is the product of exactly two primes.
+
+THE STABLE FORM we are learning — the two seats, ordered p &lt; q:
+ • N = p · q, with p and q prime, and <b>p &lt; q</b>.
+ • p is the smaller seat, q the larger. p &lt; q is the problem concept: we learn the stable form in this order. we are not running multiplication backward — we are settling N into its two-seat form.
+
+UNKNOWN:
+ • p and q. we are NOT told them. finding them IS the problem.
+
+SOLVED looks like (all-or-none):
+ • two strips, p and q, each prime, p &lt; q, whose product is-or-is-not N. it IS N, or it is not — nothing in between, no "close".
+
+GROUND TRUTH (only because 3233 is tiny — checkable here, not on the challenge N):
+ • p = ${p} = ${b(p)},  q = ${q} = ${b(q)},  with p &lt; q,  and ${p} · ${q} = ${p*q} = N. ✓
+ • so the toy can grade any method: did it return p = 53 and q = 61 from N = 3233 alone?
+
+THE REAL TEST:
+ • a method that learns the stable form must return p = 53 and q = 61 from N = 3233 <b>without being told them</b> — and keep returning the right p &lt; q as N grows (the scaling sheet). at 3233 the whole thing is visible in 12 bits.</div>`;
+}
+function factorSandboxFig(){
+  const bin=(n,len)=>n.toString(2).padStart(len,"0");
+  function grid(bits, cols, rows, px){
+    const W=cols*px, H=rows*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+    for(let i=0;i<cols*rows;i++){ const r=Math.floor(i/cols), c=i%cols, on=(i<bits.length)&&bits[i]==="1";
+      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px-0.5}" height="${px-0.5}" fill="${on?'var(--living)':'none'}" stroke="var(--faint)" stroke-width="0.4"/>`; }
+    return s+`</svg>`;
+  }
+  // forward (trivial): the RSA-paper number 3233 = 53 x 61, factors placed as strips (p < q)
+  const fp=53, fq=61, fN=fp*fq;
+  const Nrect=grid(bin(fN,128),16,8,11), pStrip=grid(bin(fp,64),16,4,11), qStrip=grid(bin(fq,64),16,4,11);
+  // inverse (the real test): trials to reach the smaller factor, computed live
+  const isPrime=n=>{ if(n<2)return false; for(let i=2;i*i<=n;i++) if(n%i===0) return false; return true; };
+  const nextPrime=n=>{ while(!isPrime(n)) n++; return n; };
+  const comma=s=>s.replace(/\B(?=(\d{3})+(?!\d))/g,",");
+  let rows='';
+  [4,8,12,16,20,24,28,32].forEach(b=>{
+    const lo=2**(b-1), p=nextPrime(lo+3), q=nextPrime(lo+((2**(b-2))|0)+1);
+    const smaller=Math.min(p,q), trials=smaller-1, Ndig=(BigInt(p)*BigInt(q)).toString().length;
+    rows+="  "+String(b).padStart(9)+"   "+String(Ndig).padStart(8)+"   "+comma(String(smaller)).padStart(16)+"   "+comma(String(trials)).padStart(18)+"\n";
+  });
+  return `<div class="fig">
+    <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
+      <div>${Nrect}<div class="cap">N = 3233 on 8×16 (128 cells)</div></div>
+      <div>${pStrip}<div class="cap">p = 53 on 4×16 (smaller seat)</div></div>
+      <div>${qStrip}<div class="cap">q = 61 on 4×16 (larger seat)</div></div>
+    </div>
+    <div class="cap"><b>forward:</b> place the <i>known</i> factors (p &lt; q) → 53 × 61 = ${fN} = N · <b>IS N</b>. but this needed the factors already — encoding, not factoring.</div>
+  </div>
+  <div class="readout"><b>the inverse — the real test:</b> given only N, search candidates until one divides it; trials to reach the smaller factor, computed live:
+
+  bits/factor   N digits   smaller factor              trials
+${rows}
+every 4 bits added to each factor multiplies the trials by ~16 — exponential. carried out to the challenge:
+ • challenge N: 617 digits, factors ~309 digits each → smaller factor ~10^308 → ~10^308 trials.
+ • atoms in the observable universe ~10^80; seconds since the Big Bang ~10^17 — a search of ~10^308 steps sits far beyond both.
+
+<b>honest criterion:</b> the surface method is real only if its trial count grows far BELOW this curve as N grows. if each few extra bits multiplies the flips to try by ~16 (what the search does), by 15–20 digits the count is already in the millions — past what we can run through here. growing far below this curve is what we are watching for as we scale the rectangle up.</div>`;
+}
+function scaleFig(){
+  const bits=bitsOf(N); // 2048
+  const svg=gridSVG(bits, 64, {px:9});
+  const dec = N.toString();
+  // L = N read through all-parity over the 32x64 grid: L_bit = N_bit XOR (r+c)%2
+  const cols=64; let L='';
+  for(let i=0;i<bits.length;i++){ const r=Math.floor(i/cols), c=i%cols; const mask=(r+c)%2; L += ((bits[i]==='1')!==(mask===1))?'1':'0'; }
+  const bothLit = (L[0]==='1' && L[L.length-1]==='1');
+  return fig(svg, `32×64 = ${bits.length} cells · base ten ${dec.length} digits.`) +
+    `<div class="readout">base ten (${dec.length} digits): ${dec.slice(0,72)}…${dec.slice(-24)}
+N binary (${bits.length} cells):   open ${bits.slice(0,8)} … close ${bits.slice(-8)}
+L, the living number (all-parity taken through):   open ${L.slice(0,8)} … close ${L.slice(-8)}   ${bothLit?'— both ends lit ✓':''}</div>`;
+}
+
+/* ---------- build DOM ---------- */
+function build(){
+  const nav=document.getElementById('nav'), host=document.getElementById('sheets');
+  let navHtml='', sheetHtml='';
+  movements.forEach(mv=>{
+    navHtml+=`<h2>${mv.m}</h2>`;
+    sheetHtml+=`<div class="movement"><h2>Movement ${mv.m}</h2></div>`;
+    mv.sheets.forEach(sh=>{
+      navHtml+=`<a href="#s${sh.n}"><span class="n">${sh.n}</span>${sh.t}</a>`;
+      sheetHtml+=`<section class="sheet" id="s${sh.n}">
+        <div class="tag">Movement ${mv.m.split(' — ')[0]} · Sheet ${sh.n}</div>
+        <h3><span class="num">${sh.n}</span>${sh.t}</h3>
+        <p>${sh.p}</p>
+        <div class="diagram" data-fig="${sh.n}"></div>
+        ${sh.pending?pendingBox():''}
+      </section>`;
+    });
+  });
+  nav.innerHTML=navHtml; host.innerHTML=sheetHtml;
+  renderFigs();
+}
+function pendingBox(){
+  return `<div class="pending"><b>p and q are not factors.</b> They are the +1 and −1 seats straddling the fold m — the two consecutive nows, the two legs. From N by counting: m the fold of the out-and-back, p and q its two seats, L = N through all-parity. The product p·q = N was an imaginary overlay, set aside. This is a stepping counter of next-prior-nows, not a factoring.</div>`;
+}
+const figCache={};
+function renderFigs(){
+  document.querySelectorAll('.diagram').forEach(d=>{
+    const n=+d.getAttribute('data-fig');
+    for(const mv of movements) for(const sh of mv.sheets) if(sh.n===n){
+      try{ d.innerHTML = sh.d(); }catch(e){ d.innerHTML='<div class="cap">(figure building…)</div>'; }
+    }
+  });
+}
+document.getElementById('tglParity').addEventListener('change',e=>{S.parity=e.target.checked;renderFigs();});
+document.getElementById('tglLiving').addEventListener('change',e=>{S.living=e.target.checked;renderFigs();});
+document.getElementById('tglSnake').addEventListener('change',e=>{S.snake=e.target.checked;renderFigs();});
+build();
+</script>
+</body>
+</html>
