@@ -297,6 +297,9 @@ const movements = [
    {n:35,t:"the all-parity adding recipe on 53 and 61 — is-or-is-not 3233",
     p:"Testing the recipe directly, in the window: bring <b>p</b> through an 8-wide all-parity (<b>01010101</b> = 85) <b>once</b> and <b>q</b> through it <b>twice</b>, then add the two 8-wide numbers. Result: 138 + 231 = <b>369</b> — <b>is-not</b> N = 3233. The recipe only ever adds (p, q, and copies of all-parity), so its answer sits near the sum, in the hundreds; N = 3233 is the <b>product</b> 53 · 61, and adding cannot reach a product (138 + 231 maxes at 369, while 53 · 61 = 3233). This is the same wall from the other side: the exact additive identity is N = 2m (37 + 43 = 80), but the RSA N is multiplication, and recovering its two seats is the factoring problem of Section 34. Computed live.",
     d:()=> additiveParityFig()},
+   {n:36,t:"N as the new prior — spun so the final 1 is top-left",
+    p:"N = 3233 taken as the new prior of the p q crossing, spun on the up-right axis so its <b>final 1</b> comes to <b>top-left</b>: it was written going away from us (MSB→LSB, <b>110010100001</b>) and is read coming toward us (reversed, <b>100001010011</b> = 2131). The spin is a <b>reflection</b> — the same bits read from the other end — reversible and information-preserving; it re-orients N without changing what N is. The spun value 2131 is itself prime and divides neither seat, so the spin alone surfaces nothing — as expected, a reorientation carries no factoring. It sets N in position for the next step: the crossing that acts on this prior. Computed live.",
+    d:()=> spinFig()},
  ]},
 ];
 
@@ -774,6 +777,25 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function spinFig(){
+  const N=3233, b=N.toString(2), rev=b.split("").reverse().join(""), Nrev=parseInt(rev,2);
+  function grid(bits){ const cols=16,rows=8,px=12,W=cols*px,H=rows*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+    for(let i=0;i<cols*rows;i++){ const r=Math.floor(i/cols),c=i%cols,on=(i<bits.length)&&bits[i]==="1";
+      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px-0.5}" height="${px-0.5}" fill="${on?'var(--living)':'none'}" stroke="var(--faint)" stroke-width="0.4"/>`; }
+    s+=`<rect x="1" y="1" width="${px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.6"/>`; // ring the top-left cell
+    return s+`</svg>`; }
+  return `<div class="fig"><div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
+      <div>${grid(b)}<div class="cap">N written going away — ${b} = ${N} (top-left ringed)</div></div>
+      <div>${grid(rev)}<div class="cap">N spun, read coming toward us — ${rev} = ${Nrev}; the final 1 is now top-left</div></div>
+    </div></div>
+  <div class="readout">N = ${N} as the new prior, spun on the up-right axis so the final 1 sits top-left:
+ written (away):  ${b} = ${N}
+ spun  (toward):  ${rev} = ${Nrev}
+
+the spin is a <b>reflection</b> — the same bits read from the other end. it is reversible and loses nothing; it re-orients N, it does not change what N is.
+ • the spun value ${Nrev} is itself prime, and divides neither seat (${Nrev} mod 53 = ${Nrev%53}, mod 61 = ${Nrev%61}), so the spin alone does not surface p and q.
+ • that is expected: a reorientation carries no factoring in itself. the work is in the <b>next</b> step — the p q crossing that acts on this prior. this sheet sets N in position for it.</div>`;
 }
 function additiveParityFig(){
   const AP=parseInt("01010101",2);          // 8-wide all-parity = 85
