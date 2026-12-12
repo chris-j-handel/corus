@@ -300,6 +300,9 @@ const movements = [
    {n:36,t:"N as the new prior — spun so the final 1 is top-left",
     p:"N = 3233 taken as the new prior of the p q crossing, spun on the up-right axis so its <b>final 1</b> comes to <b>top-left</b>: it was written going away from us (MSB→LSB, <b>110010100001</b>) and is read coming toward us (reversed, <b>100001010011</b> = 2131). The spin is a <b>reflection</b> — the same bits read from the other end — reversible and information-preserving; it re-orients N without changing what N is. The spun value 2131 is itself prime and divides neither seat, so the spin alone surfaces nothing — as expected, a reorientation carries no factoring. It sets N in position for the next step: the crossing that acts on this prior. Computed live.",
     d:()=> spinFig()},
+   {n:37,t:"the flip recipe — reproduces 3233 from 53,61, tested on every other pair",
+    p:"The proposed method: write the lower prime p (8 bits) as two 4-bit halves, <b>flip</b> each into N's first eight slots; take the higher prime q's <b>outer</b> bits — left 2 flipped, right 2 as-is — into the last four. For p = 53, q = 61 it reproduces N exactly: 0011→1100, 0101→1010, 00→00, 01→01, giving <b>110010100001 = 3233</b>. So it works here. But tested live on all <b>153</b> prime pairs (p &lt; q, product &lt; 4096), the same recipe reproduces the product for <b>only 53 × 61</b> — no other pair. It is specific to these two numbers, not a general rule: it uses all of p but only 4 of q's 8 bits, dropping q's middle four (1111 for 61), and a product depends on every bit — so it can match only by coincidence, and cannot be run backward to recover q. A forward description of this one case, not a method that factors. Computed live.",
+    d:()=> recipeTestFig()},
  ]},
 ];
 
@@ -777,6 +780,32 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function recipeTestFig(){
+  const rev=s=>s.split("").reverse().join("");
+  function assemble(p,q){ const pb=p.toString(2).padStart(8,"0"),qb=q.toString(2).padStart(8,"0");
+    const pL=rev(pb.slice(0,4)),pR=rev(pb.slice(4,8)),qL=rev(qb.slice(0,2)),qR=qb.slice(6,8);
+    return {bits:pL+pR+qL+qR,val:parseInt(pL+pR+qL+qR,2),pb,qb,pL,pR,qL,qR}; }
+  const a=assemble(53,61);
+  const isP=n=>{if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true;};
+  const primes=[];for(let i=2;i<64;i++)if(isP(i))primes.push(i);
+  let tested=0,matched=[];
+  for(let i=0;i<primes.length;i++)for(let j=i+1;j<primes.length;j++){const p=primes[i],q=primes[j];if(p*q>=4096)continue;tested++;if(assemble(p,q).val===p*q)matched.push(p+"×"+q);}
+  return `<div class="readout"><b>the flip recipe (p = lower prime, q = higher), tested live:</b>
+
+for p = 53, q = 61:
+ step 1  left 4 of p: ${a.pb.slice(0,4)} flipped → <b>${a.pL}</b>   (slots 1–4)
+ step 2  right 4 of p: ${a.pb.slice(4,8)} flipped → <b>${a.pR}</b>   (slots 5–8)
+ step 3  left 2 of q: ${a.qb.slice(0,2)} flipped → <b>${a.qL}</b>   (slots 9–10)
+ step 4  right 2 of q: ${a.qb.slice(6,8)} as-is → <b>${a.qR}</b>   (slots 11–12)
+ assembled: <b>${a.bits}</b> = <b>${a.val}</b>  ·  53 × 61 = ${53*61}  ·  <b>${a.val===53*61?"MATCH ✓":"no"}</b>
+
+the recipe does reproduce 3233 from 53 and 61. so the real question — does the SAME recipe work for other prime pairs?
+
+ tested: <b>${tested}</b> prime pairs (p &lt; q, product &lt; 4096)
+ reproduced by the recipe: <b>${matched.length}</b> — ${matched.join(", ")}
+
+only ${matched.join(", ")}. the flip pattern is specific to these two numbers, not a general rule. why it cannot be general: it uses all 8 bits of p but only <b>4 bits of q</b> (the outer 2 + 2), <b>dropping q's middle 4</b> (for 61, the ${a.qb.slice(2,6)}). a product depends on every bit of both factors, so a recipe that ignores four of q's bits can match the product only by coincidence — and does, here, once. dropping those bits also means it cannot be run backward: from N you could not tell 61 from any other number with the same outer bits. it is a forward description of this one case, not a method that factors.</div>`;
 }
 function spinFig(){
   const N=3233, b=N.toString(2), rev=b.split("").reverse().join(""), Nrev=parseInt(rev,2);
