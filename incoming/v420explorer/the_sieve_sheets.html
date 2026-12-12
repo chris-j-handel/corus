@@ -312,6 +312,9 @@ const movements = [
    {n:40,t:"Bi-Coupling — single + twin pairing into N, other-than then other-than-other-than",
     p:"From the diagram: the single and twin prime of a me couple into N as four parts. The <b>single</b> (lower, p = 53 — Me Now, the <b>other-than</b>) comes first: its two halves are parts 1 and 2, <b>flipped</b> left-right. The <b>twin</b> (upper, q = 61 — me next-prior-now, the <b>other-than-other-than</b>) comes second: its outer bits are parts 3 and 4, <b>not flipped</b>, kept left-to-right in the pair; its middle 1111 drops. Assembled: 1100 1010 00 01 = <b>110010100001 = 3233</b> (Prior me). The order is forced — lower first, upper second: if the twin were first, the second step would have to be <b>all</b>, and the move unrelates away from all, not back into it. So other-than then other-than-other-than, the flips spinning inside. Held as given from the diagram.",
     d:()=> biCouplingFig()},
+   {n:41,t:"Bi Tri — two twins (59, 61) and one single (53)",
+    p:"The full method, from the diagram: <b>two twins and one single</b>. The single is <b>53</b> (Me Now); the twins are <b>61</b> (next-prior-now) and <b>59</b> (prior-next, z) — and 59 and 61 are a genuine twin-prime pair (two apart), while 53 stands alone (nearest primes six away), so the single/twin naming matches the real arithmetic. Counting single = 1 and twin = 2: one me is single + twin = three (of six); the full method is single + twin + twin = <b>the five in the bi-folding</b>. The living <b>+1</b> is <b>me</b>; when me sits in the 1·1·1 of all at the top-right, the resolving lives on. The moves are already in hand — sequential other-thans, 4-block and 2-block spinnings, in the right-spiral. What remains in the hard problem is comprehending this in <b>base ten</b>. Held as given from the diagram.",
+    d:()=> biTriFig()},
  ]},
 ];
 
@@ -789,6 +792,27 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function biTriFig(){
+  const px=24;
+  function rowSVG(bits, segs){ const W=bits.length*px, H=px+22; let s=`<svg width="${W+2}" height="${H}" viewBox="0 0 ${W+2} ${H}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1";
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="var(--faint)" stroke-width="0.5"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+5}" text-anchor="middle" font-family="monospace" font-size="14" font-weight="${on?'bold':'normal'}" fill="${on?'var(--living)':'var(--faint)'}">${bits[i]}</text>`; }
+    (segs||[]).forEach(g=>{ s+=`<rect x="${g.s*px+1}" y="1" width="${g.l*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.4"/>`;
+      s+=`<text x="${(g.s+g.l/2)*px+1}" y="${px+16}" text-anchor="middle" font-size="10.5" fill="var(--living)">${g.label}</text>`; });
+    return s+`</svg>`; }
+  return `<div class="fig">
+      <div>${rowSVG("00110101",[{s:0,l:4,label:"0011"},{s:4,l:2,label:"01"},{s:6,l:2,label:"01"}])}<div class="cap"><b>53</b> — <b>single</b> prime · Me Now</div></div>
+      <div>${rowSVG("00111101",[{s:0,l:4,label:"0011"},{s:4,l:2,label:"11"},{s:6,l:2,label:"01"}])}<div class="cap"><b>61</b> — <b>twin</b> · next-prior-now  (N = 53 × 61 = 3233)</div></div>
+      <div>${rowSVG("00111011",[{s:0,l:4,label:"0011"},{s:4,l:2,label:"10"},{s:6,l:2,label:"11"}])}<div class="cap"><b>59</b> — <b>twin</b> · prior-next (z); 59 and 61 are the real twin pair, two apart; 53 stands alone</div></div>
+    </div>
+  <div class="readout"><b>Bi Tri</b> — the full method: two twins and one single (from the diagram, held as given):
+ • single: <b>53</b> (Me Now). twins: <b>61</b> (next-prior) and <b>59</b> (prior-next) — 59 and 61 the genuine twin pair (2 apart); 53 the single (its nearest primes 6 away).
+ • counting single = 1, twin = 2: one me is single + twin = 1 + 2 = three (of six); the full method is single + twin + twin = 1 + 2 + 2 = <b>the five in the bi-folding</b>.
+ • the living <b>+1</b> is <b>me</b>; when me sits in the 1·1·1 of all (top-right), the resolving lives on.
+ • the moves already in hand: sequential other-thans — 4-block and 2-block spinnings — in the right-spiral.
+ • remaining in the hard problem: comprehending this in <b>base ten</b>.</div>`;
 }
 function biCouplingFig(){
   const px=24;
