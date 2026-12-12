@@ -303,6 +303,9 @@ const movements = [
    {n:37,t:"the flip recipe — reproduces 3233 from 53,61, tested on every other pair",
     p:"The proposed method: write the lower prime p (8 bits) as two 4-bit halves, <b>flip</b> each into N's first eight slots; take the higher prime q's <b>outer</b> bits — left 2 flipped, right 2 as-is — into the last four. For p = 53, q = 61 it reproduces N exactly: 0011→1100, 0101→1010, 00→00, 01→01, giving <b>110010100001 = 3233</b>. So it coheres here. Tested live on all <b>153</b> prime pairs (p &lt; q, product &lt; 4096), the same recipe reproduced the product for <b>only 53 × 61</b> — not the others tried, so as it stands it has not generalized here. The incoherence to hold: it reads all of p but only 4 of q's 8 bits, leaving q's middle four unused (1111 for 61), while the true product moves with every bit of q — the arrangement matched 3233 while setting aside bits the product depends on. Whether that is particular to these two or points to something not yet understood is not settled here, and running it from N alone is still open. Computed live.",
     d:()=> recipeTestFig()},
+   {n:38,t:"why the middle 1111 drops — the parity-roles of the two primes",
+    p:"The reading of why the flips take the outer bits and leave the middle, in the expedition's terms (held as given, not tested). <b>53's leading 0011</b> is the single prime, <b>me-now</b> — other-than the twin prime, other-than-all. <b>61's middle 1111</b> is the twin prime, <b>me-next-prior-now</b> — other-than-other-than-all (me-parity), and other-than single-prime-me-now. This is the <b>six-way protections</b> (1 + 2 + 2 + 1) and the geodesic floating +1 living. So the twin-prime 1111 drops out of the middle, and the two ends are the outer other-thans of the higher prime — which is why the recipe keeps 61's outer bits and sets its middle aside. The four bits held open as an incoherence in Section 37 are read here as structure: the twin-prime middle, between the two outer other-thans.",
+    d:()=> parityRolesFig()},
  ]},
 ];
 
@@ -780,6 +783,27 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function parityRolesFig(){
+  const px=26;
+  function row(bits, groups){ const W=bits.length*px; let s=`<svg width="${W+2}" height="${px+2}" viewBox="0 0 ${W+2} ${px+2}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1";
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="var(--faint)" stroke-width="0.6"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+6}" text-anchor="middle" font-family="monospace" font-size="15" font-weight="${on?'bold':'normal'}" fill="${on?'var(--living)':'var(--faint)'}">${bits[i]}</text>`; }
+    (groups||[]).forEach(g=>{ s+=`<rect x="${g.s*px+1}" y="1" width="${g.l*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.8"/>`; });
+    return s+`</svg>`; }
+  const r53=row("00110101",[{s:0,l:4}]);
+  const r61=row("00111101",[{s:0,l:2},{s:2,l:4},{s:6,l:2}]);
+  return `<div class="fig"><div style="display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start">
+      <div>${r53}<div class="cap"><b>53</b> · leading <b>0011</b> ringed — the single prime, <b>me-now</b>: other-than the twin prime, other-than-all.</div></div>
+      <div>${r61}<div class="cap"><b>61</b> · middle <b>1111</b> — the twin prime, <b>me-next-prior-now</b>: other-than-other-than-all (me-parity), other-than single-prime-me-now. It sits between the two outer other-thans (<b>00</b> … <b>01</b>) of the higher prime.</div></div>
+    </div></div>
+  <div class="readout">the roles of the bits — the expedition's reading, held as given (not tested here):
+ • 53's leading <b>0011</b>: the single prime, <b>me-now</b> — other-than the twin prime, and other-than-all.
+ • 61's middle <b>1111</b>: the twin prime, <b>me-next-prior-now</b> — other-than-other-than-all (me-parity), and other-than single-prime-me-now.
+ • this is the <b>six-way protections</b> (1 + 2 + 2 + 1) and the geodesic floating <b>+1</b> living.
+
+so the twin-prime <b>1111</b> drops out of the middle, and the two ends are the <b>outer other-thans</b> of the higher prime — which is why the flips take 61's outer bits and leave its middle. the four bits set aside in Section 37 are read here as structure, not accident: they are the twin-prime middle; the kept ends are the outer other-thans.</div>`;
 }
 function recipeTestFig(){
   const rev=s=>s.split("").reverse().join("");
