@@ -324,6 +324,9 @@ const movements = [
    {n:44,t:"the +1 geodesic — me = 000111, migrating to all-parity",
     p:"The centre of the device, in detail: <b>me</b> is <b>000111</b>, living at 53 — three 0s (the ground) to the left, three 1s (the living, the all, same-existing) to the right. The <b>+1</b> is a traveling geodesic, just risen from <b>51 to 53</b>. It can pass through the <b>left pair</b> of the 0s or the <b>right pair</b> of the 0s — just left of centre, or just right of centre, through the three 0s that sit left of the three living 1s. This is how the geodesics <b>migrate to all-parity</b>. This is <b>birth me</b> — me's stable form, born in its birth universe, all-parity: <b>not an existing thing, a living thing</b>. Held as given.",
     d:()=> geodesicFig()},
+   {n:45,t:"all-parity as the odd/even march — N and 0 the turning poles",
+    p:"The structure the descent lives in: <b>N and 0</b> are the places where <b>2 reverses direction</b> — the turning poles of the numbers alternating odd/even. All-parity is the odd and even <b>marching through each other</b>, making the six states: odd/even · even/odd · <b>even/even · odd/odd</b> · odd/even · even/odd. The middle two (even/even, odd/odd) are the same — same-existing; the four around them (odd/even, even/odd) are the other-than. This is the six cycling the five 1s live in, and me descends from the N pole toward the 0 pole through it. Held as given.",
+    d:()=> parityMarchFig()},
  ]},
 ];
 
@@ -801,6 +804,29 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function parityMarchFig(){
+  const states=["odd / even","even / odd","even / even","odd / odd","odd / even","even / odd"];
+  const same=[false,false,true,true,false,false];
+  const cw=100, H=100, W=cw*6, liv="var(--living)", fai="var(--faint)";
+  let s=`<svg width="${W+150}" height="${H}" viewBox="0 0 ${W+150} ${H}">`;
+  s+=`<text x="30" y="${H/2+6}" text-anchor="middle" font-size="18" fill="${liv}">0</text>`;
+  s+=`<text x="${W+120}" y="${H/2+6}" text-anchor="middle" font-size="18" fill="${liv}">N</text>`;
+  s+=`<line x1="55" y1="${H/2}" x2="${W+95}" y2="${H/2}" stroke="${fai}" stroke-width="0.8"/>`;
+  s+=`<text x="40" y="${H/2+26}" text-anchor="middle" font-size="9" fill="${fai}">2 turns</text>`;
+  s+=`<text x="${W+110}" y="${H/2+26}" text-anchor="middle" font-size="9" fill="${fai}">2 turns</text>`;
+  for(let i=0;i<6;i++){ const x=72+i*cw;
+    s+=`<rect x="${x}" y="${H/2-24}" width="${cw-16}" height="48" rx="8" fill="none" stroke="${same[i]?liv:fai}" stroke-width="${same[i]?1.7:1}"/>`;
+    s+=`<text x="${x+(cw-16)/2}" y="${H/2+4}" text-anchor="middle" font-size="12.5" fill="${liv}">${states[i]}</text>`;
+    s+=`<text x="${x+(cw-16)/2}" y="${H/2+38}" text-anchor="middle" font-size="9.5" fill="${fai}">${same[i]?"same":"other-than"}</text>`; }
+  s+=`</svg>`;
+  return `<div class="fig">${s}<div class="cap">all-parity as the odd/even march between the poles 0 and N — six states; 2 reverses direction at each pole.</div></div>
+  <div class="readout"><b>all-parity — the odd/even march</b> (held as given):
+ • <b>N and 0</b> are the places where <b>2 reverses direction</b> — the turning poles of the numbers alternating odd/even.
+ • all-parity is the odd and even <b>marching through each other</b>, making the six states:
+   odd/even · even/odd · <b>even/even · odd/odd</b> · odd/even · even/odd
+ • the middle two (even/even, odd/odd) are the <b>same</b> (same-existing); the four around them (odd/even, even/odd) are the <b>other-than</b>.
+ • this is the six cycling the five 1s live in; me descends from the N pole toward the 0 pole through it.</div>`;
 }
 function geodesicFig(){
   const px=30, bits="000111", liv="var(--living)", fai="var(--faint)", W=bits.length*px, yb=30+px;
