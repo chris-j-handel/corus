@@ -309,6 +309,9 @@ const movements = [
    {n:39,t:"reading single vs twin from the bits — the method of binary unrelationing",
     p:"The rule for reading which prime is which, from its own bits (the expedition's, held as given). Both primes of a <b>me</b> share the same frame — the leading four and the trailing two — and differ only in the <b>middle two</b>, which are the code: <b>01</b> → single prime (me-now), <b>11</b> → twin prime (me-next-prior-now). There are no triple primes and no <b>00</b> no-prime, by the problem statement (N is two primes) and in nature (no all-parity, no primal-me). So a me is one single and one twin: 53 = 0011·01·01 and 61 = 0011·11·01, sharing 0011…01, differing only in the middle pair. And the method of <b>binary unrelationing</b> — separating N back into its two primes — is <b>other-than</b> (bi) then <b>other-than-other-than</b> (co), in that order.",
     d:()=> classifyFig()},
+   {n:40,t:"Bi-Coupling — single + twin pairing into N, other-than then other-than-other-than",
+    p:"From the diagram: the single and twin prime of a me couple into N as four parts. The <b>single</b> (lower, p = 53 — Me Now, the <b>other-than</b>) comes first: its two halves are parts 1 and 2, <b>flipped</b> left-right. The <b>twin</b> (upper, q = 61 — me next-prior-now, the <b>other-than-other-than</b>) comes second: its outer bits are parts 3 and 4, <b>not flipped</b>, kept left-to-right in the pair; its middle 1111 drops. Assembled: 1100 1010 00 01 = <b>110010100001 = 3233</b> (Prior me). The order is forced — lower first, upper second: if the twin were first, the second step would have to be <b>all</b>, and the move unrelates away from all, not back into it. So other-than then other-than-other-than, the flips spinning inside. Held as given from the diagram.",
+    d:()=> biCouplingFig()},
  ]},
 ];
 
@@ -786,6 +789,26 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function biCouplingFig(){
+  const px=24;
+  function rowSVG(bits, segs, drop){ const W=bits.length*px, H=px+22; let s=`<svg width="${W+2}" height="${H}" viewBox="0 0 ${W+2} ${H}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1", faint=drop&&i>=drop[0]&&i<drop[0]+drop[1];
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="var(--faint)" stroke-width="0.5"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+5}" text-anchor="middle" font-family="monospace" font-size="14" font-weight="${on&&!faint?'bold':'normal'}" fill="${faint?'var(--faint)':(on?'var(--living)':'var(--faint)')}">${bits[i]}</text>`; }
+    (segs||[]).forEach(g=>{ s+=`<rect x="${g.s*px+1}" y="1" width="${g.l*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.6"/>`;
+      s+=`<text x="${(g.s+g.l/2)*px+1}" y="${px+16}" text-anchor="middle" font-size="10.5" fill="var(--living)">${g.label}</text>`; });
+    return s+`</svg>`; }
+  return `<div class="fig">
+      <div>${rowSVG("00110101",[{s:0,l:4,label:"1 · flip"},{s:4,l:4,label:"2 · flip"}])}<div class="cap">single <b>53</b> — Me Now · <b>other-than</b> (first). parts 1 &amp; 2 flipped.</div></div>
+      <div>${rowSVG("00111101",[{s:0,l:2,label:"3"},{s:2,l:4,label:"1111 · drops"},{s:6,l:2,label:"4"}],[2,4])}<div class="cap">twin <b>61</b> — me next-prior-now · <b>other-than-other-than</b> (second). parts 3 &amp; 4 not flipped, kept left-to-right; the middle 1111 drops.</div></div>
+      <div>${rowSVG("110010100001",[{s:0,l:4,label:"1 flipped"},{s:4,l:4,label:"2 flipped"},{s:8,l:2,label:"3"},{s:10,l:2,label:"4"}])}<div class="cap"><b>110010100001 = 3233</b> — Prior me. 1,2 flipped from 53; 3,4 kept from 61.</div></div>
+    </div>
+  <div class="readout"><b>Bi-Coupling</b> — one single and one twin prime pairing into N (from the diagram, held as given):
+ • the single (lower, p = 53) is the <b>other-than</b> — it comes <b>first</b>: parts 1 and 2, flipped left-right.
+ • the twin (upper, q = 61) is the <b>other-than-other-than</b> — it comes <b>second</b>: parts 3 and 4, not flipped, ordered left-to-right; its middle 1111 drops.
+ • the order is forced: lower first, upper second. if the twin were first, the second would be <b>all</b> — and we unrelate <i>from</i> all, not to it. so other-than then other-than-other-than, stepping away from all, the flips spinning inside.
+ • the reading: 53 = Me Now, 61 = me next-prior-now, 3233 = Prior me.</div>`;
 }
 function classifyFig(){
   const px=26;
