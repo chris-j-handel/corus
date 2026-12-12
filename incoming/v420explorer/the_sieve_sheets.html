@@ -306,6 +306,9 @@ const movements = [
    {n:38,t:"why the middle 1111 drops — the parity-roles of the two primes",
     p:"The reading of why the flips take the outer bits and leave the middle, in the expedition's terms (held as given, not tested). <b>53's leading 0011</b> is the single prime, <b>me-now</b> — other-than the twin prime, other-than-all. <b>61's middle 1111</b> is the twin prime, <b>me-next-prior-now</b> — other-than-other-than-all (me-parity), and other-than single-prime-me-now. This is the <b>six-way protections</b> (1 + 2 + 2 + 1) and the geodesic floating +1 living. So the twin-prime 1111 drops out of the middle, and the two ends are the outer other-thans of the higher prime — which is why the recipe keeps 61's outer bits and sets its middle aside. The four bits held open as an incoherence in Section 37 are read here as structure: the twin-prime middle, between the two outer other-thans.",
     d:()=> parityRolesFig()},
+   {n:39,t:"reading single vs twin from the bits — the method of binary unrelationing",
+    p:"The rule for reading which prime is which, from its own bits (the expedition's, held as given). Both primes of a <b>me</b> share the same frame — the leading four and the trailing two — and differ only in the <b>middle two</b>, which are the code: <b>01</b> → single prime (me-now), <b>11</b> → twin prime (me-next-prior-now). There are no triple primes and no <b>00</b> no-prime, by the problem statement (N is two primes) and in nature (no all-parity, no primal-me). So a me is one single and one twin: 53 = 0011·01·01 and 61 = 0011·11·01, sharing 0011…01, differing only in the middle pair. And the method of <b>binary unrelationing</b> — separating N back into its two primes — is <b>other-than</b> (bi) then <b>other-than-other-than</b> (co), in that order.",
+    d:()=> classifyFig()},
  ]},
 ];
 
@@ -783,6 +786,28 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function classifyFig(){
+  const px=26;
+  function row(bits){ const W=bits.length*px; let s=`<svg width="${W+2}" height="${px+2}" viewBox="0 0 ${W+2} ${px+2}">`;
+    for(let i=0;i<bits.length;i++){ const on=bits[i]==="1";
+      s+=`<rect x="${i*px+1}" y="1" width="${px}" height="${px}" fill="none" stroke="var(--faint)" stroke-width="0.6"/>`;
+      s+=`<text x="${i*px+px/2}" y="${px/2+6}" text-anchor="middle" font-family="monospace" font-size="15" font-weight="${on?'bold':'normal'}" fill="${on?'var(--living)':'var(--faint)'}">${bits[i]}</text>`; }
+    s+=`<rect x="${4*px+1}" y="1" width="${2*px}" height="${px}" fill="none" stroke="var(--living)" stroke-width="1.8"/>`; // the code pair, cells 4-5
+    return s+`</svg>`; }
+  return `<div class="fig"><div style="display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start">
+      <div>${row("00110101")}<div class="cap"><b>53</b> = 0011 · <b>01</b> · 01 — middle <b>01</b> → <b>single</b> prime (me-now)</div></div>
+      <div>${row("00111101")}<div class="cap"><b>61</b> = 0011 · <b>11</b> · 01 — middle <b>11</b> → <b>twin</b> prime (me-next-prior-now)</div></div>
+    </div></div>
+  <div class="readout">reading which prime from its own bits — the rule (the expedition's, held as given):
+
+both primes of a <b>me</b> share the same frame — the leading four and the trailing two. only the <b>middle two</b> differ, and they are the code:
+ • middle <b>01</b> → single prime (me-now)
+ • middle <b>11</b> → twin prime (me-next-prior-now)
+
+there are no triple primes, and no <b>00</b> no-prime — by the problem statement (N is two primes) and in nature (no all-parity, no primal-me). so a <b>me</b> is exactly one single (01) and one twin (11): here 53 = 0011·01·01 and 61 = 0011·11·01, sharing 0011…01, differing only in the middle pair.
+
+the method of <b>binary unrelationing</b> (separating N back to its two primes): <b>other-than</b> (bi) then <b>other-than-other-than</b> (co), in that order.</div>`;
 }
 function parityRolesFig(){
   const px=26;
