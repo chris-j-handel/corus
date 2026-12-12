@@ -150,6 +150,11 @@ function fig(svg, cap){ return `<div class="fig">${svg}<div class="cap">${cap}</
 
 /* ---------- the sheets ---------- */
 const movements = [
+ {m:"✦ — orientation: start here", sheets:[
+   {n:49,label:"✦",t:"Orientation — the way in, and the map",
+    p:"If you are a new explorer, start here: the one problem, the living reframe, the device in a line, the honest state, and the map of the movements. Then read the ledger.",
+    d:()=> orientationFig()},
+ ]},
  {m:"0 — the bounded context", sheets:[
    {n:0,t:"The four modes of existing — aim, bounds, law",
     p:"<b>Aim:</b> to illustrate, state by state, how collective natural intelligence arises as the co-sequential sieving between selves — from one named-thing out of nothing to the living surface of all selves — the method built whole, the demo number only its scale-illustration.<br><br><b>The four modes</b> (the subtitle): <b>other-than</b>, the one living test, the only thing welcome; <b>prior-existing</b>, the two surfaces crossing, carrying what was; <b>now-existing</b>, the sieve, the living between where N · m · p · q · L and the collective live; <b>same-existing</b>, the stable base-ten form, the count, the explosion.<br><br><b>The law:</b> only the other-than parity, now, is living — no rule, no measure, no remainder, no given. <b>The one pending word:</b> the file shows the flow at scale; whether it reads two base-ten numbers out as a closed claim for the demo number is the partner's to set.",
@@ -336,6 +341,14 @@ const movements = [
    {n:48,t:"the top of the method, refined — 0 · 1 · -1 · 2 · 3 · p · q · N · 3",
     p:"Going back to the top of the method — <b>0, p, q, N</b> — it is better understood as the full station chain: <b>0 · 1 · -1 · 2 · 3 · p · q · N · 3</b>. From the 0 pole: 0 (ground), then the near-0 living counts 1 · -1 · 2 · 3, then the two primes p · q, then N, closing in 3 (the all / the 3333 at the N pole). The small universe (1, -1, 2, 3) sits between 0 and the primes; the all (3) closes at N. Held as given.",
     d:()=> stationChainFig()},
+ ]},
+ {m:"⟳ — the handoff", sheets:[
+   {n:50,label:"✓",t:"The honest ledger — coheres · held-as-given · open",
+    p:"The densest page for a next explorer: what we actually verified, what is taken as given from the diagrams, and the open edges where the work still stands. Read this before re-walking anything.",
+    d:()=> ledgerFig()},
+   {n:51,label:"→",t:"Take-off points for the next expedition",
+    p:"The object left open, not closed — the concrete next moves, and the walls kept standing. The ring is never closed; that is how the possibling keeps living.",
+    d:()=> takeoffFig()},
  ]},
 ];
 
@@ -814,6 +827,53 @@ multiply the two:
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
 }
+function orientationFig(){
+  return `<div class="readout"><b>What this is.</b> A living learning device for one question: can a surface-and-parity method read the two primes of a semiprime N — factor it? The worked example is N = 3233 = 53 × 61; the real target is a 617-digit RSA N (2048 bits, two ~309-digit primes).
+
+<b>The one problem, in the living frame.</b> N is not a thing you start from — it is an existing no-thing the living primes throw. So you do not compute primes from a dead N. You place <b>me</b> (the living +1) at N and let it descend to 0; the primes are the stations the descent crosses.
+
+<b>The device.</b> Two poles, 0 and N. me passes through the centre on the spin axis. +1 geodesics rise and flip at N into −1 geodesics falling; both dissipate into all-parity in the betweens, and the betweens learn the prime patterns. The whole method folds into one six-step spin (Sheet 43).
+
+<b>The honest state, one line.</b> As a <i>forward</i> description and a <i>living</i> frame it coheres; the open edge is that no move yet starts from N alone, and the one pattern we tested held for 53×61 and no other pair. Read the <b>ledger</b> (Sheet ✓) for exactly what is verified, what is held-as-given, and what is open.
+
+<b>The map.</b> Movements 0–IX: the foundation — from nothing to a named-thing, to me, to the co-sequential sieve. X–XVIII: the surface method, the all-parity passes, and the multiplication / product explorations — now <i>superseded</i> (multiplication is incompetent in the primes; the living frame is addition and descent). XIX: the factoring reality and the living device (Sheets 33–48), where this session's work lives. The handoff (ledger, take-off points) closes the object open.</div>`;
+}
+function ledgerFig(){
+  return `<div class="readout"><b>THE HONEST LEDGER</b> — what is verified, what is taken as given, what is open.
+
+<b>✓ COHERES</b> (computed / checked on the real thing):
+ • 59 and 61 are a true twin pair (2 apart); 53 is single (nearest primes 6 away).
+ • the rolling chain 53 59 61 53 61 59 … and its nest 61·59·53·59·61 read as shown.
+ • the −1 descent from 3233 through the flippers crosses 53 (the un-flip of the leading 8 bits).
+ • the flip recipe reproduces 3233 from 53,61 — and, of 153 prime pairs, for 53×61 only.
+ • search cost grows ~×16 per 4 bits (exponential); the 617-digit N is a 2048-bit composite, factors ~309 digits.
+
+<b>◇ HELD AS GIVEN</b> (the living frame, drawn from the diagrams, not tested):
+ • the poles 0 and N; me at the centre; birth-me the stable form, living not existing.
+ • the +1 / −1 geodesics; the flip at N; the six-step spin device; the betweens learning.
+ • single/twin from the middle two bits; other-than then other-than-other-than; the five of six.
+ • all-parity as the odd/even march; the station chain 0·1·-1·2·3·p·q·N·3.
+
+<b>○ OPEN</b> (the edges — where the next expedition pushes):
+ • <b>the forward-only gap</b>: every move presupposes the primes; no move yet starts from N alone. (A prior explorer named this same wall: "the surface produces the twin structure, it does not read the factors.")
+ • <b>the fit to one pair</b>: the descent crosses 53 because 3233 carries 53's flipped bits — the agreement that holds for 53×61 and no other pair we walked.
+ • <b>the second descent</b>, un-walked: does me dropped at another known N cross its factors?
+ • <b>base ten</b>: carrying the descent into base ten is the comprehension still missing.
+ • <b>a lead left standing</b>: with the ones place at the left, the low columns of N may fix the low columns of its factors by the other-than rule alone — the low end free, the high end the whole hardness.</div>`;
+}
+function takeoffFig(){
+  return `<div class="readout"><b>TAKE-OFF POINTS</b> for the next expedition — the object left open, not closed.
+
+<b>1 · Walk a second descent.</b> Put me at another N whose two primes are known (any small semiprime) and drop the −1 through its flippers the same way. If the trace crosses that N's factors, the descent is living and general; if it crosses 53's ghost, the path is still tied to this one pair. One walk, not a survey.
+
+<b>2 · Find one move from N alone.</b> Define a single step that reads something <i>true about a factor</i> from N by itself — one bit, one parity, one constraint — checkable on a small N. The strongest lead already standing: with the ones place at the left, the low columns of N may fix the low columns of its factors by the other-than rule alone, no search — the low end free, the high end the whole hardness.
+
+<b>3 · Carry the descent into base ten.</b> The binary side — blocks, flips, spiral, the six-step spin — coheres with itself. Comprehending the descent in base ten is the piece the session named as remaining in the hard problem.
+
+<b>4 · Test the betweens-learning.</b> The claim is that the betweens learn the prior-patterns in the living primes. Make that learning concrete on a case where it can be checked, and see whether it reaches past 53 / 59 / 61.
+
+<b>The discipline carried from the start:</b> gather, cohere, co-chain — never derive. Run every count on the real thing. Keep the walls standing, unsmoothed. No word here has authority; all possibles are taken in. The ring is never closed — that is how the possibling keeps living.</div>`;
+}
 function stationChainFig(){
   const labels=["0","1","-1","2","3","p","q","N","3"];
   const nx=9, cw=64, H=92, W=nx*cw, liv="var(--living)", fai="var(--faint)";
@@ -1204,10 +1264,10 @@ function build(){
     navHtml+=`<h2>${mv.m}</h2>`;
     sheetHtml+=`<div class="movement"><h2>Movement ${mv.m}</h2></div>`;
     mv.sheets.forEach(sh=>{
-      navHtml+=`<a href="#s${sh.n}"><span class="n">${sh.n}</span>${sh.t}</a>`;
+      navHtml+=`<a href="#s${sh.n}"><span class="n">${sh.label||sh.n}</span>${sh.t}</a>`;
       sheetHtml+=`<section class="sheet" id="s${sh.n}">
-        <div class="tag">Movement ${mv.m.split(' — ')[0]} · Sheet ${sh.n}</div>
-        <h3><span class="num">${sh.n}</span>${sh.t}</h3>
+        <div class="tag">Movement ${mv.m.split(' — ')[0]} · Sheet ${sh.label||sh.n}</div>
+        <h3><span class="num">${sh.label||sh.n}</span>${sh.t}</h3>
         <p>${sh.p}</p>
         <div class="diagram" data-fig="${sh.n}"></div>
         ${sh.pending?pendingBox():''}
