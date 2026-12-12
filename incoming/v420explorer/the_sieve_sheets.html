@@ -287,6 +287,11 @@ const movements = [
     p:"Reading each <b>16×64 = 1024-cell</b> strip (the diamond ground carrying its leading-0 prime top-left) to base ten the <b>same way as before</b> — left to right in rows, top to bottom, top-left the most significant — gives a <b>308-digit</b> number for each of p and q. 1024 cells is the <b>√N scale</b>, so their product reaches N's own scale: <b>616 digits</b> (N is 617). <b>Is-or-is-not N: is-not</b> — the product is below N. Even at the one scale where the product <i>can</i> reach N, it does not. The seats <b>added</b> — 37 + 43 = 80 = 2m — are N; the strips <b>multiplied</b> are not. Multiplication is incompetent in the primes. Computed live in the window (BigInt).",
     d:()=> fullSurfaceProductFig()},
  ]},
+ {m:"XIX — the inverse: factoring, and the scaling wall", sheets:[
+   {n:33,t:"the small sandbox — trial-and-error at 8×16, and how the cost grows",
+    p:"Everything up to here runs <b>forward</b>: given the primes, build the number. Factoring is the <b>inverse</b> — given only N, find the primes — and that is the real test of the method. This sandbox goes small so the bits are visible. <b>Forward</b> (top): place the <i>known</i> factors 61 and 53 of the RSA-paper number 3233 as strips on 8×16 / 4×16 — their product is 3233 = N, trivially, because we already had the factors. That is encoding, not factoring. <b>Inverse</b> (table, computed live): given only N, search candidates until one divides it, and count the trials. Every 4 bits added to each factor multiplies the trials by about 16 — exponential. Carried to the challenge (617 digits, factors ~309 digits), that is ~10^308 trials, against ~10^80 atoms in the universe and ~10^17 seconds since the Big Bang. <b>The honest criterion:</b> the surface method is real only if, as we grow the rectangle, its trial count grows far <i>below</i> this curve. If each few extra bits multiplies the flips to try by ~16, it is this same search in another costume and dies around 15–20 digits. Breaking this curve is the whole game — and what to watch as we scale the sandbox up.",
+    d:()=> factorSandboxFig()},
+ ]},
 ];
 
 /* ---------- special figures ---------- */
@@ -763,6 +768,45 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function factorSandboxFig(){
+  const bin=(n,len)=>n.toString(2).padStart(len,"0");
+  function grid(bits, cols, rows, px){
+    const W=cols*px, H=rows*px; let s=`<svg width="${W+2}" height="${H+2}" viewBox="0 0 ${W+2} ${H+2}">`;
+    for(let i=0;i<cols*rows;i++){ const r=Math.floor(i/cols), c=i%cols, on=(i<bits.length)&&bits[i]==="1";
+      s+=`<rect x="${c*px+1}" y="${r*px+1}" width="${px-0.5}" height="${px-0.5}" fill="${on?'var(--living)':'none'}" stroke="var(--faint)" stroke-width="0.4"/>`; }
+    return s+`</svg>`;
+  }
+  // forward (trivial): the RSA-paper number 3233 = 61 x 53, factors placed as strips
+  const fp=61, fq=53, fN=fp*fq;
+  const Nrect=grid(bin(fN,128),16,8,11), pStrip=grid(bin(fp,64),16,4,11), qStrip=grid(bin(fq,64),16,4,11);
+  // inverse (the real test): trials to reach the smaller factor, computed live
+  const isPrime=n=>{ if(n<2)return false; for(let i=2;i*i<=n;i++) if(n%i===0) return false; return true; };
+  const nextPrime=n=>{ while(!isPrime(n)) n++; return n; };
+  const comma=s=>s.replace(/\B(?=(\d{3})+(?!\d))/g,",");
+  let rows='';
+  [4,8,12,16,20,24,28,32].forEach(b=>{
+    const lo=2**(b-1), p=nextPrime(lo+3), q=nextPrime(lo+((2**(b-2))|0)+1);
+    const smaller=Math.min(p,q), trials=smaller-1, Ndig=(BigInt(p)*BigInt(q)).toString().length;
+    rows+="  "+String(b).padStart(9)+"   "+String(Ndig).padStart(8)+"   "+comma(String(smaller)).padStart(16)+"   "+comma(String(trials)).padStart(18)+"\n";
+  });
+  return `<div class="fig">
+    <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
+      <div>${Nrect}<div class="cap">N = 3233 on 8×16 (128 cells)</div></div>
+      <div>${pStrip}<div class="cap">p = 61 on 4×16</div></div>
+      <div>${qStrip}<div class="cap">q = 53 on 4×16</div></div>
+    </div>
+    <div class="cap"><b>forward:</b> place the <i>known</i> factors → 61 × 53 = ${fN} = N · <b>IS N</b>. but this needed the factors already — encoding, not factoring.</div>
+  </div>
+  <div class="readout"><b>the inverse — the real test:</b> given only N, search candidates until one divides it; trials to reach the smaller factor, computed live:
+
+  bits/factor   N digits   smaller factor              trials
+${rows}
+every 4 bits added to each factor multiplies the trials by ~16 — exponential. carried out to the challenge:
+ • challenge N: 617 digits, factors ~309 digits each → smaller factor ~10^308 → ~10^308 trials.
+ • atoms in the observable universe ~10^80; seconds since the Big Bang ~10^17. no machine closes a 10^308 gap.
+
+<b>honest criterion:</b> the surface method is real only if its trial count grows far BELOW this curve as N grows. if each few extra bits multiplies the flips to try by ~16, it is this same search in another costume, and stops being doable around 15–20 digits. breaking this curve is the whole game — watch the trial count as we scale the rectangle up.</div>`;
 }
 function scaleFig(){
   const bits=bitsOf(N); // 2048
