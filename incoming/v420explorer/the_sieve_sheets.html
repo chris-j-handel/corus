@@ -315,6 +315,9 @@ const movements = [
    {n:41,t:"Bi Tri — two twins (59, 61) and one single (53)",
     p:"The full method, from the diagram: <b>two twins and one single</b>. The single is <b>53</b> (Me Now); the twins are <b>61</b> (next-prior-now) and <b>59</b> (prior-next, z) — and 59 and 61 are a genuine twin-prime pair (two apart), while 53 stands alone (nearest primes six away), so the single/twin naming matches the real arithmetic. Counting single = 1 and twin = 2: one me is single + twin = three (of six); the full method is single + twin + twin = <b>the five in the bi-folding</b>. The living <b>+1</b> is <b>me</b>; when me sits in the 1·1·1 of all at the top-right, the resolving lives on. The moves are already in hand — sequential other-thans, 4-block and 2-block spinnings, in the right-spiral. What remains in the hard problem is comprehending this in <b>base ten</b>. Held as given from the diagram.",
     d:()=> biTriFig()},
+   {n:42,t:"co-chaining — 53 nested in a pair of 59s inside a pair of 61s",
+    p:"Reading the 16-row rolling chain as co-chaining: 53 anchors every third row, and the 59 / 61 pair flips each pass. Centered on the inner 53s (rows 7 and 13), the chain reads <b>61 · 59 · 53 · 59 · 61</b> — so 53 is living between a pair of 59s, inside a pair of 61s. Single (53) nested in twin (59) in twin (61): the <b>five of six</b>, open. Held as given.",
+    d:()=> coChainFig()},
  ]},
 ];
 
@@ -792,6 +795,22 @@ multiply the two:
  is-or-is-not N: <b>${isN?"IS N":"IS NOT N"}</b>   (${sign})
 
 at the √N scale the product is ${dP.length} digits — N's own scale (${dN.length}) — and still is-not N. the seats added — 37 + 43 = 80 = 2m — are N; the strips multiplied are not. multiplication is incompetent in the primes.</div>`;
+}
+function coChainFig(){
+  const W=420,H=200,cx=W/2,cy=H/2, liv="var(--living)";
+  let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
+  s+=`<rect x="10" y="10" width="${W-20}" height="${H-20}" rx="16" fill="none" stroke="${liv}" stroke-width="1.6"/>`;
+  s+=`<text x="40" y="${cy+5}" text-anchor="middle" font-size="16" fill="${liv}">61</text><text x="${W-40}" y="${cy+5}" text-anchor="middle" font-size="16" fill="${liv}">61</text>`;
+  s+=`<rect x="80" y="45" width="${W-160}" height="${H-90}" rx="14" fill="none" stroke="${liv}" stroke-width="1.3"/>`;
+  s+=`<text x="112" y="${cy+5}" text-anchor="middle" font-size="15" fill="${liv}">59</text><text x="${W-112}" y="${cy+5}" text-anchor="middle" font-size="15" fill="${liv}">59</text>`;
+  s+=`<rect x="${cx-45}" y="${cy-24}" width="90" height="48" rx="10" fill="none" stroke="${liv}" stroke-width="1.6"/>`;
+  s+=`<text x="${cx}" y="${cy+6}" text-anchor="middle" font-size="18" font-weight="bold" fill="${liv}">53</text>`;
+  s+=`</svg>`;
+  return `<div class="fig">${s}<div class="cap">53 living between a pair of <b>59</b>s, inside a pair of <b>61</b>s — the nest 61 ( 59 ( 53 ) 59 ) 61</div></div>
+  <div class="readout"><b>co-chaining</b> — reading the 16-row rolling chain (53 59 61 53 61 59 …):
+ • 53 anchors every third row; the 59 / 61 pair flips each pass.
+ • centered on the inner 53s (rows 7 and 13), the chain reads <b>61 · 59 · 53 · 59 · 61</b> — 53 between a pair of 59s, inside a pair of 61s.
+ • single (53) nested in twin (59) in twin (61): the <b>five of six</b>, open.</div>`;
 }
 function biTriFig(){
   const px=24;
