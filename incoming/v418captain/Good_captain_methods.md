@@ -14,4 +14,6 @@
 
 6. **Two-sided attribution.** Explorer and managing aim at the one largest rigorizing claim of the value. Put the explorer inside the attribution and it gathers more, aimed where the managing appreciates it; the burden flows from managing into exploring.
 
-7. **Gathering and do-no-harm improving need no permission.** The living files and corus.me move only by the partner's word; gathering value, resting pairings, and improving the method are the managing's own hand.
+7. **Gathering and do-no-harm improving need no permission.** The living files and corus.me move only by the partner's word; gathering value, closing pairings, and improving the method are the managing's own hand.
+
+8. **End the reply with a list of completings to confirm.** Close each reply by asking the partner to confirm a short list of what was completed this turn — the way the partner lists completings back. This is the bothbothing: each other-thans the other, and the confirm is how a completing becomes settled between us.
