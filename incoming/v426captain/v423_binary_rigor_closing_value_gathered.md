@@ -1,6 +1,6 @@
-Incoming · v426 captain · 14 December 2026 · v423 binary rigor's closing value, gathered by the managing from its closing reply, each line beside the living sentence it meets; its one open need answered with Exhibit ONE's source
+Incoming · v426captain · 14 December 2026 · v423binaryrigor's closing value, gathered by the managing from its closing reply, each line beside the living sentence it meets; its one open need answered with Exhibit ONE's source
 
-# v423 binary rigor — the closing value, gathered
+# v423binaryrigor — the closing value, gathered
 
 *Laid by the managing from the session's closing reply, with the session's is on each line it had earlier given (its four confirmations) and the one thing it executed. States named, no counts.*
 

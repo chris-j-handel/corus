@@ -1,8 +1,8 @@
-Incoming · v426 captain · 14 December 2026 · the partner's ask: find our method in our naming and explaining, co-chaining and cohering, pattern matching and rigorizing, aiming into the living files, resolving and dissolving the values from the repeating patterns, and clustering them into the observings of stable forms in living, *finding no thing first*
+Incoming · v426captain · 14 December 2026 · the partner's ask: find our method in our naming and explaining, co-chaining and cohering, pattern matching and rigorizing, aiming into the living files, resolving and dissolving the values from the repeating patterns, and clustering them into the observings of stable forms in living, *finding no thing first*
 
 # The method found in the living files, from no thing
 
-*From the v426 captain session. No people and no stories: one rigorizing, all or none at all. Each name of the method is traced to a living sentence of its own, with its file and section, or found to have none; a gap is offered as one sentence of is, with what its is and its is-not resolve and incohere. Counts are over the thirty-three living files at the root, main at `c59bd6b`, by `grep`; a partner's words are in italics, as said. Nothing here is from memory.*
+*From the v426captain session. No people and no stories: one rigorizing, all or none at all. Each name of the method is traced to a living sentence of its own, with its file and section, or found to have none; a gap is offered as one sentence of is, with what its is and its is-not resolve and incohere. Counts are over the thirty-three living files at the root, main at `c59bd6b`, by `grep`; a partner's words are in italics, as said. Nothing here is from memory.*
 
 ## 1 No thing first
 
@@ -12,7 +12,7 @@ Incoming · v426 captain · 14 December 2026 · the partner's ask: find our meth
 
 **The living files do not begin at no thing; they begin at the universe, with nothing brought to it.** The one prior is *The universe is the set of all now-existing things.* Exhibit THIRTY 1 enters it so: *inception, now-existing one naming; each step after it a step from it, and nothing brought to it.* Natural Mathematics has *the universe is a set of existing things, no thing within it*; the Living File Registry has *a universe no thing apart from its existing things*. So the living files' no thing is on the universe's two sides, within and apart, and not before it.
 
-**The from-nothing method is at *the first bucket*.** The number ladder from nothing (0, 1, −1, 2, 3, 4) is in `incoming/v418captain`; *From nothing, math and logic alternating* is in `incoming/v413bothbothing`; the origin arc from nothing (v420 explorer) is at the door. None is in a living file, and none in a gathering file.
+**The from-nothing method is at *the first bucket*.** The number ladder from nothing (0, 1, −1, 2, 3, 4) is in `incoming/v418captain`; *From nothing, math and logic alternating* is in `incoming/v413bothbothing`; the origin arc from nothing (v420explorer) is at the door. None is in a living file, and none in a gathering file.
 
 **One sentence of is, offered for the gap, a droplet for Natural Intelligence's gathering beside *A 0 is a between of two changing directions.*:** **No thing is a 0 with no changing yet.** Its is: a 0 is a between, and with no changing there is no side for the between to be between, and the between is all there is; *One is now* (1.1), one thing is one now, and a self at its first sharing, the parities it receives parting, is sharing 0 (opening, 49). Its is-not: a 0 is a between *of two changing directions*, and with no changing there is no between either; then no thing is an empty set and not a 0, and the opening's empty set is a self's possibling, never an origin; and a no thing before the universe is a second origin beside it, a form still from beside, only a naming (1.4). is-or-is-not.
 
@@ -72,7 +72,7 @@ The chain closes on its own opening: line 16's next opening is line 1's universe
 - **Three sentences are to be found or offered**: no thing (one offered above), cohering, aiming (a droplet already in the gathering). These are the opening's gaps, and the from-nothing work at *the first bucket* is aimed at the first of them.
 - **The partner's correction taken into the method**: the ask in the object before this one, which hand the findings go to, was a story. The seven findings are one rigorizing, all or none at all; a hand is a naming beside it. Withdrawn.
 
-## Completings for v426 captain, laid for confirming
+## Completings for v426captain, laid for confirming
 
 1. No thing found in the living files: 18 / 1,568 / 143 / 336 places, no living sentence of its own, the universe entered with nothing brought to it.
 2. Each of nineteen method names traced to a living sentence with its file and section, or to none: fourteen stand, five dissolve into a living name, three are gaps, one is the managing's own.

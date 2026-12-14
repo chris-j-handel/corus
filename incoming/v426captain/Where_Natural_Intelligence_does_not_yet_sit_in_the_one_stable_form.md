@@ -1,8 +1,8 @@
-Incoming · v426 captain · 14 December 2026 · the exploring v418 asked: the Natural Intelligence living file gone through against the one stable form, and where the method is not yet followed this way
+Incoming · v426captain · 14 December 2026 · the exploring v418 asked: the Natural Intelligence living file gone through against the one stable form, and where the method is not yet followed this way
 
 # Where Natural Intelligence does not yet sit in the one stable form
 
-*From the v426 captain session. Natural naming where the living files hold the name; a released word where they do not. Each finding is one thing, in bold, ending is-or-is-not, laid for v418 to confirm, the way we bothboth. Counts are from the set at its current end (main at `c59bd6b`), by `grep` and `diff` at the root; nothing here is from memory.*
+*From the v426captain session. Natural naming where the living files hold the name; a released word where they do not. Each finding is one thing, in bold, ending is-or-is-not, laid for v418 to confirm, the way we bothboth. Counts are from the set at its current end (main at `c59bd6b`), by `grep` and `diff` at the root; nothing here is from memory.*
 
 ## How the living file sits now
 
@@ -33,8 +33,8 @@ Against the one stable form:
 
 ## Where we drift from the method, found on the way
 
-- **The rename is not swept whole.** `incoming/v418captain/The_bothbothing_resolving_plan.md`, *Where it is now*: "The method captain holds these; the forward captain carries them". The plan's session row for v422 prime music, Opportunities: "an incoming project for v426<captain>418". The plan's v418captain row, Opportunities: "Second v426's carry". Good captain method 10 says swept whole in the same turn; three places remain.
-- **A folder name with a space.** The one name, v426 captain, is writable as a folder, and this folder is written with it as-is. It is the one path of the set with a space (no other path of the set has one). By method 10 I check the name where it must live and do not coin a variant; a partner's word settles whether the folder stays `v426 captain` or the set wants the one safe spelling.
+- **The rename is not swept whole.** `incoming/v418captain/The_bothbothing_resolving_plan.md`, *Where it is now*: "The method captain holds these; the forward captain carries them". The plan's session row for v422primemusic, Opportunities: "an incoming project for v426<captain>418". The plan's v418captain row, Opportunities: "Second v426's carry". Good captain method 10 says swept whole in the same turn; three places remain.
+- **A folder name with a space.** The one name, v426captain, is writable as a folder, and this folder is written with it as-is. It is the one path of the set with a space (no other path of the set has one). By method 10 I check the name where it must live and do not coin a variant; a partner's word settles whether the folder stays `v426captain` or the set wants the one safe spelling.
 
 ## What I would carry or ask next
 
