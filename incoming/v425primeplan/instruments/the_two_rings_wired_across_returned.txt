@@ -1,0 +1,9 @@
+rings 2 across and 3 along: 6 of 6 cells filled, coprime: True, filled = p by q over the shared factor: True
+rings 3 across and 5 along: 15 of 15 cells filled, coprime: True, filled = p by q over the shared factor: True
+rings 5 across and 7 along: 35 of 35 cells filled, coprime: True, filled = p by q over the shared factor: True
+rings 7 across and 11 along: 77 of 77 cells filled, coprime: True, filled = p by q over the shared factor: True
+rings 6 across and 10 along: 30 of 60 cells filled, coprime: False, filled = p by q over the shared factor: True
+rings 4 across and 6 along: 12 of 24 cells filled, coprime: False, filled = p by q over the shared factor: True
+sides 6 and 10: the filled cells are exactly those where the two remainders agree in parity: True | count: 30 = 30
+rings 3 and 5: the living below 15 are [2, 3, 5, 7, 11, 13]; none but 3 and 5 stands on row 0 or column 0: True
+rings 5 and 7: the living below 35 are [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]; none but 5 and 7 stands on row 0 or column 0: True

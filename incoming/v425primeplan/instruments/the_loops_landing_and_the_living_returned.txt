@@ -1,0 +1,6 @@
+the living from 2 to 30, as where no loop lands but its own: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
+the loops landing on 6: [2, 3, 6] | on 7: [7] | on 25: [5, 25]
+the loops of [2, 3] tell the living exactly as far as 24; the next origin is 5 by 5 = 25
+the loops of [2, 3, 5] tell the living exactly as far as 48; the next origin is 7 by 7 = 49
+the loops of [2, 3, 5, 7, 11, 13, 17, 19, 23] tell the living exactly as far as 840; the next origin is 29 by 29 = 841
+origins and their twenty-fours: [(1, 0), (25, 1), (49, 2), (121, 5), (169, 7), (289, 12), (361, 15), (529, 22), (625, 26)] | each one more than a whole count: True
