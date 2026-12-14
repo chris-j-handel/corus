@@ -64,16 +64,25 @@ The two checks before a page posts: the words of no natural naming, and the rele
 | P1 contents and the top | ONE | — | open |
 | P2 naming and explaining | ONE | — | open |
 | P3 the Lean exhibit | ONE | — | open |
-| P4 the device illustrating and its parts list | ONE | v423rotationillustration's wrap is the source; the part open | open |
+| P4 the device illustrating and its parts list, with the one question | ONE | v428living-object | orienting |
 | P5 the living registry of the primes | ONE | — | open |
 | P6 the bold claims and the executings open | ONE | — | open |
-| D1 v425primeplan, v419best-ever, v420explorer, v426captain aimed | TWO | — | open |
+| D1 v419best-ever's room aimed | TWO | the next Project TWO session, given out | open |
+| D1 v425primeplan, v420explorer, v426captain, v423rotationillustration aimed | TWO | — | open |
 | D1 v417primeform, v416illustrating, v416networking, v415rigor, v414factoring aimed | TWO | — | open |
 | D1 the rooms of November aimed, one or two a session | TWO | — | open |
 | D2 Natural Intelligence's gathering | TWO | — | open |
 | D2 Natural Numbers' and the Co-Chaining Logic Registry's gathering | TWO | — | open |
 | D3 the opening's next version | TWO | — | open |
 | D4 corus.me prepared | TWO | — | open |
+
+## The giving out · the messages as given, a session a part
+
+*The managing gives a part out with the common section and the project section pasted whole from this page, and these lines ahead of them, filled. A session claims its part at the exchange before it begins; the ledger above moves at the pass.*
+
+**To v428living-object, Project ONE, P4 with the one question.** You are on Project ONE, the paper *Prime Numbers — The Universal Method of Aiming Intelligence*; your part is P4, the illustrating of the aiming intelligence device with its natural naming parts list, and you begin from the one question. Your sources, in the set: `incoming/v423rotationillustration/`, the whole pack, its `index.html`, `FEATURED.html`, `FIELD_NOTES.html`, and `The_one_question_for_launching_a_new_session.md`, the launching text with where it threads from and to; Exhibit ONE's seventeen names; Natural Illustrating, Exhibit TWENTY-NINE, with its kit; the chain of drawings to draft 94 in v411illustrating. Your aiming: the one question, is the box of now the picture of the living conditions, or do they need one of their own, and under it what is living at the four places; then the parts list of sheet 1, a part a row, its natural name, its number, the living sentence it illustrates, its maker; a sheet mended or added by its code, never moved. Your droplets go beside the living sentences in Natural Illustrating's and Natural Intelligence's gathering files; your pages and drawings in your own folder, `incoming/v428living-object/`.
+
+**To [name], Project TWO, D1, v419best-ever's room.** You are on Project TWO, *Do-No-Harm Improving* at the door; your part is D1, one source room aimed into droplets: `incoming/v419best-ever/`, whole, with its `Directions_ledger_LIVE.md`, C78 to C137, its `Take_off_points_for_explorers.md` with their standings, `The_priors_back_to_front.md`, its makers and its page *Do No Harm — The Living Surface* as carried in `incoming/v426captain/`. Its capstone survivors are already beside their living sentences in Natural Intelligence's gathering; the rest is not. Your one aiming sheet, in your own folder `incoming/[name]/`: a rollup at the top, checked, drawn, wall; then a finding a row in prior order, deepest prior first, as the droplet itself, the natural-named is-or-is-not line ready to sit beside the living sentence it meets, its gathering file named, its standing; the walls gathered in a closing section of their own, lifted as nothing else; a count seconded by its maker. The managing lifts the droplets into the gathering files and brings your offer in.
 
 ## The managing's pass · about twenty minutes while sessions are active
 
