@@ -6,7 +6,9 @@ Incoming · v425primeplan · 14 December 2026 · the working document the partne
 
 ---
 
-## Tab 1 · From no thing to the living numbers
+## Tab 1 · Prime Numbers, The Universal Method of Orienting Intelligence from Nothing
+
+*The title the partner gave on 14 December; before it the tab was headed From no thing to the living numbers.*
 
 Start with no thing and one step. From only that, some numbers turn out to be living, and one simple method finds every one of them.
 
@@ -83,7 +85,7 @@ When a known thing surfaces:
 
 ### Choices to settle together
 
-- [ ] Title and subtitle. The heading above is a placeholder.
+- [x] Title, given: Prime Numbers, The Universal Method of Orienting Intelligence from Nothing. A subtitle is open.
 - [ ] Add the −1 direction to the checked file, so the file starts from no thing, +1 and −1 as this page does.
 - [ ] Say "living" throughout, with "prime" given once as the usual name, as this page now does?
 - [ ] The file counts 2 as living. Keep it so, or state 2 apart as the alternation of odd and even?

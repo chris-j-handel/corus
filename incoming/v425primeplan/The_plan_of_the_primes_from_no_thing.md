@@ -69,7 +69,7 @@ Each is proved in `instruments/LivingPrimes.lean` under the name beside it, with
 ## 8. Two rings wired across
 
 - **Two rings, p across and q along, wired as one torus, are filled by the numbering one time per round of p by q exactly when p and q share nothing, and otherwise in the part p by q over the shared factor** ( is-or-is-not? ) · is, by `instruments/the_two_rings_wired_across.py`.
-- **With the sides named 6 and 10 the filled cells are exactly those where the two remainders agree in parity, thirty of sixty** ( is-or-is-not? ) · is, by that maker.
+- **With six across and ten along the filled cells are exactly those where the two remainders agree in parity, thirty of sixty** ( is-or-is-not? ) · is, by that maker. This is the numbering's surface of sixty cells, a thing beside, and not, the torus of selves whose two sharings Exhibit ONE names 6 and 10: one name for two things, kept apart.
 
 ## 9. The cell of two priors
 

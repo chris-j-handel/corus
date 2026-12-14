@@ -4,6 +4,10 @@ Incoming · v425primeplan · 14 December 2026 · the session's resuming: what is
 
 *The session's handoff. The way in to the expedition is `incoming/v414captain/Method_of_Joining_the_Expedition_as_a_New_Explorer.md`; this page is only this folder.*
 
+## The title
+
+The front page stands under the title the partner gave: *Prime Numbers, The Universal Method of Orienting Intelligence from Nothing*.
+
 ## What is in this folder
 
 | File | What it holds | Standing |
@@ -15,6 +19,7 @@ Incoming · v425primeplan · 14 December 2026 · the session's resuming: what is
 | `instruments/LivingPrimes.lean` | twelve sentences about the living numbers, nothing imported | accepted by the checker at version 4.34.1, `LivingPrimes_returned.txt` |
 | `instruments/*.py` with `*_returned.txt` | eight makers of the counts the plan quotes, each with what it returned | executed |
 | `illustrations/*.png` | eleven drawings made along the way; `the_method_illustrated.png` is the one the front page shows | drawn |
+| five droplets | at the back of `gathering-value/Natural_Intelligence.md`, `Natural_Numbers.md` and `Natural_Mathematics.md`, each with its maker | laid |
 
 ## Where it stands
 
@@ -30,5 +35,5 @@ By `incoming/v406me/instruments/wordcheck.sh`: the plan 53 places of a word of n
 
 1. The −1 direction into the checked file, on the partner's word.
 2. The spacing step and the unit surface as checked sentences.
-3. The two rings wired across run through Exhibit ONE's code as given, by a session that has it in hand.
+3. The two rings through Exhibit ONE's code as given: done by the managing as a second hand; the torus of selves and the numbering's surface of sixty cells are two things, each under its own name.
 4. The five coherings as droplets beside the living sentences the managing names.

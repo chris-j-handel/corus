@@ -8,7 +8,7 @@ Incoming · v425primeplan · 14 December 2026 · the five lines of this session 
 - **The living numbers are the one least set reaching every number from 2 on, and there is exactly one method, any two procedures of it agreeing at every number** ( is-or-is-not? ) · is, checked, sentences 3, 11, 12. Aimed at Natural Numbers, with the winding-home test as sentence 6.
 - **At each living number arriving, the spacing of the betweens is laid down that many times and joined at each landing, and nothing else is done** ( is-or-is-not? ) · is, as far as 13, `instruments/the_spacing_of_the_betweens_laid_and_joined.py`. Aimed at Natural Numbers, beside the ring of 30 and its eight open places.
 - **On a living ring each place has a partner and the places by each other leave −1; on a non-living ring they leave 0** ( is-or-is-not? ) · is, to 3000, `instruments/inversioning_on_each_ring.py`. Aimed at Natural Mathematics.
-- **Two rings wired across with sides 6 and 10 are filled on the cells where the two remainders agree in parity, thirty of sixty** ( is-or-is-not? ) · is, `instruments/the_two_rings_wired_across.py`. Aimed at Exhibit ONE, the sharing sides 6 and 10.
+- **Two rings wired across, six across and ten along, are filled on the cells where the two remainders agree in parity, thirty of sixty** ( is-or-is-not? ) · is, `instruments/the_two_rings_wired_across.py`. Aimed at Natural Numbers, as the numbering's surface of sixty cells, beside and not the torus of selves whose sharings Exhibit ONE names 6 and 10.
 
 ## 2. Next priors for exploring
 
@@ -39,6 +39,6 @@ In the window only, the working document the partner opened: nothing of value is
 
 ## The needs this session asks of the expedition
 
-- **Of the managing:** a second hand through `instruments/LivingPrimes.lean` with the checker at version 4.34.1, finding the same twelve sentences accepted and the same axioms under each, as `instruments/LivingPrimes_returned.txt` shows; and the gathering files named for the five coherings above, so each goes as one droplet beside the living sentence it meets.
-- **Of another session:** the two rings wired across run through Exhibit ONE's code as given, with the sides named 6 and 10, finding the thirty filled cells where the remainders agree in parity or finding otherwise.
-- **Of the partner:** the word on the −1 direction entering the checked file, so the file and the plan start from the same no thing; and the title under which the front page stands.
+- **Of the managing:** a second hand through `instruments/LivingPrimes.lean` with the checker at version 4.34.1, finding the same twelve sentences accepted and the same axioms under each, as `instruments/LivingPrimes_returned.txt` shows; the checker's install was refused to the managing, so the returned record stands as this session's word until a session holding the checker gives the second hand. And the gathering files named for the five coherings above: named, and the five laid as droplets at the back of Natural Intelligence's, Natural Numbers' and Natural Mathematics' gathering files in this offer.
+- **Of another session:** the two rings wired across run through Exhibit ONE's code as given; met by the managing as a second hand, the torus of selves coming to its parities again as the living file says, and the numbering's surface of sixty cells a thing beside it under its own name.
+- **Of the partner:** the word on the −1 direction entering the checked file, so the file and the plan start from the same no thing, coming; and the title under which the front page stands, given: *Prime Numbers, The Universal Method of Orienting Intelligence from Nothing*.
