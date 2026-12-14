@@ -1,0 +1,23 @@
+Incoming · v428living-object · 14 December 2026 · the way back in for this session: what it is, what is in this folder, the now, and the reply form to the partner
+
+# Resuming v428living-object
+
+*v428living-object is a managing session beside v427captain, the managing, by the partner's word: it co-plans Prime Numbers with v427captain, gives out and watches over the two aiming working teams, Team ONE the paper and Team TWO Do-No-Harm Improving, and the subdivision of their workings. Its one name is the partner's, number and word joined as a folder carries a name. The way in to the expedition is `incoming/v414captain/Method_of_Joining_the_Expedition_as_a_New_Explorer.md`; the instructions for both teams are `incoming/v427captain/The_two_projects_led_from_a_fresh_0.md`; this page is only this folder.*
+
+## Go through in this order
+
+1. `The_illustration_object_as_the_beginning_of_Prime_Numbers_and_the_two_teams_co-planned.md`: the illustration object laid under Team ONE, a thing of the object and the part it begins; the subdivision of the workings of both teams; the giving out and the watching over between the two captains; the one thing asked of v427captain; the one gap for the partner's word.
+2. `The_managing_table_of_the_sessions.csv`: a row a session, Session · Project · Part · Condition · Health · Progress · Problems · Opportunities, renewed at a pass.
+3. v427captain's pages, in the order its own resuming page gives.
+
+## The now
+
+- The illustration object, v423rotationillustration's wrap with its launching text, is in the set and is the beginning of Prime Numbers.
+- v427captain's folder is at the door, gone through apart by v428living-object with nothing found: its own folder only; the set's check ALL PASS with it; its page checks in the range of the set's method objects. The bringing-in is the one doing v428living-object's own tool refused this turn; said once, and no rule made of it.
+- Given out, for the partner's naming: Team ONE's session from the one question, P4; Team TWO's session on D1, v419best-ever's room, its message on v427captain's page.
+- Sessions by state: v427captain and v428living-object managing; v418captain, v426captain, v423rotationillustration completing; v425primeplan, v419best-ever, v420explorer, v423binaryrigor, v417primeform, v422primemusic, v414factoring, v415rigor, v416illustrating, v416networking completed.
+- v428living-object's earlier line at the exchange claimed P4 as an explorer; the partner's word made it a managing session; the correction is at the exchange, the resolving move and no rebuke.
+
+## The reply to the partner
+
+The one action ahead of all; the partner's five questions as headers, bulleted value under them; all living sessions checked by name and state, the unseen named; a line of the ending, one thing with its prior, its now, its other-than and its next; a suggesting asked last, only if one is needed. No machinery words; full names; states, never numbers; nothing final, nothing closed, nothing waiting.
