@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>N surface tables</title>
+<style>
+ :root{--bg:#0f1115;--panel:#161a20;--line:#2a2f37;--mut:#8b94a3;--txt:#e6e6e6}
+ *{box-sizing:border-box} body{font-family:ui-monospace,Menlo,Consolas,monospace;margin:0;background:var(--bg);color:var(--txt)}
+ header{padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+ h1{font:600 15px system-ui;margin:0 0 3px} .sub{font:12px system-ui;color:var(--mut)}
+ .tabs{display:flex;gap:4px;padding:8px 16px;background:#12151b;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+ .tabs button{font:12px system-ui;padding:6px 11px;border:1px solid var(--line);background:#1b2027;color:#cdd3db;border-radius:6px;cursor:pointer}
+ .tabs button.active{background:#2d6cdf;border-color:#2d6cdf;color:#fff}
+ .note{font:12px/1.5 system-ui;color:#c7cdd6;padding:8px 16px;max-width:1000px}
+ .legend{font:11px system-ui;color:var(--mut);padding:0 16px 8px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+ .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:4px}
+ .wrap{overflow:auto;padding:4px 16px 48px}
+ table{border-collapse:collapse;font-size:10px}
+ td,th{width:17px;height:17px;text-align:center;padding:0;border:1px solid #1c2128}
+ th{color:#5c6472;font:9px system-ui;border:none}
+ .anchor{outline:2px solid #3ecf8e;outline-offset:-2px;z-index:2}
+ .center{outline:2px solid #e05a5a;outline-offset:-2px;z-index:3}
+ .read{outline:2px solid #e0a33e;outline-offset:-2px;z-index:2}
+ .cross td.col51{box-shadow:inset 2px 0 #e05a5a, inset -2px 0 #e05a5a}
+ #doc{padding:4px 16px 48px;max-width:820px;font:13px/1.65 system-ui;color:#d7dce4}
+ #doc h2{font:600 16px system-ui;color:#fff;margin:6px 0 10px}
+ #doc p{margin:0 0 11px} #doc b{color:#fff} #doc i{color:#e0a33e;font-style:normal}
+</style></head>
+<body>
+<header><h1>N on the all-parity surface &mdash; the tables</h1>
+<div class="sub">2048 places &middot; 64 columns &times; 32 rows &middot; written from the top-left corner (0,0) &mdash; the first digit, always a 1 &mdash; then left to right along each row, top row down.</div></header>
+<div class="tabs" id="tabs"></div>
+<div id="doc"></div>
+<div class="note" id="note"></div>
+<div class="legend" id="legend"></div>
+<div class="wrap" id="wrap"><table id="grid"></table></div>
+<script>
+const BITS="11010111011011110010100100000000011000100111110011111011000111101010111100010000110010010110000010111011111100101111001000101100111011000101001110010110001010100000010101001001011000101110001110000001110011111001111001010000101110010101000010000010101101110100101100001010111111110001110110101110101000001100010111010010010011001010000101101010101011000011001000000010100001100000110100110010010001000001111111011101001011111001000100101001100011100110111000100110100000011001010101110000000111101100111110100111010001100000010100110001111100001101010001100111000001101100100100001011101010000101010010111010011100100110011110111101001101000101001101011111010111011010000011100110001110111010011100010111000011010101011100111111010000001011111000001000000110010000010100000100101011100110100011101010110100000010011010111110000111000001010100001111001100001011111110110101101011110001000011010001111001000111100010100011111110100000010101110100101110000000110110110001000111001010101000001010010011111110010011000101011000110110111010111011001010000011111000000011111101000100110110000101011100111011010101101010011000110111110110100101100010101000111001010001000100011011001010000100111101111111001001100110100111011011011001000101010000110000100011011001011100100110101000100011000010001101001011101011011010010001011101100011101010011100111000000001101000010111000001110110110100110001011110100011001001110111001011111011110011001010010101100011000011000110101011001010111111010111100011000101011101001011101101011001000101010110000001001000100001011000111110111011111101101110000001000001101100011001001101101100011000011101001101011111010010111101010001101101010010011100011110001101110100010101010010111000011010100101100100111110111101000011110010101111011001011101011000111000101011111111011011011110010011101001011001110011101110010010100110000100111110010101111110011110000110110111010100000001100011110001000100110010000001100110100010110010011000101101111011101100001001001111100001110001011100110101111111111110000001011111111000011111";
+const DOC="\n<h2>Reading N on the surface &mdash; the method</h2>\n<p>N is one number, 617 digits, written in 0s and 1s &mdash; a span of 2048 places. It is laid on this surface <b>64 across and 32 down</b>, written from the <b>top-left corner</b> and running left to right along each row, top row down.</p>\n<p><b>The first digit.</b> Every number starts with a <b>1</b> &mdash; a leading 0 is never written. That first 1 is the <b>one prime other-than</b>: not a quantity, but the single primal distinction, 1 rather than 0, that opens the number. It carries no information &mdash; it is the same first act for every number. So the first digit tells nothing on its own; a number is only fixed once an end is reached from it.</p>\n<p><b>The only scaling is span length.</b> Because the first digit is always 1, nothing about the number's size lives in it. The size is the <b>span</b> &mdash; how many places run from the first 1 to the end. Two numbers of the same length sit in the same universe; one more place steps to the next. The universes are themselves lengths &mdash; 3, 5, 7, &hellip;, 2049 places up the 4<sup>k</sup>+1 ladder &mdash; and N's seat is its span of 2048, held just under 4<sup>1024</sup>+1.</p>\n<p><b>The two grounds.</b> <b>0</b> is the all-parity &mdash; the all, the undistinguished base. <b>1</b> is the me-parity &mdash; the first other-than-0, the me, the orienting. From these two alone a <b>me-now</b> twin-primes its universes of nexts, each bi-coupled with the other-than-all-parity; the <b>twins</b> are those bi-couplings, a me and its other-than born as a pair.</p>\n<p><b>The arithmetic is the other-than slide.</b> Two tests in order: <i>other-than-0</i> (a 1 passes) and <i>other-than-other-than</i> (a 2 is excess, and slides right through the 1s to the first 0, the waiting place). Only adding and subtracting &mdash; multiplication is area <i>read</i> on the surface, never performed. <b>Betweening</b> (the middle m) is reading the total from its second digit; the halving is a move, not a division.</p>\n<p><b>The tables.</b> Each tab reads this same surface a different way: <b>Binary</b> &mdash; the raw 0s and 1s, first digit top-left. <b>All-parity (other-thans)</b> &mdash; each digit set against the even-column parity: 0 where it agrees, 1 where it is an other-than. <b>Additive net</b> &mdash; the digit plus one at the even columns, values 0/1/2. <b>Me-parity cone @(6,51)</b> &mdash; the diamond from the meeting cell (6,51), column 51 running the 0-cross down through the centre.</p>\n<p><b>The aim.</b> The whole story we are walking to: the <b>twin priming of the entire numbering from 0 to N</b> &mdash; every twin standing in its place, built by adding (the other-than slide), betweening to the middle m, out and back across the span &mdash; and from that, <b>the p and q</b>. Not by factoring (a fake journey), but read on the living surface.</p>\n";
+const COLS=64, ROWS=32;
+const g=[]; for(let r=0;r<ROWS;r++){const row=[];for(let c=0;c<COLS;c++)row.push(+BITS[r*COLS+c]);g.push(row);}
+const par=c=>(c%2===0?1:0);
+const me=(r,c)=>(((r-6)+(c-51))%2+2)%2;
+const TABS=[
+ {name:"The method", doc:DOC},
+ {name:"Binary", note:"N written in 0s and 1s. The first digit — the one worth the most, always a 1 — sits at top-left (0,0); the writing runs left to right along each row, top row down. The first writing, before any parity.",
+  val:(r,c)=>g[r][c], col:v=>v? "#2d6cdf":"#12151b", fg:v=>v?"#fff":"#39414e",
+  legend:[["#12151b","0"],["#2d6cdf","1"]]},
+ {name:"All-parity (other-thans)", note:"Remove all parity = each digit set against the even-column parity. 0 where the digit agrees with the parity, 1 where it is an OTHER-THAN. Top-left 1 agrees → 0.",
+  val:(r,c)=>g[r][c]^par(c), col:v=>v? "#e0a33e":"#12151b", fg:v=>v?"#1a1205":"#39414e",
+  legend:[["#12151b","0 (agrees)"],["#e0a33e","1 (other-than)"]]},
+ {name:"Additive net", note:"The all-parity net = the digit plus 1 at the even columns. Values 0 / 1 / 2. Top-left = 1+1 = 2.",
+  val:(r,c)=>g[r][c]+par(c), col:v=>["#12151b","#394b6e","#2d6cdf"][v], fg:v=>v?"#fff":"#39414e",
+  legend:[["#12151b","0"],["#394b6e","1"],["#2d6cdf","2"]]},
+ {name:"Me-parity cone @(6,51)", note:"The cone from the meeting cell (6,51): net + me-parity − 1. The diamond, with column 51 (red) running the 0-cross down through the centre.",
+  val:(r,c)=>g[r][c]+par(c)+me(r,c)-1, col:v=>({"-1":"#7a3b3b","0":"#12151b","1":"#394b6e","2":"#2d6cdf"})[v], fg:v=>v>0?"#fff":"#9aa4b2",
+  legend:[["#7a3b3b","−1"],["#12151b","0"],["#394b6e","1"],["#2d6cdf","2"]], cross:true}
+];
+const reads=[[3,35],[5,35]];
+function draw(ti){
+ const T=TABS[ti];
+ [...document.querySelectorAll(".tabs button")].forEach((b,i)=>b.className=i===ti?"active":"");
+ const docEl=document.getElementById("doc"), noteEl=document.getElementById("note"), legEl=document.getElementById("legend"), wrapEl=document.getElementById("wrap");
+ if(T.doc){ docEl.innerHTML=T.doc; docEl.style.display="block"; noteEl.style.display="none"; legEl.style.display="none"; wrapEl.style.display="none"; return; }
+ docEl.style.display="none"; noteEl.style.display="block"; legEl.style.display="flex"; wrapEl.style.display="block";
+ noteEl.textContent=T.note;
+ legEl.innerHTML="";
+ T.legend.forEach(([c,l])=>{const s=document.createElement("span");s.innerHTML='<span class="sw" style="background:'+c+'"></span>'+l;legEl.appendChild(s);});
+ const extra=document.createElement("span"); extra.innerHTML='<span class="sw" style="outline:2px solid #3ecf8e"></span>(0,0) anchor &nbsp; <span class="sw" style="outline:2px solid #e05a5a"></span>(6,51) centre &nbsp; <span class="sw" style="outline:2px solid #e0a33e"></span>(3,35)/(5,35)'; legEl.appendChild(extra);
+ const tb=document.getElementById("grid"); tb.className=T.cross?"cross":"";
+ let hd="<tr><th></th>"; for(let c=0;c<COLS;c++) hd+="<th>"+(c%4===0?c:"")+"</th>"; hd+="</tr>";
+ let body="";
+ for(let r=0;r<ROWS;r++){
+  body+="<tr><th>"+r+"</th>";
+  for(let c=0;c<COLS;c++){
+   const v=T.val(r,c);
+   let cls=(c===51?"col51":"");
+   if(r===0&&c===0)cls+=" anchor"; if(r===6&&c===51)cls+=" center";
+   if(reads.some(p=>p[0]===r&&p[1]===c))cls+=" read";
+   body+='<td class="'+cls.trim()+'" style="background:'+T.col(v)+';color:'+T.fg(v)+'">'+v+'</td>';
+  }
+  body+="</tr>";
+ }
+ tb.innerHTML=hd+body;
+}
+const tabsEl=document.getElementById("tabs");
+TABS.forEach((T,i)=>{const b=document.createElement("button");b.textContent=T.name;b.onclick=()=>draw(i);tabsEl.appendChild(b);});
+draw(0);
+</script>
+</body></html>
