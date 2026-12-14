@@ -1,0 +1,12 @@
+the open places of a thirty: [1, 7, 11, 13, 17, 19, 23, 29]
+   0 to 29   01111111   non-living at the open places: [1]
+  30 to 59   11111011   non-living at the open places: [49]
+  60 to 89   11110111   non-living at the open places: [77]
+  90 to 119  01111110   non-living at the open places: [91, 119]
+ 120 to 149  01101101   non-living at the open places: [121, 133, 143]
+ 150 to 179  11011011   non-living at the open places: [161, 169]
+ 180 to 209  10111100   non-living at the open places: [187, 203, 209]
+ 210 to 239  10011111   non-living at the open places: [217, 221]
+for 7, 11, 13, 17, 19, 23, 29, 31: the 0 of the ring of p passes through each of the eight places one time within p thirties: holds
+the ring of 7 at the open places: [7, 49, 77, 91, 119, 133, 161, 203] -> places [7, 19, 17, 1, 29, 13, 11, 23]
+eight bits rolled by a fixed other-than step come round to same after 255 steps; 255 = 3 by 5 by 17 = 255

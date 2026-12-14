@@ -1,0 +1,21 @@
+prior none  | sees nothing        -> next none  | gives none 
+prior none  | sees plus only      -> next plus  | gives plus 
+prior none  | sees minus only     -> next minus | gives minus
+prior none  | sees plus and minus -> next none  | gives none 
+prior plus  | sees nothing        -> next minus | gives minus
+prior plus  | sees plus only      -> next plus  | gives none 
+prior plus  | sees minus only     -> next minus | gives minus
+prior plus  | sees plus and minus -> next minus | gives minus
+prior minus | sees nothing        -> next plus  | gives plus 
+prior minus | sees plus only      -> next plus  | gives plus 
+prior minus | sees minus only     -> next minus | gives none 
+prior minus | sees plus and minus -> next plus  | gives plus 
+prior both  | sees nothing        -> next both  | gives both 
+prior both  | sees plus only      -> next plus  | gives plus 
+prior both  | sees minus only     -> next minus | gives minus
+prior both  | sees plus and minus -> next both  | gives both 
+all sixteen cases: next is what is seen when it is one-sided, otherwise the prior turned over; gives is what is new
+left alone from none : none -> none -> none -> none -> none
+left alone from plus : plus -> minus -> plus -> minus -> plus
+left alone from minus : minus -> plus -> minus -> plus -> minus
+left alone from both : both -> both -> both -> both -> both

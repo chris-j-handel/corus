@@ -1,0 +1,14 @@
+'LivingPrimes.exactly_one_method' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LivingPrimes.procedures_agree' depends on axioms: [propext, Quot.sound]
+'LivingPrimes.method_holds_all' depends on axioms: [propext, Quot.sound]
+'LivingPrimes.method_is_the_only_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LivingPrimes.living_or_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LivingPrimes.isLiving_iff' depends on axioms: [propext, Quot.sound]
+'LivingPrimes.living_past_every_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LivingPrimes.living_same_in_every_sequencing' depends on axioms: [propext, Quot.sound]
+'LivingPrimes.numbering_unique' does not depend on any axioms
+'LivingPrimes.living_is_the_least_method' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LivingPrimes.least_method_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LivingPrimes.living_iff_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+lean 4.34.1 · sha256 of LivingPrimes.lean begins 547102bf9d5cc14f

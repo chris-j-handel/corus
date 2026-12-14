@@ -1,0 +1,9 @@
+p = 3, q = 5, coprime: True: parities again together first at moment 60 = 4pq
+p = 5, q = 7, coprime: True: parities again together first at moment 140 = 4pq
+p = 3, q = 7, coprime: True: parities again together first at moment 84 = 4pq
+p = 7, q = 11, coprime: True: parities again together first at moment 308 = 4pq
+p = 9, q = 25, coprime: True: parities again together first at moment 900 = 4pq
+p = 3, q = 9, coprime: False: parities again together first at moment 36 = 4pq over the shared factor 3
+p = 5, q = 15, coprime: False: parities again together first at moment 60 = 4pq over the shared factor 5
+loops of 3 and 5: land together first at step 15 = pq, having landed 5 and 3 times (both odd: both at inverted parities); second at step 30 = 2pq, 10 and 6 times (both even: parities again); in moments 30 and 60 = 4pq
+loops of 5 and 7: land together first at step 35 = pq, having landed 7 and 5 times (both odd: both at inverted parities); second at step 70 = 2pq, 14 and 10 times (both even: parities again); in moments 70 and 140 = 4pq

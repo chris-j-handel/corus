@@ -1,0 +1,8 @@
+ring of 6, spacing of the betweens: [4, 2]
+5 arrives: 2 betweens laid 5 times = 10, 2 joins, 8 betweens = the spacing of the ring of 30
+   ring of 30: [6, 4, 2, 4, 2, 4, 6, 2]
+7 arrives: 8 betweens laid 7 times = 56, 8 joins, 48 betweens = the spacing of the ring of 210
+11 arrives: 48 betweens laid 11 times = 528, 48 joins, 480 betweens = the spacing of the ring of 2310
+13 arrives: 480 betweens laid 13 times = 6240, 480 joins, 5760 betweens = the spacing of the ring of 30030
+the living to 1000000 : each between holds an odd count of non-living; a between is two-kind, four-kind or same; two-kind and four-kind take turns: holds
+the kinds from 5 on: [2, 4, 2, 4, 2, 4, 'same', 2, 'same', 4, 2, 4, 'same', 'same', 2, 'same', 4, 2, 'same', 4, 'same', 8, 4, 2]

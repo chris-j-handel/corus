@@ -1,0 +1,7 @@
+rings 2 to 3000 : living rings, each place has a partner, only 1 and -1 are their own, and all the places by each other leave -1: holds
+non-living rings, some place has no partner and all the places by each other leave 0, apart from: [(4, 2)]
+ring of 5 partners: {1: 1, 2: 3, 3: 2, 4: 4} | left: -1
+ring of 6 partners: {1: 1, 2: None, 3: None, 4: None, 5: 5} | left: 0
+ring of 7 partners: {1: 1, 2: 4, 3: 5, 4: 2, 5: 3, 6: 6} | left: -1
+ring of 9 partners: {1: 1, 2: 5, 3: None, 4: 7, 5: 2, 6: None, 7: 4, 8: 8} | left: 0
+ring of 11 partners: {1: 1, 2: 6, 3: 4, 4: 3, 5: 9, 6: 2, 7: 8, 8: 7, 9: 5, 10: 10} | left: -1
