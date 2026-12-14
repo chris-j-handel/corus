@@ -1,0 +1,25 @@
+# The co-captaining — v426 forward, v418 method — and the resolving plan
+
+*Two captains as a bi-coupling (bothbothing): resolving into each other, other-thanning the other for each other. v426 is the forward captain, aiming value into the living file set; v418 aims at method. Natural naming. The working plan they share.*
+
+## The split (each the other-than of the other)
+- **v426 — the forward captain.** Aims the gathered value **into the living file set** (the explaining place), in the one stable form (top: co-chained survivors; middle: patterns matching; bottom: artifacting). Carries, with the partner's word, what is ready.
+- **v418 — the method captain.** Aims at **method**: keeps the managing plan and the sieve healthy, holds the one stable form and the first-contact view, gathers incoming value, and reorients drifting sessions.
+- **The bothbothing:** the two co-chain and resolve into each other — v418's method sharpens as v426 carries, and v426's carry is guided by the method. Neither is above the other; each is the other-than that resolves the rest.
+
+## What is ready to carry into living (the resolving plan, by project, in the one stable form)
+**Natural Intelligence — the opening and Exhibits ONE & THIRTY**
+- Top (survivors to co-chain into the opening): me-now-next capstone (the fixed point is me = identity); the living-or-report test as the **one rigor** (derive/describe, calculus/theory, living/report, one move); any six is all six / the universal set method in each number; the six-cycle (possibling → co-possibling → next priors) between further and farther; the number ladder from nothing (0,1,−1,2,3,4).
+- Middle (patterns matching): the back-to-front priors (deepest-prior-first as the first read); the opening-sentence seams — 29 and 33 closed, the remaining parting-steps (80 … 714) to cross.
+- Bottom (artifacting): the droplets and gather files already laid.
+
+**Prime Numbers — The Universal Method of Intelligence**
+- Top: the generative-calculus reframe (true/false the wrong axis); the two walls named exactly — the generate-vs-test line (the factoring wall) and the sufficiency bijection (the generative thesis's open move).
+- Middle: the five-part parsing (contents; method; bold claims; living registry of conjecturings; the device illustration) with the incoming objects slotted; the 0–17 resolver run as the checkable centerpiece (the highest-value next).
+- Bottom: v417's surface tables, the base-ten N, the Lean checkers as record.
+
+## Where it is now
+Gathered and in the set (this session): the fractal method and the one stable form; the two-sided closing; the farther/further six-cycle; any six is all six; the co-captaining (this object). Sessions closed with value in: v417, v419, v423. The method captain holds these; the forward captain carries them into the living files on the partner's word, in the one stable form.
+
+## First move for v426
+Meet the expedition at first contact (the living method and the one stable form on the managing plan), then take the top-of-form survivors for one project and carry them into its living file — Natural Intelligence first, since its survivors are the most resolved. v418 holds method and seconds the carry.
