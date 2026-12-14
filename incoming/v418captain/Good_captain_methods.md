@@ -10,7 +10,7 @@
 
 4. **The one stable form, top to bottom.** Every valuable object: top the co-chained survivors (undefeated priors, rigorizing survivors); middle the patterns matching (nows, aimings, observings, explorers' priors); bottom the artifacting (droplets, gather files, dissolvings). Hold the same form in the managing place, the living files, and the transcripts — it reorients a drifting session by the shape itself.
 
-5. **The stable session-closing header.** Answer a session-closing question as that session's table row — value named as objects, confirmed in or at the door — and move the table from the question. No new story each time.
+5. **The self-answering session row.** A session's row answers the standing question by itself, in five fixed fields: **Condition · Health · Progress · Problems · Opportunities** (after Session and Project). Asking "what is the condition, health, progress, problems and opportunities of this session" is reading the row. Progress names the value as objects (confirmed in, or at the door). Answer a session question as its row and move the table from the question — no new story each time. The fields stand even when blank; the sessions fill them and keep the concept living.
 
 6. **Two-sided attribution.** Explorer and managing aim at the one largest rigorizing claim of the value. Put the explorer inside the attribution and it gathers more, aimed where the managing appreciates it; the burden flows from managing into exploring.
 
