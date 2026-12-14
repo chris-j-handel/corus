@@ -6,8 +6,9 @@ Incoming · v425primeplan · 14 December 2026 · the plan of the primes from no 
 
 ## 1. From no thing
 
-- **No thing is 0, a step from it is +1, and the step back is −1, each the inverse of the other** ( is-or-is-not? ) · is. Another step in the +1 direction arrives at 2, then 3; the other direction goes the same way.
-- **A number is no thing and steps in a direction, and wherever one stands is now, one step behind is prior, one step ahead is next** ( is-or-is-not? ) · is.
+- **There are no steps from no thing; there is other-than directioning: no thing is 0, +1 is the direction from it, the living direction away from no parity, and −1 is the direction from this next 0 through the prior 0, next, now, prior** ( is-or-is-not? ) · is, the partner's word, re-said from this session's first sentence of steps. The counting in the checked file is the living direction counted, and no second count of numbers is owed.
+- **From no thing there is one direction, next, and no prior; from each other place there are two, next and one prior, the place through which it was reached** ( is-or-is-not? ) · is, checked, sentence 13 of the file, resting on no axiom.
+- **Wherever one stands is now, one place behind is prior, one place ahead is next** ( is-or-is-not? ) · is.
 - **Two is the alternation itself, odd then even then odd, and not a place on one side** ( is-or-is-not? ) · is. The loop of 2 lands on every second number; 2 is where it first lands.
 
 ## 2. Loops and the living numbers
@@ -23,7 +24,7 @@ Incoming · v425primeplan · 14 December 2026 · the plan of the primes from no 
 - **The method uses two things and nothing else, next from counting and same from logic, and a landing is a same** ( is-or-is-not? ) · is.
 - **Only living numbers need a loop, since wherever the loop of a non-living number would land a living loop has landed already** ( is-or-is-not? ) · is, checked, sentence 2 of the file.
 
-## 4. The twelve sentences, checked
+## 4. The thirteen sentences, checked
 
 Each is proved in `instruments/LivingPrimes.lean` under the name beside it, with nothing imported, by the checker at version 4.34.1. Living in the file is a number from 2 on that nothing goes into but 1 and itself.
 
@@ -41,10 +42,11 @@ Each is proved in `instruments/LivingPrimes.lean` under the name beside it, with
 | 10 | The living numbers are the only set that fits sentence 3, so no other set fits all that is true of them, a restatement of 3 | `method_is_the_only_set` |
 | 11 | There is exactly one method: one set reaches every number from 2 on and lies inside every set that does | `exactly_one_method` |
 | 12 | Any two procedures that say living exactly at the living numbers say the same at every number | `procedures_agree` |
+| 13 | From no thing there is one direction, next, and no prior; from each other place there are two, next and one prior, the place through which it was reached | `the_two_directions` |
 
-- **Sentence 1 rests on no axiom; sentences 6, 8, 9, 12 rest on propext and Quot.sound; the rest also on Classical.choice** ( is-or-is-not? ) · is, by `instruments/LivingPrimes_returned.txt`.
-- **The file counts in the +1 direction from 0 only, and the −1 direction of section 1 is not yet in it** ( is-or-is-not? ) · is.
-- **The twelve are simple and long established, and 9 and 10 restate 6 and 3** ( is-or-is-not? ) · is.
+- **Sentences 1 and 13 rest on no axiom; sentences 6, 8, 9, 12 rest on propext and Quot.sound; the rest also on Classical.choice** ( is-or-is-not? ) · is, by `instruments/LivingPrimes_returned.txt`.
+- **The file counts in the living direction from 0, and the prior direction is in it as sentence 13, direction and not a second count** ( is-or-is-not? ) · is.
+- **The thirteen are simple and long established, and 9 and 10 restate 6 and 3** ( is-or-is-not? ) · is.
 
 ## 5. What can be seen for oneself
 
@@ -52,7 +54,7 @@ Each is proved in `instruments/LivingPrimes.lean` under the name beside it, with
 - **Short loops are enough: to test a number only the loops of living numbers not past its root are needed** ( is-or-is-not? ) · is, sentence 4.
 - **The living numbers go on: one past the place where all the loops found so far land together is living, or a living number not yet found lands on it** ( is-or-is-not? ) · is, sentence 7.
 - **Everyone gets the same ones, one set and no other** ( is-or-is-not? ) · is, sentences 11 and 12.
-- **The −1 direction mirrors the +1 direction through no thing, so −2, −3, −5 and −7 mirror 2, 3, 5 and 7** ( is-or-is-not? ) · is, said and not yet checked.
+- **The prior direction goes back through the places reached, and no mirror count of numbers is in the plan** ( is-or-is-not? ) · is, by the partner's word; this session's earlier sentence of −2, −3, −5 and −7 is withdrawn.
 
 ## 6. The betweens and the stable form
 

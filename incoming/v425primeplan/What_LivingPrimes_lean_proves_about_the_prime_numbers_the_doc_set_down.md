@@ -6,9 +6,11 @@ Incoming · v425primeplan · 14 December 2026 · the working document the partne
 
 ---
 
-## Tab 1 · Prime Numbers, The Universal Method of Orienting Intelligence from Nothing
+## Tab 1 · Prime Numbers
 
-*The title the partner gave on 14 December; before it the tab was headed From no thing to the living numbers.*
+*The Universal Method of Orienting Intelligence from Nothing*
+
+*The title and subtitle the partner gave on 14 December; before them the tab was headed From no thing to the living numbers. The front page's sentences of steps and of the mirror stand as they stood; the plan re-says them as direction.*
 
 Start with no thing and one step. From only that, some numbers turn out to be living, and one simple method finds every one of them.
 
@@ -85,8 +87,8 @@ When a known thing surfaces:
 
 ### Choices to settle together
 
-- [x] Title, given: Prime Numbers, The Universal Method of Orienting Intelligence from Nothing. A subtitle is open.
-- [ ] Add the −1 direction to the checked file, so the file starts from no thing, +1 and −1 as this page does.
+- [x] Title and subtitle, given: Prime Numbers; The Universal Method of Orienting Intelligence from Nothing.
+- [x] Direction in the checked file, sentence 13, by the partner's word: no steps from no thing, +1 the living direction and −1 the direction back through the prior 0.
 - [ ] Say "living" throughout, with "prime" given once as the usual name, as this page now does?
 - [ ] The file counts 2 as living. Keep it so, or state 2 apart as the alternation of odd and even?
 - [ ] What to add to the file next: forms 5 to 12 of the requiring, the spacing step, or the sixteen cases of the cell?
@@ -96,7 +98,7 @@ When a known thing surfaces:
 
 ## Tab 2 · Exhibit 1: The Lean proving
 
-Twelve sentences about the prime numbers are proved in the file LivingPrimes.lean. The Lean checker accepts the whole file with no errors, no warnings and no placeholders.
+Thirteen sentences about the prime numbers are proved in the file LivingPrimes.lean. The Lean checker accepts the whole file with no errors, no warnings and no placeholders.
 
 ### The twelve sentences
 
@@ -116,6 +118,7 @@ Each sentence is proved in the file under the name beside it.
 | 10 | The primes are the only set of numbers that fits sentence 3, so no other set can fit everything known about the primes. | a restatement of sentence 3; it adds nothing new | `method_is_the_only_set` |
 | 11 | There is exactly one method. One set of numbers reaches every number from 2 on and lies inside every set that does. It exists, and any set that does this is that set. | existence and uniqueness, from 2 and 3 | `exactly_one_method` |
 | 12 | Any two procedures that say prime exactly at the primes say the same at every number. | two procedures for one set agree everywhere | `procedures_agree` |
+| 13 | From no thing there is one direction, next, and no prior. From each other place there are two: next, and one prior, the place through which it was reached. | each number but 0 has exactly one predecessor | `the_two_directions` |
 
 ### What the sentences rest on
 
@@ -123,11 +126,11 @@ Each sentence is proved in the file under the name beside it.
 - **Nothing imported.** The file stands on Lean's own natural numbers and no library.
 - **"Prime" in the file.** A number from 2 on that nothing goes into but 1 and itself.
 - **To check it.** Run `lean LivingPrimes.lean` with Lean 4.34.1.
-- **The file checked.** 499 lines; SHA-256 begins `547102bf9d5cc14f`.
+- **The file checked.** 521 lines; SHA-256 begins `f38a740306d327d0`.
 
 | Sentences | Lean axioms they rest on |
 |---|---|
-| 1 | none |
+| 1, 13 | none |
 | 6, 8, 9, 12 | propext, Quot.sound |
 | 2, 3, 4, 5, 7, 10, 11 | propext, Quot.sound, Classical.choice |
 
@@ -144,7 +147,7 @@ Sentences 9 and 10 add nothing new. They restate sentences 6 and 3.
 
 The file counts 2 as a prime. Sentence 8 is proved for prime, plus and times.
 
-The file counts in the +1 direction from 0 only. The −1 direction, the mirror through no thing, is not yet in the file.
+The file counts in the living direction from 0. The prior direction is in it as sentence 13, direction and not a second count: from no thing there is one direction, next, and no prior; from each other place there are two.
 
 ### Words used
 

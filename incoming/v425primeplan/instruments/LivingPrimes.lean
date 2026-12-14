@@ -3,7 +3,7 @@
 
 This file uses Lean's own natural numbers and nothing else: no library is imported.
 
-It proves twelve things.
+It proves thirteen things.
 
 1. `numbering_unique`: anything that goes from a no-thing by next, where next never comes back
    to no-thing, no two share a next, and nothing is apart, is matched to the natural numbers
@@ -32,6 +32,11 @@ It proves twelve things.
     number from 2 on and lies inside every set that does.
 12. `procedures_agree`: any two procedures that say living exactly at the living numbers say
     the same at every number.
+
+13. `the_two_directions`: from no thing there is one direction, next, and no prior; from each
+    other place there are two, next and one prior, the place through which it was reached.
+    The counting in this file is the next direction counted; the prior direction is the way
+    back through the places reached, and no second count of numbers is in it.
 
 "Living" is this file's word for prime.
 -/
@@ -478,9 +483,26 @@ theorem procedures_agree (f g : Nat → Bool)
     (hf : ∀ n, f n = true ↔ Living n) (hg : ∀ n, g n = true ↔ Living n) : f = g :=
   funext (fun n => Bool.eq_iff_iff.mpr ((hf n).trans (hg n).symm))
 
+/-! ## Direction: next from no thing, and prior back through the place reached -/
+
+/-- **The two directions.** From no thing there is one direction, next, and no prior. From each
+other place there are two: next, and one prior, the one place through which it was reached. -/
+theorem the_two_directions {X : Type} (S : Sequencing X) :
+    (∀ y, S.next y ≠ S.zero) ∧
+    (∀ x, x ≠ S.zero → ∃ y, S.next y = x ∧ ∀ z, S.next z = x → z = y) := by
+  refine ⟨S.next_ne_zero, fun x hx => ?_⟩
+  obtain ⟨n, hn⟩ := walk_surjective S x
+  cases n with
+  | zero => exact absurd (hn.symm.trans (show walk S 0 = S.zero from rfl)) hx
+  | succ m =>
+    refine ⟨walk S m, hn, fun z hz => ?_⟩
+    exact S.next_inj z (walk S m) (hz.trans hn.symm)
+
 end LivingPrimes
 
 /-! ## What each theorem rests on -/
+
+#print axioms LivingPrimes.the_two_directions
 
 #print axioms LivingPrimes.exactly_one_method
 #print axioms LivingPrimes.procedures_agree

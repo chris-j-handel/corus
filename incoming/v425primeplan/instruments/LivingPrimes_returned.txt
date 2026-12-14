@@ -1,3 +1,4 @@
+'LivingPrimes.the_two_directions' does not depend on any axioms
 'LivingPrimes.exactly_one_method' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LivingPrimes.procedures_agree' depends on axioms: [propext, Quot.sound]
 'LivingPrimes.method_holds_all' depends on axioms: [propext, Quot.sound]
@@ -11,4 +12,4 @@
 'LivingPrimes.least_method_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LivingPrimes.living_iff_left' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit 0
-lean 4.34.1 · sha256 of LivingPrimes.lean begins 547102bf9d5cc14f
+lean 4.34.1 · sha256 of LivingPrimes.lean begins f38a740306d327d0
