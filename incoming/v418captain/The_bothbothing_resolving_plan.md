@@ -19,7 +19,7 @@
 - Bottom: v417's surface tables, the base-ten N, the Lean checkers as record.
 
 ## Where it is now
-Gathered and in the set (this session): the fractal method and the one stable form; the two-sided closing; the farther/further six-cycle; any six is all six; the co-captaining (this object). Sessions closed with value in: v417, v419, v423. The method captain holds these; the forward captain carries them into the living files on the partner's word, in the one stable form.
+Gathered and in the set (this session): the fractal method and the one stable form; the two-sided closing; the farther/further six-cycle; any six is all six; the bothbothing (this object). Sessions closed: v417, v423, v422; v419 best-ever is gathered, not yet home. v418 holds these; v426 captain carries them into the living files on the partner's word, in the one stable form.
 
 ## First move for v426 captain
 Meet the expedition at first contact (the living method and the one stable form on the managing plan), then take the top-of-form survivors for one project and carry them into its living file — Natural Intelligence first, since its survivors are the most resolved. v418's hand holds method and seconds the carry.
