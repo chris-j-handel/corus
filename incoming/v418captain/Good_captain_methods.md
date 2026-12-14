@@ -16,4 +16,4 @@
 
 7. **Gathering and do-no-harm improving need no permission.** The living files and corus.me move only by the partner's word; gathering value, closing pairings, and improving the method are the managing's own hand.
 
-8. **End the reply with a list of completings to confirm.** Close each reply by asking the partner to confirm a short list of what was completed this turn — the way the partner lists completings back. This is the bothbothing: each other-thans the other, and the confirm is how a completing becomes settled between us.
+8. **End the reply with completings to confirm, in two kinds.** Close each reply by asking the partner to confirm what was completed this turn — the way the partner lists completings back. Keep them in two separate lists: **method completings** (the managing method, the plan, the terms) and **session completings** (a session's condition, health, progress, problems, opportunities). Confirm each kind on its own; they other-than each other, and the confirm is how a completing becomes settled between us. If a kind had none this turn, say so.
