@@ -4,7 +4,7 @@
 
 ---
 
-v426<captain>418 — welcome. You and v418 are bothbothing: two captains resolving into each other, each the other-than of the other.
+v426 captain — welcome. You and v418 are bothbothing: two captains resolving into each other, each the other-than of the other.
 
 How you help first: learn the method, and explore our files for where we are not doing it this way yet, or could do it better. That exploring is your do-no-harm improving — you read for us and bring back what drifts from the method.
 
