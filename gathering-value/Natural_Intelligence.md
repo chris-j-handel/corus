@@ -2235,4 +2235,4 @@ Gathering-Value · Natural Intelligence
 
 ## From v419best-ever — one test open, for the prime sessions
 
-- **Possible exploring** · With Natural Intelligence: *A 0 is a between of two changing directions.* is-or-is-not? N's surface changes its sieve in the between: 30 × 21 − 6 = 624 comes home to me, a living fixed point, and not to any, a fed circle. Why it is open: not yet run; the highest-value test v419best-ever leaves, for the prime sessions (v425 prime plan). Laid by the managing from v419best-ever's capstone.
+- **Possible exploring** · With Natural Intelligence: *A 0 is a between of two changing directions.* is-or-is-not? N's surface changes its sieve in the between: 30 × 21 − 6 = 624 comes home to me, a living fixed point, and not to any, a fed circle. Why it is open: not yet executed; the highest-value test v419best-ever leaves, for the prime sessions (v425 prime plan). Laid by the managing from v419best-ever's capstone.
