@@ -1,0 +1,14 @@
+    15 = 3 x 5: common doublings 4; at 2, doubling is at 4: the span or N less the span; Euclid's walk gives 3 and 5; starts reaching the span: 6 of 6
+    21 = 3 x 7: common doublings 6; at 3, doubling is at 8: the span or N less the span; Euclid's walk gives 7 and 3; starts reaching the span: 6 of 10
+    35 = 5 x 7: common doublings 12; at 6, doubling is at 29: the span or N less the span; Euclid's walk gives 7 and 5; starts reaching the span: 18 of 22
+    77 = 7 x 11: common doublings 30; at 15, doubling is at 43: the span or N less the span; Euclid's walk gives 7 and 11; starts reaching the span: 30 of 58
+   143 = 11 x 13: common doublings 60; at 30, doubling is at 12: the span or N less the span; Euclid's walk gives 11 and 13; starts reaching the span: 90 of 118
+   221 = 13 x 17: common doublings 24; at 12, doubling is at 118: the span or N less the span; Euclid's walk gives 13 and 17; starts reaching the span: 174 of 190
+   323 = 17 x 19: common doublings 72; at 36, doubling is at 305: the span or N less the span; Euclid's walk gives 19 and 17; starts reaching the span: 270 of 286
+  3599 = 59 x 61: common doublings 1740; at 870, doubling is at 60: the span or N less the span; Euclid's walk gives 59 and 61; starts reaching the span: 2610 of 3478
+ 10403 = 101 x 103: common doublings 5100; at 2550, doubling is at 10301: the span or N less the span; Euclid's walk gives 103 and 101; starts reaching the span: 7650 of 10198
+  1111 = 11 x 101: common doublings 100; at 50, doubling is at 100: the span or N less the span; Euclid's walk gives 11 and 101; starts reaching the span: 750 of 998
+  2227 = 17 x 131: common doublings 520; at 260, doubling is at 1835: the span or N less the span; Euclid's walk gives 131 and 17; starts reaching the span: 1950 of 2078
+  3027 = 3 x 1009: common doublings 504; at 252, doubling is at 2017: the span or N less the span; Euclid's walk gives 3 and 1009; starts reaching the span: 1890 of 2014
+at the common doublings bi-folded, N less 1, the span or N less the span: 12 of 12 N
+all or none: ALL
