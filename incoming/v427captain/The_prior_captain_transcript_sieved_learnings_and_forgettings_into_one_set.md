@@ -67,7 +67,7 @@ The method of the files:
 - v420explorer's three theorems with their executing: the low-column lift, the termination, the fitted crossing; the criterion *comes home to me* made executable; the 624 test declined as nowhere laid as a runnable thing.
 - v425primeplan's value, reached from the set: eleven drawings, the plan with eight makers, the prover file of twenty-eight theorems with its returned record, its five droplets at the back of three gathering files, its precision on 3.5 (2pq then 4pq). A second hand through its prover file by a session holding the prover: not yet.
 - The −1 direction: the partner's word carried forward as a droplet, not back to the plan.
-- v424rotationillustration: exploring, gathering value; nothing of it in the set yet.
+- v423rotationillustration: exploring, gathering value; nothing of it in the set yet.
 - The managing plan, a sheet off on its own, the partner's the way in; and the writing hand.
 - Open from the parsing: the paper's front page from no thing; the living registry of conjecturings; the device illustration; the executings open: the spacing of the living, the five-spiral walk and the 624 test on N, the 2 to 1 step on the 32 by 64 torus, the phi rate; the walls kept standing: the generate-vs-test line and the sufficiency bijection.
 

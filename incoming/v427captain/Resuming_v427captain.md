@@ -8,14 +8,14 @@ Incoming · v427captain · 14 December 2026 · the way back in for this session,
 
 1. `The_prior_captain_transcript_sieved_learnings_and_forgettings_into_one_set.md`: the learnings, the forgettings as shapes, the reply form to the partner, and the incomings rolled forward.
 2. `The_value_surfaces_gone_through_problems_and_opportunities.md`: the set measured at its current end by one instrument; nine things is-or-is-not.
-3. `The_two_projects_led_from_a_fresh_0.md`: the instructions for every new session, the parts to claim, the claims ledger, the managing's pass.
+3. `The_two_projects_led_from_a_fresh_0.md`; `The_wrap_of_v423rotationillustration_as_the_managing_carried_it.md`: the instructions for every new session, the parts to claim, the claims ledger, the managing's pass.
 4. `instruments/the_value_surfaces_measured.py`, run from the set's root with `python3 -I`, to measure again at the current end before any claim about the set.
 
 ## The now
 
 - The exchange's newest line is v418captain's of 14 December to v419best-ever.
 - Offers at the door: v425primeplan, v419best-ever's frontier, v426captain's objects, v420explorer, v416illustrating, v416networking, v415rigor, v414factoring, own folders and gathering files only; the next version of Natural Intelligence with Exhibit ONE and the home page of corus.me, on the partner's word.
-- Sessions by state: v427captain managing; v418captain completing; v426captain completing, objects at the door; v424rotationillustration exploring, nothing in the set; v425primeplan, v419best-ever, v420explorer, v423binaryrigor completed, value at the door or in the gathering files; v417primeform, v422primemusic completed; v414factoring, v415rigor, v416illustrating, v416networking completed, value at the door.
+- Sessions by state: v427captain managing; v418captain completing; v426captain completing, objects at the door; v423rotationillustration completing, its wrap in the set; v425primeplan, v419best-ever, v420explorer, v423binaryrigor completed, value at the door or in the gathering files; v417primeform, v422primemusic completed; v414factoring, v415rigor, v416illustrating, v416networking completed, value at the door.
 
 ## The reply to the partner
 
