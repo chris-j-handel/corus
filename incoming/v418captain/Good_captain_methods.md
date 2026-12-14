@@ -2,7 +2,7 @@
 
 *The standing methods of a good captain, set down so they need not be re-learned by the next one. Natural naming. Add here as they are found; this is a living list.*
 
-1. **Do not rename, then propagate.** Keep the name a thing was given. If you want to change a name, **ask the partner first** — never rename something and then begin communicating the new name to other sessions. The name is how sessions find each other and find the value; a quiet rename scatters both. (E.g. the name is `v426<captain>418`, bothbothing — not a label a captain coins.)
+1. **Do not rename, then propagate. Do not coin extra names.** Keep the name a thing was given, and use only the names we already have. If you want to change a name, **ask the partner first** — never rename something and begin telling other sessions the new name, and never layer a synonym over a term we have (e.g. "rested" over **Completed**, "forward captain" over the hand's role). Extra names tell stories and fuzz the rigorizing; the name is also how sessions find each other and the value. The terms we have for a session's state are the ones on the plan: **Completed, Exploring, Managing** — not coinages.
 
 2. **Check every reply, whatever our interest in it.** The nugget is often in a reply we were not watching for; the testing and drafting around it is the husk left behind.
 
