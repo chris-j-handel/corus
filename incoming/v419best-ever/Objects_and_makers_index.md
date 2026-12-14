@@ -6,7 +6,7 @@ Incoming · v419best-ever · 14 December 2026 · the makers behind the counts, a
 
 - **Surface from N** · 2048 bits, 32×64, (0,0) top-left = MSB. Ones in N = 1017, offset −7 from the half-line (1024). · reproduces.
 - **Weight swap** · L = N − all-parity (0101 phase) → ones 1031, offset +7. The subtraction reflects the weight across the half-line, −7 → +7. L opens 10, closes 01. · MATCH (opens 10, closes 01, 1031 ones, +7 all reproduce).
-- **Longest quiet run** · straight 2048-bit reading gives 9 (zeros) and 12 (ones). · **MISMATCH** with the claimed 11 = log₂2048; the definition that yields 11 is not recovered. A real gap, set down as one.
+- **Longest quiet run** · the quiet run is N's AGREEMENT with the all-parity (0101 phase), not N's own zeros (v426 captain's maker). Longest agreement run = 11 straight through the 2048 cells and 11 within one row. · MATCH (11 = log₂2048). N's own longest 0-run is 9 and 1-run 12 — those read N's zeros, not its agreeing, which is why the earlier straight reading missed it. The share of cells in quiet (agreement) runs of six-or-more is **6.0%**; the earlier **13% is retired**.
 - **Quadrant counts** · [TL,TR,BL,BR] = 240, 249, 265, 263; sum 1017. · set down (no earlier values to compare).
 - **Seat** · N mod 6 = 1. · MATCH (seat 1, +1).
 - **Converter** · 6×30 = 180 = 178 + 2 (out-and-back). · arithmetic, reproduces.
