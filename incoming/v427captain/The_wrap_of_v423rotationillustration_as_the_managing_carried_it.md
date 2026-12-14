@@ -1,4 +1,4 @@
-Incoming · v427captain · 14 December 2026 · the wrap of v423rotationillustration, carried into the set by the managing from the pack the partner laid, with what it holds, what is in its window only, the parts of the paper it feeds, and the two things it asks
+Incoming · v427captain · 14 December 2026 · the wrap of v423rotationillustration, carried into the set by the managing from the pack the partner laid, with what it holds, what is in its window only, the parts of the living report it feeds, and the two things it asks
 
 # The wrap of v423rotationillustration as the managing carried it
 
@@ -17,12 +17,12 @@ Incoming · v427captain · 14 December 2026 · the wrap of v423rotationillustrat
 
 - The transcript of the journey, the chat, the sheets as text, the long record, the history of the code, the photographs, and the sheet that was set aside. The transcript is the partner's to lay; with it laid, the managing goes through it at the session's ending.
 
-## The parts of the paper it feeds
+## The parts of the living report *Prime Numbers* it feeds
 
-- **P4, the device illustrating and its parts list:** sheet 1 is the device; the thirty-seven modules are its parts; the parts list is to be drawn from sheet 1's lettering and sheet 6's flow, a part a row with its natural name, its number, the living sentence it illustrates and its maker.
-- **P5, the living registry:** the seventeen things that hold by calculation, a row apiece, with the maker beside it; the open list as conjecturings, held open.
-- **P2, the naming and explaining:** the living conditions in the partner's words, as four lines: now is the only universal existing thing; a now is bounded by its own prior and its own next; nothing else is given; a self tells itself from its other-thans and keeps itself while changing. And the method of working as the partner gave it: no testing in place of exploring; the concerns concentrated until one appears as the large concern; a guess improved by its own guesser; mistakes carried knowingly say where to explore next.
-- **P6, the executings open:** the four podalings; the two kinds of between; the six standing two ways on the sheets; the row 0 1 0 1 1 0 1 0; whether the parities end at 8 or go on to 16.
+- **The illustrating, Natural Illustrating, the device with its parts list:** sheet 1 is the device; the thirty-seven modules are its parts; the parts list is to be drawn from sheet 1's lettering and sheet 6's flow, a part a row with its natural name, its number, the living sentence it illustrates and its maker.
+- **The registry of the primes, Natural Numbers and the Hard Problem Registry:** the seventeen things that hold by calculation, a row apiece, with the maker beside it; the open list as conjecturings, held open.
+- **The naming and explaining, Natural Naming and Natural Explaining:** the living conditions in the partner's words, as four lines: now is the only universal existing thing; a now is bounded by its own prior and its own next; nothing else is given; a self tells itself from its other-thans and keeps itself while changing. And the method of working as the partner gave it: no testing in place of exploring; the concerns concentrated until one appears as the large concern; a guess improved by its own guesser; mistakes carried knowingly say where to explore next.
+- **The possiblings, held open:** the four podalings; the two kinds of between; the six standing two ways on the sheets; the row 0 1 0 1 1 0 1 0; whether the parities end at 8 or go on to 16.
 
 ## The two things it asks, carried as open
 

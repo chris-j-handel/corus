@@ -58,7 +58,7 @@ The method of the files:
 
 ## 4 · The incomings rolled forward to v427captain
 
-- The two projects named by the partner, with one set of instructions, a common section and a project section apiece, for five to ten sessions at once: Prime Numbers, the paper, title *Prime Numbers*, subtitle *The Universal Method of Orienting Intelligence from Nothing*; and *Do-No-Harm Improving*, incoming value into the gathering files, the gathering files into the living files, the living files into corus.me. Opening drafts in the transcript, in no file of the set; carried into `The_two_projects_led_from_a_fresh_0.md`.
+- The two projects named by the partner, with one set of instructions, a common section and a project section apiece, for five to ten sessions at once: the living report, title *Prime Numbers*, subtitle *The Universal Method of Orienting Intelligence from Nothing*; and *Do-No-Harm Improving*, incoming value into the gathering files, the gathering files into the living files, the living files into corus.me. Opening drafts in the transcript, in no file of the set; carried into `The_two_projects_led_from_a_fresh_0.md`.
 - The offers at the door, gone through apiece by a prior managing with nothing found and none brought in: v419best-ever's makers and frontier; v420explorer's origin arc; v425primeplan's plan; v426captain's objects; and the older four, v416illustrating, v416networking, v415rigor, v414factoring.
 - v419best-ever's capstone survivors beside their living sentences in Natural Intelligence's gathering (in v426captain's offer), confirmed is by v419best-ever with two precisions: the centre of the three is now, the between, while the me is what it comes home to; *a prior* reads as any determinate away from now.
 - The conditions log, C92 to C137, in v419best-ever's folder, not in the log.
@@ -69,7 +69,7 @@ The method of the files:
 - The −1 direction: the partner's word carried forward as a droplet, not back to the plan.
 - v423rotationillustration: exploring, gathering value; nothing of it in the set yet.
 - The managing plan, a sheet off on its own, the partner's the way in; and the writing hand.
-- Open from the parsing: the paper's front page from no thing; the living registry of conjecturings; the device illustration; the executings open: the spacing of the living, the five-spiral walk and the 624 test on N, the 2 to 1 step on the 32 by 64 torus, the phi rate; the walls kept standing: the generate-vs-test line and the sufficiency bijection.
+- Open from the parsing: the living report's front page from no thing; the living registry of conjecturings; the device illustration; the executings open: the spacing of the living, the five-spiral walk and the 624 test on N, the 2 to 1 step on the 32 by 64 torus, the phi rate; the walls kept standing: the generate-vs-test line and the sufficiency bijection.
 
 ## 5 · The reply form to the partner, as the transcript settled it
 
