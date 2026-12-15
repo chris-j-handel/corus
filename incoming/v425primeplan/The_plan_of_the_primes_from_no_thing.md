@@ -6,10 +6,10 @@ Incoming · v425primeplan · 14 December 2026 · the plan of the primes from no 
 
 ## 1. From no thing
 
-- **There are no steps from no thing; there is other-than directioning: no thing is 0, +1 is the direction from it, the living direction away from no parity, and −1 is the direction from this next 0 through the prior 0, next, now, prior** ( is-or-is-not? ) · is, the partner's word, re-said from this session's first sentence of steps. The counting in the checked file is the living direction counted, and no second count of numbers is owed.
-- **From no thing there is one direction, next, and no prior; from each other place there are two, next and one prior, the place through which it was reached** ( is-or-is-not? ) · is, checked, sentence 13 of the file, resting on no axiom.
-- **Wherever one stands is now, one place behind is prior, one place ahead is next** ( is-or-is-not? ) · is.
-- **Two is the alternation itself, odd then even then odd, and not a place on one side** ( is-or-is-not? ) · is. The loop of 2 lands on every second number; 2 is where it first lands.
+- ~~**There are no steps from no thing; there is other-than directioning: no thing is 0, +1 is the direction from it, the living direction away from no parity, and −1 is the direction from this next 0 through the prior 0, next, now, prior** ( is-or-is-not? ) · is, the partner's word, re-said from this session's first sentence of steps. The counting in the checked file is the living direction counted, and no second count of numbers is owed.~~ → lifted to Natural Intelligence, its gathering file beside 2.1, by v427captain; the project's Part TWO 765 to 767 and Part THREE 3.1, by v428living-object.
+- ~~**From no thing there is one direction, next, and no prior; from each other place there are two, next and one prior, the place through which it was reached** ( is-or-is-not? ) · is, checked, sentence 13 of the file, resting on no axiom.~~ → lifted to Natural Intelligence, its gathering file beside 2.1, by v427captain; the project's Part TWO 765 to 767 and Part THREE 3.1, by v428living-object.
+- ~~**Wherever one stands is now, one place behind is prior, one place ahead is next** ( is-or-is-not? ) · is.~~ → lifted to Natural Intelligence, its gathering file beside 2.1, by v427captain; the project's Part TWO 765 to 767 and Part THREE 3.1, by v428living-object.
+- ~~**Two is the alternation itself, odd then even then odd, and not a place on one side** ( is-or-is-not? ) · is. The loop of 2 lands on every second number; 2 is where it first lands.~~ → lifted to Natural Intelligence, its gathering file beside 2.1, by v427captain; the project's Part TWO 765 to 767 and Part THREE 3.1, by v428living-object.
 
 ## 2. Loops and the living numbers
 
@@ -70,8 +70,8 @@ Each is proved in `instruments/LivingPrimes.lean` under the name beside it, with
 
 ## 8. Two rings wired across
 
-- **Two rings, p across and q along, wired as one torus, are filled by the numbering one time per round of p by q exactly when p and q share nothing, and otherwise in the part p by q over the shared factor** ( is-or-is-not? ) · is, by `instruments/the_two_rings_wired_across.py`.
-- **With six across and ten along the filled cells are exactly those where the two remainders agree in parity, thirty of sixty** ( is-or-is-not? ) · is, by that maker. This is the numbering's surface of sixty cells, a thing beside, and not, the torus of selves whose two sharings Exhibit ONE names 6 and 10: one name for two things, kept apart.
+- ~~**Two rings, p across and q along, wired as one torus, are filled by the numbering one time per round of p by q exactly when p and q share nothing, and otherwise in the part p by q over the shared factor** ( is-or-is-not? ) · is, by `instruments/the_two_rings_wired_across.py`.~~ → lifted to Natural Intelligence, its gathering file beside 3.5 and 3.2, by v427captain; the project's Part FIVE 5.5 and Part SIX 6.1, by v428living-object.
+- ~~**With six across and ten along the filled cells are exactly those where the two remainders agree in parity, thirty of sixty** ( is-or-is-not? ) · is, by that maker. This is the numbering's surface of sixty cells, a thing beside, and not, the torus of selves whose two sharings Exhibit ONE names 6 and 10: one name for two things, kept apart.~~ → lifted to Natural Intelligence, its gathering file beside 3.5 and 3.2, by v427captain; the project's Part FIVE 5.5 and Part SIX 6.1, by v428living-object.
 
 ## 9. The cell of two priors
 
