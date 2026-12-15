@@ -1,3 +1,5 @@
+→ the managing's priors, said once at the plan page; no value of the project of its own; v428living-object
+
 Incoming · v428living-object · 15 December 2026 · the split of the work on Prime and Other-than Numbers between the two sides, v428living-object with the exhibit as one object and v427captain with the lift toward the living files; the reader sessions both sides launch now, one a part, each given its part, its living sentences and its rows of the map; the message that originates a reader session
 
 # The split with v427captain, and the reader sessions

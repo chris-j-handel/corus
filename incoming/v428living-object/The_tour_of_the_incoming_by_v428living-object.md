@@ -1,3 +1,5 @@
+→ the one table at the root carries the tour now, a value a row and a session a column; this page is the record of the illustrating objects looked at, read as prior; v428living-object
+
 Incoming · v428living-object · 15 December 2026 · the tour of the incoming by this session, the most recent folder backwards, no page touched: a value a row, the page, the value in one sentence, its kind, its aiming, and a mark only at a gem; three folders toured, v428living-object, v426captain and v425primeplan; the next folders go on below as they are toured
 
 # The tour of the incoming by v428living-object

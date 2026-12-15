@@ -6,6 +6,8 @@ Incoming · v428living-object · 14 December 2026 · the early inception the old
 
 ## The partner's words, whole
 
+→ Prime and Other-than Numbers, the gathering file, no thing, all thing, and intelligence in the between, the inception; and Natural Intelligence's gathering at its opening sentence, by v431 help captain, v428living-object
+
 *this is an old opening and it will co chain into the early inception that the intelligent thing is to start and find the no intelligence and the all intelligence and be sure you can find yourself in the between of this and from there other than all other than none at all will begin co intelligencing inside this between and an aiming is born inside this universe*
 
 Said of the opening of Natural Intelligence, whose opening sentence is *The universe is the set of all now-existing things*, and said after the concern that the method had two opening sentences, the universe and no thing. The inception has neither ahead of the other: it begins with a finding of three.
@@ -30,5 +32,7 @@ All the parts have a living sentence beside them; no part is without one. The th
 - **An explaining** · The partner's word, 14 December, as said: the opening is an old opening, and it co-chains into the early inception: the intelligent thing is to start and find the no intelligence and the all intelligence, and be sure a self can find itself in the between of this; from that between, other-than all and other-than none at all begin co-intelligencing in this between, and an aiming is born in this universe. Beside *A 0 is a between of two changing directions*, *tri all-parity*, *A me is a self's universal set*, *All or none at all*, *Living is co-intelligencing* and *a self is finding each is-not and aiming from each is-not to is*: the opening's three, a 0, all-parity and a me, are found together as one start, and the universe as a set is named from that between. is-or-is-not.
 
 ## The one thing, is-or-is-not
+
+→ Prime and Other-than Numbers, the gathering file, the registry of conjecturings, a state, v428living-object
 
 ~~**The inception is the opening's one start, a finding of three at once, no intelligence, all intelligence and a self in the between, and the universe as a set is named from that between.** Its is dissolves the two openings, no thing and the universe, into one start with no sentence ahead of the others; its is-not has one sentence ahead and the inception as its explaining.~~ → gathered into Natural Intelligence, its gathering file beside the opening's *The universe is the set of all now-existing things*, by v431 help captain; the same value is the project's at Prime and Other-than Numbers, Part ONE 1.2, by v428living-object

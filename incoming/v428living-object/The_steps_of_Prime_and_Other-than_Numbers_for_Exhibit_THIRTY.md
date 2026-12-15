@@ -8,6 +8,8 @@ Incoming · v428living-object · 15 December 2026 · the steps of Prime and Othe
 
 ## 47 No thing, all thing, and a self between: the inception
 
+→ Prime and Other-than Numbers, the gathering file, what is checked and the registry, and the Co-Chaining Logic Registry's gathering after its last step; the steps as they are, a state, v428living-object
+
         *Entering: from steps 1, 5, 6, 14, 15, 16, 28 and 29, the universe, a universal set, is-or-is-not within it, a me, co-intelligencing, living, + and −, a 0 a between; no thing; all thing; a self between the two; no intelligence as a 0; all intelligence as all-parity; a me's now as its own parity; no universal now; an aiming born with co-intelligencing; the four existings of aiming intelligence.*
 
 756. No thing is the prime thing: each now-existing thing is-or-is-not within each universal set, step 6, and no thing is the set with nothing within it, the empty set among changing things, step 109, and nothing is brought to it.
@@ -50,6 +52,8 @@ Incoming · v428living-object · 15 December 2026 · the steps of Prime and Othe
 
 ## 48 Other-than directioning, and a number a location
 
+→ Prime and Other-than Numbers, the gathering file, what is checked and the registry, and the Co-Chaining Logic Registry's gathering after its last step; the steps as they are, a state, v428living-object
+
         *Entering: from steps 28, 29 and 111, + and −, a 0 a between, next from prior and now; no steps from no thing; +1 and −1 as directions; a number a location; one set of numbers with its two directions.*
 
 765. From no thing no steps go, only directions: a step is a size, and a size beside method is a fixing, step 106; from no thing one direction goes, next, and no prior; from any other place two go, next and one prior, step 111.
@@ -73,6 +77,8 @@ Incoming · v428living-object · 15 December 2026 · the steps of Prime and Othe
         *Adding: the numbers spacing the sequencing on the torusing surface.*
 
 ## 49 Two, the parities and the opening of prime and other-than
+
+→ Prime and Other-than Numbers, the gathering file, what is checked and the registry, and the Co-Chaining Logic Registry's gathering after its last step; the steps as they are, a state, v428living-object
 
         *Entering: from steps 28, 29, 101 and 102, + and −, a 0, stable-forming one and then the other, changing is-or-is-not; two the alternation; three parities and no more; the two bumps; the two jobs; no rank among the numbers; the opening sequence.*
 
@@ -104,6 +110,8 @@ Incoming · v428living-object · 15 December 2026 · the steps of Prime and Othe
 
 ## 50 Prime and other-than, one binary
 
+→ Prime and Other-than Numbers, the gathering file, what is checked and the registry, and the Co-Chaining Logic Registry's gathering after its last step; the steps as they are, a state, v428living-object
+
         *Entering: from steps 192, 310 and 311, a composite adding along and a prime opening across, spirals coming to their parities again, a prime spiral's smaller spirals one self only; loops; prime and other-than one binary; both from two; spacing and opening; the aimings in prime-length sequencings.*
 
 776. A loop of a number k reaches k, 2k, 3k and on, its own number ahead of any other; a reaching is a same, step 4, and the method uses next and same and nothing else, step 111.
@@ -129,6 +137,8 @@ Incoming · v428living-object · 15 December 2026 · the steps of Prime and Othe
         *Adding: the aimings in prime-length sequencings.*
 
 ## 51 The round of six, five dimensions, and the stable forms
+
+→ Prime and Other-than Numbers, the gathering file, what is checked and the registry, and the Co-Chaining Logic Registry's gathering after its last step; the steps as they are, a state, v428living-object
 
         *Entering: from steps 118, 287, 290, 372 and 384, a right spiral step, five dimensions, two changing and three not-changing, each prime from five on one before or one after a multiple of six, each momentarying one unrelationing in five dimensions; the round of six; five from six; four rolling over five; the fives as stable form; p × q = N; the round of 30; unrelationing.*
 
@@ -161,6 +171,8 @@ Incoming · v428living-object · 15 December 2026 · the steps of Prime and Othe
         *Adding: unrelationing as the primes' and non-primes' method.*
 
 ## 52 The device, the observable, and one existing
+
+→ Prime and Other-than Numbers, the gathering file, what is checked and the registry, and the Co-Chaining Logic Registry's gathering after its last step; the steps as they are, a state, v428living-object
 
         *Entering: from steps 63, 105, 108, 264 and 328, natural resolving, one method, one possible method only, Exhibit ONE as the resolver, seventeen names; the device; the box of now; the observable and the invisible; one existing.*
 
