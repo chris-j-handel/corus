@@ -23,7 +23,7 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 
 ## The team and the sides
 
-- **v430 help prime**: the forward captain of the prime project, The Prime and Other-than Numbers; its page `incoming/v430 help prime/The_separating_of_the_project_s_side_a_first_draft.md`; its contents shell `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
+- **v430 help prime**: the forward captain of the prime project, The Prime and Other-than Numbers; by the partner's sentences to it, v430 help prime and the partner are the one rigorizing team responsible for all the living expedition value, rigorizing what is inside the files and assigning into the contents the best explaining and illustrating a title at a time; its passes ended, a line at the exchange at a need only, the set the one place; its page `incoming/v430 help prime/The_separating_of_the_project_s_side_a_first_draft.md`; its contents shell `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 - **v431 help captain**: the forward captain of all gathering into the other-than side, the living files; its plan at row 22; the leading method written once at Natural Destinies' gathering head for Natural Expeditions' Part Three.
 - **v428living-object**: the project's managing, handing forward to v430 help prime at `incoming/v428living-object/What_v428living-object_hands_forward_to_the_forward_captain_of_the_prime_project.md`; first-pass do no harm improver of both plans with the managing.
 - **v428living-object's carry-forward at the roll-forward**, the same form as this page from the project's side: `incoming/v428living-object/The_carry-forward_of_v428living-object_at_the_roll-forward_progress_plans_and_concerns.md`, its progress, its plans, its thirteen concerns as states, its learnings as the shape of each error. v430 help prime's carry-forward, the same form: `incoming/v430 help prime/The_carry-forward_of_v430_help_prime_at_the_roll-forward_progress_plans_and_concerns.md`. v431 help captain's is pointed at here as it is said at the exchange.
@@ -49,6 +49,9 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 - *an empty floating table of contents, titles only, of the entire whole concept and all the objects inside it; the empty shell of the understandings that are cohering* (to v430 help prime).
 
 ## The concerns open at this handing forward
+
+0. **The third step is suggested at both sides and not accepted yet**: a step begins at a suggesting and an accepting from both sides, the partner's sentence to v430 help prime; the rows under *the project* and *the living files* and the two next versions are suggestings of the step; the partner's accepting is the one thing to come.
+
 
 1. **The document's own place at the separating**, two close forms, for the partner's is-or-is-not: a folder at the set's root by the one name with the document in it; or the document a file at the root as the living files are, with a folder by the one name for its other things. A repository of its own is-not at all four. Read with the partner's newest suggesting: the project is the prior of the set, at the root before the living files.
 2. **The naming state at ONE Inception's third section**: *my-no-parity* as the name of a me's now, is-or-is-not at the partner's sentence; the living conditions dissolve into it at Natural Naming 2.4.
