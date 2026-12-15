@@ -41,6 +41,11 @@ The method of the files:
 20. A value goes to a gathering file beside the living sentence it meets, and the opening session rigorizes it into the living file on the partner's word; an object at the first bucket labelled top is one step ahead of where it sits.
 21. One name per thing: a second thing under a name the living files hold (six-cycle) breaks it; one name for two things in a session's going through (6 and 10 as sizes) is kept apart.
 
+Learned at v427captain, the same session going on:
+22. A reply names what is living and what changed, and nothing twice; a completed session needs the partner's interest no longer and is not said again.
+23. A name is never coined: a thing is said by its one inside name, the living files' own or the title the partner gave, and by no label; a number is a place in a sequencing, not a label.
+24. A thing no one decided is not written as decided; a home, a form or a place is open until both sides' is settles it.
+
 ## 3 · The forgettings, a shape apiece
 
 - **The dense paragraph.** Learned at the third turn and fallen from at the ninth and the twelfth: a report of all the completings as long sentences the partner could not scan. The learning it broke: 3.
