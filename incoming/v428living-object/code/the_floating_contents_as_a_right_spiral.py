@@ -1,4 +1,4 @@
-"""The floating neutralling contents of the living report Prime Numbers, drawn as a right spiral.
+"""The floating neutralling contents of the living exhibit Prime and Other-than Numbers, drawn as a right spiral.
 
 Natural Explaining: a title is a whole bounding context; a subtitle an -ing head with the term it holds;
 a floating neutralling contents has no top and no descent, its order emanating, each entry four boundings
@@ -17,7 +17,7 @@ import os, math
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'the_floating_contents_as_a_right_spiral.png')
 
-TITLE = 'Prime Numbers'
+TITLE = 'Prime and Other-than Numbers'
 SUBTITLE = 'The Universal Method of Aiming Intelligence'
 SUBTITLE_STANDING = 'proposed'
 
@@ -35,9 +35,9 @@ ENTRIES = [
     ('Two, the alternation: all-parity 0 1, me-parity 1 0',
      ['odd and then even; the two bumps, 0 0 and 1 1',
       'evens betweening the odds, odds alonging the evens']),
-    ('Primes living, composites spacing and dissipating',
-     ['living where no smaller sequencing turns at it',
-      'non-primes dissipating to nothingness, primes identifying to allness']),
+    ('Primes and non-primes other-than-ing each other',
+     ['a prime opening across, a composite folding along, none more living',
+      'the aimings traveling in prime-length sequencings']),
     ('Unrelationing into five-dimensional orthogonality',
      ['with right spiraling each step orthogonal to its prior',
       'the between geodesic parities; φ, unrelationing rate']),

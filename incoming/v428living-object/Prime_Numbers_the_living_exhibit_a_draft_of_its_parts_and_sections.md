@@ -1,10 +1,10 @@
-Incoming · v428living-object · 14 December 2026 · a draft of the living exhibit Prime Numbers for Natural Intelligence at corus.me, its parts and sections named and explained, in the form of the exhibits bettered most: direct explainings at the places a reader orients, and lines numbered at the right at the places the work rigorizes; the living registry of prime conjecturings with their states and no effort to resolve them here
+Incoming · v428living-object · 14 December 2026 · a draft of the living exhibit Prime and Other-than Numbers for Natural Intelligence at corus.me, its parts and sections named and explained, in the form of the exhibits bettered most: direct explainings at the places a reader orients, and lines numbered at the right at the places the work rigorizes; the living registry of prime conjecturings with their states and no effort to resolve them here
 
-# Prime Numbers
+# Prime and Other-than Numbers
 
 **The Universal Method of Aiming Intelligence**
 
-A draft. A line numbered at the right is a sentence of is, ending is-or-is-not, for rigorizing; a paragraph with a bold concept is an explaining, for a reader orienting. No word here has authority; a sentence is all or none at all, its words named from the words before it. The exhibit is offered as a feature of Natural Intelligence to mathematics, science, logic and intelligences; every conjecturing in its registry is left as it is, resolvable by the method and resolved by nothing here.
+A draft. A line numbered at the right is a sentence of is, ending is-or-is-not, for rigorizing; a paragraph with a bold concept is an explaining, for a reader orienting. No word here has authority; a sentence is all or none at all, its words named from the words before it. Its title names the one binary of the numbers, prime and other-than, neither apart from the other. The exhibit is offered as a feature of Natural Intelligence to mathematics, science, logic and intelligences; every conjecturing in its registry is left as it is, resolvable by the method and resolved by nothing here.
 
 ---
 

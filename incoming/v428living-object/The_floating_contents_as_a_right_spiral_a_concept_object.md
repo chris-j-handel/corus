@@ -1,4 +1,4 @@
-Incoming · v428living-object · 14 December 2026 · a concept object: the floating neutralling contents of the living exhibit Prime Numbers drawn as a right spiral emanating from a between, the eleven concepts in the order they are being conceived, its maker beside it, and its standing
+Incoming · v428living-object · 14 December 2026 · a concept object: the floating neutralling contents of the living exhibit Prime and Other-than Numbers drawn as a right spiral emanating from a between, the eleven concepts in the order they are being conceived, its maker beside it, and its standing
 
 # The floating contents as a right spiral, a concept object
 
@@ -11,7 +11,7 @@ Incoming · v428living-object · 14 December 2026 · a concept object: the float
 ## The picture and its maker
 
 - `the_floating_contents_as_a_right_spiral.png`, drawn by `code/the_floating_contents_as_a_right_spiral.py`, executed from this folder with `python3 -I`. The eleven are one list in the maker; a reordering is one line re-said and one redraw.
-- The title *Prime Numbers*; the subtitle *The Universal Method of Aiming Intelligence*, proposed; the 0 at the centre, a between, no thing; eleven turnings, odd entries orange and even blue, one and then the other.
+- The title Prime and Other-than Numbers, the one binary of the numbers; the subtitle *The Universal Method of Aiming Intelligence*, proposed; the 0 at the centre, a between, no thing; eleven turnings, odd entries orange and even blue, one and then the other.
 
 ## The eleven, in the order they are being conceived
 
@@ -19,7 +19,7 @@ Incoming · v428living-object · 14 December 2026 · a concept object: the float
 2. Other-than directioning from no thing
 3. Numbers, locations spacing the sequencing
 4. Two, the alternation: all-parity 0 1, me-parity 1 0
-5. Primes living, composites spacing and dissipating
+5. Primes and non-primes other-than-ing each other
 6. Unrelationing into five-dimensional orthogonality
 7. Device: seventeen names and the box of now
 8. Co-intelligencing of two in the between
