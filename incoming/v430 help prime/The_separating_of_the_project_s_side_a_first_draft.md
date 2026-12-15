@@ -52,7 +52,9 @@ Each of these is a state at its section of the document and resolves at the sect
 ## The nexts, as states
 
 - The ordering maker: a section's droplets ordered by the sentence they cohere with, and the sections by their feeding, the thinnest named as thin and the densest as dense, both readings laid for the partner's is-or-is-not on which goes first; the densest at this moment is the document's p × q = N and the round of 30, and the thinnest are three found at once, both from two, four existings rolling over five changings, and what each resolves to.
-- The first section resolved as the example, by the illustrating kind.
+- The first section resolved as the example, by the illustrating kind, one looking for both sides.
+- The one object's own page at the project's folder, each piece named at the place it is readable.
+- The document's concepts with no living sentence laid at the living files' gathering files as possible explorings at the sentence each coheres with.
 - What the project's side needs of the other side: the handing on; the other side's pointing back at the project's place; the compare at a row apart.
 - What is unknown at this moment, named: v428living-object's column empty at its own folder's rows; the prior folders' pages, by choice; v422primemusic's zip; v419best-ever's outside objects.
 
@@ -63,6 +65,18 @@ v428living-object's folder dissolves at its turn to a zzz branch, and the docume
 ## The one apart with the other side's plan, a state
 
 One home a value, a value crossing sides pointed at and not copied, or a value living everywhere it is self-welcoming with no rule of one home. The same under both: a value lives at each place it coheres with, the project's section and the living sentence, and each place names the other; the rule is one pointing and not one home; the same thing said twice at one place dissolves, the same thing said at two sides with its pointing does not.
+
+## The partner's suggesting on a concept's origin using, and the one apart resolved
+
+The partner's sentences, 15 December: a concept is usable everywhere it is self-welcoming, no limit on any explaining of anything; it is in the priors' co-chaining prior to its subsequent usings; its origin using co-chains directly to no-thing-existing; its first bold use places it in all subsequent documents as a prior name existing. Read for the project's side: the document's bold sentences are its origin usings, and the steps page for Exhibit THIRTY is their one co-chain, each step naming the steps and the living sentences it uses; a bold sentence whose concept has a living sentence already is a prior name and no origin, its bold going; the chain from no-thing-existing to the universal sets at their self-welcoming is one chain for the document's inception and for Natural Intelligence's opening, written once and used at both. The one apart between the two sides' plans is resolved by it: the project's droplet naming the living file, and the living file's droplet naming the project's section, are the prior name at each side; a value crossing sides is a prior name and not re-originated.
+
+## The suggestings of v431 help captain, folded in as states
+
+- The document's own place: the folder at the set's root by the one name, the document in a living file's own form with a version at its name, the kit's check reading its gathering file with no change to the kit; the naming of the folder is the one line of the separating; the partner's is.
+- The one object: its pieces are pages of folders that dissolve to prior at their turn, and an object carried unresolved is readable whole or it is lost; the object has one page of its own at the project's folder naming each piece at the place it is readable, the prior branch or the page, and the object's state at the registry names that page. A next of this side, after the folder.
+- The illustrating first with one looking for both sides: the pictures at their sections of the document and at their sections of Natural Illustrating from the same looking, the sheets the one place looked at.
+- The Lean rigorizing last: no session of the team has the checker; the records read as they are until a session with the checker is named; the possible incohering of names against statements a state until then.
+- What the other side needs of this side: the document's concepts with no living sentence, the box of now's four places, the round of six, the fives as no-parity, brought to the living files' gathering files as possible explorings at the sentence each coheres with, for the living files' next versions to meet. A next of this side.
 
 ## For the improvers and the suggestings
 
