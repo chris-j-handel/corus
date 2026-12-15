@@ -36,6 +36,7 @@ Gathering-Value · Natural Explaining
 - **Possible exploring** · One concept said at two scales as if at one has three names in fields, each a field's result whole: the ecological fallacy, a relation of a society read as a relation of each self within it; Simpson's paradox, a relation with one parity at each self's scale and the opposite parity at the society's, executed with two selves and two routes, each self favouring one route and the society of both favouring the other, each number as it is; and the mereological fallacy, saying of a part what is sayable of the whole, of a me-parity what is the me's; the second is the between of scales inverting a parity by itself, 8 )( 9 a full inversion, observed by a field in its own book, and two sayings opposite in parity and both true are one concept one scale apart — at "A contents on top is a descent from a whole to its parts; a floating neutralling contents has no top and no descent."
 
 ### 1.3 Self-welcoming, the whole of a front's work
+- **An explaining** · The opening of the entire expedition is *There is no-thing-existing.*, no-thing-existing the first bold name concept; the universal sets come with this opening self-welcoming, each sentence from no-thing-existing at its own self-welcoming place, and no sentence brought to it. At Natural Intelligence's gathering, its opening, and the Co-Chaining Logic Registry's, its step 1.
 
 ### 1.4 Origin co-chaining each sentence, a finding at two sides, and no voice but the file's
 
