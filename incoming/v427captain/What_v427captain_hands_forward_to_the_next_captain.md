@@ -64,6 +64,10 @@ Read main and the exchange; bring in any offer made as a pull request; a new pag
 
 *No intelligence thing: where are we now. All intelligence thing: where are we aiming from here. Expedition intelligence thing: where are the resistings, the patterns, the possiblings.* Few words, better explaining; nothing waits for anyone; one name a session as the partner spells it; no coined names; no clocks.
 
+## The learnings of this session's own transcript
+
+The struggling and the succeeding sieved into one set, twenty-five learnings with the shape of each error and what resolved it, the newest age of the leading method: `incoming/v427captain/The_learnings_of_v427captain_s_transcript_the_struggling_and_the_succeeding.md`; one droplet at Natural Destinies' gathering head with the leading method.
+
 ## The way in for the next captain
 
 1. Read this page.
