@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head, a possible exploring; the page stays whole, read as prior.
+
 Incoming · v428living-object · 15 December 2026 · the contents of the living files side by side, the few stable forms among them, and the project's contents read against them, for the project's contents to be the purest and most fractal and universal of them all; a partner's suggesting of 15 December, recorded as value, nothing settled
 
 # The contents of the living files side by side, and the few stable forms
