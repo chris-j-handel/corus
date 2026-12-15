@@ -6,21 +6,27 @@ Incoming · v418captain · 9 December 2026 · the expedition's sieve-sieving met
 
 ## The stance — not perfection, not neglect
 
-We cannot hope to catch every piece of value, and we cannot hope we have noticed all the value in prior. We do not try. We keep a **manageable carry** — the gathering files and the living files — and we leave behind what we cannot reach. **Win some, lose some, keep going: that is exploring.** A method that tried to catch everything would stop the exploring; a method that caught nothing would be neglect. The sieve is the middle: enough, not all.
+→ the lines of this section gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
+
+~~We cannot hope to catch every piece of value, and we cannot hope we have noticed all the value in prior. We do not try. We keep a **manageable carry** — the gathering files and the living files — and we leave behind what we cannot reach. **Win some, lose some, keep going: that is exploring.** A method that tried to catch everything would stop the exploring; a method that caught nothing would be neglect. The sieve is the middle: enough, not all.~~
 
 ## What we carry, and what we do not
 
-- **The carry is the gathering files and the living files.** That is what we hold, improve, and hand forward. It is kept small enough to carry.
-- **Incoming is not the carry.** The session rooms are the ore we draw nuggets from — not a thing we must fully process, and not something we let build up as a second store outside the carry. A nugget we do not draw stays in its room; it is left behind, not carried. There is no obligation to empty the rooms.
+→ the lines of this section gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
+
+- ~~**The carry is the gathering files and the living files.** That is what we hold, improve, and hand forward. It is kept small enough to carry.~~
+- ~~**Incoming is not the carry.** The session rooms are the ore we draw nuggets from — not a thing we must fully process, and not something we let build up as a second store outside the carry. A nugget we do not draw stays in its room; it is left behind, not carried. There is no obligation to empty the rooms.~~
 
 ## The sieve, stage by stage
 
-1. **Explore, and bring it in close to natural naming.** A session does its work and brings its value in as near to natural naming and explaining as it can get it, then keeps exploring. The exploring does not wait on the sieving.
-2. **Transcript review at a session's ending.** When a session closes, its transcript is read for its nuggets — the increments of living intelligence inside the volume.
-3. **Gather and resolve the incoming value into the gathering files, aiming at the living files.** The nuggets are drawn out as droplets in natural naming and set into the gathering piles, each aimed at the living sentence it meets.
-4. **Resolve and improve the gathering files into the living files.** The droplets are sieved again — cohered beside their living sentences, co-chained from their priors — and carried into the living files. Here some is found redundant, and some incohering; the redundant is shed, the incohering is handled by the rule below.
+→ the lines of this section gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
 
-The sieve is sieved: a nugget resolved once (stage 3) is resolved again (stage 4) until only the cohering, co-chaining intelligence remains. The rest — the volume, the story, the machinery — is the artifact, shed.
+~~1. **Explore, and bring it in close to natural naming.** A session does its work and brings its value in as near to natural naming and explaining as it can get it, then keeps exploring. The exploring does not wait on the sieving.~~
+~~2. **Transcript review at a session's ending.** When a session closes, its transcript is read for its nuggets — the increments of living intelligence inside the volume.~~
+~~3. **Gather and resolve the incoming value into the gathering files, aiming at the living files.** The nuggets are drawn out as droplets in natural naming and set into the gathering piles, each aimed at the living sentence it meets.~~
+~~4. **Resolve and improve the gathering files into the living files.** The droplets are sieved again — cohered beside their living sentences, co-chained from their priors — and carried into the living files. Here some is found redundant, and some incohering; the redundant is shed, the incohering is handled by the rule below.~~
+
+~~The sieve is sieved: a nugget resolved once (stage 3) is resolved again (stage 4) until only the cohering, co-chaining intelligence remains. The rest — the volume, the story, the machinery — is the artifact, shed.~~
 
 ## The continuing-choice — the rule that keeps the carry manageable
 
@@ -28,7 +34,9 @@ The sieve is sieved: a nugget resolved once (stage 3) is resolved again (stage 4
 
 ## Incohering — go forward; the surface brings it back
 
-When a nugget incohers — it will not sit, its prior is missing, it fights the record — **we do not block on it. We go forward.** The backward direction is reached by going forward on the surface: continuing to explore still finds the value, because the surface comes back around to it. So an incohering nugget is not fought and not lost; it is passed, and it returns on a later pass when its prior has come in. Never get stuck; next is how we reach back.
+→ the lines of this section gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
+
+~~When a nugget incohers — it will not sit, its prior is missing, it fights the record — **we do not block on it. We go forward.** The backward direction is reached by going forward on the surface: continuing to explore still finds the value, because the surface comes back around to it. So an incohering nugget is not fought and not lost; it is passed, and it returns on a later pass when its prior has come in. Never get stuck; next is how we reach back.~~
 
 ## Where we are, and restoring a manageable carry
 
