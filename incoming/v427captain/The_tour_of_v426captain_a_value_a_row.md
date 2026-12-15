@@ -29,7 +29,7 @@ Incoming · v427captain · the tour of v426captain's folder, the next of the ord
 
 ## Troubles, for the managing, one at a time at the exchange
 
-- This folder's pages say *room*, *nugget*, *ore*, *husk*, *slice* and *float board* as names of the managing's own; the living files have none of them, and the partner's word is that no naming is created or varied. Pattern: a prior managing's coined names, in a current folder, read by a session as if they were the set's. is-or-is-not: each dissolves into the living name it meets at the gathering, as the page's own section 2 does for nineteen names, or the page is as it is with a first line saying its names are prior.
+- This folder's pages say *room*, *nugget*, *ore*, *husk*, *slice* and *float board* as names of the managing's own; the living files have none of them, and the partner's suggesting is that no naming is created or varied. Pattern: a prior managing's coined names, in a current folder, read by a session as if they were the set's. is-or-is-not: each dissolves into the living name it meets at the gathering, as the page's own section 2 does for nineteen names, or the page is as it is with a first line saying its names are prior.
 - The three gaps the page names, cohering, aiming and no thing, with one sentence offered for no thing, are in no gathering file as droplets; they are on this page only. is-or-is-not: a droplet apiece beside Natural Intelligence's opening, or the page carries them.
 
 ## The gems, said once
