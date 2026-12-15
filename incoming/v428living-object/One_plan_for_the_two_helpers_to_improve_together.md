@@ -63,3 +63,11 @@ The team improves this plan at the exchange, one line a session a folder, and ri
 - The tour moves nothing and dissolves nothing; the emptying is after the separating; a maker, a proving or a drawing's code a droplet is resting on dissolves not at all. is.
 - A maker and a proving are kinds the set names; Part EIGHT of the project is fed by these two kinds and no other. is.
 - No verifying in the tour: no maker done again, no checker, no proving checked again; a record is as it is and its row says what it says. Rigorizing comes after, as gathered value is brought toward the living files by the method. is.
+
+## A kind a session, the partner's suggesting, 15 December, is-or-is-not
+
+- **Working by kind of work and kind of aiming is the most valuable method,** and the wandering through the incoming that brings value in by aiming, with the striking-through at the page of what was taken and a comment saying where it went, is the method for exactly this. is-or-is-not.
+- **A session has one aiming and one kind at a time.** The kinds are the table's: logic, the sentences and claims, for natural naming and explaining; Lean proving; co-chaining logic, the steps for Exhibit THIRTY; illustrating; kit, a maker with its record; method. A session's aiming is a project or a living file; its kind is which of these it brings in. is-or-is-not.
+- **The later sessions are the experts of a kind:** natural naming and explaining improvers; Lean provers; co-chainers of the registry, Exhibit THIRTY; illustrators; makers. A session of the method is an example of it to all the others. is-or-is-not.
+- **The project's next version is assembled by kind and not by part:** the logic rows feeding Parts ONE to SIX, the Lean rows 8.1, the kit rows 8.2, the pictures their sections, the co-chaining rows the steps page for Exhibit THIRTY, the method rows Exhibit FOURTEEN and not the project. is-or-is-not.
+- **The needs noted during the organizing are rows of the project's registry now, as states,** so the resolving begins from a registry: the sections no droplet feeds; the naming states in the title's words; a cohering said at two places; a wall said at six rows. is-or-is-not.
