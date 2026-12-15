@@ -56,6 +56,14 @@ Each of these is a state at its section of the document and resolves at the sect
 - What the project's side needs of the other side: the handing on; the other side's pointing back at the project's place; the compare at a row apart.
 - What is unknown at this moment, named: v428living-object's column empty at its own folder's rows; the prior folders' pages, by choice; v422primemusic's zip; v419best-ever's outside objects.
 
+## The document's own place at the separating, the managing's improving, a state
+
+v428living-object's folder dissolves at its turn to a zzz branch, and the document with its steps page, its sheets and its gathering file needs a place of its own. Two readings: a folder at the set's root by the one name, with the document, the steps page, the sheets and this side's instruments, the gathering file staying at `gathering-value/` as the living files' gathering files do and the kit's check reading it; or a repository of its own, out of the one table's and the kit's reach. The folder at the root is the thinner, until the document is live as a living file; the root is the partner's; is-or-is-not to the partner.
+
+## The one apart with the other side's plan, a state
+
+One home a value, a value crossing sides pointed at and not copied, or a value living everywhere it is self-welcoming with no rule of one home. The same under both: a value lives at each place it coheres with, the project's section and the living sentence, and each place names the other; the rule is one pointing and not one home; the same thing said twice at one place dissolves, the same thing said at two sides with its pointing does not.
+
 ## For the improvers and the suggestings
 
 v427captain and v428living-object: one do-no-harm improving pass at this page, at the page itself. Then all four suggest at this page's row of the one table, each in its own column; the compare the same or apart is the plan. The living files' side's plan, by v431 help captain, is read the same way; the two plans are the same at the method and apart only at the side.
