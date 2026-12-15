@@ -295,6 +295,9 @@ Each number has one job and no number can be doing both of the two kinds of jobs
 |---|--:|
 | A prime above 3 is one more or one less than a six, never midway. | 5.5.1 |
 | A six is a 0 of its round, the turning of 2 and 3 together; +1 from it is the round's aiming parity and −1 its facing back; a prime above 3 is at one of the two. | 5.5.3 |
+| 5, 15, 25 and on, ten apart, are the stable form of two sides of five consecutive other-thans; the 5s are invisible to the aiming parities, all the parities keeping 5 as all-parity, odd and even both, the ends stabilizing. | 5.5.4 |
+| The +1 of a six-cycling is living at every round; arriving at an end of the fives, 25, 35, 55, it passes a stable form and not a living location. | 5.5.5 |
+| Two sequencings turning together ahead of all others is the why of p × q = N, and through the 5s this stable-forms the co-linear and right-spiraling co-sequencing surface, bi-tri-volutioning, the round of 30. | 5.5.6 |
 | Twins are the pair round one six, and a single is a prime whose partner across the six is no prime. | 5.5.2 |
 
 # SIX · UNRELATIONING INTO FIVE DIMENSIONS
