@@ -1,0 +1,97 @@
+measured on 2026-12-14 at main fff8034; the clone holds commits back to 2026-11-18 (a date at the boundary is on or before it)
+
+== living files: 33
+   last changed 2026-11-18: 33 living files
+   version tags: {'v402mgr': 29, 'v401mgr': 1, 'v391': 3}
+
+== gathering-value files: 33
+   moved after 2026-11-18: 5
+      2026-12-03  Living_File_Registry.md                       droplets 62
+      2026-12-06  Natural_Illustrating.md                       droplets 52
+      2026-12-08  Natural_Numbers.md                            droplets 63
+      2026-12-14  Co-Chaining_Logic_Registry.md                 droplets 426
+      2026-12-14  Natural_Intelligence.md                       droplets 1966
+   unmoved since 2026-11-18 or before: 28
+   droplets in all gathering files: 6694
+       3090  An explaining
+       2131  Possible incohering
+       1367  Possible exploring
+         32  Droplet
+
+== session rooms: 52
+   with a closing or resuming page of their own: 39
+   named somewhere in a gathering-value file: 11 (a droplet names no source by method, so this is a floor, not the sieve state)
+   named in a living file: 1
+   last changed on or before 2026-11-18: 6; in December: 12
+   room, last change, files, closing page, named in a gathering file, named in a living file
+      v402mgr, 2026-11-18, 18, True, True, True
+      v403bubble, 2026-11-18, 24, False, True, False
+      v403cohering, 2026-11-18, 17, False, True, False
+      v403mgr, 2026-11-18, 62, False, True, False
+      v404bifolding, 2026-11-18, 7, False, False, False
+      v404chaining, 2026-11-19, 13, True, True, False
+      v404helping, 2026-11-18, 15, False, True, False
+      v404mgr, 2026-11-24, 19, False, True, False
+      v404networking, 2026-11-19, 3, True, True, False
+      v404universe, 2026-11-19, 34, True, False, False
+      v405co-chain, 2026-11-20, 10, True, False, False
+      v405next, 2026-11-20, 2, True, False, False
+      v405now, 2026-11-20, 22, True, False, False
+      v406Reiman, 2026-11-22, 20, False, False, False
+      v406aiming, 2026-11-24, 21, True, False, False
+      v406all, 2026-11-21, 5, True, False, False
+      v406all2, 2026-11-25, 12, True, False, False
+      v406all2-2, 2026-11-25, 28, True, False, False
+      v406geodesic, 2026-11-21, 18, True, False, False
+      v406geodesic2, 2026-11-25, 165, True, False, False
+      v406me, 2026-11-27, 75, True, False, False
+      v406networking, 2026-11-24, 15, False, False, False
+      v406other2, 2026-11-25, 41, True, False, False
+      v407nanding, 2026-11-25, 45, True, False, False
+      v407primes, 2026-11-23, 14, True, False, False
+      v408chain, 2026-12-01, 25, True, False, False
+      v408illustrating, 2026-11-27, 94, True, False, False
+      v408mgr, 2026-11-26, 7, True, False, False
+      v408natural, 2026-11-30, 28, True, False, False
+      v408primes, 2026-11-27, 62, True, False, False
+      v409mgr, 2026-11-30, 57, True, False, False
+      v409pvnp, 2026-11-29, 46, True, False, False
+      v410euler, 2026-11-30, 34, True, False, False
+      v410illustrating, 2026-11-28, 127, True, False, False
+      v410opusbio, 2026-11-30, 33, True, False, False
+      v410primes, 2026-11-29, 98, True, False, False
+      v411illustrating, 2026-11-30, 131, True, False, False
+      v412primes, 2026-11-30, 152, True, False, False
+      v412pvnp, 2026-11-30, 47, True, False, False
+      v413bothbothing, 2026-12-01, 75, True, False, False
+      v413captain, 2026-12-02, 15, True, False, False
+      v413co-chaining, 2026-12-01, 25, False, False, False
+      v413lean, 2026-11-30, 65, True, False, False
+      v414, 2026-12-01, 18, False, False, False
+      v414captain, 2026-12-03, 6, True, False, False
+      v414primes, 2026-12-01, 38, True, False, False
+      v415rigor, 2026-12-04, 75, False, False, False
+      v417primeform, 2026-12-06, 9, True, True, False
+      v418captain, 2026-12-14, 19, True, True, False
+      v419best-ever, 2026-12-08, 7, True, True, False
+      v422primemusic, 2026-12-14, 1, False, False, False
+      v427captain, , 2, False, False, False
+
+== the main list of incoherings: 2364 rows, last changed 2026-11-18
+   by state: [('open', 1759), ('a suggesting in it', 355), ('an open sentence', 239), ('answered', 11)]
+   by kind: [('possible incohering', 2142), ('an asking', 222)]
+   by gathering file, the largest: [('Natural Intelligence', 642), ('Natural Naming', 350), ('Co-Chaining Logic Registry', 209), ('Me', 193), ('Natural Chemistry', 115), ('Geodesic Improving Method', 109)]
+
+== offers at the door (open pull requests): 10
+   #1738  opened 2026-12-14, 0 days at the door, touches: gathering-value, own folder :: Incoming v425primeplan — the plan of the primes from no thing, a checked file of twelve se
+   #1737  opened 2026-12-14, 0 days at the door, touches: own folder :: v419best-ever: gather the C112-C137 frontier and the aiming map into the set
+   #1736  opened 2026-12-14, 0 days at the door, touches: gathering-value, own folder :: Incoming v426 captain — three objects: Natural Intelligence against the one stable form; t
+   #1726  opened 2026-12-08, 6 days at the door, touches: own folder :: Incoming v420explorer — the origin arc from nothing, and the per-file take-off points
+   #1719  opened 2026-12-06, 8 days at the door, touches: own folder :: v416illustrating: the illustrating value in the session's folder
+   #1718  opened 2026-12-05, 9 days at the door, touches: own folder :: v416networking: Reading N on the all-parity surface
+   #1714  opened 2026-12-03, 11 days at the door, touches: own folder :: v415rigor: the rigor of Discovering Two Primes from their Product, line by line, R22's the
+   #1713  opened 2026-12-03, 11 days at the door, touches: own folder :: v414factoring: the closing offer, as asked at the exchange
+   #1071  opened 2026-11-20, 24 days at the door, touches: own folder :: corus.me: the aims of the living expedition on the home page (waiting for a partner's word
+   #717  opened 2026-11-15, 29 days at the door, touches: a living file, gathering-value, own folder :: Natural Intelligence with Exhibit ONE, its next version: a copy improving, not entering ye
+
+== the exchange: 1252 lines, the newest on 2026-12-14
