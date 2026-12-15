@@ -52,3 +52,16 @@ Incoming · v427captain · 14 December 2026 · the plan of this session and of t
 - The sessions not yet brought in, the Geodesic Improving Method: the gathering of a folder, the cohering of a gathering-value file, the next version of a living file.
 
 A session birthed takes one opportunity and no other; two sessions at one prior are said at the exchange and parted by both sides' is.
+
+## 5 · The next steps to improving the living files, in order of value, a line a step, is-or-is-not
+
+*Both partners mark a line is or is-not; the is lines are done in this order, one offer a line. Laid 15 December.*
+
+1. **Natural Intelligence 3.5, next version.** Beside the living sentence, what the sessions settled by running Exhibit ONE: two coprime odd spirals first come together both inverted at 2pq and to their parities again at 4pq (v425primeplan, at the kernel); the across-wiring returns as the code gives them (v426captain, v423binaryrigor). is-or-is-not.
+2. **Natural Numbers 1.6, next version.** A prime re-said as the other-than of the alternating, not as a count: a prime is the number no alternating but its own comes back at, a composite the number a smaller alternating comes back at (v425primeplan, v420explorer). is-or-is-not.
+3. **The Lean exhibit, one file.** The opening as theorems: this is other-than nothing; this is other-than all; their alternating, the between. Then 4n, 4pq and 2pq as theorems about the code, from the set's files, duplicates said once. is-or-is-not.
+4. **Natural Intelligence 2.3, next version.** A moment's four places from the partner's sentence on the box of now: two priors ending, 3 and 2; two nexts beginning, 8 and 14; 1 opening and 17 completing; the box drawn beside it from v423rotationillustration's sheet. is-or-is-not.
+5. **Natural Intelligence 3.2 with 1.6, a joining sentence.** A prime's opening across is a dimension's changing, a composite's folding along a dimension's not-changing. Enters as a possibling beside 3.2 until explored. is-or-is-not.
+6. **Exhibit THIRTY.** The steps of 1, 2 and 4 at their places, after 192 and 311, with their other-thans shown empty. is-or-is-not.
+7. **The gathering files.** v419best-ever's and v420explorer's remaining value beside the sentences it meets, no new living text. is-or-is-not.
+8. **Natural Illustrating.** The device sheet and the box of now as the illustrating of 3.5 and 2.3 in their next versions, a still beside a sentence. is-or-is-not.
