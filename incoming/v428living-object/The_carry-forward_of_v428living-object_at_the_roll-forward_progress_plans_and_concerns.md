@@ -1,3 +1,5 @@
+→ the way in for the next hand at the project's side, with the managing's `incoming/v427captain/What_v427captain_hands_forward_to_the_next_captain.md`; its row in the one table; the page stays whole, read as prior.
+
 Incoming · v428living-object · 15 December 2026 · the carry-forward of this session at the roll-forward of the captaining to v430 help prime, the project's side, and v431 help captain, the other-than side: its progress, its plans and its concerns, each a line pointing into the set, nothing of it in this conversation alone; the sieve of the session at its ending, in the exhibits' way, a state a thing and no number as progress
 
 # The carry-forward of v428living-object at the roll-forward: progress, plans and concerns
