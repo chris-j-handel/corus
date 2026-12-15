@@ -27,17 +27,17 @@ Incoming · v427captain · 14 December 2026 · the plan of this session and of t
 1. **A prime within the five dimensions.** 3.2 places the five with resolver's names and 1.6 places a prime opening across and a composite folding along; no living sentence joins them. Opportunity: *a prime's opening across is a dimension's changing, and a composite's folding along a dimension's not-changing*, is-or-is-not. Its is joins the primes to the five dimensions in one sentence; its is-not leaves the primes beside the dimensions, two namings.
 2. **The four tellings as the living report's form.** The ways of teaching, learning and explaining are already four tellings of one subject, with the contents floating and its entries orthogonal. Opportunity: *the illustrating that moves is a fifth telling, a sharing as an other material*, is-or-is-not. Its is gives the report five tellings; its is-not has the illustrating within the full explaining.
 3. **The ring of four hundred forty, primes' own surface.** Seventeen primes adding to four hundred forty hold in Exhibit THIRTY and Natural Numbers; nowhere is it seen or proved as one thing. Opportunity: the ring seen, a still and a motion, and proved at Lean's kernel, beside 347.
-4. **What executing holds, proved.** 4n, 4pq, the torus's returns, and the rooms' precision, together first at 2pq both inverted and at 4pq at their parities again, hold by Exhibit ONE's executing in v423binaryrigor's, v426captain's and v425primeplan's rooms; the Lean exhibit has none of them yet. Opportunity: one Lean exhibit of what executing holds, a living sentence a theorem.
+4. **What executing holds, proved.** 4n, 4pq, the torus's returns, and the folders' precision, together first at 2pq both inverted and at 4pq at their parities again, hold by Exhibit ONE's executing in v423binaryrigor's, v426captain's and v425primeplan's folders; the Lean exhibit has none of them yet. Opportunity: one Lean exhibit of what executing holds, a living sentence a theorem.
 5. **A number as a same-named thing, and the registry's form.** 5.1 has a observing of a number that one number. Opportunity: the registry of the primes with a row a relation among same-named numbers, what holds with its line and its theorem, what is conjectured with its state; the walls standing as walls.
 6. **The front and the membrane.** An understanding from outside reaches the expedition a step a match or a mismatch, and only signs go across a file's membrane. Opportunity: the living report's front as self-welcoming, a prior relation supplying a next concept's place, so an understanding from outside matches step by step.
-7. **The living conditions and the box of now.** In v423rotationillustration's room, the living conditions as four lines and the box of now as a picture; the one question open. Opportunity: v428living-object's, from the one question, with Exhibit ONE's 1, 2, 14 and 17.
+7. **The living conditions and the box of now.** In v423rotationillustration's folder, the living conditions as four lines and the box of now as a picture; the one question open. Opportunity: v428living-object's, from the one question, with Exhibit ONE's 1, 2, 14 and 17.
 
 ## 3 · This session's plan, resolving and dissolving
 
-- The registry's rows from the living sentences of the primes the set already holds, Exhibit THIRTY 16, 191, 192, 310, 311 and 347, Natural Numbers 1.6, 3.1 to 3.4 and 4.3, Natural Intelligence 3.5, ahead of any room's conjecturing: what holds, a row a sentence with its line.
-- The rooms' value lifted beside those sentences in the gathering-value files, in prior order, as the sessions on the gathering lay their aiming sheets.
-- The next version of Natural Intelligence 3.5 and Natural Numbers 1.6 with what the rooms settled by executing, laid as an offer in this folder, for the partner's word.
-- The pass: the exchange, the door, the lift, the ledger, one line, the next pass.
+- The registry's rows from the living sentences of the primes the set already holds, Exhibit THIRTY 16, 191, 192, 310, 311 and 347, Natural Numbers 1.6, 3.1 to 3.4 and 4.3, Natural Intelligence 3.5, ahead of any folder's conjecturing: what holds, a row a sentence with its line.
+- The folders' value placed beside those sentences in the gathering-value files, in prior order, as the sessions on the gathering lay their page of droplets.
+- The next version of Natural Intelligence 3.5 and Natural Numbers 1.6 with what the folders settled by executing, laid as an offer in this folder, for the partner's word.
+- The pass: the exchange, the offers, the placing, the table, one line, the next pass.
 - Not exploring; where a resolving finds a thing needing exploring, a session birthed at that opportunity.
 
 ## 4 · The sessions that may be birthed, one session at one opportunity, named by its prior
@@ -49,6 +49,6 @@ Incoming · v427captain · 14 December 2026 · the plan of this session and of t
 - A session at Natural Numbers 5.1: the registry of the primes, its form and its rows.
 - A session at Natural Explaining 1.3 and 1.6 with Exhibit THIRTY 36.689: the front, self-welcoming, an understanding from outside matching step by step.
 - v428living-object, at the one question: the illustrating that moves.
-- The sessions at the door, the Geodesic Improving Method: the gathering of a room, the cohering of a gathering-value file, the next version of a living file.
+- The sessions not yet brought in, the Geodesic Improving Method: the gathering of a folder, the cohering of a gathering-value file, the next version of a living file.
 
 A session birthed takes one opportunity and no other; two sessions at one prior are said at the exchange and parted by both sides' is.

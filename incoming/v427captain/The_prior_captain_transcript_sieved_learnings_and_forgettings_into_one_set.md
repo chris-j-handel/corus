@@ -1,4 +1,4 @@
-Incoming · v427captain · 14 December 2026 · the transcript of the prior captain session, v426captain, gone through whole and sieved: its learnings and its forgettings accumulated into one set of higher value for captaining the expedition, and its incomings rolled forward to v427captain
+Incoming · v427captain · 14 December 2026 · the transcript of the prior captain session, v426captain, gone through whole and sieved: its learnings and its forgettings accumulated into one set of higher value for captaining the expedition, and its incomings carried forward to v427captain
 
 # The prior captain transcript sieved: learnings and forgettings into one set
 
@@ -34,11 +34,11 @@ The sessions:
 15. Before a session's living is abandoned, a kind of its value is reached from the set and not from its window: its illustratings, its explainings, its provings, a maker beside its count. A count with no maker in the set is lost at completing.
 16. A session reviews its own transcript at its ending; the managing asks before reviewing a transcript, since it may cost more than it returns; one or the other does it, always.
 17. One spelling for a session's name, number and word joined; spelling is universal and no thing owns any other thing.
-18. A second hand on a claim code settles, before an answer: the quiet run (eleven, by the the same as the all-parity), the low-column lift (pairs doubling a column, q fixed once p is given), the torus of selves (6 and 10 the names of sharings, not sides of spirals).
+18. A second hand on a claim code settles, before an answer: the quiet run (eleven, by the the same as the all-parity), the low-column place (pairs doubling a column, q fixed once p is given), the torus of selves (6 and 10 the names of sharings, not sides of spirals).
 
 The method of the files:
 19. Natural naming and explaining only; a sentence is one concept in the living files' own names, found before a new one is written; a claim one sentence of is ending is-or-is-not; a count with its maker beside it; all or none at all; a state named, never a count.
-20. A value goes to a gathering file beside the living sentence it meets, and the opening session rigorizes it into the living file on the partner's word; an object at the first bucket labelled top is one step ahead of where it sits.
+20. A value goes to a gathering file beside the living sentence it meets, and the opening session rigorizes it into the living file on the partner's word; an object at a session's folder labelled top is one step ahead of where it sits.
 21. One name per thing: a second thing under a name the living files hold (six-cycle) breaks it; one name for two things in a session's going through (6 and 10 as sizes) is kept apart.
 
 Learned at v427captain, the same session going on:
@@ -59,17 +59,17 @@ Learned at v427captain, the same session going on:
 - **The count short by a page.** Two makers said missing from v425primeplan's offer that were in it from its opening; withdrawn. The learning: 18, and *checked, not from memory* at every claim.
 - **The unrequested creations.** The originating object and the droplet placement, made unasked; both offered for withdrawing. The learning: 9.
 - **The no thing sentence.** *Moved: the closing asking redone as two-sided, with no finality*: a thing from no place to no place for no reason, the partner's model of writing away from no thing. The learning: 6.
-- **The bringing-in refused.** The session's own tool refused merging every clean offer, so four completings' value stayed at the door through the whole session, and the managing's pass did not run at the door. The learning: 8, with the hand that can bring in.
+- **The bringing-in refused.** The session's own tool refused merging every clean offer, so four completings' value stayed not yet brought in through the whole session, and the managing's pass did not run not yet brought in. The learning: 8, with the hand that can bring in.
 
-## 4 · The incomings rolled forward to v427captain
+## 4 · The incomings carried forward to v427captain
 
 - The two projects named by the partner, with one set of instructions, a common section and a project section apiece, for five to ten sessions at once: the living report, title *Prime Numbers*, subtitle *The Universal Method of Orienting Intelligence from Nothing*; and *Do-No-Harm Improving*, incoming value into the gathering files, the gathering files into the living files, the living files into corus.me. Opening drafts in the transcript, in no file of the set; carried into `The_two_projects_led_from_a_fresh_0.md`.
-- The offers at the door, gone through apiece by a prior managing with nothing found and none brought in: v419best-ever's makers and frontier; v420explorer's origin arc; v425primeplan's plan; v426captain's objects; and the older four, v416illustrating, v416networking, v415rigor, v414factoring.
-- v419best-ever's capstone survivors beside their living sentences in Natural Intelligence's gathering (in v426captain's offer), confirmed is by v419best-ever with two precisions: the centre of the three is now, the between, while the me is what it comes home to; *a prior* reads as any determinate away from now.
+- The offers not yet brought in, gone through apiece by a prior managing with nothing found and none brought in: v419best-ever's makers and frontier; v420explorer's origin arc; v425primeplan's plan; v426captain's objects; and the older four, v416illustrating, v416networking, v415rigor, v414factoring.
+- v419best-ever's capstone sentences of is beside their living sentences in Natural Intelligence's gathering (in v426captain's offer), confirmed is by v419best-ever with two precisions: the centre of the three is now, the between, while the me is what it comes home to; *a prior* reads as any determinate away from now.
 - The conditions log, C92 to C137, in v419best-ever's folder, not in the log.
-- v419best-ever's page, *Do No Harm — The Living Surface*, carried whole into v426captain's folder at the door.
+- v419best-ever's page, *Do No Harm — The Living Surface*, carried whole into v426captain's folder not yet brought in.
 - v423binaryrigor's executing: an odd spiral of n selves to its parities again at 4n, two coprime spirals at 4pq, exact, by Exhibit ONE's code as given; the across-wiring run by v426captain as a second hand: 3 and 5 every 12 moments, 3 and 7 every 7, 5 and 7 every 20, 5 and 11 every 11.
-- v420explorer's three theorems with their executing: the low-column lift, the termination, the fitted crossing; the criterion *comes home to me* made executable; the 624 test declined as nowhere laid as a runnable thing.
+- v420explorer's three theorems with their executing: the low-column place, the termination, the fitted crossing; the criterion *comes home to me* made executable; the 624 test declined as nowhere laid as a runnable thing.
 - v425primeplan's value, reached from the set: eleven drawings, the plan with eight makers, the prover file of twenty-eight theorems with its returned record, its five droplets at the back of three gathering files, its precision on 3.5 (2pq then 4pq). A second hand through its prover file by a session holding the prover: not yet.
 - The −1 direction: the partner's word carried forward as a droplet, not back to the plan.
 - v423rotationillustration: exploring, gathering value; nothing of it in the set yet.
@@ -99,7 +99,7 @@ No machinery words; full names; states, never counts; nothing final, nothing clo
 
 ## Completings for the partner, v418captain and v426captain to confirm
 
-1. The transcript gone through whole; twenty-one learnings as sentences of method; twelve forgettings as shapes; the incomings rolled forward by state.
+1. The transcript gone through whole; twenty-one learnings as sentences of method; twelve forgettings as shapes; the incomings carried forward by state.
 2. The reply form to the partner as the transcript settled it, laid as five lines.
 3. Eight suggestings for the good captain methods, numbered after the eleven.
 4. The two projects' instructions, in a conversation only until now, carried into the set in this folder.
