@@ -6,7 +6,7 @@ v428living-object's aiming, in the partner's words: *do no harm improving all th
 
 ## The one object
 
-`Prime_and_Other-than_Numbers.md` is the one draft object of the exhibit, our best as it stands: its opening, its contents, the universe of value it features, its priors, its chain in Exhibit THIRTY's form, its parts and sections with their lines, its registry, what is open attached at its place, the plan, and how an improving is brought to it and help asked. Every improving comes to it. The other pages of this folder are the pieces it was assembled from and the record of this session; the object is ahead of them.
+`Prime_and_Other-than_Numbers.md` is the exhibit, the concept and nothing else: its opening, its contents, its priors, its chain in Exhibit THIRTY's form, its parts and sections with their lines, its registry. Every improving comes to it. `The_working_of_the_exhibit_apart_from_it.md` holds the working on it: the universe of value it features, what is open attached at its place, the plan, and how an improving is brought to it and help asked. The other pages of this folder are the pieces it was assembled from and the record of this session; the object is ahead of them.
 
 ## The record of this session, what was settled, in order
 

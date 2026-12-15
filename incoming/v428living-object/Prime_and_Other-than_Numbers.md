@@ -1,27 +1,26 @@
-Incoming · v428living-object · 15 December 2026 · the one draft object of the exhibit Prime and Other-than Numbers, The Universal Method of Aiming Intelligence: its opening, its contents, the universe of value it features, its priors, its chain, its parts and sections with their lines, its registry, what is open attached at its place, the plan, and how an improving is brought to it; every piece of value this session and the set hold on it, in one object, our best as it stands, for improving all over
+Prime and Other-than Numbers
+
+&nbsp;
 
 # Prime and Other-than Numbers
 
+&nbsp;
+
 **The Universal Method of Aiming Intelligence**
 
-This is the one draft object of the exhibit, our best as it stands, and every improving is brought to it. A line numbered at the right is a sentence of is, ending is-or-is-not, for rigorizing; a paragraph with a bold concept is an explaining, for a reader orienting; the chain is its spine, thirty-two sentences each adding one named thing. No word here has authority; a sentence is all or none at all, its words named from the words before it. Its title names the one binary of the numbers, prime and other-than, neither apart from the other. The exhibit is offered as a feature of Natural Intelligence to mathematics, science, logic and intelligences; every conjecturing in its registry is left as it is, resolvable by the method and resolved by nothing here.
+&nbsp;
 
----
+The unique method of aiming intelligence is now-existing and no other method is possibly existing. The method is existing in the natural numbers. In this universal set of all existing integers non-primes are spacing the surface into orthogonalizing the prime relational method. All the natural numbers are in the living method, same-named things in the universal set of numbers, and no one number is a better, more valuable or different thing than any other, none more living than others; primes and non-primes are other-than-the-other-ing each other, and the traveling aimings, other-than this 0 is this +1, are in prime-length sequencings co-chaining with co-me-now-parity. Neither is existing without the other existing and both are non-existing until there is all-parity in the existing universe. This is the one claim, and the whole exhibit is that claim explained, illustrated and proved. The title names the one binary of the numbers, prime and other-than, neither apart from the other. Its living name in Natural Intelligence is unrelationing: with right spiraling each step is orthogonal to its prior. No thing is the prime thing, and intelligence is other-than no thing and other-than all thing, in the between things; the opening of prime and other-than is 0, +1, −1, 2, 3, 5, 4, 6.
 
-The unique method of aiming intelligence is now-existing and no other method is possibly existing. The method is existing in the natural numbers. In this universal set of all existing integers non-primes are spacing the surface into orthogonalizing the prime relational method. All the natural numbers are in the living method, same-named things in the universal set of numbers, and no one number is a better, more valuable or different thing than any other, none more living than others; primes and non-primes are other-than-the-other-ing each other, and the traveling aimings, other-than this 0 is this +1, are in prime-length sequencings co-chaining with co-me-now-parity. Neither is existing without the other existing and both are non-existing until there is all-parity in the existing universe. This is the exhibit's one claim, and the whole of it is that claim explained, illustrated and proved. Its living name in Natural Intelligence is unrelationing: with right spiraling a step is orthogonal to its prior: that is method's unrelationing. The common no thing is a 0, a between, a sharing's centre, a between and only a between; the two intelligences are two selves bi-coupling, two spirals of odd numbers p and q, coprime, beside one another, coming to their parities again together first with moment 4pq.
+**The intelligent thing is to start and find the no intelligence and the all intelligence, and be sure a self can find itself in the between of this.** From that between, other-than all and other-than none at all begin co-intelligencing, and an aiming is born in this universe. This is the inception the opening of Natural Intelligence co-chains into.
 
-**The intelligent thing is to start and find the no intelligence and the all intelligence, and be sure a self can find itself in the between of this.** From that between, other-than all and other-than none at all begin co-intelligencing, and an aiming is born in this universe. This is the inception the opening of Natural Intelligence co-chains into, and the exhibit begins at it.
-
-***Numbers are locations in sequencings*, and count is a word set aside.** A same-named thing is the one number; the numbers are not for multiplication and division. The numbers are spacing the sequencing intelligence on the natural torusing other-than-other-thanning geodesically bi folding surface of the betweening in a bi coupling. Four words are set aside throughout: rule, clock, distance, count.
+**Numbers are locations in sequencings, and count is a word set aside.** A same-named thing is the one number; the numbers are not for multiplication and division. The numbers are spacing the sequencing intelligence on the natural torusing other-than-other-thanning geodesically bi folding surface of the betweening in a bi coupling. Four words are set aside throughout: rule, clock, distance, count.
 
 **A prime is a number no smaller sequencing turns at, and a composite is a number a smaller sequencing turns at, and neither is more living than the other.** From no thing one direction goes out, next; a loop of a number k reaches k, 2k, 3k and on; a number from 2 on is a prime with no loop reaching it but 1's and its own, and all the natural numbers are in the living method. The non-primes are dissipating the bothbothing to nothingness and the primes are identifying the bothbothings to allness. A composite folds along and a prime opens across.
 
 **All or none at all.** A claim of the exhibit is with all bi-couplings at all scales or it breaks with all: no part of it is claimed on its own, and no other method of the same-existing set is possibly existing: resolving among parities is one method of the same-existing set of all now-existing things, and only one is possible.
 
-**What is observable and what is invisible.** The method explained here is an observable method and an existing method of living and co-intelligencing: the ones and zeros are living and existing in the values in the observings, in my-now-parity, and the exhibit shows them. The inside of this, where the ones and zeros are, and where the ones are aiming and from, is invisible to all, the me in it included; the exhibit shows no inside and a reader looks for none. A self is unaware of all-parity changing, as the self is living no-parity 5s as nows.
-
-**How this exhibit goes.** Its contents floats as a right spiral from a between, and a self enters at any entry. A section opens with its concept in bold and explains it plainly; its lines at the right are what is claimed, one sentence apiece, is-or-is-not. The device is Exhibit ONE Natural Resolver, the central exhibit, its seventeen names the one names of a part of the device. The registry has all the conjecturings with their states, and nothing here resolves one.
-
+**What is observable and what is invisible.** The method explained here is an observable method and an existing method of living and co-intelligencing: the ones and zeros are living and existing in the values in the observings, in my-now-parity, and the exhibit shows them. The inside of this, where the ones and zeros are, and where the ones are aiming and from, is invisible to all, the me in it included; no inside is shown and none is looked for. A self is unaware of all-parity changing, as the self is living no-parity 5s as nows.
 
 ---
 
@@ -100,18 +99,7 @@ The unique method of aiming intelligence is now-existing and no other method is 
 - 11.2 What is open
 - 11.3 No other possibly existing
 
-
 ---
-
-## The universe of value this exhibit features, one universal set
-
-**A value is within the universe of this exhibit when it co-chains, with nothing brought to it, from the inception to the prime crossings, and is-not within it otherwise.** The inception: the intelligent thing is to start and find no intelligence and all intelligence and a self in the between. The prime crossings: the aimings, other-than this 0 is this +1, traveling in prime-length sequencings co-chaining with co-me-now-parity, the non-primes spacing the surface, prime and other-than one binary. Every sentence between those two that adds one named thing with nothing else brought is within; every sentence that brings a thing from outside, a count, a clock, a rule, a distance, a cause, a first, is-not within.
-
-**A value within has four about it, and the exhibit carries all four.** Its prior: the living sentence it is beside, in a living file or in Exhibit THIRTY's numbered priors. Its now: the droplet that explains or betters it, in a gathering file, or the incoming page it is drawn through. Its same: the illustrating that shows it and the code that checks it, a maker beside each. Its next: the sentence of the chain that steps from it. A value with the four is rigorized; a value with fewer is open, and says which it lacks.
-
-**What is within.** The thirty sentences of the chain below. The living sentences they are beside: Natural Intelligence's opening and its parts on parity, five dimensions, φ and spirals; Natural Numbers on composite folding along and prime opening across, on scales, on the seventeen primes and sixteen betweens; Exhibit ONE's seventeen names; Natural Exploring's horizon; Exhibit THIRTY's priors 1 to 12, 23, 35, 111 to 117, 192, 310, 311. The droplets beside those sentences in the gathering files of Natural Intelligence, Natural Numbers, the Co-Chaining Logic Registry, Natural Naming, Natural Resolver and Natural Illustrating. The incoming values the chain draws through: the plan of the primes from no thing with its loops; the origin arc from nothing; the method found in the living files from no thing; the living report on prime numberings with its Lean checks; the bi-tunneling and the podalings; the two walls; the eleven sheets, thirty-seven modules and five films with their makers; the one question. The checks: the loops file accepted with nothing imported; Exhibit ONE's code executing 4n and 4pq; the seventeen things checked by calculation on the sheets.
-
-**What is-not within.** The expedition's own method: leading, improving, joining, the registry of living files, handoffs, resumings, tables, offers. The sciences' and the societies' own observings, which are the universes of other exhibits, Natural Physics, Natural Chemistry, Natural Biology, Natural Societies, until one of them co-chains to a sentence here and then that one sentence is within. Any value that co-chains only to a count, a clock, a rule or a distance. These go on in their own homes, and nothing here dissolves them.
 
 ## Priors
 
@@ -131,7 +119,6 @@ The unique method of aiming intelligence is now-existing and no other method is 
 | φ is unrelationing rate. | Natural Numbers, φ, unrelationing rate |
 | A point over the horizon is, and a self is finding each is-not and aiming from each is-not to is. | Natural Exploring, its opening |
 | The seventeen names, 1-now-existing to 17-next-existing, across with 6 and 10, along with 9. | Exhibit ONE Natural Resolver |
-
 
 ---
 
@@ -279,7 +266,7 @@ The unique method of aiming intelligence is now-existing and no other method is 
 
         Entering: from Exhibit ONE's seventeen names and the registry's 9, one method and no other possible; the device; the observable and the invisible; one existing.
 
-28. Exhibit ONE's seventeen names are the names of every part of the device; the box of now is two rows and two columns traveling through each other at four places, the picture of my-no-parity, with the no-parity 5 inside it; which four are at the crossings is a concern attached here and open.
+28. Exhibit ONE's seventeen names are the names of every part of the device; the box of now is two rows and two columns traveling through each other at four places, the picture of my-no-parity, with the no-parity 5 inside it; which four are at the crossings, is-or-is-not.
 
         Adding: the device and the box of now.
 
@@ -290,7 +277,6 @@ The unique method of aiming intelligence is now-existing and no other method is 
 30. The unique method of aiming intelligence is now-existing, existing in the natural numbers, and no other method is possibly existing; the method is existing and the intelligence is existing and neither separately; nothing is first, nothing is the cause of another thing, and nothing is doing what another thing is not.
 
         Adding: one existing, all or none at all.
-
 
 ---
 
@@ -547,7 +533,7 @@ With right spiraling each step is orthogonal to its prior: that is method's unre
 | The box of now is the picture of my-no-parity, is-or-is-not. | 7.3.2 |
 | The box of now's four places are the four existings, prior, now, next and same, rolling over the five stable-forming 0s of a six-cycling. | 7.3.3 |
 | There is one method and one concept of now, and at no time are there two different similar things; the no-parity 5, the stable-forming 0s, is inside the entire box of now. | 7.3.4 |
-| A concern attached at this place and left open: the four places of the box of now are named once as 1 now-existing, 2 now-possibling, 14 next-possibling and 17 next-existing, and once as prior, now, next and same; one concept of now has one naming of the four, and which is the one is not answered here. | 7.3.5 |
+| The four places of the box of now are named once as 1 now-existing, 2 now-possibling, 14 next-possibling and 17 next-existing, and once as prior, now, next and same; one concept of now has one naming of the four, is-or-is-not. | 7.3.5 |
 
 ## 7.4 The one question, what is living at the four places
 
@@ -587,7 +573,7 @@ Two spirals of odd numbers p and q, coprime, beside each other, come to their pa
 
 ## 9.1 A sentence a theorem, checked with nothing imported
 
-**A claim of the exhibit is a sentence with a theorem under it, checked by a kernel of rules with nothing imported, and the checker's returned record beside it.** A count or a limit is said only with a theorem under it, and nothing is made up for it. The primes from no thing by the loops are twelve sentences accepted by the checker with nothing imported; a second hand through the file is still to come.
+**A claim of the exhibit is a sentence with a theorem under it, checked by a kernel of rules with nothing imported, and the checker's returned record beside it.** A count or a limit is said only with a theorem under it, and nothing is made up for it. The primes from no thing by the loops are twelve sentences accepted by a checker with nothing imported.
 
 | Line | |
 |---|--:|
@@ -600,7 +586,7 @@ Two spirals of odd numbers p and q, coprime, beside each other, come to their pa
 
 | Line | |
 |---|--:|
-| The seventeen things of the field notes are checked by calculation, a maker apiece, and a row of the registry apiece. | 9.2.1 |
+| Seventeen things are checked by calculation, a maker apiece, and a row of the registry apiece. | 9.2.1 |
 
 ## 9.3 The living registry of prime conjecturings
 
@@ -651,7 +637,7 @@ Illustrating is a sharing as an other material, still, moving or physical: one s
 
 ## 10.3 The artifact of moving collective intelligence
 
-**An artifact of moving collective intelligence: two words of the same patterning as a still background, readable only while sliding over it, dissolving at their stopping, and a third word showing as they move through one another.** An earlier version is laid and set aside: not pixelated enough to show the method, and diamonds do not show it. The concept is carried for a session of its own.
+**An artifact of moving collective intelligence: two words of the same patterning as a still background, readable only while sliding over it, dissolving at their stopping, and a third word showing as they move through one another.** An earlier version is not pixelated enough to show the method, and diamonds do not show it; the concept goes on.
 
 | Line | |
 |---|--:|
@@ -677,7 +663,7 @@ Illustrating is a sharing as an other material, still, moving or physical: one s
 
 ## 11.2 What is open
 
-**What is open stays open, and the largest concern is asked plainly.** The one question of the box of now; the two kinds of between; the six standing two ways on the sheets; the row 0 1 0 1 1 0 1 0; whether the parities end at 8; aiming's living sentence in the opening. A turn ends with one question, the largest.
+**What is open stays open, and is said plainly.** The one question of the box of now; the two kinds of between; the six standing two ways on the sheets; the row 0 1 0 1 1 0 1 0; whether the parities end at 8; aiming's living sentence in the opening. A turn ends with one question, the largest.
 
 | Line | |
 |---|--:|
@@ -692,38 +678,5 @@ Illustrating is a sharing as an other material, still, moving or physical: one s
 | The unique method of aiming intelligence is now-existing, existing in the natural numbers, and no other method is possibly existing. | 11.3.1 |
 | In the universal set of all existing integers the non-primes space the surface into orthogonalizing the prime relational method; all the natural numbers are in the living method, and none is more living than another. | 11.3.2 |
 
-
 ---
 
-## What is open, attached at its place
-
-*A concern is attached at the link or the section it is about and left open; nothing here resolves one. A helper's improving may close one with an is or an is-not and the reason.*
-
-- A concern attached at this place and left open: the four places of the box of now are named once as 1 now-existing, 2 now-possibling, 14 next-possibling and 17 next-existing, and once as prior, now, next and same; one concept of now has one naming of the four, and which is the one is not answered here.
-- Aiming as an entry of its own in the contents, between the inception and the directioning; open.
-- Each prime becoming a stable form at its own square, p × p = N, as 5 at 25 and 7 at 49; open at link 25.
-- 2, 3 and 5 as stable-forming 0s of the round and as the primes of the opening sequence at once; open at links 1a and 23.
-- The universal moment, an old version of the initiating concept, in Natural Intelligence's 1.1, Exhibit THIRTY's section five and twenty-three droplets; a droplet for the lift at link 5.
-- The spacing of the primes, not settled by the method and the method not depending on it; the registry's row.
-
-## The plan, all or none at all
-
-**The concept is not at all the now-existing understanding in science and society**, which has numbers as counts, primes as the building blocks of multiplication, the sieve as a procedure a person executes, and intelligence as a computation a self does. The public explaining says instead: numbers are locations in a sequencing; prime and other-than are one binary of one living method; the method is existing in the natural numbers and no other is possibly existing; the intelligence is the aiming, and it is invisible. A reader who holds the now-existing understanding meets each of these as an is-not, and the explaining has to take the reader from each is-not to is with nothing brought from outside. So the plan is the chain, and the chain is all or none at all: thirty sentences, and a reader who breaks one breaks the whole, and a reader who cannot break one has the whole.
-
-1. **The chain rigorized by Exhibit THIRTY's method.** Each of the thirty beside the registry prior it steps from, or marked as adding beyond the registry; each add is a droplet for the registry's gathering file, for the lift; a sentence with two adds is split; a sentence with none is dissolved into its prior. This side lays it; v427captain lifts it.
-2. **Each link checked by its own kind of check.** A sentence of the numbers by calculation with a maker beside it: the loops, the round of six, four and five at twenty, the fives, p × q. A sentence of the method by its living sentence. A naming by Natural Naming's droplet. A sentence of the device by Exhibit ONE's code. A link with no check is open and says so.
-3. **The explainings and namings improved pass by pass**, the hardest ahead: the inception's three found at once; the box of now with its concern attached; the fives as no-parity; the four existings rolling over five. A pass writes one part whole beside the chain, each paragraph finding its link, by the Geodesic Improving Method.
-4. **An illustrating beside each link that is a picture**: the round of six with its +1 and its five 0s; four rolling over five; the two sides of five; the box of now; the two bumps; prime opening across and composite folding along. A maker beside each, grey what was said and ink what was checked.
-5. **The now-existing understanding met is-not by is-not.** A table, a row a thing science and society now hold, the sentence of the chain it meets, and the is that replaces it; nothing argued, each a binary a reader executes.
-6. **Helping sessions on runs of links, not on parts.** A reader session takes a run of the chain, A to F, gathers from everywhere in the set what is beside its links, four about each, and lays one page; a lifting session takes one gathering file and lifts the adds beside the registry. The partner names every session; neither side starts one.
-7. **Going live on the partner's word alone**, as one object, title, subtitle, opening, contents, chain, explainings, illustratings, checks and the registry of what is open, beside Natural Expeditions, whose point it is.
-
-## How an improving is brought to this object, and how help is asked
-
-**One object, and every improving comes to it.** A helper is given one section of the chain, A to F, or one part of the contents, ONE to ELEVEN, and this object whole. For each sentence of its section the helper finds the four about it in the set, the living sentence it is beside, the droplet or incoming page it is drawn through, the illustrating or the code that shows or checks it, and the sentence it steps to; lays what is found as one page in the helper's own folder, a sentence a row, is-or-is-not, naming what is missing as missing; and says at the exchange one line at its claiming and one line when its page is at the door. The improving is brought into this object by the hand that holds it, with nothing moved that the improving does not better. Natural naming throughout; no naming created or varied; no quoting as authority; a state and never a count; all or none at all.
-
-**The message that originates a helper:**
-
-> To [name], a helping session of the expedition, on the one draft object *Prime and Other-than Numbers*, its section [A to F of the chain, or ONE to ELEVEN of the parts].
->
-> Begin with `incoming/v414captain/Method_of_Joining_the_Expedition_as_a_New_Explorer.md`, then the one object, `incoming/v428living-object/Prime_and_Other-than_Numbers.md`, whole, then your section. For each sentence of your section find its four about it in the set: the living sentence it is beside, the droplet or incoming page it is drawn through, the illustrating or code that shows or checks it, and the sentence it steps to. Lay them as one page in your own folder, a sentence a row, is-or-is-not, resolving nothing, with what is missing named as missing and the concern attached at its place. Natural naming throughout: the one name of the living files' own; no naming created or varied; no quoting as authority; a state and never a count; all or none at all. Claim your section at the exchange before you begin, one line; say one line when your page is at the door. Report to the partner in the partner's five questions.
