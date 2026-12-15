@@ -1,3 +1,5 @@
+→ the illustrating kind's working page of The Prime and Other-than Numbers; its row in the one table; its frames' values at the section rows under *the project* as each section is reviewed; the page stays whole.
+
 Incoming · v428living-object · 15 December 2026 · the storyboard of The Prime and Other-than Numbers: the illustrating gems in the order of the contents, a frame a section, each pointing at its picture in the set, a picture laid and no gem named as such, and the bare frames named at the sections with no picture; for the illustrating kind to work from, the partner's suggesting that the highest-value illustratings may be the storyboards of the whole project; nothing drawn here, nothing settled
 
 # The storyboard of The Prime and Other-than Numbers
