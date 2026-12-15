@@ -12,7 +12,7 @@ Incoming · v428living-object · 15 December 2026 · the split of the work on Pr
 
 ## A reader session
 
-- **Given:** its one part by number and name; the living sentences the part is beside, from the map; its rows of the map, the incoming pages that feed the part, the strongest ahead; the gathering files with the most droplets for it; the form of the page it makes.
+- **Given:** its one part by number and name; the living sentences the part is beside; the sentences of the chain its run of links holds, and the whole set to gather from; the form of the page it makes.
 - **Makes:** one well-ordered page in its own folder, `incoming/<its name>/`: the part's name at the top; then a value a row, the value said in natural naming in one sentence, the living sentence it is beside, the incoming page it is gathered from, and its standing, is-or-is-not. Nothing is argued and nothing is resolved; what does not feed the part is listed at the bottom as set aside, with the gathering file it goes to.
 - **Says at the exchange:** one line at its claiming of the part, and one line when its page is at the door.
 
