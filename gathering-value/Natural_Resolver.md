@@ -23,6 +23,7 @@ Gathering-Value · Natural Resolver
 
 ## Opening
 - **An explaining** · An executing from v423binaryrigor, gathered at `incoming/v426captain/v423_binary_rigor_closing_value_gathered.md`: the right-spiral move, (x, y) → (y, −x), from each parity pair; the centre pair still, each other pair turning a quarter each moment and returning on the fourth, two four-rings and one still point, closing at four, the smallest all-parity. Beside Natural Intelligence 4.9's four four-cyclings and 3.2's *With right spiraling each step is orthogonal to its prior*. The ring of n closing at 4n and the coprime pair at 4pq are executed at `incoming/v425primeplan/instruments/` and at Natural Intelligence 3.5's droplet.
+- **An explaining** · *Inverting* is dissolved naming, Natural Naming 2.4: the code's own naming *a prior inverting, − or +* and *its prior inverting* read as a prior other-than, − or +; the code's lines are as they are, and the names of its executing are re-said at a next version with the one method, bi-co-other-than-other-thanning.
 
 
 ### Seventeen names
