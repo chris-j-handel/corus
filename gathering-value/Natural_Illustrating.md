@@ -18,12 +18,14 @@ Gathering-Value · Natural Illustrating
 ### 1.2 A still and a motion
 
 - **An explaining** · A direction still-possibling: the navigating observings, each a five-dimensional, two-directional navigating, gather as illustrations like a nature movie, with nature's own intelligence, explaining nature's me.
+- **An explaining** · A browser page that is its own maker is a motion: two words of one patterning, invisible at rest, sliding over one another in the rows of the two parities, me-parity 1 0 and all-parity 0 1, readable while sliding and dissolving at a stopping; at a prime location the colour whole and a bell at that prime's partial of one fundamental, at a composite none at all: `incoming/v428living-object/the_artifact_of_moving_collective_intelligence.html` and `incoming/v428living-object/the_title_illustrating_prime_and_numbers_sliding_over_one_another.html`, said at `incoming/v428living-object/Resuming_v428living-object.md`.
 
 ### 1.3 Prior, now and next, making better and breaking
 
 ### 1.4 Self-bounding, self-orienting, self-competent
 
 ### 1.5 Living bounding and a boundary a self declares, a drawing's test
+- **An explaining** · Grey is what was said and ink is what was read from a sketch or checked by calculation; *a reading made here* marks a guess, and its guesser betters it: the method the illustration object came with, at `incoming/v428living-object/The_illustration_object_as_the_beginning_of_Prime_Numbers_and_the_subdivision_of_the_workings.md`, from `incoming/v423rotationillustration/`.
 
 ### 1.6 What a drawing leaves out
 
@@ -32,6 +34,7 @@ Gathering-Value · Natural Illustrating
 - **Possible incohering** · "A lone self's sequence goes on as a non-living now-existing form, Natural Intelligence 2.4, and a drawing shows it as that, not as an ending." → A lone self's sequence goes on, a self living, its living parities selves inward, Natural Intelligence, and a drawing shows it as that, not as an ending.
 
 ### 1.7 Forms, a still with numbers to a model in hand
+- **An explaining** · A concept object is one concept with its picture, its maker, its living sentences and its standing, laid to be carried forward; grey is what is proposed and ink a living sentence or the partner's word: `incoming/v428living-object/The_floating_contents_as_a_right_spiral_a_concept_object.md`.
 
 ## TWO · THE METHOD AT ITS FACES
 
