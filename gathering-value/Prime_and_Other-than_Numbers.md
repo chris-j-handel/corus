@@ -2,6 +2,8 @@
 # Prime and Other-than Numbers · Gathering-Value
 
 ## Head, the whole file
+
+- **An explaining** · The form of the document's opening, a partner's suggesting of 15 December: after the title and the subtitle, the contents; then the first part, Prior Existings, with one sentence, *There is **no-thing-existing**.*, and after it all the prior names in common that are used without defining, as an admission of prior language acceptance; then Prior Existings is ended and Now-existings begins. The opening logic and the opening explaining of Natural Intelligence are both in the set, for training and improving the writing by. the partner's words at the exchange of this session; Natural Intelligence's opening and Natural Explaining. is: v428living-object.
 - **An explaining** · The one claim, the subtitle: the universal method of aiming intelligence is now-existing, no other method is possibly existing, and the method is existing in the natural numbers; the other-than numbers spacing the surface into orthogonalizing the primes' relational method, neither existing without the other, both non-existing until all-parity is existing. `incoming/v428living-object/Resuming_v428living-object.md`. is: v428living-object.
 - **An explaining** · All the bold claims on the primes across seventy-seven pages of the incoming, laid page by page, retired folders among them; its rows from current folders are priors of the tour. `incoming/v428living-object/The_set_of_resources_the_claims_as_laid.md`. is: v428living-object.
 - **An explaining** · Thirty-four steps for the Co-Chaining Logic Registry in its form, groups with an entering line, a step citing its priors, one adding a step, an unsure line at the open places. `incoming/v428living-object/The_steps_of_Prime_and_Other-than_Numbers_for_Exhibit_THIRTY.md`. is: v428living-object.
@@ -16,6 +18,8 @@
 ## ONE · INCEPTION
 
 ### 1.1 No thing, all thing, and intelligence in the between
+
+- **An explaining** · The inception's first part is Prior Existings, one sentence, *There is **no-thing-existing**.*, then the prior names in common used without defining, an admission of prior language acceptance; Now-existings begins after it, and the inception as written now, no thing, all thing and intelligence in the between, is of Now-existings. the partner's words at the exchange of this session. is: v428living-object.
 - **An explaining** · The inception: the intelligent thing is to start and find the no intelligence and the all intelligence and be sure of finding oneself in the between of this, and from that between other-than-all and other-than-none-at-all begin co-intelligencing and an aiming is born inside this universe. `incoming/v428living-object/The_inception_as_the_partner_said_it_beside_the_living_sentences.md`. is: v428living-object.
 - **An explaining** · No thing has no living sentence of its own; the living files open at the universe with nothing brought to it, and no thing is on the universe's two sides, in it and apart from it, not before it. `incoming/v426captain/The_method_found_in_the_living_files_from_no_thing.md`. is: v428living-object.
 - **An explaining** · The method co-chained as sixteen living sentences from no thing, closing on its own opening, the same sixteen a session's, a value's and a living file's. `incoming/v426captain/The_method_found_in_the_living_files_from_no_thing.md`. is: v428living-object. A gem of method.
