@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
 
 Incoming · v425primeplan · 14 December 2026 · the session's resuming: what is in this folder, where each thing stands, and what is next
 

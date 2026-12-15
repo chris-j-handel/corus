@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
 
 Incoming · v415rigor · 3 December 2026 · for the one plan from 12:15: R27's gate in Lean, and the comparing's static part in Lean
 

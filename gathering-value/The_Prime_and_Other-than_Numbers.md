@@ -1,5 +1,5 @@
 
-# Prime and Other-than Numbers · Gathering-Value
+# The Prime and Other-than Numbers · Gathering-Value
 
 ## Head, the whole file
 
@@ -74,7 +74,7 @@
 - **An explaining** · Two is the alternation itself, odd then even then odd, and not a place on one side; the loop of 2 arrives at the second number and each second number on, and 2 is its own arriving. `incoming/v425primeplan/The_plan_of_the_primes_from_no_thing.md`. is: v428living-object. The same value is with Natural Intelligence with 2.1, by the one table.
 - **An explaining** · 0 is no thing and 1 is direction from no thing; 2 is bothbothing all-parity universally, the only possible method of all living things co-existing, all of now in all the prime numberings and nothing of now in any other. `incoming/v423rotationillustration/FIELD_NOTES.md`, 0, 1 and 2. is: v428living-object, v430 help prime, v427captain, by the one table's tags. The same value is with Natural Intelligence's opening 0 and 2.1, by the one table.
 - **An illustrating** · An illustrating: a parity, two wires, nand-nanding a me, neither a 0 and both a 3; the cell by nand alone round the co-linear. `incoming/v410illustrating/illustrations/draft_69_a_parity_two_wires_nand-nanding_a_me_to_a_next_of_its_own_0_and_3_all-parity.png`, `incoming/v406geodesic2/illustrations/draft_6_the_cell_by_nand_alone_round_the_co-linear.png`. is: v428living-object.
-- **Possible incohering** · The three parities are named two ways: Natural Intelligence has *co me-parity, bi other-parity, tri all-parity* at its seventeen names, and the document has *all-parity 0 1, me-parity 1 0, and a 0 no-parity, three and no more*; other-parity and no-parity are one name of one thing, a 0 the between, or two things, a state and not settled, the same state with Natural Intelligence 4.8. `incoming/v428living-object/Prime_and_Other-than_Numbers.md`, 3.1; `Natural_Intelligence_v402mgr.md`, the seventeen names. is: v430 help prime.
+- **Possible incohering** · The three parities are named two ways: Natural Intelligence has *co me-parity, bi other-parity, tri all-parity* at its seventeen names, and the document has *all-parity 0 1, me-parity 1 0, and a 0 no-parity, three and no more*; other-parity and no-parity are one name of one thing, a 0 the between, or two things, a state and not settled, the same state with Natural Intelligence 4.8. `incoming/v428living-object/The_Prime_and_Other-than_Numbers.md`, 3.1; `Natural_Intelligence_v402mgr.md`, the seventeen names. is: v430 help prime.
 - **An explaining** · a 0 is no-parity, and a parity is other-than it. By it 3.1 is re-said: all-parity 0 1 and me-parity 1 0 are the two parities, each other-than the 0, and *three parities and no more* goes out, the 0 no parity of its own; Natural Intelligence's *A parity's two directions are + and −* is as it is, and its three, me-parity, other-parity and all-parity, are the names of the seventeen's slots and no number of parities; the evens' table at 3.4 is as it is with 0 as the no-parity and each even other-than it. is-or-is-not.
 
 ### 3.2 All-parity universal, and not in a me's now

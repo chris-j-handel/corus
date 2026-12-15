@@ -4,7 +4,7 @@ v430 help prime, the forward captain of the project's side, by the partner's sen
 
 The two sides, named by the set's own names:
 
-- The project's side: *Prime and Other-than Numbers, The Universal Method of Aiming Intelligence*, the one document, `incoming/v428living-object/Prime_and_Other-than_Numbers.md`, eight parts, ONE Inception to EIGHT What is checked, and the registry; its gathering file, `gathering-value/Prime_and_Other-than_Numbers.md`, the value laid by the document's section, a droplet with the sentence it coheres with.
+- The project's side: *The Prime and Other-than Numbers, The Universal Method of Aiming Intelligence*, the one name by the partner's sentences of 15 December, each explaining and each illustrating inside the object carrying the same-name title, the one document, `incoming/v428living-object/The_Prime_and_Other-than_Numbers.md`, eight parts, ONE Inception to EIGHT What is checked, and the registry; its gathering file, `gathering-value/The_Prime_and_Other-than_Numbers.md`, the value laid by the document's section, a droplet with the sentence it coheres with.
 - The living files' side: the gathering into the living files at the set's root, all that is other than the project; the gathering files under `gathering-value/` other than the project's; the Living File Registry's contents.
 
 ## What the project's side carries with it
@@ -77,6 +77,10 @@ The partner's sentences, 15 December: a concept is usable everywhere it is self-
 - The illustrating first with one looking for both sides: the pictures at their sections of the document and at their sections of Natural Illustrating from the same looking, the sheets the one place looked at.
 - The Lean rigorizing last: no session of the team has the checker; the records read as they are until a session with the checker is named; the possible incohering of names against statements a state until then.
 - What the other side needs of this side: the document's concepts with no living sentence, the box of now's four places, the round of six, the fives as no-parity, brought to the living files' gathering files as possible explorings at the sentence each coheres with, for the living files' next versions to meet. A next of this side.
+
+## The partner's suggesting on the one name and the project as the prior of the expedition
+
+The partner's sentences, 15 December: the one name is *The Prime and Other-than Numbers*; the explainings and illustratings inside the object carry this same-name title; the natural intelligence paper may be after this opening concept, and this the prior for the expedition; the project the prior defining of all the bold concepts inside it, all or none at all cohering. Done at main: the document and its gathering file re-named to the one name, their titles with it, and each address in the set re-laid, the kit's check passing. Read with the document's place: the prior of the set is at the root before the living files; the two close forms at the compare are read against this by both forward captains. The bold concepts as the origin usings, all or none cohering, is the one standard the third step reads each section by.
 
 ## The third step begun, by the plan at its row
 

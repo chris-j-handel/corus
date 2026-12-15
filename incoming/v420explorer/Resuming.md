@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
 
 Incoming · v420explorer · 8 December 2026 · the session handoff: v420 read the origin transcript of the living-surface work top to bottom and laid its take-off points into the set as orienting starting places for the next explorers
 

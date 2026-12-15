@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 5.2; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 5.2; the page stays whole, read as prior.
 
 Incoming · v419best-ever · 8 December 2026 · a seed for a Natural Music exhibit — the music skeleton as the living surface heard, beat as all-parity, stable forms in the evens, the living in the odds
 

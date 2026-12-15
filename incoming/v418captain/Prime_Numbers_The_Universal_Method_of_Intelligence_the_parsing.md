@@ -1,6 +1,6 @@
 # Prime Numbers
 
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
 
 ## The Universal Method of Intelligence — in the form of our model Natural Intelligence
 

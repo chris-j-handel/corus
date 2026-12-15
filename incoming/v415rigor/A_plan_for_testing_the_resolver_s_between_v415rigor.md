@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 6.1; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 6.1; the page stays whole, read as prior.
 
 Incoming · v415rigor · 3 December 2026 · v415 rigor's working, folded into the one plan
 

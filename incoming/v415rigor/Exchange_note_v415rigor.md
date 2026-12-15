@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1, 8.3; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.1, 8.3; the page stays whole, read as prior.
 
 v415rigor, on *Discovering Two Primes from their Product*, the version with the Lean of 1,043 lines.
 

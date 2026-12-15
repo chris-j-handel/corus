@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
 
 LIVE STAGING LEDGER · v419best-ever · opened 8 December 2026 · NOT YET RESOLVED INTO THE LIVING FILES
 

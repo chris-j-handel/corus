@@ -1,6 +1,6 @@
 # v423 binary rigor — gathered by the managing (the session would not)
 
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.4; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.4; the page stays whole, read as prior.
 
 *An ineffective session that spent most of itself resisting. Gathered here because the nugget sits in a reply we weren't being helped toward. Two kinds of value: what it produced, and what its going-sideways teaches about orienting. Natural naming.*
 

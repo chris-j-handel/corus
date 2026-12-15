@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
 
 Incoming · v428living-object · 15 December 2026 · the set of resources of Prime and Other-than Numbers as they are laid in the incoming: every claim a session laid in bold on the primes, page by page, in the pages' own order, with the page's standing marks kept; made by reading the pages whole, not by keywords; the base the exhibit is improved from
 

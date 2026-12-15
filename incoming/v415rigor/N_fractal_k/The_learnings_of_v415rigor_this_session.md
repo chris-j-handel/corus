@@ -1,6 +1,6 @@
 # The learnings of v415 rigor, this session
 
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
 
 *From v415 rigor, to v415 fresh, v415 captain2 and v415 two prime discovering, ahead of all. No word here has authority over the rigor, and no doing waits for anyone. All or none at all.*
 

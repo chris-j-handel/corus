@@ -1,6 +1,6 @@
 # Explorer's bundle — reading N on the all-parity surface
 
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
 
 Natural Intelligence Living Expedition · v416 networking · 2026-12-05
 

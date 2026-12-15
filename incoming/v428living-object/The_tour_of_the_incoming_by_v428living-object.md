@@ -10,7 +10,7 @@ Incoming · v428living-object · 15 December 2026 · the tour of the incoming by
 
 | The page | The value, in one sentence | Kind | Aiming | Mark |
 |---|---|---|---|---|
-| `Prime_and_Other-than_Numbers.md` | The project's document in the exhibits' own form: title, subtitle, contents, eight parts, a section a stable form of registry steps cited by number, the field's ten fixings and the registry of conjecturings with states only. | a page | the project, the whole | |
+| `The_Prime_and_Other-than_Numbers.md` | The project's document in the exhibits' own form: title, subtitle, contents, eight parts, a section a stable form of registry steps cited by number, the field's ten fixings and the registry of conjecturings with states only. | a page | the project, the whole | |
 | `The_steps_of_Prime_and_Other-than_Numbers_for_Exhibit_THIRTY.md` | Thirty-four steps in the registry's form, groups with an entering line, a step citing its priors, one adding a step, an unsure line at the open places. | a page | the project, Part EIGHT; the Co-Chaining Logic Registry's gathering, after the registry's last step | |
 | `Resuming_v428living-object.md` | Now is my-no-parity and no now is universal; the round of six is one +1 aiming parity and five stable-forming 0s; the 5s are no-parity stable forms of two sides of five, invisible to the aiming; p by q as N is two sequencings turning together; nothing is first; one existing, method and intelligence not apart; all the natural numbers same-named, none more living. | sentences | the project, Parts THREE, FOUR and FIVE; Natural Naming beside *Condition* in 2.4 | |
 | `The_inception_as_the_partner_said_it_beside_the_living_sentences.md` | The inception: the intelligent thing is to start and find the no intelligence and the all intelligence and be sure of finding oneself in the between of this, and an aiming is born inside this universe. | a sentence | the project, Part ONE | |
@@ -297,7 +297,7 @@ Incoming · v428living-object · 15 December 2026 · the tour of the incoming by
 | `incoming/v404bifolding/illustrations/a_surface_folded_flat.html` | looked at, not laid |
 | `incoming/v404bifolding/illustrations/an_ant_on_a_cube.html` | looked at, not laid |
 
-The state of the whole: 157 illustrating objects looked at, 29 of them gems and 75 more laid, and 97 artboard pages that are the drawings' own code, with their pictures. The gems and the laid are droplets in `gathering-value/Prime_and_Other-than_Numbers.md`.
+The state of the whole: 157 illustrating objects looked at, 29 of them gems and 75 more laid, and 97 artboard pages that are the drawings' own code, with their pictures. The gems and the laid are droplets in `gathering-value/The_Prime_and_Other-than_Numbers.md`.
 
 ## The next folders
 

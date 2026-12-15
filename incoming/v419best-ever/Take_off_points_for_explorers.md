@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 1.1, 2.3, 3.2, 4.1, 4.2, 4.3, 4.4, 5.2, 5.3, 5.5, 7.2, 8.2, 8.3; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 1.1, 2.3, 3.2, 4.1, 4.2, 4.3, 4.4, 5.2, 5.3, 5.5, 7.2, 8.2, 8.3; the page stays whole, read as prior.
 
 Incoming · v419best-ever · 8 December 2026 · a top-to-bottom orienting of the session for the next explorers — every take-off point, where it is picked up, and where it stands relative to current understanding
 

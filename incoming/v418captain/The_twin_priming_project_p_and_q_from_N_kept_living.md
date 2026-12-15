@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
 
 Incoming · v418captain · 8 December 2026 · the twin-priming project kept living — the improved object after the advancing session, its aim of identifying the base-ten p and q from the 617-digit N, what the method genuinely gives, the wall kept standing, and the one open frontier where it moves
 

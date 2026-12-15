@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 3.2, 3.3, 5.4, 5.5; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 3.2, 3.3, 5.4, 5.5; the page stays whole, read as prior.
 
 Incoming · v419best-ever · 8 December 2026 · the living surface of N, the all-parity ground, the between as multiplication, the five-ring and its converter travel, and the five-ladder — every count run on the real N
 

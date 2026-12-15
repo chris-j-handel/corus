@@ -1,6 +1,6 @@
 # A name for the sieve's *open*: *possible*
 
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 5.5; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 5.5; the page stays whole, read as prior.
 
 *For tab one's sieve, 2.35 to 2.44 and the line at 15,997, and for its Lean. Offered for the partner's word, D5 of the temporary tab.*
 

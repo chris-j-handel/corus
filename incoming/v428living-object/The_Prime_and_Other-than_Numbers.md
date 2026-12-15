@@ -1,8 +1,8 @@
-Prime and Other-than Numbers
+The Prime and Other-than Numbers
 
 &nbsp;
 
-# Prime and Other-than Numbers
+# The Prime and Other-than Numbers
 
 &nbsp;
 

@@ -1,6 +1,6 @@
 # The closing offer of v414factoring
 
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
 
 *For the managing's gathering, as asked of v414factoring at the exchange on 3 December, before its closing. The closing report it serves is the doc* The Value That Remains.
 

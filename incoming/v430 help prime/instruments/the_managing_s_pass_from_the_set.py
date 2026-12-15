@@ -40,7 +40,7 @@ for l in out.split('\n'):
         added[m.group(3)] = added.get(m.group(3), 0) + int(m.group(1))
 for f, a in sorted(added.items(), key=lambda x: -x[1]):
     print(f'- {f}: {a} lines added')
-G = open('gathering-value/Prime_and_Other-than_Numbers.md', encoding='utf-8').read()
+G = open('gathering-value/The_Prime_and_Other-than_Numbers.md', encoding='utf-8').read()
 paths = set(re.findall(r'`([^`]+)`', G))
 missing = [q for q in (p.split(',')[0].strip() for p in paths) if ('/' in q or q.endswith(('.md', '.png', '.py', '.lean', '.txt', '.html', '.csv'))) and not os.path.exists(q.rstrip('/'))]
 secs = re.findall(r'^### (\d\.\d .+)$', G, re.M)

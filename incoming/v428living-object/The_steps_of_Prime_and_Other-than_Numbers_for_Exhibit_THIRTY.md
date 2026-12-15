@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
 
 Incoming · v428living-object · 15 December 2026 · the steps of Prime and Other-than Numbers in Exhibit THIRTY's own form, candidate groups for the registry: an Entering line with the steps each group steps from, a numbered step citing the steps it uses, one Adding line beneath it with the one concept it adds, and an Unsure line where its all or none is not yet reached; numbered provisionally from 756, after the registry's 755, for the registry's gathering file
 

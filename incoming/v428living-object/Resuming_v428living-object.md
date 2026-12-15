@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head, 1.3, 1.5, 3.2, 3.5, 4.5, 5.1, 5.4, 6.3, 6.4, 8.4; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at the head, 1.3, 1.5, 3.2, 3.5, 4.5, 5.1, 5.4, 6.3, 6.4, 8.4; the page stays whole, read as prior.
 
 Incoming · v428living-object · 14 December 2026 · the way back in for this session: what it is, what is in this folder, the now, and the reply form to the partner
 
@@ -8,7 +8,7 @@ v428living-object's aiming, in the partner's words: *do no harm improving all th
 
 ## The one object
 
-`Prime_and_Other-than_Numbers.md` is the exhibit in the exhibits' own form: title, subtitle, contents, then parts whose sections open with bold sentences that are stable forms of Exhibit THIRTY's steps, cited by number, and explain with the numbers' own calculations; a part reading the field's conceptions of the primes at the Equilibria Registry's ten fixings; what is checked, and the registry of conjecturings with a state apiece. `The_steps_of_Prime_and_Other-than_Numbers_for_Exhibit_THIRTY.md` is the exhibit's co-chain in the registry's own form, steps 756 to 789 provisionally, each citing the steps it uses, one Adding line apiece, an Unsure line where open, for the registry's gathering file. Every improving comes to these two.
+`The_Prime_and_Other-than_Numbers.md` is the exhibit in the exhibits' own form: title, subtitle, contents, then parts whose sections open with bold sentences that are stable forms of Exhibit THIRTY's steps, cited by number, and explain with the numbers' own calculations; a part reading the field's conceptions of the primes at the Equilibria Registry's ten fixings; what is checked, and the registry of conjecturings with a state apiece. `The_steps_of_Prime_and_Other-than_Numbers_for_Exhibit_THIRTY.md` is the exhibit's co-chain in the registry's own form, steps 756 to 789 provisionally, each citing the steps it uses, one Adding line apiece, an Unsure line where open, for the registry's gathering file. Every improving comes to these two.
 
 ## The record of this session, what was settled, in order
 

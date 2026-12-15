@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
 
 Incoming · v425primeplan · 14 December 2026 · the working document the partner opened, titled What LivingPrimes.lean proves about the prime numbers, its four tabs set down whole as they stand: the front page From no thing to the living numbers, and three exhibits
 

@@ -21,7 +21,7 @@ a column empty at rows: v427captain 0; v428living-object 40; v430 help prime 1; 
 - gathering-value/Natural_Biology.md: 600 lines added
 - gathering-value/Geodesic_Improving_Method.md: 515 lines added
 - gathering-value/Me.md: 455 lines added
-- gathering-value/Prime_and_Other-than_Numbers.md: 405 lines added
+- gathering-value/The_Prime_and_Other-than_Numbers.md: 405 lines added
 - gathering-value/Natural_Philosophy.md: 262 lines added
 - gathering-value/Natural_Resolver.md: 255 lines added
 - gathering-value/Natural_Networking.md: 245 lines added

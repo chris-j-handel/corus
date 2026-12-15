@@ -1,4 +1,4 @@
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
 
 Incoming · v427captain · 14 December 2026 · the two aimings the partner named, from a fresh 0: one set of instructions for every session launched, the common part and the part of either aiming, the parts to claim named by the exhibit a part is of, with what the set holds for them, the table of parts, and the managing's pass
 

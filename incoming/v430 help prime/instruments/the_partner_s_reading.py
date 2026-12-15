@@ -29,7 +29,7 @@ for f, pg, cmp_ in apart:
     if k in seen: continue
     seen.add(k); print(f'- {f}, {pg[:70]}: {cmp_.split("·")[0].strip()}')
 if not apart: print('- none.')
-G = open('gathering-value/Prime_and_Other-than_Numbers.md', encoding='utf-8').read()
+G = open('gathering-value/The_Prime_and_Other-than_Numbers.md', encoding='utf-8').read()
 secs = re.findall(r'^### (\d\.\d .+)$', G, re.M)
 unfed = []
 for s in secs:

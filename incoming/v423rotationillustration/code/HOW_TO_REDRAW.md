@@ -1,6 +1,6 @@
 # How to redraw the sheets
 
-→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.2; the page stays whole, read as prior.
+→ gathered into `gathering-value/The_Prime_and_Other-than_Numbers.md` at 8.2; the page stays whole, read as prior.
 
 ## What is here
 

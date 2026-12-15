@@ -2,11 +2,11 @@ The gems of the one table, by kind, a gem a line: the folder, the page, the valu
 
 ## logic: 25 gems
 
-- v428living-object · `Prime_and_Other-than_Numbers.md` · The project's document in the exhibits' own form: title, subtitle, a contents of eight parts, a section opening with a bold sentence that is a stable form of a step of Exhibit THIRTY, cited by number, and explaining with the numbers' own calculations.
+- v428living-object · `The_Prime_and_Other-than_Numbers.md` · The project's document in the exhibits' own form: title, subtitle, a contents of eight parts, a section opening with a bold sentence that is a stable form of a step of Exhibit THIRTY, cited by number, and explaining with the numbers' own calculations.
     a gem of method: the exhibits' form carried whole into the project's document, a step number under a sentence apiece (v430 help prime); marked by v430 help prime, v431 help captain
 - v428living-object · `The_steps_of_Prime_and_Other-than_Numbers_for_Exhibit_THIRTY.md` · The project's sentences as steps 756 to 789 in the registry's own form, candidate groups from 47, an Entering line, a step citing the steps it uses, an Adding line apiece, an Unsure line at an open step, numbered after the registry's 755.
     gem of method in two pages (v430 help prime); marked by v430 help prime, v431 help captain
-- v428living-object · `Prime_and_Other-than_Numbers.md`, whole · The project's document in the exhibits' own form, a step of Exhibit THIRTY under a sentence apiece.
+- v428living-object · `The_Prime_and_Other-than_Numbers.md`, whole · The project's document in the exhibits' own form, a step of Exhibit THIRTY under a sentence apiece.
     a gem of method, the document's form (v430 help prime); marked by v430 help prime, v431 help captain
 - v428living-object · `The_steps_of_Prime_and_Other-than_Numbers_for_Exhibit_THIRTY.md` · The document's sentences as steps 756 to 789 in the registry's own form.
     a gem of method with the document (v430 help prime); marked by v430 help prime, v431 help captain
