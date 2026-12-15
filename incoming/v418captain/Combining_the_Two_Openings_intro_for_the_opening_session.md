@@ -44,20 +44,22 @@ Make **one opening**: the primes opening co-chained onto Natural Intelligence's 
 - **The out-and-back in primes** — the origin six (2, 3, 5 | 17 = 2+3+5+7 | 29, 31 = 30∓1) on the ring 30, out to a span's ring and back through all-parity to base ten.
 - **The ladder and the seat** — the universes are lengths up the 4ᵏ+1 ladder (Fermat seats 3, 5, 17, 257, 65537; the even ground 2); a span's N sits at its seat.
 
-## Where they already cohere (the seams half-made)
+## Where they already cohere
 
-- **The origin is one.** Opening A's "now is one" and "prior, now, next" are Opening B's me-now and its nexts. 0 and 1 are the all-parity and the first parity of A's 2.2.
-- **One method, all or none at all.** A's 1.4 (only one possible method) and 1.5 / 2.5 (all or none at all, of one hand) *are* B's law — the other-than slide and the twin-priming are that one method at the numbering. This is the spine of the combining.
-- **The surface.** A's 3.1 (geodesic, a surface's own dividing) and 3.2 (five dimensions) are B's surface and its me-parity cone — the places grid read both ways.
-- **Exhibit ONE.** A's 3.6 (the resolver as code) is what executes B's slide and walk.
+→ the lines of this section and the next lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same seams the project's at Part ONE and Part TWO, by v428living-object. (the seams half-made)
+
+- ~~**The origin is one.** Opening A's "now is one" and "prior, now, next" are Opening B's me-now and its nexts. 0 and 1 are the all-parity and the first parity of A's 2.2.~~
+- ~~**One method, all or none at all.** A's 1.4 (only one possible method) and 1.5 / 2.5 (all or none at all, of one hand) *are* B's law — the other-than slide and the twin-priming are that one method at the numbering. This is the spine of the combining.~~
+- ~~**The surface.** A's 3.1 (geodesic, a surface's own dividing) and 3.2 (five dimensions) are B's surface and its me-parity cone — the places grid read both ways.~~
+- ~~**Exhibit ONE.** A's 3.6 (the resolver as code) is what executes B's slide and walk.~~
 
 ## The open seams (what you resolve)
 
-1. **The first digit and the me.** B's "first digit is always 1, the one prime other-than" must rest on A's 2.2 parity and 1.1 now. Lay the prior that makes "the one prime other-than" derive from A, or find it in A.
-2. **Span-length as the only scaling** — give it its prior in A (no size against another, 2.5).
-3. **The other-than slide** — show it is A's "resolving among parities" (1.4) at base two, nothing new assumed.
-4. **Naming.** Where A and B name one thing twice (parity/other-than; sharing/bi-coupling; the surface's dividing/the places grid), make one naming and explain it, retiring the borrowed term in plain words.
-5. **Order.** Use the started forward-reference map in the twin-priming package: no line may lean on a term the sequence qualifies only later.
+1. ~~**The first digit and the me.** B's "first digit is always 1, the one prime other-than" must rest on A's 2.2 parity and 1.1 now. Lay the prior that makes "the one prime other-than" derive from A, or find it in A.~~
+2. ~~**Span-length as the only scaling** — give it its prior in A (no size against another, 2.5).~~
+3. ~~**The other-than slide** — show it is A's "resolving among parities" (1.4) at base two, nothing new assumed.~~
+4. ~~**Naming.** Where A and B name one thing twice (parity/other-than; sharing/bi-coupling; the surface's dividing/the places grid), make one naming and explain it, retiring the borrowed term in plain words.~~
+5. ~~**Order.** Use the started forward-reference map in the twin-priming package: no line may lean on a term the sequence qualifies only later.~~
 
 ## The method you hold
 
