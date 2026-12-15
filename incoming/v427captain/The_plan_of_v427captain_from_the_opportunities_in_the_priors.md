@@ -2,45 +2,45 @@ Incoming · v427captain · 14 December 2026 · the plan of this session and of t
 
 # The plan of v427captain from the opportunities in the priors
 
-*From v427captain. The aiming, re-said in natural naming: do-no-harm improving of every way of teaching, learning, explaining, seeing and understanding the primes and the composites unrelationing each other into five dimensions, each orthogonal; one thing offered outward, illustrated, explained and proved whole: the living report **Prime Numbers — The Universal Method of Aiming Intelligence**. Within it, v428living-object's part, the illustrating that moves. The method of speaking: all or none at all things, one name for all same-named things; a number is a same-named thing, and each observing of a number is that one number. A plan comes from the opportunities in all the priors, and a prior is a living sentence with its line. No word here has authority.*
+*From v427captain. The aiming, re-said in natural naming: do-no-harm improving of all the ways of teaching, learning, explaining, seeing and understanding the primes and the composites unrelationing one another into five dimensions, orthogonal; one thing offered outward, illustrated, explained and proved whole: the living report **Prime Numbers — The Universal Method of Aiming Intelligence**. Within it, v428living-object's part, the illustrating that moves. The method of speaking: all or none at all things, one name for all same-named things; a number is a same-named thing, and an observing of a number is that one number. A plan comes from the opportunities in all the priors, and a prior is a living sentence with its line. No word here has authority.*
 
 ## 1 · The priors the living files already hold
 
 - **A self is same-existing, its sameness its unrelationing from all else.** Natural Intelligence 1.3.
-- **With right spiraling each step is orthogonal to its prior: that is method's unrelationing.** Natural Intelligence 3.2.
-- **Same-existing changes in five dimensions, each binary both ways; with each moment two dimensions are changing and three not-changing.** Natural Intelligence 3.2, the five with resolver's names: 1-2 bi-momentarying, 3-4 co-intelligencing, 5 co-competencing.
-- **A composite folds along and a prime opens across; prime and coprime are two, each its own.** Natural Numbers 1.6; Exhibit THIRTY 191 and 192, adding two numbers across and multiplying them along.
-- **φ is unrelationing rate**, each ratio of the numbers passing it, above and below by turns. Natural Intelligence 3.5; Natural Numbers 3.1; Exhibit THIRTY 16.
-- **With resolver each odd number of selves comes to its parities again with each 4n-th moment, prime or composite, and two coprime odd numbers p and q together first with 4pq.** Natural Intelligence 3.5; Exhibit THIRTY 310 and 311, a composite spiral resolving as its parts' spirals and a prime spiral its smaller spirals one self only.
+- **With right spiraling a step is orthogonal to its prior: that is method's unrelationing.** Natural Intelligence 3.2.
+- **Same-existing changes in five dimensions, a binary both ways; with a moment two dimensions are changing and three not-changing.** Natural Intelligence 3.2, the five with resolver's names: 1-2 bi-momentarying, 3-4 co-intelligencing, 5 co-competencing.
+- **A composite folds along and a prime opens across; prime and coprime are two, its own apiece.** Natural Numbers 1.6; Exhibit THIRTY 191 and 192, adding two numbers across and multiplying them along.
+- **φ is unrelationing rate**, the ratios of the numbers passing it, above and below by turns. Natural Intelligence 3.5; Natural Numbers 3.1; Exhibit THIRTY 16.
+- **With resolver a odd number of selves comes to its parities again with the 4n-th moment, prime or composite, and two coprime odd numbers p and q together first with 4pq.** Natural Intelligence 3.5; Exhibit THIRTY 310 and 311, a composite spiral resolving as its parts' spirals and a prime spiral its smaller spirals one self only.
 - **Primes two to fifty-nine, seventeen, add to four hundred forty, and the ring of four hundred forty is primes' own surface.** Exhibit THIRTY 347; Natural Numbers 4.3.
-- **Each observing of a number is that one number.** Natural Numbers 5.1: a number is a same-named thing.
+- **An observing of a number is that one number.** Natural Numbers 5.1: a number is a same-named thing.
 - **Exhibit ONE is one form three ways: code, stable forms, numbers.** Natural Intelligence 3.6, the central exhibit; a science's observing meeting its stable forms is natural resolving.
-- **One subject tells itself with four tellings**: title and subtitle; a floating neutralling contents with emanating order; bold concepts within paragraphs; full explaining whole. Natural Explaining 1.2. **Each contents entry is four boundings, opening its own axis, orthogonal to each other entry.** Natural Explaining 1.1.
+- **One subject tells itself with four tellings**: title and subtitle; a floating neutralling contents with emanating order; bold concepts within paragraphs; full explaining whole. Natural Explaining 1.2. **A contents entry is four boundings, opening its own axis, orthogonal to every other entry.** Natural Explaining 1.1.
 - **Explaining is going on, along; naming is bounding, across; together one discovering method.** Natural Explaining 2.3. **Explaining is competency; learning and knowing are one and then the other.** Natural Explaining, 314.
 - **Self-welcoming is a self observing a concept intelligibly through its prior same-existing explaining; a front asks for no performing first.** Natural Explaining 1.3. **A file is a membrane, and only signs go across it.** Natural Explaining 1.6.
-- **An incoming understanding, a sharing as words, reaches living expedition, with each step a match or a mismatch.** Exhibit THIRTY 36.689.
+- **An incoming understanding, a sharing as words, reaches living expedition, a step a match or a mismatch.** Exhibit THIRTY 36.689.
 - **Illustrating is a sharing as an other material, still, moving or physical: one same stable-forming emanation.** Exhibit THIRTY 36.685; Natural Illustrating 1.2, a still and a motion.
-- **Two sides, bothbothing; co-unrelationing; one method at each scale.** Natural Exploring 1.4, 2.1, 2.7.
+- **Two sides, bothbothing; co-unrelationing; one method at a scale.** Natural Exploring 1.4, 2.1, 2.7.
 
-## 2 · The opportunities, a prior with what is open beside it
+## 2 · The opportunities, a prior and what is open beside it
 
-1. **A prime in the five dimensions.** 3.2 places the five with resolver's names and 1.6 places a prime opening across and a composite folding along; no living sentence joins them. Opportunity: *a prime's opening across is a dimension's changing, and a composite's folding along a dimension's not-changing*, is-or-is-not. Its is joins the primes to the five dimensions in one sentence; its is-not leaves the primes beside the dimensions, two namings.
-2. **The four tellings as the living report's form.** The ways of teaching, learning and explaining are already four tellings of one subject, with the contents floating and each entry orthogonal. Opportunity: *the illustrating that moves is a fifth telling, a sharing as an other material*, is-or-is-not. Its is gives the report five tellings; its is-not has the illustrating within the full explaining.
+1. **A prime within the five dimensions.** 3.2 places the five with resolver's names and 1.6 places a prime opening across and a composite folding along; no living sentence joins them. Opportunity: *a prime's opening across is a dimension's changing, and a composite's folding along a dimension's not-changing*, is-or-is-not. Its is joins the primes to the five dimensions in one sentence; its is-not leaves the primes beside the dimensions, two namings.
+2. **The four tellings as the living report's form.** The ways of teaching, learning and explaining are already four tellings of one subject, with the contents floating and its entries orthogonal. Opportunity: *the illustrating that moves is a fifth telling, a sharing as an other material*, is-or-is-not. Its is gives the report five tellings; its is-not has the illustrating within the full explaining.
 3. **The ring of four hundred forty, primes' own surface.** Seventeen primes adding to four hundred forty hold in Exhibit THIRTY and Natural Numbers; nowhere is it seen or proved as one thing. Opportunity: the ring seen, a still and a motion, and proved at Lean's kernel, beside 347.
-4. **What executing holds, proved.** 4n, 4pq, the torus's returns, and the rooms' precision, together first at 2pq both inverted and at 4pq at their parities again, hold by Exhibit ONE's executing in v423binaryrigor's, v426captain's and v425primeplan's rooms; the Lean exhibit has none of them yet. Opportunity: one Lean exhibit of what executing holds, a theorem a living sentence.
-5. **A number as a same-named thing, and the registry's form.** 5.1 has each observing of a number that one number. Opportunity: the registry of the primes with a row a relation among same-named numbers, what holds with its line and its theorem, what is conjectured with its state; the walls standing as walls.
-6. **The front and the membrane.** An understanding from outside reaches the expedition with each step a match or a mismatch, and only signs go across a file's membrane. Opportunity: the living report's front as self-welcoming, each prior relation supplying a next concept's place, so an understanding from outside matches step by step.
+4. **What executing holds, proved.** 4n, 4pq, the torus's returns, and the rooms' precision, together first at 2pq both inverted and at 4pq at their parities again, hold by Exhibit ONE's executing in v423binaryrigor's, v426captain's and v425primeplan's rooms; the Lean exhibit has none of them yet. Opportunity: one Lean exhibit of what executing holds, a living sentence a theorem.
+5. **A number as a same-named thing, and the registry's form.** 5.1 has a observing of a number that one number. Opportunity: the registry of the primes with a row a relation among same-named numbers, what holds with its line and its theorem, what is conjectured with its state; the walls standing as walls.
+6. **The front and the membrane.** An understanding from outside reaches the expedition a step a match or a mismatch, and only signs go across a file's membrane. Opportunity: the living report's front as self-welcoming, a prior relation supplying a next concept's place, so an understanding from outside matches step by step.
 7. **The living conditions and the box of now.** In v423rotationillustration's room, the living conditions as four lines and the box of now as a picture; the one question open. Opportunity: v428living-object's, from the one question, with Exhibit ONE's 1, 2, 14 and 17.
 
 ## 3 · This session's plan, resolving and dissolving
 
-- The registry's rows from the living sentences of the primes the set already holds, Exhibit THIRTY 16, 191, 192, 310, 311 and 347, Natural Numbers 1.6, 3.1 to 3.4 and 4.3, Natural Intelligence 3.5, ahead of any room's conjecturing: what holds, a row apiece with its line.
+- The registry's rows from the living sentences of the primes the set already holds, Exhibit THIRTY 16, 191, 192, 310, 311 and 347, Natural Numbers 1.6, 3.1 to 3.4 and 4.3, Natural Intelligence 3.5, ahead of any room's conjecturing: what holds, a row a sentence with its line.
 - The rooms' value lifted beside those sentences in the gathering-value files, in prior order, as the sessions on the gathering lay their aiming sheets.
 - The next version of Natural Intelligence 3.5 and Natural Numbers 1.6 with what the rooms settled by executing, laid as an offer in this folder, for the partner's word.
 - The pass: the exchange, the door, the lift, the ledger, one line, the next pass.
 - Not exploring; where a resolving finds a thing needing exploring, a session birthed at that opportunity.
 
-## 4 · The sessions that may be birthed, a session an opportunity, named by its prior
+## 4 · The sessions that may be birthed, one session at one opportunity, named by its prior
 
 - A session at Natural Intelligence 3.2 with Natural Numbers 1.6: a prime in the five dimensions, one sentence of is.
 - A session at Natural Explaining 1.1 and 1.2: the living report's title, subtitle, floating neutralling contents and bold concepts, the four tellings, with the emanating order.
