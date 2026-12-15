@@ -4,22 +4,16 @@ The managing's pass, read from the set.
 by kind: logic 111, illustrating 72, method 61, kit 30, Lean proving 23, other 4
 a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; v431 help captain 5
 
-## The compare reads apart at 6 rows
-- row 40 · v428living-object · `The_floating_contents_as_a_right_spiral_a_concept · apart: one side the project, one not the project, read by the managing · gathered: the sam
-- row 41 · v428living-object · `The_floating_contents_as_a_right_spiral_a_concept · apart: one side the project, one not the project, read by the managing
-- row 49 · v428living-object · `The_split_with_v427captain_and_the_reader_session · apart: one side the project, one not the project, read by the managing
-- row 114 · v426captain · the same, 3 · apart: one side the project, one not the project, read by the managing · gathered: the Geo
-- row 221 · v419best-ever · `Directions_ledger_LIVE.md` · apart: one side the project, one not the project, read by the managing · lifted: the one o
-- row 247 · v419best-ever · `Directions_ledger_LIVE.md` · apart: one side the project, one not the project, read by the managing · lifted: the one o
+## The compare reads apart at 0 rows
 
 ## The compare not yet read at 0 rows
 
 ## No gathered mark at 0 rows
 
 ## The gathering files that moved today
-- gathering-value/Natural_Intelligence.md: 2283 lines added
+- gathering-value/Natural_Intelligence.md: 2298 lines added
 - gathering-value/Natural_Physics.md: 934 lines added
-- gathering-value/Natural_Naming.md: 812 lines added
+- gathering-value/Natural_Naming.md: 814 lines added
 - gathering-value/Hard_Problem_Registry.md: 809 lines added
 - gathering-value/Natural_Chemistry.md: 648 lines added
 - gathering-value/Resolving_the_Hard_Problem_Registry.md: 629 lines added
@@ -27,7 +21,7 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 - gathering-value/Natural_Biology.md: 600 lines added
 - gathering-value/Geodesic_Improving_Method.md: 515 lines added
 - gathering-value/Me.md: 455 lines added
-- gathering-value/Prime_and_Other-than_Numbers.md: 366 lines added
+- gathering-value/Prime_and_Other-than_Numbers.md: 370 lines added
 - gathering-value/Natural_Philosophy.md: 262 lines added
 - gathering-value/Natural_Resolver.md: 254 lines added
 - gathering-value/Natural_Networking.md: 245 lines added
@@ -37,10 +31,10 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 - gathering-value/Natural_Engineering.md: 214 lines added
 - gathering-value/Living_Ghost_Registry.md: 211 lines added
 - gathering-value/Natural_Explaining.md: 208 lines added
+- gathering-value/Natural_Mathematics.md: 199 lines added
 - gathering-value/Natural_Illustrating.md: 198 lines added
-- gathering-value/Natural_Mathematics.md: 198 lines added
 - gathering-value/Natural_Medicine.md: 191 lines added
-- gathering-value/Living_File_Registry.md: 177 lines added
+- gathering-value/Living_File_Registry.md: 179 lines added
 - gathering-value/Natural_Exploring.md: 163 lines added
 - gathering-value/drawings/Natural_Resolver_three_diamonds_1_to_25_by_prefixes.svg: 148 lines added
 - gathering-value/Natural_Emanating.md: 130 lines added
@@ -54,7 +48,7 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 - gathering-value/Natural_Health.md: 65 lines added
 - gathering-value/Natural_Values.md: 53 lines added
 
-## The project's gathering file: 182 droplets under 35 sections; sections with none: none
+## The project's gathering file: 183 droplets under 35 sections; sections with none: none
 addresses not a file in the set: ['v417primeform_closing_value_gathered_from_the_transcript.md', 'N_fractal_k/']
 
 ## The set's check: ALL PASS
