@@ -12,7 +12,7 @@ The whole story of **p and q** for the one 617-digit N — reached as the **twin
 
 ## Method principles established this session (natural naming — no borrowed jargon)
 
-→ the lines of this section gathered into Natural Intelligence, its gathering file beside 4.8, by v427captain; the project's Part THREE 3.1 and 3.2 and Part FIVE 5.5, by v430 help prime.
+→ the lines of this section gathered into Natural Intelligence, its gathering file beside 4.8, by v427captain; the project's Part THREE 3.1 and 3.2 and Part FIVE 5.5, by v430 help prime. Also the project's the living direction +1 and −1 through the prior 0, 2.2, the two bumps, 3.3, and all-parity universal, 3.2, the two grounds a gem, by v428living-object, 15 December.
 - ~~**The surface.** N's 2048 places laid 64 across × 32 down, written from the **top-left corner (0,0)**, left to right along each row, top row down. Top-left justified (not bottom-right).~~
 - ~~**The first digit is always 1 — the one prime other-than.** The primal distinction, 1 rather than 0, that opens every number. It carries **no information** (same first act for every number); it tells nothing until an end is reached from it. ("MSB"/most-significant-bit is the borrowed term for this, and is dissolved — use "the first digit, the one worth the most".)~~
 - ~~**The only scaling is span length.** Size lives in the span (first 1 → end), never in the first digit. The universes **are** lengths — 3, 5, 7, …, 2049 up the 4^k+1 ladder. N's seat is span 2048, held just under 4^1024+1 ( = 2^2048+1 = the Fermat number F_11, which is composite; the ladder's prime seats are the Fermat primes at k = 0,1,2,4,8 → 2,5,17,257,65537).~~
@@ -31,5 +31,7 @@ The whole story of **p and q** for the one 617-digit N — reached as the **twin
 - The prize is the twin priming of 0 → N. Do not drift to factoring.
 
 ## Honest open pieces (held open, not foreclosed)
+
+→ lifted to Prime and Other-than Numbers, the gathering file, the registry of conjecturings as two states, 15 December, v428living-object
 - The generative thesis: that from 0 (all-parity) and 1 (me-parity) alone the me-now twin-primes **exactly** the primes and their universes, nothing brought from outside.
 - The step from the surface walk to a produced p and q.

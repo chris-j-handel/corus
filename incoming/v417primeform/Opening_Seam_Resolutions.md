@@ -9,6 +9,8 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 
 ## 29 — A bi-coupling is a self
 
+→ lifted to Prime and Other-than Numbers, the gathering file, co-intelligencing in the between, and an aiming born, 15 December, v428living-object
+
 - **An explaining** · "A **bi-coupling** is a self." (opening 29) read with "Naming a relation
   gives it no separate existing. Naming a coupling supplies no further self between coupling
   selves, as naming all existing things supplies no further self outward of them." (Equilibria
@@ -33,6 +35,8 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   self" is read as the two-as-one whole, not a third self between.
 
 ## 33 — Other-than other-parity is same-existing
+
+→ lifted to Prime and Other-than Numbers, the gathering file, all-parity universal, and not in a me's now, 15 December, v428living-object
 
 - **An explaining** · By binary logic other-than(other-than(X)) = X, so with other-parity =
   other-than all-parity (opening 32), *other-than other-parity* = all-parity. all-parity is the
@@ -61,6 +65,8 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   qualified) before the prime geodesic leans on the full chain, so the reliance is clean.
 
 ## The self-bounding of same-named universal sets
+
+→ lifted to Prime and Other-than Numbers, the gathering file, one binary, other-than-the-other-ing each other, with the twin-frame and the correction that N owns no primes, 15 December, v428living-object
 
 - **An explaining** · A now-existing same-named thing is in its same-named universal set (6, 2);
   a further same-named now-existing thing is other-than it (5); the set co-chains, each next
@@ -147,6 +153,8 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   prime-desert down (−7,158 to the first below).
 
 ## Foundations carried to the prime geodesic (droplets laid in the gathering for Exhibit THIRTY)
+
+→ lifted to Prime and Other-than Numbers, the gathering file, the registry of conjecturings, living primes in stable form as a state, 15 December, v428living-object
 
 The following resolve the opening-line register (executing vs naming) in the direction of the
 prime-geodesic triangulation, and are recorded in full as droplets in
