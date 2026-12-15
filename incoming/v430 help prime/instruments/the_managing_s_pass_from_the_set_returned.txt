@@ -1,0 +1,100 @@
+The managing's pass, read from the set.
+
+## The one table: 296 rows
+by kind: logic 106, illustrating 72, method 61, kit 30, Lean proving 23, other 4
+a column empty at rows: v427captain 0; v428living-object 34; v430 help prime 0; v431 help captain 0
+
+## The compare reads apart at 6 rows
+- row 40 · v428living-object · `The_floating_contents_as_a_right_spiral_a_concept · apart: one side the project, one not the project, read by the managing · gathered: the sam
+- row 41 · v428living-object · `The_floating_contents_as_a_right_spiral_a_concept · apart: one side the project, one not the project, read by the managing
+- row 49 · v428living-object · `The_split_with_v427captain_and_the_reader_session · apart: one side the project, one not the project, read by the managing
+- row 114 · v426captain · the same, 3 · apart: one side the project, one not the project, read by the managing · gathered: the Geo
+- row 221 · v419best-ever · `Directions_ledger_LIVE.md` · apart: one side the project, one not the project, read by the managing
+- row 247 · v419best-ever · `Directions_ledger_LIVE.md` · apart: one side the project, one not the project, read by the managing
+
+## The compare not yet read at 1 rows: rows [414]
+
+## No gathered mark at 40 rows
+- row 60 · v428living-object · the same, FOUR · logic
+- row 61 · v428living-object · the same, FIVE · logic
+- row 62 · v428living-object · the same, SIX · logic
+- row 63 · v428living-object · the same, SEVEN · method
+- row 64 · v428living-object · the same, EIGHT · logic
+- row 68 · v428living-object · the same · method
+- row 73 · v428living-object · the same · method
+- row 74 · v428living-object · `The_split_with_v427captain_and_the_reader_se · method
+- row 76 · v428living-object · `The_managing_table_of_the_sessions.csv` · kit
+- row 84 · v427captain · `Resuming_v427captain.md` · method
+- row 85 · v427captain · `The_prior_captain_transcript_sieved_learning · method
+- row 86 · v427captain · the same, the suggestings 12 to 19 · method
+- row 87 · v427captain · `The_value_surfaces_gone_through_problems_and · kit
+- row 89 · v427captain · `The_unifying_proposal_of_v427captain_and_v42 · method
+- row 92 · v427captain · `Natural_Expeditions_the_pieces_in_the_living · method
+- row 93 · v427captain · `next_versions/Exhibit_EIGHT_Natural_Explorer · method
+- row 94 · v427captain · `next_versions/Exhibit_FOURTEEN_Natural_Exped · method
+- row 95 · v427captain · `The_folders_of_the_incoming_current_and_prio · kit
+- row 96 · v427captain · `The_tour_of_v427captain_by_itself_a_value_a_ · method
+- row 102 · v427captain · the Natural Expeditions pieces, the next vers · method
+- row 116 · v426captain · the same, 5 · method
+- row 120 · v426captain · the same, the two last findings · logic
+- row 158 · v423rotationillustration · `FIELD_NOTES.md`, how the expedition works an · method
+- row 180 · v423rotationillustration · `Exhibit_ONE_Natural_Resolver_as_the_session_ · kit
+- row 181 · v423rotationillustration · `index.html`, `FEATURED.html`, `FIELD_NOTES.h · other
+- row 192 · v422primemusic · `First_contact_six_findings_from_v421opening. · method
+- row 210 · v420explorer · `The_five_lines_of_v420explorer.md` · method
+- row 222 · v419best-ever · `Offerings_C78_to_C111.md` · logic
+- row 246 · v419best-ever · `Offerings_C78_to_C111.md` · method
+- row 258 · v418captain · `Handoff_v418captain_to_v426captain.md` · method
+- row 259 · v418captain · `Opening_message_for_a_new_captain_session.md · method
+- row 264 · v418captain · `The_bothbothing_resolving_plan.md` · method
+- row 266 · v418captain · `The_health_of_the_volumes_of_work.md` · method
+- row 268 · v418captain · `The_other_thanning_method_of_captaining.md` · method
+- row 269 · v418captain · `The_resolution_plan_dividable_slices_and_geo · method
+- row 297 · v416networking · `Fresh_eyes_review_and_incoherings.md` · method
+- row 324 · v414captain · `Method_of_Joining_the_Expedition_as_a_New_Ex · method
+- row 325 · v414captain · `Method_of_Expedition_Leading_a_living_report · method
+- row 326 · v414captain · the same, 14, a session's learnings at its cl · method
+- row 327 · v414captain · `Resuming_v414captain.md` · method
+
+## The gathering files that moved today
+- gathering-value/Natural_Intelligence.md: 2277 lines added
+- gathering-value/Natural_Physics.md: 934 lines added
+- gathering-value/Hard_Problem_Registry.md: 807 lines added
+- gathering-value/Natural_Naming.md: 804 lines added
+- gathering-value/Natural_Chemistry.md: 648 lines added
+- gathering-value/Resolving_the_Hard_Problem_Registry.md: 629 lines added
+- gathering-value/Co-Chaining_Logic_Registry.md: 621 lines added
+- gathering-value/Natural_Biology.md: 600 lines added
+- gathering-value/Geodesic_Improving_Method.md: 513 lines added
+- gathering-value/Me.md: 455 lines added
+- gathering-value/Prime_and_Other-than_Numbers.md: 352 lines added
+- gathering-value/Natural_Philosophy.md: 262 lines added
+- gathering-value/Natural_Resolver.md: 254 lines added
+- gathering-value/Natural_Networking.md: 245 lines added
+- gathering-value/Natural_Intelligence_Corus.md: 225 lines added
+- gathering-value/Natural_Numbers.md: 224 lines added
+- gathering-value/Natural_Societies.md: 224 lines added
+- gathering-value/Natural_Engineering.md: 214 lines added
+- gathering-value/Living_Ghost_Registry.md: 211 lines added
+- gathering-value/Natural_Explaining.md: 206 lines added
+- gathering-value/Natural_Illustrating.md: 198 lines added
+- gathering-value/Natural_Mathematics.md: 198 lines added
+- gathering-value/Natural_Medicine.md: 191 lines added
+- gathering-value/Living_File_Registry.md: 177 lines added
+- gathering-value/Natural_Exploring.md: 163 lines added
+- gathering-value/drawings/Natural_Resolver_three_diamonds_1_to_25_by_prefixes.svg: 148 lines added
+- gathering-value/Natural_Emanating.md: 130 lines added
+- gathering-value/drawings/Natural_Resolver_three_diamonds_1_to_25_by_prefixes.py: 130 lines added
+- gathering-value/Equilibria_Registry.md: 123 lines added
+- gathering-value/Living_Society_Registry.md: 113 lines added
+- gathering-value/Natural_Human_Society.md: 109 lines added
+- gathering-value/Natural_Transmissioning.md: 98 lines added
+- gathering-value/Resolving_Hard_Problems.md: 95 lines added
+- gathering-value/Natural_Health.md: 65 lines added
+- gathering-value/Natural_Destinies.md: 62 lines added
+- gathering-value/Natural_Values.md: 53 lines added
+
+## The project's gathering file: 175 droplets under 35 sections; sections with none: ['1.2 Three found at once, none ahead', '4.3 Both from two', '7.3 What each resolves to']
+addresses not a file in the set: none
+
+## The set's check: ALL PASS
