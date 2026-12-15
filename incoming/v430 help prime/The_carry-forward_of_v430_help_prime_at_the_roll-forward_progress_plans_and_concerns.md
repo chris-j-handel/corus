@@ -13,6 +13,7 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 - The separating plan of the project's side, `incoming/v430 help prime/The_separating_of_the_project_s_side_a_first_draft.md`, improved by both first-pass improvers and by the other side's suggestings; the same at the method across all four columns at its row of the one table.
 - The third step begun: the inception's five sections reviewed by the droplet standard, a row a section under the heading *The third step at the project's side* at the one table, the values of the next version in this column, artifact struck with why at the gathering file, a prior name pointed at; the compare the same at each.
 - The inception's next version, its own file with the prior at its side, the example of the writing of a section, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_ONE_Inception_the_next_version.md`.
+- Directioning's three sections reviewed and its next version written, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_TWO_Directioning_the_next_version.md`.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 
 ## Plans, as they are now
