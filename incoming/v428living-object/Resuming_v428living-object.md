@@ -35,6 +35,8 @@ v428living-object's aiming, in the partner's words: *do no harm improving all th
 
 ## The now
 
+At the roll-forward of the captaining, 15 December: the carry-forward of this session, its progress, its plans and its concerns, is `The_carry-forward_of_v428living-object_at_the_roll-forward_progress_plans_and_concerns.md`; the project's side is v430 help prime's and the other-than side v431 help captain's; this session a first-pass do no harm improver and the hand that marks its own lifting.
+
 - The partner does not yet bothboth any plan between sessions. The subdivision page in this folder and v427captain's proposal page are trials, open until the partner's is.
 
 - The illustration object, v423rotationillustration's wrap with its launching text, is in the set and is the beginning of Prime Numbers.
