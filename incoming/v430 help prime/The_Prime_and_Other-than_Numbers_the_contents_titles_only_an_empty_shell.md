@@ -9,7 +9,7 @@ The partner's sentences, 15 December: an empty floating table of contents, title
 
 Prior Existings
 - *There is no-thing-existing.*
-- The prior names in common, used without defining
+- The prior names in common, the words of the language and no concept, used without defining
 
 Now-existings · ONE Inception
 - No thing, all thing, and intelligence in the between

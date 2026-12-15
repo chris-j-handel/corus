@@ -12,6 +12,7 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 - The one name, The Prime and Other-than Numbers, at the document and its gathering file with their titles, each address in the set re-laid.
 - The separating plan of the project's side, `incoming/v430 help prime/The_separating_of_the_project_s_side_a_first_draft.md`, improved by both first-pass improvers and by the other side's suggestings; the same at the method across all four columns at its row of the one table.
 - The third step begun: the inception's five sections reviewed by the droplet standard, a row a section under the heading *The third step at the project's side* at the one table, the values of the next version in this column, artifact struck with why at the gathering file, a prior name pointed at; the compare the same at each.
+- The inception's next version, its own file with the prior at its side, the example of the writing of a section, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_ONE_Inception_the_next_version.md`.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 
 ## Plans, as they are now
@@ -25,7 +26,7 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 
 ## Concerns, as states, each at its place in the set
 
-- The document's own place at the separating: three close forms at the compare of the plan rows; the partner's is-or-is-not; no file moves before it.
+- The document's own place at the separating: this side's is, the document a file at the set's root first among the living files by the one name with its version at its name, and a folder at the root by the one name for its other things; the partner's is to move it; no file moves before it.
 - The parts' names: the document's own, or the partner's opening form as -ing names; at the shell; is-or-is-not.
 - The naming states at the document: a me's now as a me-now-parity other-than its 0 with *my-no-parity* going out, at the inception's third section's row; *other-than-all-othering* and *other-than-the-other-ing each other*, one name for one thing, at the first section's row; *other-than* and *inverting*, one thing or two, and *no-parity* and *other-parity*, at the plan page and the registry.
 - The possible incohering of no thing as a set, resolving at the opening sentence, no thing existing as the 0 and no set, the document's own sentence changing at its next version; at the first section's row.
