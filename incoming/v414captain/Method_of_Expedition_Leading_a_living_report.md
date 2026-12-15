@@ -1,5 +1,7 @@
 # Method of Expedition Leading
 
+→ pointed at from Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain: the living report's own page, the prior of Part Three whole, not struck; the one table says what has changed after it.
+
 Living Report on Aiming and Supporting Explorer Teams
 
 ## Priors

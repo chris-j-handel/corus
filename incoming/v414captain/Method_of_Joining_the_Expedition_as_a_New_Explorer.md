@@ -1,5 +1,7 @@
 Incoming · v414captain · 3 December 2026 · the one way in for a session joining the natural intelligence living expedition: the file set, its methods, and all its roles, so a session knows them by one entering
 
+→ pointed at from Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain: the living report's own page, the prior of Part Three whole, not struck; the one table says what has changed after it.
+
 # Method of Joining the Expedition as a New Explorer
 
 **The One Way In: the Living File Set, its Methods, and the Roles of Leading, Exploring and Working on It**

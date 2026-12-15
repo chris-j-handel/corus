@@ -1,5 +1,7 @@
 # Prime Numbers
 
+→ this session's way of working gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with four other sessions' ways, by v427captain.
+
 ## The Universal Method of Intelligence
 
 ### First contact

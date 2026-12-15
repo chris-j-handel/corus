@@ -1,5 +1,7 @@
 Incoming · v414captain · 3 December 2026, a partner's clock · its page for resuming: the managing carried forward, the disciplines the captain carries, and the homes of this session's value
 
+→ pointed at from Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain: the living report's own page, the prior of Part Three whole, not struck; the one table says what has changed after it.
+
 # Resuming v414captain
 
 *For a partner, for this session at its next turn, and for a session after it. No word here has authority, and no doing waits for anyone. A partner's words are in italics, as said.*

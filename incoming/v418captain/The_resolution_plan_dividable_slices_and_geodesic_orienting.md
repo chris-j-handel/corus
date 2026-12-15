@@ -1,5 +1,7 @@
 Incoming · v418captain · 8 December 2026 · the resolution plan — the backlog divided into independent slices fresh sessions can take in parallel, and the geodesic orienting method each one follows, so incoming value resolves into the gathering files as fast as it arrives
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the prior managing's other method pages, by v427captain; the page as it is.
+
 # The resolution plan — dividable slices and the geodesic orienting
 
 *A managing object. Incoming value is arriving faster than it resolves: ~50 session folders laid, the gathering-value files frozen at 3 December but for two, and offers waiting unbrought-in. best-ever stays exploring and delivering — it is not pulled onto this. The sweep is divisible work for fresh sessions, each taking one slice, oriented by the method below. The managing does the lift into the shared files and keeps the walls standing.*

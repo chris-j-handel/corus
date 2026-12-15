@@ -93,6 +93,8 @@ Each is named so the next captain meets it as a shape, not an argument; none is 
 
 ## 5 The incomings rolled forward to v426captain
 
+→ this session's way of working gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with four other sessions' ways, by v427captain.
+
 - The writing hand and the managing table: v418captain holds them; v426captain takes them when v418captain closes.
 - The closing of v418captain: its transcript reviewed here; its nuggets named by project with their states; its husk named. What closes it: its method objects cohered into the managing method (the plan's first tab and the good captain methods already hold most of it), on the partner's word.
 - The sessions: v419best-ever living, not closed, its survivors loose in the gathering file; v420explorer at the door; v425primeplan and v424rotationillustration not arrived; v417, v423 and v422 closed, v422's object deferred.

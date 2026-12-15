@@ -1,5 +1,7 @@
 # Opening message for a new captain session
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the prior managing's other method pages, by v427captain; the page as it is.
+
 *The well-orienting first-contact message. One name for each thing, used nowhere else. v418 keeps improving this from each new session's response.*
 
 ---

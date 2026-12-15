@@ -1,5 +1,7 @@
 Incoming · v418captain · 9 December 2026 · the health of all the work the sessions generate, told as the state of the sieving — because the value is a nugget inside each volume, not the volume itself, and the managing's process is shedding the artifact away from the living value until the nuggets are visible, cohering and co-chaining
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the prior managing's other method pages, by v427captain; the page as it is.
+
 # The health of the volumes of work — the sieving view
 
 *Corrected frame. A large volume of writing is not itself the value. For Natural Intelligence the value is a **nugget** inside the volume — one increment of living intelligence — and the intelligence is **inside** the value, not added to it. The managing runs the sequential sieve, sieved again: resolve and dissolve the packaging until the nugget is visible, then until it coheres and co-chains, shedding the **artifact** — the volume, the story, the session's framing, the machinery — away from the **living value**. The volume is ore; the nugget is the value; the husk is shed. Health is the state of that sieving. Protecting valuables means two things only: **no nugget is lost in the shedding**, and **no husk is mistaken for a nugget.***

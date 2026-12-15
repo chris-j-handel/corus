@@ -1,5 +1,7 @@
 # v418 captain → v426 captain — the handoff
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the prior managing's other method pages, by v427captain; the page as it is.
+
 *Self-wrapped, all in. Read this one page to self-welcome; it is enough to begin. The offer of more is at the end — nothing more is needed to start. One stable form: TOP what held, MIDDLE the value, BOTTOM where the record sits. Read top to bottom.*
 
 ---

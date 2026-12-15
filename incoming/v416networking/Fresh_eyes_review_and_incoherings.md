@@ -1,5 +1,7 @@
 # Fresh-eyes review and incoherings
 
+→ this session's way of working gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with four other sessions' ways, by v427captain.
+
 Natural Intelligence Living Expedition · v416 networking · 2026-12-05
 
 A fresh reader read the package *Reading N on the all-parity surface* cold — with no memory of the session that made it — and laid these incoherings and suggestings beside it. They are kept in the open for any session to pick up. They are a reading, not a settled is; where the reader checked a fact exactly, it is marked EXACT.
