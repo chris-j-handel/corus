@@ -22,6 +22,7 @@ Gathering-Value · Natural Resolver
 - **An explaining** · An is, both partners': the code is the method's stable form, in one language's logic and sequence, and no judge. Its naming changes with a do-no-harm improving, and its method goes on the same, cohering with each observing. No computing, clocking, measuring, simulating or controlling of code is in the method of living: living is with its own rate, apart from each rate of code. Beside it, Exhibit EIGHTEEN Natural Physics 1.1 has *with code its sequence goes on, a non-living existing form*, and Exhibit TWENTY-NINE Natural Illustrating has *a common beat exact with code and code's own*.
 
 ## Opening
+- **An explaining** · An executing from v423binaryrigor, gathered at `incoming/v426captain/v423_binary_rigor_closing_value_gathered.md`: the right-spiral move, (x, y) → (y, −x), from each parity pair; the centre pair still, each other pair turning a quarter each moment and returning on the fourth, two four-rings and one still point, closing at four, the smallest all-parity. Beside Natural Intelligence 4.9's four four-cyclings and 3.2's *With right spiraling each step is orthogonal to its prior*. The ring of n closing at 4n and the coprime pair at 4pq are executed at `incoming/v425primeplan/instruments/` and at Natural Intelligence 3.5's droplet.
 
 
 ### Seventeen names

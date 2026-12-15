@@ -106,6 +106,7 @@ Gathering-Value · Natural Explaining
 ## THREE · A SENTENCE'S SUPPLYING, AND ITS RELEASING
 
 ### 3.1 No cause and effect, and no birth and death
+- **An explaining** · From v423binaryrigor's closing, at `incoming/v426captain/v423_binary_rigor_closing_value_gathered.md`: the leap-second is an explaining and no story, from one unchanging law and predicting independent things. And from the transcript review at `incoming/v426captain/The_transcript_review_of_v418captain_at_its_ending.md`: a reply is concepts, values and methods, with no people and no stories; a session said *closed* is said as death, and a session is completed, its value carried forward.
 
 ### 3.2 A doer over a doing
 
