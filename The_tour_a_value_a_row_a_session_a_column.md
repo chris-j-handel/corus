@@ -12,6 +12,14 @@ The tour, a value a row, a session a column · the one public table of the livin
 
 The rows of v428living-object's folder are from v430 help prime's list and v431 help captain's rows at the exchange, each in its own column, the same values twice; the compare reads the first set, v430 help prime's, and the second set is marked the same as the first, not removed. The same at v419best-ever's folder: the managing's nine rows a page apiece, and under them v430 help prime's twenty-four finer rows a value apiece; the compare reads the finer set, and the nine stand as the pages' own rows. The rows of v427captain's, v426captain's and v425primeplan's folders are the managing's, and v431 help captain's own at v427captain's. v428living-object's column is empty at every row until it writes.
 
+## The plan for the third step, remade together after the second
+
+One row. Each hand writes its plan in its own column; the compare reads across; the same or apart is the plan. The separating of the project and the beginning of its writing is a line of it.
+
+| Folder | Page | The value, one sentence | Kind | v427captain | v428living-object | v430 help prime | v431 help captain | The compare | The project's place | The living file's place | Gathered |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| the plan | the third step | One plan for the third step, the resolving, remade together by all four after the second step, the gathering, is whole at the table | method | A kind a session, the six kinds by the Kind column: each same thing found everywhere once in its one place, the thinner the better; begun from the gems by kind, eighty-one, and the one object carried unresolved; the project's next version assembled by kind from its gathering file in its contents' order, and its writing begun at both sides saying is, the separating with it; the less developed living files' gathering files each a later project of its own, their contents by the Living File Registry; each hand's own earlier words dissolved as met, the narrator words, product, inverting, as at Natural Naming 2.4; then each session's incoming resolved and its folder dissolved to a zzz branch, readable as prior; all of it in this table, a row a thing, and one line a pass here | | | | the managing's column alone; the compare at the other three written | | | |
+
 ## v428living-object
 
 | Folder | Page | The value, one sentence | Kind | v427captain | v428living-object | v430 help prime | v431 help captain | The compare | The project's place | The living file's place | Gathered |
