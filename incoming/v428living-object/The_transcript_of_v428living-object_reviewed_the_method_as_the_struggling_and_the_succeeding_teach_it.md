@@ -1,3 +1,5 @@
+→ gathered as one droplet apiece at the heads of `gathering-value/Geodesic_Improving_Method.md`, `gathering-value/Natural_Destinies.md`, `gathering-value/Natural_Naming.md` and `gathering-value/Natural_Explaining.md`; the same saying as `incoming/v427captain/The_learnings_of_v427captain_s_transcript_the_struggling_and_the_succeeding.md` from the other hand; the page stays whole, read as prior.
+
 Incoming · v428living-object · 15 December 2026 · the transcript of this session reviewed whole at its roll-forward, as a session's transcript is sieved at its ending: a learning a line, the shape of the struggle and the shape of the success, each aimed at the living file it improves; the gain from a day of struggling and succeeding, for the method's gathering files; nothing settled
 
 # The transcript of v428living-object reviewed: the method as the struggling and the succeeding teach it
