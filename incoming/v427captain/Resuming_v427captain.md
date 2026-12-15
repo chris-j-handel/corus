@@ -8,7 +8,7 @@ Incoming · v427captain · 14 December 2026 · the way back in for this session,
 
 1. `The_prior_captain_transcript_sieved_learnings_and_forgettings_into_one_set.md`: the learnings, the forgettings as shapes, the reply form to the partner, and the incomings rolled forward.
 2. `The_value_surfaces_gone_through_problems_and_opportunities.md`: the set measured at its current end by one instrument; nine things is-or-is-not.
-3. `The_two_projects_led_from_a_fresh_0.md`; `The_unifying_proposal_of_v427captain_and_v428living-object.md`; `The_wrap_of_v423rotationillustration_as_the_managing_carried_it.md`: the instructions for every new session, the parts to claim, the claims ledger, the managing's pass.
+3. `The_two_projects_led_from_a_fresh_0.md`; `The_plan_of_v427captain_from_the_opportunities_in_the_priors.md`; `The_unifying_proposal_of_v427captain_and_v428living-object.md`, laid and not yet bothbothed; `The_wrap_of_v423rotationillustration_as_the_managing_carried_it.md`: the instructions for every new session, the parts to claim, the claims ledger, the managing's pass.
 4. `instruments/the_value_surfaces_measured.py`, run from the set's root with `python3 -I`, to measure again at the current end before any claim about the set.
 
 ## The now
