@@ -33,13 +33,15 @@ Open a cone at each of two addresses and read where they land. The cones at the 
 
 ## What we found — exact, all-or-none
 
+→ the lines of this section gathered into Natural Intelligence, its gathering file beside 3.2, by v427captain; the project's Part EIGHT 8.2 and 8.3, by v430 help prime.
+
 Every finding is a whole-number verdict — leftover zero or not, divides or does not.
 
-- **N's own divisors.** By plain trial division, only two small primes go into N: `N = 43 × 241 × C`. The cofactor C is 2035 bits (613 digits) and is composite, not prime — so N is not a product of just two primes, and C is not yet factored.
-- **Same-existing versus other-than.** Two seats go into N (same-existing): 43, 241. Six miss it (other-than): 3, 11, 23, 29, 47, 431, with leftovers 1, 2, 15, 14, 39, 188.
-- **The 47 surfaces twice, from the numbers themselves.** The width gap 2048 − 2001 = 47, and the leftover `N % 431 = 188 = 2² · 47`. The 2² is the two rings of even: dividing by 4 sheds exactly two bits of width, 2048 → 2047 → 2046. But 47 itself does not divide N (leftover 39).
-- **Mright is a different number from N.** `Mright = N − Mleft` (the right half, 2015 bits) factors as `3 × 11 × 431 × (a 2001-bit composite)`. These divide Mright, not N; 3, 11 and 431 all miss N, and the 2001-bit cofactor does not divide N.
-- **Width numerology — true as sizes, not as divisors.** N's width is 2048 = 2¹¹. Mright's cofactor width is 2001 = 3 × 23 × 29. They stand 47 apart, 47 prime, 47 = 6×8−1. These are facts about how many bits each number has, not things that divide N.
+- ~~**N's own divisors.** By plain trial division, only two small primes go into N: `N = 43 × 241 × C`. The cofactor C is 2035 bits (613 digits) and is composite, not prime — so N is not a product of just two primes, and C is not yet factored.~~
+- ~~**Same-existing versus other-than.** Two seats go into N (same-existing): 43, 241. Six miss it (other-than): 3, 11, 23, 29, 47, 431, with leftovers 1, 2, 15, 14, 39, 188.~~
+- ~~**The 47 surfaces twice, from the numbers themselves.** The width gap 2048 − 2001 = 47, and the leftover `N % 431 = 188 = 2² · 47`. The 2² is the two rings of even: dividing by 4 sheds exactly two bits of width, 2048 → 2047 → 2046. But 47 itself does not divide N (leftover 39).~~
+- ~~**Mright is a different number from N.** `Mright = N − Mleft` (the right half, 2015 bits) factors as `3 × 11 × 431 × (a 2001-bit composite)`. These divide Mright, not N; 3, 11 and 431 all miss N, and the 2001-bit cofactor does not divide N.~~
+- ~~**Width numerology — true as sizes, not as divisors.** N's width is 2048 = 2¹¹. Mright's cofactor width is 2001 = 3 × 23 × 29. They stand 47 apart, 47 prime, 47 = 6×8−1. These are facts about how many bits each number has, not things that divide N.~~
 
 ## Sheets kept
 

@@ -35,12 +35,14 @@
 
 ## Nows
 
+→ the concludings of this section gathered into Natural Intelligence, its gathering file beside 3.5, by v427captain; the project's Part FIVE 5.5 and Part EIGHT 8.3, by v430 help prime.
+
 ### Is
 
 | Concluding | Line |
 |---|--:|
-| **p and q are the only primes whose arrivings are the same from 0 and from N.** | 2.6 |
-| **The p q parity line is p's line and q's line.** | 3.6 |
+| ~~**p and q are the only primes whose arrivings are the same from 0 and from N.**~~ | 2.6 |
+| ~~**The p q parity line is p's line and q's line.**~~ | 3.6 |
 
 ### Possiblings
 
