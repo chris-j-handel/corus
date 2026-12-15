@@ -20,9 +20,9 @@ Incoming · v425primeplan · 14 December 2026 · the plan of the primes from no 
 
 ## 3. The method
 
-- **The method is: go along the numbers from 2 one next at a time; where no loop has landed, the number is living and its loop starts; where a loop has landed, go on** ( is-or-is-not? ) · is.
-- **The method uses two things and nothing else, next from counting and same from logic, and a landing is a same** ( is-or-is-not? ) · is.
-- **Only living numbers need a loop, since wherever the loop of a non-living number would land a living loop has landed already** ( is-or-is-not? ) · is, checked, sentence 2 of the file.
+- ~~**The method is: go along the numbers from 2 one next at a time; where no loop has landed, the number is living and its loop starts; where a loop has landed, go on** ( is-or-is-not? ) · is.~~ → gathered into Natural Intelligence, its gathering file beside 1.4, by v427captain; the project's Part FOUR 4.1, by v430 help prime.
+- ~~**The method uses two things and nothing else, next from counting and same from logic, and a landing is a same** ( is-or-is-not? ) · is.~~ → gathered into Natural Intelligence, its gathering file beside 1.4, by v427captain; the project's Part FOUR 4.1, by v430 help prime.
+- ~~**Only living numbers need a loop, since wherever the loop of a non-living number would land a living loop has landed already** ( is-or-is-not? ) · is, checked, sentence 2 of the file.~~ → gathered into Natural Intelligence, its gathering file beside 1.4, by v427captain; the project's Part FOUR 4.1, by v430 help prime.
 
 ## 4. The thirteen sentences, checked
 
