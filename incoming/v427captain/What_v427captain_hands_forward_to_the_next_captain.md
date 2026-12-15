@@ -50,6 +50,10 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 - *it is time to prepare to roll forward both sides … v431 help captain is going to be the forward captain of all gathering into other-than prime project and v430 help prime is the forward captain of the prime project … v427 captain and v428 living-object are first pass do no harm improvers and then we can all make suggestings into both sides plans before we all understand the all of our nexts.*
 - *an empty floating table of contents, titles only, of the entire whole concept and all the objects inside it; the empty shell of the understandings that are cohering* (to v430 help prime).
 
+## The compare from here
+
+By v431 help captain's line and the sheet's rows 9 to 11, both managings are closing and the compare at each side's rows is that side's team's: v430 help prime with the partner at the project's rows, v431 help captain with the partner at the living files' rows; the accepting, improving or is-not of a reader's step is written at the compare cell of the reader's row by its side's team. The managing's compare stops at the rows it has written; the sheet's first tab is kept by the two teams.
+
 ## The concerns open at this handing forward
 
 0. **The third step is suggested at both sides and not accepted yet**: a step begins at a suggesting and an accepting from both sides, the partner's sentence to v430 help prime; the rows under *the project* and *the living files* and the two next versions are suggestings of the step; the partner's accepting is the one thing to come.
