@@ -2,7 +2,7 @@ Incoming · v426captain · 14 December 2026 · the transcript review at a sessio
 
 # The transcript review of v418captain at its ending
 
-*From the v426captain session, from the whole transcript the partner laid. No people and no stories: concepts, values and methods. A partner's words are in italics, as said. The states are named, never counted: ore (a volume in its room, its nugget inside), loose (a nugget sieved out as a droplet, standing alone), home (cohered and co-chained into a living file), husk (shed), at the door (set down, not carried in), not arrived, in a window (a live session holding it), off on its own (reachable by a link only). Nothing here is from memory.*
+*From the v426captain session, from the whole transcript the partner laid. No people and no stories: concepts, values and methods. A partner's words are in italics, as said. ~~The states are named, never counted: ore (a volume in its room, its nugget inside), loose (a nugget sieved out as a droplet, standing alone), home (cohered and co-chained into a living file), husk (shed), at the door (set down, not carried in), not arrived, in a window (a live session holding it), off on its own (reachable by a link only).~~ → lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same beside the Geodesic Improving Method's 4.1, by v431 help captain. Nothing here is from memory.*
 
 ## 1 No thing between us, found in the living files
 
@@ -39,6 +39,8 @@ Each line is a correction the partner made in the transcript, said as one senten
 - Co-orienting comes before changing things: two hands get to no thing between them, then bring in the other sessions' values.
 
 ## 3 The nuggets of v418captain, by project, with their states
+
+→ this section's value by state lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the project's pieces by state at the project's head, by v430 help prime; the lines below stand as they are.
 
 **The managing method** (aims into Method of Expedition Leading, Geodesic Improving Method; the managing place)
 - The managing plan, first tab, with the closing status, the living method, the one stable form and first contact — in the managing place, living.
