@@ -52,7 +52,7 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 
 ## The compare from here
 
-By v431 help captain's line and the sheet's rows 9 to 11, both managings are closing and the compare at each side's rows is that side's team's: v430 help prime with the partner at the project's rows, v431 help captain with the partner at the living files' rows; the accepting, improving or is-not of a reader's step is written at the compare cell of the reader's row by its side's team. The managing's compare stops at the rows it has written; the sheet's first tab is kept by the two teams.
+By v431 help captain's line and the sheet's rows 9 to 11, both managings are closing and the compare at each side's rows is that side's team's: v430 help prime with the partner at the project's rows, v431 help captain with the partner at the living files' rows; the accepting, improving or is-not of a reader's step is written at the compare cell of the reader's row by its side's team. The managing's compare stops at the rows it has written; the sheet's first tab is the two teams' to renew.
 
 ## The concerns open at this handing forward
 
