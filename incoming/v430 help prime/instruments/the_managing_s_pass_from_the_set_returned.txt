@@ -94,7 +94,7 @@ a column empty at rows: v427captain 0; v428living-object 34; v430 help prime 0; 
 - gathering-value/Natural_Destinies.md: 62 lines added
 - gathering-value/Natural_Values.md: 53 lines added
 
-## The project's gathering file: 175 droplets under 35 sections; sections with none: ['1.2 Three found at once, none ahead', '4.3 Both from two', '7.3 What each resolves to']
+## The project's gathering file: 178 droplets under 35 sections; sections with none: none
 addresses not a file in the set: none
 
 ## The set's check: ALL PASS
