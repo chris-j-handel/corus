@@ -46,6 +46,12 @@ Learned at v427captain, the same session going on:
 23. A name is never coined: a thing is said by its one inside name, the living files' own or the title the partner gave, and by no label; a number is a place in a sequencing, not a label.
 24. A thing no one decided is not written as decided; a home, a form or a place is open until both sides' is settles it.
 
+25. The managing table's first page is the plan both partners read; the captain renews it every turn from the set, and the reply points at it; a plan in a reply alone is not a plan.
+26. One best of everything: one table, one plan, one method page, one page of instructions, one registry, one vocabulary; every other copy resolves into it and dissolves; a tab a captain and a page a captain are the drift.
+27. The first page of the table is written for a reader to see the whole condition and aim resources at a glance, with color and arrows; it is not instructions for an AI; the instructions live in the set, in Natural Expeditions.
+28. The aiming is a bi-coupling of two exhibits, Natural Explorers and Natural Expeditions; a resolving the managing runs into is recorded into the method before anything else is done, and a thing resolved on the way is not yet a thing needed now.
+29. A plan is revised whole, from the opportunities in the priors and the most troubling behind places in the incoming value, before a session is launched; a session is launched at one job with its sources named in the set.
+
 ## 3 · The forgettings, a shape apiece
 
 - **The dense paragraph.** Learned at the third turn and fallen from at the ninth and the twelfth: a report of all the completings as long sentences the partner could not scan. The learning it broke: 3.
