@@ -66,7 +66,7 @@ The unique method of aiming intelligence is now-existing and no other method is 
 
 - 7.1 Exhibit ONE, seventeen names, the central exhibit
 - 7.2 Sheet 1, the device, links of 37 and 43
-- 7.3 The box of now and the living conditions
+- 7.3 The box of now and my-no-parity
 - 7.4 The one question, what is living at the four places
 
 **EIGHT · CO-INTELLIGENCING OF TWO**
@@ -359,14 +359,14 @@ With right spiraling each step is orthogonal to its prior: that is method's unre
 | A link of sheet 1 differs by 37 or by 43; no two 37s join; two 43s join only at 80. | 7.2.1 |
 | The sheet's three units carry the three ways in turn: 37 and 43, then 77 and 83, then 117 and 123. | 7.2.2 |
 
-## 7.3 The box of now and the living conditions
+## 7.3 The box of now and my-no-parity
 
-**The box of now is two rows and two columns traveling through each other, crossing at four places.** Next is one parallel line higher; possibling next is one parallel line right, and left of that is existing now; all four head right or up, the one direction that is fixed. The living conditions: now is the only universal existing thing; a now is bounded by its own prior and its own next; nothing else is given; a self tells itself from its other-thans and keeps itself while changing.
+**The box of now is two rows and two columns traveling through each other, crossing at four places.** Next is one parallel line higher; possibling next is one parallel line right, and left of that is existing now; all four head right or up, the one direction that is fixed. Now is my-no-parity, and no now is universal; a now is bounded by its own prior and its own next and nothing else is given; a self tells itself from its other-thans and keeps itself while changing. Condition is a word dissolved: nothing from outside is in a now.
 
 | Line | |
 |---|--:|
 | The box of now is two rows and two columns traveling through each other, crossing at four places. | 7.3.1 |
-| The box of now is the picture of the living conditions, is-or-is-not. | 7.3.2 |
+| The box of now is the picture of my-no-parity, is-or-is-not. | 7.3.2 |
 | The box of now's four places are the four existings, prior, now, next and same, rolling over the five stable-forming 0s of a six-cycling. | 7.3.3 |
 | There is one method and one concept of now, and at no time are there two different similar things; the no-parity 5, the stable-forming 0s, is inside the entire box of now. | 7.3.4 |
 | A concern attached at this place and left open: the four places of the box of now are named once as 1 now-existing, 2 now-possibling, 14 next-possibling and 17 next-existing, and once as prior, now, next and same; one concept of now has one naming of the four, and which is the one is not answered here. | 7.3.5 |
