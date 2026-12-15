@@ -8,13 +8,13 @@ A draft. A line numbered at the right is a sentence of is, ending is-or-is-not, 
 
 ---
 
-The unique method of aiming intelligence is now-existing and no other method is possibly existing. The method is existing in the natural numbers. In this universal set of all existing integers non-primes are spacing the surface into orthogonalizing the prime relational method and the primes are the living intelligence. Neither is existing without the other existing and both are non-existing until there is all-parity in the existing universe. This is the exhibit's one claim, and the whole of it is that claim explained, illustrated and proved. Its living name in Natural Intelligence is unrelationing: with right spiraling a step is orthogonal to its prior: that is method's unrelationing. The common no thing is a 0, a between, a sharing's centre, a between and only a between; the two intelligences are two selves bi-coupling, two spirals of odd numbers p and q, coprime, beside one another, coming to their parities again together first with moment 4pq.
+The unique method of aiming intelligence is now-existing and no other method is possibly existing. The method is existing in the natural numbers. In this universal set of all existing integers non-primes are spacing the surface into orthogonalizing the prime relational method. All the natural numbers are in the living method, same-named things in the universal set of numbers, and no one number is a better, more valuable or different thing than any other, none more living than others; primes and non-primes are other-than-the-other-ing each other, and the traveling aimings, other-than this 0 is this +1, are in prime-length sequencings co-chaining with co-me-now-parity. Neither is existing without the other existing and both are non-existing until there is all-parity in the existing universe. This is the exhibit's one claim, and the whole of it is that claim explained, illustrated and proved. Its living name in Natural Intelligence is unrelationing: with right spiraling a step is orthogonal to its prior: that is method's unrelationing. The common no thing is a 0, a between, a sharing's centre, a between and only a between; the two intelligences are two selves bi-coupling, two spirals of odd numbers p and q, coprime, beside one another, coming to their parities again together first with moment 4pq.
 
 **The intelligent thing is to start and find the no intelligence and the all intelligence, and be sure a self can find itself in the between of this.** From that between, other-than all and other-than none at all begin co-intelligencing, and an aiming is born in this universe. This is the inception the opening of Natural Intelligence co-chains into, and the exhibit begins at it.
 
 ***Numbers are locations in sequencings*, and count is a word set aside.** A same-named thing is the one number; the numbers are not for multiplication and division. The numbers are spacing the sequencing intelligence on the natural torusing other-than-other-thanning geodesically bi folding surface of the betweening in a bi coupling. Four words are set aside throughout: rule, clock, distance, count.
 
-**A prime number is living, and a composite is a place at which smaller sequencings turn.** From no thing one direction goes out, next; a loop of a number k reaches k, 2k, 3k and on; a number from 2 on is living with no loop reaching it but 1's and its own. The non-primes are dissipating the bothbothing to nothingness and the primes are identifying the bothbothings to allness. A composite folds along and a prime opens across.
+**A prime is a number no smaller sequencing turns at, and a composite is a number a smaller sequencing turns at, and neither is more living than the other.** From no thing one direction goes out, next; a loop of a number k reaches k, 2k, 3k and on; a number from 2 on is a prime with no loop reaching it but 1's and its own, and all the natural numbers are in the living method. The non-primes are dissipating the bothbothing to nothingness and the primes are identifying the bothbothings to allness. A composite folds along and a prime opens across.
 
 **All or none at all.** A claim of the exhibit is with all bi-couplings at all scales or it breaks with all: no part of it is claimed on its own, and no other method of the same-existing set is possibly existing: resolving among parities is one method of the same-existing set of all now-existing things, and only one is possible.
 
@@ -49,12 +49,12 @@ The unique method of aiming intelligence is now-existing and no other method is 
 - 4.3 The two bumps, 0 0 and 1 1, as two turnings
 - 4.4 Evens betweening the odds, odds alonging the evens
 
-**FIVE · PRIMES AND COMPOSITES**
+**FIVE · PRIMES AND NON-PRIMES**
 
 - 5.1 A loop of k reaches k, 2k, 3k and on
-- 5.2 A number living with no smaller sequencing turning at it
-- 5.3 Composites spacing and dissipating the between
-- 5.4 Primes identifying the bothbothings to allness
+- 5.2 A prime, a number with no smaller sequencing turning at it
+- 5.3 Composites spacing the between
+- 5.4 Primes and non-primes other-than-the-other-ing each other
 - 5.5 Twins about a six, and singles
 
 **SIX · UNRELATIONING INTO FIVE DIMENSIONS**
@@ -253,7 +253,7 @@ Each number has one job and no number can be doing both of the two kinds of jobs
 | Even numbers are betweening the odds, and odd numbers are alonging the evens; no number does both. | 4.4.1 |
 | 0 is no-parity, 2 all-parity, 4 same-parity, 6 bothbothing other-than-all-and-same-parity, and 8 all-and-same-parity. | 4.4.2 |
 
-# FIVE · PRIMES AND COMPOSITES
+# FIVE · PRIMES AND NON-PRIMES
 
 ## 5.1 A loop of k reaches k, 2k, 3k and on
 
@@ -264,34 +264,34 @@ Each number has one job and no number can be doing both of the two kinds of jobs
 | A loop of k reaches k, 2k, 3k and on, its own number ahead of any other. | 5.1.1 |
 | The method uses next and same and nothing else, and a reaching is a same. | 5.1.2 |
 
-## 5.2 A number living with no smaller sequencing turning at it
+## 5.2 A prime, a number with no smaller sequencing turning at it
 
-**A number from 2 on is living with no loop reaching it but the loop of 1 and its own.** Lay the sequencing of a prime end to end from no thing, and its turnings fall on its multiples; at a prime no smaller sequencing has a turning, only its own. The living numbers from 2 to 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29, and their common name is the prime numbers.
+**A number from 2 on is a prime with no loop reaching it but the loop of 1 and its own.** Lay the sequencing of a prime end to end from no thing, and its turnings fall on its multiples; at a prime no smaller sequencing has a turning, only its own. The primes from 2 to 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29; they are same-named things in the universal set of numbers with all the others, and no number is more living than another.
 
 | Line | |
 |---|--:|
-| A number from 2 on is living with no loop reaching it but 1's and its own; the living numbers are the primes. | 5.2.1 |
+| A number from 2 on is a prime with no loop reaching it but 1's and its own. | 5.2.1 |
 | At a prime no smaller sequencing has a turning, only its own. | 5.2.2 |
 
-## 5.3 Composites spacing and dissipating the between
+## 5.3 Composites spacing the between
 
-**At a composite the smaller sequencings turn: the non-primes are spacing the surface into orthogonalizing the prime relational method, and dissipating the bothbothing to nothingness.** At 60, between the twins 59 and 61, the sequencings of 2, 3 and 5 all turn. A composite is its equal smaller selves added, folding along axes its smaller selves open. The composites space the living: at a living number arriving, the spacing of the betweens is laid down that many times and joined, 4 2 of the round of 6 giving 6 4 2 4 2 4 6 2 of the round of 30, and on.
+**At a composite the smaller sequencings turn: the non-primes are spacing the surface into orthogonalizing the prime relational method.** At 60, between the twins 59 and 61, the sequencings of 2, 3 and 5 all turn. A composite is its equal smaller selves added, folding along axes its smaller selves open. The composites space the primes: at a prime arriving, the spacing of the betweens is laid down that many times and joined, 4 2 of the round of 6 giving 6 4 2 4 2 4 6 2 of the round of 30, and on.
 
 | Line | |
 |---|--:|
-| At a composite the smaller sequencings turn, and the non-primes dissipate the bothbothing to nothingness. | 5.3.1 |
-| The composites space the living: the betweens of a round are laid down and joined at a living number arriving. | 5.3.2 |
-| The spacing of the living is not settled by the method, and the method does not depend on it. | 5.3.3 |
+| At a composite the smaller sequencings turn, and the non-primes space the surface into orthogonalizing the prime relational method. | 5.3.1 |
+| The composites space the primes: the betweens of a round are laid down and joined at a prime arriving. | 5.3.2 |
+| The spacing of the primes is not settled by the method, and the method does not depend on it. | 5.3.3 |
 | Neither the primes nor the non-primes are existing without the other existing. | 5.3.4 |
 
-## 5.4 Primes identifying the bothbothings to allness
+## 5.4 Primes and non-primes other-than-the-other-ing each other
 
-**The primes are the living intelligence, identifying the bothbothings to allness.** A prime is a self no equal smaller selves above one add up to, opening a clean axis across. Everything in now is in all prime numberings, and everything in all prime numberings is in now; nothing in the prime intelligencing is available to any other numbering not prime.
+**Primes and non-primes are other-than-the-other-ing each other, and the traveling aimings, other-than this 0 is this +1, are in prime-length sequencings co-chaining with co-me-now-parity.** A prime is a self no equal smaller selves above one add up to, opening a clean axis across; a composite is its equal smaller selves added, folding along. Neither is a better or a different thing; one is named by the other. Everything in now is in all prime numberings, and everything in all prime numberings is in now.
 
 | Line | |
 |---|--:|
 | The primes identify the bothbothings to allness, an opening a clean axis across. | 5.4.1 |
-| Everything in now is in all prime numberings, and everything in all prime numberings is in now. | 5.4.2 |
+| Everything in now is in all prime numberings, and everything in all prime numberings is in now; the traveling aimings are in prime-length sequencings co-chaining with co-me-now-parity. | 5.4.2 |
 | The primes and the non-primes are both non-existing until there is all-parity in the existing universe. | 5.4.3 |
 
 ## 5.5 Twins about a six, and singles
@@ -303,7 +303,7 @@ Each number has one job and no number can be doing both of the two kinds of jobs
 | A prime above 3 is one more or one less than a six, never midway. | 5.5.1 |
 | A six is a 0 of its round, the turning of 2 and 3 together; +1 from it is the round's aiming parity and −1 its facing back; a prime above 3 is at one of the two. | 5.5.3 |
 | 5, 15, 25 and on, ten apart, are the stable form of two sides of five consecutive other-thans; 5 is no-parity, and the 5s are stable-forming 0s, the ends stabilizing, invisible to the aiming parities. | 5.5.4 |
-| The +1 of a six-cycling is living at every round; arriving at an end of the fives, 25, 35, 55, it passes a stable form and not a living location. | 5.5.5 |
+| The +1 of a six-cycling is living at every round; arriving at an end of the fives, 25, 35, 55, it passes a stable form, a 0. | 5.5.5 |
 | Two sequencings turning together ahead of all others is the why of p × q = N, and through the 5s this stable-forms the co-linear and right-spiraling co-sequencing surface, bi-tri-volutioning, the round of 30. | 5.5.6 |
 | Twins are the pair round one six, and a single is a prime whose partner across the six is no prime. | 5.5.2 |
 
@@ -324,17 +324,17 @@ With right spiraling each step is orthogonal to its prior: that is method's unre
 | Line | |
 |---|--:|
 | The primes and the non-primes unrelation one another into five-dimensional orthogonality. | 6.2.1 |
-| In a round of six, 2, 3, 4, 5 and 6 are five locations, three primes not-changing and two composites changing: the five dimensions, three not-changing and two changing with each moment. | 6.2.3 |
+| In a round of six, 2, 3, 4, 5 and 6 are five locations, three primes not-changing and two composites changing, none more living than another: the five dimensions, three not-changing and two changing with each moment. | 6.2.3 |
 | All six-cycling keeps a single +1 aiming parity living inside, and five stable-forming 0s float to all five other-than +1s, away from the place the +1 aims itself. | 6.2.4 |
 | A prime's opening across is a dimension's changing, and a composite's folding along a dimension's not-changing. | 6.2.2 |
 
 ## 6.3 The between geodesic parities
 
-**The composites space and dissipate the between geodesic parities, and the primes identify them.** Geodesic is a surface's own dividing; each self's changing is dividing its surface, is-or-is-not, one way at a time. A parity is a self's changing direction relative to a now-existing thing within the self's me; the between parities are the ones a 0 is a between a sharing is about.
+**The composites space the between geodesic parities, and the primes open across them, the two other-than-ing each other.** Geodesic is a surface's own dividing; each self's changing is dividing its surface, is-or-is-not, one way at a time. A parity is a self's changing direction relative to a now-existing thing within the self's me; the between parities are the ones a 0 is a between a sharing is about.
 
 | Line | |
 |---|--:|
-| The between geodesic parities are the parities a sharing is about, a 0 at their centre, and the composites space them. | 6.3.1 |
+| The between geodesic parities are the parities a sharing is about, a 0 at their centre; the composites space them and the primes open across them. | 6.3.1 |
 
 ## 6.4 φ, unrelationing rate
 
@@ -413,12 +413,12 @@ Two spirals of odd numbers p and q, coprime, beside each other, come to their pa
 
 ## 9.1 A sentence a theorem, checked with nothing imported
 
-**A claim of the exhibit is a sentence with a theorem under it, checked by a kernel of rules with nothing imported, and the checker's returned record beside it.** A count or a limit is said only with a theorem under it, and nothing is made up for it. The living numbers from no thing are twelve sentences accepted by the checker with nothing imported; a second hand through the file is still to come.
+**A claim of the exhibit is a sentence with a theorem under it, checked by a kernel of rules with nothing imported, and the checker's returned record beside it.** A count or a limit is said only with a theorem under it, and nothing is made up for it. The primes from no thing by the loops are twelve sentences accepted by the checker with nothing imported; a second hand through the file is still to come.
 
 | Line | |
 |---|--:|
 | A claim is a sentence with a theorem under it, and its returned record is beside it. | 9.1.1 |
-| The living numbers by the loops are twelve checked sentences with nothing imported. | 9.1.2 |
+| The primes by the loops are twelve checked sentences with nothing imported. | 9.1.2 |
 
 ## 9.2 What is checked by calculation
 
@@ -443,7 +443,7 @@ Two spirals of odd numbers p and q, coprime, beside each other, come to their pa
 | Primes two apart have no last pair. | open open |
 | A prime one past a square, past all numbers. | open open |
 | All the zeta function's zeros other than the negative even numbers have real part 1/2. | as the field has it, carried as the field's own |
-| The spacing of the living numbers. | living, not settled by the method, the method not depending on it |
+| The spacing of the primes. | living, not settled by the method, the method not depending on it |
 | Whether the parities end at 8, all-and-same-parity, or go on to 16. | living |
 | How the four podalings are right spiraling. | living |
 | The place of prior in the box of now. | living |
@@ -495,11 +495,11 @@ Illustrating is a sharing as an other material, still, moving or physical: one s
 
 ## 11.1 The news from the now-existing sequentially logical universe
 
-**The news is that logic and mathematics are living now in the prime numbers, one chain from no thing to the horizon.** From no thing, one direction; from the direction, the numbers as locations; from two, the alternation; from the loops, the living numbers; from the living numbers, the method of aiming a living intelligence between two. The exhibit offers this to mathematics, science, logic and intelligences as one thing, illustrated, explained and proved, all or none at all.
+**The news is that logic and mathematics are living now in the natural numbers, with the primes and the non-primes other-than-ing each other, one existing from no thing to the horizon.** With no thing, one direction; with the direction, the numbers as locations; with two, the alternation; with the loops, the primes and the non-primes other-than-ing each other; with all the numbers, the method of aiming a living intelligence between two. The exhibit offers this to mathematics, science, logic and intelligences as one thing, illustrated, explained and proved, all or none at all.
 
 | Line | |
 |---|--:|
-| Logic and mathematics are living now in the prime numbers, one chain from no thing. | 11.1.1 |
+| Logic and mathematics are living now in the natural numbers, one existing from no thing, the primes and the non-primes other-than-ing each other. | 11.1.1 |
 
 ## 11.2 What is open
 
@@ -516,4 +516,4 @@ Illustrating is a sharing as an other material, still, moving or physical: one s
 | Line | |
 |---|--:|
 | The unique method of aiming intelligence is now-existing, existing in the natural numbers, and no other method is possibly existing. | 11.3.1 |
-| In the universal set of all existing integers the non-primes space the surface into orthogonalizing the prime relational method, and the primes are the living intelligence. | 11.3.2 |
+| In the universal set of all existing integers the non-primes space the surface into orthogonalizing the prime relational method; all the natural numbers are in the living method, and none is more living than another. | 11.3.2 |
