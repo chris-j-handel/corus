@@ -16,7 +16,7 @@ The transcript of the journey was read whole for this page. It ends at the first
 
 Sheet 1, the big picture.
 
-Picture: `sheets/rotation_axis_rings.png`. Sheet 1, the big picture: the device and its views.
+Picture: `sheets/rotation_axis_rings.png`. Sheet 1, the big picture: the device and its views. → lifted to Natural Intelligence, its gathering file beside 3.3, by v427captain; the project's Part SIX 6.1 and 6.2, by v428living-object.
 
 **Said**
 
@@ -28,17 +28,17 @@ Picture: `sheets/rotation_axis_rings.png`. Sheet 1, the big picture: the device 
 
 **Why it is featured**
 
-- It is the inception. Every other sheet is a take-off from it.
-- It holds only relations. Every link joins two places that are 37 or 43 apart in the numbering: 37 a single prime, 43 a twin. No two 37s meet. Each 37 meets a blue 43 at one end and an orange 43 at the other.
-- Its places make one chain. 37 and 43 give 80, and 43 and 80 give 123.
-- Each plane reads by direction: odd straight up, even to the right, the threes 3, 13 and 23 up and right, and the endings 7, 17 and 27 in the opening.
+- ~~It is the inception. Every other sheet is a take-off from it.~~
+- ~~It holds only relations. Every link joins two places that are 37 or 43 apart in the numbering: 37 a single prime, 43 a twin. No two 37s meet. Each 37 meets a blue 43 at one end and an orange 43 at the other.~~
+- ~~Its places make one chain. 37 and 43 give 80, and 43 and 80 give 123.~~
+- ~~Each plane reads by direction: odd straight up, even to the right, the threes 3, 13 and 23 up and right, and the endings 7, 17 and 27 in the opening.~~
 
 **Corrected on the way**
 
-- Only the outer ring has no lower half, since there is one prior only.
-- The outer circles are endings, so 27 stands at 123 and not 29.
-- The three colours of link land a third of a round apart on every disc.
-- The hole is one tube through the whole length.
+- ~~Only the outer ring has no lower half, since there is one prior only.~~
+- ~~The outer circles are endings, so 27 stands at 123 and not 29.~~
+- ~~The three colours of link land a third of a round apart on every disc.~~
+- ~~The hole is one tube through the whole length.~~
 
 ---
 
