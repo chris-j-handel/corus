@@ -24,7 +24,7 @@ The sieve is sieved: a nugget resolved once (stage 3) is resolved again (stage 4
 
 ## The continuing-choice — the rule that keeps the carry manageable
 
-At every body of ore, and at every stage, one judgment: **have we gathered enough here that continuing is less valuable than moving on?** While continuing to gather here is worth more than exploring or gathering elsewhere, continue. When it is worth less, stop, leave the rest behind, and move on. This single choice is what makes the method "enough, not all" — it is where we consciously lose some, on purpose, to keep going.
+~~At every body of ore, and at every stage, one judgment: **have we gathered enough here that continuing is less valuable than moving on?** While continuing to gather here is worth more than exploring or gathering elsewhere, continue. When it is worth less, stop, leave the rest behind, and move on. This single choice is what makes the method "enough, not all" — it is where we consciously lose some, on purpose, to keep going.~~ → lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same value beside the Geodesic Improving Method's 2.9, by v431 help captain.
 
 ## Incohering — go forward; the surface brings it back
 
