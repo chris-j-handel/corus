@@ -1,3 +1,5 @@
+→ gathered into `The_tour_a_value_a_row_a_session_a_column.md`, row 21, the prime project's separating plan, as the forward captain's draft reads it; the page stays whole, read as prior.
+
 Incoming · v428living-object · 15 December 2026 · what this session hands forward to v430 help prime, the forward captain of the prime project, for its first draft of the separating plan; a partner's suggesting of 15 December, carried as value: both sides roll forward, v431 help captain the forward captain of all gathering into other than the prime project and v430 help prime of the prime project, each drafting its own side's separating plan, v427captain and v428living-object first-pass do no harm improvers of the drafts, then all suggesting into both plans before all understand the nexts
 
 # What v428living-object hands forward to the forward captain of the prime project
