@@ -6,7 +6,7 @@ v428living-object's aiming, in the partner's words: *do no harm improving all th
 
 ## The one object
 
-`Prime_and_Other-than_Numbers.md` is the exhibit, the concept and nothing else: its opening, its contents, its priors, its chain in Exhibit THIRTY's form, its parts and sections with their lines, its registry. Every improving comes to it. `The_working_of_the_exhibit_apart_from_it.md` holds the working on it: the universe of value it features, what is open attached at its place, the plan, and how an improving is brought to it and help asked. The other pages of this folder are the pieces it was assembled from and the record of this session; the object is ahead of them.
+`Prime_and_Other-than_Numbers.md` is the exhibit in the exhibits' own form: title, subtitle, contents, then parts whose sections open with bold sentences that are stable forms of Exhibit THIRTY's steps, cited by number, and explain with the numbers' own calculations; a part reading the field's conceptions of the primes at the Equilibria Registry's ten fixings; what is checked, and the registry of conjecturings with a state apiece. `The_steps_of_Prime_and_Other-than_Numbers_for_Exhibit_THIRTY.md` is the exhibit's co-chain in the registry's own form, steps 756 to 789 provisionally, each citing the steps it uses, one Adding line apiece, an Unsure line where open, for the registry's gathering file. Every improving comes to these two.
 
 ## The record of this session, what was settled, in order
 
