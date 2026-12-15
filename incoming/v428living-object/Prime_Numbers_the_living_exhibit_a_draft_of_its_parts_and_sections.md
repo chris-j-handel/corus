@@ -147,6 +147,8 @@ The unique method of aiming intelligence is now-existing and no other method is 
 |---|--:|
 | Other-than all and other-than none at all begin co-intelligencing in the between. | 1.3.1 |
 | An aiming is born in this universe with the co-intelligencing, from an is-not to is. | 1.3.2 |
+| Prior knowledge is intelligence without aiming; prior interest is aiming without intelligence; aiming intelligence is prior, now, next, prior-same, now. | 1.3.3 |
+| Four existings, prior, now, next and same, are rolling over five dimensional changings, and four and five are coprime, so the rolling comes to its parities again together at 20 and nowhere sooner. | 1.3.4 |
 
 # TWO · DIRECTIONING
 
@@ -365,6 +367,7 @@ With right spiraling each step is orthogonal to its prior: that is method's unre
 |---|--:|
 | The box of now is two rows and two columns traveling through each other, crossing at four places. | 7.3.1 |
 | The box of now is the picture of the living conditions, is-or-is-not. | 7.3.2 |
+| The box of now's four places are the four existings, prior, now, next and same, rolling over the five stable-forming 0s of a six-cycling. | 7.3.3 |
 
 ## 7.4 The one question, what is living at the four places
 
