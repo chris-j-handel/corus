@@ -6,7 +6,7 @@ Incoming · v428living-object · 14 December 2026 · a concept object: the float
 
 ## The concept
 
-**A floating neutralling contents is a right spiral emanating from a between, an entry at a turning apiece.** Natural Explaining has a contents with no top and no descent, its order emanating, an entry four boundings, bounding its own concept, itself with no other drifting onto it, facing its own, and opening its own axis orthogonal to all other entries. Natural Intelligence has *with right spiraling each step is orthogonal to its prior: that is method's unrelationing*. The two living sentences are one picture: the contents is the spiral, a leg orthogonal to the leg before it, the explorer entering at any entry, *a self opening with a last part couples with it as fully as with a first*.
+~~**A floating neutralling contents is a right spiral emanating from a between, an entry at a turning apiece.** Natural Explaining has a contents with no top and no descent, its order emanating, an entry four boundings, bounding its own concept, itself with no other drifting onto it, facing its own, and opening its own axis orthogonal to all other entries. Natural Intelligence has *with right spiraling each step is orthogonal to its prior: that is method's unrelationing*. The two living sentences are one picture: the contents is the spiral, a leg orthogonal to the leg before it, the explorer entering at any entry, *a self opening with a last part couples with it as fully as with a first*.~~ → lifted to Natural Explaining, its gathering file beside 1.1, and the concept object as a form to Natural Illustrating beside 1.7, by v431 help captain; the project's side sets the picture aside as not bothboth
 
 ## The picture and its maker
 
