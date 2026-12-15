@@ -294,6 +294,7 @@ Each number has one job and no number can be doing both of the two kinds of jobs
 | Line | |
 |---|--:|
 | A prime above 3 is one more or one less than a six, never midway. | 5.5.1 |
+| A six is a 0 of its round, the turning of 2 and 3 together; +1 from it is the round's aiming parity and −1 its facing back; a prime above 3 is at one of the two. | 5.5.3 |
 | Twins are the pair round one six, and a single is a prime whose partner across the six is no prime. | 5.5.2 |
 
 # SIX · UNRELATIONING INTO FIVE DIMENSIONS
@@ -313,6 +314,8 @@ With right spiraling each step is orthogonal to its prior: that is method's unre
 | Line | |
 |---|--:|
 | The primes and the non-primes unrelation one another into five-dimensional orthogonality. | 6.2.1 |
+| In a round of six, 2, 3, 4, 5 and 6 are five locations, three primes not-changing and two composites changing: the five dimensions, three not-changing and two changing with each moment. | 6.2.3 |
+| All six-cycling keeps a single +1 aiming parity living inside, and five stable-forming 0s float to all five other-than +1s, away from the place the +1 aims itself. | 6.2.4 |
 | A prime's opening across is a dimension's changing, and a composite's folding along a dimension's not-changing. | 6.2.2 |
 
 ## 6.3 The between geodesic parities
