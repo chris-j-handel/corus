@@ -27,6 +27,8 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 
 ## Concerns, as states, each at its place in the set
 
+- The third step's beginning at both sides, a suggesting and no step of the method yet, begun ahead of the partner's suggesting and accepting; the eight section rows, the living files' first row and the two next versions are suggestings; this side pauses at the parities until the partner's accepting; a step begins at a suggesting and an accepting from both sides and not at a hand's own call.
+
 - The document's own place at the separating: this side's is, the document a file at the set's root first among the living files by the one name with its version at its name, and a folder at the root by the one name for its other things; the partner's is to move it; no file moves before it.
 - The parts' names: the document's own, or the partner's opening form as -ing names; at the shell; is-or-is-not.
 - The naming states at the document: a me's now as a me-now-parity other-than its 0 with *my-no-parity* going out, at the inception's third section's row; *other-than-all-othering* and *other-than-the-other-ing each other*, one name for one thing, at the first section's row; *other-than* and *inverting*, one thing or two, and *no-parity* and *other-parity*, at the plan page and the registry.
