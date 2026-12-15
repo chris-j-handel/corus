@@ -11,9 +11,9 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 ## No gathered mark at 0 rows
 
 ## The gathering files that moved today
-- gathering-value/Natural_Intelligence.md: 2298 lines added
+- gathering-value/Natural_Intelligence.md: 2295 lines added
 - gathering-value/Natural_Physics.md: 934 lines added
-- gathering-value/Natural_Naming.md: 814 lines added
+- gathering-value/Natural_Naming.md: 815 lines added
 - gathering-value/Hard_Problem_Registry.md: 809 lines added
 - gathering-value/Natural_Chemistry.md: 648 lines added
 - gathering-value/Resolving_the_Hard_Problem_Registry.md: 629 lines added
@@ -21,9 +21,9 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 - gathering-value/Natural_Biology.md: 600 lines added
 - gathering-value/Geodesic_Improving_Method.md: 515 lines added
 - gathering-value/Me.md: 455 lines added
-- gathering-value/Prime_and_Other-than_Numbers.md: 370 lines added
+- gathering-value/Prime_and_Other-than_Numbers.md: 405 lines added
 - gathering-value/Natural_Philosophy.md: 262 lines added
-- gathering-value/Natural_Resolver.md: 254 lines added
+- gathering-value/Natural_Resolver.md: 255 lines added
 - gathering-value/Natural_Networking.md: 245 lines added
 - gathering-value/Natural_Numbers.md: 229 lines added
 - gathering-value/Natural_Intelligence_Corus.md: 225 lines added
@@ -31,8 +31,8 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 - gathering-value/Natural_Engineering.md: 214 lines added
 - gathering-value/Living_Ghost_Registry.md: 211 lines added
 - gathering-value/Natural_Explaining.md: 208 lines added
+- gathering-value/Natural_Illustrating.md: 199 lines added
 - gathering-value/Natural_Mathematics.md: 199 lines added
-- gathering-value/Natural_Illustrating.md: 198 lines added
 - gathering-value/Natural_Medicine.md: 191 lines added
 - gathering-value/Living_File_Registry.md: 179 lines added
 - gathering-value/Natural_Exploring.md: 163 lines added
@@ -44,7 +44,7 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 - gathering-value/Natural_Human_Society.md: 109 lines added
 - gathering-value/Natural_Transmissioning.md: 98 lines added
 - gathering-value/Resolving_Hard_Problems.md: 95 lines added
-- gathering-value/Natural_Destinies.md: 72 lines added
+- gathering-value/Natural_Destinies.md: 65 lines added
 - gathering-value/Natural_Health.md: 65 lines added
 - gathering-value/Natural_Values.md: 53 lines added
 
