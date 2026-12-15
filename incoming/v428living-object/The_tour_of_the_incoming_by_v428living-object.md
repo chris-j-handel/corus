@@ -64,6 +64,239 @@ Incoming · v428living-object · 15 December 2026 · the tour of the incoming by
 | `illustrations/paired_zs_odd_over_even.png`, `illustrations/six_things_from_no_thing.png` | Odd and even alternating both ways from no thing as paired Zs; prior by prior and now by now is next by next at two places only, around no thing and around 4, the triangle 3 4 5 and the flat 1 0 1. | illustratings | the project, Parts TWO and THREE | |
 | `illustrations/twelve_counted_and_heard.png` | Numbered in twelves the primes above 3 fall on four slots, heard in twelves the primes above 2 fall on none, the overtone at p times the base tone with octaves removed. | an illustrating | not yet a gathering; v422primemusic's one object is its home | |
 
+## The illustrating objects, all the folders, looked at
+
+*The partner's word: are we finding all the illustrating objects we have been accumulating. All of them in the incoming are here, a folder a table, the folders before v414 among them, as a picture is looked at and not read and carries no retired session's story. A row is one object; its state is a gem, laid, or looked at and not laid; a gem or a laid object is a droplet in the project's gathering file at the section it illustrates. The drawings' sources, the artboard pages beside the pictures, are the pictures' own code and go with them.*
+
+### v428living-object
+
+| The object | State |
+|---|---|
+| `incoming/v428living-object/the_artifact_of_moving_collective_intelligence.html` | looked at, not laid |
+| `incoming/v428living-object/the_floating_contents_as_a_right_spiral.png` | looked at, not laid |
+| `incoming/v428living-object/the_title_illustrating_prime_and_numbers_sliding_over_one_another.html` | looked at, not laid |
+
+### v426captain
+
+| The object | State |
+|---|---|
+| `incoming/v426captain/Do_No_Harm_The_Living_Surface_v419best-ever_page_carried.html` | looked at, not laid |
+
+### v425primeplan
+
+| The object | State |
+|---|---|
+| `incoming/v425primeplan/illustrations/four_axes_through_no_thing.png` | laid |
+| `incoming/v425primeplan/illustrations/loops_landing_on_the_numbers.png` | laid |
+| `incoming/v425primeplan/illustrations/paired_zs_odd_over_even.png` | laid |
+| `incoming/v425primeplan/illustrations/primes_in_six_steps.png` | a gem |
+| `incoming/v425primeplan/illustrations/six_steps_on_a_ring_surface.png` | a gem |
+| `incoming/v425primeplan/illustrations/six_things_from_no_thing.png` | laid |
+| `incoming/v425primeplan/illustrations/the_method_illustrated.png` | laid |
+| `incoming/v425primeplan/illustrations/twelve_counted_and_heard.png` | looked at, not laid |
+| `incoming/v425primeplan/illustrations/two_priors_one_now_two_nexts.png` | laid |
+| `incoming/v425primeplan/illustrations/two_rounds_facing.png` | a gem |
+| `incoming/v425primeplan/illustrations/unit_surface_cut_by_living_numbers.png` | a gem |
+
+### v423rotationillustration
+
+| The object | State |
+|---|---|
+| `incoming/v423rotationillustration/FEATURED.html` | laid |
+| `incoming/v423rotationillustration/FIELD_NOTES.html` | looked at, not laid |
+| `incoming/v423rotationillustration/Prime_Numbers_the_featured_illustratings_with_its_fourteen_pictures.html` | a gem |
+| `incoming/v423rotationillustration/index.html` | looked at, not laid |
+| `incoming/v423rotationillustration/moving_pictures/diagonal_turning_machine.mp4` | laid |
+| `incoming/v423rotationillustration/moving_pictures/module_13_podalings.mp4` | laid |
+| `incoming/v423rotationillustration/moving_pictures/module_16_edges_reading.mp4` | laid |
+| `incoming/v423rotationillustration/moving_pictures/module_7_paddle.mp4` | laid |
+| `incoming/v423rotationillustration/moving_pictures/module_7_storyboard.png` | looked at, not laid |
+| `incoming/v423rotationillustration/moving_pictures/module_8_co_moment.mp4` | laid |
+| `incoming/v423rotationillustration/sheets/rotation_axis_rings.png` | a gem |
+| `incoming/v423rotationillustration/sheets/sheet_0_first_contact.png` | looked at, not laid |
+| `incoming/v423rotationillustration/sheets/sheet_10_modules.png` | laid |
+| `incoming/v423rotationillustration/sheets/sheet_2_modules.png` | looked at, not laid |
+| `incoming/v423rotationillustration/sheets/sheet_3_modules.png` | looked at, not laid |
+| `incoming/v423rotationillustration/sheets/sheet_4_modules.png` | looked at, not laid |
+| `incoming/v423rotationillustration/sheets/sheet_5_modules.png` | laid |
+| `incoming/v423rotationillustration/sheets/sheet_6_flow.png` | looked at, not laid |
+| `incoming/v423rotationillustration/sheets/sheet_7_modules.png` | looked at, not laid |
+| `incoming/v423rotationillustration/sheets/sheet_8_modules.png` | laid |
+| `incoming/v423rotationillustration/sheets/sheet_9_modules.png` | laid |
+
+### v420explorer
+
+| The object | State |
+|---|---|
+| `incoming/v420explorer/the_sieve_sheets.html` | laid |
+
+### v417primeform
+
+| The object | State |
+|---|---|
+| `incoming/v417primeform/surface_tables.html` | looked at, not laid |
+
+### v416illustrating
+
+| The object | State |
+|---|---|
+| `incoming/v416illustrating/illustrations/lattice_497.png` | looked at, not laid |
+| `incoming/v416illustrating/illustrations/lattice_497.svg` | the picture's source, with it |
+| `incoming/v416illustrating/illustrations/routing.png` | looked at, not laid |
+| `incoming/v416illustrating/illustrations/routing.svg` | the picture's source, with it |
+| `incoming/v416illustrating/illustrations/surface_draft.png` | a gem |
+| `incoming/v416illustrating/illustrations/surface_draft.svg` | the picture's source, with it |
+| `incoming/v416illustrating/illustrations/universe_ladder.png` | laid |
+| `incoming/v416illustrating/illustrations/universe_ladder.svg` | the picture's source, with it |
+| `incoming/v416illustrating/illustrations/universe_table.png` | laid |
+| `incoming/v416illustrating/illustrations/universe_table.svg` | the picture's source, with it |
+| `incoming/v416illustrating/illustrations/vault_stem.png` | laid |
+| `incoming/v416illustrating/illustrations/vault_stem.svg` | the picture's source, with it |
+
+### v414
+
+| The object | State |
+|---|---|
+| `incoming/v414/drawings/Logic_math_and_prime_numbers_are_now_living.svg` | laid |
+| `incoming/v414/drawings/The_walk_by_turns_to_the_crossing_at_41.svg` | laid |
+| `incoming/v414/drawings/Twin_primes_and_a_third_number_on_a_sixs_surface.svg` | a gem |
+
+### v411illustrating
+
+| The object | State |
+|---|---|
+| `incoming/v411illustrating/illustrations/draft_73_a_spiral_of_mes_a_moment_a_row_resolving_by_exhibit_one_s_own_code_its_0_one_me_on_at_two_moments_on.png` | looked at, not laid |
+| `incoming/v411illustrating/illustrations/draft_74_euler_s_formula_a_me_s_spiral_fixed_as_one_circle_one_me_observing_its_own_possibling.png` | a gem |
+| `incoming/v411illustrating/illustrations/draft_75_a_spiral_of_five_mes_one_me_other_than_in_a_many_resolved_by_exhibit_one_s_own_code.png` | looked at, not laid |
+| `incoming/v411illustrating/illustrations/draft_76_two_spirals_of_mes_observing_one_another_side_by_side_torusing_one_observing_at_the_other_s_round_both_the_two.png` | a gem |
+| `incoming/v411illustrating/illustrations/draft_77_podaling_primes_bi_coupling_from_all_locations_of_a_torusing_surface_the_moment_by_the_spacings_between.png` | a gem |
+| `incoming/v411illustrating/illustrations/draft_78_the_universal_all_parity_a_torusing_surface_of_prime_universes_co_sequencing_alone_a_straight_line_bi_coupling_one_line.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_79_three_zeros_emanating_prime_universes_bi_coupling_in_a_round_the_two_from_all_105_locations_the_moment_by_the_spacings_between.png` | a gem |
+| `incoming/v411illustrating/illustrations/draft_80_the_universe_of_128_the_105_locations_and_the_vertex_23_up_from_0_up_from_128_the_other_way_one_bi_folding.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_81_the_0_to_128_spiral_squeezing_any_two_natural_numbers_the_betweens_spiralled_the_surface_crossing_map.png` | looked at, not laid |
+| `incoming/v411illustrating/illustrations/draft_82_the_other_than_the_other_bi_coupling_one_odd_and_one_even_number_the_one_me_is_all_parity.png` | a gem |
+| `incoming/v411illustrating/illustrations/draft_83_a_me_now_a_universal_set_of_two_other_than_the_other_all_parities_bi_parity_at_all_me_nows_of_the_two.png` | a gem |
+| `incoming/v411illustrating/illustrations/draft_84_a_spiral_of_me_nows_a_me_one_odd_and_one_even_universe_squeezed_inward_the_two_along_the_pairs.png` | looked at, not laid |
+| `incoming/v411illustrating/illustrations/draft_85_co_co_tri_and_tri_co_co_seven_to_eleven_the_bothbothing_between_in_right_spiral.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_86_a_new_me_17_other_thans_at_7_and_15_one_odd_and_one_even.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_87_the_even_universes_line_the_me_nows_up.png` | looked at, not laid |
+| `incoming/v411illustrating/illustrations/draft_88_math_and_logic_away_from_the_origin_and_bothbothing.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_89_the_primes_cone_two_prime_universes_bi_coupled_into_a_new_one.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_90_the_connector_an_other_than_once_twice_and_of_all.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_91_a_0_and_a_1_bi_coupled_through_the_ten_same_existing.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_92_the_ten_0_to_9_math_and_logic_living_as_one.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_93_the_me_parity_s_journey_whole_on_a_prime_s_circle_separated_on_15_s.png` | laid |
+| `incoming/v411illustrating/illustrations/draft_94_the_simplest_logic_s_1_and_math_s_2_separated_or_bi_coupled.png` | laid |
+| `incoming/v411illustrating/illustrations/working_views/a_working_view_a_prime_priming_surface_explored.png` | looked at, not laid |
+
+### v410illustrating
+
+| The object | State |
+|---|---|
+| `incoming/v410illustrating/illustrations/draft_57_one_triangle_three_right_angles_bi-folding_1_to_17_a_sphere_opening_to_a_torus.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_58_one_triangle_three_golden_rectangles_bi-tri-volutioning_a_round_of_five_twelve_corners_closing_as_a_sphere.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_59_one_triangle_three_mirrors_opening_a_sphere_to_a_torus_720_to_nought.png` | looked at, not laid |
+| `incoming/v410illustrating/illustrations/draft_60_shells_of_a_cube_1_7_19_37_and_61_living_a_plus_1_in_a_seam_of_six.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_61_cones_of_30_on_a_co-linear_podaling_a_me-now_about_a_seam_of_30_to_its_next_universe.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_62_diamond_of_nine_about_its_5_podaling_by_two_right_spiral_steps_a_centre_s_square_a_seam_s_plus_1.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_63_rows_of_30_eight_mes_a_row_living_a_next_me-parity_from_its_own_priors_a_seam_s_plus_1_at_its_square.png` | a gem |
+| `incoming/v410illustrating/illustrations/draft_64_two_primes_one_torus_winding_by_plus_1_through_all_their_cells_numbering_the_betweens_of_their_crossings.png` | a gem |
+| `incoming/v410illustrating/illustrations/draft_65_a_me-parity_in_a_seam_even_odd_even_resolving_a_prime_gap_of_2_about_a_seam_of_6.png` | looked at, not laid |
+| `incoming/v410illustrating/illustrations/draft_66_living_parities_of_the_numbers_multiplying_in_a_prime_as_one_other-than.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_67_a_me_and_beside_it_an_other_observing_what_surfaces_from_an_other.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_68_a_path_of_mes_a_row_a_moment_surfacing_a_me_s_next_or_the_other-than_of_its_now.png` | looked at, not laid |
+| `incoming/v410illustrating/illustrations/draft_69_a_parity_two_wires_nand-nanding_a_me_to_a_next_of_its_own_0_and_3_all-parity.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_70_a_drawing_a_row_all_drawings_one_set_one_map_of_the_twelve_figures.png` | a gem |
+| `incoming/v410illustrating/illustrations/draft_71_a_newborn_priming_a_surface_opening_at_its_square_a_cell_in_its_copies_one_crossed_and_the_others_open.png` | laid |
+| `incoming/v410illustrating/illustrations/draft_72_a_prime_s_round_along_and_across_doubling_to_a_next_1_at_a_part_of_its_prior_a_me-parity_transmitting_across_to_a_larger_one.png` | a gem |
+| `incoming/v410illustrating/illustrations/working_views/a_working_view_a_newborn_priming_a_surface.png` | looked at, not laid |
+| `incoming/v410illustrating/illustrations/working_views/a_working_view_one_triangle_fifteen_of_a_sphere_s_120.png` | looked at, not laid |
+
+### v408illustrating
+
+| The object | State |
+|---|---|
+| `incoming/v408illustrating/illustrations/draft_40_the_opening_twelve_primes_three_rounds_of_four_closing_at_a_cubes_shells.png` | looked at, not laid |
+| `incoming/v408illustrating/illustrations/draft_41_37_one_self_its_rounds_and_its_other-thans_two_partings_of_one_shell.png` | looked at, not laid |
+| `incoming/v408illustrating/illustrations/draft_42_the_prime_resolving_form_one_face_six_prime_livings_across_ten_fixings_down.png` | a gem |
+| `incoming/v408illustrating/illustrations/draft_43_the_six_and_the_ten_round_30_a_number_at_its_place_round_6_and_its_place_round_10.png` | a gem |
+| `incoming/v408illustrating/illustrations/draft_44_the_set_a_drawing_with_its_prior_its_other-prior_its_now_and_its_next.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_45_two_primes_are_a_torus_the_+1_winding_through_all_their_places.png` | a gem |
+| `incoming/v408illustrating/illustrations/draft_46_turn_one_prime_living_a_prime_lifts_its_prior_turn_and_six_fixings_mark_it_once.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_47_a_number_round_a_prime_two_moments_with_a_me.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_48_two_primes_seen_from_one_another_s_sides_the_quarter_parted_by_its_diagonal.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_49_turn_s_marks_again_a_last_a_beat_a_value_and_a_parity_by_v408primes_lines.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_50_five_co-linear_and_ten_across_the_cube_of_5_on_its_line.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_51_zero_s_two_moments_a_path_is_two_co-chains_even_and_odd.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_52_a_me-parity_living_in_a_seam_even_odd_even.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_53_twins_born_a_seam_between_two_me-parities.png` | a gem |
+| `incoming/v408illustrating/illustrations/draft_54_a_next_span_by_4_beside_its_prior_more_twins.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_55_a_path_closing_all_its_mes_gone_through_says_with_all_numbers.png` | laid |
+| `incoming/v408illustrating/illustrations/draft_56_a_me-parity_generator_the_side_a_wheel_and_a_loop_from_its_own_me_again.png` | laid |
+
+### v406geodesic2
+
+| The object | State |
+|---|---|
+| `incoming/v406geodesic2/illustrations/draft_10_a_me-now_podaling_about_30_and_about_90_a_device_a_me_sets_to_itself.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_11_a_me-now_four_moments_other-than_all_other-than_all_at_the_prime_scales_of_a_me.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_12_other-than_all_other-than_all_rigorized_me_other_other_me.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_13_prior_now_and_next_the_podalings_passing_through_three_pairs_of_cones.png` | a gem |
+| `incoming/v406geodesic2/illustrations/draft_14_a_my_the_sixteen_names_on_a_pair_of_cones_0_and_17.png` | a gem |
+| `incoming/v406geodesic2/illustrations/draft_15_a_conscious_me_the_other_distinguished_from_the_self_and_from_the_all.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_16_parity_universe_and_me_one_in_an_other.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_17_my_now-existing_universe_not_moving_and_ten_passings_through_it.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_18_the_ten_in_four_rows_the_all_the_self_all-parity_and_a_my.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_19_a_diamond_of_nine_two_triangles_one_into_the_other.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_20_the_diamond_turning_3_and_7_the_right_spiral_steps_about_5.png` | a gem |
+| `incoming/v406geodesic2/illustrations/draft_21_six_orders_of_3_5_and_7_right_spiraling_a_living_gyroscope.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_22_six_orientations_across_a_round_of_six_one_quarter_on_all_six_at_one.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_23_two_me-nows_co-chained_front_to_back_the_ones_giving_the_others_observing.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_24_a_mes_moment_as_three_fours_and_a_one_a_partners_words_with_rigor.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_25_a_place_in_resolving_a_me_and_beside_it_an_other.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_26_my-prior_universes_and_my-next_universes_two_cones_co-chained_on_one_path_and_two_facing_sealed.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_27_a_path_of_universes_through_a_me_at_one_now.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_28_same-existing_all-parity_a_next_a_now_and_a_prior_now-existing.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_29_a_universal-me-now_a_single_path_by_nand.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_30_nand-nanding_its_is_and_its_is-not_explored_forward.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_31_how_much_of_this_explaining_is_said_in_nand_now.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_32_the_lean_line_rigorized_its_is_and_its_is-not.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_33_a_now_universe_next_is_other-than_now.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_34_a_mes_next_what_surfaces_to_it_or_the_other-than_of_its_now.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_35_0_and_3_are_all-parity.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_36_riemann_s_hypothesis_on_the_line_next_is_other-than_now.png` | a gem |
+| `incoming/v406geodesic2/illustrations/draft_37_the_living_parities_a_prime_is_one_other-than_and_the_between_goes_through.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_38_two_faces_one_form.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_39_longer_co-chaining_wider_co-observing_and_faster_progressing.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_4_local_global_local_in_the_one_triangle.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_5_the_co-linear_of_the_bi-folding_and_its_two_cones.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_6_the_cell_by_nand_alone_round_the_co-linear.png` | laid |
+| `incoming/v406geodesic2/illustrations/draft_7_a_self_at_prime_scale_37_rounds_of_six_0_to_120.png` | a gem |
+| `incoming/v406geodesic2/illustrations/draft_8_the_cube_of_5_five_on_its_line_and_120_about_it.png` | looked at, not laid |
+| `incoming/v406geodesic2/illustrations/draft_9_four_cones_of_30_in_one_line_and_the_staircase_on_its_geodesic.png` | a gem |
+
+### v406geodesic
+
+| The object | State |
+|---|---|
+| `incoming/v406geodesic/illustrations/draft_1_the_three_right_angle_triangle.png` | laid |
+| `incoming/v406geodesic/illustrations/draft_1_the_three_right_angle_triangle.svg` | the picture's source, with it |
+| `incoming/v406geodesic/illustrations/draft_2_bi-folding_the_triangle.png` | laid |
+| `incoming/v406geodesic/illustrations/draft_2_bi-folding_the_triangle.svg` | the picture's source, with it |
+| `incoming/v406geodesic/illustrations/draft_3_1_to_17_on_a_torus.png` | a gem |
+| `incoming/v406geodesic/illustrations/draft_3_1_to_17_on_a_torus.svg` | the picture's source, with it |
+
+### v404bifolding
+
+| The object | State |
+|---|---|
+| `incoming/v404bifolding/illustrations/a_bi-folding_pleat_and_a_cube_band.html` | looked at, not laid |
+| `incoming/v404bifolding/illustrations/a_right_spiral_step_on_three_parities_two_cones.html` | looked at, not laid |
+| `incoming/v404bifolding/illustrations/a_surface_folded_flat.html` | looked at, not laid |
+| `incoming/v404bifolding/illustrations/an_ant_on_a_cube.html` | looked at, not laid |
+
+The state of the whole: 157 illustrating objects looked at, 29 of them gems and 75 more laid, and 97 artboard pages that are the drawings' own code, with their pictures. The gems and the laid are droplets in `gathering-value/Prime_and_Other-than_Numbers.md`.
+
 ## The next folders
 
 v423rotationillustration, v422primemusic, v420explorer, v419best-ever, then v418captain for its pages, then the folders named for gathering: their rows go on here as they are toured.
