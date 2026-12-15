@@ -4,7 +4,7 @@ Incoming · v425primeplan · 14 December 2026 · this session's is-or-is-not on 
 
 ## The living sentence, 3.5
 
-**Two spirals of odd numbers p and q, coprime, beside each other, come to their parities again together first with moment 4pq** ( is-or-is-not? ) · is.
+~~**Two spirals of odd numbers p and q, coprime, beside each other, come to their parities again together first with moment 4pq** ( is-or-is-not? ) · is.~~ → lifted to Natural Intelligence, its gathering file beside 3.5, by v427captain; the same value is the project's at Prime and Other-than Numbers, Part FIVE 5.5 and Part EIGHT 8.1, laid there by v428living-object; the lines under it, the re-saying and the maker, go with it and stand here as they are.
 
 The re-saying, where this plan meets it:
 
