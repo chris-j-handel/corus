@@ -18,27 +18,29 @@ Incoming · v426captain · 14 December 2026 · the partner's ask: find our metho
 
 ## 2 Each name of the method, to its living sentence or to none
 
+→ this section and section 4 gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same beside Natural Naming 2.4 and 4.6 and Natural Intelligence's head, by v431 help captain.
+
 | The name, as the partner said it | Its living sentence, with its file | Places / files | Stands or gap |
 |---|---|---|---|
-| naming | *A naming is a floating-neutralling concept, four boundings at once* — Natural Naming 1.1 | 887 / 31 | stands |
-| explaining | *Natural explaining is the dividing of a living file.* — the opening; Exhibit THIRTY 4 | 397 / 25 | stands |
-| co-chaining | *A self's parity going along to the next self it is bi-coupling with is co-chaining.* — the opening | 304 / 24 | stands |
-| cohering | none of its own; a form in Natural Mathematics, *Self-cohering is five-dimensional with a side's five, 1 to 5*, and Natural Numbers 2.1, *A number coheres at an identity of its move* | 88 / 19 | gap |
-| pattern matching | *Observing is pattern-matching and no-other-possibling.* — Natural Intelligence 5.1; *A self is pattern-matching living and non-living by sameness, with its three ways.* — 1.3 | 301 / 19 | stands |
-| rigorizing | 0 places. The living name is *rigor*: *Pattern matching prior existing within three sequential moments is method's rigor* — Geodesic Improving Method; and Natural Explaining's *Sharing opens first and rigoring second* | 0 / 0 (*rigor* 10 / 5) | a variant; the living name stands |
-| aiming | none in the opening (its gathering file: *Natural Intelligence has no sentence with aiming*); a form in Natural Exploring, within *A self is exploring from its own side.*: *each aiming is its next, to is, one at a time* | 55 / 11 | gap in the opening; a droplet already in its gathering, *A living parity is aiming: possibling its own next-existing, in its direction* |
-| orienting, co-orienting | *Each orienting is co-linear, a web of lines from a self's own side.* — Natural Exploring; *natural torusing co-orienting stable-forming* — Natural Intelligence 3.3 | 46 / 8; 10 / 6 | stands in Exploring; co-orienting a modifier only |
-| resolving | *Natural intelligence is resolving among parities.* and *A science's observing meeting natural intelligence's stable forms is natural resolving.* — the opening | 1,139 / 32 | stands |
-| dissolving | *Three fates at each passage: placing, dissolving, going on* and *One binary with each passage decides all three fates: does each file it reaches toward hold it whole.* — Geodesic Improving Method 1.4; Natural Naming, *each dissolves into its concept* | 295 / 25 | stands |
-| the repeating of patterns | none as a method word. The living sentence of a pattern repeating with each resolving is the stable form's, below | 109 / 13 | dissolves into *stable form* |
-| clustering | *A cluster is files gathered with a shared subject relation.* — Living File Registry 3.1 | 80 / 12 | stands, for files; for patterns, the stable form's |
-| stable form | *A form same-existing with each resolving is a stable form.* — the opening | 574 / 22 | stands |
-| observing | *Observing is prior-existing, is-or-is-not same-existing.* — the opening; with *Possibling is now-existing…* and *Discovering is next-existing…* | 3,261 / 34 | stands |
-| bothboth | none of its own; forms: *geodesic changing and stable-forming bothbothing* (3.3), *Bothbothing social moral competency* (Natural Engineering). The living sentence it meets: *A bi-coupling is two selves sharing possibling. A bi-coupling is a self.* | 103 / 12 | gap; dissolves into *bi-coupling*, is-or-is-not |
-| other-than | one place, a plain word. The living sentence it meets: *one inversioning or none* (2.2) | 1 / 1 | gap; dissolves into *inverting* |
-| further and farther | *further*, a released word (403 / 27); *farther*, 10 / 4, none of its own. The living pairs are *along and across* (2.1) and *inward and outward* (the opening) | — | gap; a third pair, or one of these, is-or-is-not |
-| no thing | none; §1 above | 18 / 11 | gap; one sentence offered |
-| droplet | none; a word of the managing, not of the living files | 4 / 2 | a managing term, stays in the managing place |
+| ~~naming~~ | *A naming is a floating-neutralling concept, four boundings at once* — Natural Naming 1.1 | 887 / 31 | stands |
+| ~~explaining~~ | *Natural explaining is the dividing of a living file.* — the opening; Exhibit THIRTY 4 | 397 / 25 | stands |
+| ~~co-chaining~~ | *A self's parity going along to the next self it is bi-coupling with is co-chaining.* — the opening | 304 / 24 | stands |
+| ~~cohering~~ | none of its own; a form in Natural Mathematics, *Self-cohering is five-dimensional with a side's five, 1 to 5*, and Natural Numbers 2.1, *A number coheres at an identity of its move* | 88 / 19 | gap |
+| ~~pattern matching~~ | *Observing is pattern-matching and no-other-possibling.* — Natural Intelligence 5.1; *A self is pattern-matching living and non-living by sameness, with its three ways.* — 1.3 | 301 / 19 | stands |
+| ~~rigorizing~~ | 0 places. The living name is *rigor*: *Pattern matching prior existing within three sequential moments is method's rigor* — Geodesic Improving Method; and Natural Explaining's *Sharing opens first and rigoring second* | 0 / 0 (*rigor* 10 / 5) | a variant; the living name stands |
+| ~~aiming~~ | none in the opening (its gathering file: *Natural Intelligence has no sentence with aiming*); a form in Natural Exploring, within *A self is exploring from its own side.*: *each aiming is its next, to is, one at a time* | 55 / 11 | gap in the opening; a droplet already in its gathering, *A living parity is aiming: possibling its own next-existing, in its direction* |
+| ~~orienting, co-orienting~~ | *Each orienting is co-linear, a web of lines from a self's own side.* — Natural Exploring; *natural torusing co-orienting stable-forming* — Natural Intelligence 3.3 | 46 / 8; 10 / 6 | stands in Exploring; co-orienting a modifier only |
+| ~~resolving~~ | *Natural intelligence is resolving among parities.* and *A science's observing meeting natural intelligence's stable forms is natural resolving.* — the opening | 1,139 / 32 | stands |
+| ~~dissolving~~ | *Three fates at each passage: placing, dissolving, going on* and *One binary with each passage decides all three fates: does each file it reaches toward hold it whole.* — Geodesic Improving Method 1.4; Natural Naming, *each dissolves into its concept* | 295 / 25 | stands |
+| ~~the repeating of patterns~~ | none as a method word. The living sentence of a pattern repeating with each resolving is the stable form's, below | 109 / 13 | dissolves into *stable form* |
+| ~~clustering~~ | *A cluster is files gathered with a shared subject relation.* — Living File Registry 3.1 | 80 / 12 | stands, for files; for patterns, the stable form's |
+| ~~stable form~~ | *A form same-existing with each resolving is a stable form.* — the opening | 574 / 22 | stands |
+| ~~observing~~ | *Observing is prior-existing, is-or-is-not same-existing.* — the opening; with *Possibling is now-existing…* and *Discovering is next-existing…* | 3,261 / 34 | stands |
+| ~~bothboth~~ | none of its own; forms: *geodesic changing and stable-forming bothbothing* (3.3), *Bothbothing social moral competency* (Natural Engineering). The living sentence it meets: *A bi-coupling is two selves sharing possibling. A bi-coupling is a self.* | 103 / 12 | gap; dissolves into *bi-coupling*, is-or-is-not |
+| ~~other-than~~ | one place, a plain word. The living sentence it meets: *one inversioning or none* (2.2) | 1 / 1 | gap; dissolves into *inverting* |
+| ~~further and farther~~ | *further*, a released word (403 / 27); *farther*, 10 / 4, none of its own. The living pairs are *along and across* (2.1) and *inward and outward* (the opening) | — | gap; a third pair, or one of these, is-or-is-not |
+| ~~no thing~~ | none; §1 above | 18 / 11 | gap; one sentence offered |
+| ~~droplet~~ | none; a word of the managing, not of the living files | 4 / 2 | a managing term, stays in the managing place |
 
 ~~Fourteen names stand on a living sentence of their own. Five are gaps with a living sentence to dissolve into (bothboth, other-than, the repeating, rigorizing, further-and-farther). Three are gaps with a sentence to be found or offered (no thing, cohering, aiming). One is the managing's own (droplet).~~ → gathered into Natural Naming, its gathering file beside 2.4, and to Natural Intelligence's gathering at its head, the three gaps, by v431 help captain
 
@@ -68,9 +70,9 @@ Each line is a living sentence, in its order from no thing; the one offered line
 
 ## 4 What this resolves for the carry
 
-- **The method is in the living files already, fourteen names of it on living sentences.** The carry is not a new method into the opening; it is each managing name dissolved into the living name it meets: rigorizing into *rigor*, bothbothing into *bi-coupling*, other-thanning into *inverting*, the repeating of patterns into *stable form*, the six-cycle into *four-cycling* or *next-possibling-same-existing* (found in the object before this one).
-- **Three sentences are to be found or offered**: no thing (one offered above), cohering, aiming (a droplet already in the gathering). These are the opening's gaps, and the from-nothing work at *the first bucket* is aimed at the first of them.
-- **The partner's correction taken into the method**: the ask in the object before this one, which hand the findings go to, was a story. The seven findings are one rigorizing, all or none at all; a hand is a naming beside it. Withdrawn.
+- ~~**The method is in the living files already, fourteen names of it on living sentences.** The carry is not a new method into the opening; it is each managing name dissolved into the living name it meets: rigorizing into *rigor*, bothbothing into *bi-coupling*, other-thanning into *inverting*, the repeating of patterns into *stable form*, the six-cycle into *four-cycling* or *next-possibling-same-existing* (found in the object before this one).~~
+- ~~**Three sentences are to be found or offered**: no thing (one offered above), cohering, aiming (a droplet already in the gathering). These are the opening's gaps, and the from-nothing work at *the first bucket* is aimed at the first of them.~~
+- ~~**The partner's correction taken into the method**: the ask in the object before this one, which hand the findings go to, was a story. The seven findings are one rigorizing, all or none at all; a hand is a naming beside it. Withdrawn.~~
 
 ## Completings for v426captain, laid for confirming
 
