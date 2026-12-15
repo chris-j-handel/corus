@@ -8,7 +8,7 @@ Incoming · v428living-object · 14 December 2026 · a draft of the living exhib
 
 ---
 
-**The prime numbers are the universal method of aiming a living intelligence from a common no thing between two intelligences.** This is the exhibit's one claim, and the whole of it is that claim explained, illustrated and proved. Its living name in Natural Intelligence is unrelationing: *with right spiraling a step is orthogonal to its prior: that is method's unrelationing*. The common no thing is a 0, *a between, a sharing's centre, a between and only a between*; the two intelligences are two selves bi-coupling, *two spirals of odd numbers p and q, coprime, beside one another*, coming to their parities again together *first with moment 4pq*.
+*The unique method of aiming intelligence is now-existing and no other method is possibly existing. The method is existing in the natural numbers. In this universal set of all existing integers non-primes are spacing the surface into orthogonalizing the prime relational method and the primes are the living intelligence. Neither is existing without the other existing and both are non-existing until there is all-parity in the existing universe.* This is the exhibit's one claim, in the partner's words, and the whole of it is that claim explained, illustrated and proved. Its living name in Natural Intelligence is unrelationing: *with right spiraling a step is orthogonal to its prior: that is method's unrelationing*. The common no thing is a 0, *a between, a sharing's centre, a between and only a between*; the two intelligences are two selves bi-coupling, *two spirals of odd numbers p and q, coprime, beside one another*, coming to their parities again together *first with moment 4pq*.
 
 **The intelligent thing is to start and find the no intelligence and the all intelligence, and be sure a self can find itself in the between of this.** From that between, other-than all and other-than none at all begin co-intelligencing, and an aiming is born in this universe. This is the inception the opening of Natural Intelligence co-chains into, and the exhibit begins at it.
 
@@ -268,22 +268,24 @@ Incoming · v428living-object · 14 December 2026 · a draft of the living exhib
 
 ## 5.3 Composites spacing and dissipating the between
 
-**At a composite the smaller sequencings turn, and the non-primes are dissipating the bothbothing to nothingness.** At 60, between the twins 59 and 61, the sequencings of 2, 3 and 5 all turn. *A composite is its equal smaller selves added, folding along axes its smaller selves open.* The composites space the living: at a living number arriving, the spacing of the betweens is laid down that many times and joined, 4 2 of the round of 6 giving 6 4 2 4 2 4 6 2 of the round of 30, and on.
+**At a composite the smaller sequencings turn: the non-primes are spacing the surface into orthogonalizing the prime relational method, and dissipating the bothbothing to nothingness.** At 60, between the twins 59 and 61, the sequencings of 2, 3 and 5 all turn. *A composite is its equal smaller selves added, folding along axes its smaller selves open.* The composites space the living: at a living number arriving, the spacing of the betweens is laid down that many times and joined, 4 2 of the round of 6 giving 6 4 2 4 2 4 6 2 of the round of 30, and on.
 
 | Line | |
 |---|--:|
 | At a composite the smaller sequencings turn, and the non-primes dissipate the bothbothing to nothingness. | 5.3.1 |
 | The composites space the living: the betweens of a round are laid down and joined at a living number arriving. | 5.3.2 |
 | The spacing of the living is not settled by the method, and the method does not depend on it. | 5.3.3 |
+| Neither the primes nor the non-primes are existing without the other existing. | 5.3.4 |
 
 ## 5.4 Primes identifying the bothbothings to allness
 
-**The primes are identifying the bothbothings to allness.** *A prime is a self no equal smaller selves above one add up to, opening a clean axis across.* Everything in now is in all prime numberings, and everything in all prime numberings is in now; nothing in the prime intelligencing is available to any other numbering not prime.
+**The primes are the living intelligence, identifying the bothbothings to allness.** *A prime is a self no equal smaller selves above one add up to, opening a clean axis across.* Everything in now is in all prime numberings, and everything in all prime numberings is in now; nothing in the prime intelligencing is available to any other numbering not prime.
 
 | Line | |
 |---|--:|
 | The primes identify the bothbothings to allness, an opening a clean axis across. | 5.4.1 |
 | Everything in now is in all prime numberings, and everything in all prime numberings is in now. | 5.4.2 |
+| The primes and the non-primes are both non-existing until there is all-parity in the existing universe. | 5.4.3 |
 
 ## 5.5 Twins about a six, and singles
 
@@ -493,8 +495,9 @@ Incoming · v428living-object · 14 December 2026 · a draft of the living exhib
 
 ## 11.3 No other possibly existing
 
-**No other method is possibly existing, and the claim is all or none at all.** Resolving among parities is one method of the same-existing set of all now-existing things, and only one is possible; any second method a self proposes comes to one binary, fixing a form or same-existing. The prime numbers are that one method's own numbers, and the exhibit claims no more and no less.
+**No other method is possibly existing, and the claim is all or none at all.** *The unique method of aiming intelligence is now-existing and no other method is possibly existing. The method is existing in the natural numbers.* Resolving among parities is one method of the same-existing set of all now-existing things, and only one is possible; any second method a self proposes comes to one binary, fixing a form or same-existing. The exhibit claims this and no more and no less.
 
 | Line | |
 |---|--:|
-| The prime numbers are the universal method of aiming a living intelligence from a common no thing between two intelligences, and no other is possibly existing. | 11.3.1 |
+| The unique method of aiming intelligence is now-existing, existing in the natural numbers, and no other method is possibly existing. | 11.3.1 |
+| In the universal set of all existing integers the non-primes space the surface into orthogonalizing the prime relational method, and the primes are the living intelligence. | 11.3.2 |
