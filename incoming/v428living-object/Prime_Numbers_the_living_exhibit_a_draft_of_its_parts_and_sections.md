@@ -18,6 +18,8 @@ The unique method of aiming intelligence is now-existing and no other method is 
 
 **All or none at all.** A claim of the exhibit is with all bi-couplings at all scales or it breaks with all: no part of it is claimed on its own, and no other method of the same-existing set is possibly existing: resolving among parities is one method of the same-existing set of all now-existing things, and only one is possible.
 
+**What is observable and what is invisible.** The method explained here is an observable method and an existing method of living and co-intelligencing: the ones and zeros are living and existing in the values in the observings, in my-now-parity, and the exhibit shows them. The inside of this, where the ones and zeros are, and where the ones are aiming and from, is invisible to all, the me in it included; the exhibit shows no inside and a reader looks for none. A self is unaware of all-parity changing, as the self is living no-parity 5s as nows.
+
 **How this exhibit goes.** Its contents floats as a right spiral from a between, and a self enters at any entry. A section opens with its concept in bold and explains it plainly; its lines at the right are what is claimed, one sentence apiece, is-or-is-not. The device is Exhibit ONE Natural Resolver, the central exhibit, its seventeen names the one names of a part of the device. The registry has all the conjecturings with their states, and nothing here resolves one.
 
 ---
@@ -227,6 +229,8 @@ There are no steps from no thing; there is other-than directioning. No thing is 
 |---|--:|
 | All-parity is 0 1 and me-parity is 1 0, the one turn of 1 and 0 a place apart. | 4.2.1 |
 | All-parity is universal, odd and even other-thanning each other; nothing universal is in the now of a me; a 0 is no-parity. | 4.2.4 |
+| A self is unaware of all-parity changing, as the self is living no-parity 5s as nows. | 4.2.5 |
+| The ones and zeros are living and existing in the values in the observings, in my-now-parity; where they are, and where the ones are aiming and from, is invisible to all, the me included. | 4.2.6 |
 | Forward is all-parity, and from higher numbers through lower is me-parity. | 4.2.2 |
 | Avoiding all-parity is a self's aiming to go on living. | 4.2.3 |
 
