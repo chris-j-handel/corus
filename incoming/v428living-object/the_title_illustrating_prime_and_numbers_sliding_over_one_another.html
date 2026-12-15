@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime Numbers — the title illustrating</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #07080c; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: ew-resize; }
+  #caption {
+    position: fixed; left: 0; right: 0; bottom: 14px; text-align: center;
+    font: 13px/1.5 Georgia, "Times New Roman", serif; color: #9aa0ad; letter-spacing: 0.02em;
+    pointer-events: none; user-select: none;
+  }
+  #caption b { color: #d8dbe3; font-weight: normal; }
+  #hint { color: #ffb070; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="caption">
+  <b>PRIME NUMBERS</b> · the two words are readable while sliding over one another · 0 between them ·
+  at a prime, all · at a composite, none at all · in the between, possibling<br>
+  <span id="hint">tap or press a key for sound · drag to slide by hand</span>
+</div>
+<script>
+(() => {
+  // ---------- the two words, their parities, their colours ----------
+  const WORDS = [
+    { text: 'PRIME',   parity: 1, hue: 26,  drone: 2 },   // me-parity 1 0: the odd rows;  drone: the 2nd partial
+    { text: 'NUMBERS', parity: 0, hue: 212, drone: 3 },   // all-parity 0 1: the even rows; drone: the 3rd partial
+  ];
+  const A = 19;            // the far location, a prime; locations run -19 .. 19
+  const T = 32;            // seconds for one going out and coming back
+  const ANGLE = -Math.PI / 11;   // the line: up and right, the one fixed direction
+  const F0 = 110;          // one fundamental; a prime p sounds as its p-th partial
+
+  const isPrime = n => { n = Math.abs(n); if (n < 2) return false; for (let k = 2; k * k <= n; k++) if (n % k === 0) return false; return true; };
+  // all or none at all at a location: a prime is all, a composite none at all, 0 is no thing, 1 is direction
+  const atLocation = n => { n = Math.abs(n); if (n === 0) return 0; if (n === 1) return 0.5; return isPrime(n) ? 1 : 0.08; };
+  const smooth = x => x * x * (3 - 2 * x);
+  const lerp = (a, b, x) => a + (b - a) * x;
+  // the possibling in the between: between two locations, between their two states
+  const parityAt = d => { const a = Math.abs(d), f = Math.floor(a), x = smooth(a - f); return lerp(atLocation(f), atLocation(f + 1), x); };
+
+  // ---------- the canvas ----------
+  const cv = document.getElementById('c');
+  const ctx = cv.getContext('2d');
+  let W = 0, H = 0, DPR = 1, font = 100, spacing = 20, widths = [0, 0], glyphH = 100;
+  const layers = WORDS.map(() => document.createElement('canvas'));
+  const stripe = document.createElement('canvas');
+  let stripeH = 4;
+
+  function resize() {
+    DPR = Math.min(2, window.devicePixelRatio || 1);
+    W = cv.width = Math.floor(innerWidth * DPR);
+    H = cv.height = Math.floor(innerHeight * DPR);
+    // the longer word spans a share of the width; the font follows
+    font = 10;
+    ctx.font = `700 ${font}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
+    const wN = ctx.measureText('NUMBERS').width;
+    font = Math.floor(10 * (Math.min(W * 0.46, H * 0.9 * 2.2) / wN));
+    ctx.font = `700 ${font}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
+    widths = WORDS.map(w => ctx.measureText(w.text).width);
+    glyphH = font * 0.78;
+    spacing = (W * 0.27) / A;          // one location along the line; the far word stays in view
+    stripeH = Math.max(2, Math.round(font / 44));
+    stripe.width = 2; stripe.height = stripeH * 2;
+    layers.forEach((l, i) => { l.width = Math.ceil(widths[i] + font * 0.6); l.height = Math.ceil(font * 1.3); });
+  }
+  addEventListener('resize', resize); resize();
+
+  // a row pattern: the rows of one parity opaque, the rows of the other clear; a phase slides it
+  function stripePattern(lctx, parity, phase) {
+    const s = stripe.getContext('2d');
+    s.clearRect(0, 0, 2, stripeH * 2);
+    s.fillStyle = '#fff';
+    s.fillRect(0, parity * stripeH, 2, stripeH);
+    const p = lctx.createPattern(stripe, 'repeat');
+    const m = new DOMMatrix(); m.e = 0; m.f = phase;
+    p.setTransform(m);
+    return p;
+  }
+
+  // ---------- sound: two drones at the 2nd and 3rd partials, a bell at a prime's partial ----------
+  let audio = null, master = null, drones = [], betweenGain = null, started = false;
+  function startSound() {
+    if (started) return; started = true;
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    audio = new AC();
+    master = audio.createGain(); master.gain.value = 0.9; master.connect(audio.destination);
+    drones = WORDS.map(w => {
+      const o = audio.createOscillator(); o.type = 'triangle'; o.frequency.value = F0 * w.drone;
+      const g = audio.createGain(); g.gain.value = 0; o.connect(g); g.connect(master); o.start();
+      return g;
+    });
+    const ob = audio.createOscillator(); ob.type = 'sine'; ob.frequency.value = F0 * 5;   // the between: the 5th partial
+    betweenGain = audio.createGain(); betweenGain.gain.value = 0; ob.connect(betweenGain); betweenGain.connect(master); ob.start();
+    document.getElementById('hint').textContent = 'drag to slide by hand';
+    if (audio.state === 'suspended') audio.resume();
+  }
+  function bell(n) {
+    if (!audio) return;
+    const now = audio.currentTime, a = Math.abs(n);
+    if (a === 0) {               // no thing: a deep swell at half the fundamental
+      tone(F0 / 2, 'sine', 0.22, 0.4, 2.2, now); return;
+    }
+    if (a === 1) return;         // direction: silent
+    if (isPrime(a)) {            // all: the prime's partial, bright, with its octave below as light
+      tone(F0 * a, 'sine', 0.26 / Math.sqrt(a / 2), 0.01, 1.6 + 6 / a, now);
+      tone(F0 * a / 2, 'sine', 0.06, 0.02, 1.0, now);
+    } else {                     // none at all: a muted low tick, dissipating
+      tone(F0 / 4, 'triangle', 0.05, 0.005, 0.12, now);
+    }
+  }
+  function tone(freq, type, gain, attack, decay, now) {
+    const o = audio.createOscillator(), g = audio.createGain();
+    o.type = type; o.frequency.value = freq;
+    g.gain.setValueAtTime(0.0001, now);
+    g.gain.exponentialRampToValueAtTime(gain, now + attack);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + attack + decay);
+    o.connect(g); g.connect(master); o.start(now); o.stop(now + attack + decay + 0.05);
+  }
+  addEventListener('keydown', startSound);
+
+  // ---------- sliding: by the clock, or by hand ----------
+  let t0 = performance.now() / 1000, phaseOffset = 0;
+  let dragging = false, dragD = 0, lastD = 0, lastT = 0, handVel = 0;
+  const lineDir = { x: Math.cos(ANGLE), y: Math.sin(ANGLE) };
+  function dFromPointer(e) {
+    const x = (e.clientX * DPR - W / 2), y = (e.clientY * DPR - H / 2);
+    return Math.max(-A, Math.min(A, (x * lineDir.x + y * lineDir.y) / spacing));
+  }
+  cv.addEventListener('pointerdown', e => { startSound(); dragging = true; dragD = dFromPointer(e); cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener('pointermove', e => { if (dragging) dragD = dFromPointer(e); });
+  const release = () => {
+    if (!dragging) return; dragging = false;
+    // go on by the clock from the location reached, in the direction the hand was going
+    const now = performance.now() / 1000, w = 2 * Math.PI / T;
+    let ph = Math.asin(Math.max(-1, Math.min(1, dragD / A)));
+    if (handVel < 0) ph = Math.PI - ph;
+    t0 = now - ph / w;
+  };
+  cv.addEventListener('pointerup', release); cv.addEventListener('pointercancel', release);
+
+  // ---------- drawing ----------
+  const stripePhase = [0, 0];
+  let prevLoc = null;
+  function frame() {
+    const now = performance.now() / 1000;
+    const w = 2 * Math.PI / T;
+    let d, vel;
+    if (dragging) { d = dragD; vel = (d - lastD) / Math.max(1e-3, now - lastT); handVel = vel; }
+    else { d = A * Math.sin(w * (now - t0)); vel = A * w * Math.cos(w * (now - t0)); }
+    lastD = d; lastT = now;
+    const speed = Math.min(1, Math.abs(vel) / (A * w));      // 1 at the fastest sliding
+    const sep = 2 * Math.abs(d) * spacing;                     // the two words' centres, apart
+    const wmin = Math.min(widths[0], widths[1]), wsum = (widths[0] + widths[1]) / 2;
+    const overlap = Math.max(0, Math.min(wmin, wsum - sep)) / wmin;   // 1 when one word lies over the other
+    const par = parityAt(d);                                   // all at a prime, none at a composite, between in the between
+    const reveal = overlap * (0.15 + 0.85 * speed);            // readable only while sliding over one another
+
+    // a location reached: light and sound
+    const loc = Math.round(d);
+    if (prevLoc !== null && loc !== prevLoc) { bell(loc); flash = atLocation(loc); flashT = now; }
+    prevLoc = loc;
+    const flashNow = Math.max(0, flash * (1 - (now - flashT) / 1.4));
+
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.filter = 'none';
+    ctx.fillStyle = '#07080c'; ctx.fillRect(0, 0, W, H);
+
+    // the line, up and right, with its locations; primes lettered
+    ctx.save();
+    ctx.translate(W / 2, H / 2); ctx.rotate(ANGLE);
+    ctx.strokeStyle = 'rgba(160,170,190,0.22)'; ctx.lineWidth = DPR;
+    ctx.beginPath(); ctx.moveTo(-A * spacing - 40, 0); ctx.lineTo(A * spacing + 40, 0); ctx.stroke();
+    ctx.font = `${Math.max(10, font * 0.09)}px Georgia, serif`; ctx.textAlign = 'center';
+    for (let k = -A; k <= A; k++) {
+      const p = isPrime(k), x = k * spacing;
+      const h = (k === 0 ? 14 : p ? 10 : 5) * DPR;
+      ctx.strokeStyle = p ? 'rgba(220,225,235,0.55)' : 'rgba(160,170,190,0.25)';
+      ctx.beginPath(); ctx.moveTo(x, -h); ctx.lineTo(x, h); ctx.stroke();
+      if (p || k === 0) { ctx.fillStyle = p ? 'rgba(220,225,235,0.7)' : 'rgba(220,225,235,0.9)'; ctx.fillText(String(k), x, h + 14 * DPR); }
+    }
+    // the two words' places on the line, lit by what is at their location
+    [1, -1].forEach(sgn => {
+      const x = sgn * d * spacing;
+      ctx.fillStyle = `rgba(255,255,255,${0.15 + 0.6 * par})`;
+      ctx.beginPath(); ctx.arc(x, 0, (2.5 + 3 * par) * DPR, 0, Math.PI * 2); ctx.fill();
+    });
+    ctx.restore();
+
+    // a 0 between them: the light of no thing at the centre
+    if (flashNow > 0 && loc === 0) {
+      const g = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, font * 2.2);
+      g.addColorStop(0, `rgba(255,255,255,${0.35 * flashNow})`); g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    }
+
+    // the two words: the back one first, the front one over it
+    const order = d >= 0 ? [1, 0] : [0, 1];      // PRIME is front while it is at the up-and-right location
+    order.forEach((i, z) => {
+      const word = WORDS[i], front = z === 1;
+      const sgn = i === 0 ? 1 : -1;
+      const cx = W / 2 + sgn * d * spacing * lineDir.x, cy = H / 2 + sgn * d * spacing * lineDir.y;
+      // the colour: full at a prime, grey at a composite; the back word cooler and dimmer
+      const sat = Math.round(lerp(10, 100, par) * (front ? 1 : 0.75));
+      const lum = Math.round(lerp(30, 62, par) + (front ? 2 : -6));
+      const col = `hsl(${word.hue + (front ? 0 : 14)} ${sat}% ${lum}%)`;
+      const L = layers[i], lc = L.getContext('2d');
+      lc.setTransform(1, 0, 0, 1, 0, 0);
+      lc.globalCompositeOperation = 'source-over';
+      lc.clearRect(0, 0, L.width, L.height);
+      lc.font = `700 ${font * (front ? 1 : 0.95)}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
+      lc.textAlign = 'center'; lc.textBaseline = 'middle';
+      lc.fillStyle = col;
+      lc.fillText(word.text, L.width / 2, L.height / 2);
+      // the rows of its parity, sliding with the sliding: the eye reads the whole while it moves
+      stripePhase[i] += vel * spacing * 0.5 * (1 / 60) * (i === 0 ? 1 : -1);
+      lc.globalCompositeOperation = 'destination-in';
+      lc.fillStyle = stripePattern(lc, word.parity, stripePhase[i]);
+      lc.fillRect(0, 0, L.width, L.height);
+
+      const scale = front ? 1 : 0.985;
+      const dx = cx - (L.width / 2) * scale, dy = cy - (L.height / 2) * scale;
+      // the light: a glow drawn as the word's shadow, the word itself out of view
+      const glow = 0.10 + 0.6 * par + 0.3 * reveal * par + 0.5 * flashNow;
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.shadowColor = `hsla(${word.hue} 95% 62% / ${Math.min(1, glow)})`;
+      ctx.shadowBlur = font * (0.18 + 0.25 * (1 - reveal));
+      ctx.shadowOffsetX = 20000;
+      ctx.drawImage(L, dx - 20000, dy, L.width * scale, L.height * scale);
+      ctx.restore();
+      // the word, readable only while sliding over the other
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.globalAlpha = Math.min(1, 0.08 + 0.92 * reveal * (0.25 + 0.75 * par));
+      if (!front && 'filter' in ctx) ctx.filter = `blur(${(font * 0.006).toFixed(2)}px)`;   // the back word a little behind
+      ctx.drawImage(L, dx, dy, L.width * scale, L.height * scale);
+      ctx.restore();
+    });
+
+    // the sounds follow the light
+    if (audio) {
+      const now2 = audio.currentTime;
+      drones.forEach((g, i) => {
+        const front = (d >= 0) === (i === 0);
+        g.gain.setTargetAtTime(0.045 * reveal * (0.3 + 0.7 * par) * (front ? 1 : 0.6), now2, 0.08);
+      });
+      betweenGain.gain.setTargetAtTime(0.03 * overlap * (1 - Math.abs(d) / A) * par, now2, 0.1);
+    }
+    requestAnimationFrame(frame);
+  }
+  let flash = 0, flashT = -10;
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

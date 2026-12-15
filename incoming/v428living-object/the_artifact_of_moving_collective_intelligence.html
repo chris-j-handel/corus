@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime Numbers — an artifact of moving collective intelligence</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #223; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: grab; }
+  #hint {
+    position: fixed; left: 50%; transform: translateX(-50%); bottom: 10px; text-align: center; pointer-events: none; user-select: none;
+    font: 12px/1.4 Georgia, "Times New Roman", serif; color: rgba(255,255,255,0.75); letter-spacing: 0.03em;
+    background: rgba(10,10,20,0.62); padding: 4px 12px; border-radius: 12px; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hint">a word shows while it slides and dissolves where it stops · drag a word · the background is all still fully the same existing</div>
+<script>
+(() => {
+  const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+  let W, H, DPR, P, M, bg, bgc, font, fontI, fontS;
+  const WORDS = [
+    { text: 'PRIME',   x: 0, y: 0, vx: 0, vy: 0, sx: 0, sy: 0, layer: document.createElement('canvas'), w: 0, h: 0, leg: null, rest: 0, held: false, side: -1 },
+    { text: 'NUMBERS', x: 0, y: 0, vx: 0, vy: 0, sx: 0, sy: 0, layer: document.createElement('canvas'), w: 0, h: 0, leg: null, rest: 0, held: false, side: 1 },
+  ];
+  const INTEL = { text: 'INTELLIGENCE', layer: document.createElement('canvas'), w: 0, h: 0 };
+  const smooth = x => x * x * (3 - 2 * x);
+
+  // ---------- the background: a diamond offset checkerboard, fractalized, multicolour; the same existing everywhere ----------
+  function cellColor(x, y) {
+    // two ways, each diamond offset: u along one diagonal, v along the other
+    const u = (x + y) / P, v = (x - y) / P;
+    const i = Math.floor(u), j = Math.floor(v);
+    const par = (i + j) & 1;
+    const hue = ((i * 137.508) + (j * 61.8) + 200) % 360;      // many colours, spread by the golden angle
+    // fractalized: the same checkerboard again at a third of the size, and again at a ninth
+    const u3 = Math.floor(u * 3), v3 = Math.floor(v * 3), p3 = (u3 + v3) & 1;
+    const u9 = Math.floor(u * 9), v9 = Math.floor(v * 9), p9 = (u9 + v9) & 1;
+    const light = (par ? 60 : 34) + (p3 ? 6 : -6) + (p9 ? 2.5 : -2.5);
+    const sat = par ? 58 : 52;
+    return `hsl(${hue.toFixed(1)} ${sat}% ${light}%)`;
+  }
+  function drawBackground() {
+    M = Math.ceil(P * 2);
+    bg = document.createElement('canvas'); bg.width = W + 2 * M; bg.height = H + 2 * M;
+    bgc = bg.getContext('2d');
+    // paint the finest cells, a ninth of a diamond, as small rotated squares along the two diagonals
+    const q = P / 9, d = q / Math.SQRT2;                 // one fine diamond's half-diagonal
+    const umin = Math.floor((-M - M) / P * 9) - 2, umax = Math.ceil((W + M + H + M) / P * 9) + 2;
+    const vmin = Math.floor((-M - (H + M)) / P * 9) - 2, vmax = Math.ceil((W + M + M) / P * 9) + 2;
+    for (let a = umin; a <= umax; a++) {
+      for (let b = vmin; b <= vmax; b++) {
+        // the fine cell's centre: u = (a + .5) q, v = (b + .5) q  ->  x = (u + v)/2, y = (u - v)/2
+        const u = (a + 0.5) * q, v = (b + 0.5) * q;
+        const x = (u + v) / 2, y = (u - v) / 2;
+        if (x < -M - d || x > W + M + d || y < -M - d || y > H + M + d) continue;
+        bgc.fillStyle = cellColor(x, y);
+        bgc.beginPath();
+        bgc.moveTo(x + M, y + M - d); bgc.lineTo(x + M + d, y + M); bgc.lineTo(x + M, y + M + d); bgc.lineTo(x + M - d, y + M);
+        bgc.closePath(); bgc.fill();
+      }
+    }
+    // the two words that are still: the same patterning, a whole diamond over, so they are seen at rest
+    bgc.save();
+    bgc.font = `italic ${fontS}px Georgia, "Times New Roman", serif`;
+    bgc.textAlign = 'center'; bgc.textBaseline = 'middle';
+    bgc.beginPath();
+    const sx = W / 2 + M, sy = H * 0.80 + M;
+    // clip to the glyphs, then paint the background shifted by one diamond along a diagonal
+    const tmp = document.createElement('canvas'); tmp.width = bg.width; tmp.height = bg.height;
+    const tc = tmp.getContext('2d');
+    tc.font = bgc.font; tc.textAlign = 'center'; tc.textBaseline = 'middle';
+    tc.fillStyle = '#000'; tc.fillText('scientific method', sx, sy);
+    tc.globalCompositeOperation = 'source-in';
+    tc.drawImage(bg, P / 2, P / 2);                         // the pattern a half diamond over, both ways: its other-than
+    bgc.drawImage(tmp, 0, 0);
+    bgc.restore();
+  }
+
+  function resize() {
+    DPR = Math.min(2, window.devicePixelRatio || 1);
+    W = cv.width = Math.floor(innerWidth * DPR); H = cv.height = Math.floor(innerHeight * DPR);
+    P = Math.max(24, Math.round(Math.min(W, H) / 13));      // one diamond
+    font = Math.round(Math.min(W * 0.17, H * 0.26));
+    fontI = Math.round(font * 0.62);
+    fontS = Math.round(font * 0.42);
+    ctx.font = `800 ${font}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
+    WORDS.forEach(w => {
+      w.w = Math.ceil(ctx.measureText(w.text).width + font * 0.4); w.h = Math.ceil(font * 1.25);
+      w.layer.width = w.w; w.layer.height = w.h;
+    });
+    ctx.font = `800 ${fontI}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
+    INTEL.w = Math.ceil(ctx.measureText(INTEL.text).width + fontI * 0.4); INTEL.h = Math.ceil(fontI * 1.25);
+    INTEL.layer.width = INTEL.w; INTEL.layer.height = INTEL.h;
+    drawBackground();
+    WORDS.forEach(w => { if (!w.leg) { w.x = W / 2 + w.side * W * 0.26; w.y = H * 0.42 - w.side * H * 0.02; } });
+  }
+  addEventListener('resize', resize); resize();
+
+  // ---------- the floating: a leg through the other, a rest, a leg back ----------
+  function newLeg(w, now) {
+    // from where it is, through the middle, to the far side; the ends drift a little so no two passings are the same
+    const far = -Math.sign(w.x - W / 2) || w.side;
+    const tx = W / 2 + far * W * (0.22 + Math.random() * 0.08);
+    const ty = H * 0.42 + (Math.random() - 0.5) * H * 0.06;
+    w.leg = { x0: w.x, y0: w.y, x1: tx, y1: ty, t0: now, dur: 3.2 + Math.random() * 1.2 };
+  }
+  let t0 = performance.now() / 1000, last = t0;
+  function floatWord(w, now, dt) {
+    if (w.held) return;
+    if (w.rest > now) { w.vx = w.vy = 0; return; }
+    if (!w.leg) newLeg(w, now);
+    const L = w.leg, k = Math.min(1, (now - L.t0) / L.dur), s = smooth(k);
+    const nx = L.x0 + (L.x1 - L.x0) * s, ny = L.y0 + (L.y1 - L.y0) * s;
+    w.vx = (nx - w.x) / dt; w.vy = (ny - w.y) / dt; w.x = nx; w.y = ny;
+    if (k >= 1) { w.leg = null; w.rest = now + 1.6 + Math.random() * 1.2; }
+  }
+  // the two begin their legs together, so they pass through each other
+  function syncLegs(now) {
+    const a = WORDS[0], b = WORDS[1];
+    if (!a.held && !b.held && !a.leg && !b.leg && a.rest <= now && b.rest <= now) { newLeg(a, now); newLeg(b, now); b.leg.dur = a.leg.dur; }
+  }
+
+  // ---------- the hand ----------
+  let grabbed = null, gdx = 0, gdy = 0, lastPX = 0, lastPY = 0, lastPT = 0;
+  cv.addEventListener('pointerdown', e => {
+    const x = e.clientX * DPR, y = e.clientY * DPR;
+    // the nearest word under the hand, the front one first
+    const under = WORDS.slice().reverse().find(w => Math.abs(x - w.x) < w.w / 2 && Math.abs(y - w.y) < w.h / 2) || WORDS.reduce((p, w) => Math.hypot(x - w.x, y - w.y) < Math.hypot(x - p.x, y - p.y) ? w : p);
+    grabbed = under; under.held = true; under.leg = null; gdx = under.x - x; gdy = under.y - y;
+    lastPX = x; lastPY = y; lastPT = performance.now() / 1000;
+    cv.setPointerCapture(e.pointerId); cv.style.cursor = 'grabbing';
+  });
+  cv.addEventListener('pointermove', e => {
+    if (!grabbed) return;
+    const x = e.clientX * DPR, y = e.clientY * DPR, now = performance.now() / 1000;
+    const dt = Math.max(1e-3, now - lastPT);
+    grabbed.vx = (x + gdx - grabbed.x) / dt; grabbed.vy = (y + gdy - grabbed.y) / dt;
+    grabbed.x = x + gdx; grabbed.y = y + gdy; lastPX = x; lastPY = y; lastPT = now;
+  });
+  const release = () => {
+    if (!grabbed) return;
+    grabbed.held = false; grabbed.vx = grabbed.vy = 0; grabbed.rest = performance.now() / 1000 + 2.5; grabbed = null;
+    cv.style.cursor = 'grab';
+  };
+  cv.addEventListener('pointerup', release); cv.addEventListener('pointercancel', release);
+
+  // ---------- a word: the same patterning, slid by its own moving; at rest, no shift, and it is gone ----------
+  function shiftOf(w, dt) {
+    // the shift follows the velocity and eases back to nothing where the word stops: dissolving
+    const lag = 0.085, cap = P * 0.5;
+    let tx = w.vx * lag, ty = w.vy * lag;
+    const m = Math.hypot(tx, ty); if (m > cap) { tx *= cap / m; ty *= cap / m; }
+    const k = 1 - Math.exp(-dt / 0.22);
+    w.sx += (tx - w.sx) * k; w.sy += (ty - w.sy) * k;
+  }
+  function paintWord(layer, text, size, cx, cy, sx, sy, weight) {
+    const lc = layer.getContext('2d');
+    lc.setTransform(1, 0, 0, 1, 0, 0); lc.globalCompositeOperation = 'source-over';
+    lc.clearRect(0, 0, layer.width, layer.height);
+    lc.font = `${weight} ${size}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
+    lc.textAlign = 'center'; lc.textBaseline = 'middle'; lc.fillStyle = '#000';
+    lc.fillText(text, layer.width / 2, layer.height / 2);
+    // the background, the same existing, drawn through the glyphs slid by the word's own shift
+    const dx = Math.round(cx - layer.width / 2), dy = Math.round(cy - layer.height / 2);
+    lc.globalCompositeOperation = 'source-in';
+    lc.drawImage(bg, -dx - M - sx, -dy - M - sy);
+    return [dx, dy];
+  }
+
+  function frame() {
+    const now = performance.now() / 1000, dt = Math.min(0.05, Math.max(1e-3, now - last)); last = now;
+    syncLegs(now);
+    WORDS.forEach(w => { floatWord(w, now, dt); if (grabbed !== w) { /* velocity from the leg */ } shiftOf(w, dt); });
+    if (grabbed) { // a held word that stops in the hand dissolves too
+      const since = now - lastPT; if (since > 0.08) { grabbed.vx *= Math.exp(-since / 0.05); grabbed.vy *= Math.exp(-since / 0.05); }
+    }
+
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1;
+    ctx.drawImage(bg, -M, -M);
+
+    // the two words, the slower one behind
+    const order = WORDS.slice().sort((a, b) => Math.hypot(a.vx, a.vy) - Math.hypot(b.vx, b.vy));
+    order.forEach(w => {
+      const [dx, dy] = paintWord(w.layer, w.text, font, w.x, w.y, w.sx, w.sy, 800);
+      ctx.drawImage(w.layer, dx, dy);
+    });
+
+    // where the two move through each other, a third word in the between: its patterning slid by the two shifts, one against the other
+    const a = WORDS[0], b = WORDS[1];
+    const ox0 = Math.max(a.x - a.w / 2, b.x - b.w / 2), ox1 = Math.min(a.x + a.w / 2, b.x + b.w / 2);
+    const oy0 = Math.max(a.y - a.h / 2, b.y - b.h / 2), oy1 = Math.min(a.y + a.h / 2, b.y + b.h / 2);
+    if (ox1 > ox0 && oy1 > oy0) {
+      const rsx = a.sx - b.sx, rsy = a.sy - b.sy;
+      if (Math.hypot(rsx, rsy) > 0.4) {
+        const cx = (a.x + b.x) / 2, cy = (a.y + b.y) / 2;
+        const [dx, dy] = paintWord(INTEL.layer, INTEL.text, fontI, cx, cy, rsx, rsy, 800);
+        ctx.save(); ctx.beginPath(); ctx.rect(ox0, oy0, ox1 - ox0, oy1 - oy0); ctx.clip();
+        ctx.drawImage(bg, -M, -M);                       // the window: the same existing again, the two words gone from it
+        ctx.drawImage(INTEL.layer, dx, dy);              // and the third word, slid by the one against the other
+        ctx.restore();
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
