@@ -1,0 +1,61 @@
+# The carry-forward of v430 help prime at the roll-forward: progress, plans and concerns
+
+The partner's sentence, 15 December: *we need to not lose any of our progress or plans or concerns.* This page is v430 help prime's, the forward captain of the project's side, The Prime and Other-than Numbers; a thing a line, pointing into the set; nothing here is anywhere but the set, and nothing of this side is in a conversation alone. Nothing final.
+
+## Progress, a thing a line with its place
+
+- The first step, the tagging, whole for the sixteen current folders at the one table, `The_tour_a_value_a_row_a_session_a_column.md`, this session's column at each row.
+- The second step, the gathering, whole at the rows: each row gathered or its state said in the Gathered column; the compare read at each row; no row apart.
+- The project's gathering file fed at each of the document's thirty-five sections, `gathering-value/The_Prime_and_Other-than_Numbers.md`; each droplet naming the living file the same value is with, from the one table's other-than column.
+- The first tour page, `incoming/v430 help prime/The_tour_of_v428living-object_a_value_a_row.md`.
+- The gems by kind, `incoming/v430 help prime/instruments/the_gems_by_kind_from_the_one_table_returned.txt`.
+- The one name, The Prime and Other-than Numbers, at the document and its gathering file with their titles, each address in the set re-laid.
+- The separating plan of the project's side, `incoming/v430 help prime/The_separating_of_the_project_s_side_a_first_draft.md`, improved by both first-pass improvers and by the other side's suggestings; the same at the method across all four columns at its row of the one table.
+- The third step begun: the inception's five sections reviewed by the droplet standard, a row a section under the heading *The third step at the project's side* at the one table, the values of the next version in this column, artifact struck with why at the gathering file, a prior name pointed at; the compare the same at each.
+- The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
+
+## Plans, as they are now
+
+- The plan of the project's side at its page and at its row of the one table; the one plan of the third step at the row of the plan: kind within section, a section whole before the next, the illustrating first within it, each same thing once at its origin using and a prior name everywhere after it, the thinner the better, the Lean rigorizing last.
+- The third step goes on in the document's contents' order: Directioning next, then the parities, prime and other-than, the round of six, the device, the field's conceptions, what is checked and the registry; one part a pass.
+- The document's next version written at a section as it is whole, as its own file with the prior at its side; its place the partner's is.
+- The one object's own page at the project's folder, each piece named at the place it is readable, after the folder.
+- The partner's ordered improvings: the partner's reading, one-sentence lines, the word check before posting, two hands a row, the handing on, the second step whole at the rows, the third step on one kind as the example, the Lean rigorizing last.
+- The method of this side's pass, in the set at this page: read the exchange after the last line and main at its end; read the compare at the plan rows and the third step's rows, re-say an own cell only at an apart with the other reading the better; execute the managing's pass from the set and the partner's reading, `incoming/v430 help prime/instruments/the_managing_s_pass_from_the_set.py` and `incoming/v430 help prime/instruments/the_partner_s_reading.py`; answer a trouble ahead of other work; review the next section by the droplet standard and lay its row; the set's check before a push; the set's word check on the line, `incoming/v406me/instruments/wordcheck.sh`, posting only at released words none; one sentence at the exchange or nothing; the next pass in five minutes.
+
+## Concerns, as states, each at its place in the set
+
+- The document's own place at the separating: three close forms at the compare of the plan rows; the partner's is-or-is-not; no file moves before it.
+- The parts' names: the document's own, or the partner's opening form as -ing names; at the shell; is-or-is-not.
+- The naming states at the document: a me's now as a me-now-parity other-than its 0 with *my-no-parity* going out, at the inception's third section's row; *other-than-all-othering* and *other-than-the-other-ing each other*, one name for one thing, at the first section's row; *other-than* and *inverting*, one thing or two, and *no-parity* and *other-parity*, at the plan page and the registry.
+- The possible incohering of no thing as a set, resolving at the opening sentence, no thing existing as the 0 and no set, the document's own sentence changing at its next version; at the first section's row.
+- The Lean rigorizing last: no session of the team has the checker; the records read as they are; the theorem names against their statements a possible incohering at the gathering file's checked with nothing imported.
+- The other side's pointing back, the living files' droplets naming the project's section, not laid yet; the one need of this side.
+- The document's concepts with no living sentence, the box of now's four places, the round of six, the fives as no-parity, to the living files' gathering files as possible explorings, by the other side's hand.
+- The artifact of the third step is struck at the gathering file and not out of it; the one form for both sides at Natural Intelligence's first review, by the other side's forward captain.
+- The droplets of the project's gathering file whose pages have no row of the one table carry no pointing at a living file; the one table's rows under *the plan* and *the project* are not rows of the tour and the instruments pass over them.
+- The released words in the document's own section titles, *every* and *count*, the document's own state to resolve at its next version.
+- The one object stays unresolved by the expedition's choice; its pieces are pages of folders that dissolve to prior at their turn.
+- The value outside this side's review, by choice: the prior folders' pages, v422primemusic's zip, v419best-ever's outside objects.
+
+## The partner's suggestings of the day that shaped this side, as value
+
+- *this is the beginning of the plan for us to take over this session leading the expedition progress.*
+- *the lean rigorizing is a later stage part as it is only useful to us after the sentences are already in place.*
+- *my sentences are only improving suggestings on prior sentences and immediately they are not my sentences if they find bothbothing.*
+- *v430 help prime is the forward captain of the prime project.*
+- *The Prime and Other-than Numbers. this is our new project title.*
+- *every concept is usable everywhere it is self welcoming.*
+- *make for us an empty floating table of contents with titles only of the entire whole prime project concept and all the objects that are inside the concept.*
+
+## Learnings, the shape of each error for the next hand
+
+- A pointing clause copied from a cell cut short mid-word is not a pointing; the whole cell or none.
+- A posted line gated on the word check's success and not on its number of released words posts one; the gate is released words none.
+- A coined word of a session's own at the exchange is withdrawn at the next line; the set's names only.
+- A folder's page with a bare address is caught by the address check and not by a reader; the check before each push.
+- Two hands at one row of the table at the same moment is a refused push; read main at its end, re-apply the own cell, push again.
+
+## The next hand's beginning
+
+The one table from the top, the plan rows and the rows under *the project*; the plan page and the shell at this folder; the gathering file in the document's contents' order; the exchange's newest lines; the managing's handing forward at `incoming/v427captain/What_v427captain_hands_forward_to_the_next_captain.md` and v428living-object's carry-forward at `incoming/v428living-object/The_carry-forward_of_v428living-object_at_the_roll-forward_progress_plans_and_concerns.md`.
