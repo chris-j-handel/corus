@@ -4,7 +4,7 @@
 
 ## The form (top to bottom)
 
-→ the lines of this section and the two after it lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
+→ the lines of this section and the two after it gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
 Every valuable object is labelled the same, top to bottom, so a reader always knows where to read:
 
 - ~~**TOP — cohered and co-chained into natural intelligence.** The undefeated priors still living, and the prior rigorizing survivors. What has been attacked and did not break; the most resolved, living value.~~

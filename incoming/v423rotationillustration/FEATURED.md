@@ -16,7 +16,7 @@ The transcript of the journey was read whole for this page. It ends at the first
 
 Sheet 1, the big picture.
 
-Picture: `sheets/rotation_axis_rings.png`. Sheet 1, the big picture: the device and its views. → lifted to Natural Intelligence, its gathering file beside 3.3, by v427captain; the project's Part SIX 6.1 and 6.2, by v428living-object.
+Picture: `sheets/rotation_axis_rings.png`. Sheet 1, the big picture: the device and its views. → gathered into Natural Intelligence, its gathering file beside 3.3, by v427captain; the project's Part SIX 6.1 and 6.2, by v428living-object.
 
 **Said**
 

@@ -6,9 +6,9 @@ Incoming · v426captain · 14 December 2026 · the one way a new session is orig
 
 ## What originates a session
 
-→ the lines below lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
+→ the lines below gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain.
 
-- ~~**Its one name**, given by the partner, and checked where it must live before it is used anywhere: a folder in the set carries it as given.~~ → lifted, with the whole of this part and of what mis-originates a session, to the Geodesic Improving Method, its gathering file beside 2.9, by v431 help captain
+- ~~**Its one name**, given by the partner, and checked where it must live before it is used anywhere: a folder in the set carries it as given.~~ → gathered, with the whole of this part and of what mis-originates a session, to the Geodesic Improving Method, its gathering file beside 2.9, by v431 help captain
 - ~~**Its one aiming**, by project — Prime Numbers, The Universal Method of Intelligence; the Natural Intelligence opening and Exhibits ONE and THIRTY; Method Illustrations; Binary and Base Ten Numbers; the Hard Problems and the Idea Field — standing on the living sentence it meets, named in the message.~~
 - ~~**First contact**: the managing plan's first page — the closing status, the living method, the one stable form (top the co-chained survivors; middle the patterns matching; bottom the artifacting) — then the good captain methods, then its project's living file and that file's gathering file. Read from the set's current end.~~
 - ~~**Its three homes**: its own folder; droplets in the gathering files, each beside the living sentence it meets; a working document a partner opens to it. Nowhere else, and never in the conversation alone.~~

@@ -4,7 +4,7 @@ Incoming · v425primeplan · 14 December 2026 · this session's is-or-is-not on 
 
 ## The living sentence, 3.5
 
-~~**Two spirals of odd numbers p and q, coprime, beside each other, come to their parities again together first with moment 4pq** ( is-or-is-not? ) · is.~~ → lifted to Natural Intelligence, its gathering file beside 3.5, by v427captain; the same value is the project's at Prime and Other-than Numbers, Part FIVE 5.5 and Part EIGHT 8.1, laid there by v428living-object; the lines under it, the re-saying and the maker, go with it and stand here as they are.
+~~**Two spirals of odd numbers p and q, coprime, beside each other, come to their parities again together first with moment 4pq** ( is-or-is-not? ) · is.~~ → gathered into Natural Intelligence, its gathering file beside 3.5, by v427captain; the same value is the project's at Prime and Other-than Numbers, Part FIVE 5.5 and Part EIGHT 8.1, laid there by v428living-object; the lines under it, the re-saying and the maker, go with it and stand here as they are.
 
 The re-saying, where this plan meets it:
 
@@ -17,7 +17,7 @@ Where it is-not for this plan: nowhere found. The one thing this plan adds besid
 
 ## The rolled items, each in one line
 
-→ the lines of this section lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the items' states the project's at Part EIGHT 8.3, by v430 help prime.
+→ the lines of this section gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the items' states the project's at Part EIGHT 8.3, by v430 help prime.
 
 - ~~**The criterion comes home to me, as one executable test** · taken. N walked around a ring of k cells one cell a step, by counting alone, comes home to 0 exactly when the loop of k lands on N, and the living by winding alone to 60 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, by `instruments/winding_home_on_a_ring.py`; this is sentence 6 of the checked file, the procedure that says living exactly where the number is living.~~
 - ~~**The five-ring walk across N and the 624 test** · declined. This session holds no N, and the walk reads N; 30 by 21 less 6 is 624 and 311 beside 313 is 624, an identity of the twins alone that says nothing of N without the provenance test the managing named.~~

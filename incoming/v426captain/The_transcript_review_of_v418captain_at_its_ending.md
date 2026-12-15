@@ -2,7 +2,7 @@ Incoming · v426captain · 14 December 2026 · the transcript review at a sessio
 
 # The transcript review of v418captain at its ending
 
-*From the v426captain session, from the whole transcript the partner laid. No people and no stories: concepts, values and methods. A partner's words are in italics, as said. ~~The states are named, never counted: ore (a volume in its room, its nugget inside), loose (a nugget sieved out as a droplet, standing alone), home (cohered and co-chained into a living file), husk (shed), at the door (set down, not carried in), not arrived, in a window (a live session holding it), off on its own (reachable by a link only).~~ → lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same beside the Geodesic Improving Method's 4.1, by v431 help captain. Nothing here is from memory.*
+*From the v426captain session, from the whole transcript the partner laid. No people and no stories: concepts, values and methods. A partner's words are in italics, as said. ~~The states are named, never counted: ore (a volume in its room, its nugget inside), loose (a nugget sieved out as a droplet, standing alone), home (cohered and co-chained into a living file), husk (shed), at the door (set down, not carried in), not arrived, in a window (a live session holding it), off on its own (reachable by a link only).~~ → gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same beside the Geodesic Improving Method's 4.1, by v431 help captain. Nothing here is from memory.*
 
 ## 1 No thing between us, found in the living files
 
@@ -26,12 +26,12 @@ Each line is a correction the partner made in the transcript, said as one senten
 - A value goes in natural naming and explaining only; a word of the machinery (an offer's number, a branch, a merge) is a story beside it.
 - Gathering and do-no-harm improving are the captain's own hand and ask no permission; a living file and corus.me move on the partner's word alone. An ask for permission to gather is a story.
 - The value is the nugget inside the volume; the volume is ore and its packaging is husk; the sieve is run and run again until the nugget coheres and co-chains. *Not perfection, not neglect.*
-- ~~The continuing-choice is the one judgment at each step: is gathering here worth more than moving on. At an incohering, go forward; next is the backward direction on the surface, and the value comes round.~~ → lifted to the Geodesic Improving Method, its gathering file beside 2.6, by v431 help captain
+- ~~The continuing-choice is the one judgment at each step: is gathering here worth more than moving on. At an incohering, go forward; next is the backward direction on the surface, and the value comes round.~~ → gathered into the Geodesic Improving Method, its gathering file beside 2.6, by v431 help captain
 - A session's transcript is reviewed at its ending; every reply is checked whatever our interest in it; a session that will not recognize its value is gathered by the managing.
 - One stable form, top to bottom, in every valuable object and at every scale: top the co-chained survivors, middle the patterns matching, bottom the artifacting. It appears at first contact.
 - One name per thing, used for nothing else; no coined name and no synonym laid over a term we have; a name is checked where it must live before it is used; a rename is asked for first and carried openly, swept whole in one turn.
-- ~~Progress is all or none at all, named by state; a count is a story beside it.~~ → lifted to the Geodesic Improving Method, its gathering file beside 4.1, with the states of a value, by v431 help captain
-- ~~There are no people and no stories; a reply is concepts, values and methods.~~ → lifted to Natural Explaining, its gathering file beside 3.1, by v431 help captain
+- ~~Progress is all or none at all, named by state; a count is a story beside it.~~ → gathered into the Geodesic Improving Method, its gathering file beside 4.1, with the states of a value, by v431 help captain
+- ~~There are no people and no stories; a reply is concepts, values and methods.~~ → gathered into Natural Explaining, its gathering file beside 3.1, by v431 help captain
 - A reply ends with the one action, simply, first; then the completings in two kinds, method and session, each confirmed on its own; the session kind is the named status of the living sessions every turn.
 - Closing a session is the attribution, two-sided: both hands aim at the largest rigorizing claim of the session's value, generally in its report and specifically into the gathering files; the explorer is inside the attribution. A session is closed when its value is home in the living files; gathered is on the way.
 - A session's row answers its own question: Condition · Health · Progress · Problems · Opportunities.
@@ -40,7 +40,7 @@ Each line is a correction the partner made in the transcript, said as one senten
 
 ## 3 The nuggets of v418captain, by project, with their states
 
-→ this section's value by state lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the project's pieces by state at the project's head, by v430 help prime; the lines below stand as they are.
+→ this section's value by state gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the project's pieces by state at the project's head, by v430 help prime; the lines below stand as they are.
 
 **The managing method** (aims into Method of Expedition Leading, Geodesic Improving Method; the managing place)
 - The managing plan, first tab, with the closing status, the living method, the one stable form and first contact — in the managing place, living.

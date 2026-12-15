@@ -46,7 +46,7 @@ Make **one opening**: the primes opening co-chained onto Natural Intelligence's 
 
 ## Where they already cohere
 
-→ the lines of this section and the next lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same seams the project's at Part ONE and Part TWO, by v428living-object. (the seams half-made)
+→ the lines of this section and the next gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the same seams the project's at Part ONE and Part TWO, by v428living-object. (the seams half-made)
 
 - ~~**The origin is one.** Opening A's "now is one" and "prior, now, next" are Opening B's me-now and its nexts. 0 and 1 are the all-parity and the first parity of A's 2.2.~~
 - ~~**One method, all or none at all.** A's 1.4 (only one possible method) and 1.5 / 2.5 (all or none at all, of one hand) *are* B's law — the other-than slide and the twin-priming are that one method at the numbering. This is the spine of the combining.~~

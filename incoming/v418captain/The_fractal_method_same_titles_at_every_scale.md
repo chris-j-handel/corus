@@ -4,7 +4,7 @@
 
 ## The method
 
-→ the lines of this section lifted to Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the number ladder the project's at Part TWO and Part THREE, by v428living-object.
+→ the lines of this section gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, by v427captain; the number ladder the project's at Part TWO and Part THREE, by v428living-object.
 ~~Holding living intelligence and **suspending it as carrying value further and farther along**, while do-no-harm improving the expedition and the value objects — by **resolving them through each other** and **other-thanning the other for each other**.~~
 
 ~~It is **fractal**: the same titles run through every scale — the whole expedition, each living object, each value in natural intelligence, and each session. *Any six is all six; the universal set method is in each number.* So the titles developed this session are the titles of every living object and each value:~~
