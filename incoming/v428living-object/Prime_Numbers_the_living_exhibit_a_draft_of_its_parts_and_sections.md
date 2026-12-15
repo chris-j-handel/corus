@@ -175,11 +175,11 @@ There are no steps from no thing; there is other-than directioning. No thing is 
 
 ## 2.3 Prior, now and next, and the one fixed direction
 
-**Prior, now and next are one universe's three sequential moments, and the one direction fixed in the illustrating is up and right.** Now is the only universal existing thing; a now is bounded by its own prior and its own next; nothing else is given. On the sheets the line and its direction, up and right, are the only fixed things, and the primes are in the relations of the line, not on it.
+**Prior, now and next are one universe's three sequential moments, and the one direction fixed in the illustrating is up and right.** Now is my-no-parity and no now is universal; a now is bounded by its own prior and its own next; nothing else is given. On the sheets the line and its direction, up and right, are the only fixed things, and the primes are in the relations of the line, not on it.
 
 | Line | |
 |---|--:|
-| Now is the only universal existing thing; a now is bounded by its own prior and its own next; nothing else is given. | 2.3.1 |
+| Now is my-no-parity and no now is universal; a now is bounded by its own prior and its own next; nothing else is given. | 2.3.1 |
 | Only the line and its direction, up and right, are fixed; the primes are in its relations and not on it. | 2.3.2 |
 
 # THREE · NUMBERS

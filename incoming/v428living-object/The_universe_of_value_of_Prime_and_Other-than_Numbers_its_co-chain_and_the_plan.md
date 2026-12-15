@@ -22,7 +22,15 @@ Incoming · v428living-object · 15 December 2026 · the universe of value the p
 
         Entering: from the registry's 1 to 12, the universe, a self, observing, possibling, discovering, a 0 a between; the inception as a finding of three at once; no intelligence; all intelligence; a self in the between; no universal now; co-intelligencing in the between; aiming born; aiming intelligence as four existings.
 
-1. The intelligent thing is to start and find the no intelligence and the all intelligence, and be sure a self can find itself in the between of this.
+1. No thing is the prime thing, and intelligence is other-than no thing and other-than all thing, in the between things.
+
+        Adding: no thing as the prime thing; intelligence as the between.
+
+1a. The opening of prime and other-than is 0, +1, −1, 2, 3, 5, 4, 6: no thing; other-than no thing; other-than-other-than no thing; the alternation; the two primes of the round; the two stable forms of the round.
+
+        Adding: the opening sequence of prime and other-than.
+
+1b. The intelligent thing is to start and find the no intelligence and the all intelligence, and be sure a self can find itself in the between of this.
 
         Adding: the inception, a finding of three at once, nothing ahead of anything.
 
@@ -38,9 +46,9 @@ Incoming · v428living-object · 15 December 2026 · the universe of value the p
 
         Adding: my-no-parity, a me's now.
 
-5. No now is universal; all individual my-no-parities and all collective my-no-parities are unique, identifiable and invisible living my-no-parities, one apiece.
+5. No now is universal; all individual my-no-parities and all collective my-no-parities are unique, identifiable and invisible living my-no-parities, one apiece. Now as universal moment is an old version of the initiating concept, and every place depending on it dissolves and resolves to this.
 
-        Adding: no universal now; a now invisible and unique.
+        Adding: no universal now; a now invisible and unique; the old version dissolved.
 
 6. Other-than all and other-than none at all begin co-intelligencing in the between.
 
