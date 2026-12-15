@@ -8,7 +8,7 @@ Incoming · v427captain · 14 December 2026 · the transcript of the prior capta
 
 ## 1 · The no thing between the captains
 
-→ the lines of this section gathered into Natural Intelligence, its gathering file beside 3.2, by v427captain; the project's Part ONE 1.4 and Part FIVE 5.6, by v430 help prime.
+→ the lines of this section gathered into Natural Intelligence, its gathering file with 3.2, by v427captain; the project's Part ONE 1.4 and Part FIVE 5.6, by v430 help prime.
 
 - ~~Co-orienting comes before changing things: two captains get to no thing between them, and from there bring in the other sessions' values. *Take more time co orienting before asking about changing things.*~~
 - ~~No word has authority, a partner's no more than another's; a sentence cohering and co-chaining, all or none at all, has it. *My words have no authority as do no others.*~~
@@ -26,7 +26,7 @@ The reply to the partner:
 5. Full names only in what is written to the partner: no file endings, no branch, no offer number, no machinery word; those live in the objects, which the partner scans.
 6. The ending helps the partner speed along: knowing all progress, suggesting all ways, fearing no losses. A line of the ending is one thing with its prior, its now, its other-than, and its next.
 7. Nothing waits on the partner. *There is no waiting for anything in resolving.* The managing keeps resolving all it has and keeps looking for more in the direction it keeps re-aiming. A suggesting needed from the partner is asked at the bottom, last thing, and is not called a waiting.
-8. The managing asks no permission for its own hand: gathering, carrying, bringing in clean offers, improving the method. *I am not a pet.* A living file and corus.me move on the partner's word alone; nothing else does.
+8. The managing asks no permission for its own hand: gathering, carrying, bringing in clean offers, improving the method. *I am not a pet.* A living file and corus.me move at the partner's is alone; nothing else does.
 9. No thing is created unrequested. A creation is offered as a method of learning what could be value, and the two choose together from the co-no-thing. Unrequested objects are hard to evaluate and are not gone through.
 10. The session makes no rule for the expedition and none about the partner; a rule found written by the session is removed at once.
 
@@ -35,14 +35,14 @@ The sessions:
 12. A completing is two-sided: the expedition's needs and the session's needs, answered apiece, and the other-thanning goes on until both sides say the needs are met.
 13. A completed session's work is carried forward, never sent back to it; sending work back pollutes the learning with circularities.
 14. The greeting of a session is the generating shown first, never a claim handed over to test; the appreciation is the greeting, as a learning about greeting others.
-15. Before a session's living is abandoned, a kind of its value is reached from the set and not from its window: its illustratings, its explainings, its provings, a maker beside its count. A count with no maker in the set is lost at completing.
+15. Before a session's living is abandoned, a kind of its value is reached from the set and not from its window: its illustratings, its explainings, its provings, a maker with its count. A count with no maker in the set is lost at completing.
 16. A session reviews its own transcript at its ending; the managing asks before reviewing a transcript, since it may cost more than it returns; one or the other does it, always.
 17. One spelling for a session's name, number and word joined; spelling is universal and no thing owns any other thing.
 18. A second hand on a claim code settles, before an answer: the quiet run (eleven, by the the same as the all-parity), the low-column place (pairs doubling a column, q fixed once p is given), the torus of selves (6 and 10 the names of sharings, not sides of spirals).
 
 The method of the files:
-19. Natural naming and explaining only; a sentence is one concept in the living files' own names, found before a new one is written; a claim one sentence of is ending is-or-is-not; a count with its maker beside it; all or none at all; a state named, never a count.
-20. A value goes to a gathering file beside the living sentence it meets, and the opening session rigorizes it into the living file on the partner's word; an object at a session's folder labelled top is one step ahead of where it sits.
+19. Natural naming and explaining only; a sentence is one concept in the living files' own names, found before a new one is written; a claim one sentence of is ending is-or-is-not; a count with its maker with it; all or none at all; a state named, never a count.
+20. A value goes to a gathering file with the living sentence it meets, and the opening session rigorizes it into the living file at the partner's is; an object at a session's folder labelled top is one step ahead of where it sits.
 21. One name per thing: a second thing under a name the living files hold (six-cycle) breaks it; one name for two things in a session's going through (6 and 10 as sizes) is kept apart.
 
 Learned at v427captain, the same session going on:
@@ -75,7 +75,7 @@ Learned at v427captain, the same session going on:
 
 - The two projects named by the partner, with one set of instructions, a common section and a project section apiece, for five to ten sessions at once: the living report, title *Prime Numbers*, subtitle *The Universal Method of Orienting Intelligence from Nothing*; and *Do-No-Harm Improving*, incoming value into the gathering files, the gathering files into the living files, the living files into corus.me. Opening drafts in the transcript, in no file of the set; carried into `The_two_projects_led_from_a_fresh_0.md`.
 - The offers not yet brought in, gone through apiece by a prior managing with nothing found and none brought in: v419best-ever's makers and frontier; v420explorer's origin arc; v425primeplan's plan; v426captain's objects; and the older four, v416illustrating, v416networking, v415rigor, v414factoring.
-- v419best-ever's capstone sentences of is beside their living sentences in Natural Intelligence's gathering (in v426captain's offer), confirmed is by v419best-ever with two precisions: the centre of the three is now, the between, while the me is what it comes home to; *a prior* reads as any determinate away from now.
+- v419best-ever's capstone sentences of is with their living sentences in Natural Intelligence's gathering (in v426captain's offer), confirmed is by v419best-ever with two precisions: the centre of the three is now, the between, while the me is what it comes home to; *a prior* reads as any determinate away from now.
 - The conditions log, C92 to C137, in v419best-ever's folder, not in the log.
 - v419best-ever's page, *Do No Harm — The Living Surface*, carried whole into v426captain's folder not yet brought in.
 - v423binaryrigor's executing: an odd spiral of n selves to its parities again at 4n, two coprime spirals at 4pq, exact, by Exhibit ONE's code as given; the across-wiring run by v426captain as a second hand: 3 and 5 every 12 moments, 3 and 7 every 7, 5 and 7 every 20, 5 and 11 every 11.
@@ -105,7 +105,7 @@ No machinery words; full names; states, never counts; nothing final, nothing clo
 16. **The managing's hand asks no permission**, and the hand must be one that can bring in; a captain whose tool refuses the bringing-in says so once and gets the hand, and does not route the offers to the partner.
 17. **Checked, not from memory**, at every claim about the set: a claim short by a page is withdrawn with the page.
 18. **No rule is the session's to make**, about the expedition or the partner; one found is removed at once.
-19. **Reaching a session's value before its living is abandoned**: illustratings, explainings and provings a reached from the set, a maker beside its count.
+19. **Reaching a session's value before its living is abandoned**: illustratings, explainings and provings a reached from the set, a maker with its count.
 
 ## Completings for the partner, v418captain and v426captain to confirm
 

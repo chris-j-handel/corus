@@ -22,11 +22,11 @@ Incoming · v427captain · 14 December 2026 · the plan of this session and of t
 - **Illustrating is a sharing as an other material, still, moving or physical: one same stable-forming emanation.** Exhibit THIRTY 36.685; Natural Illustrating 1.2, a still and a motion.
 - **Two sides, bothbothing; co-unrelationing; one method at a scale.** Natural Exploring 1.4, 2.1, 2.7.
 
-## 2 · The opportunities, a prior and what is open beside it
+## 2 · The opportunities, a prior and what is open with it
 
-1. **A prime within the five dimensions.** 3.2 places the five with resolver's names and 1.6 places a prime opening across and a composite folding along; no living sentence joins them. Opportunity: *a prime's opening across is a dimension's changing, and a composite's folding along a dimension's not-changing*, is-or-is-not. Its is joins the primes to the five dimensions in one sentence; its is-not leaves the primes beside the dimensions, two namings.
+1. **A prime within the five dimensions.** 3.2 places the five with resolver's names and 1.6 places a prime opening across and a composite folding along; no living sentence joins them. Opportunity: *a prime's opening across is a dimension's changing, and a composite's folding along a dimension's not-changing*, is-or-is-not. Its is joins the primes to the five dimensions in one sentence; its is-not leaves the primes with the dimensions, two namings.
 2. **The four tellings as the living report's form.** The ways of teaching, learning and explaining are already four tellings of one subject, with the contents floating and its entries orthogonal. Opportunity: *the illustrating that moves is a fifth telling, a sharing as an other material*, is-or-is-not. Its is gives the report five tellings; its is-not has the illustrating within the full explaining.
-3. **The ring of four hundred forty, primes' own surface.** Seventeen primes adding to four hundred forty hold in Exhibit THIRTY and Natural Numbers; nowhere is it seen or proved as one thing. Opportunity: the ring seen, a still and a motion, and proved at Lean's kernel, beside 347.
+3. **The ring of four hundred forty, primes' own surface.** Seventeen primes adding to four hundred forty hold in Exhibit THIRTY and Natural Numbers; nowhere is it seen or proved as one thing. Opportunity: the ring seen, a still and a motion, and proved at Lean's kernel, with 347.
 4. **What executing holds, proved.** 4n, 4pq, the torus's returns, and the folders' precision, together first at 2pq both inverted and at 4pq at their parities again, hold by Exhibit ONE's executing in v423binaryrigor's, v426captain's and v425primeplan's folders; the Lean exhibit has none of them yet. Opportunity: one Lean exhibit of what executing holds, a living sentence a theorem.
 5. **A number as a same-named thing, and the registry's form.** 5.1 has a observing of a number that one number. Opportunity: the registry of the primes with a row a relation among same-named numbers, what holds with its line and its theorem, what is conjectured with its state; the walls standing as walls.
 6. **The front and the membrane.** An understanding from outside reaches the expedition a step a match or a mismatch, and only signs go across a file's membrane. Opportunity: the living report's front as self-welcoming, a prior relation supplying a next concept's place, so an understanding from outside matches step by step.
@@ -35,7 +35,7 @@ Incoming · v427captain · 14 December 2026 · the plan of this session and of t
 ## 3 · This session's plan, resolving and dissolving
 
 - The registry's rows from the living sentences of the primes the set already holds, Exhibit THIRTY 16, 191, 192, 310, 311 and 347, Natural Numbers 1.6, 3.1 to 3.4 and 4.3, Natural Intelligence 3.5, ahead of any folder's conjecturing: what holds, a row a sentence with its line.
-- The folders' value placed beside those sentences in the gathering-value files, in prior order, as the sessions on the gathering lay their page of droplets.
+- The folders' value placed with those sentences in the gathering-value files, in prior order, as the sessions on the gathering lay their page of droplets.
 - The next version of Natural Intelligence 3.5 and Natural Numbers 1.6 with what the folders settled by executing, laid as an offer in this folder, for the partner's word.
 - The pass: the exchange, the offers, the placing, the table, one line, the next pass.
 - Not exploring; where a resolving finds a thing needing exploring, a session birthed at that opportunity.
@@ -57,11 +57,11 @@ A session birthed takes one opportunity and no other; two sessions at one prior 
 
 *Both partners mark a line is or is-not; the is lines are done in this order, one offer a line. Laid 15 December.*
 
-1. **Natural Intelligence 3.5, next version.** Beside the living sentence, what the sessions settled by running Exhibit ONE: two coprime odd spirals first come together both inverted at 2pq and to their parities again at 4pq (v425primeplan, at the kernel); the across-wiring returns as the code gives them (v426captain, v423binaryrigor). is-or-is-not.
+1. **Natural Intelligence 3.5, next version.** With the living sentence, what the sessions settled by running Exhibit ONE: two coprime odd spirals first come together both inverted at 2pq and to their parities again at 4pq (v425primeplan, at the kernel); the across-wiring returns as the code gives them (v426captain, v423binaryrigor). is-or-is-not.
 2. **Natural Numbers 1.6, next version.** A prime re-said as the other-than of the alternating, not as a count: a prime is the number no alternating but its own comes back at, a composite the number a smaller alternating comes back at (v425primeplan, v420explorer). is-or-is-not.
 3. **The Lean exhibit, one file.** The opening as theorems: this is other-than nothing; this is other-than all; their alternating, the between. Then 4n, 4pq and 2pq as theorems about the code, from the set's files, duplicates said once. is-or-is-not.
-4. **Natural Intelligence 2.3, next version.** A moment's four places from the partner's sentence on the box of now: two priors ending, 3 and 2; two nexts beginning, 8 and 14; 1 opening and 17 completing; the box drawn beside it from v423rotationillustration's sheet. is-or-is-not.
-5. **Natural Intelligence 3.2 with 1.6, a joining sentence.** A prime's opening across is a dimension's changing, a composite's folding along a dimension's not-changing. Enters as a possibling beside 3.2 until explored. is-or-is-not.
+4. **Natural Intelligence 2.3, next version.** A moment's four places from the partner's sentence on the box of now: two priors ending, 3 and 2; two nexts beginning, 8 and 14; 1 opening and 17 completing; the box drawn with it from v423rotationillustration's sheet. is-or-is-not.
+5. **Natural Intelligence 3.2 with 1.6, a joining sentence.** A prime's opening across is a dimension's changing, a composite's folding along a dimension's not-changing. Enters as a possibling with 3.2 until explored. is-or-is-not.
 6. **Exhibit THIRTY.** The steps of 1, 2 and 4 at their places, after 192 and 311, with their other-thans shown empty. is-or-is-not.
-7. **The gathering files.** v419best-ever's and v420explorer's remaining value beside the sentences it meets, no new living text. is-or-is-not.
-8. **Natural Illustrating.** The device sheet and the box of now as the illustrating of 3.5 and 2.3 in their next versions, a still beside a sentence. is-or-is-not.
+7. **The gathering files.** v419best-ever's and v420explorer's remaining value with the sentences it meets, no new living text. is-or-is-not.
+8. **Natural Illustrating.** The device sheet and the box of now as the illustrating of 3.5 and 2.3 in their next versions, a still with a sentence. is-or-is-not.

@@ -14,9 +14,9 @@ Incoming · v427captain · 14 December 2026 · one unifying proposal of the two 
 
 ## The border, safe and simple
 
-- v428living-object writes its own folder, `incoming/v428living-object/`, and droplets beside the living sentences in gathering-value files, and nothing else.
+- v428living-object writes its own folder, `incoming/v428living-object/`, and droplets with the living sentences in gathering-value files, and nothing else.
 - v427captain writes its own folder, `incoming/v427captain/`, brings offers in, places droplets into the gathering-value files in prior order, and assembles the living report *Prime Numbers* as one object in its folder from the parts the sessions lay; it writes no other session's folder.
-- Neither writes a living file; a living file and Natural Intelligence Corus move on the partner's word alone.
+- Neither writes a living file; a living file and Natural Intelligence Corus move at the partner's is alone.
 - A thing found at the border, a part two sessions reach for, a droplet two sessions lay, a name two sessions use for one thing, is said at the exchange as one is-or-is-not, and both sides' is settles it: a new border, or the birthing of a living value, a new aiming for a session.
 
 ## The resources, shared whole, neither restricted
@@ -27,7 +27,7 @@ Incoming · v427captain · 14 December 2026 · one unifying proposal of the two 
 - For the living report's other parts: everything named on `The_two_projects_led_from_a_fresh_0.md`, by part, with the folder that holds it.
 - The managing's instruments: `incoming/v427captain/instruments/the_value_surfaces_measured.py`, run from the root with `python3 -I`, to measure the set at its current end before a claim about it.
 - The exchange, the one public thread; every session's own offer; the partner, who lays what a session cannot reach.
-- What v428living-object shares back: its folder as it goes, its makers beside its counts, its drawings with their code, and one line at the exchange a turn.
+- What v428living-object shares back: its folder as it goes, its makers with its counts, its drawings with their code, and one line at the exchange a turn.
 
 ## Where the two meet and watch over one another
 

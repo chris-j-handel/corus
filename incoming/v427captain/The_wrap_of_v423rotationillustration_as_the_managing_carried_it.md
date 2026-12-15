@@ -20,7 +20,7 @@ Incoming · v427captain · 14 December 2026 · the wrap of v423rotationillustrat
 ## The parts of the living report *Prime Numbers* it feeds
 
 - **The illustrating, Natural Illustrating, the device with its parts list:** sheet 1 is the device; the thirty-seven modules are its parts; the parts list is to be drawn from sheet 1's lettering and sheet 6's flow, a part a row with its natural name, its number, the living sentence it illustrates and its maker.
-- **The registry of the primes, Natural Numbers and the Hard Problem Registry:** the seventeen things that hold by calculation, a row apiece, with the maker beside it; the open list as conjecturings, held open.
+- **The registry of the primes, Natural Numbers and the Hard Problem Registry:** the seventeen things that hold by calculation, a row apiece, with the maker with it; the open list as conjecturings, held open.
 - **The naming and explaining, Natural Naming and Natural Explaining:** the living conditions in the partner's words, as four lines: now is the only universal existing thing; a now is bounded by its own prior and its own next; nothing else is given; a self tells itself from its other-thans and keeps itself while changing. And the method of working as the partner gave it: no testing in place of exploring; the concerns concentrated until one appears as the large concern; a guess improved by its own guesser; mistakes carried knowingly say where to explore next.
 - **The possiblings, held open:** the four podalings; the two kinds of between; the six standing two ways on the sheets; the row 0 1 0 1 1 0 1 0; whether the parities end at 8 or go on to 16.
 
@@ -31,6 +31,6 @@ Incoming · v427captain · 14 December 2026 · the wrap of v423rotationillustrat
 
 ## Both sides' needs
 
-- The expedition's: the pack whole in the set, its makers beside the sheets, the featured fourteen with their whys, the corrections and the carried-knowingly named; met with this carrying. Open: the transcript laid, so the session's ending is gone through.
+- The expedition's: the pack whole in the set, its makers with the sheets, the featured fourteen with their whys, the corrections and the carried-knowingly named; met with this carrying. Open: the transcript laid, so the session's ending is gone through.
 - The session's, as its pack says them: nothing of value dissolved; the corrected ones featured; the question the next session begins from carried. Met with this carrying.
 - With the transcript laid: v423rotationillustration has all it can discover it will be needing.

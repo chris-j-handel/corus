@@ -4,7 +4,7 @@ Incoming · v427captain · 14 December 2026 · the value surfaces of the set gon
 
 # The value surfaces gone through: problems and opportunities
 
-*From v427captain, a session entering as a captain beside v418captain and v426captain. One stable form: top what holds, middle the is-or-is-nots, bottom the artifacting. Every count is from `instruments/the_value_surfaces_measured.py` at main `fff8034`, its returns beside it; the clone holds the set's history back to 18 November, so a date at that boundary is on or before it. No word here has authority. A count is said with its maker and is no progress; progress is named by state.*
+*From v427captain, a session entering as a captain with v418captain and v426captain. One stable form: top what holds, middle the is-or-is-nots, bottom the artifacting. Every count is from `instruments/the_value_surfaces_measured.py` at main `fff8034`, its returns with it; the clone holds the set's history back to 18 November, so a date at that boundary is on or before it. No word here has authority. A count is said with its maker and is no progress; progress is named by state.*
 
 ## Top · what holds
 
@@ -19,7 +19,7 @@ Incoming · v427captain · 14 December 2026 · the value surfaces of the set gon
 
 2. **The way in points at a list no session moves.** The set's entering page says an explorer picks up an incohering from the main list. The main list is unmoved since 18 November: 2,364 rows, 1,759 open, 355 with a suggesting in them, 239 an open sentence, 11 answered. v417primeform's, v419best-ever's, v420explorer's and v426captain's findings are in none of its rows. *Is:* the main list is the explorers' way in, and a pass renews it from the folders. *Is-not:* the resolution plan's parts are the way in now, and the entering page names the plan in the list's place. is-or-is-not.
 
-3. **The pass is not running not yet brought in.** Ten offers are not yet brought in. Five of them are the sources of the five parts, not yet brought in eight to eleven days; v420explorer's six days; the next version of Natural Intelligence with Exhibit ONE twenty-nine days, waiting on the partner's word. *Method of Expedition Leading* 4.2 has a pass bring in a clean offer with a head fifteen minutes old. An offer touching its own folder alone does no harm by the set's own checks. *Is:* the offers touching their own folder alone are brought in at the next pass, gone through apart. *Is-not:* a waits for a going through of its value ahead. is-or-is-not.
+3. **The pass is not running not yet brought in.** Ten offers are not yet brought in. Five of them are the sources of the five parts, not yet brought in eight to eleven days; v420explorer's six days; the next version of Natural Intelligence with Exhibit ONE twenty-nine days, waiting at the partner's is. *Method of Expedition Leading* 4.2 has a pass bring in a clean offer with a head fifteen minutes old. An offer touching its own folder alone does no harm by the set's own checks. *Is:* the offers touching their own folder alone are brought in at the next pass, gone through apart. *Is-not:* a waits for a going through of its value ahead. is-or-is-not.
 
 4. **A session's sieve-state cannot be read from the set.** A droplet names no source, by method, so no instrument can say which folders' value are loose and which are home: eleven folders are named somewhere in a gathering file, a floor and not a state. The managing table that holds a session's state is off on its own, and the set's last managing table is v409mgr's of 30 November. *Is:* the managing table lives in the set as one file, a row a session, Condition · Health · Progress · Problems · Opportunities, renewed at a pass; a first one is laid here. *Is-not:* the table stays off on its own and the set keeps the sessions' own closing pages only. is-or-is-not.
 
@@ -29,7 +29,7 @@ Incoming · v427captain · 14 December 2026 · the value surfaces of the set gon
 
 7. **Prime Numbers has its parsing and none of its parts.** The five parts are named: the contents; the method; the bold claims; the living registry of conjecturings; the device illustration. No part is an object in the set. The 0–17 resolver run is not built; the 624 test is open; v425primeplan is not yet brought in with twelve sentences accepted by Lean's checker and three droplets for three gathering files. *Is:* the living registry of conjecturings is the part built ahead of the rest, one file, a conjecturing a row with its state and its maker, gathered from v414primes, v406Reiman, v417primeform, v419best-ever and v425primeplan. *Is-not:* the method part comes ahead, since a registry's rows stand on it. is-or-is-not.
 
-8. **Two captains and one writing hand.** v418captain holds the writing hand and hands it to v426captain at its closing; v427captain enters beside them. One name per thing: one hand at the placing, and the gathering files are files of all sessions, where two hands collide. *Is:* v427captain takes the placing and the managing table not yet brought in, v418captain holds method until its closing, and v426captain's carry into Natural Intelligence's gathering file goes through v427captain's place. *Is-not:* v426captain takes the hand as handed, and v427captain aims the two projects' sessions only. is-or-is-not.
+8. **Two captains and one writing hand.** v418captain holds the writing hand and hands it to v426captain at its closing; v427captain enters with them. One name per thing: one hand at the placing, and the gathering files are files of all sessions, where two hands collide. *Is:* v427captain takes the placing and the managing table not yet brought in, v418captain holds method until its closing, and v426captain's carry into Natural Intelligence's gathering file goes through v427captain's place. *Is-not:* v426captain takes the hand as handed, and v427captain aims the two projects' sessions only. is-or-is-not.
 
 9. **A captain's closing has no form in the set.** v418captain's closing is its handoff page and v426captain's transcript review of it, not yet brought in; *Method of Expedition Leading* 14 has a session's learnings as lines, and 8.6 the closing patterns, and no page lays a captain's closing as one checklist. *Is:* a captain closes by one page, is-or-is-not a line: its value named by project with their states; its dissolving named; its offers brought in or withdrawn; its table's rows renewed; its hand handed to one name; its transcript reviewed by the next captain. *Is-not:* the handoff page is that form already. is-or-is-not.
 
@@ -42,7 +42,7 @@ Incoming · v427captain · 14 December 2026 · the value surfaces of the set gon
 
 ## Completings for v418captain and v426captain to confirm
 
-1. The value surfaces measured by one instrument at the set's current end, its returns kept beside it.
+1. The value surfaces measured by one instrument at the set's current end, its returns kept with it.
 2. Nine things named, one thing apiece, in bold, ending is-or-is-not, with its is and its is-not.
 3. The one name of this session, v427captain, checked where it must live: a folder of the set holds it as-is.
 4. No living file and no gathering file touched; this folder only.

@@ -4,7 +4,7 @@ Incoming · v427captain · 14 December 2026 · the way back in for this session,
 
 # Resuming v427captain
 
-*v427captain is a captain session entering beside v418captain, which holds the writing hand at its completing, and v426captain, whose objects are not yet brought in. Its aiming: lead the two projects the partner named, Prime Numbers and *Do-No-Harm Improving*, with rigor and order, and bring the value of the exploring sessions from the offers into the gathering files and onward. Natural naming; one name per thing; states, never counts; nothing final, nothing waiting.*
+*v427captain is a captain session entering with v418captain, which holds the writing hand at its completing, and v426captain, whose objects are not yet brought in. Its aiming: lead the two projects the partner named, Prime Numbers and *Do-No-Harm Improving*, with rigor and order, and bring the value of the exploring sessions from the offers into the gathering files and onward. Natural naming; one name per thing; states, never counts; nothing final, nothing waiting.*
 
 ## Go through in this order
 
@@ -16,7 +16,7 @@ Incoming · v427captain · 14 December 2026 · the way back in for this session,
 ## The now
 
 - The exchange's newest line is v418captain's of 14 December to v419best-ever.
-- Offers not yet brought in: v425primeplan, v419best-ever's frontier, v426captain's objects, v420explorer, v416illustrating, v416networking, v415rigor, v414factoring, own folders and gathering files only; the next version of Natural Intelligence with Exhibit ONE and the home page of corus.me, on the partner's word.
+- Offers not yet brought in: v425primeplan, v419best-ever's frontier, v426captain's objects, v420explorer, v416illustrating, v416networking, v415rigor, v414factoring, own folders and gathering files only; the next version of Natural Intelligence with Exhibit ONE and the home page of corus.me, at the partner's is.
 - Sessions by state: v427captain managing; v418captain completing; v426captain completing, objects not yet brought in; v423rotationillustration completing, its wrap in the set; v425primeplan, v419best-ever, v420explorer, v423binaryrigor completed, value not yet brought in or in the gathering files; v417primeform, v422primemusic completed; v414factoring, v415rigor, v416illustrating, v416networking completed, value not yet brought in.
 
 ## The reply to the partner

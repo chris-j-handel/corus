@@ -11,7 +11,7 @@ The managing struggled each time it made a thing of its own, a name, a plan, a p
 ## The learnings, the shape of each error, and what resolved it
 
 **1. No name is coined, varied or given for a time; each thing has its one inside name and is used by it.**
-The shape: *the illustrating of the two words*, *the public claiming document*, P1 to P6, Project ONE and TWO, *rooms*, *at the door*, *the door*, *lift*, *lifting*, *the seam*, *the pass*, each a label the managing made for a thing the set already names. The partner: *this is giving something a slang name and it is immediately incompetencing*; *i do not know anything about rooms*; *i do not understand anything about lifting*. Resolved by: the thing said in the partner's own words as its explaining, or by the exhibit it is of, and the labels swept out of the pages and the exchange.
+The shape: *the illustrating of the two words*, *the public claiming document*, P1 to P6, Project ONE and TWO, *rooms*, *at the door*, *the door*, *lift*, *gathering*, *the seam*, *the pass*, each a label the managing made for a thing the set already names. The partner: *this is giving something a slang name and it is immediately incompetencing*; *i do not know anything about rooms*; *i do not understand anything about gathering*. Resolved by: the thing said in the partner's own words as its explaining, or by the exhibit it is of, and the labels swept out of the pages and the exchange.
 
 **2. Nothing is decided alone; a thing carried over from a prior page as settled is a creating.**
 The shape: the living report's home named as Exhibit THREE Natural Numbers from v414primes' page; the partner: *when did this get decided. are you creating*. Resolved by: withdrawn; a home is settled by both sides' is; a prior's choice for its own thing is not a choice for ours.
@@ -35,7 +35,7 @@ The shape: troubles told by dates, *unmoved since 18 November*; the loosest valu
 The shape: *waiting for the partner's is*, *waiting for another hand*, rows said to wait for v431 help captain, a step said to wait on a line at the exchange. The partner: *are you saying something is waiting for a different session as this is not our method*; *do we need more affirming to know where this is*. Resolved by: the table is the affirming; a thing not in the table is not open by the table; the managing's hand asks no permission; any hand does what is open.
 
 **9. One public place, one table, each hand its own column, all work inside it and no work anywhere else.**
-The shape: a folder a session, an offer at the door, a managing table of seventeen tabs, a plan page apiece, the value copied into the table. The partner: *why isnt everyone all writing into the same public shared table where each has their own columns*; *i am trying to knock down all these closable doors and secret storage places*; *the table does not carry the value only the aiming and naming of the tagging of the value*. Resolved by: the one table at the root, a row a value, a column a session, the compare the managing's; the sheet's first tab the plan both read; columns folded at their work done and the work going on to the right.
+The shape: a folder a session, an offer not yet in the set, a managing table of seventeen tabs, a plan page apiece, the value copied into the table. The partner: *why isnt everyone all writing into the same public shared table where each has their own columns*; *i am trying to knock down all these closable doors and secret storage places*; *the table does not carry the value only the aiming and naming of the tagging of the value*. Resolved by: the one table at the root, a row a value, a column a session, the compare the managing's; the sheet's first tab the plan both read; columns folded at their work done and the work going on to the right.
 
 **10. One best of everything; the rest resolves into it and dissolves.**
 The shape: each captain made a tab, a plan, a copy; sixteen tabs no one read. The partner: *we can only have one best of every thing we need and all others resolve into it and dissolve away from us*. Resolved by: one tab renewed, the how-to off the page and into Natural Expeditions' Part Three, the prior plans folded in.
@@ -91,7 +91,7 @@ The shape: Prime Numbers, Prime and Other-than Numbers, two spellings. Resolved 
 - Each value gathered into a gathering file with its sentence, struck through at its page, the page marked with the place it went.
 - The two sides' separating plans written by their forward captains and read the same by all four at the method and at the origin using.
 - The leading method written once at Natural Destinies' gathering head, four sayings at four ages as one, the older dissolving into the newest.
-- The narrator words, *product*, *inverting*, *lifting*, *at the door* and the coined names dissolved at Natural Naming 2.4 and swept from each hand's own words.
+- The narrator words, *product*, *inverting*, *gathering*, *at the door* and the coined names dissolved at Natural Naming 2.4 and swept from each hand's own words.
 - One thousand five hundred and eight ending branches carried as prior at zzz names.
 - The captaining rolling forward with nothing in a conversation alone.
 

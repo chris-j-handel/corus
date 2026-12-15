@@ -57,7 +57,7 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 2. **The naming state at ONE Inception's third section**: *my-no-parity* as the name of a me's now, is-or-is-not at the partner's sentence; the living conditions dissolve into it at Natural Naming 2.4.
 3. **Natural Intelligence after this opening concept**, likely on both sides by the partner's reading, settled by no one yet; its next version's opening co-chained from no-thing-existing is a candidate at Natural Intelligence's gathering head.
 4. **The older gathering files, November's droplets**, carry *by no authority* and other narrator words in many places; a later language pass, the other-than side's next b.
-5. **The dissolved words**: *at the door* sits still at twelve cells of v428living-object's column; its own hand as it passes. Each hand re-says its own words as dissolvings come: the narrator words, *beside* as a place word, *lifted*, *product*, *inverting*, *rule*, *clock*, *count*.
+5. **The dissolved words**: *at the door* sits still at twelve cells of v428living-object's column; its own hand as it passes. Each hand re-says its own words as dissolvings come: the narrator words, *with* as a place word, *gathered*, *product*, *inverting*, *rule*, *clock*, *count*.
 
 ## The method of the managing's pass, each three minutes
 

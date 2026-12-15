@@ -53,7 +53,7 @@ Incoming · v427captain · 15 December 2026 · the folders of the incoming, a ro
 | v408illustrating | prior | a partner's is-not of direction and of a number's place, said again in natural naming | — |
 | v408mgr | prior | 25 November 2026, as v408primes opens | — |
 | v408natural | prior | 29 November 2026 | — |
-| v408primes | prior | value found beside the primes, for its own living homes | — |
+| v408primes | prior | value found with the primes, for its own living homes | — |
 | v409mgr | prior | a partner's sayings of the day, as said, gathered from the exchange | — |
 | v409pvnp | prior | the page for resuming: what to pick up in its order, and the commands | — |
 | v410euler | prior | the session at a glance, in plain words: what we are aiming at, our place now, and what is next | — |
