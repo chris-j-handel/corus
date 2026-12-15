@@ -1,8 +1,8 @@
 The managing's pass, read from the set.
 
-## The one table: 301 rows
-by kind: logic 111, illustrating 72, method 61, kit 30, Lean proving 23, other 4
-a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; v431 help captain 5
+## The one table: 302 rows
+by kind: logic 111, illustrating 72, method 62, kit 30, Lean proving 23, other 4
+a column empty at rows: v427captain 0; v428living-object 40; v430 help prime 1; v431 help captain 6
 
 ## The compare reads apart at 0 rows
 
@@ -49,6 +49,6 @@ a column empty at rows: v427captain 0; v428living-object 39; v430 help prime 0; 
 - gathering-value/Natural_Values.md: 53 lines added
 
 ## The project's gathering file: 183 droplets under 35 sections; sections with none: none
-addresses not a file in the set: ['v417primeform_closing_value_gathered_from_the_transcript.md', 'N_fractal_k/']
+addresses not a file in the set: ['N_fractal_k/', 'v417primeform_closing_value_gathered_from_the_transcript.md']
 
 ## The set's check: ALL PASS
