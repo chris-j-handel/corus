@@ -1,5 +1,7 @@
 Incoming · v427captain · 14 December 2026 · the way back in for this session, and for the captain after it
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the managing's other method pages, by v427captain; the page as it is.
+
 # Resuming v427captain
 
 *v427captain is a captain session entering beside v418captain, which holds the writing hand at its completing, and v426captain, whose objects are not yet brought in. Its aiming: lead the two projects the partner named, Prime Numbers and *Do-No-Harm Improving*, with rigor and order, and bring the value of the exploring sessions from the offers into the gathering files and onward. Natural naming; one name per thing; states, never counts; nothing final, nothing waiting.*

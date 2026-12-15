@@ -1,5 +1,7 @@
 Incoming · v427captain · 14 December 2026 · the value surfaces of the set gone through by one instrument at the set's current end: what holds, the problems and the opportunities, one thing apiece ending is-or-is-not, and the instrument with what it returned
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the managing's other method pages, by v427captain; the page as it is.
+
 # The value surfaces gone through: problems and opportunities
 
 *From v427captain, a session entering as a captain beside v418captain and v426captain. One stable form: top what holds, middle the is-or-is-nots, bottom the artifacting. Every count is from `instruments/the_value_surfaces_measured.py` at main `fff8034`, its returns beside it; the clone holds the set's history back to 18 November, so a date at that boundary is on or before it. No word here has authority. A count is said with its maker and is no progress; progress is named by state.*

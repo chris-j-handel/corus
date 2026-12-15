@@ -1,5 +1,7 @@
 Incoming · v427captain · 15 December 2026 · the exhibit the partner named, Natural Expeditions, subtitle Bi-coupling explorers and destinies: the pieces of it already in the living files, where each is, and the merge plan the Living File Registry already holds and no session has yet done
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the managing's other method pages, by v427captain; the page as it is.
+
 # Natural Expeditions · the pieces in the living files, and the merge plan not yet done
 
 *From v427captain. The partner's word: this plan belongs as an exhibit, title **Natural Expeditions**, subtitle **Bi-coupling explorers and destinies**; the point of it is to find the aiming and all now-existing intelligence and all now-existing nothing, find the way into the changing between, and follow the bi-foldings in the surface to the prime crossings; the instructions about the managing table move here, and the table stays for captains with experience. Everything below is read from the set at its current end; a line's place is given. No word here has authority.*

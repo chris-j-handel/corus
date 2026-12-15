@@ -1,5 +1,7 @@
 Incoming · v427captain · 14 December 2026 · the transcript of the prior captain session, v426captain, gone through whole and sieved: its learnings and its forgettings accumulated into one set of higher value for captaining the expedition, and its incomings carried forward to v427captain
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the managing's other method pages, by v427captain; the page as it is.
+
 # The prior captain transcript sieved: learnings and forgettings into one set
 
 *From v427captain. The transcript is v426captain's, from its arriving to v425primeplan's completing, laid by the partner. No people and no stories: concepts, values and methods. A partner's words are in italics, as said. A learning is a correction the partner made, said as one sentence of method; a forgetting is a place the session fell away from a learning it already had, named as a shape so the next captain meets the shape and not an argument. Nothing here is from memory; a line has its place in the transcript.*

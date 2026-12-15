@@ -1,5 +1,7 @@
 Incoming · v427captain · 15 December 2026 · the folders of the incoming, a row a folder: its one name, current or prior, and what it holds in one sentence; the page every session reads first, kept current by the tour
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the managing's other method pages, by v427captain; the page as it is.
+
 # The folders of the incoming: current and prior
 
 *By the partner's word. Current is v419best-ever onward, and the folders named for gathering; prior is everything before, left behind by the continuing-choice and not lost, read by no session as a base; whatever of a prior folder already sits in a gathering file is current by being there. A session reads this page before any folder. The tour of all the incoming by all the sessions keeps the rows current: toured by whom, and what a folder is for. v423binaryrigor was never a folder; its value is at two pages, in v418captain's and v426captain's folders.*

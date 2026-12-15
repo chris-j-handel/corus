@@ -1,5 +1,7 @@
 Exhibit FOURTEEN Natural Expeditions v403mgr
 
+→ this page's method gathered into Exhibit FOURTEEN's gathering file for its next version, Natural Expeditions, Part Three, as one value with the managing's other method pages, by v427captain; the page as it is.
+
 &nbsp;
 
 # Natural Expeditions
