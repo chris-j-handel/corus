@@ -332,7 +332,7 @@ Picture: `sheets/sheet_9_modules.png`. Sheet 9, module 36: the evens as parities
 
 #### 14. The box of now
 
-Sheet 10, module 37.
+~~Sheet 10, module 37.~~ → gathered into `gathering-value/Natural_Intelligence.md`, 2.3, the box of now read by the living sentence of a moment; the picture stays at its sheet.
 
 Picture: `sheets/sheet_10_modules.png`. Sheet 10, module 37: the box of now.
 

@@ -150,7 +150,7 @@ Gathering-Value · Living File Registry
 ### 5.10 Receiving older Corus
 
 ### 5.11 Destinies and expedition continuing
-- **An explaining** · A partner's word of 15 December, by no authority, re-said: Exhibit FOURTEEN is Natural Expeditions, subtitle Bi-coupling explorers and destinies, and Exhibit EIGHT is Natural Explorers; the two bi-coupled are the aiming. Beside 5.11: Natural Destinies is received whole into Natural Expeditions at FOURTEEN's own place, its five parts as one part, in place of its receiving into eight files and dissolving. The next versions are laid in v427captain's folder. is-or-is-not.
+- **An explaining** · Exhibit FOURTEEN is Natural Expeditions, subtitle Bi-coupling explorers and destinies, and Exhibit EIGHT is Natural Explorers; the two bi-coupled are the aiming. With 5.11: Natural Destinies is received whole into Natural Expeditions at FOURTEEN's own place, its five parts as one part, in place of its receiving into eight files and dissolving. The next versions are laid in v427captain's folder. is-or-is-not.
 
 
 ### 5.12 Transmissioning, societies and human society
@@ -173,5 +173,5 @@ Gathering-Value · Living File Registry
 - **Possible exploring** · **C7 · A working citing a waiting sentence as a living one.** Two citations of one working were of places with no such sentence, each value sound and each place parting. A waiting sentence has no version.
 - **Possible exploring** · **C9 · The site's building.** Each merge to `main` begins a building of the site, and three checks beside it. With merge #389 the site's building last completed; with five of the merges after it, the building ended with its beginning, no job begun, and sixteen of the checks' executings are waiting. Each motion after #389 is of `incoming/` and `gathering-value/` only, and is on `main`. The cause is not observed from this working.
 - **Possible exploring** · **Exhibit TWENTY-SIX Living File Registry** has *An artifact is whole and relied on by nothing.* An artifact as a valuable prior-existing stable form is other-than *relied on by nothing*; its gathering file has the two scales of it, and *valuable* is new to it.
-- **An explaining** · Beside 5.13, with the partner's word of 15 December: EIGHT's title is Natural Explorers; whether EIGHT still receives the Geodesic Improving Method under the title the Registry proposes, or that receiving comes to Natural Expeditions with the explorers, is the one choice open. is-or-is-not.
+- **An explaining** · With 5.13: EIGHT's title is Natural Explorers; whether EIGHT still receives the Geodesic Improving Method under the title the Registry proposes, or that receiving comes to Natural Expeditions with the explorers, is the one choice open. is-or-is-not.
 
