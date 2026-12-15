@@ -14,6 +14,7 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 - The third step begun: the inception's five sections reviewed by the droplet standard, a row a section under the heading *The third step at the project's side* at the one table, the values of the next version in this column, artifact struck with why at the gathering file, a prior name pointed at; the compare the same at each.
 - The inception's next version, its own file with the prior at its side, the example of the writing of a section, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_ONE_Inception_the_next_version.md`.
 - Directioning's three sections reviewed and its next version written, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_TWO_Directioning_the_next_version.md`.
+- The modules, a concept a well-explaining, fourteen, floating at the head of the project's gathering file, the whole object's coherings, co-chainings and improvings dissolved into them, the hardest first, by the partner's sentences; the third step's rows and the two next versions suggestings behind them.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 
 ## Plans, as they are now
