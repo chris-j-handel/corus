@@ -9,9 +9,11 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 
 ## 29 — A bi-coupling is a self
 
-→ lifted to Prime and Other-than Numbers, the gathering file, co-intelligencing in the between, and an aiming born, 15 December, v428living-object
+→ the droplets of this section and the next gathered into Natural Intelligence, its gathering file beside the opening, by v427captain, and pointed at from the Co-Chaining Logic Registry's gathering; the same the project's at Part ONE 1.4, by v428living-object.
 
-- **An explaining** · "A **bi-coupling** is a self." (opening 29) read with "Naming a relation
+→ gathered into Prime and Other-than Numbers, the gathering file, co-intelligencing in the between, and an aiming born, 15 December, v428living-object
+
+- ~~**An explaining** · "A **bi-coupling** is a self." (opening 29) read with "Naming a relation
   gives it no separate existing. Naming a coupling supplies no further self between coupling
   selves, as naming all existing things supplies no further self outward of them." (Equilibria
   Registry 1.3). One whole, two sides, no incohering between them:
@@ -21,7 +23,7 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
   of its two members, as "the universe as one thing beside its things is exclusivity, and it is
   not possibly existing … the universe exists as its things exist" (Equilibria Registry 1.1).
   The couple-self stands to its two selves as the universe stands to its things: a whole that
-  is, with nothing beside its parts.
+  is, with nothing beside its parts.~~
 
 - **Its is-not** · "A bi-coupling is not a self" denies the coupling its own going-on. But the
   coupling same-exists — it goes on, moment after moment, as the same coupling — so it carries
@@ -36,9 +38,9 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 
 ## 33 — Other-than other-parity is same-existing
 
-→ lifted to Prime and Other-than Numbers, the gathering file, all-parity universal, and not in a me's now, 15 December, v428living-object
+→ gathered into Prime and Other-than Numbers, the gathering file, all-parity universal, and not in a me's now, 15 December, v428living-object
 
-- **An explaining** · By binary logic other-than(other-than(X)) = X, so with other-parity =
+- ~~**An explaining** · By binary logic other-than(other-than(X)) = X, so with other-parity =
   other-than all-parity (opening 32), *other-than other-parity* = all-parity. all-parity is the
   set of the self's own me-parities (31, a bi-coupling's me, 30). The self same-exists —
   me-now is a same-existing me now-existing (27); a self is a same-named now-existing thing with
@@ -49,7 +51,7 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 - **Its is-not** · "Other-than other-parity is not same-existing" makes the self's own parity not
   persist with the self, against 27 and 18. Not possibly existing. **Settles: is.**
 - **Note** · 33 grounds in the opening's own priors (18, 27, 30–32) plus the double-negation
-  identity; the Equilibria inversion rule reinforces but is not required.
+  identity; the Equilibria inversion rule reinforces but is not required.~~
 
 ## Significant concern carried toward the prime geodesic — dependency ordering
 
@@ -66,7 +68,7 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 
 ## The self-bounding of same-named universal sets
 
-→ lifted to Prime and Other-than Numbers, the gathering file, one binary, other-than-the-other-ing each other, with the twin-frame and the correction that N owns no primes, 15 December, v428living-object
+→ gathered into Prime and Other-than Numbers, the gathering file, one binary, other-than-the-other-ing each other, with the twin-frame and the correction that N owns no primes, 15 December, v428living-object
 
 - **An explaining** · A now-existing same-named thing is in its same-named universal set (6, 2);
   a further same-named now-existing thing is other-than it (5); the set co-chains, each next
@@ -154,7 +156,7 @@ understanding, not load-bearing for all-or-none rigor. Named by the opening line
 
 ## Foundations carried to the prime geodesic (droplets laid in the gathering for Exhibit THIRTY)
 
-→ lifted to Prime and Other-than Numbers, the gathering file, the registry of conjecturings, living primes in stable form as a state, 15 December, v428living-object
+→ gathered into Prime and Other-than Numbers, the gathering file, the registry of conjecturings, living primes in stable form as a state, 15 December, v428living-object
 
 The following resolve the opening-line register (executing vs naming) in the direction of the
 prime-geodesic triangulation, and are recorded in full as droplets in

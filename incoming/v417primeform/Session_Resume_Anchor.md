@@ -32,6 +32,6 @@ The whole story of **p and q** for the one 617-digit N — reached as the **twin
 
 ## Honest open pieces (held open, not foreclosed)
 
-→ lifted to Prime and Other-than Numbers, the gathering file, the registry of conjecturings as two states, 15 December, v428living-object
+→ gathered into Prime and Other-than Numbers, the gathering file, the registry of conjecturings as two states, 15 December, v428living-object
 - The generative thesis: that from 0 (all-parity) and 1 (me-parity) alone the me-now twin-primes **exactly** the primes and their universes, nothing brought from outside.
 - The step from the surface walk to a produced p and q.

@@ -5,6 +5,7 @@ Gathering-Value · Co-Chaining Logic Registry
 **Each value Co-Chaining Logic Registry does not hold, at the section it meets.** A possible exploring is an observing not meeting natural torusing now, said as the observing alone, with the sentence it meets. A possible incohering is a sentence not cohering now, with its cohering re-saying beside it. A value whose place is still-possibling is a droplet at the back.
 
 ## Head, the whole file
+- **An explaining** · Pointed at, the second step of the tour, by v427captain: v417primeform's droplets for Exhibit THIRTY on its own page, `incoming/v417primeform/Opening_Seam_Resolutions.md`, the opening's seams 29 and 33 settled, the foundations carried to the prime geodesic as three explainings, an executing and a concern, living primes in stable form; gathered beside Natural Intelligence's opening from the same page, and read here as they are.
 
 - **An explaining** · *Step*, of co-chaining: each is a co-chaining logical sentence. This file has *step* living in its own first sentence of co-chaining and with each numbered sentence, and Exhibit TWENTY Natural Naming has *step* by one sense, one going on to a next: a possible incohering, by these two sides, each place for its file's next version.
 
