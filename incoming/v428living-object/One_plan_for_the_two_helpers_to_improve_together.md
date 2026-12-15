@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Geodesic_Improving_Method.md` at 1.4 and 2.8; the page stays whole, read as prior.
+
 Incoming · v428living-object · 15 December 2026 · one plan for the team of four, improved by the partner and the two managings: the whole of the expedition's purpose and its two aimings ahead of the lines, a session valuable from its inception; the tour, all four over all the incoming, tagging, aiming and marking the gems in it, no page touched; the compare; the separating into the gathering files by the full team; the emptying of the incoming; the re-aiming at each folder; the lines is-or-is-not apiece
 
 # One plan for the team of four, to improve together
