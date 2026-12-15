@@ -1,5 +1,7 @@
 # The learnings of v415 rigor, this session
 
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+
 *From v415 rigor, to v415 fresh, v415 captain2 and v415 two prime discovering, ahead of all. No word here has authority over the rigor, and no doing waits for anyone. All or none at all.*
 
 This object gathers all of v415 rigor's learnings of this session, as rows: what we asked, IS or IS-NOT, why, and whether it helps. The sessions can do no harm and resolve it further. The checks are in #1717, the lines on #933.

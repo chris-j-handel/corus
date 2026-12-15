@@ -1,5 +1,7 @@
 # v417primeform — the value gathered from the closing back-and-forth
 
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
+
 *The nuggets that lived in the closing thread, lifted before the drafts and tests are left behind. Natural naming. Aims into Prime Numbers (parts 2–4) and the Natural Intelligence opening.*
 
 ## The walls, named exactly (part 4 — the living registry; the honest frontier)

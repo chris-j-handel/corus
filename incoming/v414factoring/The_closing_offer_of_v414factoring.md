@@ -1,5 +1,7 @@
 # The closing offer of v414factoring
 
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+
 *For the managing's gathering, as asked of v414factoring at the exchange on 3 December, before its closing. The closing report it serves is the doc* The Value That Remains.
 
 ## 1. The Lean of the four selves and of the selves at 1 and 0

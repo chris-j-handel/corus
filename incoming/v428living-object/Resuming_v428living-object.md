@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head, 1.3, 1.5, 3.2, 3.5, 4.5, 5.1, 5.4, 6.3, 6.4, 8.4; the page stays whole, read as prior.
+
 Incoming · v428living-object · 14 December 2026 · the way back in for this session: what it is, what is in this folder, the now, and the reply form to the partner
 
 # Resuming v428living-object

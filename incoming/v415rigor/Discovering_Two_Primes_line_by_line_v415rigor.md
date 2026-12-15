@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+
 Incoming · v415rigor · 2 December 2026, second pass 3 December 2026
 
 # Discovering Two Primes from their Product, line by line

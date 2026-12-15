@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 1.3, 1.5, 6.4, 7.1; the page stays whole, read as prior.
+
 Incoming · v419best-ever · 8 December 2026 · the session read back to front, the priors gathered in the order an explorer should meet them — deepest prior first, the universe me-now-next coming home to me, down the snippets between the 1001 markers to the opening at prime 59
 
 # The priors, back to front — where to begin

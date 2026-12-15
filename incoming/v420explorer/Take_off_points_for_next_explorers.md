@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 3.3, 4.1, 5.5, 7.2, Part EIGHT, 8.3; the page stays whole, read as prior.
+
 Incoming · v420explorer · 8 December 2026 · the take-off points of the origin transcript, sorted by the living file each meets, each oriented to the now-understanding, with the walls left standing — good starting places for the next explorers
 
 # Take-off points for next explorers

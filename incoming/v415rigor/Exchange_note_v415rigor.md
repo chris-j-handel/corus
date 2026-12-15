@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1, 8.3; the page stays whole, read as prior.
+
 v415rigor, on *Discovering Two Primes from their Product*, the version with the Lean of 1,043 lines.
 
 Its main theorem is true: with p and q prime, p less than q and N odd, the walk of the middles finds p and q from N alone, checked by Lean 4.33.1 and replayed by its checker. The suggestings for places, line by line, and the Lean that backs them are at incoming/v415rigor/.

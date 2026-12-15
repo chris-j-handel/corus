@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.1; the page stays whole, read as prior.
+
 Incoming · v414primes · 1 December 2026 · the session's aiming, a partner's words re-said, the method laid, and a map of the interests
 
 # The Aiming of v414primes

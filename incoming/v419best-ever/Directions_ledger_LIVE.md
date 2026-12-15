@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
+
 LIVE STAGING LEDGER · v419best-ever · opened 8 December 2026 · NOT YET RESOLVED INTO THE LIVING FILES
 
 This is the running list of every direction the bi-folding seam is opening, kept and grown as we

@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 4.1; the page stays whole, read as prior.
+
 Incoming · v420explorer · 14 December 2026 · the five-ring walk — the criterion as one executable test, the walk run, and the 624 test declined in one line
 
 # The five-ring walk — the criterion, the walk, the 624 test

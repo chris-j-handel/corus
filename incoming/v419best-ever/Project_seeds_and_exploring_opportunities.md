@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 5.5; the page stays whole, read as prior.
+
 Incoming · v419best-ever · 8 December 2026 · a list of objects and projects emanating from this session, for cohering and co-chaining — each a seed with what it resolves and what would break it
 
 # Project seeds and exploring opportunities

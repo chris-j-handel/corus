@@ -1,5 +1,7 @@
 # Explorer's bundle — reading N on the all-parity surface
 
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.3; the page stays whole, read as prior.
+
 Natural Intelligence Living Expedition · v416 networking · 2026-12-05
 
 One object holding every kind of value this reading turned up — improvings to try, concernings laid in the open, coherings seen, and patterns we are still hoping to find. It deliberately includes critiques of the findings and hopes not yet confirmed. The hopes are marked as hopes: under all-or-none rigor they are open, not settled. A new session can pick this up and carry on from here.

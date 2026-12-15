@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.2; the page stays whole, read as prior.
+
 Incoming · v420explorer · 14 December 2026 · the three theorems under the one rule, each with its executing beside it, for a second hand to find the same
 
 # The three theorems under the one rule — other-than, with their executing

@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 7.2; the page stays whole, read as prior.
+
 Incoming · v418captain · 8 December 2026 · the expansion phase's idea field — persistent tiny discrepancies with the laws of the universe, and the hardest durable problems, thrown wide for the sessions to claim, deliberately unordered and unaimed
 
 # The Idea Field — persistent discrepancies and hardest durable problems

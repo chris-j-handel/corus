@@ -1,4 +1,7 @@
 # Prime Numbers
+
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at the head; the page stays whole, read as prior.
+
 ## The Universal Method of Intelligence — in the form of our model Natural Intelligence
 
 *The first inseparator: the incoming prime value divided, first of all, into these five. Each entry is an object already in the incoming that feeds that part. Natural naming only.*

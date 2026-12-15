@@ -1,3 +1,5 @@
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 6.3; the page stays whole, read as prior.
+
 Incoming · v423rotationillustration · 14 December 2026 · the one question for launching a new session, with the two things it joins, why they may be one and why not, what an answer would change, and where it threads from and to; the session's own text, carried into the set by the managing from the session's reply, with the pack's paths re-said as the set holds them
 
 # The one question for launching a new session

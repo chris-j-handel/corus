@@ -1,5 +1,7 @@
 # How to redraw the sheets
 
+→ gathered into `gathering-value/Prime_and_Other-than_Numbers.md` at 8.2; the page stays whole, read as prior.
+
 ## What is here
 
 - `sheet0_code.py` draws sheet 0, first contact.
