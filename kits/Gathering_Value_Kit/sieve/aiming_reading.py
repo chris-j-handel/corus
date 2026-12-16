@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+"""The aiming reading: the four states a droplet across the gathering files, and each file's library by most-likely.
+    python3 -I kits/Gathering_Value_Kit/sieve/aiming_reading.py [<file title> ...]   (titles list the droplets aimed at them)"""
+import re,glob,sys,collections,os
+os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
+END=re.compile(r' · most likely: (?P<now>.+?)(?: · prior: (?P<prior>.+?))?\s*$')
+tot=0;k=collections.Counter();lib=collections.defaultdict(list);modules=0;taken=0;dissolved=0
+for g in sorted(glob.glob('gathering-value/*.md')):
+    for n,l in enumerate(open(g,encoding='utf-8').read().split('\n'),1):
+        if not l.startswith('- '): continue
+        if l.startswith('- ~~'):
+            if 'dissolved into' in l: taken+=1
+            else: dissolved+=1
+            continue
+        if 'a suggesting improved freely' in l: modules+=1; continue
+        tot+=1; m=END.search(l)
+        if not m: k['unaimed']+=1; continue
+        a=m.group('now').strip(); k['aimed, unanswered']+=1
+        f=a.split(',')[0].strip(); lib[f].append((g.split('/')[-1][:-3].replace('_',' '),n,a,m.group('prior')))
+print(f"droplets {tot}: "+', '.join(f"{x} {y}" for x,y in k.items())+f"; taken into modules {taken}; dissolved {dissolved}; modules floating {modules}")
+print("libraries by most-likely (exact, faint):")
+for f,v in sorted(lib.items(),key=lambda x:-len(x[1])):
+    ex=sum(1 for _ in v if 'faint' not in _[2]); print(f"  {len(v):5} ({ex} exact, {len(v)-ex} faint)  {f}")
+for t in sys.argv[1:]:
+    print(f"\n--- aimed at {t}:")
+    for own,n,a,p in lib.get(t,[]): print(f"  {own} line {n}: {a}"+(f" · prior: {p}" if p else ''))
