@@ -65,7 +65,7 @@ Gathering-Value · Natural Human Society
 
 ### 3.5 Bi-quadratic growing, the where and the value at phi-rate
 
-- **Possible incohering** · "Both axes sustain together by phi-rate with every coupling, and a cumulative across all bi-couplings grows bi-quadratically with a network's full scale, a where-axis and a value-axis and phi-rate together." → Its growth past a sum, a cumulative growing bi-quadratically, is a number with no deriving of its own beside it. Two re-sayings: bi-quadratic growing with a deriving at this file, or said as an accounting's pattern and marked as one. · most likely: Living File Registry, faint, by words shared: across, natural naming
+- **Possible incohering** · "Both axes sustain together by phi-rate with every coupling, and a cumulative across all bi-couplings grows bi-quadratically with a network's full scale, a where-axis and a value-axis and phi-rate together." → Its growth past a sum, a cumulative growing bi-quadratically, is a number with no deriving of its own beside it. Two re-sayings: bi-quadratic growing with a deriving at this file, or said as an accounting's pattern and marked as one. · most likely: Natural Human Society, its own, passed back by the other-than side's team · prior: Living File Registry, faint, by words shared: across, natural naming
 
 ### 3.6 Biosphere, sharing at the planetary scale
 

@@ -97,7 +97,7 @@ Gathering-Value · Natural Philosophy
 
 ### 3.13 The whole and its parts
 
-- **Possible incohering** · "Self-scale is same-existing-society-scale, with nothing more going across between them, and a whole no self orders, observing it from within fixing, is a loss where it is form." → A concern parting at this sentence: self-scale same-existing-society-scale, one form with two scales, and a me of one prime living scale. Beside it, the saying that side was met from, not yet cohering with it: *everything inside the universe is now-existing; every now-existing thing is a living me at all lower now-existing prime scales and up to a single me scale, dying at a me scale.*. · most likely: Living File Registry, faint, by words shared: across, natural naming
+- **Possible incohering** · "Self-scale is same-existing-society-scale, with nothing more going across between them, and a whole no self orders, observing it from within fixing, is a loss where it is form." → A concern parting at this sentence: self-scale same-existing-society-scale, one form with two scales, and a me of one prime living scale. Beside it, the saying that side was met from, not yet cohering with it: *everything inside the universe is now-existing; every now-existing thing is a living me at all lower now-existing prime scales and up to a single me scale, dying at a me scale.*. · most likely: Natural Philosophy, its own, passed back by the other-than side's team · prior: Living File Registry, faint, by words shared: across, natural naming
 
 ### 3.14 Other minds
 
@@ -138,7 +138,7 @@ Gathering-Value · Natural Philosophy
 
 ### 3.26 Universals and particulars
 
-- **Possible incohering** · "A self reaches the one form wherever its relation goes, and the many are surfacings." → A re-saying beside this sentence: a universal self is all other observed as one, as *universe*, from *unus* and *vertere*, is turned into one. · most likely: Living File Registry, faint, by words shared: natural naming
+- **Possible incohering** · "A self reaches the one form wherever its relation goes, and the many are surfacings." → A re-saying beside this sentence: a universal self is all other observed as one, as *universe*, from *unus* and *vertere*, is turned into one. · most likely: Natural Philosophy, its own, passed back by the other-than side's team · prior: Living File Registry, faint, by words shared: natural naming
 
 ### 3.27 Knowing and its conditions
 
