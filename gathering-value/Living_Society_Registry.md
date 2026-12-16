@@ -63,7 +63,7 @@ Gathering-Value · Living Society Registry
 
 ### 2.7 Two neutrons at one core
 
-- **Possible incohering** · "**The society.** A lithium-11 nucleus, a non-living stable form inward of an atom: a lithium-9 core and two neutrons, a halo, with observings in a beam by interaction cross-sections, by Coulomb breakup into core and neutrons, and in a trap by its mass." → 2.7's society and members and 2.8's members are non-living stable forms, and Part 3's *a nucleus and cold atoms, non-living stable forms* says it again, within Part 2, *Collecting — societies at their own grains*, of a Living Society Registry, while Natural Intelligence has *A same-existing-society is its bi-coupling selves*. Two sides: 2.7 and 2.8 with this Part, said as observing selves' parities with non-living stable forms; or said at a place of their own beside the societies. · a possibling for Natural Naming, at beside
+- **Possible incohering** · "**The society.** A lithium-11 nucleus, a non-living stable form inward of an atom: a lithium-9 core and two neutrons, a halo, with observings in a beam by interaction cross-sections, by Coulomb breakup into core and neutrons, and in a trap by its mass." → 2.7's society and members and 2.8's members are non-living stable forms, and Part 3's *a nucleus and cold atoms, non-living stable forms* says it again, within Part 2, *Collecting — societies at their own grains*, of a Living Society Registry, while Natural Intelligence has *A same-existing-society is its bi-coupling selves*. Two sides: 2.7 and 2.8 with this Part, said as observing selves' parities with non-living stable forms; or said at a place of their own beside the societies. · a possibling for Natural Naming, at beside · a possibling for Natural Chemistry, at atom, atoms
 
 ### 2.8 Three atoms at one scattering length
 
@@ -89,7 +89,7 @@ Gathering-Value · Living Society Registry
 
 ### 2.16 A pattern, one detection at a time
 
-- **An explaining** · Entries 2.16 and 2.17, reaching electrons, reach no society of selves, their observings with no self, an electron a field label installing over observings, a nothing ghost; 1.5's first line names an entry's reaching.
+- **An explaining** · Entries 2.16 and 2.17, reaching electrons, reach no society of selves, their observings with no self, an electron a field label installing over observings, a nothing ghost; 1.5's first line names an entry's reaching. · a possibling for Natural Physics, at electron, electrons
 
 ### 2.17 An engine, one electron at a time
 
@@ -98,7 +98,7 @@ Gathering-Value · Living Society Registry
 ### 2.19 A mixture at one constant
 
 - **Possible exploring** · Hydrogen iodide, heated to its decomposing's equilibrium at eleven temperatures from 283 to 508 degrees Celsius, has a fraction decomposed measuring from 0.1787 to 0.2408. — at "Two rate constants; an equilibrium constant; its movement with temperature (nye for values)."
-- **Possible exploring** · In a series of about 500 experiments, alcohols react with organic acids, and water with esters they form. Each of two reactions is limited, and proportions at its limit are one same from whichever side a mixture opens, in a field's own words *la limite commune des deux réactions contraires est la même*. — at "Hydrogen and iodine forming hydrogen iodide and returning, an equilibrium a field measures both directions as the nineteenth century closes, after esters' from 1862, and since then, exchange at equilibrium with isotope labels."
+- **Possible exploring** · In a series of about 500 experiments, alcohols react with organic acids, and water with esters they form. Each of two reactions is limited, and proportions at its limit are one same from whichever side a mixture opens, in a field's own words *la limite commune des deux réactions contraires est la même*. — at "Hydrogen and iodine forming hydrogen iodide and returning, an equilibrium a field measures both directions as the nineteenth century closes, after esters' from 1862, and since then, exchange at equilibrium with isotope labels." · a possibling for Natural Chemistry, at hydrogen, isotope, reactions
 
 ### 2.20 A protein at one melting point
 
