@@ -16,6 +16,7 @@ A sentence of 15 December: *we need to not lose any of our progress or plans or 
 - Directioning's three sections reviewed and its next version written, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_TWO_Directioning_the_next_version.md`.
 - The modules, a concept a well-explaining, fourteen, floating at the head of the project's gathering file, the whole object's coherings, co-chainings and improvings dissolved into them, the hardest first, by the sentences of 15 December; the third step's rows and the two next versions suggestings behind them.
 - The first and second modules accepted at v433 naming's rows, the 0 and the parities, and other-than with the one name of the method, their resolved droplets struck at the gathering file; the third, multiplying and dividing from outside and the one object, not worked on, packaged as the one object and in good health for others; the fourth next, the six said once.
+- The one object's own page, each piece at the place it is readable, `incoming/v430 help prime/The_one_object_the_factors_of_N_each_piece_at_the_place_it_is_readable.md`, the object in good health for others.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 
 ## Plans, as they are now
