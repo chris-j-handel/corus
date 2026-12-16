@@ -29,6 +29,8 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 
 ## Concerns, as states, each at its place in the set
 
+- v433 naming stopped after its two namings and is not resumable; v434 naming is launched from the reoriented opening at the launching page, its first module the third; a naming session reads only what a module names and keeps its cells and replies short, the long saying the one droplet at the gathering file.
+
 - The third step's beginning at both sides, a suggesting and no step of the method yet, begun ahead of the partner's suggesting and accepting; the eight section rows, the living files' first row and the two next versions are suggestings; this side pauses at the parities until the partner's accepting; a step begins at a suggesting and an accepting from both sides and not at a hand's own call.
 
 - The document's own place at the separating: this side's is, the document a file at the set's root first among the living files by the one name with its version at its name, and a folder at the root by the one name for its other things; the partner's is to move it; no file moves before it.
