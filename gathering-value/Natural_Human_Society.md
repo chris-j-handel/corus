@@ -50,7 +50,7 @@ Gathering-Value · Natural Human Society
 
 ### 3.1 Abundancing, morality first and competency second, each self's own and in neither self alone
 
-- **Possible incohering** · "Self-interest and social interest are one interest with two depths on one torus, interest tracing to being-between." → A re-saying beside it: shared interests are shared aimings, and sharing aiming is moral cooperation, bi-moral co-agency: two mes alike both ways sharing continuing 0s in turn. · most likely: Natural Engineering, faint, by words shared: sharing
+- **Possible incohering** · "Self-interest and social interest are one interest with two depths on one torus, interest tracing to being-between." → A re-saying with it: shared interests are shared aimings, and sharing aiming is moral cooperation, bi-moral co-agency: two mes alike both ways sharing continuing 0s in turn. · most likely: Natural Engineering, faint, by words shared: sharing
 - **Possible incohering** · "Conserve before improve, do-no-harming before add-value, conserving do-no-harming and improving a +1 with each coupling." → Beside it: do-no-harming and improving are one bi-moral act, in turn, neither without the other, as two alike selves share 0, a changing, 0, a changing, and a *before* meets that bothboth. Natural Resolver's code, executing with two alike selves of prior +, each receiving only its other's sharing, returns each sharing 0, −, 0, +, 0, −, 0, + with each first receiving a +, and −, 0, +, 0, −, 0, +, 0 with each first receiving nothing: a changing and a 0 in turn, its first a 0 or a changing by its first receiving. · most likely: Natural Human Society, its own, passed back by the other-than side's team · prior: Natural Resolver, its title named
 
 ### 3.2 Free, sharing, mutual, the three composing the exchanging surface
@@ -65,7 +65,7 @@ Gathering-Value · Natural Human Society
 
 ### 3.5 Bi-quadratic growing, the where and the value at phi-rate
 
-- **Possible incohering** · "Both axes sustain together by phi-rate with every coupling, and a cumulative across all bi-couplings grows bi-quadratically with a network's full scale, a where-axis and a value-axis and phi-rate together." → Its growth past a sum, a cumulative growing bi-quadratically, is a number with no deriving of its own beside it. Two re-sayings: bi-quadratic growing with a deriving at this file, or said as an accounting's pattern and marked as one. · most likely: Natural Human Society, its own, passed back by the other-than side's team · prior: Living File Registry, faint, by words shared: across, natural naming
+- **Possible incohering** · "Both axes sustain together by phi-rate with every coupling, and a cumulative across all bi-couplings grows bi-quadratically with a network's full scale, a where-axis and a value-axis and phi-rate together." → Its growth past a sum, a cumulative growing bi-quadratically, is a number with no deriving of its own with it. Two re-sayings: bi-quadratic growing with a deriving at this file, or said as an accounting's pattern and marked as one. · most likely: Natural Human Society, its own, passed back by the other-than side's team · prior: Living File Registry, faint, by words shared: across, natural naming
 
 ### 3.6 Biosphere, sharing at the planetary scale
 
