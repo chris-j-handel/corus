@@ -60,8 +60,12 @@ The partner helps with one largest thing a visit; this is the one list, read at 
 6. The opening of prime and other-than, 0, +1, −1, 2, 3, 5, 4, 6, read as the six names of number-from-nothing with the round's two primes after two and its two stable forms, one six at two ages, in place of two sayings; the parities' fifth section; at the fourth module.
 7. A six is a 0 of its round, 2 and 3 turning together, +1 from it the round's aiming parity living within and the five other locations stable-forming 0s floating, −1 among them its facing back; the round of six's first section; at the fourth module.
 8. At a prime arriving the betweens of a round are laid down that many times and the two betweens about each arriving join, 4 2 laid five times with two joins 6 4 2 4 2 4 6 2, by a maker; prime and other-than's fourth section; at the fourth module.
-9. The parts' names, the -ing names or the document's; at the shell.
-10. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
+9. The box of now is two rows and two columns going through each other at four places, the picture of a me's now, its 0s within it, in place of the picture of my-no-parity with the no-parity 0s inside it; the device's third section; at the fifth module.
+10. Four and five share nothing, no existing at the same changing twice until all four have been at all five, the rolling at its parities again together at twenty and at no earlier moment, in place of coprime and 4 × 5 and nowhere sooner; the round of six's third section; at the fifth module.
+11. The aimings going on, in place of the traveling aimings, and a spiral of an other-than number in place of a composite number; prime and other-than's fifth section; at the fifth module.
+12. The three sentences of an other-than-my now, a sentence of the inception's third section or of the device's third, or of none; at the fifth module.
+13. The parts' names, the -ing names or the document's; at the shell.
+14. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
 
 ## Suggestings of the day that shaped this side, as value
 
