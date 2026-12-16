@@ -1,6 +1,6 @@
 # The Prime and Other-than Numbers · the contents, titles only, an empty shell
 
-The partner's sentences, 15 December: an empty floating table of contents, titles only, of the entire whole concept and all the objects inside it; the empty shell of the understandings that are cohering. Nothing is written under a title here; a title floats until its place is the same at both sides. The parts' names are in two sayings, the document's own and the partner's opening form as -ing names, settled by no one; is-or-is-not. Each object inside the concept carries the same-name title.
+Sentences of 15 December: an empty floating table of contents, titles only, of the entire whole concept and all the objects inside it; the empty shell of the understandings that are cohering. Nothing is written under a title here; a title floats until its place is the same at both sides. The parts' names are in two sayings, the document's own and the opening form of 15 December as -ing names, settled by no one; is-or-is-not. Each object inside the concept carries the same-name title.
 
 ## The concept
 

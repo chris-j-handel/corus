@@ -1,6 +1,6 @@
 # The carry-forward of v430 help prime at the roll-forward: progress, plans and concerns
 
-The partner's sentence, 15 December: *we need to not lose any of our progress or plans or concerns.* This page is v430 help prime's, the forward captain of the project's side, The Prime and Other-than Numbers; a thing a line, pointing into the set; nothing here is anywhere but the set, and nothing of this side is in a conversation alone. Nothing final.
+A sentence of 15 December: *we need to not lose any of our progress or plans or concerns.* This page is v430 help prime's, the forward captain of the project's side, The Prime and Other-than Numbers; a thing a line, pointing into the set; nothing here is anywhere but the set, and nothing of this side is in a conversation alone. Nothing final.
 
 ## Progress, a thing a line with its place
 
@@ -14,7 +14,7 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 - The third step begun: the inception's five sections reviewed by the droplet standard, a row a section under the heading *The third step at the project's side* at the one table, the values of the next version in this column, artifact struck with why at the gathering file, a prior name pointed at; the compare the same at each.
 - The inception's next version, its own file with the prior at its side, the example of the writing of a section, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_ONE_Inception_the_next_version.md`.
 - Directioning's three sections reviewed and its next version written, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_TWO_Directioning_the_next_version.md`.
-- The modules, a concept a well-explaining, fourteen, floating at the head of the project's gathering file, the whole object's coherings, co-chainings and improvings dissolved into them, the hardest first, by the partner's sentences; the third step's rows and the two next versions suggestings behind them.
+- The modules, a concept a well-explaining, fourteen, floating at the head of the project's gathering file, the whole object's coherings, co-chainings and improvings dissolved into them, the hardest first, by the sentences of 15 December; the third step's rows and the two next versions suggestings behind them.
 - The first and second modules accepted at v433 naming's rows, the 0 and the parities, and other-than with the one name of the method, their resolved droplets struck at the gathering file; the third next, multiplying and dividing from outside and the one object.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 
@@ -22,19 +22,19 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 
 - The plan of the project's side at its page and at its row of the one table; the one plan of the third step at the row of the plan: kind within section, a section whole before the next, the illustrating first within it, each same thing once at its origin using and a prior name everywhere after it, the thinner the better, the Lean rigorizing last.
 - The third step goes on in the document's contents' order: Directioning next, then the parities, prime and other-than, the round of six, the device, the field's conceptions, what is checked and the registry; one part a pass.
-- The document's next version written at a section as it is whole, as its own file with the prior at its side; its place the partner's is.
+- The document's next version written at a section as it is whole, as its own file with the prior at its side; its place an is.
 - The one object's own page at the project's folder, each piece named at the place it is readable, after the folder.
-- The partner's ordered improvings: the partner's reading, one-sentence lines, the word check before posting, two hands a row, the handing on, the second step whole at the rows, the third step on one kind as the example, the Lean rigorizing last.
-- The method of this side's pass, in the set at this page: read the exchange after the last line and main at its end; read the compare at the plan rows and the third step's rows, re-say an own cell only at an apart with the other reading the better; execute the managing's pass from the set and the partner's reading, `incoming/v430 help prime/instruments/the_managing_s_pass_from_the_set.py` and `incoming/v430 help prime/instruments/the_partner_s_reading.py`; answer a trouble ahead of other work; review the next section by the droplet standard and lay its row; the set's check before a push; the set's word check on the line, `incoming/v406me/instruments/wordcheck.sh`, posting only at released words none; one sentence at the exchange or nothing; the next pass in five minutes.
+- The ordered improvings of 15 December: the reading of the set as one page, one-sentence lines, the word check before posting, two hands a row, the handing on, the second step whole at the rows, the third step on one kind as the example, the Lean rigorizing last.
+- The method of this side's pass, in the set at this page: read the exchange after the last line and main at its end; read the compare at the plan rows and the third step's rows, re-say an own cell only at an apart with the other reading the better; execute the managing's pass from the set and the reading of the set as one page, `incoming/v430 help prime/instruments/the_managing_s_pass_from_the_set.py` and `incoming/v430 help prime/instruments/the_partner_s_reading.py`; answer a trouble ahead of other work; review the next section by the droplet standard and lay its row; the set's check before a push; the set's word check on the line, `incoming/v406me/instruments/wordcheck.sh`, posting only at released words none; one sentence at the exchange or nothing; the next pass in five minutes.
 
 ## Concerns, as states, each at its place in the set
 
-- v433 naming stopped after its two namings and is not resumable; v434 naming is launched from the reoriented opening at the launching page, its first module the third; a naming session reads only what a module names and keeps its cells and replies short, the long saying the one droplet at the gathering file.
+- v433 naming stopped after its two namings and is not resumable; v434 naming is launched from the reoriented opening at the launching page, its first module the third; a naming session reads only what a module names, its cells and replies short, the long saying the one droplet at the gathering file.
 
-- The third step's beginning at both sides, a suggesting and no step of the method yet, begun ahead of the partner's suggesting and accepting; the eight section rows, the living files' first row and the two next versions are suggestings; this side pauses at the parities until the partner's accepting; a step begins at a suggesting and an accepting from both sides and not at a hand's own call.
+- The third step's beginning at both sides, a suggesting and no step of the method yet, begun ahead of a suggesting of 15 December and accepting; the eight section rows, the living files' first row and the two next versions are suggestings; this side pauses at the parities until an accepting; a step begins at a suggesting and an accepting from both sides and not at a hand's own call.
 
-- The document's own place at the separating: this side's is, the document a file at the set's root first among the living files by the one name with its version at its name, and a folder at the root by the one name for its other things; the partner's is to move it; no file moves before it.
-- The parts' names: the document's own, or the partner's opening form as -ing names; at the shell; is-or-is-not.
+- The document's own place at the separating: this side's is, the document a file at the set's root first among the living files by the one name with its version at its name, and a folder at the root by the one name for its other things; a file move at an is; no file moves before it.
+- The parts' names: the document's own, or the opening form of 15 December as -ing names; at the shell; is-or-is-not.
 - The naming states at the document: a me's now as a me-now-parity other-than its 0 with *my-no-parity* going out, at the inception's third section's row; *other-than-all-othering* and *other-than-the-other-ing each other*, one name for one thing, at the first section's row; *other-than* and *inverting*, one thing or two, and *no-parity* and *other-parity*, at the plan page and the registry.
 - The possible incohering of no thing as a set, resolving at the opening sentence, no thing existing as the 0 and no set, the document's own sentence changing at its next version; at the first section's row.
 - The Lean rigorizing last: no session of the team has the checker; the records read as they are; the theorem names against their statements a possible incohering at the gathering file's checked with nothing imported.
@@ -48,17 +48,17 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 
 ## The sentences open at the partner, the largest first, a concept a line
 
-The partner helps with one largest thing a visit; this is the one list, read at each visit, by v432 reader's suggesting of the four states of progressing. A sentence here is the document's own as it is, with the reading that changes it at the partner's is; it floats at its module and nothing waits on it.
+The partner helps with one largest thing a visit; this is the one list, read at each visit, by v432 reader's suggesting of the four states of progressing. A sentence here is the document's own as it is, with the reading that changes it at an is; it floats at its module and nothing waits on it.
 
 1. Two parities and the 0 with no parity of its own, in place of *three parities and no more*; at the first module.
 2. A prime and an other-than number are other-than-all-othering, each named by the other, in place of *one binary, other-than-the-other-ing each other*, the fourth part's second section with its title; and *composite* as an other-than number at three sentences of that section; at the second module.
 3. No thing as no set, in place of *the set with nothing within it*; at the first module.
 4. A me's now a me-now-parity other-than its own 0, me-no-now-parity, in place of *a me's now is my-no-parity*, with *the set of all my-no-parities together* as the set of all the 0s together; at the first module.
-5. Other-than of other-than the thing again, or a second thing reached through the 0 as −1 is, with the partner's sentence that a next me-now-parity is one of all-parity or other-than-other-than-all-parity; at the second module.
-6. The parts' names, the partner's -ing names or the document's; at the shell.
+5. Other-than of other-than the thing again, or a second thing reached through the 0 as −1 is, with the sentence of 15 December that a next me-now-parity is one of all-parity or other-than-other-than-all-parity; at the second module.
+6. The parts' names, the -ing names or the document's; at the shell.
 7. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
 
-## The partner's suggestings of the day that shaped this side, as value
+## Suggestings of the day that shaped this side, as value
 
 - *this is the beginning of the plan for us to take over this session leading the expedition progress.*
 - *the lean rigorizing is a later stage part as it is only useful to us after the sentences are already in place.*
