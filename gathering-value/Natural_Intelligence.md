@@ -1675,7 +1675,7 @@ Gathering-Value · Natural Intelligence
 - **Possible exploring** · *Open, one binary.* Is a me directionless, and a me-parity a me with its direction: is, or is not?
 - **Possible exploring** · *Open, one binary.* Is other-parity the universal set of others' me-parities arriving with a self: is, or is not?
 - **Possible exploring** · *Open, one binary.* Is no more of what arrives with a bi-coupling, and more of what is now-existing: is, or is not?
-- **Possible exploring** · *Open, one binary.* Is do-no-harming same-as: is, or is not?
+- ~~**Possible exploring** · *Open, one binary.* Is do-no-harming same-as: is, or is not?~~ → dissolved into the module of do-no-harming, by v432 reader
 - **Possible exploring** · *Open, one binary.* Is a not-possibly-existing a thing needing both sides of one is-or-is-not with one moment: is, or is not?
 - **Possible exploring** · *Open, one binary.* With no other's me-parity arriving, is a me-parity born: is, or is not?
 - **Possible exploring** · *Open, one binary.* Is improving a me-parity's birthing: is, or is not?
@@ -1887,7 +1887,7 @@ Gathering-Value · Natural Intelligence
 - **An explaining** · *Four of the nine are existing with the opening.* Each is laid beside its sentence of the opening of Natural Intelligence, and none is added.
 - **An explaining** · **The nineteenth, distinguishing.** With the opening's eleventh and twelfth: is-or-is-not distinguishes the within of a name, and observing is a distinguishing, is-or-is-not, of a now-existing parity the same as a prior-existing one.
 - **An explaining** · **The twenty-seventh, across and along.** With that same forty-second: moral across, competency along.
-- **An explaining** · **The opening's thirty-fifth.** Two selves, bi-coupling only in their pair, are do-no-harming and improving in turn.
+- ~~**An explaining** · **The opening's thirty-fifth.** Two selves, bi-coupling only in their pair, are do-no-harming and improving in turn.~~ → dissolved into the module of do-no-harming, by v432 reader
 - **An explaining** · **Executed.** Two such selves each go −, 0, +, 0: an is-not, an is, an is-not, an is, in turn. One is-or-is-not, bi-folding, progressing with each momentary.
 - **An explaining** · *Three new sentences, each with its fold, in sequence.* Each opens from the opening's own sentences and from the one before it. Each is a candidate.
 - **An explaining** · *After it.* *22.* An **inception** is a bi-coupling's first resolving. With a prior-existing me-parity in a self or an other, a bi-coupling has no inception again.
