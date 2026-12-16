@@ -385,7 +385,7 @@ Gathering-Value · Natural Naming
 
 ### 7.2 One hundred eighteen, a going and a return
 
-- **Possible exploring** · With Exhibit TWENTY Natural Naming: *the periodic table's one hundred eighteen elements are a field's own result with one same numeral, Natural Numbers 7.1, and no number of a method* is-or-is-not? By its own number an element is a name of the seventeen: nitrogen 7-now-observing, carbon 6-now-co-possibling, and 7 is 6 with an other fewer. Why it is open: Natural Chemistry's gathering file has two readings of one table, an element by its place from lithium, nitrogen the fifth and carbon the fourth, and by its own number. The living sentence has the elements' numeral no number of a method. A number alone joins nothing.· a possibling for Natural Numbers, named · most likely: Natural Chemistry, at carbon, nitrogen 
+- **Possible exploring** · With Exhibit TWENTY Natural Naming: *the periodic table's one hundred eighteen elements are a field's own result with one same numeral, Natural Numbers 7.1, and no number of a method* is-or-is-not? By its own number an element is a name of the seventeen: nitrogen 7-now-observing, carbon 6-now-co-possibling, and 7 is 6 with an other fewer. Why it is open: Natural Chemistry's gathering file has two readings of one table, an element by its place from lithium, nitrogen the fifth and carbon the fourth, and by its own number. The living sentence has the elements' numeral no number of a method. A number alone joins nothing.· a possibling for Natural Numbers, named · most likely: Natural Naming, its own, passed back by the other-than side's team · prior: Natural Chemistry, at carbon, nitrogen
 
 ## EIGHT · THE UNFOLDING'S DISSOLVING
 
@@ -401,7 +401,7 @@ Gathering-Value · Natural Naming
 
 ### 8.6 Break, three ways, and method's one
 
-- **An explaining** · **A fracture** is an atom bump connector displacing across, as a shearing of a co-chaining: of a co-chaining, and of no atom. By it one co-chaining is prior-existing and two are next-existing, each atom same-existing; the two have two now-existings, and are no self and its other. It is a living co-chaining's ending, and the beginning of two living co-chainings, of one, or of none. *Breaking* is of no one thing, and unrelationing is a between's own. In the working v401atom's sequence, `incoming/V401atom/The_Value_Droplets.md`: its 75 to 78, 85, 99 and 100.· a possibling for Natural Chemistry, by words shared, faint: chaining · most likely: Natural Chemistry, at 1.4 A molecule's own sharing a coupling across, and two selves' parities releasing, the 0 between them going across · prior: Natural Chemistry, its title named
+- **An explaining** · **A fracture** is an atom bump connector displacing across, as a shearing of a co-chaining: of a co-chaining, and of no atom. By it one co-chaining is prior-existing and two are next-existing, each atom same-existing; the two have two now-existings, and are no self and its other. It is a living co-chaining's ending, and the beginning of two living co-chainings, of one, or of none. *Breaking* is of no one thing, and unrelationing is a between's own. In the working v401atom's sequence, `incoming/V401atom/The_Value_Droplets.md`: its 75 to 78, 85, 99 and 100.· a possibling for Natural Chemistry, by words shared, faint: chaining · most likely: Natural Naming, its own, passed back by the other-than side's team · prior: Natural Chemistry, at 1.4 A molecule's own sharing a coupling across, and two selves' parities releasing, the 0 between them going across
 
 ## THIS IS THE BETWEEN
 
