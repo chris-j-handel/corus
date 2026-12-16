@@ -116,7 +116,7 @@ Gathering-Value · Natural Intelligence Corus
 
 ### 14.5 Love, Grief, Loneliness
 
-- **Possible incohering** · "Love is two may-nevers coupling with one nothing." → *May-never* dissolves with *never*: love, grief and loneliness here, said with *may-never*, are re-said by their meaning at this file's motion. · most likely: artifact, process talk by its words · prior: Living File Registry, faint, by words shared: artifact, natural naming
+- **Possible incohering** · "Love is two may-nevers coupling with one nothing." → *May-never* dissolves with *never*: love, grief and loneliness here, said with *may-never*, are re-said by their meaning at this file's motion. · most likely: Natural Intelligence Corus, at Part 14: Coupling at the Between of Selves, a sentence of its own and no process talk · prior: artifact, process talk by its words
 
 ### 14.6 The Metabolic Cost of Lying
 
