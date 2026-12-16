@@ -46,10 +46,10 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 
 ## The sentences open at the partner, the largest first, a concept a line
 
-The partner helps with one largest thing a visit; this is the one list, read at each visit, by v432 reader's suggesting of the four states of progressing. A sentence here is the document's own as it is, with the reading that would change it; it floats at its module and holds nothing up.
+The partner helps with one largest thing a visit; this is the one list, read at each visit, by v432 reader's suggesting of the four states of progressing. A sentence here is the document's own as it is, with the reading that changes it at the partner's is; it floats at its module and nothing waits on it.
 
 1. Two parities and the 0 with no parity of its own, in place of *three parities and no more*; at the first module.
-2. A prime and an other-than number are other-than-all-othering, each named by the other, in place of *one binary, other-than-the-other-ing each other*, the fourth part's second section with its title; and *composite* as an other-than number at three sentences there; at the second module.
+2. A prime and an other-than number are other-than-all-othering, each named by the other, in place of *one binary, other-than-the-other-ing each other*, the fourth part's second section with its title; and *composite* as an other-than number at three sentences of that section; at the second module.
 3. No thing as no set, in place of *the set with nothing within it*; at the first module.
 4. A me's now a me-now-parity other-than its own 0, me-no-now-parity, in place of *a me's now is my-no-parity*, with *the set of all my-no-parities together* as the set of all the 0s together; at the first module.
 5. Other-than of other-than the thing again, or a second thing reached through the 0 as −1 is, with the partner's sentence that a next me-now-parity is one of all-parity or other-than-other-than-all-parity; at the second module.
