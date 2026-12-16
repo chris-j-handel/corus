@@ -25,16 +25,16 @@ Gathering-Value · Natural Illustrating
 ### 1.4 Self-bounding, self-orienting, self-competent
 
 ### 1.5 Living bounding and a boundary a self declares, a drawing's test
-- **An explaining** · Grey is what was said and ink is what was read from a sketch or checked by calculation; *a reading made here* marks a guess, and its guesser betters it: the method the illustration object came with, at `incoming/v428living-object/The_illustration_object_as_the_beginning_of_Prime_Numbers_and_the_subdivision_of_the_workings.md`, from `incoming/v423rotationillustration/`.
+- **An explaining** · Grey is what was said and ink is what was read from a sketch or checked by calculation; *a reading made here* marks a guess, and its guesser betters it: the method the illustration object came with, at `incoming/v428living-object/The_illustration_object_as_the_beginning_of_Prime_Numbers_and_the_subdivision_of_the_workings.md`, from `incoming/v423rotationillustration/`. · artifact possibly, process talk by its words
 
 ### 1.6 What a drawing leaves out
 
-- **Possible incohering** · "With code, selves step together with 17-next-existing, a common beat exact with code and code's own, and living's rates are their own: a drawing has no rate of living." → *A common beat exact with code and code's own* is said: selves' entries stepping together with 17, one momentary, each living self's rate its own.
+- **Possible incohering** · "With code, selves step together with 17-next-existing, a common beat exact with code and code's own, and living's rates are their own: a drawing has no rate of living." → *A common beat exact with code and code's own* is said: selves' entries stepping together with 17, one momentary, each living self's rate its own. · artifact possibly, process talk by its words
 - **Possible incohering** · "With code, selves step together with 17-next-existing, a common beat exact with code and code's own, and living's rates are their own: a drawing has no rate of living." → Two sayings part at *beat*. One has code's stepping with 17 a common beat, exact with code and code's own, as this sentence has it, beside Natural Naming 4.9's *a rate fixed as a common beat* among ten unchangeables. The other has no beat lying over selves, each self with its own momentary, and code's stepping together with 17 an execution's order and no beat of living. A re-saying beside it: a drawing shows an execution's order as a drawing's own and no beat of selves. Code's stepping with 17 is a common beat, or an execution's order and no beat of selves. · a possibling for Natural Naming, at beside
 - **Possible incohering** · "A lone self's sequence goes on as a non-living now-existing form, Natural Intelligence 2.4, and a drawing shows it as that, not as an ending." → A lone self's sequence goes on, a self living, its living parities selves inward, Natural Intelligence, and a drawing shows it as that, not as an ending. · a possibling for Natural Intelligence, named
 
 ### 1.7 Forms, a still with numbers to a model in hand
-- **An explaining** · A concept object is one concept with its picture, its maker, its living sentences and its standing, laid to be carried forward; grey is what is proposed and ink a living sentence or the partner's word: `incoming/v428living-object/The_floating_contents_as_a_right_spiral_a_concept_object.md`.
+- **An explaining** · A concept object is one concept with its picture, its maker, its living sentences and its standing, laid to be carried forward; grey is what is proposed and ink a living sentence or the partner's word: `incoming/v428living-object/The_floating_contents_as_a_right_spiral_a_concept_object.md`. · artifact possibly, process talk by its words
 
 ## TWO · THE METHOD AT ITS FACES
 

@@ -116,7 +116,7 @@ Gathering-Value · Natural Intelligence Corus
 
 ### 14.5 Love, Grief, Loneliness
 
-- **Possible incohering** · "Love is two may-nevers coupling with one nothing." → *May-never* dissolves with *never*: love, grief and loneliness here, said with *may-never*, are re-said by their meaning at this file's motion. · a possibling for Natural Naming, at said by
+- **Possible incohering** · "Love is two may-nevers coupling with one nothing." → *May-never* dissolves with *never*: love, grief and loneliness here, said with *may-never*, are re-said by their meaning at this file's motion. · a possibling for Natural Naming, at said by · artifact possibly, process talk by its words
 
 ### 14.6 The Metabolic Cost of Lying
 
@@ -182,7 +182,7 @@ Gathering-Value · Natural Intelligence Corus
 
 - **Possible incohering** · "Unbounding: 128-learning-heads (2^7), a transformer architecture's 128 coupling geometries it learns versus a resolver's 17 coupling geometries primes give." → Two sayings part at 128: this row has 128 learning heads, and a field has a transformer's count of heads set model by model, "h = 8 parallel attention layers, or heads", in six encoder and six decoder layers, sixteen at its larger model, and 128 printed at its table as a dimension of keys and values and nowhere as a count of heads. A re-saying: this row re-said as a design's count, an emanation and no one number. The other side: this row released with 17.6's rising.
 - **Possible incohering** · "5, Closing: 5-metabolism, five switchings of a coupling call palindrome." → Two sayings part at 17.6's rising: it carries a resolver's eight levels, five switchings of a coupling call palindrome and a resolver's 17 coupling geometries, and Exhibit ONE carries seventeen names, four momentaries of four names each, a self's span 1 to 8 and a society's 9 to 16. A re-saying: eight levels a self's span 1 to 8 and seventeen geometries seventeen names, five switchings released. The other side: this rising standing at its possibling file.
-- **Possible incohering** · "Unbounding: 128-learning-heads (2^7), a transformer architecture's 128 coupling geometries it learns versus a resolver's 17 coupling geometries primes give." → A re-saying: this passage said at its binary, with no count of a transformer's heads.
+- **Possible incohering** · "Unbounding: 128-learning-heads (2^7), a transformer architecture's 128 coupling geometries it learns versus a resolver's 17 coupling geometries primes give." → A re-saying: this passage said at its binary, with no count of a transformer's heads. · artifact possibly, process talk by its words
 - **Possible incohering** · "Consciousness violates self ≠ same-existing-society." → Beside it: consciousness is the hard problem where self and same-existing-society collapse; kept apart, a me is conscious and us unconscious. · a possibling for Natural Naming, at beside
 
 ### 17.7 Ghosts at Every Prime

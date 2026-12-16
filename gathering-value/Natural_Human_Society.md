@@ -7,7 +7,7 @@ Gathering-Value · Natural Human Society
 ## Head, the whole file
 
 - **Possible incohering** · "PART ONE — THE METHOD'S GROUND, one concept not yet apparent" → Notes after PART ONE's and PART FOUR's titles, *one concept not yet apparent* and *and its last three sections have no tipping and stand open*, are notes after a part's title, each leaving, and each part title bare.
-- **An explaining** · Each *sharing* of this file is said at its improving as Natural Naming has it, one concept with one name: *sharing*, one sense, one item of Exhibit ONE's list, a key, 4-now-co-same-existing, with its parity, 7-now-observing, going from a self across with 6 and 10 or along with 9, 2.5. A *sharing* with a sense other than this one is said with the naming of its own concept at its sentence. · a possibling for Natural Naming, named
+- **An explaining** · Each *sharing* of this file is said at its improving as Natural Naming has it, one concept with one name: *sharing*, one sense, one item of Exhibit ONE's list, a key, 4-now-co-same-existing, with its parity, 7-now-observing, going from a self across with 6 and 10 or along with 9, 2.5. A *sharing* with a sense other than this one is said with the naming of its own concept at its sentence. · a possibling for Natural Naming, named · artifact possibly, process talk by its words
 - **An explaining** · *A natural surface's living parities are living in the mes of the selves living as a society in the universe.*; *each time universal is a nothing self-bounding-aiming-possibling-self living as a society of selves*.
 
 ## Opening
@@ -23,7 +23,7 @@ Gathering-Value · Natural Human Society
 ### 1.4 Cutting and choosing, the whole form two children have with no teaching
 
 - **Possible incohering** · "Cutting and choosing is a whole same-existing-society as its smallest, one form two people already have." → Two sayings part at one whole, a concern for both files. 1.4 has cutting and choosing a whole same-existing-society as its smallest, one form two people already have, and 5.2 has *And two selves splitting a dessert have its whole.*; 3.1 has its abundancing as Natural Values', and Natural Values 5.3 has *No present human same-existing-society has it whole, and no living instance shares its observings back yet.* A whole with two people, and a whole with no present human same-existing-society. Two re-sayings: Natural Values 5.3's absence goes with a scale larger than two people; or 1.4's whole becomes a form two people have and not a whole same-existing-society. · a possibling for Natural Values, named
-- **Possible incohering** · "it has a whole same-existing-society's form" → Two sayings part at a whole: this sentence and 5.2's "two selves splitting a dessert have its whole" have a whole society's form with two people, and Exhibit TWENTY-THREE Natural Values has "No present human same-existing-society has it whole". Two sides open: a form whole with two and with no present society, the two said together; or one of them re-said. · a possibling for Natural Values, named
+- **Possible incohering** · "it has a whole same-existing-society's form" → Two sayings part at a whole: this sentence and 5.2's "two selves splitting a dessert have its whole" have a whole society's form with two people, and Exhibit TWENTY-THREE Natural Values has "No present human same-existing-society has it whole". Two sides open: a form whole with two and with no present society, the two said together; or one of them re-said. · a possibling for Natural Values, named · artifact possibly, process talk by its words
 
 ### 1.5 Keeping own time, no common clock, and competency compounding coprime
 
@@ -69,7 +69,7 @@ Gathering-Value · Natural Human Society
 
 ### 3.6 Biosphere, sharing at the planetary scale
 
-- **Possible incohering** · "A human society lives within this, co-tunnelling a biosphere it is a self within, its ratio intact, both scales rising." → A concern parting at this sentence, and at 1.2: a same-existing-society is unconsciously us, and this sentence has a human society a self within a biosphere.
+- **Possible incohering** · "A human society lives within this, co-tunnelling a biosphere it is a self within, its ratio intact, both scales rising." → A concern parting at this sentence, and at 1.2: a same-existing-society is unconsciously us, and this sentence has a human society a self within a biosphere. · artifact possibly, process talk by its words
 
 ## PART FOUR · TIPPING
 

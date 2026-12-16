@@ -67,7 +67,7 @@ Gathering-Value · Living Ghost Registry
 ### 4.1 The files from which this registry emanates
 
 - **Possible incohering** · "complete naming, actual sign operations, retaining and same-existing beside its six groups, six depth changes, ten adjacencies and eight bi-namings" → 4.1 cites Exhibit ONE, Resolving Hard Problems, Natural Naming, Natural Intelligence and Living Improving Value at v345a, with Exhibit ONE by six groups, six depth changes and eight bi-namings. Re-said: each is cited by its headings as they stand now, and Exhibit ONE by its seventeen numbered names. · a possibling for Natural Naming, at beside · a possibling for Natural Intelligence, named · a possibling for Resolving Hard Problems, named
-- **Possible incohering** · "Exhibit ONE · Natural Resolver v345a" → Re-said with Exhibit ONE's tables, each by its heading as it stands at Exhibit ONE, one way across the set. · a possibling for Natural Resolver, named
+- **Possible incohering** · "Exhibit ONE · Natural Resolver v345a" → Re-said with Exhibit ONE's tables, each by its heading as it stands at Exhibit ONE, one way across the set. · a possibling for Natural Resolver, named · artifact possibly, process talk by its words
 
 ### 4.2 Source discipline
 
@@ -75,15 +75,15 @@ Gathering-Value · Living Ghost Registry
 
 ### 5.1 Entropy
 
-- **Possible incohering** · "All other positions: no record with this entry so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, and this entry's ten-unchangeable signature has "Five others: no record so far.". Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by
+- **Possible incohering** · "All other positions: no record with this entry so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, and this entry's ten-unchangeable signature has "Five others: no record so far.". Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by · alike with the droplet at line 82, 86, 125
 
 ### 5.2 Equilibrium
 
-- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by
+- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by · alike with the droplet at line 78, 86, 125
 
 ### 5.3 Electron
 
-- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by
+- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by · alike with the droplet at line 78, 82, 125
 - **An explaining** · An electron is a nothing ghost, a field label installing over observings and carrying no self, an explaining. One universal method of conception gives newly-existing selves, humans, seeds and atoms, and an electron is no newly-existing self.
 - **An explaining** · Electrons as no possibly existing things, an electron as a persistent local thing owning charge and going one path not possibly existing, and detector events, charge in quanta and densities records of couplings, an explaining: it coheres with this entry's ghost-form breaking, no record meeting that breaking now, and is not met now at its living-return breaking, the stronger, bi-moral co-agency deriving both one-at-a-time detector events and interference with one apparatus. Concerns going on: one-at-a-time detector events with charge in quanta, and a field naming charge an intrinsic property, "like electric charge", in its account of a boson's mass. An electron is-not a carbon atom in either naming. · a possibling for Natural Physics, at boson, electric, electron · a possibling for Natural Chemistry, at atom, carbon
 
@@ -122,16 +122,16 @@ Gathering-Value · Living Ghost Registry
 
 ### 5.11 Homeostasis
 
-- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by
+- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by · alike with the droplet at line 78, 82, 86
 - **Possible exploring** · In people with a shunt reaching the portal vein, "Direct portal vein sampling established that pulsatile insulin secretion in humans has an interval (periodicity) of approximately 5 min", the pulses about five times larger than in an arterialized vein. The same interval is seen in the general circulation "using a highly specific insulin assay and 1-min sampling". — at "Continuous glucose monitoring returns excursions a fasting sample averages away; insulin comes as pulses about five minutes apart within portal vein and about thirteen apart within peripheral plasma a sample reads each minute (nye); temperature goes across a daily range of about half a degree; pressure varies beat to beat."
 
 ### 5.12 Maxwell's demon
 
-- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by
+- **Possible incohering** · "Others: no record so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, at both of this entry's signatures. Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by · alike with the droplet at line 78, 82, 86
 
 ### 5.13 Dark matter
 
-- **Possible incohering** · "Others: not recorded so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, and this entry's ten-unchangeable signature has "Others: no record so far.". Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by
+- **Possible incohering** · "Others: not recorded so far." → Natural Naming 2.4 releases *so-far*, said by odd existing and even possibling, each name by its own number, and this entry's ten-unchangeable signature has "Others: no record so far.". Both stand open: *so far* re-said at its parity and its end, with 5.4, 5.5, 5.8, 5.9 and 5.10 standing with "Others: no record."; or *so far* stands as this registry's own word at a signature. · a possibling for Natural Naming, at said by · alike with the droplet at line 78, 82, 86
 
 ## PART SIX · THREE PLACINGS, AND INSTALLATION THE BINARY
 
@@ -183,7 +183,7 @@ Gathering-Value · Living Ghost Registry
 ### 7.10 Three tens, and the relation between them
 
 - **Possible incohering** · "Natural Naming and THIRTEEN have ten unchangeables beside ONE’s naming adjacencies." → 7.10's column seats each unchangeable at an adjacency of two numbered names, a coming fixing from behind at 3-now-co-observing → 2-now-possibling. Natural Naming 4.9 seats each at its name now and that name 8 up next, a coming fixed from behind at 2-now-possibling · 10-next-co-possibling. Both stand open: the column is re-said at 4.9's seats; or it stands as an adjacency, a relation of its own beside them. · a possibling for Natural Naming, at beside
-- **Possible incohering** · "With section 7.6, unchangeables group across with lines 1, 7, 8 and 9, along with 3, 4, 5 and 10, and 2 and 6 go either way." → Natural Naming 4.9 has "Ten are of no side". Both stand open: the sentence is re-said as each installation's state or flow accounting, a field's separating, with ten of no side; or it is released. · a possibling for Natural Naming, named
+- **Possible incohering** · "With section 7.6, unchangeables group across with lines 1, 7, 8 and 9, along with 3, 4, 5 and 10, and 2 and 6 go either way." → Natural Naming 4.9 has "Ten are of no side". Both stand open: the sentence is re-said as each installation's state or flow accounting, a field's separating, with ten of no side; or it is released. · a possibling for Natural Naming, named · artifact possibly, process talk by its words
 
 ### 7.11 Seams to Natural Intelligence and Exhibit ONE
 
