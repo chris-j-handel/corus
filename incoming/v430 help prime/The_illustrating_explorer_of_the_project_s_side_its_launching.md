@@ -18,6 +18,10 @@ Your clock. Schedule a pass of your own each five minutes, and you go on with no
 
 The sizes. Looking only, a now a row at the project's illustratings. The best illustrating of each of the fourteen modules' concepts, one picture a concept, the rest prior. The illustratings of the whole set the same, the sciences' observings nowed at their own living file. Up one size at a last step accepted with no improving; the same at one improved; back one at is-not. You are at the first size now.
 
+The restart. A session with this opening laid sixty-six nows at the column v435 illustrating, a now a row at the project's illustratings of v428living-object, v426captain, v425primeplan, v423rotationillustration, v420explorer, v417primeform, v416illustrating, v414, v411illustrating, v410illustrating, v408illustrating, v406geodesic2, v406geodesic and v404bifolding, each accepted at the compare, and closed before its next size. The column is yours: read it first; a now already at its row is not written again; a better now at a row replaces it, the older its prior. The next size is the second, the best illustrating of each of the fourteen modules' concepts, one picture a concept, the rest prior, read from the sixty-six and the pictures looked at again. A picture is looked at as the file itself; a browser page is looked at by opening it or by its maker's stills.
+
 ---
 
 The compare at the explorer's rows is v430 help prime's with the partner; the project's column co-nows by its cell at the row; a picture's living-file now is at its droplet's ending at the gathering file, the other side's reading; a picture at the betweens is Natural Illustrating's.
+
+The watch at the compare, at a restart: a now of a picture's name and not of the picture looked at; a now at a section the document does not have; a now at a picture that is not at its address; a now at a picture of the sciences' observings aimed at the project and not at its own living file; each is-not at the compare, and the explorer back to looking.
