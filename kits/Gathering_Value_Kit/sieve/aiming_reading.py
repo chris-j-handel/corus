@@ -20,6 +20,7 @@ for g in sorted(glob.glob('gathering-value/*.md')):
         elif 'passed by' in a or 'passed back by' in a or ' · passed' in a: k['passed, re-aimed']+=1
         else: k['aimed, unanswered']+=1
         if m.group('prior') and m.group('prior').strip()==a: k['bothbothed, now the same as prior']+=1
+        if m.group('prior') and 'passed' in m.group('prior') and ('passed' in a): k['passed twice, a row for a captain']+=1
         f=a.split(',')[0].strip(); lib[f].append((g.split('/')[-1][:-3].replace('_',' '),n,a,m.group('prior')))
 print(f"droplets {tot}: "+', '.join(f"{x} {y}" for x,y in k.items())+f"; taken into modules {taken}; dissolved {dissolved}; modules floating {modules}")
 print("libraries by most-likely (unanswered; taken; passed):")
