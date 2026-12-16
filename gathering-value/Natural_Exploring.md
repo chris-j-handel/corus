@@ -40,7 +40,7 @@ Gathering-Value · Natural Exploring
 
 ### 2.5 Patterning along and betweening across, a web of co-linears
 
-- **Possible incohering** · "Along patterns and across betweens, a self co-chains one unrelationing at each place it goes, patterning along and betweening across: a web of co-linears." → Two sayings part at the web. This sentence and 2.5's heading have *a web of co-linears*, *co-linears* a noun; the opening has each orienting co-linear, a web of lines from a self's own side. A re-saying, 2.5's heading and contents line going with it: patterning along and betweening across: a web of lines.· a possibling for Natural Mathematics, by words shared, faint: unrelationing · most likely: Natural Mathematics, its title named · prior: Natural Medicine, faint, by words shared: from a
+- **Possible incohering** · "Along patterns and across betweens, a self co-chains one unrelationing at each place it goes, patterning along and betweening across: a web of co-linears." → Two sayings part at the web. This sentence and 2.5's heading have *a web of co-linears*, *co-linears* a noun; the opening has each orienting co-linear, a web of lines from a self's own side. A re-saying, 2.5's heading and contents line going with it: patterning along and betweening across: a web of lines.· a possibling for Natural Mathematics, by words shared, faint: unrelationing · most likely: Natural Exploring, its own, a web of co-linears · prior: Natural Mathematics, its title named
 
 ### 2.6 Co-linear, one line both share
 
@@ -104,7 +104,7 @@ Gathering-Value · Natural Exploring
 
 ### 5.5 An accounting converting a changing between state and flow to a level or a rate
 
-- **Possible incohering** · "This makes it a competency method rather than a better accounting, and it leaves an accounting competent with each thing it has, counting, levelling, rating and closing states and flows, its arithmetic whole." → Its *leaves an accounting competent with each thing it has* parts from the all or none at all claim that science's and common explaining is exactly wrong for each valuable observing.· a possibling for Natural Mathematics, by words shared, faint: accounting · most likely: Natural Mathematics, its title named · prior: Natural Emanating, faint, by words shared: better
+- **Possible incohering** · "This makes it a competency method rather than a better accounting, and it leaves an accounting competent with each thing it has, counting, levelling, rating and closing states and flows, its arithmetic whole." → Its *leaves an accounting competent with each thing it has* parts from the all or none at all claim that science's and common explaining is exactly wrong for each valuable observing.· a possibling for Natural Mathematics, by words shared, faint: accounting · most likely: Natural Exploring, its own, a competency method · prior: Natural Mathematics, its title named
 
 ### 5.6 Observing accountings co-sequentially, one at a time
 
@@ -132,7 +132,7 @@ Gathering-Value · Natural Exploring
 
 ### 6.8 Eight legs, five dimensions in two directions
 
-- **An explaining** · Bi-moral co-agency is the one resolving method of the five-dimensional, two-directional navigating hard problems, in each physical implementation. · most likely: Natural Mathematics, faint, by words shared: two-directional
+- **An explaining** · Bi-moral co-agency is the one resolving method of the five-dimensional, two-directional navigating hard problems, in each physical implementation. · most likely: Natural Exploring, its own, bi-moral co-agency · prior: Natural Mathematics, faint, by words shared: two-directional
 
 ### 6.9 Two priors, an elders' going and a kind's artifact
 

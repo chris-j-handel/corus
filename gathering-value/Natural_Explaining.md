@@ -140,7 +140,7 @@ Gathering-Value · Natural Explaining
 
 ### 3.9 A fixing neutral laying under a momentarying
 
-- **An explaining** · A ratio is an accounting fixing one magnitude, and it drops the sequence: the intelligencing is in the sequencing of parity along a co-chaining, showing as same-existing in its rings and as prior, now and next in its sequencing, as a tree sawn across shows its rings, and along its grain their sequence, a healthy or unhealthy year at each ring.· a possibling for Natural Mathematics, by words shared, faint: accounting · most likely: Natural Mathematics, its title named · prior: Natural Physics, faint, by words shared: magnitude
+- **An explaining** · A ratio is an accounting fixing one magnitude, and it drops the sequence: the intelligencing is in the sequencing of parity along a co-chaining, showing as same-existing in its rings and as prior, now and next in its sequencing, as a tree sawn across shows its rings, and along its grain their sequence, a healthy or unhealthy year at each ring.· a possibling for Natural Mathematics, by words shared, faint: accounting · most likely: Natural Mathematics, at 4.2 Rates with a relation and rates without · prior: Natural Mathematics, its title named
 
 ### 3.10 A thing fixing unchangeable, one coupling's making with a fixing thing to be
 
