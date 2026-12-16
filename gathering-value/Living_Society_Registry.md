@@ -89,7 +89,7 @@ Gathering-Value · Living Society Registry
 
 ### 2.16 A pattern, one detection at a time
 
-- **An explaining** · Entries 2.16 and 2.17, reaching electrons, reach no society of selves, their observings with no self, an electron a field label installing over observings, a nothing ghost; 1.5's first line names an entry's reaching. · most likely: Natural Physics, at electron, electrons
+- **An explaining** · Entries 2.16 and 2.17, reaching electrons, reach no society of selves, their observings with no self, an electron a field label installing over observings, a nothing ghost; 1.5's first line names an entry's reaching. · most likely: Living Society Registry, its own, passed back by the other-than side's team · prior: Natural Physics, at electron, electrons
 
 ### 2.17 An engine, one electron at a time
 
