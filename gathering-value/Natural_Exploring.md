@@ -26,7 +26,7 @@ Gathering-Value · Natural Exploring
 
 ### 1.4 Two sides, bothbothing
 
-- **An explaining** · A perplexing observing is explained simply first, as this or that and not both, and then goes into parity changing alternating, bothbothing, at which competency and living resolve it.· a possibling for Geodesic Improving Method, by words shared, faint: alternating · most likely: Geodesic Improving Method, at 2.7 An observing a working brings as a break, at five binaries first and at six with · prior: Geodesic Improving Method, its title named
+- **An explaining** · A perplexing observing is explained simply first, as this or that and not both, and then goes into parity changing alternating, bothbothing, at which competency and living resolve it.· a possibling for Geodesic Improving Method, by words shared, faint: alternating · most likely: Natural Exploring, its own, passed back by the other-than side's team · prior: Geodesic Improving Method, at 2.7 An observing a working brings as a break, at five binaries first and at six with
 
 ## 2 Co-unrelationing and co-chaining
 
