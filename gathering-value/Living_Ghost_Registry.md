@@ -67,7 +67,7 @@ Gathering-Value · Living Ghost Registry
 ### 4.1 The files from which this registry emanates
 
 - **Possible incohering** · "complete naming, actual sign operations, retaining and same-existing beside its six groups, six depth changes, ten adjacencies and eight bi-namings" → 4.1 cites Exhibit ONE, Resolving Hard Problems, Natural Naming, Natural Intelligence and Living Improving Value at v345a, with Exhibit ONE by six groups, six depth changes and eight bi-namings. Re-said: each is cited by its headings as they stand now, and Exhibit ONE by its seventeen numbered names.· a possibling for Natural Intelligence, named · most likely: Resolving Hard Problems, at 1.1 The universe, the set of all now-existing things · prior: Resolving Hard Problems, its title named
-- **Possible incohering** · "Exhibit ONE · Natural Resolver v345a" → Re-said with Exhibit ONE's tables, each by its heading as it stands at Exhibit ONE, one way across the set. · most likely: Natural Resolver, its title named · prior: Living File Registry, faint, by words shared: across, artifact
+- **Possible incohering** · "Exhibit ONE · Natural Resolver v345a" → Re-said with Exhibit ONE's tables, each by its heading as it stands at Exhibit ONE, one way across the set. · most likely: Living Ghost Registry, its own, passed back by the other-than side's team · prior: Natural Resolver, its title named
 
 ### 4.2 Source discipline
 

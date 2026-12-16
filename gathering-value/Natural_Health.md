@@ -25,7 +25,7 @@ Gathering-Value · Natural Health
 
 ### 3.1 The living value living — the omega-self swaying, the value re-locking and going on whole
 
-- **Possible incohering** · "An **omega-self** — the sixth's two faces, re-locking and co-discovering, a moral value living self — lives with health: its value re-locking within a living membrane, its co-sequencing running, a self climbing." → Natural Resolver's 6 is 6-now-co-possibling, a self's parities across, to an other's 2-now-possibling, with no re-locking and no co-discovering at it, and the omega-self and the sixth are at no name of resolver's. Re-sayings: the sixth as 6-now-co-possibling, its two sides a sharing end and an observing end; or the sixth released with the omega-self as an older naming. · most likely: Natural Resolver, its title named
+- **Possible incohering** · "An **omega-self** — the sixth's two faces, re-locking and co-discovering, a moral value living self — lives with health: its value re-locking within a living membrane, its co-sequencing running, a self climbing." → Natural Resolver's 6 is 6-now-co-possibling, a self's parities across, to an other's 2-now-possibling, with no re-locking and no co-discovering at it, and the omega-self and the sixth are at no name of resolver's. Re-sayings: the sixth as 6-now-co-possibling, its two sides a sharing end and an observing end; or the sixth released with the omega-self as an older naming. · most likely: Natural Health, its own, passed back by the other-than side's team · prior: Natural Resolver, its title named
 
 ### 3.2 Delivery of the living value is tunneling-unrelationing, and the value can pass incompetencing
 
