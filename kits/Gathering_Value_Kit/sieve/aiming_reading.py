@@ -22,9 +22,10 @@ for g in sorted(glob.glob('gathering-value/*.md')):
         if m.group('prior') and m.group('prior').strip()==a: k['bothbothed, now the same as prior']+=1
         f=a.split(',')[0].strip(); lib[f].append((g.split('/')[-1][:-3].replace('_',' '),n,a,m.group('prior')))
 print(f"droplets {tot}: "+', '.join(f"{x} {y}" for x,y in k.items())+f"; taken into modules {taken}; dissolved {dissolved}; modules floating {modules}")
-print("libraries by most-likely (exact, faint):")
-for f,v in sorted(lib.items(),key=lambda x:-len(x[1])):
-    ex=sum(1 for _ in v if 'faint' not in _[2]); print(f"  {len(v):5} ({ex} exact, {len(v)-ex} faint)  {f}")
+print("libraries by most-likely (unanswered; taken; passed):")
+def state(a): return 'taken' if (' · taken,' in a or a.startswith('taken,')) else ('passed' if ('passed by' in a or 'passed back by' in a or ' · passed' in a) else 'unanswered')
+for f,v in sorted(lib.items(),key=lambda x:-sum(1 for _ in x[1] if state(_[2])=='unanswered')):
+    c=collections.Counter(state(_[2]) for _ in v); print(f"  {c['unanswered']:5} unanswered; {c['taken']:4} taken; {c['passed']:4} passed  {f}")
 for t in sys.argv[1:]:
     print(f"\n--- aimed at {t}:")
     for own,n,a,p in lib.get(t,[]): print(f"  {own} line {n}: {a}"+(f" · prior: {p}" if p else ''))
