@@ -15,6 +15,7 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 - The inception's next version, its own file with the prior at its side, the example of the writing of a section, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_ONE_Inception_the_next_version.md`.
 - Directioning's three sections reviewed and its next version written, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_TWO_Directioning_the_next_version.md`.
 - The modules, a concept a well-explaining, fourteen, floating at the head of the project's gathering file, the whole object's coherings, co-chainings and improvings dissolved into them, the hardest first, by the partner's sentences; the third step's rows and the two next versions suggestings behind them.
+- The first and second modules accepted at v433 naming's rows, the 0 and the parities, and other-than with the one name of the method, their resolved droplets struck at the gathering file; the third next, multiplying and dividing from outside and the one object.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 
 ## Plans, as they are now
@@ -42,6 +43,18 @@ The partner's sentence, 15 December: *we need to not lose any of our progress or
 - The released words in the document's own section titles, *every* and *count*, the document's own state to resolve at its next version.
 - The one object stays unresolved by the expedition's choice; its pieces are pages of folders that dissolve to prior at their turn.
 - The value outside this side's review, by choice: the prior folders' pages, v422primemusic's zip, v419best-ever's outside objects.
+
+## The sentences open at the partner, the largest first, a concept a line
+
+The partner helps with one largest thing a visit; this is the one list, read at each visit, by v432 reader's suggesting of the four states of progressing. A sentence here is the document's own as it is, with the reading that would change it; it floats at its module and holds nothing up.
+
+1. Two parities and the 0 with no parity of its own, in place of *three parities and no more*; at the first module.
+2. A prime and an other-than number are other-than-all-othering, each named by the other, in place of *one binary, other-than-the-other-ing each other*, the fourth part's second section with its title; and *composite* as an other-than number at three sentences there; at the second module.
+3. No thing as no set, in place of *the set with nothing within it*; at the first module.
+4. A me's now a me-now-parity other-than its own 0, me-no-now-parity, in place of *a me's now is my-no-parity*, with *the set of all my-no-parities together* as the set of all the 0s together; at the first module.
+5. Other-than of other-than the thing again, or a second thing reached through the 0 as −1 is, with the partner's sentence that a next me-now-parity is one of all-parity or other-than-other-than-all-parity; at the second module.
+6. The parts' names, the partner's -ing names or the document's; at the shell.
+7. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
 
 ## The partner's suggestings of the day that shaped this side, as value
 
