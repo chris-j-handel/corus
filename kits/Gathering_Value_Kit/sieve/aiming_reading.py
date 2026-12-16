@@ -17,7 +17,7 @@ for g in sorted(glob.glob('gathering-value/*.md')):
         if not m: k['unaimed']+=1; continue
         a=m.group('now').strip()
         if ' · taken,' in a or a.startswith('taken,'): k['taken, living at a module']+=1
-        elif 'passed by' in a or ' · passed' in a: k['passed, re-aimed']+=1
+        elif 'passed by' in a or 'passed back by' in a or ' · passed' in a: k['passed, re-aimed']+=1
         else: k['aimed, unanswered']+=1
         if m.group('prior') and m.group('prior').strip()==a: k['bothbothed, now the same as prior']+=1
         f=a.split(',')[0].strip(); lib[f].append((g.split('/')[-1][:-3].replace('_',' '),n,a,m.group('prior')))
