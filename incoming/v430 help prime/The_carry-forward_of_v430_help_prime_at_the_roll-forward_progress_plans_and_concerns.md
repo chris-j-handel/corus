@@ -15,7 +15,7 @@ A sentence of 15 December: *we need to not lose any of our progress or plans or 
 - The inception's next version, its own file with the prior at its side, the example of the writing of a section, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_ONE_Inception_the_next_version.md`.
 - Directioning's three sections reviewed and its next version written, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_TWO_Directioning_the_next_version.md`.
 - The modules, a concept a well-explaining, fourteen, floating at the head of the project's gathering file, the whole object's coherings, co-chainings and improvings dissolved into them, the hardest first, by the sentences of 15 December; the third step's rows and the two next versions suggestings behind them.
-- v434 naming open, the sixteen whys re-said with module and sentence, the two prior namings sayer-free, the naming of the six at the fourth module accepted, its nine droplets struck with the module and the sentence apiece; the fifth, the box of now, accepted, its five droplets struck; the sixth next, the alternation.
+- v434 naming open, the sixteen whys re-said with module and sentence, the two prior namings sayer-free, the naming of the six at the fourth module accepted, its nine droplets struck with the module and the sentence apiece; the fifth, the box of now, accepted, its five droplets struck; the sixth, the alternation, accepted, its six droplets struck; the seventh, the loops and the living numbers, accepted; the eighth next, the surface.
 - The first and second modules accepted at v433 naming's rows, the 0 and the parities, and other-than with the one name of the method, their resolved droplets struck at the gathering file; the third, multiplying and dividing from outside and the one object, not worked on, packaged as the one object and in good health for others; the fourth next, the six said once.
 - The one object's own page, each piece at the place it is readable, `incoming/v430 help prime/The_one_object_the_factors_of_N_each_piece_at_the_place_it_is_readable.md`, the object in good health for others.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
@@ -67,8 +67,10 @@ The partner helps with one largest thing a visit; this is the one list, read at 
 13. 1 1 is the bump of going in, from 3 to no thing, and 0 0 the bump of going out, from no thing to 3, two betweens of now, in place of outside in and inside out; the parities' third section; at the sixth module.
 14. Side by side 0 1 and 1 0 differ at each place, in place of *at every place*; the parities' first section; at the sixth module.
 15. The cells from one at 1, then 0 1 2, then the prior 0 reached through with 0 1 2 3, in place of −1 0 1 2 3, −1 a direction and no cell; directioning's second section; at the first and sixth modules.
-16. The parts' names, the -ing names or the document's; at the shell.
-17. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
+16. A loop at prime and other-than's first section and a spiral at its fifth, one thing with two names, to one name at both, loop or spiral; at the seventh module.
+17. The number's own loop opens, in place of *starts*, and arrives at in place of *reaches*, one word for a loop at a number; prime and other-than's first section; at the seventh module.
+18. The parts' names, the -ing names or the document's; at the shell.
+19. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
 
 ## Suggestings of the day that shaped this side, as value
 
