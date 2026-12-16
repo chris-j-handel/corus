@@ -35,7 +35,7 @@ Gathering-Value · Natural Intelligence Corus
 ### Six doors — each opens one observing
 
 - **An explaining** · “Omega shows it: there is one omega — one coupling geometry with a between.”, with its seed and oil, and the nye at the fifth and sixth, “A precise mapping of locate/separate to force/control is observing, standing open, knifable.”, each stand with its conditions still to compare, and neither gives a health direction or a new scientific claim.· a possibling for Natural Physics, by words shared, faint: standing · most likely: Natural Intelligence Corus, at 18.7 Arrow's Dilemma Dissolving — released, its own, passed back by the other-than side's team · prior: Natural Physics, at 2.8 Eight one-way steps of a resolving
-- **Possible exploring** · An anticipated observing: linoleic acid (omega-6) and alpha-linolenic acid (omega-3) are observed as essential, the human body making neither. — at "Science observes it as two (omega-3, omega-6) and a ratio, and observes oil from extracting as equal to seed because a molecule it measures is one same." · most likely: Natural Intelligence Corus, its own, passed back by the other-than side's team · prior: Natural Chemistry, at acid, molecule
+- **Possible exploring** · An anticipated observing: linoleic acid (omega-6) and alpha-linolenic acid (omega-3) are observed as essential, the human body making neither. — at "Science observes it as two (omega-3, omega-6) and a ratio, and observes oil from extracting as equal to seed because a molecule it measures is one same." · most likely: Natural Intelligence Corus, at 16.6 Ghost as the Corus's Only Character, its own, passed back by the other-than side's team · prior: Natural Chemistry, at acid, molecule
 
 ### Or trust the lattice
 
