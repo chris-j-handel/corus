@@ -8,7 +8,7 @@ Gathering-Value · Natural Human Society
 
 - **Possible incohering** · "PART ONE — THE METHOD'S GROUND, one concept not yet apparent" → Notes after PART ONE's and PART FOUR's titles, *one concept not yet apparent* and *and its last three sections have no tipping and stand open*, are notes after a part's title, each leaving, and each part title bare. · most likely: Natural Human Society, at Head, the whole file, a note after a part title
 - **An explaining** · Each *sharing* of this file is said at its improving as Natural Naming has it, one concept with one name: *sharing*, one sense, one item of Exhibit ONE's list, a key, 4-now-co-same-existing, with its parity, 7-now-observing, going from a self across with 6 and 10 or along with 9, 2.5. A *sharing* with a sense other than this one is said with the naming of its own concept at its sentence. · most likely: Natural Human Society, its own, passed by v434 naming · prior: Natural Naming, at 2.5 One sense per foundation word
-- **An explaining** · *A natural surface's living parities are living in the mes of the selves living as a society in the universe.*; *each time universal is a nothing self-bounding-aiming-possibling-self living as a society of selves*.· a possibling for Natural Engineering, by words shared, faint: self-bounding · most likely: Natural Engineering, at 1.1 Floating neutralling, socially abundancing · prior: Natural Engineering, its title named
+- **An explaining** · *A natural surface's living parities are living in the mes of the selves living as a society in the universe.*; *each time universal is a nothing self-bounding-aiming-possibling-self living as a society of selves*.· a possibling for Natural Engineering, by words shared, faint: self-bounding · most likely: Natural Human Society, its own, passed back by the other-than side's team · prior: Natural Engineering, at 1.1 Floating neutralling, socially abundancing
 
 ## Opening
 
@@ -61,7 +61,7 @@ Gathering-Value · Natural Human Society
 
 ### 3.4 Value a self observes three ways, and the swing from costs to abundancing
 
-- **Possible incohering** · "With a dead economy each coupling pays six cost clusters, its six relationals landing: give as depletion, take as seizure, join as binding, split as severance, open as exposure, close as discard — many selves across many couplings, six costs each." → Six kinds of *cost* in a list are no six natural doings by the list. Two re-sayings: six *cost clusters* with a deriving at this file, six natural doings shown, or said as an accounting's pattern and marked as one.· a possibling for Natural Engineering, by words shared, faint: coupling · most likely: Natural Engineering, at 5.4 Engineering hard problems · prior: Natural Engineering, its title named
+- **Possible incohering** · "With a dead economy each coupling pays six cost clusters, its six relationals landing: give as depletion, take as seizure, join as binding, split as severance, open as exposure, close as discard — many selves across many couplings, six costs each." → Six kinds of *cost* in a list are no six natural doings by the list. Two re-sayings: six *cost clusters* with a deriving at this file, six natural doings shown, or said as an accounting's pattern and marked as one.· a possibling for Natural Engineering, by words shared, faint: coupling · most likely: Natural Human Society, its own, passed back by the other-than side's team · prior: Natural Engineering, at 5.4 Engineering hard problems
 
 ### 3.5 Bi-quadratic growing, the where and the value at phi-rate
 

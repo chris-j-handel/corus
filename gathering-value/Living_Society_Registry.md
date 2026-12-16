@@ -81,7 +81,7 @@ Gathering-Value · Living Society Registry
 
 ### 2.14 A star at one count
 
-- **Possible incohering** · "A count is a coupling's and an absence was a vantage's; a messenger is a self changing and changing back along its path, a self observing it from one side; a surface is a criterion and a constant varies." → Its "a messenger is a self changing and changing back along its path" names a neutrino a self, while nothing inward of an atom is living, an atom non-living at 5 as entered: this line parts from it.· a possibling for Natural Engineering, by words shared, faint: coupling · most likely: Natural Engineering, at 4.7 The co-competencing bi-coupler, two-way and one-at-a-time · prior: Natural Engineering, its title named
+- **Possible incohering** · "A count is a coupling's and an absence was a vantage's; a messenger is a self changing and changing back along its path, a self observing it from one side; a surface is a criterion and a constant varies." → Its "a messenger is a self changing and changing back along its path" names a neutrino a self, while nothing inward of an atom is living, an atom non-living at 5 as entered: this line parts from it.· a possibling for Natural Engineering, by words shared, faint: coupling · most likely: Living Society Registry, its own, passed back by the other-than side's team · prior: Natural Engineering, at 4.7 The co-competencing bi-coupler, two-way and one-at-a-time
 
 ### 2.15 A cosmos at one rate
 

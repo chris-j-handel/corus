@@ -14,7 +14,7 @@ Gathering-Value · Resolving Hard Problems
 
 ### 1.2 Living and non-living, a prior same-existing or none
 
-- **Possible incohering** · "The universe is a same-existing set, living and non-living things within it together, each existing thing with its own moment among others." → The universe is a non-living same-existing set, its things living and non-living, each existing thing with its own momentary among others.· a possibling for Living Ghost Registry, by words shared, faint: within · most likely: Living Ghost Registry, at 1.2 Living bi-coupling, field observing, emanation, still accounting, installation · prior: Living Ghost Registry, its title named
+- **Possible incohering** · "The universe is a same-existing set, living and non-living things within it together, each existing thing with its own moment among others." → The universe is a non-living same-existing set, its things living and non-living, each existing thing with its own momentary among others.· a possibling for Living Ghost Registry, by words shared, faint: within · most likely: Resolving Hard Problems, its own, passed back by the other-than side's team · prior: Living Ghost Registry, at 1.2 Living bi-coupling, field observing, emanation, still accounting, installation
 
 ### 1.3 Bi-momentary, a self's moment and an other's at once
 
