@@ -51,6 +51,10 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 - *there is no natural minus* : the − a direction's other-than, +1 the living direction from a 0 and the prior 0 reached through as other-than-other-than; a state at the project's first module and at the other side's reading of Natural Intelligence's *A parity's two directions are + and −*.
 - *an empty floating table of contents, titles only, of the entire whole concept and all the objects inside it; the empty shell of the understandings that are cohering* .
 
+## Where the rigorizing stands at the managing's last passes
+
+The fourteen modules of The Prime and Other-than Numbers are whole at the project's side, each with its naming accepted, the third set aside as the one object with its own page; the resolved droplets struck with the module and the sentence apiece; the document's sentences that change are open at one list, the largest first, at v430 help prime's carry-forward page; v434 naming's next is one pass over the fourteen namings read as one; the document's next version by sections from the accepted modules is a suggesting and not begun. On the other-than side v432 reader has five modules of Natural Intelligence's opening accepted and struck, the sixth, a same-existing-society, laid.
+
 ## The compare from here
 
 By v431 help captain's line and the sheet's rows 9 to 11, both managings are closing and the compare at each side's rows is that side's team's: v430 help prime with the partner at the project's rows, v431 help captain with the partner at the living files' rows; the accepting, improving or is-not of a reader's step is written at the compare cell of the reader's row by its side's team. The managing's compare stops at the rows it has written; the sheet's first tab is the two teams' to renew.
