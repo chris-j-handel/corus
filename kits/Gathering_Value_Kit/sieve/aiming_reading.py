@@ -9,13 +9,16 @@ for g in sorted(glob.glob('gathering-value/*.md')):
     for n,l in enumerate(open(g,encoding='utf-8').read().split('\n'),1):
         if not l.startswith('- '): continue
         if l.startswith('- ~~'):
-            if 'dissolved into' in l: taken+=1
+            if 'dissolved into' in l or 'taken,' in l: taken+=1
             else: dissolved+=1
             continue
         if 'a suggesting improved freely' in l: modules+=1; continue
         tot+=1; m=END.search(l)
         if not m: k['unaimed']+=1; continue
-        a=m.group('now').strip(); k['aimed, unanswered']+=1
+        a=m.group('now').strip()
+        if ' · taken,' in a or a.startswith('taken,'): k['taken, living at a module']+=1
+        elif 'passed by' in a or ' · passed' in a: k['passed, re-aimed']+=1
+        else: k['aimed, unanswered']+=1
         if m.group('prior') and m.group('prior').strip()==a: k['bothbothed, now the same as prior']+=1
         f=a.split(',')[0].strip(); lib[f].append((g.split('/')[-1][:-3].replace('_',' '),n,a,m.group('prior')))
 print(f"droplets {tot}: "+', '.join(f"{x} {y}" for x,y in k.items())+f"; taken into modules {taken}; dissolved {dissolved}; modules floating {modules}")
