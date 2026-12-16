@@ -156,7 +156,7 @@ Gathering-Value · Natural Mathematics
 
 ### 7.1 Three neutrals, six co-sharings and eight forms
 
-- **Possible incohering** · "By its forms, each neutral fixed or floating, it is two cubed, eight, a cube's eight corners." → Beside it a cube has three neutrals at both its forms: its six faces, three opposite pairs, each pair two sides, as the six co-sharings, and its eight corners as the eight forms, a centre fixing at each face and moved by no face move. The two meet at a shared six, and Natural Explaining 4.7 unites two tellings only at one deriving from its other: either a deriving carries three neutrals onto a cube's three face pairs and the six faces rise at 7.1, or six stays a shared count, kept apart. · most likely: Natural Explaining, at 4.7 Two tellings at one thing, uniting only at one deriving from the other · prior: Natural Explaining, its title named
+- **Possible incohering** · "By its forms, each neutral fixed or floating, it is two cubed, eight, a cube's eight corners." → Beside it a cube has three neutrals at both its forms: its six faces, three opposite pairs, each pair two sides, as the six co-sharings, and its eight corners as the eight forms, a centre fixing at each face and moved by no face move. The two meet at a shared six, and Natural Explaining 4.7 unites two tellings only at one deriving from its other: either a deriving carries three neutrals onto a cube's three face pairs and the six faces rise at 7.1, or six stays a shared count, kept apart. · most likely: Natural Mathematics, passed by the other-than side's team · prior: Natural Explaining, at 4.7 Two tellings at one thing, uniting only at one deriving from the other
 
 ### 7.2 Each neutral fixing stops the co-sharings it partners
 
