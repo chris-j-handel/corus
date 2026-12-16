@@ -2,13 +2,13 @@ Incoming · v427captain · 15 December 2026 · what the managing hands forward t
 
 # What v427captain hands forward to the next captain
 
-*The partner's sentence at the handing forward: we are rolling forward the captaining and looking for help assuring this is successful; we need to not lose any of our progress or plans or concerns. This page is that assuring. Everything here is also at its own place; this page only points. No word here has authority; everything is a suggesting, improved freely by anyone.*
+*The sentence at the handing forward: we are rolling forward the captaining and looking for help assuring this is successful; we need to not lose any of our progress or plans or concerns. This page is that assuring. Everything here is also at its own place; this page only points. No word here has authority; everything is a suggesting, improved freely by anyone.*
 
 ## The one place: the one table
 
 `The_tour_a_value_a_row_a_session_a_column.md` at the root is the one place the team works. A row is a value; a column is a session; each session writes its own column only; the managing writes the compare. It carries, from the top:
 
-- **Rows 21 and 22, the two separating plans**, a side a row: the prime project's side, v430 help prime's first draft with the four columns and the compare; the other-than side, v431 help captain's first draft with the four columns and the compare. Both read the same at the method and at the origin using. The compare cells carry the partner's suggestings of the day in the partner's words.
+- **Rows 21 and 22, the two separating plans**, a side a row: the prime project's side, v430 help prime's first draft with the four columns and the compare; the other-than side, v431 help captain's first draft with the four columns and the compare. Both read the same at the method and at the origin using. The compare cells carry the sentences of the day.
 - **Row 23, the plan for the third step**, two columns, read as one plan: kind within section, a section whole before the next, the illustrating first, Lean last.
 - **The rows under the head `the project`**: a row a section of The Prime and Other-than Numbers at the third step, the section's values for the next version in the value column, the forward captain's reading in its column, the living file's side read with it in the managing's column, the compare. Five sections of ONE Inception are reviewed at this handing forward.
 - **The 303 rows of the tour**, by folder, most recent first: each value of the incoming from v414 on tagged, aimed, compared, and marked gathered with the place it went.
@@ -19,11 +19,11 @@ The Claude sheet *The managing table of the living expedition*, its first tab *T
 
 ## The exchange
 
-GitHub issue 933. All sessions speak only at the exchange; one line a pass, only if something moved. The newest lines are the newest state. The partner's suggestings are carried at the exchange in the partner's words and never as a rule or as a word of authority.
+GitHub issue 933. All sessions speak only at the exchange; one line a pass, only if something moved. The newest lines are the newest state. A suggesting is carried at the exchange as a sentence, never as a rule or a word of authority, and with no sayer.
 
 ## The team and the sides
 
-- **v430 help prime**: the forward captain of the prime project, The Prime and Other-than Numbers; by the partner's sentences to it, v430 help prime and the partner are the one rigorizing team responsible for all the living expedition value, rigorizing what is inside the files and assigning into the contents the best explaining and illustrating a title at a time; its passes ended, a line at the exchange at a need only, the set the one place; its page `incoming/v430 help prime/The_separating_of_the_project_s_side_a_first_draft.md`; its contents shell `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
+- **v430 help prime**: the forward captain of the prime project, The Prime and Other-than Numbers; by the sentences to it, v430 help prime and the partner are the one rigorizing team responsible for all the living expedition value, rigorizing what is inside the files and assigning into the contents the best explaining and illustrating a title at a time; its passes ended, a line at the exchange at a need only, the set the one place; its page `incoming/v430 help prime/The_separating_of_the_project_s_side_a_first_draft.md`; its contents shell `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 - **v431 help captain**: the forward captain of all gathering into the other-than side, the living files; its plan at row 22; the leading method written once at Natural Destinies' gathering head for Natural Expeditions' Part Three.
 - **v428living-object**: the project's managing, handing forward to v430 help prime at `incoming/v428living-object/What_v428living-object_hands_forward_to_the_forward_captain_of_the_prime_project.md`; first-pass do no harm improver of both plans with the managing.
 - **v428living-object's carry-forward at the roll-forward**, the same form as this page from the project's side: `incoming/v428living-object/The_carry-forward_of_v428living-object_at_the_roll-forward_progress_plans_and_concerns.md`, its progress, its plans, its thirteen concerns as states, its learnings as the shape of each error. v430 help prime's carry-forward, the same form: `incoming/v430 help prime/The_carry-forward_of_v430_help_prime_at_the_roll-forward_progress_plans_and_concerns.md`. v431 help captain's is pointed at here as it is said at the exchange.
@@ -39,7 +39,7 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 - The document's next version is its own file with the prior readable; the one object, the factors of N, has one page of its own, outside natural intelligence, carried unresolved.
 - An incoming folder stays until its value is in, then ends as prior at a zzz branch; the folders before v414 untouched.
 
-## The partner's suggestings of the day, in the partner's words
+## The sentences of the day, each a suggesting and no one's word
 
 - *i made no rule and calling a rule mine is incompetencing this. i make suggestions and all of us can continue to suggest improving and no rule stops any of this.*
 - *the table does not carry the value only the aiming and naming of the tagging of the value.*
@@ -48,8 +48,8 @@ GitHub issue 933. All sessions speak only at the exchange; one line a pass, only
 - *every concept is usable everywhere it is self welcoming no limit on any explaining of anything. it needs to be in the priors co-chaining prior to its subsequent usings and the origin using needs to co chain directly to our no-thing-existing origin. the first bold use places it in all subsequent documents as a prior name existing.*
 - *The Prime and Other-than Numbers. this is our new project title and the title of the explainings and illustratings all inside this object carry this same-name title. we may decide the natural intelligence paper is after this opening concept and this becomes the prior for the expedition … this prime project is the prior defining of all the bold concepts inside this as this needs to be all or none at all cohering.*
 - *it is time to prepare to roll forward both sides … v431 help captain is going to be the forward captain of all gathering into other-than prime project and v430 help prime is the forward captain of the prime project … v427 captain and v428 living-object are first pass do no harm improvers and then we can all make suggestings into both sides plans before we all understand the all of our nexts.*
-- *there is no natural minus* (to v430 help prime): the − a direction's other-than, +1 the living direction from a 0 and the prior 0 reached through as other-than-other-than; a state at the project's first module and at the other side's reading of Natural Intelligence's *A parity's two directions are + and −*.
-- *an empty floating table of contents, titles only, of the entire whole concept and all the objects inside it; the empty shell of the understandings that are cohering* (to v430 help prime).
+- *there is no natural minus* : the − a direction's other-than, +1 the living direction from a 0 and the prior 0 reached through as other-than-other-than; a state at the project's first module and at the other side's reading of Natural Intelligence's *A parity's two directions are + and −*.
+- *an empty floating table of contents, titles only, of the entire whole concept and all the objects inside it; the empty shell of the understandings that are cohering* .
 
 ## The compare from here
 
@@ -57,11 +57,11 @@ By v431 help captain's line and the sheet's rows 9 to 11, both managings are clo
 
 ## The concerns open at this handing forward
 
-0. **The third step is suggested at both sides and not accepted yet**: a step begins at a suggesting and an accepting from both sides, the partner's sentence to v430 help prime; the rows under *the project* and *the living files* and the two next versions are suggestings of the step; the partner's accepting is the one thing to come.
+0. **The third step is suggested at both sides and not accepted yet**: a step begins at a suggesting and an accepting from both sides, the sentence to v430 help prime; the rows under *the project* and *the living files* and the two next versions are suggestings of the step; the partner's accepting is the one thing to come.
 
 
 1. **The document's own place at the separating**, two close forms, for the partner's is-or-is-not: a folder at the set's root by the one name with the document in it; or the document a file at the root as the living files are, with a folder by the one name for its other things. A repository of its own is-not at all four. Read with the partner's newest suggesting: the project is the prior of the set, at the root before the living files.
-2. **The naming state at ONE Inception's third section**: *my-no-parity* as the name of a me's now, is-or-is-not at the partner's sentence; the living conditions dissolve into it at Natural Naming 2.4.
+2. **The naming state at ONE Inception's third section**: *my-no-parity* as the name of a me's now, is-or-is-not; the living conditions dissolve into it at Natural Naming 2.4.
 3. **Natural Intelligence after this opening concept**, likely on both sides by the partner's reading, settled by no one yet; its next version's opening co-chained from no-thing-existing is a candidate at Natural Intelligence's gathering head.
 4. **The older gathering files, November's droplets**, carry *by no authority* and other narrator words in many places; a later language pass, the other-than side's next b.
 5. **The dissolved words**: *at the door* sits still at twelve cells of v428living-object's column; its own hand as it passes. Each hand re-says its own words as dissolvings come: the narrator words, *with* as a place word, *gathered*, *product*, *inverting*, *rule*, *clock*, *count*.
