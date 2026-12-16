@@ -16,6 +16,7 @@ for g in sorted(glob.glob('gathering-value/*.md')):
         tot+=1; m=END.search(l)
         if not m: k['unaimed']+=1; continue
         a=m.group('now').strip(); k['aimed, unanswered']+=1
+        if m.group('prior') and m.group('prior').strip()==a: k['bothbothed, now the same as prior']+=1
         f=a.split(',')[0].strip(); lib[f].append((g.split('/')[-1][:-3].replace('_',' '),n,a,m.group('prior')))
 print(f"droplets {tot}: "+', '.join(f"{x} {y}" for x,y in k.items())+f"; taken into modules {taken}; dissolved {dissolved}; modules floating {modules}")
 print("libraries by most-likely (exact, faint):")

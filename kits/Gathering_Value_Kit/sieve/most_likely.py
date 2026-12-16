@@ -15,6 +15,11 @@ only one prior is carried. The aim is found by exactness, the first that fits:
   7 a quoted living sentence no longer there    -> prior, the quoted sentence not in the living file now
   8 faint, by words shared with a living file's bold names
 A droplet already ending with a most-likely is re-aimed only if a more exact aim is found; its old aim becomes the prior.
+Two hands, one form: each hand writes its own now at a droplet's end and the now there before becomes the prior; replacing is
+fearless, the prior staying readable, and the other hand accepts or rejects by what it writes next. Affirming is writing the same
+now again, now and prior reading the same: two in a row the same is the item bothbothed, and an expert answers a bothbothed item
+first. Nothing older than the one prior is carried. Each hand pulls before it writes; where two hands wrote one ending at once,
+the later writer keeps its own as now and the other's as prior.
 """
 import re,sys,glob,collections,os
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
