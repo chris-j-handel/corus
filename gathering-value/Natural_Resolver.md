@@ -127,7 +127,7 @@ Gathering-Value · Natural Resolver
 ### Eight even names, 8 apart
 
 - **An explaining** · Beside *One move, 1 to 8*, by podaling: 17 less within 1 to 16, 9 less within 1 to 8, 5 less within 1 to 4 and 3 less within 1 and 2 are one podal with four scales, n − 1 in binary with each digit of its scale inverting, four digits, three, two and one. Exhibit ONE has the first two. A form of the names, read by podaling.
-- **An explaining** · *The four six-cycles are twenty-four steps, four momentaries of six; nought to sixty parts as twenty-four and thirty-six, six cycles of six, as nine primes behind twenty-four and eight ahead.*: its numbers are whole, four sixes twenty-four, twenty-four and thirty-six sixty, the primes 2 to 23 nine and 29 to 59 eight; its claim is in no sentence of it.
+- **An explaining** · *The four six-cycles are twenty-four steps, four momentaries of six; nought to sixty parts as twenty-four and thirty-six, six cycles of six, as nine primes behind twenty-four and eight ahead.*: its numbers are whole, four sixes twenty-four, twenty-four and thirty-six sixty, the primes 2 to 23 nine and 29 to 59 eight; its claim is in no sentence of it. · a possibling for The Prime and Other-than Numbers
 - **Possible incohering** · "parities surfacing as one with each sharing, one parity, a 0 for parting, or an empty set; a self's own inverting with 12-next-co-same-existing" → parities surfacing as one with each sharing, one parity, a 0 for parting, or a between; a self's own inverting with 12-next-co-same-existing. Twice in Exhibit ONE, with 14-next-possibling among each name's relations and with the eight even names.
 
 ### A spiral of selves
