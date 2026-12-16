@@ -15,6 +15,7 @@ A sentence of 15 December: *we need to not lose any of our progress or plans or 
 - The inception's next version, its own file with the prior at its side, the example of the writing of a section, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_ONE_Inception_the_next_version.md`.
 - Directioning's three sections reviewed and its next version written, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_TWO_Directioning_the_next_version.md`.
 - The modules, a concept a well-explaining, fourteen, floating at the head of the project's gathering file, the whole object's coherings, co-chainings and improvings dissolved into them, the hardest first, by the sentences of 15 December; the third step's rows and the two next versions suggestings behind them.
+- v434 naming open, the sixteen whys re-said with module and sentence, the two prior namings sayer-free, the naming of the six laid at the fourth module, improve with one thing then accepted.
 - The first and second modules accepted at v433 naming's rows, the 0 and the parities, and other-than with the one name of the method, their resolved droplets struck at the gathering file; the third, multiplying and dividing from outside and the one object, not worked on, packaged as the one object and in good health for others; the fourth next, the six said once.
 - The one object's own page, each piece at the place it is readable, `incoming/v430 help prime/The_one_object_the_factors_of_N_each_piece_at_the_place_it_is_readable.md`, the object in good health for others.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
@@ -56,8 +57,11 @@ The partner helps with one largest thing a visit; this is the one list, read at 
 3. No thing as no set, in place of *the set with nothing within it*; at the first module.
 4. A me's now a me-now-parity other-than its own 0, me-no-now-parity, in place of *a me's now is my-no-parity*, with *the set of all my-no-parities together* as the set of all the 0s together; at the first module.
 5. Other-than of other-than the thing again, or a second thing reached through the 0 as −1 is, with the sentence of 15 December that a next me-now-parity is one of all-parity or other-than-other-than-all-parity; at the second module.
-6. The parts' names, the -ing names or the document's; at the shell.
-7. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
+6. The opening of prime and other-than, 0, +1, −1, 2, 3, 5, 4, 6, read as the six names of number-from-nothing with the round's two primes after two and its two stable forms, one six at two ages, in place of two sayings; the parities' fifth section; at the fourth module.
+7. A six is a 0 of its round, 2 and 3 turning together, +1 from it the round's aiming parity living within and the five other locations stable-forming 0s floating, −1 among them its facing back; the round of six's first section; at the fourth module.
+8. At a prime arriving the betweens of a round are laid down that many times and the two betweens about each arriving join, 4 2 laid five times with two joins 6 4 2 4 2 4 6 2, by a maker; prime and other-than's fourth section; at the fourth module.
+9. The parts' names, the -ing names or the document's; at the shell.
+10. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
 
 ## Suggestings of the day that shaped this side, as value
 
