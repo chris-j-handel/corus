@@ -65,7 +65,7 @@ The partner helps with one largest thing a visit; this is the one list, read at 
 11. The aimings going on, in place of the traveling aimings, and a spiral of an other-than number in place of a composite number; prime and other-than's fifth section; at the fifth module.
 12. The three sentences of an other-than-my now, a sentence of the inception's third section or of the device's third, or of none; at the fifth module.
 13. 1 1 is the bump of going in, from 3 to no thing, and 0 0 the bump of going out, from no thing to 3, two betweens of now, in place of outside in and inside out; the parities' third section; at the sixth module.
-14. Side by side 0 1 and 1 0 differ at each place, in place of at every place; the parities' first section; at the sixth module.
+14. Side by side 0 1 and 1 0 differ at each place, in place of *at every place*; the parities' first section; at the sixth module.
 15. The cells from one at 1, then 0 1 2, then the prior 0 reached through with 0 1 2 3, in place of −1 0 1 2 3, −1 a direction and no cell; directioning's second section; at the first and sixth modules.
 16. The parts' names, the -ing names or the document's; at the shell.
 17. The document's own place, the file at the root first among the living files with a folder by the one name for its other things; a file move, at its turn.
