@@ -67,7 +67,7 @@ Gathering-Value · Living Society Registry
 
 ### 2.8 Three atoms at one scattering length
 
-- **Possible incohering** · "**The members.** Each atom, a non-living stable form, each parity with it an observing self's with a pair coupling — a scattering length's sign — one at a time." → **The members.** Each atom, a non-living stable form, each parity with it an observing self's with a pair coupling, a scattering length's parity, one at a time.
+- **Possible incohering** · "**The members.** Each atom, a non-living stable form, each parity with it an observing self's with a pair coupling — a scattering length's sign — one at a time." → **The members.** Each atom, a non-living stable form, each parity with it an observing self's with a pair coupling, a scattering length's parity, one at a time. · a possibling for Co-Chaining Logic Registry, by words shared, faint: non-living, stable form · a possibling for Natural Intelligence, by words shared, faint: non-living, stable form
 
 ### 2.9 A membrane at one potential
 
@@ -81,11 +81,11 @@ Gathering-Value · Living Society Registry
 
 ### 2.14 A star at one count
 
-- **Possible incohering** · "A count is a coupling's and an absence was a vantage's; a messenger is a self changing and changing back along its path, a self observing it from one side; a surface is a criterion and a constant varies." → Its "a messenger is a self changing and changing back along its path" names a neutrino a self, while nothing inward of an atom is living, an atom non-living at 5 as entered: this line parts from it.
+- **Possible incohering** · "A count is a coupling's and an absence was a vantage's; a messenger is a self changing and changing back along its path, a self observing it from one side; a surface is a criterion and a constant varies." → Its "a messenger is a self changing and changing back along its path" names a neutrino a self, while nothing inward of an atom is living, an atom non-living at 5 as entered: this line parts from it. · a possibling for Natural Physics, by words shared, faint: changing and changing back · a possibling for Natural Engineering, by words shared, faint: coupling
 
 ### 2.15 A cosmos at one rate
 
-- **Possible exploring** · Three values of the Hubble constant from the tip of the red giant branch joined to supernovae, in kilometres a second per megaparsec: 69.8 ± 0.8 (statistical) ± 1.7 (systematic), 69.6 ± 0.8 ± 1.7 and 69.8 ± 0.6 ± 1.6, the third giving the first two together as 69.6 ± 1.9; at the third, in a field's own words, no statistically significant difference is found between its value and one from the cosmic microwave background. — at "67.4 ± 0.5 from an early observing and 73.04 ± 1.04 from a late one, in kilometres per second per megaparsec, five standard deviations apart; a red-giant-tip calibration of 69.6 ± 0.8 ± 1.7 between them."
+- **Possible exploring** · Three values of the Hubble constant from the tip of the red giant branch joined to supernovae, in kilometres a second per megaparsec: 69.8 ± 0.8 (statistical) ± 1.7 (systematic), 69.6 ± 0.8 ± 1.7 and 69.8 ± 0.6 ± 1.6, the third giving the first two together as 69.6 ± 1.9; at the third, in a field's own words, no statistically significant difference is found between its value and one from the cosmic microwave background. — at "67.4 ± 0.5 from an early observing and 73.04 ± 1.04 from a late one, in kilometres per second per megaparsec, five standard deviations apart; a red-giant-tip calibration of 69.6 ± 0.8 ± 1.7 between them." · a possibling for Natural Medicine, by words shared, faint: from a · a possibling for Natural Engineering, by words shared, faint: calibration
 
 ### 2.16 A pattern, one detection at a time
 
@@ -97,7 +97,7 @@ Gathering-Value · Living Society Registry
 
 ### 2.19 A mixture at one constant
 
-- **Possible exploring** · Hydrogen iodide, heated to its decomposing's equilibrium at eleven temperatures from 283 to 508 degrees Celsius, has a fraction decomposed measuring from 0.1787 to 0.2408. — at "Two rate constants; an equilibrium constant; its movement with temperature (nye for values)."
+- **Possible exploring** · Hydrogen iodide, heated to its decomposing's equilibrium at eleven temperatures from 283 to 508 degrees Celsius, has a fraction decomposed measuring from 0.1787 to 0.2408. — at "Two rate constants; an equilibrium constant; its movement with temperature (nye for values)." · a possibling for Natural Intelligence Corus, by words shared, faint: measuring
 - **Possible exploring** · In a series of about 500 experiments, alcohols react with organic acids, and water with esters they form. Each of two reactions is limited, and proportions at its limit are one same from whichever side a mixture opens, in a field's own words *la limite commune des deux réactions contraires est la même*. — at "Hydrogen and iodine forming hydrogen iodide and returning, an equilibrium a field measures both directions as the nineteenth century closes, after esters' from 1862, and since then, exchange at equilibrium with isotope labels." · a possibling for Natural Chemistry, at hydrogen, isotope, reactions
 
 ### 2.20 A protein at one melting point

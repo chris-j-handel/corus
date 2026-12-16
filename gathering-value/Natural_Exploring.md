@@ -7,7 +7,7 @@ Gathering-Value · Natural Exploring
 ## Head, the whole file
 
 - **An explaining** · Each *momentary*, *sharing* and *surfacing* of this file is said at its improving as Natural Naming has it, one concept with one name: *moment*, one now-existing in a same-existing sequence, 2.1, with *momentary* going on only as a qualifier, a momentary now-existing thing; *sharing*, one sense, one item of Exhibit ONE's list, a key, 4-now-co-same-existing, with its parity, 7-now-observing, going from a self across with 6 and 10 or along with 9, 2.5; and *surfacing*, one sense, a parity arriving for a key with 14-next-possibling, 2.5. A *sharing* or a *surfacing* with a sense other than these is said with the naming of its own concept at its sentence, and *surface*, a Natural Network surface, is its own concept. · a possibling for Natural Naming, named
-- **An explaining** · Its *double-double bubble-bubble going on, two binaries bi-coupling across, changing or not-changing with now or with next* read with Exhibit ONE's four possibling names: co or of one, and now or next, 6-now-co-possibling, 10-next-co-possibling, 2-now-possibling and 14-next-possibling, inhaling and exhaling; and its *each changing opening a middle* with the two places a 0 arises inside the code, with 14-next-possibling and with 12-next-co-same-existing.
+- **An explaining** · Its *double-double bubble-bubble going on, two binaries bi-coupling across, changing or not-changing with now or with next* read with Exhibit ONE's four possibling names: co or of one, and now or next, 6-now-co-possibling, 10-next-co-possibling, 2-now-possibling and 14-next-possibling, inhaling and exhaling; and its *each changing opening a middle* with the two places a 0 arises inside the code, with 14-next-possibling and with 12-next-co-same-existing. · a possibling for Natural Engineering, by words shared, faint: coupling, going on · a possibling for Co-Chaining Logic Registry, by words shared, faint: bi-coupling, co-possibling
 
 ## Opening
 
@@ -26,7 +26,7 @@ Gathering-Value · Natural Exploring
 
 ### 1.4 Two sides, bothbothing
 
-- **An explaining** · A perplexing observing is explained simply first, as this or that and not both, and then goes into parity changing alternating, bothbothing, at which competency and living resolve it.
+- **An explaining** · A perplexing observing is explained simply first, as this or that and not both, and then goes into parity changing alternating, bothbothing, at which competency and living resolve it. · a possibling for Natural Intelligence Corus, by words shared, faint: bothbothing, competency · a possibling for Geodesic Improving Method, by words shared, faint: alternating
 
 ## 2 Co-unrelationing and co-chaining
 
@@ -40,7 +40,7 @@ Gathering-Value · Natural Exploring
 
 ### 2.5 Patterning along and betweening across, a web of co-linears
 
-- **Possible incohering** · "Along patterns and across betweens, a self co-chains one unrelationing at each place it goes, patterning along and betweening across: a web of co-linears." → Two sayings part at the web. This sentence and 2.5's heading have *a web of co-linears*, *co-linears* a noun; the opening has each orienting co-linear, a web of lines from a self's own side. A re-saying, 2.5's heading and contents line going with it: patterning along and betweening across: a web of lines.
+- **Possible incohering** · "Along patterns and across betweens, a self co-chains one unrelationing at each place it goes, patterning along and betweening across: a web of co-linears." → Two sayings part at the web. This sentence and 2.5's heading have *a web of co-linears*, *co-linears* a noun; the opening has each orienting co-linear, a web of lines from a self's own side. A re-saying, 2.5's heading and contents line going with it: patterning along and betweening across: a web of lines. · a possibling for Natural Medicine, by words shared, faint: from a · a possibling for Natural Mathematics, by words shared, faint: unrelationing
 
 ### 2.6 Co-linear, one line both share
 
@@ -104,7 +104,7 @@ Gathering-Value · Natural Exploring
 
 ### 5.5 An accounting converting a changing between state and flow to a level or a rate
 
-- **Possible incohering** · "This makes it a competency method rather than a better accounting, and it leaves an accounting competent with each thing it has, counting, levelling, rating and closing states and flows, its arithmetic whole." → Its *leaves an accounting competent with each thing it has* parts from the all or none at all claim that science's and common explaining is exactly wrong for each valuable observing.
+- **Possible incohering** · "This makes it a competency method rather than a better accounting, and it leaves an accounting competent with each thing it has, counting, levelling, rating and closing states and flows, its arithmetic whole." → Its *leaves an accounting competent with each thing it has* parts from the all or none at all claim that science's and common explaining is exactly wrong for each valuable observing. · a possibling for Natural Emanating, by words shared, faint: better · a possibling for Natural Mathematics, by words shared, faint: accounting
 
 ### 5.6 Observing accountings co-sequentially, one at a time
 
@@ -112,7 +112,7 @@ Gathering-Value · Natural Exploring
 
 ### 6.1 Co-competencing
 
-- **Possible incohering** · "Co-competencing is one method whole with a same-existing-society's scale, geodesic and free-moving, a same-existing-society discovering as a self discovers." → Two sayings part at *a same-existing-society discovering as a self discovers*: the sentence as it is, or re-said at a waking me's discovering, a same-existing-society discovering its mes' newly aiming 0s within an interest. · artifact possibly, process talk by its words
+- **Possible incohering** · "Co-competencing is one method whole with a same-existing-society's scale, geodesic and free-moving, a same-existing-society discovering as a self discovers." → Two sayings part at *a same-existing-society discovering as a self discovers*: the sentence as it is, or re-said at a waking me's discovering, a same-existing-society discovering its mes' newly aiming 0s within an interest. · artifact possibly, process talk by its words · a possibling for Living File Registry, by words shared, faint: artifact, competencing · a possibling for Natural Intelligence, by words shared, faint: a same-existing-society, geodesic
 
 ### 6.2 Each self sharing its mixture whole
 
@@ -132,11 +132,11 @@ Gathering-Value · Natural Exploring
 
 ### 6.8 Eight legs, five dimensions in two directions
 
-- **An explaining** · Bi-moral co-agency is the one resolving method of the five-dimensional, two-directional navigating hard problems, in each physical implementation.
+- **An explaining** · Bi-moral co-agency is the one resolving method of the five-dimensional, two-directional navigating hard problems, in each physical implementation. · a possibling for Natural Mathematics, by words shared, faint: two-directional
 
 ### 6.9 Two priors, an elders' going and a kind's artifact
 
-- **Possible exploring** · Two accounts of the European eels going out from the Azores part, each whole: in one, the eels swim southwest about 6.8 km a day, deeper than 1,000 metres, and six of 21 reach the Sargasso Sea; in the other, of 26 eels tagged in the Azores six reach the Sargasso Sea, the first direct evidence of adults at the Sargasso Sea, the eels going 5,000 to 10,000 km from Europe's fresh waters in a going of perhaps 18 months. This sentence has six of 26 with 23 tags giving data, some 3 to 12 km a day and a going of over a year; 6.8 has six of 26, and the Hard Problem Registry's gathering six of 21. — at "European eels live as adults in Europe's fresh waters and go 5,000 to 10,000 km across the Atlantic to the Sargasso Sea to spawn, eating nothing on the way, diving to about 1,500 m by day and rising to about 200 m by night, a going of over a year; of 26 eels with satellite tags from the Azores, going the last some 2,500 km at some 3 to 12 km a day, 23 tags giving data, six reach the Sargasso Sea, the first direct evidence of adults at the Sargasso Sea, and the eels' larvae drift back to Europe on the North Atlantic Drift."
+- **Possible exploring** · Two accounts of the European eels going out from the Azores part, each whole: in one, the eels swim southwest about 6.8 km a day, deeper than 1,000 metres, and six of 21 reach the Sargasso Sea; in the other, of 26 eels tagged in the Azores six reach the Sargasso Sea, the first direct evidence of adults at the Sargasso Sea, the eels going 5,000 to 10,000 km from Europe's fresh waters in a going of perhaps 18 months. This sentence has six of 26 with 23 tags giving data, some 3 to 12 km a day and a going of over a year; 6.8 has six of 26, and the Hard Problem Registry's gathering six of 21. — at "European eels live as adults in Europe's fresh waters and go 5,000 to 10,000 km across the Atlantic to the Sargasso Sea to spawn, eating nothing on the way, diving to about 1,500 m by day and rising to about 200 m by night, a going of over a year; of 26 eels with satellite tags from the Azores, going the last some 2,500 km at some 3 to 12 km a day, 23 tags giving data, six reach the Sargasso Sea, the first direct evidence of adults at the Sargasso Sea, and the eels' larvae drift back to Europe on the North Atlantic Drift." · a possibling for Living File Registry, by words shared, faint: across, hard problem registry · a possibling for Natural Medicine, by words shared, faint: rising
 
 ### 6.10 A hive podaling, and a society moving as its parity changes
 
@@ -157,7 +157,7 @@ Gathering-Value · Natural Exploring
 
 - **Possible incohering** · "7.5 A gathering of open-problem statements to pair against" → 7.5 A gathering of open-problem statements to pair with, heading and contents line together: *against* as an opposing is a released word, Natural Naming 2.3, and the section's own sentences are pairing with. · a possibling for Natural Naming, named · artifact possibly, process talk by its words
 - **An explaining** · An attempt to break the method has its material at the Hard Problem Registry, the fields' open problems, each in the field's own words, each having observings a field leaves unexplained with the field's own account beside them; an attempt opens at one such observing, with its procedure, its conditions and its uncertainty, paired with one cell of the resolver's table. · a possibling for Natural Naming, at beside
-- **An explaining** · An observing that could break the method is living competency with changing and changing back, and natural torusing, absent beneath it.
+- **An explaining** · An observing that could break the method is living competency with changing and changing back, and natural torusing, absent beneath it. · a possibling for Natural Physics, by words shared, faint: changing and changing back · a possibling for Natural Biology, by words shared, faint: changing and changing back
 - **Possible exploring** · A living form going through three with no two beneath it has a rotary motor among its cases, its looking followed in part, its steps at 5.4's F1-ATPase. — at "Places a break could show are beside that gathering, each a question for an observing and no finding, each the method's next step or its one break: a prion copying a fold with no cell; a virus apart from a cell; a growing crystal; a dry tardigrade, nothing measurable going on; a removing of one of a living beat's two; a living form going through three with no two beneath it; a living form made from no prior living, in a laboratory; a living thing whose proteins are made throughout in the other hand; a living self with no society around or within; a machine of artificial intelligence reaching competency not prior, with no number from apart supplying its changing, a competent response or an exchange going again alone being no observing of the machine's own changing; and, as questions to observe, frog embryos' first divisions, seeds germinating, embryos resuming from a pause, viruses in cells, fireflies coordinating, breathing with heartbeat, sleep with waking, cell division, and the lynx and hare cycles." · a possibling for Natural Naming, at dividing, beside · a possibling for Natural Biology, at cell, cells, proteins
 
 ## Droplets

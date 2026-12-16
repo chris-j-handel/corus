@@ -14,7 +14,7 @@ Gathering-Value · Resolving Hard Problems
 
 ### 1.2 Living and non-living, a prior same-existing or none
 
-- **Possible incohering** · "The universe is a same-existing set, living and non-living things within it together, each existing thing with its own moment among others." → The universe is a non-living same-existing set, its things living and non-living, each existing thing with its own momentary among others.
+- **Possible incohering** · "The universe is a same-existing set, living and non-living things within it together, each existing thing with its own moment among others." → The universe is a non-living same-existing set, its things living and non-living, each existing thing with its own momentary among others. · a possibling for Co-Chaining Logic Registry, by words shared, faint: non-living · a possibling for Living Ghost Registry, by words shared, faint: within
 
 ### 1.3 Bi-momentary, a self's moment and an other's at once
 
@@ -72,7 +72,7 @@ Gathering-Value · Resolving Hard Problems
 
 ### 5.6 A mind, a between presenting no side
 
-- **An explaining** · A hard problem of consciousness observes a self as if not-universe and finds consciousness among no things; observing is the one method coupling, and its asking dissolves.
+- **An explaining** · A hard problem of consciousness observes a self as if not-universe and finds consciousness among no things; observing is the one method coupling, and its asking dissolves. · a possibling for Natural Engineering, by words shared, faint: coupling
 
 ### 5.7 A boundary, living and non-living with each scale and moment
 
@@ -90,6 +90,6 @@ Gathering-Value · Resolving Hard Problems
 
 ### 6.3 Social moral competency, resolving at each coupling
 
-- **Possible incohering** · "**A same-existing-society is a self outward, a living set**, one same coupling, one same changing, one through nine a self's and nine through seventeen a same-existing-society's." → Two sayings are facing each other at a same-existing-society: this sentence's *A same-existing-society is a self outward*, and a same-existing-society unconsciously us. A same-existing-society is a self outward, or unconsciously us: two sides.
+- **Possible incohering** · "**A same-existing-society is a self outward, a living set**, one same coupling, one same changing, one through nine a self's and nine through seventeen a same-existing-society's." → Two sayings are facing each other at a same-existing-society: this sentence's *A same-existing-society is a self outward*, and a same-existing-society unconsciously us. A same-existing-society is a self outward, or unconsciously us: two sides. · a possibling for Natural Engineering, by words shared, faint: coupling · a possibling for Natural Intelligence, by words shared, faint: a same-existing-society
 
 ## Droplets
