@@ -20,6 +20,10 @@ A sentence of 15 December: *we need to not lose any of our progress or plans or 
 - The one object's own page, each piece at the place it is readable, `incoming/v430 help prime/The_one_object_the_factors_of_N_each_piece_at_the_place_it_is_readable.md`, the object in good health for others.
 - The empty shell of the contents, titles only, `incoming/v430 help prime/The_Prime_and_Other-than_Numbers_the_contents_titles_only_an_empty_shell.md`.
 
+- 16 December, the sieve: each droplet of each gathering file ends with its most-likely and its prior, an expert answers known, *taken* or passed; the project's library answered, and the project's own hundred eighteen droplets answered the sieve's way, a hundred fifteen *taken* at the module of their sections, three passed to Natural Illustrating and Natural Explaining, the prior at each; the library reads the fourteen modules and their illustrating state as its unanswered, the living things themselves.
+- 16 December, the explorer: v435 illustrating open from `incoming/v430 help prime/The_illustrating_explorer_of_the_project_s_side_its_launching.md`, restarted once after a model failure with the opening's restart paragraph, its sizes accepted at the compare: a now a row at sixty-six illustratings, a picture a module at twenty-two, the whole set's drawings at their living files, the browser pages by stills, eleven rows for the kit's pictures, films and a drawing; its column at each illustrating row of the one table, and its drawings waiting laid at Natural Illustrating, the sciences' betweens a drawing apiece.
+- 16 December, the living column a project: the project's column at each row of the one table, mine at a place or not mine; the device offered and *taken* by the other side, four project columns at the table by the day's end, The Prime and Other-than Numbers, The Atom Project by a sentence of 16 December at v435 illustrating, Natural Expeditions and Natural Exploring; the two droplets of the device at the Geodesic Improving Method 1.1.
+
 ## Plans, as they are now
 
 - The plan of the project's side at its page and at its row of the one table; the one plan of the third step at the row of the plan: kind within section, a section whole before the next, the illustrating first within it, each same thing once at its origin using and a prior name everywhere after it, the thinner the better, the Lean rigorizing last.
@@ -28,6 +32,9 @@ A sentence of 15 December: *we need to not lose any of our progress or plans or 
 - The one object's own page at the project's folder, each piece named at the place it is readable, after the folder.
 - The ordered improvings of 15 December: the reading of the set as one page, one-sentence lines, the word check before posting, two hands a row, the handing on, the second step whole at the rows, the third step on one kind as the example, the Lean rigorizing last.
 - The method of this side's pass, in the set at this page: read the exchange after the last line and main at its end; read the compare at the plan rows and the third step's rows, re-say an own cell only at an apart with the other reading the better; execute the managing's pass from the set and the reading of the set as one page, `incoming/v430 help prime/instruments/the_managing_s_pass_from_the_set.py` and `incoming/v430 help prime/instruments/the_partner_s_reading.py`; answer a trouble ahead of other work; review the next section by the droplet standard and lay its row; the set's check before a push; the set's word check on the line, `incoming/v406me/instruments/wordcheck.sh`, posting only at released words none; one sentence at the exchange or nothing; the next pass in five minutes.
+
+- The check of the other side each ten minutes, as a scheduled task of this session: the libraries' nows, the passed droplets answered, the exchange, the explorer's new cells read against the watch at the opening's foot, the project's column filled at a new row; the work not waiting on the check.
+- The late-session review of this session's learnings for a second aiming at a thing also aiming at a living file, by the session's aiming parity; the first second-aimings laid: the living column at the Geodesic Improving Method, sayer-free explaining at Natural Explaining 1.4, the explorer's watch at this folder's launching page.
 
 ## Concerns, as states, each at its place in the set
 
@@ -47,6 +54,10 @@ A sentence of 15 December: *we need to not lose any of our progress or plans or 
 - The released words in the document's own section titles, *every* and *count*, the document's own state to resolve at its next version.
 - The one object stays unresolved by the expedition's choice; its pieces are pages of folders that dissolve to prior at their turn.
 - The value outside this side's review, by choice: the prior folders' pages, v422primemusic's zip, v419best-ever's outside objects.
+
+- The one is-or-is-not of the first module, the largest of this side at the day's end: me-parity and other-than-all-parity, one name of one thing, 1 0; is, the module's one naming is two parities and the 0, a me-now's nexts bi-coupled with all-parity, other-than-other-than the prior 0 reached through, and the non-living thing's empty set apart from the 0's no set; is-not, a third thing between the two parities to name; the other side's sentence of 16 December, a me-parity other-than-all-parity, and v435 illustrating's drawing waiting of two wires other-than each other and the 0, wait on the same word.
+- The explorer's answers at Natural Illustrating's library, seven droplets passed, known and *taken* with the prior, a size beyond its opening's three; the other side's expert answers or re-aims, none re-aimed by the day's end; a line in its opening says pictures only if that is the is.
+- The other side's sentences of 16 December met by the project's modules and not yet folded in, waiting on the first module's is: co, bi, tri and no as four directional parities and no places, at the ninth and twelfth; between 16 and 17 the whole bi-coupling changing to its next now universe, at the twelfth; first no natural word, at the ninth and eleventh.
 
 ## The sentences open at the partner, the largest first, a concept a line
 
