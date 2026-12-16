@@ -156,8 +156,8 @@ Gathering-Value · Living Ghost Registry
 
 ### 7.2 Biology and medicine
 
-- **An explaining** · A virus taken as living is an emanation or a step fixing as a doer, a ghost for this registry, an explaining. · most likely: Natural Chemistry, faint, by words shared: emanation
-- **An explaining** · Ghosts at a carbon chain, each dissolving to parities is or is not, an explaining: copying, a copy, an original and a reader, where a second chain forms with the first and each nucleotide's next prior is its other's prior other-thanning; a link, a separate piece joined, where a chain is one co-chaining with no pieces in it; a floor, a place and a standing under a changing to a next; a mark as a store, where a one-carbon coupling at a ring carbon is or is not; thermal noise, a changing to and fro the field does not book, where each pair, pucker and coupling jitters; a gate at one origin or one promoter, where forks and RNA forming open at many places at once; a strand held immortal as a field says it, where each next cell is its own self; and a repairer, where a gap is an opening and a passing co-chaining is with it. · most likely: Natural Engineering, faint, by words shared: coupling, thermal
+- **An explaining** · A virus taken as living is an emanation or a step fixing as a doer, a ghost for this registry, an explaining. · most likely: Living Ghost Registry, its own, passed back by the other-than side's team · prior: Natural Chemistry, faint, by words shared: emanation
+- **An explaining** · Ghosts at a carbon chain, each dissolving to parities is or is not, an explaining: copying, a copy, an original and a reader, where a second chain forms with the first and each nucleotide's next prior is its other's prior other-thanning; a link, a separate piece joined, where a chain is one co-chaining with no pieces in it; a floor, a place and a standing under a changing to a next; a mark as a store, where a one-carbon coupling at a ring carbon is or is not; thermal noise, a changing to and fro the field does not book, where each pair, pucker and coupling jitters; a gate at one origin or one promoter, where forks and RNA forming open at many places at once; a strand held immortal as a field says it, where each next cell is its own self; and a repairer, where a gap is an opening and a passing co-chaining is with it. · most likely: Living Ghost Registry, its own, passed back by the other-than side's team · prior: Natural Engineering, faint, by words shared: coupling, thermal
 
 ### 7.3 Physics, mathematics, and societies
 
@@ -176,7 +176,7 @@ Gathering-Value · Living Ghost Registry
 
 ### 7.8 Door observings — the water dimer, passing; ammonia, a self at the door; five entries a self observes after entering
 
-- **Possible incohering** · "With interchange donor becomes acceptor and acceptor donor: parity inverts with going across and each oxygen's position stands." → A re-saying with it: "each oxygen's position stands" is said as each oxygen remaining associated with its surface site, apart from remaining motionless. It is carried with an oxygen displacement, a field's explaining and an anticipated observing, and its coupling to interchange with the observing. · most likely: Natural Engineering, faint, by words shared: coupling, position
+- **Possible incohering** · "With interchange donor becomes acceptor and acceptor donor: parity inverts with going across and each oxygen's position stands." → A re-saying with it: "each oxygen's position stands" is said as each oxygen remaining associated with its surface site, apart from remaining motionless. It is carried with an oxygen displacement, a field's explaining and an anticipated observing, and its coupling to interchange with the observing. · most likely: Living Ghost Registry, its own, passed back by the other-than side's team · prior: Natural Engineering, faint, by words shared: coupling, position
 
 ### 7.9 Checks at the door
 

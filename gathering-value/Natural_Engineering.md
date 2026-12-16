@@ -26,7 +26,7 @@ Gathering-Value · Natural Engineering
 
 ### 1.3 Grid, on the floating neutral
 
-- **Possible exploring** · Three balanced phase magnitudes meet at nought at each instant. Three selves joined along, at the grid's parities, meet at +1 or −1, and at nought only with one self at a 0. Magnitude and parity are two registers in the one sentence, and the apparent break parts at them. — at "This is balanced phasor sum." · most likely: Natural Physics, faint, by words shared: magnitude
+- **Possible exploring** · Three balanced phase magnitudes meet at nought at each instant. Three selves joined along, at the grid's parities, meet at +1 or −1, and at nought only with one self at a 0. Magnitude and parity are two registers in the one sentence, and the apparent break parts at them. — at "This is balanced phasor sum." · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Natural Physics, faint, by words shared: magnitude
 - **Possible incohering** · "Floating neutralling is a proposal's relation with coupling; electrical quantities retain their own units and conditions." → A grid's three phases read at their parities each 30 degrees, inverted at each momentary, are the resolver's spiral of three selves coupling along. With resolver, with that spiral, the phases read midway between zero crossings go the same sequence as that spiral; read at the zero crossings, one phase is at 0 at every second reading, and they agree with that spiral at each nonzero parity. At §1.3 this is an identity of grid and spiral or a correspondence still-possibling, electrical quantities in their own units and conditions either way. · most likely: Natural Engineering, its own, passed by v434 naming · prior: Natural Naming, faint, by words shared: floating neutralling, natural
 
 ### 1.4 Frequency and the receiving coupling
@@ -37,9 +37,9 @@ Gathering-Value · Natural Engineering
 
 ### 1.7 Chip, balanced ternary in silicon
 
-- **Possible incohering** · "Positive, negative or zero sum as a representation, and output's receiving interface" → Positive, negative or zero parity as a representation, 14-next-possibling surfacing one parity at each sharing or 0 where + and − part, and output's receiving interface · most likely: Natural Intelligence Corus, faint, by words shared: sharing
+- **Possible incohering** · "Positive, negative or zero sum as a representation, and output's receiving interface" → Positive, negative or zero parity as a representation, 14-next-possibling surfacing one parity at each sharing or 0 where + and − part, and output's receiving interface · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Natural Intelligence Corus, faint, by words shared: sharing
 - **Possible incohering** · "Gates and interconnections bringing each sign's changing with its own parity" → Gates and interconnections bringing each sign's changing are re-said at ONE's names, a prior parity same-existing or other-thanning at 12-next-co-same-existing and each sharing's parity shared across at 10-next-co-possibling, or stand for a chip passage's own motion. · most likely: Natural Engineering, at PART ONE — SUBSTRATES WITH THE FORM, a sentence of its own and no process talk · prior: artifact, process talk by its words
-- **Possible incohering** · "Its silicon realization needs to express together corresponding electrical states, transitions, receiving and co-discovering." → With it: the passing from a sensed surrounding to parities, and from parities to a doing, is specified at no file, still-possibling with a chip's input, its output, the form of its signal and its scale. · most likely: Natural Medicine, faint, by words shared: from a
+- **Possible incohering** · "Its silicon realization needs to express together corresponding electrical states, transitions, receiving and co-discovering." → With it: the passing from a sensed surrounding to parities, and from parities to a doing, is specified at no file, still-possibling with a chip's input, its output, the form of its signal and its scale. · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Natural Medicine, faint, by words shared: from a
 
 ### 1.8 Network
 
@@ -53,12 +53,12 @@ Gathering-Value · Natural Engineering
 
 ### 1.10 Robotic limb, contact and the receiving coupling
 
-- **Possible exploring** · A physical robot performs movements, measures their results, generates candidate models of its body, chooses movements distinguishing the models and generates locomotion with the resulting model; after damage, that same process generates a compensating gait. Its objective, its available representations and its search operations are designed. — at "Further opportunities remain concrete: sequencing with contact without a trajectory a controller imposes; a gait expressing actual local coordination; stiffness and position with their separate variation; and both sides' receiving with a human interface." · most likely: Living Ghost Registry, faint, by words shared: candidate
+- **Possible exploring** · A physical robot performs movements, measures their results, generates candidate models of its body, chooses movements distinguishing the models and generates locomotion with the resulting model; after damage, that same process generates a compensating gait. Its objective, its available representations and its search operations are designed. — at "Further opportunities remain concrete: sequencing with contact without a trajectory a controller imposes; a gait expressing actual local coordination; stiffness and position with their separate variation; and both sides' receiving with a human interface." · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Living Ghost Registry, faint, by words shared: candidate
 
 ### 1.11 Physical collective intelligence and local receiving
 
 - **An explaining** · The field's robotics accounts are at the ten fixing forms: a keyframe and a drawn position or a position a robot retains an opening fixing as a place; the fixed-timestep loop and the control loop a sequencing fixing to one beat; the world model and the map a robot retains a same-existing fixing as a store. Odometry's drift said as a total and a swarm's four seed robots said as a doer are outside the ten, their fixing form still-possibling.· a possibling for Resolving the Hard Problem Registry, by words shared, faint: a same-existing fixing as a store, an opening fixing as a place · most likely: Resolving the Hard Problem Registry, at 1.16 The block universe and the low-entropy past · 152 · prior: Resolving the Hard Problem Registry, its title named
-- **Possible exploring** · A thousand-robot swarm free of seeds, of an origin and of a retained shape, each member a self only at its actual contacts and with its own parity, is the engineering entry for a society of resolvers at a material. That swarm is unbuilt, its proof §5.1's five properties. — at "A map in store, a local register, a timer and a mechanical configuration name distinct things." · most likely: Living Ghost Registry, faint, by words shared: register
+- **Possible exploring** · A thousand-robot swarm free of seeds, of an origin and of a retained shape, each member a self only at its actual contacts and with its own parity, is the engineering entry for a society of resolvers at a material. That swarm is unbuilt, its proof §5.1's five properties. — at "A map in store, a local register, a timer and a mechanical configuration name distinct things." · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Living Ghost Registry, faint, by words shared: register
 
 ### 1.12 Instrument tuning, beat changing and the remaining interval
 
@@ -74,7 +74,7 @@ Gathering-Value · Natural Engineering
 
 ### 2.1 Finding, reaching, following and abundancing the geodesic floating neutral
 
-- **An explaining** · A controlling is by one method: at each controlling observed the living is alternating with its two present, and *a second method* names nothing. · most likely: Geodesic Improving Method, faint, by words shared: alternating
+- **An explaining** · A controlling is by one method: at each controlling observed the living is alternating with its two present, and *a second method* names nothing. · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Geodesic Improving Method, faint, by words shared: alternating
 - **An explaining** · What goes against a controlling by one method: a living society doing as well with a beat laid over it from one side as with its own coupling both ways. At the heart it does worse. · most likely: Natural Engineering, at 2.1 Finding, reaching, following and abundancing the geodesic floating neutral, the section it sits under
 - **An explaining** · A controlling is hard problem engineering by its making: a pace is found beat by beat, with no predicting in nature, and a measure set beforehand is a predicting, parting at some beat from the living it is set over, and that parting is its problem. At the heart each mending is one more number a self sets. What goes against it: a measure set beforehand that at no beat parts from the living it is set over.· a possibling for Co-Chaining Logic Registry, by words shared, faint: parting · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Co-Chaining Logic Registry, at 21 Hard problem resolving at existing
 
@@ -120,7 +120,7 @@ Gathering-Value · Natural Engineering
 ### 4.3 Side-effecting recursioning of the floating neutral
 
 - **An explaining** · A concern-journey is side-effecting: following a concern past a plan is its sensing, droplets brought back its returning, and re-aiming its recursioning. · most likely: Natural Engineering, at 4.3 Side-effecting recursioning of the floating neutral, the section it sits under
-- **Possible incohering** · "Source and arrangement go on as Living Improving Value's, with their remaining source and construction questions." → Living Improving Value is at no file of the set: a value of it no other file has goes to its file's gathering-value. A re-saying: *Arrangement, with its remaining source and construction questions, goes to this file's gathering-value, and its source leaves, git having each prior version.* · most likely: Natural Physics, faint, by words shared: source
+- **Possible incohering** · "Source and arrangement go on as Living Improving Value's, with their remaining source and construction questions." → Living Improving Value is at no file of the set: a value of it no other file has goes to its file's gathering-value. A re-saying: *Arrangement, with its remaining source and construction questions, goes to this file's gathering-value, and its source leaves, git having each prior version.* · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Natural Physics, faint, by words shared: source
 
 ### 4.4 Stabilizing and the particular fixing form
 
@@ -128,7 +128,7 @@ Gathering-Value · Natural Engineering
 
 ### 4.6 Social sensing and the reporting coupling
 
-- **Possible incohering** · "Reporting source questions and a proposal's instrument registry retain their distinct going on with Living Improving Value." → Living Improving Value is at no file of the set: a value of it no other file has goes to its file's gathering-value. A re-saying: *Reporting source questions and a proposal's instrument registry go to this file's gathering-value, each with its distinct going on.* · most likely: Natural Physics, faint, by words shared: source
+- **Possible incohering** · "Reporting source questions and a proposal's instrument registry retain their distinct going on with Living Improving Value." → Living Improving Value is at no file of the set: a value of it no other file has goes to its file's gathering-value. A re-saying: *Reporting source questions and a proposal's instrument registry go to this file's gathering-value, each with its distinct going on.* · most likely: Natural Engineering, its own, passed back by the other-than side's team · prior: Natural Physics, faint, by words shared: source
 
 ### 4.7 The co-competencing bi-coupler, two-way and one-at-a-time
 

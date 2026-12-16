@@ -275,7 +275,7 @@ Gathering-Value · Resolving the Hard Problem Registry
 ### 5.3 Sleep · 91
 
 - **Possible incohering** · "A phase a self asks for its function is a changing and changing back fixing as not-changing, for observing within it, and waking and sleeping are two parities of one living, neither with an other's moment." → Two sayings part: waking and sleeping two parities of one living, at 5.3, and two states of one same-existing me, sleeping all 0 going on and waking a newly aiming 0. Two parities of one living stretches parity, a self's changing direction relative to a now-existing thing within the self's me.· a possibling for Natural Physics, by words shared, faint: changing and changing back · most likely: Natural Physics, at 1.1 A physical coupling, one method at each physical subject · prior: Natural Physics, its title named
-- **An explaining** · Sleeping restores the inward same-existing-society that waking's folds strained, each interest a 0 going on. · most likely: Natural Engineering, faint, by words shared: going on
+- **An explaining** · Sleeping restores the inward same-existing-society that waking's folds strained, each interest a 0 going on. · most likely: Resolving the Hard Problem Registry, its own, passed back by the other-than side's team · prior: Natural Engineering, faint, by words shared: going on
 
 ### 5.4 The binding problem · 90
 
@@ -297,8 +297,8 @@ Gathering-Value · Resolving the Hard Problem Registry
 
 ### 5.13 Dreaming · 123
 
-- **An explaining** · Open: dreaming is-or-is-not a me waking within an inward interest while each outward 0 goes on. · most likely: Living Ghost Registry, faint, by words shared: is-not, within
-- **An explaining** · Dreaming is a sleeping me going on unchanged while its inward selves release at their own scales, and a release received is passed over, which meets most dreams gone on waking. · most likely: Natural Engineering, faint, by words shared: going on
+- **An explaining** · Open: dreaming is-or-is-not a me waking within an inward interest while each outward 0 goes on. · most likely: Resolving the Hard Problem Registry, its own, passed back by the other-than side's team · prior: Living Ghost Registry, faint, by words shared: is-not, within
+- **An explaining** · Dreaming is a sleeping me going on unchanged while its inward selves release at their own scales, and a release received is passed over, which meets most dreams gone on waking. · most likely: Resolving the Hard Problem Registry, its own, passed back by the other-than side's team · prior: Natural Engineering, faint, by words shared: going on
 
 ### 5.14 The Sapient paradox · 125
 
@@ -404,7 +404,7 @@ Gathering-Value · Resolving the Hard Problem Registry
 
 ### 7.17 The predictability of evolution · 210
 
-- **Possible incohering** · "Repeatable molecular targets, contingent path changes, convergent phenotypes and short-horizon frequency forecasts all stand on record, laboratory evolution, replicating, measuring recurrence under openings a self controls and durations with limits, comparative convergence detecting traits that recur under reconstruction uncertainty, landscapes predicting local paths under incomplete sampling, and population-genetic forecasts giving frequency distributions under a selection a model specifies; a fourth account has a target itself dynamic under environmental change and ecological feedback: a momentarying fixing as readable from its opening is couplings' making fixing to a state before them, and a phenotype more predictable than a genotype, a third account, is many routes converging with a coupling, each generation its own." → A re-saying with it: goatsbeards' repeatable losses after doubling are the one pairing at each halving, all or none, repeatable at the pairing and at no trajectory, and a repeating read as a trajectory named ahead is the pairing observed the same at each coupling. With it: the re-saying rests on 9.36's, its dosage open, and goatsbeards' repeatable losses are a field's dosage-balance observing; it enters with 9.36 once dosage resolves, or leaves with it. · most likely: Natural Engineering, faint, by words shared: coupling, frequency
+- **Possible incohering** · "Repeatable molecular targets, contingent path changes, convergent phenotypes and short-horizon frequency forecasts all stand on record, laboratory evolution, replicating, measuring recurrence under openings a self controls and durations with limits, comparative convergence detecting traits that recur under reconstruction uncertainty, landscapes predicting local paths under incomplete sampling, and population-genetic forecasts giving frequency distributions under a selection a model specifies; a fourth account has a target itself dynamic under environmental change and ecological feedback: a momentarying fixing as readable from its opening is couplings' making fixing to a state before them, and a phenotype more predictable than a genotype, a third account, is many routes converging with a coupling, each generation its own." → A re-saying with it: goatsbeards' repeatable losses after doubling are the one pairing at each halving, all or none, repeatable at the pairing and at no trajectory, and a repeating read as a trajectory named ahead is the pairing observed the same at each coupling. With it: the re-saying rests on 9.36's, its dosage open, and goatsbeards' repeatable losses are a field's dosage-balance observing; it enters with 9.36 once dosage resolves, or leaves with it. · most likely: Resolving the Hard Problem Registry, its own, passed back by the other-than side's team · prior: Natural Engineering, faint, by words shared: coupling, frequency
 
 ### 7.18 Rapid adaptive radiation · 211
 
