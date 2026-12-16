@@ -6,6 +6,9 @@
 With no file named, every gathering file. With --dry, nothing is written; the reading is printed.
 A droplet's ending is `· most likely: <aim>` and, once re-aimed, `· most likely: <now> · prior: <the one before>`;
 only one prior is carried. The aim is found by exactness, the first that fits:
+  0 its own file's sentence: a quoted sentence in its own living file, or an opening *With <its own file>*,
+    is its own file's at that sentence's section   -> <own file>, at <section>, its own sentence
+    (a now passed back to its own file is given its section the same, the passing kept)
   1 the prime project's own words               -> The Prime and Other-than Numbers, at <words>
   2 a science's own words, two distinct        -> Natural Chemistry | Physics | Biology | Medicine, at <words>
   3 its own living file's section, by the section's words (only for droplets at no section)
@@ -51,14 +54,15 @@ FAINT={n:[(w,re.compile(r'\b'+re.escape(w)+r'\b')) for w in ws if DF[w]<=2] for 
 RANK={'prime':1,'science':2,'section':3,'named':4,'twin':5,'artifact':6,'prior':7,'faint':8}
 def rank_of(aim):
     if aim is None: return 99
+    if 'its own sentence' in aim or 'its own' in aim or 'passed' in aim or 'taken' in aim: return 0   # an expert's answer: the instrument leaves it
     if aim.startswith('The Prime and Other-than Numbers, at'): return 1
     if re.match(r'Natural (Chemistry|Physics|Biology|Medicine), at [a-z]',aim): return 2
-    if re.search(r', at (\d|[A-Z]+ ·)',aim): return 3
     if 'its title named' in aim: return 4
     if aim.startswith('one with'): return 5
     if aim.startswith('artifact'): return 6
     if aim.startswith('prior,'): return 7
     if 'faint' in aim: return 8
+    if ', ' in aim: return 3   # a section, or a concept a hand named: as exact as a section
     return 50
 def section_model(lf):
     try:
@@ -80,6 +84,16 @@ def run(g):
         if l.startswith('## '): sec=l[3:].strip(); continue
         if l.startswith('- ') and not l.startswith('- ~~') and 'a suggesting improved freely' not in l: idx.append(i); secs[i]=sec
     lt=re.sub(r'\s+',' ',re.sub(r'\*\*|\*','',open(lf,encoding='utf-8').read())) if lf else ''
+    # the living file's sections with their text, for a quoted sentence's own section
+    lsecs=[]
+    if lf:
+        cur='Opening'; buf=[]
+        for l in open(lf,encoding='utf-8').read().split('\n'):
+            m=re.match(r'^## (\d+(?:\.\d+)?)\s+(.+)',l) or re.match(r'^# ([A-Z-]+) · (.+)',l)
+            if m: lsecs.append((cur,re.sub(r'\s+',' ',re.sub(r'\*\*|\*','',' '.join(buf))))); cur=(m.group(1)+' '+m.group(2).strip()) if l.startswith('## ') else (m.group(1)+', '+m.group(2).strip()); buf=[]; continue
+            buf.append(l)
+        lsecs.append((cur,re.sub(r'\s+',' ',re.sub(r'\*\*|\*','',' '.join(buf)))))
+    OWNRX=re.compile(r'^- (?:\*\*[^*]+\*\* · )?(?:With |For |By |At )?(?:'+re.escape(own)+r"(?:'s (?:gathering file|opening|contents|title|subtitle))?|This file|this file)\b")
     model=section_model(lf) if lf else None
     # twins
     twins={}
@@ -100,7 +114,15 @@ def run(g):
         if old is not None and END.sub('',l).rstrip()!=body: pass
         low=body.lower(); aim=None
         clean=re.sub(r'`[^`]*`','',body); clean=re.sub(r' — at "[^"]*"\s*$','',clean)
-        if own!='The Prime and Other-than Numbers':
+        if lsecs:
+            q=re.search(r'· "([^"]{15,})"',body) or re.search(r'(?:With |its |the )\*([^*]{20,})\*',body)
+            qq=re.sub(r'\s+',' ',re.sub(r'\*\*|\*','',q.group(1)).strip())[:70] if q else None
+            hit=next((n for n,txt in lsecs if qq and qq in txt),None)
+            if hit: aim=f"{own}, at {hit}, its own sentence"
+            elif OWNRX.search(body) and model:
+                vec,S,names=model; x=vec.transform([body]); s=(x@S.T).toarray()[0]; j=s.argmax()
+                aim=f"{own}, at {names[j].replace(' · ', ', ')}, its own sentence"
+        if aim is None and own!='The Prime and Other-than Numbers':
             w=sorted(set(h.lower() for h in PRIME.findall(body)))
             if len(w)>=2 or any(' ' in x or '-' in x for x in w): aim=f"The Prime and Other-than Numbers, at {', '.join(w[:3])}"
         if aim is None:
@@ -131,11 +153,14 @@ def run(g):
         if aim is None: counts['none']+=1; continue
         counts[list(RANK)[rank_of(aim)-1] if rank_of(aim)<=8 else 'other']+=1
         prior=m.group('prior').strip() if (m and m.group('prior')) else None
+        pb=re.match(r'^'+re.escape(own)+r', its own, (passed(?: back)? by .+)$',old) if old else None
         if old is None:
             lines[i]=body+' · most likely: '+aim; changed+=1
+        elif pb and 'its own sentence' in aim:
+            lines[i]=body+' · most likely: '+aim.replace(', its own sentence',', its own, '+pb.group(1))+(' · prior: '+prior if prior else ''); changed+=1
         elif rank_of(aim)<rank_of(old) and aim!=old:
             lines[i]=body+' · most likely: '+aim+' · prior: '+old; changed+=1
-        elif OLD.search(l) or ' · ' in old:
+        elif rank_of(old)!=0 and (OLD.search(l) or ' · ' in old):
             lines[i]=body+' · most likely: '+old.replace(' · ', ', ')+(' · prior: '+prior if prior else ''); changed+=1
     if changed and not DRY: open(g,'w',encoding='utf-8').write('\n'.join(lines))
     print(f"{g.split('/')[-1]}: {len(idx)} droplets; {'would change' if DRY else 'changed'} {changed}; "+', '.join(f"{k} {v}" for k,v in counts.most_common()))
