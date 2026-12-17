@@ -63,6 +63,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *Possibling, at step 10.* Possibling is now-existing, is-or-is-not same-existing, a self's own, the parities reaching it with 2 and surfacing with 14. · most likely: Co-Chaining Logic Registry, at 1 Universe, the set of all now-existing things, by v436 tri with next
 - **An explaining** · *A universal set, at step 5.* A universal set is a set of same-existing things, a name of its things, each now-existing thing is-or-is-not within it. · most likely: Co-Chaining Logic Registry, at 1 Universe, the set of all now-existing things, by v436 tri with next
 - **An explaining** · *One sequence of steps, at step 1.* Co-chaining is one sequence of steps from one opening sentence, each step one logical extension from all steps before it, all or none at all, and nothing brought to it. · most likely: Co-Chaining Logic Registry, at 1 Universe, the set of all now-existing things, by v436 tri with next
+- **An explaining** · *The one chain from no-thing-existing, and the inception, at step 1.* The one chain opens with Prior Existings, one sentence, *There is no-thing-existing*, and then Now-existings, the inception of now-existings, one method and no other possibly existing. · most likely: Co-Chaining Logic Registry, at 1 Universe, the set of all now-existing things, by v436 tri with next
 
 ### 2 A self, natural intelligence, living and non-living
 
