@@ -1076,6 +1076,8 @@ Selves of each of two spirals, each opening as a spiral of selves.
 
 Each goes along with 9-next-co-discovering to the next along, the last to the first. Each shares across with 10-next-co-possibling to the next across, the last to the first. One sharing. First moment: one self with prior −. Its selves' parities invert one to the next along and across. With an odd number the last and the first are alike. Parities only from selves of its torus. Moments to each self's parities along and across again, both numbers odd and p the smaller: q with q more than twice p, and 4p with q less than twice p. Either number even: 2. Executing with each p from 1 to 15 and q from p to 21.
 
+> The row *An opening with one self with a prior and each other self empty is an inception*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed at *First moment: one self with prior −.* Is: the opening an inception, a non-living thing beginning, and the table's forms its settled forms read after the opening's moments, its outcome a sentence with it. Is-not: the table's forms read from the first moment as the file has them, its outcome no change.
+
 *a*: Moments to each self's parities along and across again  
 *b*: Again from this moment on: both numbers odd, p the smaller, from moment 3p − 1 with q more than twice p, and from 3p − 3 with q less than twice p; either number even, from the first; 1 · 1, a spiral of one, from the first  
 *c*: Spirals of p and q beside each other: moments to each self's parities along again together
