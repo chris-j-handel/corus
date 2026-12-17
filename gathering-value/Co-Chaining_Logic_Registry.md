@@ -435,6 +435,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *The droplet standard, between 660 and 661.* A droplet is a sentence the living file does not have, cohering with the sentence it is with, and a module one well-explaining of one concept, floating until it self-welcomes, before a next version. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The readers at sizes, between 677 and 678.* A reader session is with one gathering file with one size, up one size with a step accepted with no improving, the same size with an improving and back one with is-not. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The language of the method, at step 647.* Each sentence of the method is natural naming and explaining, one concept with the living files' own names, one name a thing, no sayer named and nothing final. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
+- **An explaining** · *The executing, at step 673.* An answer of the method is all or none at all, by the code's own lines read with each case, and an instrument is a reading of the set and decides nothing. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 
 ### 37 Forms among names
 
