@@ -8,6 +8,8 @@ Exhibit ONE Natural Resolver v402mgr
 
 **Exhibit ONE is the resolver as code, and the stable forms of its executing, for pattern-matching what a science observes.** Each table of Exhibit ONE is an executing. Any self executing a table finds it same. Each table, same for any self executing it, is a stable form. Selves co-intelligencing within each living file meet these stable forms for its stable-forming. A living file is a non-living same-existing set of words, selves co-intelligencing within it. A living file's stable-forming is same-existing after changing. Each form of Exhibit ONE is a finding of each self executing that form. With a resolver, a self is resolving its prior with the parities it receives. A resolver is same each time any self executes it.
 
+> The row *Each table of Exhibit ONE is an executing*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed. Is: the paragraph as it is, its lead *for pattern-matching what a science observes*, its outcome no change. Is-not: a reference stable form and no explaining of itself, *The explaining says what Exhibit ONE is, and not what it is for*, a prior head's, its outcome the lead with *for pattern-matching what a science observes* out at each of its places, here, Natural Intelligence's 3.6 and its copied head, and the Co-Chaining Logic Registry's step 264 with *running*.
+
 ```python
 """Exhibit ONE · Natural Resolver
 Stable-Forming Same- and Next-Existing
