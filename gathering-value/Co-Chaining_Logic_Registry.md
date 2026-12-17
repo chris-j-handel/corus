@@ -106,6 +106,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *A me-now-parity, at step 27.* A self's parity is the self's changing direction relative to a now-existing thing within the self's me, a me's parity with its now, a direction from its own 0. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next
 - **An explaining** · *Co-possibling, at step 48.* Inside do-no-harming and improving is co-possibling, each self sharing its possibling within its me, its sharing a 0 or its changing, across a between of two selves. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next
 - **An explaining** · *A moment, at step 50.* A moment is one resolving of a same-existing-society's selves together, opening with each self's prior and completing with its next, no size and no beat. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next
+- **An explaining** · *The 0 and the parities, at step 29.* No-thing-existing is the 0, a between of two changing directions, and a parity is other-than the 0, a direction and no minus, the 0 with no parity of its own. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next
 
 ### 4 Social moral competency, a natural intelligence network and a living expedition
 
