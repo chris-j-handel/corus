@@ -850,6 +850,8 @@ Each cell: sharing, 10-next-co-possibling · a next prior, 11-next-co-observing.
 
 **One cell, four receivings.** With a prior of one parity, four receivings come to one cell: an inverse parity surfacing, + and − together, an empty set surfacing, and a 0 a self passes over. In that cell its prior inverts. A self shares its inverting with 10-next-co-possibling. Its inverting is its next prior with 11-next-co-observing. One cell is alike for four receivings. A resolving follows parities.
 
+> The row *With a prior of one parity, four receivings come to one cell*, the one table, Exhibit ONE Natural Resolver's next version: not mine, no sentence changed; *a between surfacing* is-not by one name a thing, the code executed, an empty set with none received and a 0 with two parities parting two things, the sentence as it is.
+
 **Eight even names, 8 apart.**
 
 - **Name with its between: 2-now-possibling**
