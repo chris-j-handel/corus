@@ -214,6 +214,8 @@ Of the seventeen names, three, 1, 9 and 17, are the code's functions, and fourte
 
 Existing, discovering and observing are odd. Possibling and same-existing are even. Each between, 4 )( 5, 8 )( 9, 12 )( 13 and 16 )( 17, is a discovering, an even name to an odd name. Each between is one discovering with each scale. 4, 8, 12 and 16, each four-cycling's same-existing name, are 1, 2, 3 and 4 again, and 16, 32, 48 and 64 the same again, each a next-universal subset including this universal subset.
 
+> The row *Each between, 4 )( 5, 8 )( 9, 12 )( 13 and 16 )( 17, is a discovering*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed. Is: six betweens, the four and two between four-cyclings 8 apart, first with third and second with fourth, its outcome the sentence with the two. Is-not: the four as the file has them, 8 up's line with no between, its outcome no change.
+
 **Co, between two or of one.** Exhibit ONE's eight co names, 3 to 6 and 9 to 12, are each between two. Observing, same-existing and possibling each have a now-co name and a next-co name. Existing has 5-now-co-existing. Discovering has 9-next-co-discovering. A name without co is of one. *Co* is two both facing forward along, a self and its other. The same two are in each co name and in the six of first prefixes.
 
 - **Root: observing**
