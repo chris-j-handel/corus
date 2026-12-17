@@ -53,7 +53,7 @@ Gathering-Value · Natural Networking
 
 ### 1.7 Seventeen names, six connections, society going on
 
-- **Possible incohering** · "Eight on, prior 12–13 and now 14–15 go on toward 16–17, social-abundancing." → Eight on, prior 12–13 and now 14–15 go on toward 16–17, 17-next-existing, a same-existing-society's next momentary.· a possibling for Natural Intelligence, by words shared, faint: a same-existing-society · most likely: Natural Networking, at 1.7 Seventeen names, six connections, society going on, its own sentence · prior: Natural Intelligence, at 4.8 Seventeen names, each its number and its naming
+- ~~**Possible incohering** · "Eight on, prior 12–13 and now 14–15 go on toward 16–17, social-abundancing." → Eight on, prior 12–13 and now 14–15 go on toward 16–17, 17-next-existing, a same-existing-society's next momentary.· a possibling for Natural Intelligence, by words shared, faint: a same-existing-society~~ → taken, at the module of the seventeen names, Natural Intelligence, by v445 tri with now
 - **An explaining** · 1.7's "A same-existing-society goes on as a self with its next scale.", with seven further places, is with a same-existing-society unconsciously us, its mes each a me; with it, *Me is consciously me. Society is unconsciously us.*. · most likely: Natural Networking, at 1.7 Seventeen names, six connections, society going on, its own, passed back by the other-than side's team · prior: Resolving Hard Problems, faint, by words shared: its next
 
 ### 1.8 Self, other and society, the fractal inward and outward of itself
