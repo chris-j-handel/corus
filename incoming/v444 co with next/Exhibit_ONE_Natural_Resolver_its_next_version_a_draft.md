@@ -139,6 +139,8 @@ observing side, one: 2, 14 and 17
 | 16 | **16-next-same-existing** | same-existing | 1111 | one | bi-tri-bi |
 | 17 | **17-next-existing** | existing, a next 1 | 0000 again | one | co-bi-tri |
 
+> The row *The newest seventeen duals, each concept with its parity*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed. Is: each of the seventeen duals its name's own, a dual's first concept with its name's now parity and its second with its next, its outcome a column of duals at the table. Is-not: the duals floating in no living sentence and 8 up not of other at 6 and 14 and at 7 and 15, its outcome the table as it is.
+
 **Each name's three.** Each name's first prefix is of an eight, co bi co bi co bi tri bi, with 1 to 8, bi-folding forward over 16 and 24 and 32 and beyond. Each name then has its three, a new prefix first and its name before's first two one slot on, in the order next, now, prior. Each slot is a parity with the root of its own name: co me-parity, bi other-parity, tri all-parity. 7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing. Tri is in the first slot with 7 and 15, in the middle with 8 and 16, and in the last with 9, 17 and 1: the rolling. All-parity is with observing only, 7 and 15; other-parity is with possibling and with same-existing, each even name; me-parity is with existing, with observing and with discovering.
 
 Of the seventeen names, three, 1, 9 and 17, are the code's functions, and fourteen are those functions' variables. Code with each name:
