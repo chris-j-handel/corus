@@ -268,6 +268,7 @@ Gathering-Value · Co-Chaining Logic Registry
 
 - **An explaining** · *The seventeen names, at step 259.* Each number 1 to 17 is one name, its number and its naming as one hyphenation, its number its place and its parity, odd or even. · most likely: Co-Chaining Logic Registry, at 24 Sharing, seventeen names, by v436 tri with next
 - **An explaining** · *All-parity, between 272 and 273.* All-parity is a self observing one name's parities from all its others with 15, alike from all the self's own and one parting a 0, step 272's agreement all or none at all with any number of parities. · most likely: Co-Chaining Logic Registry, at 24 Sharing, seventeen names, by v436 tri with next
+- **An explaining** · *The seventeen names, co, bi and tri, at step 259.* Each name is its number and its naming with one hyphenation, and each name has its three, co, bi and tri, its prefixing with its name. · most likely: Co-Chaining Logic Registry, at 24 Sharing, seventeen names, by v436 tri with next
 
 ### 25 Each number at its podaling, nought to four hundred forty
 
