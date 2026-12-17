@@ -363,6 +363,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *Bothbothing, at step 479.* Bothbothing is of two that are both, each whole and neither over its other, one existing thing with two scales, a not-changing and a changing with one moment. · most likely: Co-Chaining Logic Registry, at 31 Living and non-living at a scale, by v436 tri with next
 - **An explaining** · *The atom in a co-chaining, at no step yet.* An atom is a stable form, non-living with its own scale, and exhaled atoms co-chain with six sequential one-way other-thans in each co-chaining, the co-intelligencing the co-chaining's own and no atom's. · most likely: Co-Chaining Logic Registry, at 31 Living and non-living at a scale, by v436 tri with next
 - **An explaining** · *The atom's living contrast, at step 468.* The atom and its living version are one contrast with two pictures, the living version bi-tri-volutioning and the atom the stable-form version, a bi-tri-involution, an opposite form. · most likely: Co-Chaining Logic Registry, at 31 Living and non-living at a scale, by v436 tri with next
+- **An explaining** · *The atom in a society, at step 470.* Atom is the stable form of unrelationing floating neutralling, non-living, and each living thing exchanges atoms by ingesting and emanating, emanations stable-form priors from living. · most likely: Co-Chaining Logic Registry, at 31 Living and non-living at a scale, by v436 tri with next
 
 ### 32 Dying, a living self going on as non-living
 
