@@ -829,7 +829,9 @@ Each move is 8 up (n + 8), 8 down (n − 8) or 17 less (17 − n).
 | +, −, + | 0 |
 | 0, + | + |
 
-**+ and − alike.** With one sharing, resolving is alike for + and −. Each cell with + and − exchanging is that cell exchanging, with a prior and with an empty prior. With each line a prior is + or −. With a sharing of 0 with 10-next-co-possibling, a self's prior is same-existing with 11-next-co-observing.
+**+ and − alike.** With one sharing, resolving is alike for + and −. Each cell with + and − exchanging is that cell exchanging, with a prior and with no prior for a sharing. With each line a prior is + or −. With a sharing of 0 with 10-next-co-possibling, a self's prior is same-existing with 11-next-co-observing.
+
+> The row *Each cell with + and − exchanging is that cell exchanging*, the one table, Exhibit ONE Natural Resolver's next version: the second sentence re-said, *an empty prior* said *no prior for a sharing*, the droplet's re-saying, a suggesting; prior: *Each cell with + and − exchanging is that cell exchanging, with a prior and with an empty prior.*
 
 **One self, one moment.**
 
