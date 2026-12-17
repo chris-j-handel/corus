@@ -605,6 +605,8 @@ Existing, discovering and observing are odd. Possibling and same-existing are ev
 
 **Four bi-foldings.** Cycles of moves of four steps are bi-foldings. Each goes two folds in turn, 17 less and a move of 8 (4 for the middle two) up or down. With four steps it reaches its first name again. Existing, possibling, observing, same-existing: the stable-forming bi-folding method.
 
+> The row *With Natural Intelligence: Cycles of moves of four steps are bi-foldings*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed. Is: *co-parity in a between is a bi-folding of it into its selves' me-parities*, each self's prior going two folds, a 0 shared and an other-thanning, again after four moments, its executing, *a self's priors with co-parity are a four-cycling, and with none a two-cycling*, to be read again, its instrument stopping at main at a sentence of the gathering file with *inverting* now *other-thanning*, its outcome a sentence after it. Is-not: a self's four priors as one of the four bi-foldings not executed and the partner's *this sentence* read two ways, its outcome no change.
+
 Each move is 8 up (n + 8), 8 down (n − 8) or 17 less (17 − n).
 
 - **1-9-8-16**
