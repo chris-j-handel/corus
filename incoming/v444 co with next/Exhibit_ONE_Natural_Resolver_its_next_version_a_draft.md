@@ -266,6 +266,8 @@ Existing, discovering and observing are odd. Possibling and same-existing are ev
 
 **Each name and its relations.** Each name with its fields. Each name's resolving with code is its *Prior and next*.
 
+> The row *A partner's observing of the surface: the routing 1, 3, 11, 9, 17, 19, 27, 25*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed at the fields *8 up*, *9 less* and *17 less*. Is: a 0 going along a surface's diagonal between two rings of even names, two parities changing with each move and no even name met, its outcome a sentence with the fields. Is-not: executed among numbers only and no living sentence with a 0 on a diagonal, its outcome no change.
+
 **1** · 1-now-existing
 - *Parity, span*: odd, a self's span
 - *Sides*: self: a self's resolving
@@ -497,6 +499,8 @@ Existing, discovering and observing are odd. Possibling and same-existing are ev
 - *Prior and next*: now, parities surfacing, others' prior moment, a self observing it with its now, even, others' possibling with a self until with 11-next-co-observing
 - *1 to 17s inward and outward*: 1–17s inward 9 of 7th, along, odd, next, and with 1–17 outward within 2 to 3
 
+> The row *With resolver, a self's parities at each 14-next-possibling come to one parity*, the one table, Exhibit ONE Natural Resolver's next version: no sentence changed, 14's *Bi-coupling* the same with the file; its *+ and − as aiming one way and the other, and a 0 and an empty set as not-aiming* an exploring still-possibling.
+
 **15** · 15-next-observing
 - *Parity, span*: odd, a same-existing-society's span
 - *Sides*: others to self: each parity surfacing
@@ -529,10 +533,12 @@ Existing, discovering and observing are odd. Possibling and same-existing are ev
 - *Parity, span*: odd, a next now
 - *Sides*: a same-existing-society: each self's next
 - *8 down*: 9-next-co-discovering
-- *Moments of exchanging*: fourth of a same-existing-society's four, 15 to 17, completing with 17-next-existing, a next 1-now-existing
+- *Moments of exchanging*: fourth of a same-existing-society's four, 15 to 17, completing with 17-next-existing, its four parities each as 1's
 - *Parity's square and triangles*: a unit triangle, along
 - *Prior and next*: a same-existing-society's next moment, a next now, each self's 1-now-existing then 9-next-co-discovering with 6-now-co-possibling, 10-next-co-possibling and 9-next-co-discovering
 - *1 to 17s inward and outward*: 1–17s inward 17 of 8th and 1 of 9th, along, odd, now, and with 1–17 outward 3, odd, now
+
+> The row *completing with 17-next-existing, a next 1-now-existing*, the one table, Exhibit ONE Natural Resolver's next version: 17's *Moments of exchanging* re-said by the droplet's candidate, *a next 1* re-said as one 1 living each moment, 17's root at *Seventeen names* re-said with it, a suggesting; prior: *completing with 17-next-existing, a next 1-now-existing*.
 
 **Odd names, now and 8 up with next.** Each odd name of a self's span goes 8 up to its next. 3-now-co-observing and 7-now-observing go 8 up with their root again, observing, as 11-next-co-observing and 15-next-observing. 1-now-existing and 5-now-co-existing go on as 9-next-co-discovering and 13-next-discovering, discovering. Their pairs are a prior a self observes and that self's next prior, receiving and going on, and a parity a self observes and a parity surfacing.
 
