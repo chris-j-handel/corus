@@ -1255,7 +1255,9 @@ Selves bi-coupling along, last to first, each opening with no prior for the shar
 
 **With an empty prior, one moment.**
 
-Each cell: sharing, 10-next-co-possibling · a next prior, 11-next-co-observing. A sharing of + or − is a changing, that parity its next prior. With a sharing of 0, its next prior is an empty set. *Empty* is its sharing an empty set.
+Each cell: sharing, 10-next-co-possibling · a next prior, 11-next-co-observing. A sharing of + or − is a changing, that parity its next prior. With a sharing of 0, a self has no next prior for the sharing.
+
+> The row *With a sharing of 0, its next prior is an empty set*, the one table, Exhibit ONE Natural Resolver's next version: the third sentence re-said, the droplet's re-saying, and the sentence after it out with its word, a suggesting; prior: *With a sharing of 0, its next prior is an empty set. Empty is its sharing an empty set.*
 
 - **A prior, 3-now-co-observing: empty, one sharing: empty**
   - *Surfacing, 14-next-possibling: empty*: empty · empty
