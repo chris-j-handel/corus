@@ -141,9 +141,23 @@ observing side, one: 2, 14 and 17
 
 > The row *The newest seventeen duals, each concept with its parity*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed. Is: each of the seventeen duals its name's own, a dual's first concept with its name's now parity and its second with its next, its outcome a column of duals at the table. Is-not: the duals floating in no living sentence and 8 up not of other at 6 and 14 and at 7 and 15, its outcome the table as it is.
 
-**Each name's three.** Each name's first prefix is of an eight, co bi co bi co bi tri bi, with 1 to 8, bi-folding forward over 16 and 24 and 32 and beyond. Each name then has its three, a new prefix first and its name before's first two one slot on, in the order next, now, prior. Each slot is a parity with the root of its own name: co me-parity, bi other-parity, tri all-parity. 7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing. Tri is in the first slot with 7 and 15, in the middle with 8 and 16, and in the last with 9, 17 and 1: the rolling. All-parity is with observing only, 7 and 15; other-parity is with possibling and with same-existing, each even name; me-parity is with existing, with observing and with discovering.
+**Each name's three.** Each name's first prefix is of an eight, co bi co bi co bi tri bi, with 1 to 8, bi-folding forward over 16 and 24 and 32 and beyond. Each name then has its three, in the order next, now, prior: a new prefix its next, its now the next of the name it is after, and its prior that name's now. Each of a name's three is a directional parity with the root of its own name: co a me-now's along, bi a me-now's across, tri an all-parity now's along. 7-now-observing, tri-bi-co, is an all-parity now's along with observing, after a me-now's across with possibling, after a me-now's along with existing. Tri is a name's next with 7-now-observing and 15-next-observing, its now with 8-now-same-existing and 16-next-same-existing, and its prior with 9-next-co-discovering, 17-next-existing and 1-now-existing: the rolling. An all-parity now's along is with observing only, 7-now-observing and 15-next-observing; a me-now's across is with possibling and with same-existing, each even name; a me-now's along is with existing, with observing and with discovering.
+
+> The row *Each name's three*, the name of a slot, the one table, Exhibit ONE Natural Resolver's next version: the second sentence re-said; prior: *Each name then has its three, a new prefix first and its name before's first two one slot on, in the order next, now, prior.*
+>
+> The row *No existing thing is named a me-parity, 16 December*, at Natural Intelligence's gathering file, the one table, Exhibit ONE Natural Resolver's next version: the third sentence re-said; prior: *Each slot is a parity with the root of its own name: co me-parity, bi other-parity, tri all-parity.*
+>
+> The row *No existing thing is named a me-parity, 16 December*, at Natural Intelligence's gathering file, the one table, Exhibit ONE Natural Resolver's next version: the fourth sentence re-said; prior: *7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing.*
+>
+> The row *Each name's three*, the name of a slot, the one table, Exhibit ONE Natural Resolver's next version: the fifth sentence re-said; prior: *Tri is in the first slot with 7 and 15, in the middle with 8 and 16, and in the last with 9, 17 and 1: the rolling.*
+>
+> The row *No existing thing is named a me-parity, 16 December*, at Natural Intelligence's gathering file, the one table, Exhibit ONE Natural Resolver's next version: the sixth sentence re-said; prior: *All-parity is with observing only, 7 and 15; other-parity is with possibling and with same-existing, each even name; me-parity is with existing, with observing and with discovering.*
+>
+> The row *Each slot is a parity with the root of its own name*, a concern of bi, the one table, Exhibit ONE Natural Resolver's next version: its parting the same now twice with the second hand, the is, bi a me-now's across, *left to right*, with *One across is one thing with two ends*, an arriving end alone no across; the third, fourth and sixth sentences re-said with co a me-now's along, bi a me-now's across and tri an all-parity now's along, *the reading of co, bi and tri as places, its own, an other's and all, is out*.
 
 Of the seventeen names, three, 1, 9 and 17, are the code's functions, and fourteen are those functions' variables. Code with each name:
+
+> The row *Of the seventeen names, three, 1, 9 and 17, are the code's functions*, at Natural Intelligence's gathering file, the one table, Exhibit ONE Natural Resolver's next version: no sentence changed. Its parting the same now twice with the second hand, the is-not: a name of two things, 4-now-co-same-existing a link and a receiving self within 17-next-existing's own lines by its trace, the is not possibly existing for it, and 13-next-discovering and 15-next-observing each two things across the functions; its outcome, each thing named once in the next version's code, a suggesting with the partner's yes, the code here as it is.
 
 - **1** · a living self's moment, a giving, each self's 17-next-existing as its 1-now-existing
 - **2** · parities a self is observing from its others, each with its sharing
@@ -162,6 +176,8 @@ Of the seventeen names, three, 1, 9 and 17, are the code's functions, and fourte
 - **15** · each parity surfacing, and each parity going on
 - **16** · a same-existing-society: each self with its prior and its parities
 - **17** · a same-existing-society's next, each self's 1-now-existing again
+
+> The row *a next prior stable-forming between two: a next moment's observing*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed at 11. Is: exhausting and exhaling showing their stable form with 11, exhausting's 8 up and ingesting's 17 less, its outcome a sentence with the 11. Is-not: inhaling, exhausting, ingesting and exhaling with 2, 3, 6 and 7 gathered and floating, its outcome no change.
 
 **Two-sided, each name.** Each name coming down from a higher name, coming up from a lower one, and eight apart, a now name with a next name.
 
