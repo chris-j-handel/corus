@@ -202,6 +202,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - ~~**An explaining** · Rotation 3, 6, 5, 4, a twisting of a towel one way and then the other, inward to corus and outward from it, its edges bi-foldings, two consecutive inversions on different axes with each step, is one way and then the other crossing at the corus: two lobes of opposite twist through one small centre.~~ → known, at Natural Illustrating 4.1 Tunneling, corusing and bi-folding, a towel, by the other-than side's team
 - **An explaining** · A vortex ring's formation number with step 178's *a self's corus with 4*: a ring stops growing and pinches off near a formation number of 4, its range 3.6–4.5; a resonance only, no observing joining the two numbers. · most likely: Co-Chaining Logic Registry, at 25 Each number at its podaling, nought to four hundred forty, its own, passed by v434 naming · prior: Natural Naming, faint, by words shared: natural, number
 - **An explaining** · *A corus, at step 178.* Corusing reaches a corus from a surface, and torusing reaches a surface from a corus, a self's own corus with 4, no thing to reach. · most likely: Co-Chaining Logic Registry, at 15 Torusing and corusing, by v436 tri with next
+- **An explaining** · *Natural torusing, at step 176.* Natural torusing is the method's one name, a resolving among parities winding through one opening, observable as natural torusing co-orienting stable-forming. · most likely: Co-Chaining Logic Registry, at 15 Torusing and corusing, by v436 tri with next
 
 ### 16 φ and primes, unrelationing at numbers
 
