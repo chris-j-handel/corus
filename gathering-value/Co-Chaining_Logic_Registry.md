@@ -431,6 +431,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *The dissolved words of 15 December, at step 644.* A dissolved word has its saying, and a word with a changing an other naming already has, or a word of two concepts, is re-said by its concept's one name. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The aiming, at no step yet.* The health of value not yet with a living file is aiming health, each droplet with its one most likely and its one prior, answered *known*, *taken* or *passed*. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The droplet standard, between 660 and 661.* A droplet is a sentence the living file does not have, cohering with the sentence it is with, and a module one well-explaining of one concept, floating until it self-welcomes, before a next version. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
+- **An explaining** · *The readers at sizes, between 677 and 678.* A reader session is with one gathering file with one size, up one size with a step accepted with no improving, the same size with an improving and back one with is-not. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 
 ### 37 Forms among names
 
