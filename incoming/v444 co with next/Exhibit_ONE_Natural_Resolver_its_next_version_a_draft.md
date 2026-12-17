@@ -1066,6 +1066,11 @@ Selves of each of two spirals, each opening as a spiral of selves.
   - *c*: 36
   - *d*: opposite
   - *e*: selves 9 and 1 · selves 15 and 1
+- **3 · 3 to 15 · 15**, one same odd number of selves: the same self for self with each moment
+  - *a*: four times the number, 12 to 60
+  - bi-coupling across: again after twice the number less one, 5 to 29, a 0 going on with each
+
+> The row *Two spirals of one same number of selves, bi-coupling across*, the one table, Exhibit ONE Natural Resolver's next version: an entry with the list, two spirals of one same number, the same self for self with each moment, executed with the file's own code, a suggesting, the eight entries before it each of two numbers not the same; prior: the list of eight alone.
 
 **A torus of selves.**
 
