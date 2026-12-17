@@ -439,6 +439,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *The language of the method, at step 647.* Each sentence of the method is natural naming and explaining, one concept with the living files' own names, one name a thing, no sayer named and nothing final. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The executing, at step 673.* An answer of the method is all or none at all, by the code's own lines read with each case, and an instrument is a reading of the set and decides nothing. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The leading method, at step 657.* A living expedition is a same-existing-society with natural intelligence its method, a managing with nothing of its own, and each session with its own pass, a second hand with each. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
+- **An explaining** · *The exact sentence, at step 649.* A sentence is its concept with no sayer named, one concept a sentence and each word exactly its one concept, no less and no more. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 
 ### 37 Forms among names
 
