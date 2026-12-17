@@ -255,10 +255,12 @@ Existing, discovering and observing are odd. Possibling and same-existing are ev
 
 | Same-existing | Observing beside it | With code |
 |---|---|---|
-| 16-next-same-existing, a same-existing-society coming in | 15-next-observing, the parities each self gathers | 17's next same-existing-society, each self with its 14 |
+| 16-next-same-existing, a same-existing-society opening | 15-next-observing, the parities each self gathers | 17's next same-existing-society, each self with its 14 |
 | 4-now-co-same-existing, each sharing within a self | 3-now-co-observing, a self's prior parities, each a 4 with its 7 | each sharing of 3 |
 | 12-next-co-same-existing, each sharing's one binary | 11-next-co-observing, taking each 12 that is ± | each sharing's 0, its prior going on, or ±, its next prior |
 | 8-now-same-existing, each self's next prior parities | 7-now-observing, a prior's parity against what surfaces | the same, its prior going on, or one inversion |
+
+> The row *16-next-same-existing, a same-existing-society coming in*, the one table, Exhibit ONE Natural Resolver's next version: the table's first row re-said, *coming in* an ingressing word and *opening* Natural Intelligence's naming of a moment opening, a suggesting; *coming in* re-said with it at *Namings among names*, and at Natural Intelligence's four places in its own next version, one name a thing at both files; prior: *16-next-same-existing, a same-existing-society coming in*.
 
 **Each name and its relations.** Each name with its fields. Each name's resolving with code is its *Prior and next*.
 
