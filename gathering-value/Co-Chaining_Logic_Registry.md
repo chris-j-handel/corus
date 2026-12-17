@@ -460,6 +460,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *The exact sentence, at step 649.* A sentence is its concept with no sayer named, one concept a sentence and each word exactly its one concept, no less and no more. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The drawings waiting, between 687 and 688.* The form of a drawing is with the gathering files before it is drawn, its concept named, and a surface drawn from a blank repeats what the drawings waiting have. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *What is checked, the provings and the makers, at step 673.* A claim is a sentence with a theorem under it and its returned record with it, and a row says what the record says. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
+- **An explaining** · *The contents, the parts' names and the prior names, at step 654.* A title is a whole bounding and a subtitle a method, a part an -ing name stepping from its prior, the parts' order the chain's order, and the same contents with all scales. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 
 ### 37 Forms among names
 
