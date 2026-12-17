@@ -95,6 +95,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *The 0, at step 29.* A 0 is a between of two changing directions, one 0 by its two sides, a between of self and other with 14 and a between of moments with 12. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next · prior: at 2 A self, natural intelligence, living and non-living
 - **An explaining** · *A bi-coupling a self, at step 25.* A bi-coupling is a self, its two selves sharing possibling together and no further self, each prior and each next with a self's name. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next
 - **An explaining** · *Do-no-harming, at step 44.* A self sharing 0 is do-no-harming, its prior going on as it is, the parity it receives the same as its own. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next
+- **An explaining** · *An other, at step 26.* For a self, each self it is bi-coupling with is an other, an other a self and by bi-coupling, a thing no self no other. · most likely: Co-Chaining Logic Registry, at 3 A bi-coupling, parity, one method, a same-existing-society and a moment, by v436 tri with next
 
 ### 4 Social moral competency, a natural intelligence network and a living expedition
 
