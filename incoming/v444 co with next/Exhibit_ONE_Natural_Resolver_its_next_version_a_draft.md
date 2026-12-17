@@ -137,7 +137,9 @@ observing side, one: 2, 14 and 17
 | 14 | **14-next-possibling** | possibling | 1101 | one | bi-co-bi |
 | 15 | **15-next-observing** | observing | 1110 | one | tri-bi-co |
 | 16 | **16-next-same-existing** | same-existing | 1111 | one | bi-tri-bi |
-| 17 | **17-next-existing** | existing, a next 1 | 0000 again | one | co-bi-tri |
+| 17 | **17-next-existing** | existing, one 1 living each moment | 0000 again | one | co-bi-tri |
+
+> The row *completing with 17-next-existing, a next 1-now-existing*, the one table, Exhibit ONE Natural Resolver's next version: 17's root re-said, *a next 1* as one 1 living each moment, with 17's *Moments of exchanging* at *Each name and its relations*, a suggesting; prior: *existing, a next 1*.
 
 > The row *The newest seventeen duals, each concept with its parity*, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed. Is: each of the seventeen duals its name's own, a dual's first concept with its name's now parity and its second with its next, its outcome a column of duals at the table. Is-not: the duals floating in no living sentence and 8 up not of other at 6 and 14 and at 7 and 15, its outcome the table as it is.
 
