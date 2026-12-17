@@ -366,7 +366,7 @@ Gathering-Value · Hard Problem Registry
 
 ### 63 Homochirality
 
-- **Possible exploring** · An anticipated observing: the energy difference predicted between mirror molecules is unmeasured, the best measurement finding a difference within its error alone. — at "Parity-violation energy difference — calculated, of order 10⁻¹⁷ in relative terms, its sufficiency being the crux."· a possibling for Living Ghost Registry, by words shared, faint: within · most likely: Living Ghost Registry, its title named · prior: Natural Engineering, faint, by words shared: finding
+- **Possible exploring** · An anticipated observing: the energy difference predicted between mirror molecules is unmeasured, the best measurement finding a difference within its error alone. — at "Parity-violation energy difference — calculated, of order 10⁻¹⁷ in relative terms, its sufficiency being the crux."· a possibling for Living Ghost Registry, by words shared, faint: within · most likely: Hard Problem Registry, at 63 Homochirality, re-aimed by v450 reader · prior: Living Ghost Registry, its title named
 
 ### 64 Matter and antimatter asymmetry
 

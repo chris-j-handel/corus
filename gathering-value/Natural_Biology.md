@@ -411,7 +411,7 @@ Gathering-Value · Natural Biology
 
 ### 6.4 Evolution — the network's record
 
-- **Possible exploring** · Solo long terminal repeats are about 90% of human endogenous retrovirus insertions; of 770,551 such loci in the human genome 3,173 are relatively intact, and these retroviruses are about 8% of the human genome. — at "Conformings standing with a field's own record: dilution, endosymbiosis, domesticated retroviruses, critical slowing, model-classes as cone-signatures with gather-dominance headline, living fossils as gather-lineages with near-repeating worlds, coalescent theory, apex cone in formal terms, Galton-Watson snap-and-reroute."· a possibling for Living Ghost Registry, by words shared, faint: standing · most likely: Living Ghost Registry, its title named · prior: Natural Physics, faint, by words shared: standing
+- **Possible exploring** · Solo long terminal repeats are about 90% of human endogenous retrovirus insertions; of 770,551 such loci in the human genome 3,173 are relatively intact, and these retroviruses are about 8% of the human genome. — at "Conformings standing with a field's own record: dilution, endosymbiosis, domesticated retroviruses, critical slowing, model-classes as cone-signatures with gather-dominance headline, living fossils as gather-lineages with near-repeating worlds, coalescent theory, apex cone in formal terms, Galton-Watson snap-and-reroute."· a possibling for Living Ghost Registry, by words shared, faint: standing · most likely: Natural Biology, at 6.4 Evolution — the network's record, re-aimed by v450 reader · prior: Living Ghost Registry, its title named
 
 ### 6.5 Generational chain
 
