@@ -430,6 +430,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *One name a thing, at step 643.* Each concept has one name, a word of two senses two concepts with one name, and a naming of a changing an existing naming already has gathers to its one name. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The dissolved words of 15 December, at step 644.* A dissolved word has its saying, and a word with a changing an other naming already has, or a word of two concepts, is re-said by its concept's one name. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 - **An explaining** · *The aiming, at no step yet.* The health of value not yet with a living file is aiming health, each droplet with its one most likely and its one prior, answered *known*, *taken* or *passed*. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
+- **An explaining** · *The droplet standard, between 660 and 661.* A droplet is a sentence the living file does not have, cohering with the sentence it is with, and a module one well-explaining of one concept, floating until it self-welcomes, before a next version. · most likely: Co-Chaining Logic Registry, at 36 A sharing as words, a naming, a file and a living expedition, by v436 tri with next
 
 ### 37 Forms among names
 
