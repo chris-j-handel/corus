@@ -225,6 +225,7 @@ Gathering-Value · Co-Chaining Logic Registry
 
 - **An explaining** · The incompleteness theorems are a resonance for this group's *no proof of the whole*, and for no section of Me. · most likely: Co-Chaining Logic Registry, at 20 No proof of the whole, an unchangeable form, the section it sits under
 - **Possible incohering** · "equilibria as a method of changing and not-changing are outside possibly existing" → Said with Natural Naming 5.64: an equilibrium is not possibly existing. Exhibit ONE's is-or-is-not same goes one way or the other for each prior, a 0 or one other-than, with no line for both. · most likely: Natural Naming, at 5.64 not possibly existing — binary · taken, at the module of one name a thing, by v434 naming · prior: Natural Naming, its title named
+- **An explaining** · *An equilibrium, at step 209.* An equilibrium is a not-changing still, a fixing form, a now fixing as its next, each only a naming, beside method and outside possibly existing. · most likely: Co-Chaining Logic Registry, at 20 No proof of the whole, an unchangeable form, by v436 tri with next
 
 ### 21 Hard problem resolving at existing
 
