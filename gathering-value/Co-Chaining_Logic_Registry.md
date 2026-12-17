@@ -288,6 +288,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *The box of now, the four podalings and the living conditions, at no step yet.* The box of now is two rows and two columns going through one another with four names, 1, 2, 14 and 17, the picture of a me's now, and a number has four right-spiraling podalings going through it. · most likely: Co-Chaining Logic Registry, at 25 Each number at its podaling, nought to four hundred forty, by v436 tri with next
 
 ### 26 One four-cycling
+- **An explaining** · *The alternation, the two bumps and the arithmetic, between 355 and 356.* Two is the alternation itself, odd and even and odd, of the primes only 2 even, and a bump is one place doubled, a row one place over. · most likely: Co-Chaining Logic Registry, at 26 One four-cycling, by v436 tri with next
 
 ### 27 Twenty-four, apex of one to fifty-nine's bi-folding
 
