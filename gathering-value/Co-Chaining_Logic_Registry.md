@@ -206,6 +206,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · A vortex ring's formation number with step 178's *a self's corus with 4*: a ring stops growing and pinches off near a formation number of 4, its range 3.6–4.5; a resonance only, no observing joining the two numbers. · most likely: Co-Chaining Logic Registry, at 25 Each number at its podaling, nought to four hundred forty, its own, passed by v434 naming · prior: Natural Naming, faint, by words shared: natural, number
 - **An explaining** · *A corus, at step 178.* Corusing reaches a corus from a surface, and torusing reaches a surface from a corus, a self's own corus with 4, no thing to reach. · most likely: Co-Chaining Logic Registry, at 15 Torusing and corusing, by v436 tri with next
 - **An explaining** · *Natural torusing, at step 176.* Natural torusing is the method's one name, a resolving among parities winding through one opening, observable as natural torusing co-orienting stable-forming. · most likely: Co-Chaining Logic Registry, at 15 Torusing and corusing, by v436 tri with next
+- **An explaining** · *Other-than, the one operation, at step 182.* Other-than is the one operation, two sides each the other-than of its other, observed with now, a distinguishing, and not-other-than only same-existing into next. · most likely: Co-Chaining Logic Registry, at 15 Torusing and corusing, by v436 tri with next
 
 ### 16 φ and primes, unrelationing at numbers
 
