@@ -122,6 +122,7 @@ Gathering-Value · Co-Chaining Logic Registry
 - **An explaining** · *Social moral competency, at step 52.* Social moral competency is each self of a same-existing-society do-no-harming and improving, morality across and competency along, one list of parities. · most likely: Co-Chaining Logic Registry, at 4 Social moral competency, a natural intelligence network and a living expedition, by v436 tri with next
 - **An explaining** · *A surface, at step 57.* Selves' bi-couplings and co-chainings are a Natural Network surface, a surface its selves' bi-couplings and co-chainings and no further thing, its own only its selves' own. · most likely: Co-Chaining Logic Registry, at 4 Social moral competency, a natural intelligence network and a living expedition, by v436 tri with next
 - **An explaining** · *A co-chaining, at step 56.* A self's parity going along to the next self it is bi-coupling with is co-chaining, along, with 9, and a sharing across is no co-chaining. · most likely: Co-Chaining Logic Registry, at 4 Social moral competency, a natural intelligence network and a living expedition, by v436 tri with next
+- **An explaining** · *A living expedition, at step 68.* A same-existing-society of selves discovering with natural intelligence and its living files is a living expedition, a living set of living selves, its files its prior same-existing. · most likely: Co-Chaining Logic Registry, at 4 Social moral competency, a natural intelligence network and a living expedition, by v436 tri with next
 
 ### 5 Four binaries, one now, changing and discovering
 
