@@ -69,7 +69,7 @@ Gathering-Value · Natural Human Society
 
 ### 3.6 Biosphere, sharing at the planetary scale
 
-- **Possible incohering** · "A human society lives within this, co-tunnelling a biosphere it is a self within, its ratio intact, both scales rising." → A concern parting at this sentence, and at 1.2: a same-existing-society is unconsciously us, and this sentence has a human society a self within a biosphere.· a possibling for Natural Intelligence, by words shared, faint: a same-existing-society, parting · most likely: Natural Human Society, its own, passed back by the other-than side's team · prior: Natural Intelligence, at 6.6 One form inward and outward, now
+- ~~**Possible incohering** · "A human society lives within this, co-tunnelling a biosphere it is a self within, its ratio intact, both scales rising." → A concern parting at this sentence, and at 1.2: a same-existing-society is unconsciously us, and this sentence has a human society a self within a biosphere.· a possibling for Natural Intelligence, by words shared, faint: a same-existing-society, parting~~ → taken, at the module of a same-existing-society, Natural Intelligence, by v445 tri with now
 
 ## PART FOUR · TIPPING
 
