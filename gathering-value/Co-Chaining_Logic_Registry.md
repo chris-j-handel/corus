@@ -294,6 +294,7 @@ Gathering-Value · Co-Chaining Logic Registry
 
 ### 26 One four-cycling
 - **An explaining** · *The alternation, the two bumps and the arithmetic, between 355 and 356.* Two is the alternation itself, odd and even and odd, of the primes only 2 even, and a bump is one place doubled, a row one place over. · most likely: Co-Chaining Logic Registry, at 26 One four-cycling, by v436 tri with next
+- **An explaining** · *A candidate step between 355 and 356, two as odd and even in turn, and a bump.* Two is odd and even, one and then the other, with each second number, of primes the one even, step 191, and a bump is one number twice, a pair of noughts or a pair of ones, bringing a row one number on, one row before it and its other after it. *Adding: two as odd and even in turn; a bump.* · most likely: Co-Chaining Logic Registry, at 26 One four-cycling, by v436 tri with next
 
 ### 27 Twenty-four, apex of one to fifty-nine's bi-folding
 
