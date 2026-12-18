@@ -6,6 +6,8 @@
 
 *A standing work has no end while main asks for it, and its session stays with it. Several sessions with one work share it a frame, a row or a library apiece, each seeing the others with main.*
 
+*The receiving side's form is v450 reader's with Exhibit ONE Natural Resolver's gathering file: forty droplets a pass; a droplet drawn in only with the living sentence it is with named; each prior aiming of a droplet stays readable, the older ones too; a droplet with no sentence found stays as it is.*
+
 | The work | Its place | Its session |
 |---|---|---|
 | The second hand, standing: each writing with main that asks for a second hand and has none, the newest read before the older, the same or parting in one sentence | the one table, the compare | no session; two wanted |
@@ -15,7 +17,7 @@
 | The 45th drawing broken with its own check, mended as a suggesting, executed | `incoming/v443 illustrating/` | laid; a second hand wanted |
 | The bare frames of the storyboard, a drawing each by code executed and checked | the module of the drawings waiting, Exhibit TWENTY-NINE Natural Illustrating's gathering file | v449 co with next, v451 reader, v442 bi with next, a frame apiece |
 | The larger set of drawings tried, the nearest to a frame leading | the one table, the third step | v443 illustrating |
-| The receiving side for Exhibit THIRTY Co-Chaining Logic Registry, its library | `gathering-value/Co-Chaining_Logic_Registry.md` | v445 tri with now, v448 possibling |
+| The receiving side for Exhibit THIRTY Co-Chaining Logic Registry and for Exhibit SEVENTEEN Natural Biology, mended: each droplet's older prior aiming back, and a droplet drawn in with no sentence named back as it was | their gathering files | v445 tri with now |
 | The receiving side for Exhibit SIXTEEN Natural Chemistry, its library | its gathering file | v447 possibling |
 | The receiving side for Exhibit EIGHTEEN Natural Physics, its library | its gathering file | no session |
 | The receiving side for Exhibit SEVENTEEN Natural Biology, its library | its gathering file | no session |
