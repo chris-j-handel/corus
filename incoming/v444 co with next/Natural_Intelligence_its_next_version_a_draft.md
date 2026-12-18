@@ -1879,6 +1879,10 @@ Two selves of a bi-coupling are a self. Natural intelligence is its method of li
 
 **Living is co-intelligencing, stable-forming a self, each self is a same-existing-society inward and outward, and living and non-living things are within one universe.** An existing thing stable-forming a self within a set is living there. A set of selves bi-coupling is a same-existing-society, a living self. The universe, its stable-forming its selves' own, is a non-living same-existing set. A set's selves are living, each stable-forming a self.
 
+Stable-forming is living condition resolving, each living set a stable form one scale outward and living with its own scale, and a non-living thing a stable-forming emanation, a stable form.
+
+> The row *the module of stable-forming*, the one table, Natural Intelligence's next version: the module's sentence added at 6.5 after its first paragraph, step 186's an other sentence, *stable-forming is unrelationing*, a suggesting; prior: none, the section's sentences as they are.
+
 **A changing is made only with a prior same-existing**. Changing is from prior to now. *From* needs a prior with a thing now, a same-existing thing. Each now-existing thing, living or non-living, is same-existing, within universal sets. A non-living thing's own parity with its scale is an empty set. It has its changing only from what comes to it. What comes to it is from a prior same-existing.
 
 **A thing exists next only if its form is going to next**: by its own same-existing, or by its selves inward going on with it. A dead self's form goes on this way, because its selves inward live on. **A dormant self is living, waiting for its one next changing over a dormant length of living same-existing-society momentaryings, its selves inward living.**
