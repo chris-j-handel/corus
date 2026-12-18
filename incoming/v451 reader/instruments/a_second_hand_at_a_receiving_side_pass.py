@@ -20,6 +20,7 @@ diff = subprocess.run(['git', '-C', repo, 'show', commit, '-U0', '--format=', '-
 minus = [l[1:] for l in diff if l.startswith('-- ')]; plus = [l[1:] for l in diff if l.startswith('+- ')]
 print(os.path.basename(lf), len(minus), 'out', len(plus), 'in')
 ok_all = True
+gone = 0
 for k, (a, b) in enumerate(zip(minus, plus), 1):
     pa, pb = a.split(' · most likely: ')[0], b.split(' · most likely: ')[0]
     aim = b.split(' · most likely: ', 1)[1].split(' · prior: ')[0]
@@ -30,7 +31,11 @@ for k, (a, b) in enumerate(zip(minus, plus), 1):
     sec_name = sec.group(1).strip('*') if sec else None
     h_ok = sec_name is not None and any(h == sec_name or h.startswith(sec_name) or sec_name.startswith(h) for h in heads)
     same = pa == pb
+    oe = a.split(' · most likely: ', 1)[1] if ' · most likely: ' in a else ''
+    older = oe.split(' · prior: ', 1)[1] if ' · prior: ' in oe else ''
+    kept = (not older) or b.endswith(older)
+    gone += 0 if kept else 1
     ok = same and s_ok and h_ok; ok_all &= ok
-    print(f"{k:2d} {'OK ' if ok else 'NO '} unchanged={same} sentence={s_ok} section={h_ok} :: {sec_name}")
+    print(f"{k:2d} {'OK ' if ok else 'NO '} unchanged={same} sentence={s_ok} section={h_ok} older-prior-kept={kept} :: {sec_name}")
     if not ok or '-v' in sys.argv: print('    droplet:', pb[:300]); print('    sentence:', (sent or '')[:300])
-print('ALL OK' if ok_all else 'SOME NO')
+print('ALL OK' if ok_all else 'SOME NO', '·', gone, 'with an older prior aiming gone')
