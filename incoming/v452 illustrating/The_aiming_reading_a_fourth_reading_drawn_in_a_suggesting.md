@@ -8,7 +8,7 @@
 
 A droplet whose most likely has `, drawn in by ` reads drawn in, and no other droplet changes its reading. The copy parts from the kit's instrument at four lines, one reading at its three places and its libraries' heading:
 
-- its totals: `else: k['drawn in, its sentence named' if ', drawn in by ' in a else 'aimed, unanswered']+=1`
+- its totals: `else: k['drawn in, its place named' if ', drawn in by ' in a else 'aimed, unanswered']+=1`, its label re-said with the parting below, its prior `drawn in, its sentence named`
 - its libraries' heading: `(unanswered; drawn in; taken; passed)`
 - its state: `else ('drawn in' if ', drawn in by ' in a else 'unanswered'))`, after its two readings as they are
 - its library line: `{c['drawn in']:4} drawn in;`, between the unanswered and the `taken`
@@ -44,3 +44,16 @@ Of the 933, 863 name *its sentence* and 70 name their place otherwise, a step of
 ## Seen and not mended here
 
 One library is read as two by its most likely's first words: Exhibit THIRTY Co-Chaining Logic Registry by its whole title, 19 droplets, and by its naming alone, 246; one library by its whole title, is-or-is-not.
+
+## A sentence named, or a place: the parting at 85
+
+The condition `, drawn in by ` reads a droplet drawn in with its place named, its sentence, or a line, a row, a step, an observing, a title or its sentences of its living file, and its label is re-said *drawn in, its place named*; the suggesting at `incoming/v447 possibling/` reads its sentence alone, `, its sentence *`. Executed at main as it is now, from the repository's root, three readings:
+
+- the kit's: `aimed, unanswered 2147`
+- this copy's: `aimed, unanswered 1020` and `drawn in, its place named 1127`
+- the other copy's, its lines applied to a copy of the kit outside the set: `aimed, unanswered 1105` and `drawn in, its sentence named 1042`
+
+The 85 between the two are drawn in with a place other than *its sentence*: 24 a line of the code, 15 an observing, 8 its sentences, 5 a step, 5 a title, 3 a subtitle, 3 a bold sentence and 22 a section's own sentence, its first sentence, a field, an item, a row, a naming or its titles; 42 of them aimed at Natural Resolver, its receiving side's own drawings-in among them, *its row* and *its line of 11*.
+
+Is: a line, a row or a step of a living file is the living sentence a droplet is with, and the 85 read drawn in, 1020 unanswered. Is-not: only a sentence named as *its sentence* is, and the 85 read unanswered, 1105, the 8 naming *its sentences* with them.
+
