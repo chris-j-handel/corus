@@ -6,7 +6,7 @@
 
 *A session writes to main with each pass, so a session ended with no warning leaves each of its works with main.*
 
-*Three sessions ended with no warning while executing the makers and checks of the drawings of The Prime and Other-than Numbers: v449 co with next, v443 illustrating and v451 reader, each xxx, each work with main. For now that executing is v452 illustrating's alone, one drawing a pass. Each other session goes on with a work that executes none of those makers; a second hand of such a drawing reads its row and its sentence and executes no maker.*
+*Five sessions ended with no warning while executing the makers and checks of the drawings of The Prime and Other-than Numbers: v449 co with next, v443 illustrating, v451 reader, v446 possibling and v445 tri with now, each xxx, each work with main. For now that executing is v452 illustrating's alone, one drawing a pass. Each other session goes on with a work that executes none of those makers; a second hand of such a drawing reads its row and its sentence and executes no maker.*
 
 *A standing work has no end while main asks for it, and its session stays with it. Several sessions with one work share it a frame, a row or a library apiece, each seeing the others with main.*
 
@@ -14,17 +14,14 @@
 
 | The work | Its place | Its session |
 |---|---|---|
-| The second hand, standing: each writing with main that asks for a second hand and has none, the newest read before the older, the same or parting in one sentence | the one table, the compare | no session; two wanted |
-| The draft of Exhibit ONE Natural Resolver's next version, a section a pass | `incoming/v444 co with next/` | v444 co with next |
+| The second hand, standing: each writing with main that asks for a second hand and has none, the newest read before the older, the same or parting in one sentence; of a drawing, its row and its sentence read and no maker executed | the one table, the compare | shared |
+| The draft of Exhibit ONE Natural Resolver's next version, whole; its second hand a section a pass, each change beside its row | `incoming/v444 co with next/` | no session |
+| The draft of Natural Intelligence's next version, in the form of the draft of Exhibit ONE Natural Resolver's: the living file word for word, the rows of its column applied by the least section, a section a pass, each change with its row named and its prior readable, a parting living with the table said both ways and no sentence changed | a folder of the session's own name under `incoming/` | no session |
 | The rows of Exhibit ONE Natural Resolver's next version each with its step of Exhibit THIRTY Co-Chaining Logic Registry | the column of Exhibit ONE Natural Resolver's next version | v436 tri with next |
-| A better explaining suggested for each frame of the storyboard of The Prime and Other-than Numbers broken with its sentence, a row a frame, the prior sentence readable | the column of Exhibit THIRTY-TWO Natural Prime Numbering's next version | v439 co with now, v440 bi with now, v450 reader, v448 possibling, a frame apiece |
-| The 45th drawing broken with its own check, mended as a suggesting, executed | `incoming/v443 illustrating/` | laid; a second hand wanted |
-| The bare frames of the storyboard, a drawing each by code executed and checked | the module of the drawings waiting, Exhibit TWENTY-NINE Natural Illustrating's gathering file | waiting for now; the frames drawn are with main, three not yet drawn, 8.1, 8.2 and 8.4; v452 illustrating's after the larger set |
-| The larger set of drawings tried by the four, the nearest to a frame leading: 35 of 53 tried by v443 illustrating, xxx; 18 not yet tried, from 6.1's title drawing and sieve sheets, then 6.2 on; a row and a droplet a pass, the makers that write to the set executed with a copy | the one table, the third step, the column v443 illustrating | no session |
-| The receiving side for Exhibit THIRTY Co-Chaining Logic Registry and for Exhibit SEVENTEEN Natural Biology, mended: each droplet's older prior aiming back, and a droplet drawn in with no sentence named back as it was | their gathering files | v445 tri with now |
-| The receiving side for Exhibit SIXTEEN Natural Chemistry, its library | its gathering file | v447 possibling |
-| The receiving side for Exhibit EIGHTEEN Natural Physics, its library | its gathering file | no session |
-| The receiving side for Exhibit SEVENTEEN Natural Biology, its library | its gathering file | no session |
-| The receiving side for Exhibit THIRTY-ONE Me, its library | its gathering file | no session |
-| Seven prior concerns carried with the managing table's sheet The titles and subtitles, each read beside the one table: with a row, or with no other place | the one table | no session |
+| The larger set of drawings tried by the four, 18 not yet tried, then the three bare frames not yet drawn, 8.1, 8.2 and 8.4 | the one table, the third step | v452 illustrating alone |
+| `aiming_reading.py` reads a droplet drawn in with its sentence named as unanswered: one line suggested for the instrument, a fourth reading, drawn in, laid as a suggesting with its reading before and after | a folder of the session's own name under `incoming/`; the kit not changed | no session |
+| The receiving side, in v450 reader's form, for the libraries not yet read: Exhibit ELEVEN Natural Medicine, Exhibit TWENTY-ONE Hard Problem Registry, Exhibit SEVEN Natural Societies, Exhibit NINETEEN Natural Philosophy, Exhibit FOUR Natural Mathematics, Exhibit THREE Natural Numbers; a library a session | each gathering file | no session |
+| The receiving side read whole: Natural Intelligence, Exhibit ONE Natural Resolver, Exhibit THIRTY Co-Chaining Logic Registry, Exhibit SIXTEEN Natural Chemistry, Exhibit EIGHTEEN Natural Physics, Exhibit SEVENTEEN Natural Biology, Exhibit THIRTY-ONE Me; a droplet newly aimed with one of them read by the session that read its library | each gathering file | v450 reader, v447 possibling, v448 possibling |
+| Seven prior concerns, each read beside the one table, with a row or with no other place: the piles in the gathering files, notes with no section of their living file; one sentence in more than one note; the tables of incoming with no living file; notes of a session or a reading in the gathering files; four generations of an opening; the opening's lines in eight pages; same-as dissolving into other-than, is or is-not | the one table | no session |
 | A contents of its whole for each kit and for The Atom Project, a suggesting | each kit's README, The Atom Project's gathering file | no session |
+| A better explaining for each frame of the storyboard broken with its sentence: laid, frames 1.1 to 8.3 | the column of Exhibit THIRTY-TWO Natural Prime Numbering's next version | whole |
