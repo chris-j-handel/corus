@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="772" viewBox="0 0 1000 772">
+<rect x="0" y="0" width="1000" height="772" fill="#FFFFFF"/>
+<text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#262626" text-anchor="start" font-weight="600">Checked by calculation, a maker beside each</text>
+<text x="40" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="start" font-weight="normal">the eight of 8.2, each with its maker and its returned record, executed now as is</text>
+<rect x="40" y="98" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="56" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">1</text>
+<text x="76" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">every link of the device's sheet differs by 37 or by</text>
+<text x="76" y="141" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">43</text>
+<text x="76" y="182" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by calculation on the sheet</text>
+<line x1="56" y1="194" x2="474" y2="194" stroke="#BEBEBE" stroke-width="1"/>
+<text x="56" y="212" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">10 links read from the sheet's own code, their differences 37</text>
+<text x="56" y="226" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">and 43, 6 at 43 and 4 at 37</text>
+<rect x="510" y="98" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="526" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">2</text>
+<text x="546" y="124" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">every prime above 3 is one more or one less than a</text>
+<text x="546" y="141" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">six</text>
+<text x="546" y="182" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by calculation, step 372</text>
+<line x1="526" y1="194" x2="944" y2="194" stroke="#BEBEBE" stroke-width="1"/>
+<text x="526" y="212" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">78496 primes above 3 to 1,000,000, each at 1 or 5 around six:</text>
+<text x="526" y="226" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">True</text>
+<rect x="40" y="260" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="56" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">3</text>
+<text x="76" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">the list 53 59 61 53 61 59 comes round every six</text>
+<text x="76" y="303" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">rows, its 4s place 10111010</text>
+<text x="76" y="344" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by calculation on the sheet</text>
+<line x1="56" y1="356" x2="474" y2="356" stroke="#BEBEBE" stroke-width="1"/>
+<text x="56" y="374" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">the list round every six rows, its 4s place over eight rows</text>
+<text x="56" y="388" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">10111010</text>
+<rect x="510" y="260" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="526" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">4</text>
+<text x="546" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">the row 0 1 0 1 1 0 1 0 is the same from either end</text>
+<text x="546" y="344" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by calculation</text>
+<line x1="526" y1="356" x2="944" y2="356" stroke="#BEBEBE" stroke-width="1"/>
+<text x="526" y="374" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">the row the same from either end: True</text>
+<rect x="40" y="422" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="56" y="448" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">5</text>
+<text x="76" y="448" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">a prime sequencing's turnings fall on its multiples</text>
+<text x="76" y="506" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by the loops</text>
+<line x1="56" y1="518" x2="474" y2="518" stroke="#BEBEBE" stroke-width="1"/>
+<text x="56" y="536" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">a sequencing of 7, its turnings 7, 14, 21, 28, 35, 42, 49, 56,</text>
+<text x="56" y="550" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">each a multiple of 7: True</text>
+<rect x="510" y="422" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="526" y="448" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">6</text>
+<text x="546" y="448" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">two rows and two columns cross at four places, and</text>
+<text x="546" y="465" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">again at all four they are 16, 64, 256</text>
+<text x="546" y="506" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by calculation</text>
+<line x1="526" y1="518" x2="944" y2="518" stroke="#BEBEBE" stroke-width="1"/>
+<text x="526" y="536" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">four places, and again at all four 16, 64 and 256</text>
+<rect x="40" y="584" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="56" y="610" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">7</text>
+<text x="76" y="610" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">four and five come to their parities again together</text>
+<text x="76" y="627" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">at 20</text>
+<text x="76" y="668" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by calculation, step 310</text>
+<line x1="56" y1="680" x2="474" y2="680" stroke="#BEBEBE" stroke-width="1"/>
+<text x="56" y="698" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">four and five again together first at 20</text>
+<rect x="510" y="584" width="450" height="152" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="526" y="610" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#BEBEBE" text-anchor="start" font-weight="600">8</text>
+<text x="546" y="610" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">the round of 30 has eight living locations</text>
+<text x="546" y="668" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">by calculation</text>
+<line x1="526" y1="680" x2="944" y2="680" stroke="#BEBEBE" stroke-width="1"/>
+<text x="526" y="698" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">the round of 30, its living locations 1, 7, 11, 13, 17, 19,</text>
+<text x="526" y="712" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#595959" text-anchor="start" font-weight="normal">23, 29, 8 of them</text>
+<text x="40" y="758" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the drawing's sentences are the document's own and its records its check's own, twelve of twelve is</text>
+</svg>
