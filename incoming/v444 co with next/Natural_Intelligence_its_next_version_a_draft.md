@@ -273,6 +273,10 @@ A right spiral is moments' own sequencing, one way, right, each step orthogonal 
 
 **A moment is one resolving of a same-existing-society's selves together, opening with each self's prior and completing with its next.** With resolver each self opens with 1-now-existing. It opens with its prior with each sharing, 3-now-co-observing, and the parities it receives, 2-now-possibling. With 17-next-existing each self completes. It completes with its next prior, 8-now-same-existing, and the parities it next receives, 14-next-possibling. These are a next moment's 3 and 2. A self reaches now with its bi-couplings. Each self is resolving its own, free.
 
+A moment is one resolving of a same-existing-society's selves together, one now with a sharing, no size and no beat, each self's pacing its own, and each moment completing as a next opening.
+
+> The row *the module of a moment*, the one table, Natural Intelligence's next version: the module's sentence added at 2.3 after its first paragraph, step 50's sentence with *A momentary*, a suggesting; prior: none, the section's sentences as they are.
+
 **Each moment is three conditions together, each binary.** Each self of a same-existing-society is resolving with each moment: **exhaustiveness**. Each prior and now has one next: **determinacy**. Each next is a next moment's prior and now: **reachability**. Existing is these three together, inseparably, with each moment. A moment with some selves resolving and the remaining selves waiting is exclusivity, only a naming. Exclusivity is some selves as the whole universe and the remaining selves' moments waiting.
 
 **A now-universe of one moment is one changing, its selves resolving together.** A moment is with the universe's now-existing things, living and non-living, with their scales. Each thing beside it is only a naming. Each step adds a next. Each moment is its own, a new moment.
