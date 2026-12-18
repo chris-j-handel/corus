@@ -17,7 +17,7 @@ Exhibit THIRTY carries the logical relations, their priors, their conditions and
 
 | File or folder | What it is |
 |---|---|
-| `Co_Chaining_Logic_Registry_verifier_v371.py` | The verifier matching Exhibit THIRTY v371, its 384 checks, as the table above says it. |
+| `Co_Chaining_Logic_Registry_verifier_v371.py` | The verifier matching Exhibit THIRTY v371, its 384 checks; executed at main, 351 passed, none failed, 4 discrepancies reproduced at nye links and 29 skipped, each needing a living file by an older version's name. |
 | `THIRTY_Build_Sources_v371/ccl_core.md` | PART ONE, FOUNDATION, and PART TWO, THE RESOLVER AT ITS NAMES. |
 | `THIRTY_Build_Sources_v371/ccl_num.md` | PART THREE, NUMBERS. |
 | `THIRTY_Build_Sources_v371/ccl_math.md` | PART FOUR, MATHEMATICS. |
