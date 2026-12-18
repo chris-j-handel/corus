@@ -18,7 +18,7 @@
 | A better explaining suggested for each frame of the storyboard of The Prime and Other-than Numbers broken with its sentence, a row a frame, the prior sentence readable | the column of Exhibit THIRTY-TWO Natural Prime Numbering's next version | v439 co with now, v440 bi with now, v450 reader, v448 possibling, a frame apiece |
 | The 45th drawing broken with its own check, mended as a suggesting, executed | `incoming/v443 illustrating/` | laid; a second hand wanted |
 | The bare frames of the storyboard, a drawing each by code executed and checked | the module of the drawings waiting, Exhibit TWENTY-NINE Natural Illustrating's gathering file | v451 reader, v442 bi with next, a frame apiece; v449 co with next xxx, its two frames drawn |
-| The larger set of drawings tried, the nearest to a frame leading | the one table, the third step | v443 illustrating |
+| The larger set of drawings tried by the four, the nearest to a frame leading: 35 of 53 tried by v443 illustrating, xxx; 18 not yet tried, from 6.1's title drawing and sieve sheets, then 6.2 on; a row and a droplet a pass, the makers that write to the set executed with a copy | the one table, the third step, the column v443 illustrating | no session |
 | The receiving side for Exhibit THIRTY Co-Chaining Logic Registry and for Exhibit SEVENTEEN Natural Biology, mended: each droplet's older prior aiming back, and a droplet drawn in with no sentence named back as it was | their gathering files | v445 tri with now |
 | The receiving side for Exhibit SIXTEEN Natural Chemistry, its library | its gathering file | v447 possibling |
 | The receiving side for Exhibit EIGHTEEN Natural Physics, its library | its gathering file | no session |
