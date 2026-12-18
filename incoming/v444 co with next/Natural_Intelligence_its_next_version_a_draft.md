@@ -334,6 +334,10 @@ A geodesic is a surface's own dividing, each self's changing dividing its surfac
 
 **Corusing reaches a corus from a surface, and torusing reaches a surface from a corus**, a self's own corus with 4. Both are co-linear by linear parallelizing and parallel linearizing in turn. With right spiraling each step is orthogonal to its prior: **that is method's unrelationing**.
 
+A corus is a self's own with its 4, corusing reaching it from a surface through a small opening, a long way round, a self reaching its own side again, and torusing reaching a surface from it through a large opening, a tunnel.
+
+> The row *the module of a corus*, the one table, Natural Intelligence's next version: the module's sentence added at 3.2 after its paragraph of corusing and torusing, step 178's sentence with other words, a suggesting; prior: none, the section's sentences as they are.
+
 **Five dimensions are with resolver's names, three namings**. 1 social-parity now-existing and 2 other-parity now-existing are each self entering and its others' parities. They are 1-2, bi-momentarying, sharing both ways with 1-now-existing and 2-now-possibling, a bi-coupling. 3 self-parity now-existing and 4 self-discovery next-existing are 3-4, co-intelligencing, discovering. They are a prior resolving with what surfaces and a next prior forming. 5 social-parity next-existing is 5, co-competencing, bi-co-momentarying with bi-couplings across. It is arising in each self with its other. All five are bi-moral within. All five are invisible with each place as an existing thing. A self is observing them only as co-competencing, prior-existing from this living.
 
 ## 3.3 A method, a non-living existing thing
