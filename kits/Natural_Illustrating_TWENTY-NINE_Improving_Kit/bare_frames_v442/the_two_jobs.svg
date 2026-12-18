@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<rect x="0" y="0" width="1000" height="640" fill="#FFFFFF"/>
+<defs><marker id="h2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#262626"/></marker></defs>
+<text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#262626" text-anchor="start" font-weight="600">The two jobs, betweening and alonging</text>
+<text x="40" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="start" font-weight="normal">an even betweens the odds either side, an odd alongs the evens, and no number does both</text>
+<line x1="166.66666666666669" y1="164" x2="851.3333333333334" y2="164" stroke="#262626" stroke-width="2" marker-end="url(#h2)"/>
+<line x1="166.66666666666669" y1="164" x2="166.66666666666669" y2="198" stroke="#595959" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="300.0" y1="164" x2="300.0" y2="198" stroke="#595959" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="433.33333333333337" y1="164" x2="433.33333333333337" y2="198" stroke="#595959" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="566.6666666666667" y1="164" x2="566.6666666666667" y2="198" stroke="#595959" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="700.0" y1="164" x2="700.0" y2="198" stroke="#595959" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="833.3333333333334" y1="164" x2="833.3333333333334" y2="198" stroke="#595959" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="166.66666666666669" y="152" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">the odds alonging the evens</text>
+<line x1="70.0" y1="210" x2="930.0" y2="210" stroke="#BEBEBE" stroke-width="1.5"/>
+<circle cx="100.0" cy="210" r="7" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="100.0" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">0</text>
+<circle cx="166.66666666666669" cy="210" r="6" fill="#262626"/>
+<text x="166.66666666666669" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">1</text>
+<circle cx="233.33333333333334" cy="210" r="7" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="233.33333333333334" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">2</text>
+<circle cx="300.0" cy="210" r="6" fill="#262626"/>
+<text x="300.0" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3</text>
+<circle cx="366.6666666666667" cy="210" r="7" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="366.6666666666667" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">4</text>
+<circle cx="433.33333333333337" cy="210" r="6" fill="#262626"/>
+<text x="433.33333333333337" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">5</text>
+<circle cx="500.0" cy="210" r="7" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="500.0" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">6</text>
+<circle cx="566.6666666666667" cy="210" r="6" fill="#262626"/>
+<text x="566.6666666666667" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">7</text>
+<circle cx="633.3333333333334" cy="210" r="7" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="633.3333333333334" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">8</text>
+<circle cx="700.0" cy="210" r="6" fill="#262626"/>
+<text x="700.0" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">9</text>
+<circle cx="766.6666666666667" cy="210" r="7" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="766.6666666666667" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">10</text>
+<circle cx="833.3333333333334" cy="210" r="6" fill="#262626"/>
+<text x="833.3333333333334" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">11</text>
+<circle cx="900.0" cy="210" r="7" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="900.0" y="238" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">12</text>
+<path d="M166.66666666666669 254 Q233.33333333333334 296 300.0 254" fill="none" stroke="#262626" stroke-width="1.6"/>
+<path d="M300.0 254 Q366.6666666666667 296 433.33333333333337 254" fill="none" stroke="#262626" stroke-width="1.6"/>
+<path d="M433.33333333333337 254 Q500.0 296 566.6666666666667 254" fill="none" stroke="#262626" stroke-width="1.6"/>
+<path d="M566.6666666666667 254 Q633.3333333333334 296 700.0 254" fill="none" stroke="#262626" stroke-width="1.6"/>
+<path d="M700.0 254 Q766.6666666666667 296 833.3333333333334 254" fill="none" stroke="#262626" stroke-width="1.6"/>
+<text x="100.0" y="320" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">an even betweening the odds either side, one arc apiece</text>
+<text x="100.0" y="340" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">the two jobs bothbothing one another along the numbers, each number with one of them</text>
+<text x="40" y="404" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="600">the evens 0 to 8 at their parities</text>
+<rect x="40" y="420" width="168" height="76" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="54" y="450" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#262626" text-anchor="start" font-weight="600">0</text>
+<text x="54" y="474" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">no-parity</text>
+<rect x="224" y="420" width="168" height="76" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="238" y="450" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#262626" text-anchor="start" font-weight="600">2</text>
+<text x="238" y="474" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">all-parity</text>
+<rect x="408" y="420" width="168" height="76" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="422" y="450" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#262626" text-anchor="start" font-weight="600">4</text>
+<text x="422" y="474" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">same-parity</text>
+<rect x="592" y="420" width="168" height="76" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="606" y="450" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#262626" text-anchor="start" font-weight="600">6</text>
+<text x="606" y="474" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">bothbothing</text>
+<text x="606" y="490" font-family="Inter, Helvetica, Arial, sans-serif" font-size="9" fill="#595959" text-anchor="start" font-weight="normal">other-than-all-and-same-parity</text>
+<rect x="776" y="420" width="168" height="76" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="790" y="450" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#262626" text-anchor="start" font-weight="600">8</text>
+<text x="790" y="474" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">all-and-same-parity</text>
+<text x="40" y="548" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="600">all-parity, one name at three numbers, a naming open and no deciding in this drawing</text>
+<rect x="40" y="562" width="268" height="46" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="54" y="584" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#262626" text-anchor="start" font-weight="600">2</text>
+<text x="54" y="602" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the evens at 3.4</text>
+<rect x="340" y="562" width="268" height="46" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="354" y="584" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#262626" text-anchor="start" font-weight="600">0 1</text>
+<text x="354" y="602" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the two wires at 3.1</text>
+<rect x="640" y="562" width="268" height="46" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="654" y="584" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#262626" text-anchor="start" font-weight="600">0 and 3</text>
+<text x="654" y="602" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the 35th drawing</text>
+<text x="40" y="630" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the drawing's numbers are its check's own, thirteen of thirteen is</text>
+</svg>
