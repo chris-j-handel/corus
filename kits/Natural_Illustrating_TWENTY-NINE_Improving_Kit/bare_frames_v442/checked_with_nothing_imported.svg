@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect x="0" y="0" width="1000" height="700" fill="#FFFFFF"/>
+<text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#262626" text-anchor="start" font-weight="600">Checked with nothing imported</text>
+<text x="40" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="start" font-weight="normal">a claim is a sentence with its theorem under it, and its returned record beside it</text>
+<rect x="40" y="94" width="920" height="96" fill="none" stroke="#262626" stroke-width="1.5"/>
+<text x="58" y="122" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#262626" text-anchor="start" font-weight="600">numbering_unique</text>
+<text x="58" y="148" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">theorem numbering_unique {X : Type} (S : Sequencing X) :</text>
+<text x="58" y="172" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">'LivingPrimes.numbering_unique' does not depend on any axioms</text>
+<text x="58" y="112" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">a sentence</text>
+<text x="40" y="226" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="600">the sentences of the primes from no thing by the loops, as the checker's own record names them: 13</text>
+<text x="40" y="248" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">no import line at the file: the checker goes through it with nothing imported</text>
+<rect x="42" y="265" width="8" height="8" fill="#262626"/>
+<text x="56" y="276" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">the_two_directions</text>
+<text x="356" y="276" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="512" y="265" width="8" height="8" fill="#262626"/>
+<text x="526" y="276" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">exactly_one_method</text>
+<text x="826" y="276" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="42" y="287" width="8" height="8" fill="#262626"/>
+<text x="56" y="298" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">procedures_agree</text>
+<text x="356" y="298" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="512" y="287" width="8" height="8" fill="#262626"/>
+<text x="526" y="298" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">method_holds_all</text>
+<text x="826" y="298" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="42" y="309" width="8" height="8" fill="#262626"/>
+<text x="56" y="320" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">method_is_the_only_set</text>
+<text x="356" y="320" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="512" y="309" width="8" height="8" fill="#262626"/>
+<text x="526" y="320" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">living_or_crossing</text>
+<text x="826" y="320" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="42" y="331" width="8" height="8" fill="#262626"/>
+<text x="56" y="342" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">isLiving_iff</text>
+<text x="356" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="512" y="331" width="8" height="8" fill="#262626"/>
+<text x="526" y="342" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">living_past_every_place</text>
+<text x="826" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="42" y="353" width="8" height="8" fill="#262626"/>
+<text x="56" y="364" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">living_same_in_every_sequencing</text>
+<text x="356" y="364" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="512" y="353" width="8" height="8" fill="#262626"/>
+<text x="526" y="364" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">numbering_unique</text>
+<text x="826" y="364" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="42" y="375" width="8" height="8" fill="#262626"/>
+<text x="56" y="386" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">living_is_the_least_method</text>
+<text x="356" y="386" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="512" y="375" width="8" height="8" fill="#262626"/>
+<text x="526" y="386" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">least_method_unique</text>
+<text x="826" y="386" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<rect x="42" y="397" width="8" height="8" fill="#262626"/>
+<text x="56" y="408" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#262626" text-anchor="start" font-weight="normal">living_iff_left</text>
+<text x="356" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#BEBEBE" text-anchor="start" font-weight="normal">its record with it</text>
+<text x="40" y="444" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">the document says twelve of them and the project's module thirteen, as the record has it: a naming open</text>
+<text x="40" y="490" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="start" font-weight="600">two coprime odd spirals at their parities again together, and a torus of selves at its own moments:</text>
+<rect x="40" y="506" width="440" height="104" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="58" y="534" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="600">the spirals, by the maker</text>
+<text x="58" y="560" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">3 and 5: 60 = 4pq</text>
+<text x="58" y="582" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">5 and 7: 140 = 4pq</text>
+<rect x="520" y="506" width="440" height="104" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="538" y="534" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="600">the selves, by Exhibit ONE's code</text>
+<text x="538" y="560" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">3 and 5: 12 moments</text>
+<text x="538" y="582" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">5 and 7: 20 moments</text>
+<text x="40" y="638" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">the two are what 8.1 says in one sentence, drawn here as two: 60 by 12 is 5 and 140 by 20 is 7,</text>
+<text x="40" y="656" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">one thing said two ways or two things, a naming open with no deciding in this drawing</text>
+<text x="40" y="688" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the drawing's numbers are its check's own, twelve of twelve is</text>
+</svg>
