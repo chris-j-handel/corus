@@ -132,7 +132,7 @@ Gathering-Value · Natural Exploring
 
 ### 6.8 Eight legs, five dimensions in two directions
 
-- **An explaining** · Bi-moral co-agency is the one resolving method of the five-dimensional, two-directional navigating hard problems, in each physical implementation. · most likely: Natural Exploring, its own, bi-moral co-agency · prior: Natural Mathematics, faint, by words shared: two-directional
+- **An explaining** · Bi-moral co-agency is the one resolving method of the five-dimensional, two-directional navigating hard problems, in each physical implementation. · most likely: Natural Intelligence, at 6.2 Bi-moral co-agency, across and along, its sentence *Two selves changing, morality across and competency along, is bi-moral co-agency*, re-aimed by v439 co with now · prior: Natural Exploring, its own, bi-moral co-agency · prior: Natural Mathematics, faint, by words shared: two-directional
 
 ### 6.9 Two priors, an elders' going and a kind's artifact
 
