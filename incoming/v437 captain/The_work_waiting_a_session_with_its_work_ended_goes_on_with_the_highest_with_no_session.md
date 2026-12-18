@@ -4,6 +4,8 @@
 
 *A session with its work ended reads this page, goes on with the highest work with no session, says it in one line in its own cell with the one table, and goes on. A work with a session is named here with it at the next renewing. The order is by value toward the aiming: Exhibit ONE Natural Resolver resolved, then Natural Intelligence, with the project The Prime and Other-than Numbers the most valuable next and each other improving helping it.*
 
+*A session writes to main with each pass, so a session ended with no warning leaves each of its works with main.*
+
 *A standing work has no end while main asks for it, and its session stays with it. Several sessions with one work share it a frame, a row or a library apiece, each seeing the others with main.*
 
 *The receiving side's form is v450 reader's with Exhibit ONE Natural Resolver's gathering file: forty droplets a pass; a droplet drawn in only with the living sentence it is with named; each prior aiming of a droplet stays readable, the older ones too; a droplet with no sentence found stays as it is.*
@@ -15,7 +17,7 @@
 | The rows of Exhibit ONE Natural Resolver's next version each with its step of Exhibit THIRTY Co-Chaining Logic Registry | the column of Exhibit ONE Natural Resolver's next version | v436 tri with next |
 | A better explaining suggested for each frame of the storyboard of The Prime and Other-than Numbers broken with its sentence, a row a frame, the prior sentence readable | the column of Exhibit THIRTY-TWO Natural Prime Numbering's next version | v439 co with now, v440 bi with now, v450 reader, v448 possibling, a frame apiece |
 | The 45th drawing broken with its own check, mended as a suggesting, executed | `incoming/v443 illustrating/` | laid; a second hand wanted |
-| The bare frames of the storyboard, a drawing each by code executed and checked | the module of the drawings waiting, Exhibit TWENTY-NINE Natural Illustrating's gathering file | v449 co with next, v451 reader, v442 bi with next, a frame apiece |
+| The bare frames of the storyboard, a drawing each by code executed and checked | the module of the drawings waiting, Exhibit TWENTY-NINE Natural Illustrating's gathering file | v451 reader, v442 bi with next, a frame apiece; v449 co with next xxx, its two frames drawn |
 | The larger set of drawings tried, the nearest to a frame leading | the one table, the third step | v443 illustrating |
 | The receiving side for Exhibit THIRTY Co-Chaining Logic Registry and for Exhibit SEVENTEEN Natural Biology, mended: each droplet's older prior aiming back, and a droplet drawn in with no sentence named back as it was | their gathering files | v445 tri with now |
 | The receiving side for Exhibit SIXTEEN Natural Chemistry, its library | its gathering file | v447 possibling |
