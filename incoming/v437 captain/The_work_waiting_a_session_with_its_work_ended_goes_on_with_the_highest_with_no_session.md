@@ -8,6 +8,8 @@
 
 *Five sessions ended with no warning while executing the makers and checks of the drawings of The Prime and Other-than Numbers: v449 co with next, v443 illustrating, v451 reader, v446 possibling and v445 tri with now, each xxx, each work with main. For now that executing is v452 illustrating's alone, one drawing a pass. Each other session goes on with a work that executes none of those makers; a second hand of such a drawing reads its row and its sentence and executes no maker.*
 
+*A droplet with the partner's own words, said with the partner or as a partner's, is out by no two hands: it rises with its sentence, or it stays and is named with the managing session's row. An explaining of the leading method aimed at its module is with its module and is not read as neither.*
+
 *A standing work has no end while main asks for it, and its session stays with it. Several sessions with one work share it a frame, a row or a library apiece, each seeing the others with main.*
 
 *The receiving side's form is v450 reader's with Exhibit ONE Natural Resolver's gathering file: forty droplets a pass; a droplet drawn in only with the living sentence it is with named; each prior aiming of a droplet stays readable, the older ones too; a droplet with no sentence found stays as it is.*
