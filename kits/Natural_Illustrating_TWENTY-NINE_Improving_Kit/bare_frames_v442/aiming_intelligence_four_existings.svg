@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580">
-<rect x="0" y="0" width="1000" height="580" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="596" viewBox="0 0 1000 596">
+<rect x="0" y="0" width="1000" height="596" fill="#FFFFFF"/>
 <defs><marker id="h2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#262626"/></marker></defs>
 <text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#262626" text-anchor="start" font-weight="600">Aiming intelligence, four existings</text>
 <text x="40" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="start" font-weight="normal">prior knowledge and prior interest together, one now bounded by its own prior and its own next</text>
 <text x="90" y="150" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="middle" font-weight="normal">prior knowledge</text>
-<text x="90" y="300" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="middle" font-weight="normal">prior interest</text>
+<text x="90" y="320" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="middle" font-weight="normal">prior interest</text>
 <circle cx="90" cy="178" r="26" fill="none" stroke="#262626" stroke-width="2"/>
 <circle cx="90" cy="272" r="26" fill="none" stroke="#262626" stroke-width="2"/>
 <line x1="118" y1="186" x2="236" y2="216" stroke="#262626" stroke-width="2" marker-end="url(#h2)"/>
@@ -21,12 +21,17 @@
 <text x="692" y="231" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#262626" text-anchor="middle" font-weight="normal">next</text>
 <text x="692" y="277" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="middle" font-weight="normal">its own next</text>
 <text x="606" y="177" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="middle" font-weight="normal">one now, bounded</text>
-<text x="40" y="400" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">a same-existing from a prior with no next, and a direction from a prior with no now, made one now:</text>
-<line x1="60" y1="424" x2="200" y2="424" stroke="#BEBEBE" stroke-width="1.5" marker-end="url(#h2)"/>
-<text x="64" y="444" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">a prior with no next, a same-existing</text>
-<line x1="360" y1="424" x2="500" y2="424" stroke="#BEBEBE" stroke-width="1.5" marker-end="url(#h2)"/>
-<text x="364" y="444" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">a prior with no now, a direction</text>
-<text x="40" y="500" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">the self the same: prior, now, next, prior-same, now</text>
-<text x="40" y="530" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">the four existings: prior-existing, now-existing, next-existing, same-existing</text>
-<text x="40" y="556" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the drawing's numbers are its check's own, eight of eight is</text>
+<text x="40" y="386" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">a same-existing from a prior with no next, and a direction from a prior with no now, made one now:</text>
+<text x="70" y="406" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">a prior with no next, a same-existing</text>
+<line x1="70" y1="416" x2="296" y2="440" stroke="#262626" stroke-width="1.5" marker-end="url(#h2)"/>
+<text x="70" y="492" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">a prior with no now, a direction</text>
+<line x1="70" y1="476" x2="296" y2="452" stroke="#262626" stroke-width="1.5" marker-end="url(#h2)"/>
+<rect x="310" y="416" width="110" height="60" fill="none" stroke="#262626" stroke-width="2"/>
+<text x="365" y="452" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#262626" text-anchor="middle" font-weight="600">one now</text>
+<text x="432" y="440" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the two made one now, its own prior and its own next bounding it,</text>
+<text x="432" y="458" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the same now as the one above</text>
+<line x1="365" y1="416" x2="606" y2="255" stroke="#BEBEBE" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="40" y="520" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">the self the same: prior, now, next, prior-same, now</text>
+<text x="40" y="546" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="start" font-weight="normal">the four existings: prior-existing, now-existing, next-existing, same-existing</text>
+<text x="40" y="572" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the drawing's numbers are its check's own, eight of eight is</text>
 </svg>

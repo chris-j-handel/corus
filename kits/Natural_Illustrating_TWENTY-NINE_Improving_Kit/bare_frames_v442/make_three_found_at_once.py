@@ -24,7 +24,7 @@ def words(x, y, s, size=13, anchor="start", fill=INK, weight="normal"):
 words(40, 46, "Three found at once, none ahead", 17, weight="600")
 words(40, 70, "no intelligence, all intelligence, and a self in the between of the two", 13, fill=SOFT)
 # the three at one height: found together, none ahead
-places = [(200, 250, "0", "no intelligence"), (490, 250, "all", "all intelligence"), (780, 250, "me", "a self in the between")]
+places = [(200, 250, "0", "no intelligence"), (490, 250, "me", "a self in the between of the two"), (780, 250, "all", "all intelligence")]
 for x, y, mark, name in places:
     p.append(f'<circle cx="{x}" cy="{y}" r="58" fill="none" stroke="{INK}" stroke-width="2"/>')
     words(x, y + 9, mark, 24, anchor="middle")
@@ -33,12 +33,12 @@ p.append(f'<line x1="140" y1="168" x2="840" y2="168" stroke="{FAINT}" stroke-wid
 words(490, 156, "one moment, the three together and none ahead", 12, anchor="middle", fill=SOFT)
 # all-parity with observing only, by the table's own names
 ap = all_parity_names(root)
-words(490, 372, "all-parity is at " + " and ".join(str(n) for n, _ in ap) + ", with observing only", 12, anchor="middle", fill=SOFT)
+words(690, 372, "all-parity is at " + " and ".join(str(n) for n, _ in ap) + ", with observing only", 12, anchor="middle", fill=SOFT)
 for i, (n, c) in enumerate(ap):
-    words(420 + i * 140, 398, f"{n}-{c}", 12, anchor="middle")
+    words(620 + i * 140, 398, f"{n}-{c}", 12, anchor="middle")
 # a self's universal set, and the universe named from the between
-p.append(f'<rect x="700" y="188" width="160" height="124" fill="none" stroke="{FAINT}" stroke-width="1.5"/>')
-words(780, 330, "a self's universal set", 11, anchor="middle", fill=SOFT)
+p.append(f'<rect x="410" y="188" width="160" height="124" fill="none" stroke="{FAINT}" stroke-width="1.5"/>')
+words(490, 182, "a self's universal set", 11, anchor="middle", fill=SOFT)
 p.append(f'<path d="M258 250 L432 250" stroke="{FAINT}" stroke-width="1.5"/>')
 p.append(f'<path d="M548 250 L722 250" stroke="{FAINT}" stroke-width="1.5"/>')
 words(40, 470, "the universe, a set named from the between the three make:", 12, fill=SOFT)
