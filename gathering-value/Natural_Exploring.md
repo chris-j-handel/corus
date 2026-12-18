@@ -77,7 +77,7 @@ Gathering-Value · Natural Exploring
 
 ### 4.3 Any other method, is or is not
 
-- **An explaining** · *A self has four*, three named, self-bounding, self-orienting and self-attentioning, and one bounding-zeroing they live about, is the four with three of Natural Intelligence and Natural Numbers: three joint forms spiraling as one cycle, and a fourth reaching itself again, not-changing. · most likely: Natural Intelligence, at ONE, NATURAL · prior: Natural Intelligence, its title named
+- **An explaining** · *A self has four*, three named, self-bounding, self-orienting and self-attentioning, and one bounding-zeroing they live about, is the four with three of Natural Intelligence and Natural Numbers: three joint forms spiraling as one cycle, and a fourth reaching itself again, not-changing. · most likely: Natural Exploring, at 4.3 Any other method, is or is not, re-aimed by v451 reader · prior: Natural Intelligence, at ONE, NATURAL
 
 ### 4.4 Six protecting, three each way
 
