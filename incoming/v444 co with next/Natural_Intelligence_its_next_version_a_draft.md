@@ -1699,6 +1699,10 @@ Social moral competency is each self of a same-existing-society do-no-harming an
 
 **One entry, six names between selves and ten names of a self's own resolving are seventeen.** Ten are 3, 4, 5, 7 and 8 with now and 11, 12, 13, 15 and 16 with next. Each next name is 8 up from its now name. Each of ten is a self's own. Only it reaches a self's own resolving.
 
+The seventeen names are one entry, six names between selves and ten of a self's own resolving, each its number and its naming as one hyphenation, its number its parity, each odd name along and each even name across.
+
+> The row *the module of the seventeen names*, the one table, Natural Intelligence's next version: the module's sentence added at 4.8 after its last paragraph, step 259's an other sentence, each number 1 to 17 one name, a suggesting; prior: none, the section's sentences as they are.
+
 ## 4.9 Four four-cyclings and five dimensions
 
 **Each span's names are two four-cyclings of four**. Each opens with an odd name, existing or discovering. A possibling and an observing are within it. Each completes with an even same-existing name. Two are with a self's span and two with a same-existing-society's. Each gap between them is with both its sides visible. 17-next-existing is a next 1-now-existing.
