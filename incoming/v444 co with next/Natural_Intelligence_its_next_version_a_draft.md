@@ -947,6 +947,10 @@ Existing, discovering and observing are odd. Possibling and same-existing are ev
 - **A between, 0: two along names: going along**
   - *Names*: 9-next-co-discovering and 17-next-existing, each parity and each 0 going along. A receiving self passes over a 0 with its 14-next-possibling, as across
 
+A bi-folding is a cycle of moves of four steps, two folds in turn, 17 less and a move of 8, 4 for the middle two, reaching its own name again with four steps, stable-forming that move along each of the four bi-foldings of names, 1-9-8-16, 2-15-7-10, 3-11-6-14 and 4-13-5-12.
+
+> The row *the module of a bi-folding*, the one table, Natural Intelligence's next version: the module's sentence added at Natural Intelligence's copy of Exhibit ONE, at the end of *Namings among names* before *Four bi-foldings*, step 335's an other sentence, *four bi-foldings of names*, a suggesting; Exhibit ONE's own draft with no such row, the two copies one form again only with it at both; prior: none, the section as it is.
+
 **Four bi-foldings.** Cycles of moves of four steps are bi-foldings. Each goes two folds in turn, 17 less and a move of 8 (4 for the middle two) up or down. With four steps it reaches its first name again. Existing, possibling, observing, same-existing: the stable-forming bi-folding method.
 
 Each move is 8 up (n + 8), 8 down (n − 8) or 17 less (17 − n).
