@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect x="0" y="0" width="1000" height="560" fill="#FFFFFF"/>
+<defs><marker id="h2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#262626"/></marker></defs>
+<text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#262626" text-anchor="start" font-weight="600">Both from two</text>
+<text x="40" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="start" font-weight="normal">neither a prime nor an other-than is existing without the other, and at 2 both open together</text>
+<text x="40" y="249" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">a prime</text>
+<text x="40" y="361" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">an other-than</text>
+<rect x="86.0" y="274" width="91.88888888888889" height="52" fill="none" stroke="#BEBEBE" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="86.0" y="400" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">no location of the two:</text>
+<text x="86.0" y="416" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the 0 no thing, the 1 a direction</text>
+<line x1="64.0" y1="300" x2="934.0" y2="300" stroke="#BEBEBE" stroke-width="1.5"/>
+<text x="110.0" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="middle" font-weight="normal">0</text>
+<text x="153.88888888888889" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="middle" font-weight="normal">1</text>
+<text x="197.77777777777777" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">2</text>
+<line x1="197.77777777777777" y1="286" x2="197.77777777777777" y2="256" stroke="#BEBEBE" stroke-width="1.2"/>
+<circle cx="197.77777777777777" cy="244" r="9" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="241.66666666666666" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">3</text>
+<line x1="241.66666666666666" y1="286" x2="241.66666666666666" y2="256" stroke="#BEBEBE" stroke-width="1.2"/>
+<circle cx="241.66666666666666" cy="244" r="9" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="285.55555555555554" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">4</text>
+<line x1="285.55555555555554" y1="314" x2="285.55555555555554" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="277.55555555555554" y="348" width="16" height="16" fill="#262626"/>
+<text x="329.44444444444446" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">5</text>
+<line x1="329.44444444444446" y1="286" x2="329.44444444444446" y2="256" stroke="#BEBEBE" stroke-width="1.2"/>
+<circle cx="329.44444444444446" cy="244" r="9" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="373.3333333333333" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">6</text>
+<line x1="373.3333333333333" y1="314" x2="373.3333333333333" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="365.3333333333333" y="348" width="16" height="16" fill="#262626"/>
+<text x="417.2222222222222" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">7</text>
+<line x1="417.2222222222222" y1="286" x2="417.2222222222222" y2="256" stroke="#BEBEBE" stroke-width="1.2"/>
+<circle cx="417.2222222222222" cy="244" r="9" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="461.1111111111111" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">8</text>
+<line x1="461.1111111111111" y1="314" x2="461.1111111111111" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="453.1111111111111" y="348" width="16" height="16" fill="#262626"/>
+<text x="505.0" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">9</text>
+<line x1="505.0" y1="314" x2="505.0" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="497.0" y="348" width="16" height="16" fill="#262626"/>
+<text x="548.8888888888889" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">10</text>
+<line x1="548.8888888888889" y1="314" x2="548.8888888888889" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="540.8888888888889" y="348" width="16" height="16" fill="#262626"/>
+<text x="592.7777777777777" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">11</text>
+<line x1="592.7777777777777" y1="286" x2="592.7777777777777" y2="256" stroke="#BEBEBE" stroke-width="1.2"/>
+<circle cx="592.7777777777777" cy="244" r="9" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="636.6666666666666" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">12</text>
+<line x1="636.6666666666666" y1="314" x2="636.6666666666666" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="628.6666666666666" y="348" width="16" height="16" fill="#262626"/>
+<text x="680.5555555555555" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">13</text>
+<line x1="680.5555555555555" y1="286" x2="680.5555555555555" y2="256" stroke="#BEBEBE" stroke-width="1.2"/>
+<circle cx="680.5555555555555" cy="244" r="9" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="724.4444444444443" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">14</text>
+<line x1="724.4444444444443" y1="314" x2="724.4444444444443" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="716.4444444444443" y="348" width="16" height="16" fill="#262626"/>
+<text x="768.3333333333333" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">15</text>
+<line x1="768.3333333333333" y1="314" x2="768.3333333333333" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="760.3333333333333" y="348" width="16" height="16" fill="#262626"/>
+<text x="812.2222222222222" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">16</text>
+<line x1="812.2222222222222" y1="314" x2="812.2222222222222" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="804.2222222222222" y="348" width="16" height="16" fill="#262626"/>
+<text x="856.1111111111111" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">17</text>
+<line x1="856.1111111111111" y1="286" x2="856.1111111111111" y2="256" stroke="#BEBEBE" stroke-width="1.2"/>
+<circle cx="856.1111111111111" cy="244" r="9" fill="#FFFFFF" stroke="#262626" stroke-width="2"/>
+<text x="900.0" y="305" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">18</text>
+<line x1="900.0" y1="314" x2="900.0" y2="346" stroke="#BEBEBE" stroke-width="1.2"/>
+<rect x="892.0" y="348" width="16" height="16" fill="#262626"/>
+<line x1="197.77777777777777" y1="198" x2="197.77777777777777" y2="380" stroke="#595959" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="209.77777777777777" y="194" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">at 2 the alternation is, and both open together</text>
+<text x="211.77777777777777" y="222" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the first prime</text>
+<text x="277.55555555555554" y="388" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the first other-than, 2's own arriving</text>
+<circle cx="812.2222222222222" cy="442" r="11" fill="none" stroke="#262626" stroke-width="2"/>
+<line x1="806.2222222222222" y1="433" x2="768.3333333333333" y2="372" stroke="#262626" stroke-width="1.5" marker-end="url(#h2)"/>
+<line x1="818.2222222222222" y1="433" x2="856.1111111111111" y2="262" stroke="#262626" stroke-width="1.5" marker-end="url(#h2)"/>
+<text x="40" y="446" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">one observing names 17 a prime, no loop arriving at it, and 15 an other-than, the loop of 3 arriving at it, in one act</text>
+<text x="40" y="524" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal">the drawing's numbers are its check's own, thirteen of thirteen is</text>
+</svg>
