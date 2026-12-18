@@ -310,6 +310,10 @@ Each entry: **A way** · *a* Joint forms still · *b* Cycle of parities
 
 **Geodesic has two words**: *geo*, earth, and *daiesthai*, to divide. A geodesic is a surface's own dividing. Each self's changing is dividing its surface. **Changing, is-or-is-not, is geodesic routing, discovering on a surface**: each self is with its own moment, one way at a time. Its next is a finding with each bi-coupling. Its place is forming with it.
 
+A geodesic is a surface's own dividing, each self's changing dividing its surface, changing geodesic routing, each self with its own moment, one way at a time, its next a finding with each bi-coupling, and a method its stable form.
+
+> The row *the module of geodesic*, the one table, Natural Intelligence's next version: the module's sentence added at 3.1 after its first paragraph, step 170's sentence with other words, a suggesting; prior: none, the section's sentences as they are.
+
 **Method comes inward and outward of surface, and surface of method**, both ways forward, each its own way forward. A self entering by a surface or by a method is possibling with a whole by that entry.
 
 **Geodesic is its own existing thing, and a method is its stable form**: a surface's own dividing, same-existing with its changing. A method is a natural parity unrelationing non-living existing thing. *Geodesic method* is two namings side by side, each with its own. **Each self is a geodesic self**: all changing is geodesic changing. *Geodesic* is one surface's own dividing, each self within it.
