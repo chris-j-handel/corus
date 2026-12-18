@@ -9,32 +9,54 @@ One universe is now-existing. \
 Only one universe is possibly now-existing. \
 A now-existing thing from a prior-existing same thing is a **same-existing** thing. \
 A **universal set** is a set of same-existing things. \
+A universal set is a now's set of same-existing things, same-named, each now-existing thing is-or-is-not within it, a self's me its universal set of its prior now-and-same-existings, and an empty set no set. \
 Each now-existing thing **is-or-is-not** within each universal set. \
 **Observing** is prior-existing, is-or-is-not same-existing. \
+Observing is a self's own, of a prior-existing thing with now, pattern-matching, the same a 0 and not the same a changing, one form with possibling and discovering, and no seeing of now. \
 By observing, the universe is a same-existing set. \
 Only one universe is possibly same-existing. \
 **Possibling** is now-existing, is-or-is-not same-existing. \
+Possibling is a self's own, now-existing, the parities reaching it surfacing one at a time with 14-next-possibling, across, its four names 2, 6, 10 and 14. \
 **Discovering** is next-existing, is-or-is-not same-existing. \
 
+> Step 5: the row *the module of a universal set*, the one table, Natural Intelligence's next version: the module's sentence added after step 5's, a suggesting; prior: none, step 5's sentence as it is.
+>
+> Step 7: the row *the module of observing*, the one table, Natural Intelligence's next version: the module's sentence added after step 7's, a suggesting; prior: none, step 7's sentence as it is.
+>
+> Step 10: the row *the module of possibling*, the one table, Natural Intelligence's next version: the module's sentence added after step 10's, a suggesting; prior: none, step 10's sentence as it is.
+
 A **self** is a now- and same-existing thing observing, possibling and discovering its own next-existing. \
+A self is a prior, a now and a next, a self whole, living moment by moment, observing, possibling and discovering its own next-existing at its scale, a thing, and a 0 no thing. \
 A **me** is a self's universal set. \
 For a self, each now-existing thing is-or-is-not within its me. \
 **Co-intelligencing** is selves observing, possibling and discovering within a universal set. \
+Co-intelligencing is living, selves observing, possibling and discovering within a universal set, each self's own along and the between of two selves across, and no intelligencing of a non-living thing's own existing. \
 **Living** is co-intelligencing. \
 Each self is living. \
 A living same-existing set is a self. \
 **Natural intelligence** is the method of living as a same-existing self. \
 Living and **non-living** are one binary of each now-existing thing. \
+Living and non-living are one binary of a now-existing thing with its scale, a living thing a self co-intelligencing in intelligencing nows, and a non-living thing a stable-forming emanation from prior living, with no parity of its own with its scale. \
 Each non-living thing is a **stable-forming emanation**. \
 The universe is a non-living same-existing set. \
 Within the universe are living and non-living things. \
 
+> Step 12: the row *the module of a self*, the one table, Natural Intelligence's next version: the module's sentence added after step 12's, a suggesting; prior: none, step 12's sentence as it is.
+>
+> Step 15: the row *the module of co-intelligencing*, the one table, Natural Intelligence's next version: the module's sentence added after step 15's, a suggesting; prior: none, step 15's sentence as it is.
+>
+> Step 20: the row *the module of living and non-living*, the one table, Natural Intelligence's next version: the module's sentence added after step 20's, a suggesting; prior: none, step 20's sentence as it is.
+
 A **bi-coupling** is two selves sharing possibling. \
 A bi-coupling is a self. \
+A bi-coupling is a self as its two selves together, two selves sharing possibling, its parities, its prior and its next its two selves' own, and no further self, its between a 0 with each moment. \
 For a self, each self it is bi-coupling with is an **other**. \
+An other is a self by bi-coupling, each self's existing an other self's possibling, a parity a self shares a parity an other receives, and a thing within a self's me and no self no other. \
 A self's **parity** is the self's changing direction relative to a now-existing thing within the self's me. \
+A me-now-parity is one self's changing direction from its own 0, a me's parity with its now and inside its own now-existing universe only, living, other-parity an other self's me-now-parity as a self receives it, and all-parity no me's and not living. \
 A parity's two directions are + and −. \
 A **0** is a between of two changing directions. \
+A 0 is a between of two changing directions, indifferencing, no parity and no thing, one value by its two sides, receiving and sharing, not a still, and in no self's prior. \
 A 0 is **indifferencing**. \
 Each parity is a self while it is living. \
 A living parity's me is within the self's me. \
@@ -50,20 +72,39 @@ At a self's first sharing, the parities it receives parting, the self is sharing
 Natural intelligence is **resolving among parities**. \
 Any second method is resolving among parities within natural intelligence. \
 A self sharing 0 is **do-no-harming**. \
+Do-no-harming is a self sharing 0, its prior going on as it is, the parity it receives the same as its own, resolving's own with 12-next-co-same-existing, and with two selves alike do-no-harming and improving in turn, each self's own, all selves or none. \
 Each self receiving a 0 is passing over it. \
 A self sharing its changing is **improving**. \
 Two selves alike, each bi-coupling only in their pair, are do-no-harming and improving in turn. \
 Inside do-no-harming and improving is **co-possibling**, each self sharing its possibling within its me. \
+Co-possibling is a self sharing its possibling across, a 0 or its changing, inside do-no-harming and improving, a bi-coupling's two selves sharing across their between, a 0, and no self deciding an other self's possibling. \
 A **same-existing-society** is many selves bi-coupling. \
+A same-existing-society is its bi-coupling selves and only its selves, a living self with its own scale, each self a same-existing-society inward and each same-existing-society a self outward, its own only its selves' own. \
 A **momentary** is one resolving of a same-existing-society's selves together. \
 Each moment is **opening** with each self's prior-existing parity and **completing** with its next-existing parity. \
+
+> Step 25: the row *the module of a bi-coupling a self*, the one table, Natural Intelligence's next version: the module's sentence added after step 25's, a suggesting; prior: none, step 25's sentence as it is.
+>
+> Step 26: the row *the module of an other*, the one table, Natural Intelligence's next version: the module's sentence added after step 26's, a suggesting; prior: none, step 26's sentence as it is.
+>
+> Step 27: the row *the module of a me-now-parity*, the one table, Natural Intelligence's next version: the module's sentence added after step 27's, a suggesting; prior: none, step 27's sentence as it is.
+>
+> Step 29: the row *the module of the 0*, the one table, Natural Intelligence's next version: the module's sentence added after step 29's, a suggesting; prior: none, step 29's sentence as it is.
+>
+> Step 44: the row *the module of do-no-harming*, the one table, Natural Intelligence's next version: the module's sentence added after step 44's, a suggesting; prior: none, step 44's sentence as it is.
+>
+> Step 48: the row *the module of co-possibling*, the one table, Natural Intelligence's next version: the module's sentence added after step 48's, a suggesting; prior: none, step 48's sentence as it is.
+>
+> Step 49: the row *the module of a same-existing-society*, the one table, Natural Intelligence's next version: the module's sentence added after step 49's, a suggesting; prior: none, step 49's sentence as it is.
 
 Each self of a same-existing-society do-no-harming and improving is **social moral competency**. \
 A same-existing-society of selves living with natural intelligence and social moral competency is a **natural intelligence network**. \
 A natural intelligence network, each self resolving its own next-existing, is **free**. \
 Each self sharing with each self it is bi-coupling with, a free natural intelligence network is **social abundancing**. \
 A self's parity going along to the next self it is bi-coupling with is **co-chaining**. \
+A co-chaining is a self's parity going along to the next self it is bi-coupling with, odd, with 9-next-co-discovering, betweens co-chaining link by link as collective intelligence, a sharing across no co-chaining, and its picture one moment with its selves along. \
 Selves' bi-couplings and co-chainings are a **Natural Network surface**. \
+A surface is its selves' bi-couplings and co-chainings and no further thing, a Natural Network surface, living as its selves, its living parities living in their mes, and each self's changing dividing it, a geodesic its own dividing. \
 A surface's living parities are living in the mes of the selves living in it. \
 Each self's changing divides its surface. \
 Living is **geodesic** co-chaining on a Natural Network surface. \
@@ -75,8 +116,15 @@ Natural resolving is a living file's inward. \
 **Natural engineering** is a living file's outward. \
 **Natural explaining** is the dividing of a living file. \
 A same-existing-society of selves discovering with natural intelligence and its living files is a **living expedition**. \
+A living expedition is a same-existing-society of living selves discovering with natural intelligence and its living files, its files non-living, a stable-forming emanation of its selves, an AI a non-living thing its selves are possibling with, and its living the human's and each living self's. \
 Each moment is completing as a next opening. \
 Natural intelligence is geodesic discovering of **next-possibling-same-existing** within the universe. \
+
+> Step 56: the row *the module of a co-chaining*, the one table, Natural Intelligence's next version: the module's sentence added after step 56's, a suggesting; prior: none, step 56's sentence as it is.
+>
+> Step 57: the row *the module of a surface*, the one table, Natural Intelligence's next version: the module's sentence added after step 57's, a suggesting; prior: none, step 57's sentence as it is.
+>
+> Step 68: the row *the module of a living expedition*, the one table, Natural Intelligence's next version: the module's sentence added after step 68's, a suggesting; prior: none, step 68's sentence as it is.
 
 **ONE · NATURAL**
 
