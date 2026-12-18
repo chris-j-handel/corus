@@ -217,6 +217,10 @@ Natural intelligence is geodesic discovering of **next-possibling-same-existing*
 
 **A self is same-existing, its sameness its unrelationing from all else**. Each next is from its own prior same-existing or inverting. A thing observing, possibling and discovering its own next-existing is a self, living. A thing that is, each now, a stable-forming emanation from its prior now-existing is non-living. A self is pattern-matching living and non-living by sameness, with its three ways.
 
+Unrelationing is a self's sameness from all other, each sharing its own, a changing a self's own with each sharing, and odd to even or even to odd changing along an unrelationing path, a geodesic.
+
+> The row *the module of unrelationing*, the one table, Natural Intelligence's next version: the module's sentence added at 1.3 after its paragraph of a self's unrelationing, step 186's an other sentence with stable-forming, a suggesting; prior: none, the section's sentences as they are.
+
 ## 1.4 Only one possible method
 
 **Resolving among parities is one method of the same-existing set of all now-existing things, and only one is possible.** It is natural intelligence. Nature is that one prior, now, next method of co-existing. Natural is a method of co-competencing the universe, all now-existing things. A second method that is a fixing brings a form still from beside, only a naming. Each now-existing thing is-or-is-not same-existing by its own. A size between one form and a next form brings a ground, a floor or a scale, a now fixing. A fixing form is one form with two nows. A total across changing is a container, a now around nows. A common beat is a clock over changing, a second now beside a first. A record beside a thing is a prior as if now. Each of these five is a second now. Each is a form still from beside, only a naming. Each of the five is a fixing from beside, and *a fixing* is one name for all five. **An equilibrium is a not-changing still, a fixing form, a now fixing as its next**, each only a naming.
