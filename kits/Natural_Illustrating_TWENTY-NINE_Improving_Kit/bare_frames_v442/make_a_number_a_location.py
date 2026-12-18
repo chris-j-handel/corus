@@ -20,7 +20,9 @@ p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox=
      f'<defs><marker id="h2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">'
      f'<path d="M0 0 L10 5 L0 10 z" fill="{INK}"/></marker>'
      f'<marker id="h3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">'
-     f'<path d="M0 0 L10 5 L0 10 z" fill="{SOFT}"/></marker></defs>']
+     f'<path d="M0 0 L10 5 L0 10 z" fill="{SOFT}"/></marker>'
+     f'<marker id="h1" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">'
+     f'<path d="M10 0 L0 5 L10 10 z" fill="{INK}"/></marker></defs>']
 def words(x, y, s, size=13, anchor="start", fill=INK, weight="normal"):
     p.append(f'<text x="{x}" y="{y}" font-family="Inter, Helvetica, Arial, sans-serif" font-size="{size}" '
              f'fill="{fill}" text-anchor="{anchor}" font-weight="{weight}">{s}</text>')
@@ -35,7 +37,7 @@ p.append(f'<line x1="78" y1="372" x2="922" y2="372" stroke="{FAINT}" stroke-widt
 words(78, 200, "one set, all existing integers, no last either way", 12, fill=SOFT)
 # the one sequencing, both directions in it
 p.append(f'<line x1="{place_x(pl[0]) - 34}" y1="{Y}" x2="{place_x(pl[-1]) + 34}" y2="{Y}" stroke="{INK}" '
-         f'stroke-width="2" marker-start="url(#h2)" marker-end="url(#h2)"/>')
+         f'stroke-width="2" marker-start="url(#h1)" marker-end="url(#h2)"/>')
 for n in pl:
     x = place_x(n)
     if n == 0:
@@ -55,10 +57,10 @@ words(place_x(0), Y - 64, "each a direction and no location", 11, anchor="middle
 # an observing of a number is that one number
 ob = the_observed()
 p.append(f'<circle cx="{place_x(ob)}" cy="{Y}" r="15" fill="none" stroke="{INK}" stroke-width="2"/>')
-p.append(f'<line x1="{place_x(ob)}" y1="{Y + 76}" x2="{place_x(ob)}" y2="{Y + 20}" stroke="{INK}" '
+p.append(f'<line x1="{place_x(ob) + 30}" y1="{Y + 72}" x2="{place_x(ob) + 13}" y2="{Y + 11}" stroke="{INK}" '
          f'stroke-width="1.5" marker-end="url(#h2)"/>')
-words(place_x(ob), Y + 96, "an observing", 12, anchor="middle")
-words(place_x(ob), Y + 114, "that one number", 11, anchor="middle", fill=SOFT)
+words(place_x(ob) + 30, Y + 92, "an observing", 12, anchor="middle")
+words(place_x(ob) + 30, Y + 110, "that one number", 11, anchor="middle", fill=SOFT)
 # a multiplying, an area read on the surface and no location of its own
 a, b, r = the_area()
 AX, AY, C = 150, 90, 22

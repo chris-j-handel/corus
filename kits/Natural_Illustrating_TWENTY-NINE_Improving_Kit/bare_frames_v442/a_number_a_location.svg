@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
 <rect x="0" y="0" width="1000" height="520" fill="#FFFFFF"/>
-<defs><marker id="h2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#262626"/></marker><marker id="h3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#595959"/></marker></defs>
+<defs><marker id="h2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#262626"/></marker><marker id="h3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#595959"/></marker><marker id="h1" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#262626"/></marker></defs>
 <text x="40" y="46" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#262626" text-anchor="start" font-weight="600">A number a location, and one set of numbers</text>
 <text x="40" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#595959" text-anchor="start" font-weight="normal">one sequencing from no thing, both directions in it, a number one location of it</text>
 <line x1="78" y1="214" x2="922" y2="214" stroke="#BEBEBE" stroke-width="1.5"/>
 <line x1="78" y1="372" x2="922" y2="372" stroke="#BEBEBE" stroke-width="1.5"/>
 <text x="78" y="200" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="start" font-weight="normal">one set, all existing integers, no last either way</text>
-<line x1="86.0" y1="300" x2="914.0" y2="300" stroke="#262626" stroke-width="2" marker-start="url(#h2)" marker-end="url(#h2)"/>
+<line x1="86.0" y1="300" x2="914.0" y2="300" stroke="#262626" stroke-width="2" marker-start="url(#h1)" marker-end="url(#h2)"/>
 <line x1="120.0" y1="292" x2="120.0" y2="308" stroke="#262626" stroke-width="2"/>
 <text x="120.0" y="330" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">−8</text>
 <line x1="167.5" y1="292" x2="167.5" y2="308" stroke="#262626" stroke-width="2"/>
@@ -48,9 +48,9 @@
 <text x="392.25" y="252" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#595959" text-anchor="end" font-weight="normal">−1</text>
 <text x="500.0" y="236" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="middle" font-weight="normal">each a direction and no location</text>
 <circle cx="832.5" cy="300" r="15" fill="none" stroke="#262626" stroke-width="2"/>
-<line x1="832.5" y1="376" x2="832.5" y2="320" stroke="#262626" stroke-width="1.5" marker-end="url(#h2)"/>
-<text x="832.5" y="396" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">an observing</text>
-<text x="832.5" y="414" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="middle" font-weight="normal">that one number</text>
+<line x1="862.5" y1="372" x2="845.5" y2="311" stroke="#262626" stroke-width="1.5" marker-end="url(#h2)"/>
+<text x="862.5" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#262626" text-anchor="middle" font-weight="normal">an observing</text>
+<text x="862.5" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#595959" text-anchor="middle" font-weight="normal">that one number</text>
 <rect x="150" y="90" width="22" height="22" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
 <rect x="150" y="112" width="22" height="22" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
 <rect x="150" y="134" width="22" height="22" fill="none" stroke="#BEBEBE" stroke-width="1.5"/>
