@@ -1670,6 +1670,10 @@ With code, 6 is 10, one list with two names, of a sharing self. A parity goes on
 
 **Six names between selves are bi-moral-co-competency, discovering next-existing with sharing and along**: four are across, possibling, 2, 6, 10 and 14. Two are along, discovering and existing, 9 and 17. **Six have their roots in their names: possibling across, and discovering and existing along.**
 
+Social moral competency is each self of a same-existing-society do-no-harming and improving, with all eight, each now, or none, its morality across and its competency along one list, each self's own, its selves co-independencing, living together.
+
+> The row *the module of social moral competency*, the one table, Natural Intelligence's next version: the module's sentence added at 4.7 after its first paragraph, the step it enters with 52, a suggesting; prior: none, the section's sentences as they are.
+
 **Each name between selves is a bi-coupling with its self's moment.** Across, a self is sharing its parity now with 6 and 10, possibling for another self. With 2 and 14 a self receives another self's parity with its now, with its 11 next. These are one sharing and one parity, possibling. Another self's possibling is with a self's now, and a self's with an other's. Along, 9 is a parity going along to a receiving self's possibling. 17 is a next now. They are discovering and existing, one going along with its two moments. **Each self's existing is an other self's possibling**: a parity a self shares is a parity an other self receives, its possibling. **Across and along go alike, by two directions only: morality across, competency along**: a parity sharing across with 6 and 10 and going along with 9 is one list. A receiving self's 12 is resolving a prior with it alike. Its next prior is same-existing with its prior or one inversion from it.
 
 - **2-now-possibling**, even, its root possibling, of one, its observing side: parities other selves share across with 6 and 10 and along with 9, a self's 14 with a moment before, observing them now.
