@@ -15,4 +15,4 @@ Living File Registry kit · the set's checks, `check_set.py`, `carry_check.py`, 
 | `released_words.txt` | The released words, at none outside italics and code at a session's lines. |
 | `retired_sayings.txt` | The retired sayings, re-said across the living files. |
 | `waiting/` | Exhibit ONE Natural Resolver v395, a waiting draft for the session with Exhibit ONE. |
-| `SHA256SUMS` | The kit's files by their digests, this README's re-said with it. |
+| `SHA256SUMS` | The kit's files by their digests, this README's re-said with it, and `next_version_check.py` and the waiting draft with none. |
