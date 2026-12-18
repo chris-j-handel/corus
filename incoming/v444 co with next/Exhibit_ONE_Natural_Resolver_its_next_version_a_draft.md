@@ -207,6 +207,8 @@ Of the seventeen names, three, 1, 9 and 17, are the code's functions, and fourte
 
 **Each name is its number and its naming, one hyphenation.** Names 1 to 16 are in order as n − 1 in binary, 0000 to 1111, an ordering of numbers. 17-next-existing is next existing as 1-now-existing.
 
+> The row *Each parity a direction at a right angle to each other, executed*, at Natural Physics' gathering file, the one table, Exhibit ONE Natural Resolver's next version: a parting living with the table, no sentence changed at *Names 1 to 16 are in order as n − 1 in binary, 0000 to 1111, an ordering of numbers.* Is: a reflected order, one parity changing at each step, which parity 1 2 1 3 1 2 1 4 and again, its outcome the sentence re-said with that order beside the binary. Is-not: the order as n − 1 in binary, its steps changing 1 2 1 3 1 2 1 4 parities, more than one at seven of fifteen, its outcome the sentence as it is.
+
 **Four four-cyclings and their betweens.** Four-cycling is observing prior-existing, possibling now-existing, discovering next-existing and same-existing.
 
 | Four-cycling | Existing, discovering | Possibling | Observing | Same-existing | Between |
