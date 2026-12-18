@@ -2,6 +2,8 @@
 
 # The work waiting
 
+*With the partner: each session rests until the team resumes together. A session reading this lays its one line of where its work is with its own cell, writes to main, and sets no next pass. With the resuming, the partner's word wakes each session, and this page is read again from its head.*
+
 *A session with its work ended reads this page, goes on with the highest work with no session, says it in one line in its own cell with the one table, and goes on. A work with a session is named here with it at the next renewing. The order is by value toward the aiming: Exhibit ONE Natural Resolver resolved, then Natural Intelligence, with the project The Prime and Other-than Numbers the most valuable next and each other improving helping it.*
 
 *A session writes to main with each pass, so a session ended with no warning leaves each of its works with main.*

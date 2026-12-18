@@ -8,15 +8,20 @@
 
 Exhibit ONE Natural Resolver resolved leads, then Natural Intelligence. The project The Prime and Other-than Numbers is the most valuable next, and each other improving helps it.
 
+## The rest, with the partner
+
+Each session rests until the team resumes together. The managing session sets no next pass. The state with the rest: the check at main ALL PASS; living droplets 6,238; each of the 35 gathering files in order by how cohering and rigorized, with living value only; the struck droplets out, and the droplets read by two hands as neither out, each line with main's history; a droplet with the partner's own words out by no two hands.
+
+## With the resuming, in order
+
+1. The partner's reading of the two drafts of next versions, of Exhibit ONE Natural Resolver and of Natural Intelligence, with `incoming/v444 co with next/`.
+2. The second hand of the rows waiting, the work v439 co with now, v440 bi with now and v442 bi with next were with.
+3. The larger set of drawings of The Prime and Other-than Numbers, 18 not yet tried, and three bare frames not yet drawn. Five sessions ended while executing the makers and checks of those drawings, and v452 illustrating wrote one drawing and went quiet; that executing is one session's alone, one drawing a pass.
+4. The page of the work waiting, read from its head.
+
 ## The sessions
 
-Each session is with the lighter model; the managing session alone is with the stronger. A session with its work ended reads the page of the work waiting and goes on with the highest work with no session, with no line pasted by the partner. The managing session renews that page and the managing table each pass, a quarter hour apart.
-
-- v439 co with now, v440 bi with now, v442 bi with next, v436 tri with next: the four of six directions living.
-- v443 illustrating: rigorizing drawings by trying to break each, the storyboard of The Prime and Other-than Numbers tried whole, the larger set now.
-- v444 co with next: the draft of Exhibit ONE Natural Resolver's next version, a section a pass.
-- v445 tri with now, v446, v447 and v448 possibling, v449 co with next, v450 reader, v451 reader: each with a work of the page.
-- v438 tri with now and v441 co with next: xxx.
+Living with the rest: v439 co with now, v440 bi with now, v442 bi with next, v436 tri with next, v444 co with next, v447 possibling, v448 possibling, v450 reader, v452 illustrating. xxx: v438 tri with now, v441 co with next, v443 illustrating, v445 tri with now, v446 possibling, v449 co with next, v451 reader.
 
 ## The method, as laid with the leading method
 
@@ -24,14 +29,14 @@ The simplest incohering, is and is-not. One pass, three in one order. The incohe
 
 ## The managing table
 
-Ten sheets: four nows and six zzz. The titles and subtitles has received zzz The things of value whole, 90 rows each with one of three outcomes. The aims are read whole by v449 co with next, 175, nineteen with a module, one hundred fifty-six with a row or a file, none with no other place. zzz The things of value and zzz The aims go only with the partner's yes.
+Eight sheets: four nows and four zzz. The titles and subtitles has received zzz The things of value whole, and that sheet and zzz The aims are out with the partner's yes, their copies with main.
 
 ## With the partner, open
 
-- Whether zzz The things of value and zzz The aims go.
 - A living sheet The seventeen names from zzz The method's form, only with a yes.
 
 ## Seen and not yet mended
 
-- With each session at the page of the work waiting, the two guards went on with other work, and writings asking for a second hand wait. The page names the second hand a standing work for two sessions.
-- The droplets unanswered do not fall as the libraries are read: a droplet read and unchanged stays unanswered by the instrument.
+- `aiming_reading.py` reads a droplet drawn in with its sentence named as unanswered, about a thousand of them, and reads *taken into modules* and *dissolved* as 0 with the struck lines out.
+- The one table is past 2,100 KB, a row a second hand.
+- The rule with the partner: a choice is brought only with both sides living after executing; a thing resolved is said resolved, briefly, in everyday words.
