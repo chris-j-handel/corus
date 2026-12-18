@@ -511,6 +511,10 @@ observing side, one: 2, 14 and 17
 | 16 | **16-next-same-existing** | same-existing | 1111 | one | bi-tri-bi |
 | 17 | **17-next-existing** | existing, a next 1 | 0000 again | one | co-bi-tri |
 
+All-parity is a self observing what each of its others is sharing with it of one name, the same from all, with 7 and 15 only, all or the 0, after other-parity and after me-parity, a universe's all-parity same-existing with each now, the reliability of priors.
+
+> The row *the module of all-parity*, the one table, Natural Intelligence's next version: the module's sentence added at Natural Intelligence's copy of Exhibit ONE, after *Seventeen names*' table, between steps 272 and 273, the name all-parity at no step of its own, a suggesting; Exhibit ONE's own draft with no such row, the two copies one form again only with it at both; prior: none, the table as it is.
+
 **Each name's three.** Each name's first prefix is of an eight, co bi co bi co bi tri bi, with 1 to 8, bi-folding forward over 16 and 24 and 32 and beyond. Each name then has its three, a new prefix first and its name before's first two one slot on, in the order next, now, prior. Each slot is a parity with the root of its own name: co me-parity, bi other-parity, tri all-parity. 7, tri-bi-co, is all-parity observing, after other-parity possibling, after me-parity existing. Tri is in the first slot with 7 and 15, in the middle with 8 and 16, and in the last with 9, 17 and 1: the rolling. All-parity is with observing only, 7 and 15; other-parity is with possibling and with same-existing, each even name; me-parity is with existing, with observing and with discovering.
 
 Of the seventeen names, three, 1, 9 and 17, are the code's functions, and fourteen are those functions' variables. Code with each name:
