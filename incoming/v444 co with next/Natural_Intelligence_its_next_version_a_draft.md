@@ -243,6 +243,10 @@ An equilibrium is a not-changing still, a fixing form beside method, a now fixin
 
 **Right, all or none at all.** Moments' own sequencing spirals one way, right. A not-right form is one right spiral inverting. Right is one, and not-right is its inverting as a form. A preference among two is only a naming. **Right is observings, all prior**: each observing from prior is right. Each possibly existing prior is right. **Bi-tri-involutioning** is that inverting: position, scale and orientation inverting together. A hand inverting to its opposite form is that inverting, an existing thing of an opposite form, each of its prior forms inverting. Right morality across and forward competency along is one existing version. Morality's right and not-right is a changing between, one and then its inverting. Chirality's right is one spiral of that changing.
 
+A right spiral is moments' own sequencing, one way, right, each step orthogonal to its prior, alike selves' prior parities going (x, y) to (y, −x) with each moment, each living self's spiral right, and a not-right form a stable form's, non-living, its inverting.
+
+> The row *the module of a right spiral*, the one table, Natural Intelligence's next version: the module's sentence added at 1.5 after its paragraph of right, step 118's an other sentence, *a right spiral step* its name, a suggesting; prior: none, the section's sentences as they are.
+
 **Natural- is a direction prefix, its direction a handedness**. Its direction with each bi-coupling is all-or-none. Two are one claim. With natural- aside, all-or-none goes with it. A changing is then sitting on a ground under it and a form still over it from beside. *Natural intelligence*, the method of living, is intelligence with each bi-coupling, all or none at all, of one hand.
 
 ---
