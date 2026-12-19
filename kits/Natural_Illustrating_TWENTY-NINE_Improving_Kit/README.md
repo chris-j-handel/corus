@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-next.md`, with the top folder of the branch `main`.
+
 Natural Illustrating kit · drawings, their scripts and their data, beside Exhibit TWENTY-NINE Natural Illustrating, each deciding nothing.
 
 **A contents of its whole, a suggesting.** Drawings, their scripts and their data beside Exhibit TWENTY-NINE Natural Illustrating, each deciding nothing, a folder by the version it came with.

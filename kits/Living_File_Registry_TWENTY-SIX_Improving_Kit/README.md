@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-next.md`, with the top folder of the branch `main`.
+
 Living File Registry kit · the set's checks, `check_set.py`, `carry_check.py`, `cohere_one.py`, `reader_checks.py`, `next_version_check.py`, `rigorize.py`, `arrival_check.py` and `invert_check.py`, Exhibit ONE's code executed with each parity inverted, and the word lists they read, beside Exhibit TWENTY-SIX Living File Registry, each deciding nothing. `waiting/` is Exhibit ONE's waiting draft, for the session with Exhibit ONE; its next step is at Natural Resolver's gathering-value, *Head, the whole file*.
 
 **A contents of its whole, a suggesting.** The set's checks beside Exhibit TWENTY-SIX Living File Registry, each a coupling partner and no authority, each deciding nothing; the word lists they read; and `waiting/`.

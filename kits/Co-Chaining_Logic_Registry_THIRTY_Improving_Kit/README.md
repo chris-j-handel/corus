@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-next.md`, with the top folder of the branch `main`.
+
 # Co-Chaining Logic Registry THIRTY Improving Kit
 
 **The verifier that matches Exhibit THIRTY, and the sources that assemble the registry and the verifier exactly**

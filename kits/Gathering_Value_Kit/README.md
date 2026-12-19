@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-next.md`, with the top folder of the branch `main`.
+
 Gathering-Value Kit · programs writing and mending items in the gathering-value files, `gathering-value/`, all or none, each deciding nothing, and `gathering_check.py <Title>`, one gathering-value read against its living file before each commit.
 
 **A contents of its whole, a suggesting.** Two parts: the writers at the kit's root, each all or none and deciding nothing, and `sieve/`, readings of the droplets across the gathering files, writing nothing but at `most_likely.py` and `to_section.py`.

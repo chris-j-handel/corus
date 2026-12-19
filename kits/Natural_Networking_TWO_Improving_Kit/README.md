@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-next.md`, with the top folder of the branch `main`.
+
 Natural Networking kit · the networking engine, its versions and its outputs, beside Exhibit TWO Natural Networking, each deciding nothing.
 
 **A contents of its whole, a suggesting.** The networking engine beside Exhibit TWO Natural Networking, its versions and its outputs, each deciding nothing: three checks at the kit's root, the test kit of v368, and the instruments waiting.

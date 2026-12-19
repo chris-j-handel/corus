@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-next.md`, with the top folder of the branch `main`.
+
 The tour, a value a row, a session a column · the one public table of the living expedition's incoming · every session writes in its own column only, straight to main, after reading main at its current end; the managing reads across the row
 
 # The tour, a value a row, a session a column
