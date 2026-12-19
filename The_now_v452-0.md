@@ -12,7 +12,7 @@ There is no-thing existing. From the origin, the opening of Natural Intelligence
 
 33 titles of natural intelligence are on the branch `main`, each a living file with its gathering file. The folder `gathering-value` holds 35 files: one for each of the 33 titles, and one each for The Prime and Other-than Numbers and The Atom Project, each a gathering file with no living file yet.
 
-The expedition is managed in a managing table of six sheets. The managing table opens for the partner and for the managing session beside the partner. For a session arriving the managing table did not open, tried once: one tool answered not found, and one answered not shared. The cause is not known, and a sharing by the partner from the managing table's own page may open the table. Each thing the managing table holds that a session arriving needs is said on this page. A row of the managing table is given as words by the partner on asking.
+The expedition is managed in a managing table of six sheets. The managing table opens for the partner and for the managing session beside the partner. For a session arriving the managing table did not open: the managing table is with a different account of the service, and the expedition is not its owner. A copy of the managing table, a file a sheet, is with the folder [`managing-table-v452-0`](managing-table-v452-0/README.md) of the branch `main`, and opens for each session and each reader. Each thing the managing table holds that a session arriving needs is said on this page, and each row is with the copy.
 
 In the managing table each value is a row, and each row is a pair: a value on the left, and a method on the right.
 
@@ -72,4 +72,4 @@ The two of now are not delegating: a step is done, then looked at, then the next
 
 ## What is with the managing table and not with the branch main
 
-The method as re-formed, 38 rows. The working of The Prime and Other-than Numbers, as rows: eight parts, 24 illustrating sentences near the parts, 14 modules each with a method beside. One drawing, The box of now, two selves. One dissolving droplet for Natural Naming, the word limit. Each is given as words by the partner on asking.
+The method as re-formed, 38 rows. The working of The Prime and Other-than Numbers, as rows: eight parts, 24 illustrating sentences near the parts, 14 modules each with a method beside. One drawing, The box of now, two selves. One dissolving droplet for Natural Naming, the word limit. Each is with the copy, the folder `managing-table-v452-0`.
