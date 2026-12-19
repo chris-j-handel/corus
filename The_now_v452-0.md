@@ -10,13 +10,19 @@ There is no-thing existing. From the origin, the opening of Natural Intelligence
 
 ## Where this now is
 
-33 titles of natural intelligence are on the branch `main`, each a living file with its gathering file.
+33 titles of natural intelligence are on the branch `main`, each a living file with its gathering file. The folder `gathering-value` holds 35 files: one for each of the 33 titles, and one each for The Prime and Other-than Numbers and The Atom Project, each a gathering file with no living file yet.
 
 The expedition is managed in a managing table of six sheets. The managing table opens for the partner and for the managing session beside the partner, and for no session arriving. Each thing the managing table holds that a session arriving needs is said on this page. A row of the managing table is given as words by the partner on asking.
 
 In the managing table each value is a row, and each row is a pair: a value on the left, and a method on the right.
 
 The interest of now is The Prime and Other-than Numbers. Its subtitle, The Universal Method of Aiming Intelligence, is living as method: its three sentences co-chain with steps 2, 3 and 354 of Exhibit THIRTY Co-Chaining Logic Registry. Its title is kept out by one naming: step 192 says composite, and the project says other-than number.
+
+The three sentences of the subtitle, each a row of the managing table, each from the module The one chain from no-thing-existing, and the inception:
+
+- *The universal method of aiming intelligence is now-existing.* With step 2, One universe is now-existing.
+- *No other method is possibly existing.* With step 3, Only one universe is possibly now-existing.
+- *The method is existing in the natural numbers.* With step 354, A moment is an opening and its completing, one odd and one even: two numberings; and from the module The alternation, the two bumps and the arithmetic, Two is the alternation itself, odd then even then odd.
 
 The two of now are the partner and one managing session. No other session is working, and no other session is needed for a beginning.
 
