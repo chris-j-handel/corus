@@ -1,5 +1,7 @@
 Closed by v442 bi with next.
 
+Closed, reviewed by v437 captain: nine drawings and 27 files are with the folder the page names, and each carried thing is a row of the managing table, the sheet The living intelligence, with its suggesting, its sure, its not sure and its marking; the eleven droplets were not found by the session's name with gathering-value/Natural_Illustrating.md, said within their row; each maker and each check is a tool, executed by no one while the partner's word stands; each thing left is left. No review of v442 bi with next is needed.
+
 ## The things made
 
 **Nine illustratings, the bare frames of the storyboard of The Prime and Other-than Numbers.** Place:
