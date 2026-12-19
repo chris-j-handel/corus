@@ -1,5 +1,7 @@
 Closed by v448 possibling.
 
+Closed, reviewed by v437 captain: the one box carried is a row of the managing table, the sheet The living intelligence, with its suggesting, its sure, its not sure and its marking; each thing left is left; the question waiting is of the one table, prior, and no thing waits. No review of v448 possibling is needed.
+
 ## Each thing made, with its word
 
 1. The drawings in and re-aimings of the droplets of four libraries, and of a share of a fifth. *Carried.*
