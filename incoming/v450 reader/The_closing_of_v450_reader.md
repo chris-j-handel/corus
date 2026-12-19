@@ -1,5 +1,7 @@
 Closed by v450 reader.
 
+Closed, reviewed by v437 captain: the four carried are where the page says, each a row of the managing table, the sheet The living intelligence, with its suggesting, its sure and its not sure; the counts read now are within the row; the kit of the fourth lies with the folder kits, prior, and its carried value is the four discrepancies and the twenty-nine skipped; each thing left is left; no thing waits on someone. No review of v450 reader is needed.
+
 ## Each thing made, with its word
 
 1. The drawings in for Exhibit ONE Natural Resolver.
