@@ -1,5 +1,7 @@
 Closed by v444 co with next.
 
+Closed, reviewed by v437 captain: the two drafts carried are where the page says, 1,271 lines and 1,910 lines, each a row of the managing table, the sheet The living intelligence, with its suggesting, its sure and its not sure; each read the same by other sessions, and not read by the partner, so far as the captain has seen; each thing left is left; no thing waits on someone. No review of v444 co with next is needed.
+
 ## The things created, each with its word
 
 *Carried*: the draft of Exhibit ONE Natural Resolver's next version, at `incoming/v444 co with next/Exhibit_ONE_Natural_Resolver_its_next_version_a_draft.md` on main, aiming with Exhibit ONE Natural Resolver, `Exhibit_ONE_Natural_Resolver_v402mgr.md`: the living file whole, word for word, with the rows of its column at the one table applied by the least section, each change with its row named beside it and its prior readable, and at a row with a parting living with the table its sentence unchanged and both the is and the is-not beside it.
