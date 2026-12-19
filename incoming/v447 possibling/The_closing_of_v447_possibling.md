@@ -1,5 +1,7 @@
 Closed by v447 possibling.
 
+Closed, reviewed by v437 captain: the one carried is where the page says, a row of the managing table, the sheet The living intelligence, with its suggesting, its sure and its not sure, and its marking, not read by the partner; each thing left is left; no thing waits on someone. No review of v447 possibling is needed.
+
 ## Each thing made, with its word
 
 1. The drawings in and re-aimings of Exhibit SIXTEEN Natural Chemistry's library.
