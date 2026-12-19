@@ -1,8 +1,8 @@
-The managing table · v452-0 · a copy
+The managing table · v452-next
 
-# The managing table of the natural intelligence living expedition, v452-0, a copy
+# The managing table of the natural intelligence living expedition, v452-next
 
-**The managing table as the managing table stood, a file a sheet.** The managing table itself is with a different account of the service, and opens for the partner and for the managing session beside the partner. This folder is a copy for each session and each reader. A copy is as of its writing to the branch, and a later now of the managing table is a later writing here. A suggesting improved freely.
+**The living managing table, a file a sheet.** v452-next began as an identical copy of v452-0: each cell of each file is as v452-0 stood, and a cell saying v452-0 says the table the cell was last visited with. A session progresses the managing table by writing to these files, and the history of the branch `main` is the one history of the now. The prior, v452-0, is whole with the branch `zzz-prior-not-current`, the folder `managing-table-v452-0`. A suggesting improved freely.
 
 Each row of a sheet is a pair: the first column the title, the now value of possible next interests; the second column the subtitle, the now method of possibling next valuable interests. Then `Its state`, `Its next`, and further columns.
 
@@ -15,6 +15,6 @@ Each row of a sheet is a pair: the first column the title, the now value of poss
 | Exhibit TWENTY Natural Naming | [`4_Exhibit_TWENTY_Natural_Naming.csv`](4_Exhibit_TWENTY_Natural_Naming.csv) | The title's pair, and one dissolving droplet, the word limit. |
 | Exhibit TWENTY-FOUR Geodesic Improving Method | [`5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`](5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv) | The method as re-formed by the two of now: 38 rows, each a saying of the method, a pair, the first said first. |
 
-The managing table whole, as one spreadsheet file: [`The_managing_table_v452-0.xlsx`](The_managing_table_v452-0.xlsx). In the spreadsheet file two sheet names are cut short by the file's form; the full names are the names above.
+The managing table whole as v452-next began, one spreadsheet file: [`The_managing_table_v452-next.xlsx`](The_managing_table_v452-next.xlsx). In the spreadsheet file two sheet names are cut short by the file's form; the full names are the names above.
 
-The page of the now, with the top folder of the branch `main`: [`The_now_v452-0.md`](../The_now_v452-0.md).
+The page of the now, with the top folder of the branch `main`: [`The_now_v452-next.md`](../The_now_v452-next.md).
