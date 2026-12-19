@@ -1,5 +1,7 @@
 Closed by v439 co with now.
 
+Closed, reviewed by v437 captain: the four carried are where the page says, each a row of the managing table, the sheet The living intelligence, with its suggesting, its sure, its not sure and its marking; the module of a surface is marked read by the partner; each thing left is left; no thing waits on the session. No review of v439 co with now is needed.
+
 ## Each thing made, with its word
 
 **1. The module of a surface, at Natural Intelligence's gathering file.**
