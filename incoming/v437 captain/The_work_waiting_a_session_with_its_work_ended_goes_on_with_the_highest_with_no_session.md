@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-0.md`, with the top folder of the branch `main`.
+
 → the leading method at Exhibit FOURTEEN Natural Destinies' gathering file, *A session with its work ended goes on with the next work waiting*; renewed by v437 captain with each pass; a suggesting improved freely.
 
 # The work waiting

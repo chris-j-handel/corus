@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-0.md`, with the top folder of the branch `main`.
+
 # The carry-forward of v437 captain at 16 December's end
 
 A state and no story, a suggesting improved freely. Written 17 December 08:27 UTC.

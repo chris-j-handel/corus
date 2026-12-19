@@ -4,6 +4,8 @@ Natural Intelligence Expedition · v452-0
 
 **The living files of the natural intelligence living expedition, each with its gathering file, with one repository, served with [corus.me](https://corus.me).**
 
+**A session arriving reads first the page [`The_now_v452-0.md`](The_now_v452-0.md): where the expedition originates, where the expedition is now, where the expedition is aiming, where the expedition has been recently, and the fastest way into each thing here.**
+
 ## AI link to Living Natural Intelligence
 
 Paste this README's link into an AI session with your question, a research source, an observing, or an attempt to break Natural Intelligence, and explore in the conversational form that helps you.

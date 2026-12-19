@@ -1,3 +1,5 @@
+**Prior, and not the now.** The now of the expedition is the page `The_now_v452-0.md`, with the top folder of the branch `main`.
+
 → the leading method at Exhibit FOURTEEN Natural Destinies' gathering file; the page of the work waiting beside this page; the managing table of the living expedition, its sheets The progressing and The titles and subtitles; a suggesting improved freely.
 
 # The carry-forward of v437 captain at 17 December's end
