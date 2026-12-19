@@ -14,6 +14,7 @@ Each row of a sheet is a pair: the first column the title, the now value of poss
 | The Prime and Other-than Numbers | [`3_The_Prime_and_Other-than_Numbers.csv`](3_The_Prime_and_Other-than_Numbers.csv) | The interest of now. A first row and a first column counted from 0 in binary; the title's pair; the contents, eight parts with 24 illustrating sentences near; the three sentences of the subtitle with their steps; 14 modules, each with a method beside. |
 | Exhibit TWENTY Natural Naming | [`4_Exhibit_TWENTY_Natural_Naming.csv`](4_Exhibit_TWENTY_Natural_Naming.csv) | The title's pair, and one dissolving droplet, the word limit. |
 | Exhibit TWENTY-FOUR Geodesic Improving Method | [`5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`](5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv) | The method as re-formed by the two of now: 38 rows, each a saying of the method, a pair, the first said first. |
+| The closings | [`7_The_closings.csv`](7_The_closings.csv) | Each session closed by two markings, the session's own and the captain's; each thing carried, each thing left. A sheet of v452-next, not of v452-0. |
 
 The managing table whole as v452-next began, one spreadsheet file: [`The_managing_table_v452-next.xlsx`](The_managing_table_v452-next.xlsx). In the spreadsheet file two sheet names are cut short by the file's form; the full names are the names above.
 

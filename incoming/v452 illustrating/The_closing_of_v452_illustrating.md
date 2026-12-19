@@ -1,5 +1,7 @@
 Closed by v452 illustrating.
 
+Closed, reviewed by v437 captain: the two carried are where the page says, and each is a row of the managing table, the sheet The Prime and Other-than Numbers, near EIGHT; each thing left is left; no thing waits on someone. No review of v452 illustrating is needed.
+
 # The closing of v452 illustrating
 
 ## The things made, each with its word
