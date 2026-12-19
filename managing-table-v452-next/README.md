@@ -15,6 +15,7 @@ Each row of a sheet is a pair: the first column the title, the now value of poss
 | Exhibit TWENTY Natural Naming | [`4_Exhibit_TWENTY_Natural_Naming.csv`](4_Exhibit_TWENTY_Natural_Naming.csv) | The title's pair, and one dissolving droplet, the word limit. |
 | Exhibit TWENTY-FOUR Geodesic Improving Method | [`5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`](5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv) | The method as re-formed by the two of now: 38 rows, each a saying of the method, a pair, the first said first. |
 | The closings | [`7_The_closings.csv`](7_The_closings.csv) | Each session closed by two markings, the session's own and the captain's; each thing carried, each thing left. A sheet of v452-next, not of v452-0. |
+| The same-named boxes | [`8_The_same-named_boxes.csv`](8_The_same-named_boxes.csv) | A box a name: each sentence of one same-named thing added beneath the name, each saying where the sentence lives. The first box, a surface, eleven sentences from five files. A sheet of v452-next, not of v452-0. |
 
 The managing table whole as v452-next began, one spreadsheet file: [`The_managing_table_v452-next.xlsx`](The_managing_table_v452-next.xlsx). In the spreadsheet file two sheet names are cut short by the file's form; the full names are the names above.
 
