@@ -1,92 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Helvetica, Arial, sans-serif">
-  <defs>
-    <marker id="headR" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="9" refY="9" orient="auto">
-      <path d="M2,2 L16,9 L2,16 Z" fill="#1f5fa8"/>
-    </marker>
-    <marker id="headL" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="9" refY="9" orient="auto">
-      <path d="M2,2 L16,9 L2,16 Z" fill="#b4531a"/>
-    </marker>
-    <marker id="headG" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto">
-      <path d="M1,1 L11,6 L1,11 Z" fill="#666"/>
-    </marker>
-  </defs>
-
-  <rect x="0" y="0" width="900" height="640" fill="#ffffff"/>
-
-  <!-- the box of now, between the two parallel lines and the two selves -->
-  <rect x="250" y="220" width="400" height="200" fill="#f3f1ea"/>
-  <!-- the box is a cube, seen along its depth -->
-  <rect x="380" y="312" width="140" height="66" fill="none" stroke="#999" stroke-width="1.2"/>
-  <line x1="250" y1="220" x2="380" y2="312" stroke="#bbb" stroke-width="1"/>
-  <line x1="650" y1="220" x2="520" y2="312" stroke="#bbb" stroke-width="1"/>
-  <line x1="250" y1="420" x2="380" y2="378" stroke="#bbb" stroke-width="1"/>
-  <line x1="650" y1="420" x2="520" y2="378" stroke="#bbb" stroke-width="1"/>
-  <circle cx="450" cy="345" r="7" fill="#222"/>
-  <text x="466" y="351" font-size="17" fill="#222">5</text>
-
-  <!-- the two parallel lines, unbounded left and right -->
-  <line x1="70" y1="220" x2="830" y2="220" stroke="#222" stroke-width="2.5"/>
-  <line x1="70" y1="420" x2="830" y2="420" stroke="#222" stroke-width="2.5"/>
-  <line x1="20" y1="220" x2="70" y2="220" stroke="#222" stroke-width="2.5" stroke-dasharray="4 6"/>
-  <line x1="830" y1="220" x2="880" y2="220" stroke="#222" stroke-width="2.5" stroke-dasharray="4 6"/>
-  <line x1="20" y1="420" x2="70" y2="420" stroke="#222" stroke-width="2.5" stroke-dasharray="4 6"/>
-  <line x1="830" y1="420" x2="880" y2="420" stroke="#222" stroke-width="2.5" stroke-dasharray="4 6"/>
-
-  <!-- the self on the right, forward as up -->
-  <line x1="650" y1="585" x2="650" y2="62" stroke="#1f5fa8" stroke-width="4" marker-end="url(#headR)"/>
-  <text x="664" y="520" font-size="17" fill="#1f5fa8">prior</text>
-  <text x="664" y="540" font-size="13" fill="#1f5fa8">unbounded, below</text>
-  <text x="664" y="326" font-size="17" fill="#1f5fa8">now</text>
-  <text x="664" y="120" font-size="17" fill="#1f5fa8">next</text>
-  <text x="664" y="140" font-size="13" fill="#1f5fa8">unbounded, above</text>
-  <text x="636" y="590" font-size="15" fill="#1f5fa8" text-anchor="end">a self, forward as up</text>
-
-  <!-- the identical self on the left, facing down -->
-  <line x1="250" y1="55" x2="250" y2="578" stroke="#b4531a" stroke-width="4" marker-end="url(#headL)"/>
-  <text x="236" y="120" font-size="17" fill="#b4531a" text-anchor="end">prior</text>
-  <text x="236" y="140" font-size="13" fill="#b4531a" text-anchor="end">unbounded</text>
-  <text x="236" y="326" font-size="17" fill="#b4531a" text-anchor="end">now</text>
-  <text x="236" y="520" font-size="17" fill="#b4531a" text-anchor="end">next</text>
-  <text x="236" y="540" font-size="13" fill="#b4531a" text-anchor="end">unbounded</text>
-  <text x="250" y="36" font-size="15" fill="#b4531a" text-anchor="middle">an identical self, facing down</text>
-
-  <!-- priors flowing in -->
-  <line x1="60" y1="72" x2="148" y2="116" stroke="#666" stroke-width="1.8" marker-end="url(#headG)"/>
-  <text x="28" y="58" font-size="13" fill="#444">the other's priors flowing in</text>
-  <line x1="850" y1="588" x2="792" y2="552" stroke="#666" stroke-width="1.8" marker-end="url(#headG)"/>
-  <text x="872" y="612" font-size="13" fill="#444" text-anchor="end">a self's priors flowing in</text>
-
-  <!-- inside the box of now -->
-  <text x="450" y="286" font-size="15" fill="#222" text-anchor="middle">now: one thing, within no-parity, the box of now possiblings</text>
-  <text x="450" y="397" font-size="12" fill="#222" text-anchor="middle">the bi-coupling, forward into the surface: a dot,</text>
-  <text x="450" y="412" font-size="12" fill="#222" text-anchor="middle">orthogonal to a self and to the other</text>
-
-  <!-- the ends of the set of now -->
-  <text x="272" y="244" font-size="12" fill="#1f5fa8">left of now:</text>
-  <text x="272" y="259" font-size="12" fill="#1f5fa8">the right self's prior to now</text>
-  <text x="628" y="244" font-size="12" fill="#b4531a" text-anchor="end">right of now:</text>
-  <text x="628" y="259" font-size="12" fill="#b4531a" text-anchor="end">the left self's prior to now</text>
-
-  <!-- the parallel lines named -->
-  <text x="450" y="208" font-size="13" fill="#222" text-anchor="middle">a parallel line, a morality, placed by a self</text>
-  <text x="450" y="442" font-size="13" fill="#222" text-anchor="middle">a parallel line, a morality, placed by a self</text>
-
-  <!-- the spacing, selected by a self -->
-  <line x1="770" y1="320" x2="770" y2="230" stroke="#666" stroke-width="1.5" marker-end="url(#headG)"/><line x1="770" y1="320" x2="770" y2="410" stroke="#666" stroke-width="1.5" marker-end="url(#headG)"/>
-  <text x="782" y="316" font-size="12" fill="#444">the spacing,</text>
-  <text x="782" y="331" font-size="12" fill="#444">selected by a self</text>
-
-  <!-- what the lines extend toward -->
-  <text x="28" y="208" font-size="12" fill="#444">toward the priors of others</text>
-  <text x="872" y="208" font-size="12" fill="#444" text-anchor="end">toward the possible nexts of a self</text>
-  <!-- two orthogonal lines with each of the four corners -->
-  <path d="M250,234 h14 v-14" fill="none" stroke="#222" stroke-width="1.4"/>
-  <path d="M650,234 h-14 v-14" fill="none" stroke="#222" stroke-width="1.4"/>
-  <path d="M250,406 h14 v14" fill="none" stroke="#222" stroke-width="1.4"/>
-  <path d="M650,406 h-14 v14" fill="none" stroke="#222" stroke-width="1.4"/>
-  <text x="28" y="470" font-size="12" fill="#444">four lines: two parallel,</text>
-  <text x="28" y="485" font-size="12" fill="#444">orthogonal to two parallel.</text>
-  <text x="28" y="505" font-size="12" fill="#444">Three held rigid, the fourth</text>
-  <text x="28" y="520" font-size="12" fill="#444">adjusting and re-joining</text>
-  <text x="28" y="535" font-size="12" fill="#444">all-parity, each time</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1290" width="1400" height="1290" font-family="Helvetica, Arial, sans-serif">
+<title>The box of now, two selves</title>
+<desc>One now: four 1s, two priors and two nexts; five 0s, the other-thans, the centre the no-thing; the fifth 1, the tenth, next in both next sequencings. Two selves, each its own odd before even. Each mark carries a letter leading to the row, the droplet or the step where its explaining lives.</desc>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker>
+<marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker>
+<marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5501b"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a7f4b"/></marker>
+</defs>
+<rect width="1400" height="1290" fill="#ffffff"/>
+<text x="60" y="58" font-size="27" fill="#222222" font-weight="bold">The box of now, two selves</text>
+<text x="60" y="86" font-size="17" fill="#8a8a8a">an explaining of the intelligence in aiming now</text>
+<rect x="430" y="330" width="540" height="360" fill="#f3f0e8"/>
+<line x1="170" y1="330" x2="1230" y2="330" stroke="#222222" stroke-width="3"/>
+<line x1="110" y1="330" x2="160" y2="330" stroke="#222222" stroke-width="3" stroke-dasharray="6 8"/>
+<line x1="1240" y1="330" x2="1290" y2="330" stroke="#222222" stroke-width="3" stroke-dasharray="6 8"/>
+<line x1="170" y1="690" x2="1230" y2="690" stroke="#222222" stroke-width="3"/>
+<line x1="110" y1="690" x2="160" y2="690" stroke="#222222" stroke-width="3" stroke-dasharray="6 8"/>
+<line x1="1240" y1="690" x2="1290" y2="690" stroke="#222222" stroke-width="3" stroke-dasharray="6 8"/>
+<text x="112" y="316" font-size="15" fill="#222222">a parallel line, placed by a self</text>
+<text x="112" y="716" font-size="15" fill="#222222">a parallel line, placed by a self</text>
+<line x1="430" y1="150" x2="430" y2="862" stroke="#b5501b" stroke-width="5" marker-end="url(#aho)"/>
+<line x1="970" y1="870" x2="970" y2="158" stroke="#1f5fae" stroke-width="5" marker-end="url(#ahb)"/>
+<text x="412" y="212" font-size="20" fill="#b5501b" text-anchor="end">prior</text>
+<text x="412" y="820" font-size="20" fill="#b5501b" text-anchor="end">next</text>
+<text x="988" y="212" font-size="20" fill="#1f5fae">next</text>
+<text x="988" y="820" font-size="20" fill="#1f5fae">prior</text>
+<text x="430" y="128" font-size="19" fill="#b5501b" text-anchor="middle">an identical self, facing down</text>
+<text x="970" y="902" font-size="19" fill="#1f5fae" text-anchor="middle">a self, forward as up</text>
+<line x1="700" y1="330" x2="700" y2="690" stroke="#8a8a8a" stroke-width="1.2"/>
+<line x1="430" y1="510" x2="970" y2="510" stroke="#8a8a8a" stroke-width="1.2"/>
+<line x1="430" y1="330" x2="970" y2="690" stroke="#8a8a8a" stroke-width="1.2"/>
+<line x1="318" y1="255" x2="402" y2="311" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<text x="306" y="246" font-size="15" fill="#222222" text-anchor="end">the other's priors flowing in</text>
+<line x1="1082" y1="765" x2="998" y2="709" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<text x="1094" y="784" font-size="15" fill="#222222">a self's priors flowing in</text>
+<line x1="317" y1="766" x2="1061" y2="269" stroke="#1a7f4b" stroke-width="3.5" marker-end="url(#aha)"/>
+<g transform="translate(852,458) rotate(-33.7)"><text x="0" y="0" font-size="15" fill="#1a7f4b" text-anchor="middle" stroke="#f3f0e8" stroke-width="4" paint-order="stroke">the co-linear 0 1, one forward aiming line</text></g>
+<circle cx="430" cy="330" r="17" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="430" y="336" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="970" cy="330" r="17" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="970" y="336" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="430" cy="690" r="17" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="430" y="696" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="970" cy="690" r="17" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="970" y="696" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="700" cy="510" r="23" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="700" y="518" font-size="22" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="700" cy="330" r="17" fill="#222222"/>
+<text x="700" y="336" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="700" cy="690" r="17" fill="#222222"/>
+<text x="700" y="696" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="430" cy="510" r="17" fill="#222222"/>
+<text x="430" y="516" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="970" cy="510" r="17" fill="#222222"/>
+<text x="970" y="516" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="700" y="374" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">next, along</text>
+<text x="700" y="660" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">prior, along</text>
+<text x="460" y="496" font-size="16" fill="#222222">prior, across</text>
+<text x="940" y="538" font-size="16" fill="#222222" text-anchor="end">next, across</text>
+<text x="660" y="494" font-size="17" fill="#222222" font-weight="bold">5</text>
+<text x="700" y="562" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">now, the no-thing</text>
+<text x="700" y="582" font-size="14" fill="#8a8a8a" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">all nows one same-named 0</text>
+<circle cx="1083" cy="254" r="21" fill="#1a7f4b"/>
+<text x="1083" y="260" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">+1</text>
+<text x="1115" y="252" font-size="17" fill="#1a7f4b" font-weight="bold">the tenth, the fifth 1</text>
+<text x="1115" y="273" font-size="14.5" fill="#222222">next in both next sequencings,</text>
+<text x="1115" y="292" font-size="14.5" fill="#222222">prior in neither</text>
+<circle cx="317" cy="766" r="21" fill="#ffffff" stroke="#1a7f4b" stroke-width="2.5" stroke-dasharray="5 4"/><text x="317" y="771" font-size="15" fill="#1a7f4b" text-anchor="middle" font-weight="bold">−1</text>
+<text x="285" y="767" font-size="14.5" fill="#222222" text-anchor="end">the tenth of the prior now,</text>
+<text x="285" y="786" font-size="14.5" fill="#222222" text-anchor="end">read from this now</text>
+<line x1="1246" y1="340" x2="1246" y2="680" stroke="#8a8a8a" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="1260" y="506" font-size="15" fill="#222222">self-bounded:</text><text x="1260" y="525" font-size="14" fill="#8a8a8a">the spacing</text><text x="1260" y="543" font-size="14" fill="#8a8a8a">selected by a self</text>
+<circle cx="616" cy="557" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="616" y="561.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">a</text>
+<circle cx="734" cy="304" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="734" y="308.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">b</text>
+<circle cx="900" cy="354" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="900" y="358.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">c</text>
+<circle cx="1079" cy="218" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="1079" y="222.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">d</text>
+<circle cx="321" cy="804" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="321" y="808.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">e</text>
+<circle cx="566" cy="634" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="566" y="638.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">f</text>
+<circle cx="1120" cy="896" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="1120" y="900.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">g</text>
+<circle cx="98" cy="311" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="98" y="315.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">h</text>
+<text x="60" y="964" font-size="17" fill="#222222" font-weight="bold">The one alternation</text>
+<text x="60" y="986" font-size="14.5" fill="#8a8a8a">odd, even, odd: 0 other-than-all,</text><text x="60" y="1005" font-size="14.5" fill="#8a8a8a">1 other-than-none; no twos</text>
+<circle cx="395" cy="1000" r="16" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="395" y="1006" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<text x="395" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">1st</text>
+<circle cx="463" cy="1000" r="16" fill="#222222"/>
+<text x="463" y="1006" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="463" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">2nd</text>
+<circle cx="531" cy="1000" r="16" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="531" y="1006" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<text x="531" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">3rd</text>
+<circle cx="599" cy="1000" r="16" fill="#222222"/>
+<text x="599" y="1006" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="599" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">4th</text>
+<circle cx="667" cy="1000" r="16" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="667" y="1006" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<text x="667" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">5th</text>
+<circle cx="735" cy="1000" r="16" fill="#222222"/>
+<text x="735" y="1006" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="735" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">6th</text>
+<circle cx="803" cy="1000" r="16" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="803" y="1006" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<text x="803" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">7th</text>
+<circle cx="871" cy="1000" r="16" fill="#222222"/>
+<text x="871" y="1006" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="871" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">8th</text>
+<circle cx="939" cy="1000" r="16" fill="#ffffff" stroke="#222222" stroke-width="2.5"/>
+<text x="939" y="1006" font-size="18" fill="#222222" text-anchor="middle" font-weight="bold">0</text>
+<text x="939" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">9th</text>
+<circle cx="1007" cy="1000" r="16" fill="#1a7f4b"/>
+<text x="1007" y="1006" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1007" y="1040" font-size="12.5" fill="#8a8a8a" text-anchor="middle">10th</text>
+<line x1="385" y1="964" x2="1017" y2="964" stroke="#1f5fae" stroke-width="2.5" marker-end="url(#ahb)"/>
+<text x="1033" y="969" font-size="14.5" fill="#1f5fae">a self: its own odd before even</text>
+<line x1="1017" y1="1058" x2="385" y2="1058" stroke="#b5501b" stroke-width="2.5" marker-end="url(#aho)"/>
+<text x="1033" y="1063" font-size="14.5" fill="#b5501b">the other: getting even before odd</text>
+<text x="1033" y="1005" font-size="14.5" fill="#1a7f4b">the tenth, the next now's opening</text>
+<circle cx="361" cy="1000" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="361" y="1004.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">i</text>
+<line x1="60" y1="1084" x2="1340" y2="1084" stroke="#d0d0d0" stroke-width="1"/>
+<text x="60" y="1112" font-size="15" fill="#222222" font-weight="bold">Each mark, and where its explaining lives</text>
+<circle cx="70" cy="1137" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1141.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">a</text>
+<text x="90" y="1142" font-size="14" fill="#222222">now, the universal no-thing; all nows one  <tspan fill="#8a8a8a">— rows 1000011, 1000100 · step 72</tspan></text>
+<circle cx="70" cy="1161" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1165.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">b</text>
+<text x="90" y="1166" font-size="14" fill="#222222">four 1s: two priors and two nexts  <tspan fill="#8a8a8a">— row 1000000 · the module The box of now</tspan></text>
+<circle cx="70" cy="1185" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1189.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">c</text>
+<text x="90" y="1190" font-size="14" fill="#222222">five 0s, the other-than distinguishing  <tspan fill="#8a8a8a">— rows 111110, 111111 · droplet at 6.3</tspan></text>
+<circle cx="70" cy="1209" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1213.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">d</text>
+<text x="90" y="1214" font-size="14" fill="#222222">the +1, the defining aiming of all nows  <tspan fill="#8a8a8a">— rows 1000001, 1000010</tspan></text>
+<circle cx="70" cy="1233" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1237.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">e</text>
+<text x="90" y="1238" font-size="14" fill="#222222">the −1, with the bottom left corner space  <tspan fill="#8a8a8a">— row 1000010 · droplet at 6.3</tspan></text>
+<circle cx="750" cy="1137" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1141.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">f</text>
+<text x="770" y="1142" font-size="14" fill="#222222">away from none, toward all  <tspan fill="#8a8a8a">— rows 1000010, 1000101, 1000111</tspan></text>
+<circle cx="750" cy="1161" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1165.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">g</text>
+<text x="770" y="1166" font-size="14" fill="#222222">two selves, four sequencings co-pulsing  <tspan fill="#8a8a8a">— row 1001001 · step 134</tspan></text>
+<circle cx="750" cy="1185" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1189.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">h</text>
+<text x="770" y="1190" font-size="14" fill="#222222">a self-bounded now  <tspan fill="#8a8a8a">— row 1000101</tspan></text>
+<circle cx="750" cy="1209" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1213.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">i</text>
+<text x="770" y="1214" font-size="14" fill="#222222">sequential other-than binary  <tspan fill="#8a8a8a">— rows 1000110, 1001000 · droplet at 3.1</tspan></text>
+<text x="740" y="1238" font-size="13" fill="#8a8a8a">rows: the sheet The Prime and Other-than Numbers · droplets: its gathering file · steps: Exhibit THIRTY</text>
+<text x="60" y="1268" font-size="15" fill="#222222">One form with each scale: the one now-existing universe · a living file · a sentence · one itching left foot.</text>
 </svg>

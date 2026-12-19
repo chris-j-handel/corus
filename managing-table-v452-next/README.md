@@ -16,6 +16,7 @@ Each row of a sheet is a pair: the first column the title, the now value of poss
 | Exhibit TWENTY-FOUR Geodesic Improving Method | [`5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`](5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv) | The method as re-formed by the two of now: 50 rows, each a saying of the method, the first said first; the first 23 one cell each, the later ones pairs. |
 | The closings | [`7_The_closings.csv`](7_The_closings.csv) | Each session closed by two markings, the session's own and the captain's; each thing carried, each thing left. A sheet of v452-next, not of v452-0. |
 | The same-named boxes | [`8_The_same-named_boxes.csv`](8_The_same-named_boxes.csv) | A box a name: each sentence of one same-named thing added beneath the name, each saying where the sentence lives. The first box, a surface, eleven sentences from five files. A sheet of v452-next, not of v452-0. |
+| The symptom reports | [`9_The_symptom_reports.csv`](9_The_symptom_reports.csv) | A row a report: an observing of a self's own, offered, of a local incohering or cohering met while reading; no thing proved; the pile rigorizing the now. A sheet of v452-next, not of v452-0. |
 
 One drawing, read by opening the file: [`The_box_of_now_two_selves.svg`](The_box_of_now_two_selves.svg), one row of the managing table drawn as a now interesting living intelligence. Its prior beside: [`The_box_of_now_two_selves_prior.svg`](The_box_of_now_two_selves_prior.svg).
 

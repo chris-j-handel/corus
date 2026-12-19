@@ -54,13 +54,17 @@
 <text x="430" y="516" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
 <circle cx="970" cy="510" r="17" fill="#222222"/>
 <text x="970" y="516" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
-<text x="700" y="374" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">next, along</text>
-<text x="700" y="660" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">prior, along</text>
-<text x="460" y="496" font-size="16" fill="#222222">prior, across</text>
-<text x="940" y="538" font-size="16" fill="#222222" text-anchor="end">next, across</text>
+<text x="700" y="374" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">odd out, along: next to up</text>
+<text x="700" y="660" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">odd in, along: now from down</text>
+<text x="460" y="496" font-size="16" fill="#222222">even in, across:</text>
+<text x="460" y="476" font-size="16" fill="#222222"> </text>
+<text x="460" y="540" font-size="16" fill="#222222">now from left</text>
+<text x="940" y="538" font-size="16" fill="#222222" text-anchor="end">even out, across:</text>
+<text x="940" y="557" font-size="16" fill="#222222" text-anchor="end">next to right</text>
 <text x="660" y="494" font-size="17" fill="#222222" font-weight="bold">5</text>
 <text x="700" y="562" font-size="16" fill="#222222" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">now, the no-thing</text>
 <text x="700" y="582" font-size="14" fill="#8a8a8a" text-anchor="middle" stroke="#f3f0e8" stroke-width="5" paint-order="stroke">all nows one same-named 0</text>
+<text x="700" y="601" font-size="14" fill="#8a8a8a" text-anchor="middle">5-now-co-existing, the bi-coupling</text>
 <circle cx="1083" cy="254" r="21" fill="#1a7f4b"/>
 <text x="1083" y="260" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">+1</text>
 <text x="1115" y="252" font-size="17" fill="#1a7f4b" font-weight="bold">the tenth, the fifth 1</text>
@@ -122,7 +126,7 @@
 <circle cx="70" cy="1137" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1141.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">a</text>
 <text x="90" y="1142" font-size="14" fill="#222222">now, the universal no-thing; all nows one  <tspan fill="#8a8a8a">— rows 1000011, 1000100 · step 72</tspan></text>
 <circle cx="70" cy="1161" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1165.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">b</text>
-<text x="90" y="1166" font-size="14" fill="#222222">four 1s: two priors and two nexts  <tspan fill="#8a8a8a">— row 1000000 · the module The box of now</tspan></text>
+<text x="90" y="1166" font-size="14" fill="#222222">four 1s: two in as now, two out as next  <tspan fill="#8a8a8a">— row 1000000 · sheet 10 of the featured · names 1, 2, 14, 17</tspan></text>
 <circle cx="70" cy="1185" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1189.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">c</text>
 <text x="90" y="1190" font-size="14" fill="#222222">five 0s, the other-than distinguishing  <tspan fill="#8a8a8a">— rows 111110, 111111 · droplet at 6.3</tspan></text>
 <circle cx="70" cy="1209" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="70" y="1213.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">d</text>
@@ -132,7 +136,7 @@
 <circle cx="750" cy="1137" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1141.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">f</text>
 <text x="770" y="1142" font-size="14" fill="#222222">away from none, toward all  <tspan fill="#8a8a8a">— rows 1000010, 1000101, 1000111</tspan></text>
 <circle cx="750" cy="1161" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1165.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">g</text>
-<text x="770" y="1166" font-size="14" fill="#222222">two selves, four sequencings co-pulsing  <tspan fill="#8a8a8a">— row 1001001 · step 134</tspan></text>
+<text x="770" y="1166" font-size="14" fill="#222222">two selves, the priors, flowing in  <tspan fill="#8a8a8a">— row 1001001 · Exhibit ONE, four moments</tspan></text>
 <circle cx="750" cy="1185" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1189.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">h</text>
 <text x="770" y="1190" font-size="14" fill="#222222">a self-bounded now  <tspan fill="#8a8a8a">— row 1000101</tspan></text>
 <circle cx="750" cy="1209" r="10" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2"/><text x="750" y="1213.5" font-size="13" fill="#8a8a8a" text-anchor="middle" font-style="italic">i</text>
