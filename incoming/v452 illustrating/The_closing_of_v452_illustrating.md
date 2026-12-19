@@ -9,7 +9,12 @@ Closed, reviewed by v437 captain: the two carried are where the page says, and e
 *Carried*
 
 - *The beat's column, a span's primes less one.* A droplet: the 49th drawing of v408illustrating marks a beat by *a prime with its next no more than 246 apart*, and at its nine spans by 4 that column is each span's primes less one, the widest to a next below 4,000,000 being 148, the 246 parting none of it. Its place: `gathering-value/The_Prime_and_Other-than_Numbers.md`, at 8.3. It aims with The Prime and Other-than Numbers.
+
+  *A suggesting for the next exploring.* Good so far: it rests on the drawing's own numbers, the beat's column read beside the 54th's me-parities at the same nine spans and the 49th's own ○ line of the widest, 148, with no new working. Not yet good: the 246 is the field's bound for prime pairs no more than 246 apart coming again without end, and at the drawn spans the beat is a span's primes less one at all nine; the droplet does not yet say at which span by 4 the beat first parts from a span's primes, or which bound the drawn spans can test. Next to look at: the field's table of the widest gaps between primes, for the first gap past 246 and the span by 4 it falls in, and the 54th's column of the widest, 6, 14, 20 and on to 148, as a beat the drawn spans can show.
+
 - *A next universe's twins, at two binary places and at one.* A droplet: the 54th drawing of v408illustrating says *A next universe births more twins* and draws it at spans by 4, two binary places, and at one binary place its own marks are two twins from 16 to 32 and two from 32 to 64. Its place: `gathering-value/The_Prime_and_Other-than_Numbers.md`, at 8.3. It aims with The Prime and Other-than Numbers.
+
+  *A suggesting for the next exploring.* Good so far: it is read from the drawing's own marks with no new working, and it says the drawing's claim in binary as it is, a next universe a next binary place and a span by 4 two places at once. Not yet good: it names one pair of places, 16 to 32 and 32 to 64, two and two, and it is not alone: by the field's list of twin pairs, 128 to 256 and 256 to 512 are seven and seven, and 2 to 4, 4 to 8 and 8 to 16 one at each; the droplet does not yet say at which places a next place has no more twins than its prior, or why spans by 4 smooth them out. Next to look at: the field's numbers of twin pairs at each binary place past 512, read place by place beside the 54th's spans, and v408primes' sentence 201, its *next universe* by 2 or by 4.
 
 *Left*
 
