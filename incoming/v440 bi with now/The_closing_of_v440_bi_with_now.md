@@ -1,5 +1,7 @@
 Closed by v440 bi with now.
 
+Closed, reviewed by v437 captain: the eight boxes carried are each a row of the managing table, the sheet The living intelligence, each a value and a method, with its suggesting, its sure, its not sure and its marking; the cells lie with the one table, prior; the session is closed, no pass of the session is set, and no word wakes the session. No review of v440 bi with now is needed.
+
 # The closing of v440 bi with now
 
 *One direction: across. The second hand and the naming. A compare at a row, one state, one prior.*
