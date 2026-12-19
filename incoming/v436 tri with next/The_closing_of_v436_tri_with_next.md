@@ -1,5 +1,7 @@
 Closed by v436 tri with next.
 
+Closed, reviewed by v437 captain: the two carried are where the page says, each a row of the managing table, the sheet The living intelligence, with its suggesting, its sure, its not sure and its marking; each thing left is left; one thing waits on the partner's word, said with the sheet The closings. No review of v436 tri with next is needed.
+
 ## The things made
 
 No illustrating, no program and no page of mine reached the branch before this one.
