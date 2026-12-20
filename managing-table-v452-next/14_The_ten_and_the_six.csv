@@ -41,4 +41,15 @@ row 13,,,0,1,0,1,0,1,0,1,0,1,0,1,0,0,1,0
 row 14,,,1,0,1,0,1,0,1,0,1,0,1,0,1,0,0,1
 row 15,,,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,0
 row 16,,,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
+"The same sixteen read eight and eight: with row 4 the two 1s lie at the middle of the first eight, 0 1 0 1 1 0 1 0; with row 8 one 1 lies with each eight, the first eight 0 1 0 1 0 1 0 1 and the second 1 0 1 0 1 0 1 0, each the other-than of the other; with row 12 the two 1s lie at the middle of the second eight. Eight rows from the middle of one eight to the middle of the other, and the crossing at the row between",,,,,,,,,,,,,,,,,,
+"One now box, two eight wides crossing: one eight entering along and one entering across, each 0 then 1. A place of the box holds two marks, its along mark and then its across mark: 0 0 neither, 1 0 along alone, 0 1 across alone, 1 1 both. A step along turns the along mark, a step across the across mark, and a step diagonal between is two steps, a now and a now, turning both: 0 0 then 1 1. Sixty-four places, sixteen of each",,,,,,,,,,,,,,,,,,
+across,,,0,1,0,1,0,1,0,1,,,,,,,,
+along 0,,,0 0,0 1,0 0,0 1,0 0,0 1,0 0,0 1,,,,,,,,
+along 1,,,1 0,1 1,1 0,1 1,1 0,1 1,1 0,1 1,,,,,,,,
+along 0,,,0 0,0 1,0 0,0 1,0 0,0 1,0 0,0 1,,,,,,,,
+along 1,,,1 0,1 1,1 0,1 1,1 0,1 1,1 0,1 1,,,,,,,,
+along 0,,,0 0,0 1,0 0,0 1,0 0,0 1,0 0,0 1,,,,,,,,
+along 1,,,1 0,1 1,1 0,1 1,1 0,1 1,1 0,1 1,,,,,,,,
+along 0,,,0 0,0 1,0 0,0 1,0 0,0 1,0 0,0 1,,,,,,,,
+along 1,,,1 0,1 1,1 0,1 1,1 0,1 1,1 0,1 1,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
