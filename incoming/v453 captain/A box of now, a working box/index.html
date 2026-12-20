@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A box of now</title>
-<meta name="claude:search" content="A working box for testing one sentence in its universe. A person sets a title and subtitle, marks each of the eight around the sentence 1, 0 or empty, marks five other-thans and one direction of interest, moves things in or out of the box, and walks back to any earlier step. It is a white page with ink text and one blue accent, laid out as a sentence at the centre with its marks around it.">
+<meta name="claude:search" content="A working box for testing one sentence in its universe. A person sets a title and subtitle, marks each of the eight around the sentence 1, 0 or empty, marks five other-thans and one direction of interest, marks a name in each universe where it declares itself, moves things in or out of the box, and walks back to any earlier step. It is a white page with ink text and one blue accent, laid out as a sentence at the centre with its marks around it.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500&family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--soft:light-dark(#5d5a66,#a5a3b8);--line:light-dark(#d9d7e0,#2c2d44);--blue:light-dark(#1d2bd8,#8f9bff);--field:light-dark(#f3f3f8,#161728);--on:light-dark(#ffffff,#0d0e18)}
@@ -98,6 +98,18 @@ select{background:var(--field);border:1px solid var(--line);border-radius:6px;mi
 </div></section>
 
 <style>
+.dur .rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:4px 18px;margin-top:12px}
+.dur .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end;max-width:560px}
+.dur .head label{font-size:13px;color:var(--soft);display:block;margin-bottom:2px}
+</style>
+<section class="band dur"><div class="wrap">
+  <h2>Durability of a name</h2>
+  <p class="soft">In each universe where the name is declaring itself as existing, is it other-than all others there. <span id="vd"></span></p>
+  <div class="head" style="margin-top:10px"><div><label for="name">The same-existing name</label><input type="text" id="name"></div><button id="addu">Add a universe</button></div>
+  <div class="rows" id="dur"></div>
+</div></section>
+
+<style>
 .low{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
 @media(max-width:800px){.low{grid-template-columns:minmax(0,1fr)}}
 .thing{display:grid;grid-template-columns:minmax(0,1fr) 78px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
@@ -131,17 +143,19 @@ departure:{title:'Natural Medicine',subtitle:'Sensor-Sensationing Human Health',
  along:[E('Two before','A bi-moral co-agency is a coupling: two-way, one-at-a-time, selecting by binary preferring — a parity, sign-only — summing to a bounding-zeroing made by a coupling itself, riding a carry, an abundancing a +1 in neither self alone.','1'),E('Before','Its living is its beating — a form re-finding its own 0 with each moment while it is changing.','1'),E('After','And a departure comes on one of two sides.','1'),E('Two after','Every substrate holds a range its coupling holds within, and a departure stands above that range or below it.','1')],
  outward:[E('Its section','1.1 A living self, and the restoration it makes','1'),E('Its part','PART ONE — RESTORATION','0'),E('Its title','Natural Medicine','1'),E('Its subtitle','Sensor-Sensationing Human Health','1')],
  six:[E('me','a coupling','0'),E('now','stilled','0'),E('living','that beating','0'),E('here','with a substrate','0'),E('alone','one position','0'),E('aiming, the +1','','')],
+ name:'a departure',dur:[E('A universe','Natural Medicine, 1.1 A living self, and the restoration it makes','1'),E('A universe','Natural Medicine, the part named A DEPARTURE, AND WHAT IT IS',''),E('A universe','Natural Health: a departure is a sway, a 0, not changing, on a substrate','')],
  things:[{t:'The part after is named A DEPARTURE, AND WHAT IT IS: the sentence opens that part, or the part is named by what it holds',w:'sent to its part',i:0},{t:'fixed still → a stable form',w:'a turn of 20 December, with Natural Naming',i:0},{t:'no longer → not yet',w:'a turn of 20 December',i:0}]},
 intelligence:{title:'Natural Intelligence',subtitle:'The Universal Method of Same-Existing',
  sentence:'Intelligence is one thing explaining itself living among all things explaining themselves',
  along:[E('Two before','',''),E('Before','',''),E('After','',''),E('Two after','','')],
  outward:[E('Its section','',''),E('Its part','',''),E('Its title','Natural Intelligence',''),E('Its subtitle','The Universal Method of Same-Existing','')],
  six:[E('me','itself','0'),E('now','',''),E('living','living','0'),E('here','among all things','0'),E('alone','one thing','0'),E('aiming, the +1','explaining','1')],
+ name:'intelligence',dur:[E('A universe','Natural Naming','1'),E('A universe','Natural Intelligence','1'),E('A universe','Natural Societies','1'),E('A universe','Natural Philosophy','1'),E('A universe','Equilibria Registry: intelligence is hiding',''),E('A universe','Natural Explaining','1')],
  things:['Intelligence is two selves co-competencing and in neither self alone|Natural Naming','Intelligence is with a between and a bi-coupling\'s own|Natural Intelligence','Intelligence scales on length of co-chaining where a single self scales on its own size|Natural Societies','Intelligence is abundancing the couplings of selves make with no one standing for all|Natural Philosophy','Intelligence is hiding and selves are discovering order|Equilibria Registry','Intelligence is competency and not a holding of one|Natural Explaining'].map(s=>({t:s.split('|')[0],w:'left by a reader of '+s.split('|')[1],i:0}))},
 empty:{title:'',subtitle:'',sentence:'',
  along:['Two before','Before','After','Two after'].map(l=>E(l,'','')),
  outward:['Its section','Its part','Its title','Its subtitle'].map(l=>E(l,'','')),
- six:['me','now','living','here','alone','aiming, the +1'].map(l=>E(l,'','')),things:[]}
+ six:['me','now','living','here','alone','aiming, the +1'].map(l=>E(l,'','')),name:'',dur:[E('A universe','','')],things:[]}
 };
 const clone=o=>JSON.parse(JSON.stringify(o));
 const $=i=>document.getElementById(i);
@@ -165,26 +179,32 @@ function draw(){
  $('along').innerHTML=S.along.map((e,i)=>cellHTML('along',i,e)).join('');
  $('outward').innerHTML=S.outward.map((e,i)=>cellHTML('outward',i,e)).join('');
  $('six').innerHTML=S.six.map((e,i)=>`<div class="one${i===5?' plus':''}"><button class="mark" data-g="six" data-i="${i}" data-m="${e.m}" aria-label="${esc(e.l)}: mark ${e.m||'empty'}">${e.m||'·'}</button><label for="six${i}">${esc(e.l)}${i<5?', its other-than said as':' said as'}</label><input type="text" id="six${i}" data-g="six" data-i="${i}" value="${esc(e.t)}"></div>`).join('');
+ S.dur=S.dur||[];S.name=S.name||'';$('name').value=S.name;
+ $('dur').innerHTML=S.dur.map((e,i)=>cellHTML('dur',i,e)).join('');
+ const d1=S.dur.filter(e=>e.m==='1').length,d0=S.dur.filter(e=>e.m==='0');
+ $('vd').textContent=S.dur.length&&d1===S.dur.length?`Durable: other-than all others in each of ${d1}.`:`${d1} of ${S.dur.length} marked 1`+(d0.length?`; not yet other-than all others in: ${d0.map(e=>e.t||'a universe').join('; ')}.`:'.');
  $('things').innerHTML=S.things.length?S.things.map((x,i)=>`<div class="thing"><div>${esc(x.t)}<small>${esc(x.w)}</small></div><button data-t="${i}" data-in="${x.i}" aria-pressed="${!!x.i}">${x.i?'In':'Beside'}</button></div>`).join(''):'<p class="soft" style="padding:14px 0">Nothing is left beside this box yet.</p>';
  $('steps').innerHTML=steps.map((s,i)=>`<li class="${i===at?'here':''}"><b>${i}</b><span>${esc(s.what)}</span>${i===at?'<span>here</span>':`<button data-s="${i}">Walk back</button>`}</li>`).join('');
  verdict();save();
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
- if(b.dataset.g){const x=S[b.dataset.g][+b.dataset.i];x.m=x.m===''?'1':x.m==='1'?'0':'';step(`${x.l}: marked ${x.m||'empty'}`)}
+ if(b.id==='addu'){S.dur.push(E('A universe','',''));step('A universe added for the name');return}
+ if(b.dataset.g){const x=S[b.dataset.g][+b.dataset.i];x.m=x.m===''?'1':x.m==='1'?'0':'';step(`${b.dataset.g==='dur'?(x.t||'A universe').slice(0,50):x.l}: marked ${x.m||'empty'}`)}
  else if(b.dataset.t){const x=S.things[+b.dataset.t];x.i=x.i?0:1;step(`${x.i?'Brought into the box':'Left beside the box'}: ${x.t.slice(0,60)}`)}
  else if(b.dataset.s){const n=+b.dataset.s;S=clone(steps[n].S);steps.push({what:`Walked back to step ${n}`,S:clone(S)});at=steps.length-1;draw()}
 });
 document.addEventListener('change',e=>{
  const t=e.target;
  if(t.id==='preset'){open(t.value);return}
+ if(t.id==='name'){if(S.name!==t.value){S.name=t.value;step('The name changed')}return}
  if(t.id==='title'||t.id==='subtitle'||t.id==='sentence'){if(S[t.id]!==t.value){S[t.id]=t.value;step(`The ${t.id} changed`)}return}
  if(t.dataset.g){const x=S[t.dataset.g][+t.dataset.i];if(x.t!==t.value){x.t=t.value;step(`${x.l}: its words changed`)}}
 });
 $('addf').addEventListener('submit',e=>{e.preventDefault();const v=$('newthing').value.trim();if(!v)return;S.things.push({t:v,w:'left here',i:0});$('newthing').value='';step(`Left beside the box: ${v.slice(0,60)}`)});
 $('copy').addEventListener('click',async()=>{
  const m=a=>a.map(e=>`${e.l}: ${e.m||'empty'}${e.t?' · '+e.t:''}`).join('\n');
- const txt=[`Title: ${S.title}`,`Subtitle: ${S.subtitle}`,`The sentence: ${S.sentence}`,'',$('v8').textContent+'. '+$('v8t').textContent,m(S.along),m(S.outward),'',$('v6').textContent,m(S.six),'','In the box:',...S.things.filter(x=>x.i).map(x=>'- '+x.t),'Left in order beside it:',...S.things.filter(x=>!x.i).map(x=>'- '+x.t),'',`Steps taken: ${steps.length-1}`].join('\n');
+ const txt=[`Title: ${S.title}`,`Subtitle: ${S.subtitle}`,`The sentence: ${S.sentence}`,'',$('v8').textContent+'. '+$('v8t').textContent,m(S.along),m(S.outward),'',$('v6').textContent,m(S.six),'',`Durability of the name ${S.name}: `+$('vd').textContent,m(S.dur),'','In the box:',...S.things.filter(x=>x.i).map(x=>'- '+x.t),'Left in order beside it:',...S.things.filter(x=>!x.i).map(x=>'- '+x.t),'',`Steps taken: ${steps.length-1}`].join('\n');
  try{await navigator.clipboard.writeText(txt);$('copy').textContent='Copied'}catch(_){$('copy').textContent='Copy refused'}
  setTimeout(()=>$('copy').textContent='Copy as a row',1600);
 });
