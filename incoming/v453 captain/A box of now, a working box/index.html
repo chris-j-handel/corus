@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A box of now</title>
+<meta name="claude:search" content="A working box for testing one sentence in its universe. A person sets a title and subtitle, marks each of the eight around the sentence 1, 0 or empty, marks five other-thans and one direction of interest, moves things in or out of the box, and walks back to any earlier step. It is a white page with ink text and one blue accent, laid out as a sentence at the centre with its marks around it.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--soft:light-dark(#5d5a66,#a5a3b8);--line:light-dark(#d9d7e0,#2c2d44);--blue:light-dark(#1d2bd8,#8f9bff);--field:light-dark(#f3f3f8,#161728);--on:light-dark(#ffffff,#0d0e18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(18px,3vw,36px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:500 clamp(30px,5vw,44px)/1.05 Spectral,Georgia,serif;margin:0}
+h2{font:500 22px/1.15 Spectral,Georgia,serif;margin:0 0 4px}
+p{margin:0}.soft{color:var(--soft);font-size:14px}
+button,input,textarea,select{font:inherit;color:inherit}
+textarea,input[type=text]{width:100%;background:var(--field);border:1px solid var(--line);border-radius:6px;padding:9px 10px;font-size:16px;resize:vertical}
+textarea:focus,input:focus,button:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+button{background:none;border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 14px;cursor:pointer}
+button.go{background:var(--blue);border-color:var(--blue);color:var(--on);font-weight:600}
+select{background:var(--field);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 10px;font-size:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between}
+.top div{flex:1 1 300px}
+.top nav{display:flex;flex-wrap:wrap;gap:8px}
+</style>
+<header class="band"><div class="wrap top">
+  <div><h1>A box of now</h1>
+  <p class="soft">One sentence in its universe. Mark what it lives with, move things in or out, and walk back to any step. The two filled boxes are from the session's table of 20 December.</p></div>
+  <nav><select id="preset" aria-label="Open a box">
+    <option value="departure">A departure, Natural Medicine</option>
+    <option value="intelligence">Intelligence, one thing explaining itself</option>
+    <option value="empty">An empty box</option></select>
+  <button id="copy" class="go">Copy as a row</button></nav>
+</div></header>
+
+<style>
+.uni{background:var(--blue);color:var(--on)}
+.uni .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.uni label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.uni input{background:color-mix(in srgb,var(--on) 14%,transparent);border-color:color-mix(in srgb,var(--on) 40%,transparent);color:var(--on)}
+.uni input:focus{outline-color:var(--on)}
+</style>
+<section class="band uni"><div class="wrap">
+  <div><label for="title">Title, the name of the universe</label><input type="text" id="title"></div>
+  <div><label for="subtitle">Subtitle, the method of other-than</label><input type="text" id="subtitle"></div>
+</div></section>
+
+<style>
+.core{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:900px){.core{grid-template-columns:minmax(0,1fr)}}
+.cell{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;align-items:start;margin-bottom:10px}
+.cell label{display:block;font-size:13px;color:var(--soft);margin-bottom:2px}
+.mark{width:52px;height:52px;border-radius:50%;font:500 24px/1 Spectral,serif;padding:0;border-width:2px}
+.mark[data-m="1"]{background:var(--blue);border-color:var(--blue);color:var(--on)}
+.mark[data-m="0"]{border-color:var(--ink)}
+.mark[data-m=""]{border-style:dashed;color:var(--soft)}
+#sentence{font:500 22px/1.3 Spectral,Georgia,serif;min-height:190px;background:var(--bg);border:2px solid var(--ink)}
+.verdict{margin-top:12px;padding:14px;border-radius:8px;background:var(--field)}
+.verdict b{font:500 26px/1.1 Spectral,serif;display:block}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:12px}
+.strip div{border-top:2px solid var(--ink);padding-top:6px;font-size:13px}
+.strip i{font-style:normal;display:block;font:500 20px/1.2 Spectral,serif;letter-spacing:2px}
+</style>
+<main class="band"><div class="wrap core">
+  <section><h2>Four along its page</h2><p class="soft">The sentences before and after it.</p><div id="along" style="margin-top:10px"></div></section>
+  <section>
+    <label for="sentence" class="soft">The sentence, as it was said, with its own marks</label>
+    <textarea id="sentence"></textarea>
+    <div class="verdict"><b id="v8"></b><p id="v8t" class="soft"></p></div>
+    <div class="strip" id="strip"></div>
+    <p class="soft" style="margin-top:10px">Each round mark turns with a click: empty, then 1, then 0. A 1: the sentence lives with it. A 0: not yet, and an improving is sent there. Empty: a not yet understanding.</p>
+  </section>
+  <section><h2>Four outward by scale</h2><p class="soft">Its section, part, title and subtitle.</p><div id="outward" style="margin-top:10px"></div></section>
+</div></main>
+
+<style>
+.six{background:var(--field)}
+.six .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:12px}
+.six .one{border-top:2px solid var(--ink);padding-top:8px}
+.six .one.plus{border-color:var(--blue)}
+.six .one label{font-size:13px;color:var(--soft);display:block;margin:6px 0 2px}
+.six input{background:var(--bg)}
+</style>
+<section class="band six"><div class="wrap">
+  <h2>A living universe: five 0s and one +1</h2>
+  <p class="soft" id="v6"></p>
+  <div class="grid" id="six"></div>
+</div></section>
+
+<style>
+.low{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+@media(max-width:800px){.low{grid-template-columns:minmax(0,1fr)}}
+.thing{display:grid;grid-template-columns:minmax(0,1fr) 78px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.thing small{display:block;color:var(--soft);font-size:13px}
+.thing button[data-in="1"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.add{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:12px}
+ol{margin:10px 0 0;padding:0;list-style:none;max-height:420px;overflow:auto}
+ol li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+ol li b{font:500 18px Spectral,serif}
+ol li.here{color:var(--blue)}
+ol button{min-height:36px;font-size:13px;padding:0 10px}
+</style>
+<section class="band"><div class="wrap low">
+  <div><h2>In the box, or left in order beside it</h2>
+    <p class="soft">An improving lives with all that is in the box. A suggestion is left in order for others to arrange. Nothing is removed.</p>
+    <div id="things"></div>
+    <form class="add" id="addf"><input type="text" id="newthing" placeholder="A sentence or a few words to leave beside the box" aria-label="A new suggestion"><button class="go">Leave it</button></form>
+  </div>
+  <div><h2>The steps</h2>
+    <p class="soft">Each change is a step. Walk back to any one and go forward again; the steps after it stay written.</p>
+    <ol id="steps"></ol>
+  </div>
+</div></section>
+
+<script>
+{
+const E=(l,t,m)=>({l,t,m});
+const P={
+departure:{title:'Natural Medicine',subtitle:'Sensor-Sensationing Human Health',
+ sentence:'A departure is that beating stilled with a substrate — a coupling fixed still with one position, no longer coming again.',
+ along:[E('Two before','A bi-moral co-agency is a coupling: two-way, one-at-a-time, selecting by binary preferring — a parity, sign-only — summing to a bounding-zeroing made by a coupling itself, riding a carry, an abundancing a +1 in neither self alone.','1'),E('Before','Its living is its beating — a form re-finding its own 0 with each moment while it is changing.','1'),E('After','And a departure comes on one of two sides.','1'),E('Two after','Every substrate holds a range its coupling holds within, and a departure stands above that range or below it.','1')],
+ outward:[E('Its section','1.1 A living self, and the restoration it makes','1'),E('Its part','PART ONE — RESTORATION','0'),E('Its title','Natural Medicine','1'),E('Its subtitle','Sensor-Sensationing Human Health','1')],
+ six:[E('me','a coupling','0'),E('now','stilled','0'),E('living','that beating','0'),E('here','with a substrate','0'),E('alone','one position','0'),E('aiming, the +1','','')],
+ things:[{t:'The part after is named A DEPARTURE, AND WHAT IT IS: the sentence opens that part, or the part is named by what it holds',w:'sent to its part',i:0},{t:'fixed still → a stable form',w:'a turn of 20 December, with Natural Naming',i:0},{t:'no longer → not yet',w:'a turn of 20 December',i:0}]},
+intelligence:{title:'Natural Intelligence',subtitle:'The Universal Method of Same-Existing',
+ sentence:'Intelligence is one thing explaining itself living among all things explaining themselves',
+ along:[E('Two before','',''),E('Before','',''),E('After','',''),E('Two after','','')],
+ outward:[E('Its section','',''),E('Its part','',''),E('Its title','Natural Intelligence',''),E('Its subtitle','The Universal Method of Same-Existing','')],
+ six:[E('me','itself','0'),E('now','',''),E('living','living','0'),E('here','among all things','0'),E('alone','one thing','0'),E('aiming, the +1','explaining','1')],
+ things:['Intelligence is two selves co-competencing and in neither self alone|Natural Naming','Intelligence is with a between and a bi-coupling\'s own|Natural Intelligence','Intelligence scales on length of co-chaining where a single self scales on its own size|Natural Societies','Intelligence is abundancing the couplings of selves make with no one standing for all|Natural Philosophy','Intelligence is hiding and selves are discovering order|Equilibria Registry','Intelligence is competency and not a holding of one|Natural Explaining'].map(s=>({t:s.split('|')[0],w:'left by a reader of '+s.split('|')[1],i:0}))},
+empty:{title:'',subtitle:'',sentence:'',
+ along:['Two before','Before','After','Two after'].map(l=>E(l,'','')),
+ outward:['Its section','Its part','Its title','Its subtitle'].map(l=>E(l,'','')),
+ six:['me','now','living','here','alone','aiming, the +1'].map(l=>E(l,'','')),things:[]}
+};
+const clone=o=>JSON.parse(JSON.stringify(o));
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S,steps,at;
+const save=()=>window.claude?.hot?.snapshot(()=>({S,steps,at,p:$('preset').value}));
+const step=what=>{steps.push({what,S:clone(S)});at=steps.length-1;draw()};
+const open=k=>{S=clone(P[k]);steps=[{what:'The box as first laid',S:clone(S)}];at=0;draw()};
+const cellHTML=(g,i,e)=>`<div class="cell"><button class="mark" data-g="${g}" data-i="${i}" data-m="${e.m}" aria-label="${esc(e.l)}: mark ${e.m||'empty'}">${e.m||'·'}</button><div><label for="${g}${i}">${esc(e.l)}</label><textarea id="${g}${i}" rows="2" data-g="${g}" data-i="${i}">${esc(e.t)}</textarea></div></div>`;
+function verdict(){
+ const all=[...S.along,...S.outward],ones=all.filter(e=>e.m==='1').length,zs=all.filter(e=>e.m==='0'),em=all.filter(e=>e.m==='').length;
+ $('v8').textContent=ones===8?'All 8':'None of the 8 yet';
+ $('v8t').textContent=ones===8?'The sentence lives with each of its eight.':`${ones} of 8 marked 1`+(zs.length?`. An improving is sent to: ${zs.map(e=>e.l.toLowerCase()).join(', ')}`:'')+(em?`. ${em} empty.`:'.');
+ const dots=a=>a.map(e=>e.m===''?'·':e.m).join(' ');
+ $('strip').innerHTML=[['prior',S.along.slice(0,2)],['now',[{m:S.sentence?'1':''}]],['next',S.along.slice(2)],['same, outward',S.outward]].map(([n,a])=>`<div>${n}<i>${dots(a)}</i></div>`).join('');
+ const z=S.six.slice(0,5).filter(e=>e.m==='0').length,p=S.six[5].m==='1';
+ $('v6').textContent=`${z} of five 0s said, and the +1 ${p?'said':'empty'}`+(z===5&&p?': a living universe, with its direction of interest.':z===5?': five other-thans, and its direction of interest not yet said.':'.');
+}
+function draw(){
+ $('title').value=S.title;$('subtitle').value=S.subtitle;$('sentence').value=S.sentence;
+ $('along').innerHTML=S.along.map((e,i)=>cellHTML('along',i,e)).join('');
+ $('outward').innerHTML=S.outward.map((e,i)=>cellHTML('outward',i,e)).join('');
+ $('six').innerHTML=S.six.map((e,i)=>`<div class="one${i===5?' plus':''}"><button class="mark" data-g="six" data-i="${i}" data-m="${e.m}" aria-label="${esc(e.l)}: mark ${e.m||'empty'}">${e.m||'·'}</button><label for="six${i}">${esc(e.l)}${i<5?', its other-than said as':' said as'}</label><input type="text" id="six${i}" data-g="six" data-i="${i}" value="${esc(e.t)}"></div>`).join('');
+ $('things').innerHTML=S.things.length?S.things.map((x,i)=>`<div class="thing"><div>${esc(x.t)}<small>${esc(x.w)}</small></div><button data-t="${i}" data-in="${x.i}" aria-pressed="${!!x.i}">${x.i?'In':'Beside'}</button></div>`).join(''):'<p class="soft" style="padding:14px 0">Nothing is left beside this box yet.</p>';
+ $('steps').innerHTML=steps.map((s,i)=>`<li class="${i===at?'here':''}"><b>${i}</b><span>${esc(s.what)}</span>${i===at?'<span>here</span>':`<button data-s="${i}">Walk back</button>`}</li>`).join('');
+ verdict();save();
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.g){const x=S[b.dataset.g][+b.dataset.i];x.m=x.m===''?'1':x.m==='1'?'0':'';step(`${x.l}: marked ${x.m||'empty'}`)}
+ else if(b.dataset.t){const x=S.things[+b.dataset.t];x.i=x.i?0:1;step(`${x.i?'Brought into the box':'Left beside the box'}: ${x.t.slice(0,60)}`)}
+ else if(b.dataset.s){const n=+b.dataset.s;S=clone(steps[n].S);steps.push({what:`Walked back to step ${n}`,S:clone(S)});at=steps.length-1;draw()}
+});
+document.addEventListener('change',e=>{
+ const t=e.target;
+ if(t.id==='preset'){open(t.value);return}
+ if(t.id==='title'||t.id==='subtitle'||t.id==='sentence'){if(S[t.id]!==t.value){S[t.id]=t.value;step(`The ${t.id} changed`)}return}
+ if(t.dataset.g){const x=S[t.dataset.g][+t.dataset.i];if(x.t!==t.value){x.t=t.value;step(`${x.l}: its words changed`)}}
+});
+$('addf').addEventListener('submit',e=>{e.preventDefault();const v=$('newthing').value.trim();if(!v)return;S.things.push({t:v,w:'left here',i:0});$('newthing').value='';step(`Left beside the box: ${v.slice(0,60)}`)});
+$('copy').addEventListener('click',async()=>{
+ const m=a=>a.map(e=>`${e.l}: ${e.m||'empty'}${e.t?' · '+e.t:''}`).join('\n');
+ const txt=[`Title: ${S.title}`,`Subtitle: ${S.subtitle}`,`The sentence: ${S.sentence}`,'',$('v8').textContent+'. '+$('v8t').textContent,m(S.along),m(S.outward),'',$('v6').textContent,m(S.six),'','In the box:',...S.things.filter(x=>x.i).map(x=>'- '+x.t),'Left in order beside it:',...S.things.filter(x=>!x.i).map(x=>'- '+x.t),'',`Steps taken: ${steps.length-1}`].join('\n');
+ try{await navigator.clipboard.writeText(txt);$('copy').textContent='Copied'}catch(_){$('copy').textContent='Copy refused'}
+ setTimeout(()=>$('copy').textContent='Copy as a row',1600);
+});
+const start=d=>{if(d&&d.S){S=d.S;steps=d.steps;at=d.at;if(d.p)$('preset').value=d.p;draw()}else open('departure')};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
