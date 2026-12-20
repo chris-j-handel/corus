@@ -18,7 +18,17 @@ v453 captain is living, pairing with the partner, and no other session is living
 
 **Added with this session.** Four sheets: The symptom reports, 264 reports; The numbers, the 42 numbers of the parts list of the device; The now rows, one row, empty; and nine boxes with the sheet The same-named boxes. Two drawings written over, The box of now, two selves and The binary resolver, each bump explained with its row. Eight droplets laid with four gathering files, 6,004 droplets in all by the captain's mark. The words opening three kinds of reader, with the contents sheet.
 
-**What waits.** The second marking of the closing of v437 captain, not yet given. Sixteen illustrating rows of the interest of now, not yet read. Forty-one numbers, not yet pulled. Two sentences for the opening of Natural Intelligence, lying as a droplet with its gathering file, its living file unchanged. Each report of the sheet The symptom reports is open, and none is sorted by what is next. The partner's word of 17 December stands: no maker of a drawing of the interest of now is executed.
+**No thing waits.** What could be done, in the easiest best order for the living health of the living files, as the captain assessed with the pause; each is a doing and none a waiting:
+
+1. Clear the captain's own noise from the table: a marking that says no marking, in 38 cells, and the captain's notes within state cells, moved to the sheet The symptom reports. The table alone.
+2. Give the second marking to the closing of v437 captain. One line.
+3. Mark each report of the sheet The symptom reports 1, 0 or empty, by what is next. The table alone.
+4. Read two sentences together, a reader a pair, beginning with the 23 opening sentences of Natural Intelligence, each a row with no second half. The words are with the contents sheet.
+5. The mends of one line the table already names, each with the partner's yes, each a change of a living file: step 192 and the title of the interest of now; the subtitles of Exhibit TWENTY-ONE and Exhibit TWENTY-FIVE; two sentences for the opening.
+6. Read the sixteen illustrating rows not yet read, and pull the 41 numbers not yet pulled.
+7. Read the two drafts of next versions, 3,181 lines, the largest and the hardest.
+
+**Safe, tested with the pause:** the branch main with the service and the captain's copy are one; 89 writings since the captain landed, each kept; no living file changed and no file removed; each sheet reads whole; each writing built the site.
 
 ## Where this now is
 
