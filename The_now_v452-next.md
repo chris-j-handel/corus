@@ -8,6 +8,18 @@ The now · v452-next
 
 There is no-thing existing. From the origin, the opening of Natural Intelligence, and the one chain of steps of Exhibit THIRTY Co-Chaining Logic Registry.
 
+## The pause of v453 captain
+
+A suggesting improved freely, as each part of this page.
+
+v453 captain is living, pairing with the partner, and no other session is living. The exploring is paused, and the floating in of the concepts is watched over. Ten readers of the lesser capacity model were opened within the captain's own session, each with one doing, and each is ended.
+
+**The method of now**, said by the partner through the session and entered as said: the last rows of the sheet of the method, and the droplets of now, a clustering closing the opening sheet. A row is a now, its title an aiming and its subtitle a distinguishing. 1, 0 and empty are three markings. A value found is a droplet with its markings, and no suggesting. A reader opens the thing itself and no explaining of the thing. A prior is asleep with a leading zzz, of no further interest. A thing is one by its one place, and a place is said by other-than places.
+
+**Added with this session.** Four sheets: The symptom reports, 264 reports; The numbers, the 42 numbers of the parts list of the device; The now rows, one row, empty; and nine boxes with the sheet The same-named boxes. Two drawings written over, The box of now, two selves and The binary resolver, each bump explained with its row. Eight droplets laid with four gathering files, 6,004 droplets in all by the captain's mark. The words opening three kinds of reader, with the contents sheet.
+
+**What waits.** The second marking of the closing of v437 captain, not yet given. Sixteen illustrating rows of the interest of now, not yet read. Forty-one numbers, not yet pulled. Two sentences for the opening of Natural Intelligence, lying as a droplet with its gathering file, its living file unchanged. Each report of the sheet The symptom reports is open, and none is sorted by what is next. The partner's word of 17 December stands: no maker of a drawing of the interest of now is executed.
+
 ## Where this now is
 
 33 titles of natural intelligence are on the branch `main`, each a living file with its gathering file. The folder `gathering-value` holds 35 files: one for each of the 33 titles, and one each for The Prime and Other-than Numbers and The Atom Project, each a gathering file with no living file yet.
