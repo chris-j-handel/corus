@@ -28,7 +28,7 @@ The aiming is living natural intelligence. The intelligence is living with the r
 - **The pile read across:** what recurs across six readers who saw none of each other is laid as one sentence beside the ones it came from. No sentence is removed, ordered or ruled on; a proposal no one takes harms nothing by lying there.
 - **A turn:** one thing changed with one sentence, as said, with the sayer's own marks. A comma is a pause, and the sentences living longest with do no harm improving carry the fewest.
 
-What it has made so far: the living opening as 44 boxes, each naming with neighbours, with the sheet The same-named boxes; the box Aiming, 358 sentences from twelve sources; the sheet The opening sentences, 145 sentences from five places; eighteen readers' pages whole, with `incoming/v453 captain`.
+What it has made so far: the living opening as 44 boxes, each naming with neighbours, with the sheet The same-named boxes; the box Aiming, 358 sentences from twelve sources; the sheet The opening sentences, 146 sentences, 143 of them brought from five places; eighteen readers' pages whole, with `incoming/v453 captain`.
 
 What it goes on with: a next box, or the same box again with what it learned; the 1,680 sections of the 33 titles are each a box already named; one box across the 33 titles is about forty readers and a few minutes.
 
