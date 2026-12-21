@@ -1,0 +1,14 @@
+THE SENTENCE
+Number 111 in the pile of 24: "One hundred forty-six less one hundred twenty is twenty-six, a far side of twenty-four about twenty-five, 24 × 26 = 25² − 1, and three twenty-sixes and two are eighty, a fourth seam."
+Lives in Exhibit_THREE_Natural_Numbers_v402mgr.md, 6.5 Three times and two more, sixteen to four hundred forty.
+
+WHAT IT OBLIGES
+The explaining of 26 has to hold 26 as a far side of 24 about 25 and as the one that, taken three times with two more, lands on the seam 80, and it also has to hold 26 as what is left of 146 when 120 is taken off. So 26 must be a far side of 24 by the product 24 × 26 = 25² − 1, a step of the three-times-and-two-more going seam to seam, and a number reached from 146 past the ring of 120. All three have to be one 26 at once.
+
+LIVES WITH IT OR NOT
+Yes, in the main. The explaining says "a far side of 24 about 25 (22 × 26 = 24² − 4, 24 × 26 = 25² − 1)" and "the seam from 8 · T_j to 8 · T_(3j+1) (eight to twenty-six to eighty, with 3 × 26 + 2 = 80, one of three gaps of twenty-six)", and the sentence says the same two things. The one part the explaining does not yet carry is 146 − 120 = 26, 26 as the amount 146 stands past the ring of 120. Not known whether the explaining lives with that, because it is not said there. The sentence's "a fourth seam" for 80 is also not said there, though the explaining names 80 as a seam.
+
+NEXT
+110: "Three times and two more, and again, goes seam to seam, 8 · T_j to 8 · T_(3j + 1): nought to two to eight, eight to twenty-six to eighty..." (26 is named in the seam step itself.)
+94: "Their products part from twenty-four squared by square of its step, 23 × 25 = 24² − 1 and 22 × 26 = 24² − 4." (the 22 × 26 of the explaining.)
+66: "Twenty up, rotation 3, 6, 5, 4 is 23, 26, 25, 24, round to 24, twenty up from corus with 4." (the podaling 23, 26, 25, 24 of the explaining; 37, 103, 130 and 145 say it too.)

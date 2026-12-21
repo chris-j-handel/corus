@@ -1,0 +1,16 @@
+THE SENTENCE
+Number 53 in the pile of 25 (one before, along of 26), word for word as it lies:
+"One hundred forty-six less one hundred twenty is twenty-six, a far side of twenty-four about twenty-five, 24 × 26 = 25² − 1, and three twenty-sixes and two are eighty, a fourth seam."
+It lives in Exhibit_THREE_Natural_Numbers_v402mgr.md, 6.5 Three times and two more, sixteen to four hundred forty.
+(One sentence is brought. Number 6, the baboon sentence, is nearly as rigorizing and comes first under NEXT.)
+
+WHAT IT OBLIGES
+The explaining of 26 has to hold 26 as the far side of 24 about 25, so that 25 stands as the waist between 24 and 26 and 25² − 1 is the product of its prior and next. It has to hold 26 as the step in "three twenty-sixes and two are eighty", so that 80 is reached from 26 by 3 × 26 + 2. It also has to let 120 and 146 be places that 26 is the gap between, and not only seams where 26 appears.
+
+LIVES WITH IT OR NOT
+Yes, as it stands. The explaining already says "a far side of 24 about 25 (22 × 26 = 24² − 4, 24 × 26 = 25² − 1)" and "with 3 × 26 + 2 = 80, one of three gaps of twenty-six". The arithmetic checks: 24 × 26 = 624 = 625 − 1, and 3 × 26 + 2 = 80. Two things are not known. The explaining does not use the 146 − 120 = 26 step. It also does not say whether the sentence's "a fourth seam" is the same seam as its "seam from 8 · T_j to 8 · T_(3j+1)".
+
+NEXT
+49: 23 × 25 = 24² − 1 and 22 × 26 = 24² − 4, the same far-side step the explaining uses for 22 and 26.
+6: 26 olive baboons in one troop, 25 of them giving places, which meets the explaining's count of 26 baboons. It asks what the one who is not giving places is to 25.
+41: 24, 25, 26 are one odd over two even, against 23, 24, 25 as two odd over one even, which gives 26 its parity place in the exchange.
