@@ -1,0 +1,86 @@
+number,word,what the word is doing,anything else of interest
+1,last,"going on, no end: the set has no final member","same shape as 3 and 6; between"
+2,all,"reaching over the whole set: every number from two up gets one product","'one way' is a second all-like claim inside; between"
+3,last,"going on, no end: no final prime in the progression","condition about 'no factor in common' sits before the no-end claim"
+4,all,"reaching over the whole set: the claim holds at every square in turn","'at all squares' also reads as one after the next"
+5,all,"reaching over the whole set: every even number from four up","bare claim; between though 30 and 31 are dissolved"
+6,last,"going on, no end: no final pair","paired with 1 and 3 as a no-end claim"
+7,all,"reaching over the whole set: 'past all numbers' the +1 prime keeps coming","also a going-on in the background"
+8,each,"each with its own: each prime paired with its own square","asked as 'whether'; same sentence as 64, which is also between"
+9,each,"each with its own: confinement goes with each hadron; each one has no part to isolate","physics words and the explaining's own words mixed; 'no longer' marks a crossing"
+10,each,"each with its own: the same +1 comes with each scale, scale by scale","coined words (abundancing, co-chain); 'in neither self alone'"
+11,any,"pick any, then it follows: a binary holds at whatever width","the 'any' frees the width; not a claim over a set"
+12,each,"each with its own: each collar and each organ paired with its seam","long coined sentence; 'whether' leaves it open"
+13,last,"at the end of an ordering: 'the last row first' turns the order around","'each row' also here, each row co-chaining; both words in one sentence"
+14,last,"at the end of an ordering: the torus that breaks last as the coupling grows","dissolved; the only 'last' that is an ordinal place in a field's result; exact numbers given"
+15,whole,"kept whole as a name: 'whole-number' is a fixed kind of number, not a quantity word","no 'every' here at all; the word is part of a compound"
+16,each,"each with its own: each twin pair past 3 and 5 has the same form 6k-1, 6k+1","a list of cases, each one shown"
+17,without end,"going on, no end: twin primes with no last pair, named as the conjecture","same words as 69 and near 70; 17 between, 69 and 70 dissolved"
+18,any,"not one anywhere: no bound or proof reaches any problem in NP, any Boolean function","a long list of absences; the any only lives inside a no"
+19,any / each,"pick any, then it follows: any rejection is a rejection of the joint hypothesis; each anomaly gets absorbed","a stated law of that field, 'undisputed there'"
+20,any,"pick any, then it follows: any test of efficiency is a test of the joint hypothesis","in brackets; shorter repeat of 19 in the approaches list"
+21,every,"reaching over the whole set: every special-science law requires such conditions, as one reading","dissolved; a disputed posit; the every sits in a reading the sentence does not own"
+22,every,"reaching over the whole set: the orbit of every positive integer reaches 1","a bare statement in the field's own words, yet between, unlike 30 and 31"
+23,all,"nearly all: 'almost all' orbits, 'almost all' starting numbers","the all is softened both times; says even the sharpened form is as hard as the whole"
+24,each,"one after the next: each added factor raises the ceiling","counting-up use; whether it converges is open"
+25,all,"reaching over the whole set: all animals sleep, because no counter-case is found","the all rests on not finding a no; 'no importance of its own' nearby"
+26,each,"each with its own: each premise is plausible alone, though together they puzzle","'not exceptionless' also marks a general rule with room for exceptions"
+27,all,"reaching over the whole set: all such treatments differ by zero, taken pooled","contrast with 28, where 'every pair' is taken one by one"
+28,every,"each with its own: every pair of therapies compared separately, instead of one overall number","opposes the pooled all of 27; the same claim, two ways of reaching"
+29,all,"all as one lump: increase, turning point and decline can all be recovered together","'throughout' also carries a going-through"
+30,every,"reaching over the whole set: every non-trivial zero has real part one half","dissolved; bare claim"
+31,any,"reaching over the whole set: any compact simple gauge group, whichever is picked","dissolved; the 'any' here is a free pick that must hold for all"
+32,each,"four named in turn: each of the four problems carries what it turns on","between, though 33 to 36 on the same four are dissolved; 'any solutions at all' also has an 'at all' of absence"
+33,every / each,"four named in turn: every zero, every Hodge class, every curve, every group, each its own claim","dissolved; the list of every is the whole sentence"
+34,every,"four named in turn: every zero, every class on every variety, every curve, every group","dissolved; repeat of 33 in new words"
+35,each,"four named in turn: each case ends in a proof or a counterexample","dissolved; the counterexample list is also four, one each"
+36,each,"four named in turn: each problem has its own record of verified cases","dissolved; field's record only; 'at Persistence' is a place name from the explaining"
+37,every,"reaching over the whole set, but only the set checked: matches every range checked","'infinitely many' also in it, a no-end claim; the every is bounded by what has been tried"
+38,any,"not one anywhere: no bound stronger than six from any sieve method","the any lives under a no and a barrier"
+39,infinitely,"going on, no end: finitely or infinitely many twin primes, both fit","the sum's convergence leaves the no-end open"
+40,every,"reaching over the whole set: every degree has a finite bound; 'each field' also","dissolved; a ladder of degrees; 'no negation is defended'"
+41,every,"reaching over the whole set: an algorithm tells every instance apart at some fixed gap","between; 'distinguishes' is a word near our question"
+42,every,"pick any, then it follows: for every positive beta, a bound, in a shrinking ladder","a ladder of bounds with a gap standing between them"
+43,every,"reaching over the whole set: every polynomial map of that kind has an inverse","dissolved; refuted in dimension three, open in the plane: a claim broken in part"
+44,any,"pick any, then it follows: for any given epsilon a constant exists","same claim as 45 and 50; between in all three"
+45,each,"pick any, then it follows: uniformly over triples for each epsilon","the every of 44 turned into each"
+46,all,"reaching over the whole set: all singularities hidden; 'each one' clothed by a horizon","dissolved; 'indefinitely' is also a going-on"
+47,each,"one after the next: aiming is away from +1 gap at each moment","coined words; same sentence is quoted in 63"
+48,each,"each with its own: each theorem an axis opening on its own assumption","'any' none; coined words; 'a third account' as one of three"
+49,each / last,"each with its own: each graph, each theorem its own measuring; 'a last before it' the end of a fixing","both words in one sentence; last as an end position"
+50,each,"each with its own: each triple and each epsilon get a bound","same claim as 44 and 45 told plainly; between"
+51,each,"four named in turn: each of four posings with its own seat","same four problems as 33 to 36 but between"
+52,each,"each with its own: each conjecture with its own falsifier","'none' also: none of this touches the truth value"
+53,each,"one after the next: each test needs a model, each model needs prices","a chain of needs; 'one at a time' also"
+54,all,"all as one lump: all three positive","a tiny group of three; the sentence is very short"
+55,each,"each with its own: each name met before the qualifying it needs","'no circle' used twice; the words are about reading a definition"
+56,all,"reaching over the whole set: the claim 'all primes are twin primes', held as a frame and not as living pairing","a claim named, then limited"
+57,all,"reaching over the whole set: the same claim, said to be 'a different word' under the gap-2 definition","the sentence itself says one word is two; a close mirror of our question"
+58,all,"not one anywhere: 3 is not on the ladder 'at all'","'at all' as absolute absence"
+59,each,"one after the next: each pass of the loop has its 0 once","a repeating turn; each 0 again after twice its number"
+60,all,"all as one lump: all this is a society, uranium, salt and ice alike","'alike' joins the list"
+61,each,"each with its own: the chain's step of four parities with each scale","short; a field's result mentioned"
+62,each,"each with its own: each me-parity one self's, each name's root, each a same-as","the word appears about five times as a rule; 'each other's' is a different coined use"
+63,each,"one after the next: each sentence re-said by its meaning","quotes 47, which has 'each moment' inside it"
+64,each / whole,"each with its own: each prime with its square; 'a whole of twenty-fours' is a full count of units","same sentence as 8, in the explaining's words; between both times"
+65,each,"one after the next: each step orthogonal to its prior; 'winding on' going on","the going-on word is not a listed word but a no-end sense"
+66,winding on,"going on, no end: 'winding on, open' set against 'closing at none'","a no-end that is opposed to closing; also 'whole' not here"
+67,every / whole,"kept whole: 'going on whole' a field's result left as the field has it","this sentence lists what dissolving does to words; the word 'every integer' stays as is"
+68,whole / each,"kept whole: field's own words 'going on whole'; each at its fixing","another dissolving list; 'nowhere' within"
+69,without end,"going on, no end: twin primes with no last pair","dissolved; same words as 17, which is between"
+70,infinitely,"going on, no end: infinitely many pairs differing by two, as a question","dissolved; asked and not stated"
+found,reaching over the whole set,"a claim that runs over every member (all, every, any): about 17 sentences: 2,4,5,7,21,22,25,27,30,31,33,34,40,41,43,46,56,57 (18 with 21 and 25 included). 7 dissolved (21,30,31,33,34,40,43,46 are 8 with 21), the rest between",
+found,going on no end,"a no-end or no-last claim: 1,3,6,17,37,39,65,66,69,70 are 10 sentences; 2 dissolved (69,70) and 8 between",
+found,each with its own,"each (or every) tied one to one to its own partner: about 22 sentences (8,9,10,12,16,26,28,45,48,49,50,51,52,55,61,62,64,68 and a few more); nearly all between, none dissolved in this use",
+found,one after the next,"each used for stepwise going: 13,24,47,53,59,63,65, 7 sentences, all between",
+found,pick any then it follows,"any or every as a free pick that must then hold: 11,19,20,31,42,44,45,50, 8 sentences; 31 dissolved, 7 between",
+found,four named in turn,"each or every for the four problems one by one: 32,33,34,35,36,51,52, 7 sentences; 33,34,35,36 dissolved and 32,51,52 between",
+found,at the end of an ordering,"last as a place: 13,14,49, 3 sentences; 14 dissolved, 13 and 49 between",
+found,not one anywhere,"any or all inside a no: 18,38,58 plus 25 by absence, about 4 sentences, all between",
+found,kept whole,"whole as left unbroken or a full count: 15,64,67,68, 4 sentences, all between",
+found,all as one lump,"all gathering a small named group together: 29,54,60, 3 sentences, all between",
+found,never not is missing,"no sentence in the pile stands as never not: 13 are dissolved and 57 are between, so the pile cannot show the same word in a never-not sentence",
+found,same sentence two states,"17 (between) and 69 (dissolved) are the same sentence, only 69 has a title in front; 8 and 64 and 47 and 63 are same-sentence pairs both between; 32 and 33 to 36 are the same four problems, between against dissolved",
+found,dissolved are the field's own posing,"all 13 dissolved sentences are a field's own claim or record with little of the explaining's coined words; but about two dozen between sentences are also field's own posing (2,5,22,27,44 and so on), so it is a mark of dissolved and no more",
+found,every goes dissolved and each goes between,"bare every claims fall dissolved (30,31,33,34,40,43), while each-with-its-own lives in between; in 27 and 28 the same claim is told pooled (all) and one by one (every pair)",
+found,sentence that names the word being two,"57 says 'a different word' for the same all-primes claim; 67 and 68 list how dissolving turns each word to the field's own and keeps it whole; these are the places where the two words get said to be two",

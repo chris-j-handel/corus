@@ -1,0 +1,84 @@
+number,word,what the word is doing there,anything else of interest
+71,all,reaching over every number in a field's asking,"states 'by their own words' they are with the ten; dissolved"
+72,all,reaching over every pair of squares in a bound claim,
+73,whole; never,whole = plain integers; never = excludes the both-ways case,"never by both is an exclusion inside a conjecture"
+74,last,a last = a final item sought (last twin pair),"the word names the thing asked for; between"
+75,whole; never; all,whole = the entire square; never = leaves out the whole; all numbers reaches over everything,"near twin of 105 (all numbers, lead of the square's side) but 105 is between; this one adds 'never of its whole'"
+76,last,no last = endless numbers,
+77,whole; last,whole = integer counts; no last = endless nearing,
+78,all; whole,all as a noun for a closed totality; whole = integer wording,"three passes listed; between"
+79,whole,whole-number = integer wording of the hypothesis,"fragment only; same phrase as 92 and 83"
+80,every,reaching over each zero in the registry statement,
+81,all or none,all-or-none = a yes or no for the whole,"same words as 91"
+82,all; last,no last = endless; all = the whole as a thing no executing finishes,
+83,whole,whole numbers = the integer-only way of saying it,
+84,all,reaching over all numbers; says what neither covers,
+85,never,never = a bound that holds (never strays past about root x),
+86,each; every,each = one at a time versus every at once,"sets one-by-one against all-at-once; dissolved"
+87,every,every span at once = the whole reach together,
+88,every; all,every = each item generated; all spans = what is not settled; contrast with span by span,"same one-by-one versus all-at-once pairing as 86 but this one is between"
+89,all,all the zeros confined to a strip = whole set kept in one place,
+90,every; any,every direction; any number = a asked reach from a chosen start,"a person's question"
+91,all,all or none = hypothesis as a yes or no,"repeats 81"
+92,whole,whole-number saying of the hypothesis,"same as 79 with the by-nand wording of 78"
+93,all,all the possible reasons = a request for as many as can be seen,"a person's request"
+94,all; all or none,all the zeros = the whole set; all or none = clear yes or no asked for,"a person's request; the only person's request here that dissolved"
+95,all,all of interest = a request for everything,"a person's request"
+96,last,a last = a final item; Euclid's no last = endless,"a list of open problems"
+97,whole,whole = complete as a staircase; whole numbers = integer wording,"two senses of whole in one sentence; twin of 102"
+98,never,never = a proved negative (one short is never two squares),"a settled fact not a conjecture; between"
+99,never,never more = a bound on gap sizes at 2 4 6,
+100,whole,whole numbers = integer wording,
+101,each,each = one for one with the Mersenne primes,
+102,whole,whole = complete staircase; whole numbers = integer wording,"twin of 97 with 4.1 for 2.2"
+103,all; whole,all or none = checking ends as a yes or no; whole-number = integer wording,"says the checking is finite steps"
+104,whole,whole numbers = integer wording,"points to sentence 106"
+105,all,all numbers = the lead holds over every number,"near twin of 75 but no never of its whole; between"
+106,whole; all; endless,whole numbers = integer wording; all its steps = each step natural; endless method,
+107,last,a last = a final item; no last = endless,"table cell"
+108,never,never ends = endless stepping,
+109,never,never closing = gaps that stay open,
+110,all,all of this = a request for everything; all supernatural math; any intelligence,"a person's words; also uses 'beyond 120 there is no intelligence'"
+111,any; all,any known = is there some; all we have = is it complete,"a person's question"
+112,any; all,no one owns any numbers = none; all-parity = a name for the whole universe,"all inside a coined name"
+113,every; any,every number = reach; take any number = pick one and start,"any as a pick-one"
+114,each; last,each = per item rule; last = the final value approached,
+115,whole,whole numbers = integer wording,"table cell"
+116,all,all prime interests; all living; all primes = whole sets and a shared state,"a person's words; all appears five times"
+117,whole,whole numbers = integer wording,"table cell"
+118,all,all prime interests; all living; all primes; all parity,"a repeat of 116 with more added"
+119,all,all primes past 13 and all even n past 289 = reach with a start point,"bound on a gap; open"
+120,all,all even n = reach over every even number; open,
+121,all,all integers from 2 = reach; open,
+122,all,all even n up to a bound = reach checked for a finite range,"verified"
+123,all,all numbers from 3 on = reach; open,
+124,all,all even n from 4 = reach; the statement itself,
+125,all; never; any,all cells rest = whole row at once; never all at once; gaps of any length = no limit,"three words in one; verified to 10^7 and 10^6"
+126,all,at all numbers open versus spans gone through = whole versus checked part,"the checked-versus-all contrast"
+127,all,all even numbers = reach; open,
+128,all,all even n over 2 = reach; open,
+129,all,for all primes p and all even n = reach over a finite checked range,
+130,all,all even n are differences of two primes = reach; open,
+131,all,all even n from 6 to 2x10^6 = reach checked for a range,
+132,all,all even n up to 4x10^18 = reach checked for a range,"same as 122"
+133,any; all,any third number = pick one; all twins = every twin,
+134,all,all zeta zeros except the negative evens = reach; proved,"the claim is stated as proved; dissolved"
+135,always; any,always below = at every number; no number known = none,"a conjecture shown false; between"
+136,all,at all squares = reach,"table; same as 139"
+137,all,all even numbers from four = reach,"table; same as 140"
+138,last,no last pair = endless,
+139,all,at all squares = reach,"same as 136 with a code name"
+140,all,all even numbers from four = reach,"same as 137 with a code name"
+found,all numbers as reach,"A reach over every item (every number or zero or span) stated as a claim: 32 sentences; 8 dissolved (71 72 75 80 86 87 94 134) and 24 between",
+found,endless,"No last or never ends = going on with no end: 9 sentences (76 77 82 96 106 107 108 109 138); 3 dissolved (76 77 82) and 6 between",
+found,integer wording,"Whole numbers as the name of the integer-only way of saying: 12 sentences with the phrase whole-number saying (78 79 83 92 97 100 102 103 104 106 115 117); all 12 between and none dissolved",
+found,all or none,"All or none as a yes or no for the whole: 4 sentences (81 91 94 103); 3 dissolved and 1 between",
+found,never as bound,"Never as a limit or leaving out: 8 sentences (73 75 85 98 99 109 125 135); 4 dissolved (73 75 85 99) and 4 between",
+found,a person's asking,"All or any in a person's own request or question: 10 sentences (90 93 94 95 110 111 112 113 116 118); 9 between and 1 dissolved (94)",
+found,checked range,"All with a stated finite range checked: 6 sentences (122 125 129 131 132 119); all between",
+found,open all,"All even n with open stated beside it (Goldbach and kin): 120 to 132 and 137 and 140 are all between; none dissolved",
+found,dissolved cluster,"The 16 dissolved sentences are mostly 71 to 99 and are about the Riemann hypothesis or what a field asks of all numbers; the Goldbach block 119 to 133 and tables 135 to 140 are all between; no sentence in this pile is never not",
+found,one-by-one versus all at once,"86 and 88 set each prime one at a time against every prime at once; 86 dissolved and 88 between; 126 sets the spans gone through against all numbers (between)",
+found,near twins with different states,"75 (dissolved) and 105 (between) say nearly the same thing; 75 has never of its whole; 81 and 91 say all or none twice and both dissolved; 136 139 and 137 140 are repeats with code names and share a state",
+found,all as a noun,"All used as a thing (a turn closing an all; that all is no executing's; all-parity): 78 82 112; two of three are between or dissolved at different states (78 between; 82 dissolved; 112 between)",
+found,whole two senses,"Whole means integer (whole numbers) in some sentences and complete or entire in others (the square's whole; whole staircase; whole selves): 73 75 77 97 102 differ by reading",
