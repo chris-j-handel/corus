@@ -1,0 +1,50 @@
+sentence,box,what it brings,already in the pile
+1,59,"the primes have no last one, so the last of the seventeen primes two to fifty-nine is a last of a ladder and not a last prime",
+4,53,"a progression whose step and start have no factor in common has primes with no last one; 53 sits on the 6k − 1 line",holds it
+4,59,"a progression whose step and start have no factor in common has primes with no last one; 59 sits on the 6k − 1 line",
+6,30,"all even numbers from four up are two primes added, stated open; the six prime pairs adding to sixty about thirty are instances of it",new to the box
+6,53,"all even numbers from four up are two primes added; 7 and 53 add to sixty",holds it
+6,60,"all even numbers from four up are two primes added, open; sixty is one such even number",
+8,257,"a prime one past a square, past all numbers, stated open; 257 is 16² + 1",new to the box
+13,25,"whether each prime becomes a stable form at its own square, living; 25 is the square of 5",
+13,5,"whether each prime becomes a stable form at its own square, living",
+14,5,"whether 2, 3 and 5 as stable-forming 0s and as primes are one thing said twice, living",
+11,16,"whether the parities end at 8 or go on to 16, living",
+28,5,"a torus winding by the golden mean is last to break; a winding at φ closes at none",
+29,5,"a whole-number matrix closes after one, two, three, four or six; no adding closes after five, and five enters open, with φ, a pentagon's diagonal over its side",
+30,30,"twin primes 29 and 31 are one of six gaps of two, each pair past 3 and 5 being 6k − 1 and 6k + 1, about a multiple of six",new to the box
+30,12,"11 and 13 are one of the six twin pairs, 6k − 1 and 6k + 1, about the multiple of six 12",
+30,5,"3 and 5, and 5 and 7, are the first twin pairs; 5 is one before six",
+30,40,"41 and 43 are the last of the six twin pairs, each about a multiple of six",
+126,30,"each consecutive-prime pair births a midpoint (a+b)/2 and these are the names: (29,31)→30",new to the box
+126,12,"each consecutive-prime pair births a midpoint: (11,13)→12 next-and-same",
+126,15,"each consecutive-prime pair births a midpoint: (13,17)→15",
+126,5,"midpoints name the pairs: (3,5)→4 same-existing and (5,7)→6 other-than-the-other, so 5 is in both",
+115,24,"the primes at names 1 to 9 add to 100 and part as 64 and 36, with 60 − 24 = 36; 24 and 64 are forty apart, a correspondence whose joining of operations is open",new to the box
+115,64,"100 − 64 = 36 with 60 − 24 = 36, so 64 − 24 = 100 − 60 = 40; sixty-four is a next bi-folding, twenty-four and sixty-four forty apart",new to the box
+115,60,"60 − 24 = 36 and 100 − 60 = 40; one to fifty-nine bi-folds with twenty-four, and sixty to sixty-eight is bi-tri-involutioning across sixty-four",
+120,23,"the own-three names 3, 4 and 5 add their primes to 23; the reflections n → 48 − n and then n → 49 − n give 23 → 25 → 24, a translation whose relation to the resolver's succession is open",new to the box
+120,24,"each partner under 17 − n gives a prime sum of 48 about the centre 24, a joining at 24 with 23",holds it
+120,25,"the reflections n → 48 − n and then n → 49 − n give 23 → 25 → 24",
+27,60,"whether each row co-chains from opening sentence is a six to go on with, the last row first; sixty and one hundred twenty at couplings",
+27,120,"whether each row co-chains from opening sentence is a six to go on with; sixty and one hundred twenty at couplings, the closings chemistry has",
+33,65537,"Fermat's numbers are prime five times and its sixth is 641 × 6,700,417; 65537 is the last prime one",
+33,257,"Fermat's numbers are prime five times and its sixth is 641 × 6,700,417; 257 is the fourth of the five",holds it
+33,17,"Fermat's numbers are prime five times; 17 is the third of the five",
+33,16,"regions of a circle its chords cut are 1, 2, 4, 8 and 16 and then 31, a pattern that breaks after sixteen",
+128,5,"on the ladder 4^k+1 the prime origins sit at k = 1 for 5, k a power of 2",
+128,17,"4^k+1 at k = 2 gives 17, a prime origin on the ladder",
+128,257,"4^k+1 is prime at k = 4 giving 257, k being a power of 2 (4^k+1 = F_n exactly when 2k = 2^n)",new to the box
+128,65537,"4^k+1 at k = 8 gives 65537, the last of the prime origins on the ladder",
+128,65,"65 = 4^3+1 is on the ladder at k = 3, which is no power of 2, so it is no prime origin (implied by the sentence, not said)",new to the box
+131,64,"43 and 241 are not of the form 4^k+1 and their binary periods 14 and 24 do not divide the width 64, so the additive walk does not reach them",new to the box
+135,5,"the two lists coincide from 5 up (5, 17, 257, 65537 = F_1..F_4 = 4^k+1 at k = 1,2,4,8)",
+135,3,"the Fermat primes carry 3 (F_0), and 3 is not on the 4^k+1 ladder at all",
+133,2,"2 = 4^0+1 is prime but the ladder's even ground, not a Fermat number",
+145,64,"codon has six binary sharings, 2⁶ = 4³ = 64 codons",holds it
+147,16,"the sixteen from lithium to argon, two readings of one table",
+116,17,"whole 1 to 17 fractal is living inward and outward: scales of living, their first living and their final one an empty set",
+116,5,"step 486 re-said with a non-living scale at five, or the prime scales' five non-living re-said at step 486, open",
+117,5,"which line of fives step 509 goes along is open at three lines",
+19,22,"pseudogap and a gap present above a supposed landing, a coupling already open (22 only through abundancing's +1 gap)",
+together,,"The conjecturing in this part teaches the boxes that the ladder 4^k+1 and the six twin pairs about multiples of six give the begun boxes 5, 12, 17, 65537 and 60 places to stand, and that midpoints of consecutive primes name 12, 15 and 30. The sentences about 24, 64 and 23 are small arithmetic correspondences (forty apart, 48 about 24) whose joining is left open. Most of the hard-problem sentences bring no number to a box and stand only as open problems about the primes.",

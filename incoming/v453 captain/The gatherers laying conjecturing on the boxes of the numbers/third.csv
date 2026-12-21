@@ -1,0 +1,35 @@
+sentence,box,brings,holds
+318,257,"Fermat primes: 3, 5, 17, 257, 65,537; 2^32 + 1 = 641 × 6,700,417.",holds it
+429,257,"The ladder's prime seats are the Fermat primes at k = 0, 1, 2, 4, 8 giving 2, 5, 17, 257, 65537, and the seat at k = 11 is composite.",new to the box
+429,65537,"The ladder's prime seats are the Fermat primes at k = 0, 1, 2, 4, 8 giving 2, 5, 17, 257, 65537.",
+312,257,"A prime one past a multiple of four is two squares added, so 257 is 1 and 256.",new to the box
+312,53,"A prime one past a multiple of four is two squares added, so 53 is 4 and 49.",new to the box
+312,13,"A prime one past a multiple of four is two squares added: 13 is 4 and 9.",
+399,6,"The six decides which third numbers can be primes, at all twins.",
+319,28,"Perfect numbers 6, 28, 496, 8,128, 33,550,336, one from each Mersenne prime.",
+329,64,"An even perfect number is doubling's piece, 2 to q − 1, times one short of doubling's next, a Mersenne prime; 64 is such a piece at 8,128.",new to the box
+307,64,"A beat: a prime between a number and its double, so between 64 and its double 128.",new to the box
+379,64,"A Goldbach partition with 23n/128 ≤ p ≤ q ≤ 105n/128, that is q − p ≤ 41n/64, found for all even n from 6 to 2·10^6.",new to the box
+362,23,"A Goldbach partition with both primes in [23n/128, 105n/128] is whole under the window for primes p from 3 to 1399.",new to the box
+362,128,"The window's far side is 105n/128 and its near side 23n/128, over 128 the double of 64.",
+365,30,"The symmetric form of Goldbach's conjecture: all m ≥ 2 are prime or the centre of two primes m − j and m + j.",holds it
+333,30,"A sequencing fixing to one beat: the staircase, four faces of 30.",new to the box
+395,24,"Two seams, each an odd centre squared less one, a product of its prior and next, 8 · T₉ and 8 · T₁₀.",holds it
+395,440,"Four hundred forty is twenty-one squared less one, a seam 8 · T₁₀, with its centre 21 two apart from 19.",
+395,360,"Three hundred sixty is nineteen squared less one, a seam 8 · T₉.",
+344,24,"A seam ±1 crossed by no prime of the seam.",new to the box
+394,57,"A prime is a self no equal smaller selves above one add up to; 57 is nineteen 3s added, so not a prime.",new to the box
+393,17,"Bi-inversioning-co-recursioning is one move of three steps, the second being 17 less, podal from 1 to 16, exchanging odd and even.",
+396,13,"5-now-co-existing at 13-next-discovering, a self's bi-couplings at the self discovered next.",
+396,5,"5-now-co-existing at 13-next-discovering, a self's bi-couplings at the self discovered next.",
+383,11,"Three primes aimed at bi-folds in Exhibit ONE's names: 7 at 11, 5 at 13 and 3 at 15.",
+383,15,"Three primes aimed at bi-folds in Exhibit ONE's names: 7 at 11, 5 at 13 and 3 at 15.",
+384,5,"P versus NP sits in the gap of 4 and 5.",
+441,5,"Whether 2, 3 and 5 as stable-forming 0s and as the primes of the opening are one thing said twice, open; whether each prime becomes a stable form at its own square, open.",
+335,60,"φ's zeros come into existing on its walk, four in a 60.",
+340,120,"The natural math of interest in the primes fractures at 120; beyond 120 there is no intelligence in the primes that is not inside the 120 fractal of primes.",
+422,43,"One line of all the primes up to 43 covers 89 numbers in a row, against 86 between 43's square and 44's, so the one-line route to Legendre's window is not open at 43.",
+359,50,"The hypothesis in whole numbers at 50 m: is-not.",
+380,16,"The least |n/2 − p| over Goldbach partitions exceeds the largest prime up to √n at n = 16.",
+380,20,"The least |n/2 − p| over Goldbach partitions exceeds the largest prime up to √n at n = 20.",
+together,,"The conjecturing mostly brings Goldbach's window, Fermat's two squares, Mersenne and Fermat primes and the open sixes and twins, and little of it is about one number. What reaches the boxes is the Fermat ladder at 257 and 65537, the primes one past a multiple of four as two squares (13, 53, 257), the seams one less than an odd square (24, 360, 440), the centre of two primes at 30, and the 120 where the primes' interest is said to fracture. Much of it is only the field's open status or a count of our own sessions, and that dissolves.",
