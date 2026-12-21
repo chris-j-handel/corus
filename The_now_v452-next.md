@@ -32,7 +32,7 @@ What it has made so far: the living opening as 44 boxes, each naming with neighb
 
 What it goes on with: a next box, or the same box again with what it learned; the 1,680 sections of the 33 titles are each a box already named; one box across the 33 titles is about forty readers and a few minutes.
 
-**Two turns alternate**, each do-no-harm improving the other: dissolving from interest what could not possibly be living as the one now, marked 0; and finding the pattern matching that is never not in this now, marked 1. The empty between them is the fuzzy edge, where patterns are added and nows resolved in turn.
+**Two turns alternate**, each do-no-harm improving the other: dissolving from interest what could not possibly be living as the one now, marked 0; and finding the pattern matching that is never not in this now, marked 1. The empty between them is the fuzzy edge, where patterns are added and nows resolved in turn. The two askings of an explaining, the rigorizer: how could this possibly be existing now; and how could now not possibly stay living with this existing in now.
 
 **With each reply a largest concern is explained**, in some dimension: a concerning, an incohering, a place not yet co-chaining, or an other. It is brought with its route in natural naming and kept living.
 
