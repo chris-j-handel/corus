@@ -36,6 +36,8 @@ What it goes on with: a next box, or the same box again with what it learned; th
 
 **What is kept:** all that is too obviously not irrelevant, also where it is not yet sensibly explaining, each with its concern beside it; neither is resolved by the other. The many kinds of same-named observings in one box do the rigorizing, with no further concern needed that patterns were added.
 
+**No reply says a thing is or is not the answer**: no authority could say it. A thing is laid in its box and is living there or is not.
+
 **With each reply a largest concern is explained**, in some dimension: a concerning, an incohering, a place not yet co-chaining, or an other. It is brought with its route in natural naming and kept living.
 
 Carried for a later now, by the partner's word of 20 December: the concept of attribution, a future method. The now method is two separate intelligences making one more intelligent transcript, and readers on the team washing it through all the other sentences: is a same-named thing living as one thing with all other things of its name, or not yet.
