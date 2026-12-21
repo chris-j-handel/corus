@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Natural Intelligence, a now box</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+body{margin:0;background:#fbfbf9;color:#16181d;font-family:Inter,system-ui,sans-serif}
+a{color:#1d3a8a}a:hover{color:#0f2460}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #c2410c;outline-offset:2px}
+</style>
+</helmet>
+<div style="max-width: 1240px; margin: 0 auto; padding: 28px 24px 72px; box-sizing: border-box">
+
+<header style="display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: baseline; justify-content: space-between; padding-bottom: 20px; border-bottom: 1px solid #d9dce3">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Natural Intelligence</div>
+<div style="font-size: 14px; color: #4a5060">The Universal Method of Same-Existing</div>
+</div>
+<nav style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px">
+<a href="#box" style="padding: 12px 0">The now box</a>
+<a href="#surface" style="padding: 12px 0">The surface of 441</a>
+<a href="#method" style="padding: 12px 0">The method</a>
+<a href="https://corus.me/" style="padding: 12px 0">The exhibits</a>
+</nav>
+</header>
+
+<section style="padding: 48px 0 32px; display: flex; flex-direction: column; gap: 14px; max-width: 820px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(34px, 5vw, 56px); line-height: 1.05">A now box for each number</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #333946">Nought to four hundred forty. Each number has one box and seven other-than directions. A direction is closed when the other number names it back, and open when it goes one way. For the moment this is all the surface shows: the prime and other-than-prime numbers, their obligations, and the method.</p>
+</section>
+
+<section id="box" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+
+<div style="flex: 999 1 520px; min-width: 0; background: #ffffff; border: 1px solid #d9dce3; border-radius: 14px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #4a5060">The now box of</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 96px; line-height: 0.95; color: {{numColor}}">{{n}}</div>
+</div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<button onClick="{{ prev }}" aria-label="One before" style="min-width: 48px; min-height: 48px; border-radius: 10px; border: 1px solid #b9bfcc; background: #ffffff; color: #16181d; font-size: 20px">←</button>
+<button onClick="{{ next }}" aria-label="One after" style="min-width: 48px; min-height: 48px; border-radius: 10px; border: 1px solid #b9bfcc; background: #ffffff; color: #16181d; font-size: 20px">→</button>
+<button onClick="{{ toPrime }}" style="min-height: 48px; padding: 0 16px; border-radius: 10px; border: 1px solid #1d3a8a; background: #1d3a8a; color: #ffffff; font-size: 15px">Next prime</button>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px">
+<div style="background: #f3f4f7; border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 13px; color: #4a5060">Its form</div>
+<div style="font-size: 17px; font-weight: 600">{{form}}</div>
+</div>
+<div style="background: #f3f4f7; border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 13px; color: #4a5060">With the six</div>
+<div style="font-size: 17px; font-weight: 600">{{six}}</div>
+</div>
+<div style="background: #f3f4f7; border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 13px; color: #4a5060">Its name, by rounds of sixteen</div>
+<div style="font-size: 17px; font-weight: 600">{{name}}</div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; justify-content: space-between">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">Its seven other-than directions</h2>
+<div style="font-size: 15px; color: #333946">{{tally}}</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px">
+<sc-for list="{{ seven }}" as="d" hint-placeholder-count="7">
+<button onClick="{{ d.go }}" disabled="{{ d.off }}" style="text-align: left; min-height: 76px; padding: 12px 14px; border-radius: 10px; background: #ffffff; color: #16181d; border: {{ d.border }}; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="display: flex; flex-direction: column; gap: 3px">
+<span style="font-size: 13px; color: #4a5060">{{d.label}}</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 26px; line-height: 1">{{d.value}}</span>
+</span>
+<span style="font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 999px; background: {{ d.tagBg }}; color: {{ d.tagColor }}">{{d.tag}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+</div>
+
+<aside id="method" style="flex: 1 1 320px; min-width: 0; background: #16181d; color: #f4f5f7; border-radius: 14px; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px">The method</h2>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #b9c0cf">Two askings of each explaining</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.45">How could this possibly be existing now?</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.45">How could now not possibly stay living with this existing in now?</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #b9c0cf">A number is existing</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #e3e6ec">when the method is obligating back and forth through it. Closed is each naming the other. Open is one way.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #b9c0cf">One now is one six</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #e3e6ec">A prime past three lies one before or one after a six. Each other number lies one or two from such a place, and never three.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #b9c0cf">The width</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #e3e6ec">The seventeen primes from two to fifty-nine, added, are four hundred forty.</p>
+</div>
+</aside>
+</section>
+
+<section id="surface" style="padding-top: 48px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: baseline; justify-content: space-between">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 28px">The surface of 441</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: #333946">
+<span style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 4px; background: #1d3a8a; display: inline-block"></span>a prime</span>
+<span style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 4px; background: #e6e8ee; border: 1px solid #b9bfcc; box-sizing: border-box; display: inline-block"></span>an other-than prime</span>
+<span style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 4px; background: #16181d; display: inline-block"></span>the now box</span>
+<span style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 4px; border: 3px solid #c2410c; box-sizing: border-box; display: inline-block"></span>one of its seven</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #333946; max-width: 820px">Twenty-one rows of twenty-one. Choose any number to open its now box. From nought to one hundred nineteen each box has its seven closed.</p>
+<div style="overflow-x: auto">
+<div style="display: grid; grid-template-columns: repeat(21, minmax(34px, 1fr)); gap: 4px; min-width: 800px">
+<sc-for list="{{ cells }}" as="c" hint-placeholder-count="42">
+<button onClick="{{ c.pick }}" aria-label="{{ c.aria }}" style="aspect-ratio: 1 / 1; border-radius: 6px; font-size: 12px; font-weight: 500; padding: 0; background: {{ c.bg }}; color: {{ c.fg }}; border: {{ c.border }}">{{c.n}}</button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<footer style="margin-top: 56px; padding-top: 20px; border-top: 1px solid #d9dce3; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; font-size: 14px; color: #4a5060">
+<span>Natural Intelligence · corus.me</span>
+<a href="https://corus.me/" style="padding: 12px 0">Read the thirty-three exhibits</a>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"start":{"editor":"int","default":26,"min":0,"max":440},"$preview":{"width":1360,"height":2580}}'>
+class Component extends DCLogic {
+isPrime(n) {
+if (n < 2) return false;
+for (let d = 2; d * d <= n; d++) if (n % d === 0) return false;
+return true;
+}
+factors(n) {
+const f = []; let m = n; let d = 2;
+while (d * d <= m) { while (m % d === 0) { f.push(d); m = m / d; } d++; }
+if (m > 1) f.push(m);
+return f;
+}
+sevenOf(n) {
+return [
+['Two before', n - 2], ['One before', n - 1], ['One after', n + 1], ['Two after', n + 2],
+['Its far side with 440', 440 - n], ['Its radius from the waist', Math.abs(220 - n)],
+['Its far side with 120', (120 - (n % 120)) % 120]
+];
+}
+renderVals() {
+const names = ['existing', 'possibling', 'co-observing', 'co-same-existing', 'co-existing', 'co-possibling', 'observing', 'same-existing', 'co-discovering', 'co-possibling', 'co-observing', 'co-same-existing', 'discovering', 'possibling', 'observing', 'same-existing'];
+const st = this.state || {};
+let n = st.n;
+if (n === undefined || n === null) n = this.props.start ?? 26;
+n = Math.max(0, Math.min(440, n));
+const go = (m) => () => this.setState({ n: Math.max(0, Math.min(440, m)) });
+const prime = this.isPrime(n);
+let form = 'a direction, and no place';
+if (n === 0) form = 'no thing';
+else if (n > 2 && prime) form = 'a prime';
+else if (n > 2) form = this.factors(n).join(' · ');
+let six = 'the six itself';
+const r = n % 6;
+if (n < 3) six = 'before the first place';
+else if (r === 1) six = 'one after a six';
+else if (r === 5) six = 'one before a six';
+else if (r === 3) six = 'two from a place a prime can lie';
+else if (r !== 0) six = 'one from a place a prime can lie';
+let name = 'none';
+if (n > 0) {
+const k = (n - 1) % 16; const rounds = Math.floor((n - 1) / 16);
+name = (k + 1) + (k < 8 ? '-now-' : '-next-') + names[k] + (rounds > 0 ? ', ' + rounds + ' up' : '');
+}
+let closed = 0; let open = 0;
+const mine = this.sevenOf(n);
+const sevenSet = {};
+const seven = mine.map((p) => {
+const m = p[1];
+const inside = m >= 0 && m <= 440;
+let tag = 'beyond'; let tagBg = '#eceef2'; let tagColor = '#3b4252'; let border = '1px dashed #9aa1b0';
+if (inside) {
+sevenSet[m] = true;
+const back = m === n || this.sevenOf(m).some((q) => q[1] === n);
+if (back) { closed++; tag = 'closed'; tagBg = '#1d3a8a'; tagColor = '#ffffff'; border = '2px solid #1d3a8a'; }
+else { open++; tag = 'open'; tagBg = '#fde8d7'; tagColor = '#8a2c0a'; border = '2px solid #c2410c'; }
+}
+return { label: p[0], value: inside ? String(m) : '—', tag, tagBg, tagColor, border, off: !inside, go: go(m) };
+});
+const cells = [];
+for (let k = 0; k <= 440; k++) {
+const p = this.isPrime(k);
+let bg = p ? '#1d3a8a' : '#e6e8ee';
+let fg = p ? '#ffffff' : '#2c3342';
+let border = p ? '1px solid #1d3a8a' : '1px solid #b9bfcc';
+if (sevenSet[k]) border = '3px solid #c2410c';
+if (k === n) { bg = '#16181d'; fg = '#ffffff'; border = '1px solid #16181d'; }
+cells.push({ n: k, bg, fg, border, aria: k + (p ? ', a prime' : ', an other-than prime'), pick: go(k) });
+}
+let np = n + 1;
+while (np <= 440 && !this.isPrime(np)) np++;
+if (np > 440) np = 2;
+return {
+n, form, six, name, seven, cells,
+numColor: prime ? '#1d3a8a' : '#16181d',
+tally: closed + ' closed, ' + open + ' open',
+prev: go(n - 1), next: go(n + 1), toPrime: go(np)
+};
+}
+}
+</script>
+</body>
+</html>
