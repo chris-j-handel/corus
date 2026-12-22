@@ -129,7 +129,7 @@ The method whole, each saying a row, the first said first: [`5_Exhibit_TWENTY-FO
 - **`Exhibit_THIRTY_Co-Chaining_Logic_Registry_v402mgr.md`**, the one chain: each step is a line beginning with its number and a period. The first 23 steps are the opening of Natural Intelligence.
 - **Three offerings on the route in**, for speed reading now or later: `Exhibit_TWENTY-FOUR_Geodesic_Improving_Method_v402mgr.md`, the method as of November; `Exhibit_TWENTY_Natural_Naming_v402mgr.md`, the vocabulary; `Exhibit_TWELVE_Natural_Explaining_v402mgr.md`, the explaining.
 - **The gathering files**, the folder `gathering-value`, a file a title: a droplet is a line beginning with a hyphen and its kind in bold; its end says most likely, and names the title and the section aimed with. About 5,996 droplets aim with 972 places.
-- **`gathering-value/The_Prime_and_Other-than_Numbers.md`**, the gathering file of the interest of now: 182 droplets, 97 explainings, 43 illustratings, 20 provings, 14 modules, 6 makers, one possible exploring and one possible incohering. The 14 modules are its first lines, under the heading The modules.
+- **`gathering-value/The_Prime_and_Other-than_Numbers.md`**, the gathering file of the interest of now: 182 droplets, 97 explainings, 43 illustratings, 20 provings, 14 modules, 6 makers, one possible exploring and one possible incohering. The 14 modules are its first lines, under the heading The modules. Nine droplets more were laid on 22 December, at 3.3, 4.2, 4.4, 5.1, 6.1 and 6.3, each beside its prior with its concern living.
 
 ## The three sentences of the subtitle of the interest of now
 
