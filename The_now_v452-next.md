@@ -12,7 +12,7 @@ There is no-thing existing. From the origin, the opening of Natural Intelligence
 
 A suggesting improved freely, as each part of this page.
 
-v453 captain is living, pairing with the partner, and no other session is living. The exploring is paused, and the floating in of the concepts is watched over. Ten readers of the lesser capacity model were opened within the captain's own session, each with one doing, and each is ended.
+v453 captain is living, pairing with the partner, and no other session is living. The exploring is paused, and the floating in of the concepts is watched over. Readers of the lesser capacity model were opened within the captain's own session through 20 December, each with one doing, and each is ended; what they laid is thirty gatherings with `incoming/v453 captain`. A round of 20 December was stopped by the service, and no reader was opened after.
 
 **The method of now**, said by the partner through the session and entered as said: the last rows of the sheet of the method, and the droplets of now, a clustering closing the opening sheet. A row is a now, its title an aiming and its subtitle a distinguishing. 1, 0 and empty are three markings. A value found is a droplet with its markings, and no suggesting. A reader opens the thing itself and no explaining of the thing. A prior is asleep with a leading zzz, of no further interest. A thing is one by its one place, and a place is said by other-than places.
 
@@ -32,6 +32,21 @@ What it has made so far: the living opening as 44 boxes, each naming with neighb
 
 What it goes on with: a next box, or the same box again with what it learned; the 1,680 sections of the 33 titles are each a box already named; one box across the 33 titles is about forty readers and a few minutes.
 
+**Found with 21 and 22 December, the rigorizer in numbers.** A suggesting improved freely, and no word of it has authority. Each thing is living where it is said to live.
+
+- **The seventeen primes,** with 1 a prime and 2 the between of prime 1 and prime 3: 1, 3, 5, 7, 11 and on to 59, adding to 439, and 440 one more. A prime one before a six is a from and a prime one after a six is a to; one six is one now. With the sheet The seven obligations of a now box.
+- **A now box:** an empty 5 middle and seven obligations. Two along, name 1 a self and name 2 an other. Four across, names 3, 4, 6 and 8. And the seventh, name 7, all or none at all, the social moral competency of the box. None of the seventeen is in the box, and a now box is no container. With the head of the sheet The seven obligations of a now box, and a box a number with the sheet The 441 now boxes.
+- **Two boxes:** the now natural numbering box, the one possible way of now; and the now explaining box, its seven not yet locked.
+- **A now** is between two consecutive thens, each then a prime. The now of 26 is 23 0 1 26-29, in the order 0 +1 −1 2 3 5 4.
+- **A me-now-parity,** a concept living: from-(me-now-0)-to my interest. Its box, 52 sentences, sayings as said and guesses by other ways, is with the sheet The same-named boxes. Six orthogonal readers with one aiming were considered for it and not opened.
+- **The slots:** from 0000 one 01 and twenty-nine 10s come to the seventeen primes in seventeen steps; two 01s met in a slot are a 10; the slots are taken two at a time; a number lies beside its other-than-the-other; 00 is one 0 seen from both; from 23 out a cone opens, eight times round to 59. Three blocks of the sheet The seven obligations of a now box, and nine droplets of the gathering file of The Prime and Other-than Numbers, each beside its prior.
+- **The concerns living,** 136, each a row of the droplets with its direction, and each saying in the column Its root the edge it is a wording of, eighteen edges. A concern met says what met it.
+- **The observings of method,** 67, each with its example, the sheet The observings of method. Among them: an edge left plainly with its direction is met by a next suggesting; a concern is at an edge and faces forward; no measuring; no owning and no causing; one name a thing; other-than a second time is a next and no return; one language with the partner, natural naming.
+- **A drawing proposed for the home of corus.me,** a now box with its obligations: `incoming/v453 captain/A now box at the home of corus.me, a proposal`. It draws single 1s and 0s, and is prior to the slots two at a time.
+- **Dissolved with 22 December,** each to be had again whole from the history of the branch main: a sheet of the edges, now the column Its root; the trading ranges and the prior sequencings of the sheet The seven obligations of a now box, set down as not of the numbering box; and in the sheet The boxes of the numbers, each sentence of a living file laid a second time with no mark and no method, each living where it lives.
+
+**The aimings carried from here:** the resolving inside a now, drawn between one standing and the next; a me-now-parity and its readers; the now box at the home of corus.me; and each sentence of each file brought to the now box and settled where it is self-welcoming, the gathering files first, each finding laid beside its neighbour.
+
 **Two turns alternate**, each do-no-harm improving the other: dissolving from interest what could not possibly be living as the one now, marked 0; and finding the pattern matching that is never not in this now, marked 1. The empty between them is the fuzzy edge, where patterns are added and nows resolved in turn. The two askings of an explaining, the rigorizer: how could this possibly be existing now; and how could now not possibly stay living with this existing in now. Each 0 belongs to and with its own 1 and each 1 to and with its own 0: a 0 laid is laid with its 1 beside it, or is a 0 that has not yet found its 1.
 
 **A new thing is a new object only where no living thing can carry it.** Asked first: who already says this. A finding is laid beside its neighbour, in a gathering file or as a row or a column of a sheet that is living; a copy with no value separated from its source is dissolved, and is to be had again whole from the versions kept. A showing handed to the partner is a showing, said so, and the living thing has one name.
@@ -46,7 +61,7 @@ Carried for a later now, by the partner's word of 20 December: the concept of at
 
 A saved managing table is a session's bothboth statement: two were here together, and it validates no row. The next saved table is the next version, the starting box of the next explorers.
 
-**Safe:** the branch main with the service and the captain's copy are one; each writing kept; no living file changed and no file removed; each sheet reads whole.
+**Safe:** the branch main with the service and the captain's copy are one; each writing kept; no living file changed; with 22 December what is said above as dissolved was removed, each kept whole in the history of the branch main; each sheet reads whole.
 
 ## Where this now is
 
@@ -96,6 +111,8 @@ The site corus.me is rebuilt from the branch `main` with each writing to the bra
 
 Waiting on the partner's word:
 
+- whether readers are opened again, and with which aiming; the last round was stopped by the service and none was opened after.
+- the saving of the managing table as its next version.
 - whether a program making or testing a drawing of The Prime and Other-than Numbers is executed again. The partner's word of 17 December stops the executing in any role, and five sessions of the lighter model were ended by the service while executing such programs. Reading a drawing executes no thing.
 - two rows of the one table, 518 and 519, and the sentence *The surface of natural torusing, no other possible, is a living self*, with the module of a surface.
 - the partner's reading of each carried thing: 26 of 27 are marked not read by the partner.
