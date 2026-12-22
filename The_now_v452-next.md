@@ -50,7 +50,7 @@ A saved managing table is a session's bothboth statement: two were here together
 
 33 titles of natural intelligence are on the branch `main`, each a living file with its gathering file. The folder `gathering-value` holds 35 files: one for each of the 33 titles, and one each for The Prime and Other-than Numbers and The Atom Project, each a gathering file with no living file yet.
 
-The expedition is managed in a managing table named v452-next. The managing table is the folder [`managing-table-v452-next`](managing-table-v452-next/README.md) of the branch `main`, a file a sheet, sixteen sheets, opening for each session and each reader. A session progresses the managing table by writing to its files, and the history of the branch `main` is the one history of the now.
+The expedition is managed in a managing table named v452-next. The managing table is the folder [`managing-table-v452-next`](managing-table-v452-next/README.md) of the branch `main`, a file a sheet, seventeen sheets, opening for each session and each reader. A session progresses the managing table by writing to its files, and the history of the branch `main` is the one history of the now.
 
 v452-next began as an identical copy of v452-0. The prior, v452-0, is whole with the branch `zzz-prior-not-current`: the folder `managing-table-v452-0` and the page `The_now_v452-0.md`. v452-0 is also a table with a different account of the service, opening for the partner, and written no more.
 
