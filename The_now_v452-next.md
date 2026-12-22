@@ -91,7 +91,7 @@ Nine sessions are closed by two markings, the session's own and the captain's: v
 
 Seven sessions ended with no closing of their own: v438 tri with now, v441 co with next, v443 illustrating, v445 tri with now, v446 possibling, v449 co with next and v451 reader. Each has one marking, the captain's. What each laid is with the gathering files and the file of the one table.
 
-v437 captain, the closing session, is closed by its own page, and waits on the second marking of the next managing session.
+v437 captain, the closing session, is closed by two markings, its own page and the review of v453 captain on 22 December.
 
 Each closing, a row a session: [`7_The_closings.csv`](managing-table-v452-next/7_The_closings.csv).
 
