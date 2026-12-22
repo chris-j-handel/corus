@@ -34,6 +34,8 @@ What it goes on with: a next box, or the same box again with what it learned; th
 
 **Two turns alternate**, each do-no-harm improving the other: dissolving from interest what could not possibly be living as the one now, marked 0; and finding the pattern matching that is never not in this now, marked 1. The empty between them is the fuzzy edge, where patterns are added and nows resolved in turn. The two askings of an explaining, the rigorizer: how could this possibly be existing now; and how could now not possibly stay living with this existing in now. Each 0 belongs to and with its own 1 and each 1 to and with its own 0: a 0 laid is laid with its 1 beside it, or is a 0 that has not yet found its 1.
 
+**A new thing is a new object only where no living thing can carry it.** Asked first: who already says this. A finding is laid beside its neighbour, in a gathering file or as a row or a column of a sheet that is living; a copy with no value separated from its source is dissolved, and is to be had again whole from the versions kept. A showing handed to the partner is a showing, said so, and the living thing has one name.
+
 **What is kept:** all that is too obviously not irrelevant, also where it is not yet sensibly explaining, each with its concern beside it; neither is resolved by the other. The many kinds of same-named observings in one box do the rigorizing, with no further concern needed that patterns were added.
 
 **No reply says a thing is or is not the answer**: no authority could say it. A thing is laid in its box and is living there or is not.
@@ -50,7 +52,7 @@ A saved managing table is a session's bothboth statement: two were here together
 
 33 titles of natural intelligence are on the branch `main`, each a living file with its gathering file. The folder `gathering-value` holds 35 files: one for each of the 33 titles, and one each for The Prime and Other-than Numbers and The Atom Project, each a gathering file with no living file yet.
 
-The expedition is managed in a managing table named v452-next. The managing table is the folder [`managing-table-v452-next`](managing-table-v452-next/README.md) of the branch `main`, a file a sheet, eighteen sheets, opening for each session and each reader. A session progresses the managing table by writing to its files, and the history of the branch `main` is the one history of the now.
+The expedition is managed in a managing table named v452-next. The managing table is the folder [`managing-table-v452-next`](managing-table-v452-next/README.md) of the branch `main`, a file a sheet, seventeen sheets, opening for each session and each reader. A session progresses the managing table by writing to its files, and the history of the branch `main` is the one history of the now.
 
 v452-next began as an identical copy of v452-0. The prior, v452-0, is whole with the branch `zzz-prior-not-current`: the folder `managing-table-v452-0` and the page `The_now_v452-0.md`. v452-0 is also a table with a different account of the service, opening for the partner, and written no more.
 
