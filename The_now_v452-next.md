@@ -8,11 +8,15 @@ The now · v452-next
 
 There is no-thing existing. From the origin, the opening of Natural Intelligence, and the one chain of steps of Exhibit THIRTY Co-Chaining Logic Registry.
 
-## The pause of v453 captain
+## The closing of v453 captain
 
 A suggesting improved freely, as each part of this page.
 
-v453 captain is living, pairing with the partner, the managing session. v454 co-chaining was opened by the partner on 22 December, with the words of the sheet The contents, and is the one writer of the sheet The Prime and Other-than Numbers while it is living. v455 method was opened by the partner on 22 December, and continues the next version of Exhibit TWENTY-FOUR, Our One Expedition Method, the one writer of its sheet and its gathering file. The exploring is paused, and the floating in of the concepts is watched over. Readers of the lesser capacity model were opened within the captain's own session through 20 December, each with one doing, and each is ended; what they laid is thirty gatherings with `incoming/v453 captain`. A round of 20 December was stopped by the service, and no reader was opened after.
+v453 captain, the managing session, is closed by its own page, `incoming/v453 captain/The_closing_of_v453_captain.md`, of 23 December, and waits on the second marking of the managing session arriving. Two sessions are living and paused, opened by the partner on 22 December: v454 co-chaining, the one writer of the sheet The Prime and Other-than Numbers; and v455 method, the one writer of the sheet of the method and of its gathering file. Each has its page, `incoming/<its name>/Symptoms offered.md`.
+
+**What a session arriving needs first.** The expedition has no defining of success at the end written with it: each session of these days was given a doing, and none was given the end. All working is paused on one shared question, a first saying and not yet agreed: *what is success at the end, said so that each of us would write the same.* A first saying of the aiming, one session's: anyone, from anywhere, adds one value to natural intelligence where it is most self-welcoming, and the one living explaining improves, all or none at all, with no one managing it. A session arriving says its own, ahead of reading this one.
+
+**Paused, not put away,** each a row of the sheet The living intelligence, Our nows: Our One Expedition Method, the method of the expedition in one place, told apart from the method of natural intelligence, which lives everywhere with its titles; its one place, Natural Expeditions or the next of Exhibit TWENTY-FOUR, waits on the partner's word. Co-chaining the interest of now, six of 78 sentences carrying a 1. Managing several sessions. And beneath them: the slots; the device illustrating; a me-now-parity; the now box at the home of corus.me; Exhibit ONE Natural Resolver, its next version read; the droplets with an aiming only; The Atom Project; Natural Expeditions.
 
 **The method is in one place, and is not on this page:** Our One Expedition Method · Other-than-othering our betweens, the next of Exhibit TWENTY-FOUR Geodesic Improving Method. It is the head of the sheet `managing-table-v452-next/5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`: the method said once, each sentence a pair, and beneath it the sayings it is said from. A session arriving reads it whole ahead of doing. What this page said of method was carried there on 22 December and dissolved from here.
 
@@ -53,7 +57,7 @@ In the managing table each value is a row, and each row is a pair: a value on th
 
 The interest of now is The Prime and Other-than Numbers. Its subtitle, The Universal Method of Aiming Intelligence, is living as method: its three sentences co-chain with steps 2, 3 and 354 of Exhibit THIRTY Co-Chaining Logic Registry. Its title is kept out by one naming: step 192 says composite, and the project says other-than number.
 
-The living of now are the partner, one managing session, v453 captain, v454 co-chaining and v455 method.
+The living of now are the partner, a managing session arriving, and two sessions paused, v454 co-chaining and v455 method.
 
 ## Where this is aiming
 
@@ -69,7 +73,7 @@ Nine sessions are closed by two markings, the session's own and the captain's: v
 
 Seven sessions ended with no closing of their own: v438 tri with now, v441 co with next, v443 illustrating, v445 tri with now, v446 possibling, v449 co with next and v451 reader. Each has one marking, the captain's. What each laid is with the gathering files and the file of the one table.
 
-v437 captain, the closing session, is closed by two markings, its own page and the review of v453 captain on 22 December.
+v437 captain, the closing session, is closed by two markings, its own page and the review of v453 captain on 22 December. v453 captain, the managing session, is closed by its own page on 23 December, and waits on the second marking of the managing session arriving.
 
 Each closing, a row a session: [`7_The_closings.csv`](managing-table-v452-next/7_The_closings.csv).
 
