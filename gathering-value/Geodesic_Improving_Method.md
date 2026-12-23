@@ -2,6 +2,8 @@ Gathering-Value · Geodesic Improving Method
 
 # Geodesic Improving Method · Gathering-Value
 
+A signpost: each saying of the method as said, since the re-forming of the method, is a row of the sheet Exhibit TWENTY-FOUR Geodesic Improving Method of the managing table, `managing-table-v452-next/5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`. A bubble for the method is dropped here and gathered to there.
+
 **Each value Geodesic Improving Method does not hold, at the section it meets.** A possible exploring is an observing not meeting natural torusing now, said as the observing alone, with the sentence it meets. A possible incohering is a sentence not cohering now, with its cohering re-saying beside it. A value whose place is still-possibling is a droplet at the back.
 
 ## Head, the whole file

@@ -14,6 +14,8 @@ A suggesting improved freely, as each part of this page.
 
 v453 captain is living, pairing with the partner, the managing session. v454 co-chaining was opened by the partner on 22 December, with the words of the sheet The contents, and is the one writer of the sheet The Prime and Other-than Numbers while it is living. v455 method was opened by the partner on 22 December, the managing health session, reading what is left behind and each living session beside the sayings of the method. The exploring is paused, and the floating in of the concepts is watched over. Readers of the lesser capacity model were opened within the captain's own session through 20 December, each with one doing, and each is ended; what they laid is thirty gatherings with `incoming/v453 captain`. A round of 20 December was stopped by the service, and no reader was opened after.
 
+**The method is in one place:** the sheet Exhibit TWENTY-FOUR Geodesic Improving Method of the managing table, managing-table-v452-next/5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv, each saying a row, the first said first. A session arriving reads it whole ahead of doing. Each saying of method on this page is a signpost to it and no more.
+
 **The method of now**, said by the partner through the session and entered as said: the last rows of the sheet of the method, and the droplets of now, a clustering closing the opening sheet. A row is a now, its title an aiming and its subtitle a distinguishing. 1, 0 and empty are three markings. A value found is a droplet with its markings, and no suggesting. A reader opens the thing itself and no explaining of the thing. A prior is asleep with a leading zzz, of no further interest. A thing is one by its one place, and a place is said by other-than places.
 
 **Added with this session.** Four sheets: The symptom reports, 264 reports; The numbers, the 42 numbers of the parts list of the device; The now rows, one row, empty; and nine boxes with the sheet The same-named boxes. Two drawings written over, The box of now, two selves and The binary resolver, each bump explained with its row. Eight droplets laid with four gathering files, 6,004 droplets in all by the captain's mark. The words opening three kinds of reader, with the contents sheet.
@@ -124,6 +126,8 @@ Waiting on someone outside, as read on 18 December and not read again: two offer
 A living file keeps the name of its own last version, v402mgr, v401mgr or v391. v452-next is the name of the managing table, and v452-0 the name of its prior. A cell saying v452-0 says the table the cell was last visited with. A session's name says the role intended for the session; what a session did is said by its closing.
 
 ## The method from here
+
+A signpost: the method is in one place, the sheet Exhibit TWENTY-FOUR Geodesic Improving Method of the managing table. What follows is a short account for finding it.
 
 A sentence enters the managing table as a row, in any condition.
 
