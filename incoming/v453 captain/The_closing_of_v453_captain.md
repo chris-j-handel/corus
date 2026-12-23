@@ -100,8 +100,42 @@ v454 co-chaining and v455 method were opened by the partner on 22 December and a
 
 It worked four days from the page of now and from each saying as it came, with the method not read whole, and brought back a pile. The sessions it then opened, with words saying one doing and the method read first, did in an hour what it had not. The method is in one place; the way in is its first part. Each AI arrives with the same concepts, and the way in is the sequence that would have brought this session in on its first day.
 
+## Not yet resolving
+
+Each is a concern of this session, said plainly and labelled. None is a rule. Each is for a second eye.
+
+**Not yet resolving. The aiming.** No defining of success at the end is agreed. The first saying is one session's. Each doing of these days was chosen with no end to choose it by, and each value this page calls good is good by a near aiming only.
+
+**Not yet resolving. Two sessions living with no managing session.** v454 co-chaining and v455 method are paused with words that give a doing and no end, and with the page of a closed session as the page they read. Until a managing session arrives, the partner alone holds them.
+
+**Not yet resolving. The one place of the expedition's method.** Its title is not chosen. The way in and the method said once lie at the head of the sheet of Exhibit TWENTY-FOUR, which may be the place of the other universe of method. Places still saying method: the sheet The observings of method; older rows of The living intelligence; the words for a session; droplets of the gathering files; five parts of the living file of Exhibit TWENTY-FOUR; the page Symptoms offered of this session.
+
+**Not yet resolving. A living file against the partner's word.** Exhibit TWENTY-SIX Living File Registry, The work now, and a session working with the set, tells a session to work on a branch of its own and to execute three programs of the kits ahead of each writing. Found by v455 method. A living file, not changed.
+
+**Not yet resolving. This session passed the partner's sayings on as rules.** The words for the sessions, the way in and the method said once carry sayings of one hour as standing method. The partner named this. They were softened in part. Each sentence of the method said once is for criticising, not for obeying.
+
+**Not yet resolving. Things made next to, not on top.** Nine droplets and a module said again lie beside their priors in the gathering file of The Prime and Other-than Numbers. Sheets 15, 16 and 17 were made with no title and subtitle agreed. The page Symptoms offered, a page each, is a thing made with no title agreed.
+
+**Not yet resolving. 1 a prime.** The now box and the slots stand on seventeen primes with 1 a prime. Step 191 of the chain has a prime a number from two up. Not sieved.
+
+**Not yet resolving. One 0 seen from both.** The partner asked whether 0 0 is one 0 as odd and as even, and did not say it. This session built on it. v454 co-chaining then marked the row a 1 by step 165, after this session offered taking it as true. The 1 is worth a second look by an eye that did not offer it.
+
+**Not yet resolving. A slot carrying no 1.** Whether it is a 0 or empty is not said. 1, 0 and empty are three markings, and the sheets of the slots write two.
+
+**Not yet resolving. Concerns marked met by the hand that left them.** Each marking of met in the droplets of now is this session's own reading. The eighteen edges are one session's sorting.
+
+**Not yet resolving. The droplets of now are a pile.** The sayings lie in the order said, long, with the concerns beside them. A session arriving cannot read them whole in one look. What is method among them is not yet carried to the one place; what is of the interest is not yet dropped at its gathering file.
+
+**Not yet resolving. Readings stopped.** The 84 learnings beside Exhibit THIRTY were stopped by a safeguard and not taken up again. No reader was sent after 20 December. A me-now-parity waits on six readers.
+
+**Not yet resolving. This closing has one eye.** Each Sure of this page is said by the hand that made the thing. The words for the managing session arriving are not tried. The landing of the session arriving, and where it parts from these pages, is the first test of this closing.
+
+**Not yet resolving. The managing table is not opened under a next name.** A copy of the table and of the page of now, whole as they stand with this closing, is put away with the prior. The table living keeps its name: the next name is not said, and two sessions paused carry the present name in their words.
+
+**Not yet resolving. Three things kept with the partner's account.** The wall of the session, the page A box of now and the drawing for corus.me. The wall holds no thing the table does not, and is the partner's to throw away. The drawing was changed by the partner's hand and what changed is not read.
+
 ## Waiting
 
 Waiting on this session: none. The two sessions living read the page of this session ahead of each doing; with this closing they read the page of the session arriving.
 
-Waiting on the partner's word: the aiming, success at the end. The one place of the expedition's method, Natural Expeditions or the next of Exhibit TWENTY-FOUR. Whether a session drops a bubble into a gathering file freely, a change to a line already there waiting on a yes. The instruction in a living file to work on a branch of its own and to execute programs of the kits. Whether a maker of a drawing is executed. The putting away of the managing table under its name and the opening of the next.
+Waiting on the partner's word: the aiming, success at the end. The one place of the expedition's method, Natural Expeditions or the next of Exhibit TWENTY-FOUR. Whether a session drops a bubble into a gathering file freely, a change to a line already there waiting on a yes. The instruction in a living file to work on a branch of its own and to execute programs of the kits. Whether a maker of a drawing is executed. The next name of the managing table.
