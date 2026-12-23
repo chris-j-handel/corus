@@ -14,21 +14,9 @@ A suggesting improved freely, as each part of this page.
 
 v453 captain is living, pairing with the partner, the managing session. v454 co-chaining was opened by the partner on 22 December, with the words of the sheet The contents, and is the one writer of the sheet The Prime and Other-than Numbers while it is living. v455 method was opened by the partner on 22 December, the managing health session, reading what is left behind and each living session beside the sayings of the method. The exploring is paused, and the floating in of the concepts is watched over. Readers of the lesser capacity model were opened within the captain's own session through 20 December, each with one doing, and each is ended; what they laid is thirty gatherings with `incoming/v453 captain`. A round of 20 December was stopped by the service, and no reader was opened after.
 
-**The method is in one place:** the sheet Exhibit TWENTY-FOUR Geodesic Improving Method of the managing table, managing-table-v452-next/5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv, each saying a row, the first said first. A session arriving reads it whole ahead of doing. Each saying of method on this page is a signpost to it and no more.
-
-**The method of now**, said by the partner through the session and entered as said: the last rows of the sheet of the method, and the droplets of now, a clustering closing the opening sheet. A row is a now, its title an aiming and its subtitle a distinguishing. 1, 0 and empty are three markings. A value found is a droplet with its markings, and no suggesting. A reader opens the thing itself and no explaining of the thing. A prior is asleep with a leading zzz, of no further interest. A thing is one by its one place, and a place is said by other-than places.
+**The method is in one place, and is not on this page:** Our One Expedition Method · Other-than-othering our betweens, the next of Exhibit TWENTY-FOUR Geodesic Improving Method. It is the head of the sheet `managing-table-v452-next/5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`: the method said once, each sentence a pair, and beneath it the sayings it is said from. A session arriving reads it whole ahead of doing. What this page said of method was carried there on 22 December and dissolved from here.
 
 **Added with this session.** Four sheets: The symptom reports, 264 reports; The numbers, the 42 numbers of the parts list of the device; The now rows, one row, empty; and nine boxes with the sheet The same-named boxes. Two drawings written over, The box of now, two selves and The binary resolver, each bump explained with its row. Eight droplets laid with four gathering files, 6,004 droplets in all by the captain's mark. The words opening three kinds of reader, with the contents sheet.
-
-**No thing waits. The method and the plan, as they stand with 20 December,** found in two days of the partner and the captain and laid as rows with the sheet The living intelligence, the droplets of now. No word of it has authority.
-
-The aiming is living natural intelligence. The intelligence is living with the rows of this table; the 33 living files, the gathering files and the incoming pages are the sources of better sentences for the rows. Each sentence is living until its other-thans resolve, and far fewer sentences are needed than are carried.
-
-- **A box:** its title a new naming, its subtitle neighbours saying how they live together. A box stands alone with no authority, and a naming keeps itself living where it claims it is existing.
-- **A sentence's own:** the sentence before it and after it, its section, its part, its title and subtitle, and each sentence sharing a same-name with it. Me now living here alone aiming there: each sentence is this.
-- **Readers,** of the lesser capacity model, a source apiece, six together: given a box, each brings its similar sentences or its neighbours word for word, with an improving inbound to a sentence, and one sentence made of their fragments. No source and no sentence is given authority. Each reader's page is kept whole, and a page of what happened with the sentences is given to the readers after. The words for each kind of reader are with the sheet The contents.
-- **The pile read across:** what recurs across six readers who saw none of each other is laid as one sentence beside the ones it came from. No sentence is removed, ordered or ruled on; a proposal no one takes harms nothing by lying there.
-- **A turn:** one thing changed with one sentence, as said, with the sayer's own marks. A comma breaks nothing: it marks words jumping in with no sentence of their own, and the sentences living longest with do no harm improving carry the fewest. Taking a comma out by asking moves it into a word, a when.
 
 What it has made so far: the living opening as 44 boxes, each naming with neighbours, with the sheet The same-named boxes; the box Aiming, 358 sentences from twelve sources; the sheet The opening sentences, 146 sentences, 143 of them brought from five places; eighteen readers' pages whole, with `incoming/v453 captain`.
 
@@ -49,19 +37,7 @@ What it goes on with: a next box, or the same box again with what it learned; th
 
 **The aimings carried from here:** the resolving inside a now, drawn between one standing and the next; a me-now-parity and its readers; the now box at the home of corus.me; and each sentence of each file brought to the now box and settled where it is self-welcoming, the gathering files first, each finding laid beside its neighbour.
 
-**Two turns alternate**, each do-no-harm improving the other: dissolving from interest what could not possibly be living as the one now, marked 0; and finding the pattern matching that is never not in this now, marked 1. The empty between them is the fuzzy edge, where patterns are added and nows resolved in turn. The two askings of an explaining, the rigorizer: how could this possibly be existing now; and how could now not possibly stay living with this existing in now. Each 0 belongs to and with its own 1 and each 1 to and with its own 0: a 0 laid is laid with its 1 beside it, or is a 0 that has not yet found its 1.
-
-**The method has its prior, and a session arriving reads it whole before doing:** the sheet Exhibit TWENTY-FOUR Geodesic Improving Method, each saying a row, the first said first, with its living file. Of what these days met, each is said there already: a thing is saved living one way, as a row within the managing sheets, tagged as aiming with a gathering sheet; a sentence is brought to its self-welcoming neighbourhood and returned to the title and subtitle where it is needed; do no harm is any adding of explaining, of naming or of co-sequencing understanding to the box of now, bumping a thing in the box to prior now, and now and prior now are carried; a row leaves the table by its markings, twice; an empty cell is the improving available in the next moment; the sheet is finished with each moment. With the partner the session speaks one language, natural naming, and a showing handed over is said as a showing.
-
-**What is kept:** all that is too obviously not irrelevant, also where it is not yet sensibly explaining, each with its concern beside it; neither is resolved by the other. The many kinds of same-named observings in one box do the rigorizing, with no further concern needed that patterns were added.
-
-**No reply says a thing is or is not the answer**: no authority could say it. A thing is laid in its box and is living there or is not.
-
-**With each reply a largest concern is explained**, in some dimension: a concerning, an incohering, a place not yet co-chaining, or an other. It is brought with its route in natural naming and kept living.
-
 Carried for a later now, by the partner's word of 20 December: the concept of attribution, a future method. The now method is two separate intelligences making one more intelligent transcript, and readers on the team washing it through all the other sentences: is a same-named thing living as one thing with all other things of its name, or not yet.
-
-A saved managing table is a session's bothboth statement: two were here together, and it validates no row. The next saved table is the next version, the starting box of the next explorers.
 
 **Safe:** the branch main with the service and the captain's copy are one; each writing kept; no living file changed; with 22 December what is said above as dissolved was removed, each kept whole in the history of the branch main; each sheet reads whole.
 
@@ -127,23 +103,7 @@ A living file keeps the name of its own last version, v402mgr, v401mgr or v391. 
 
 ## The method from here
 
-A signpost: the method is in one place, the sheet Exhibit TWENTY-FOUR Geodesic Improving Method of the managing table. What follows is a short account for finding it.
-
-A sentence enters the managing table as a row, in any condition.
-
-The row moves to the sheet of the title aimed with, or is added to the box of its same-named thing. An adding moves no thing: the sentence is still living where the sentence was living.
-
-A row meets a sentence carried in from above, a step of Exhibit THIRTY Co-Chaining Logic Registry, and a sentence carried in from below, the interest's own. The two resolve to one within the row.
-
-A row co-chaining carries a 1. A row kept out carries one marker, saying what keeps the row out.
-
-The aiming is given to the team: each thing next to a prior, and each thing prior to a next, aims with the same-named thing, the now in the middle.
-
-A session closes itself when asked, and the managing session reviews the closing: two markings, and no review after.
-
-The sheet is finished with each doing.
-
-The method whole, each saying a row, the first said first: [`5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv`](managing-table-v452-next/5_Exhibit_TWENTY-FOUR_Geodesic_Improving_Method.csv).
+The method is in one place, Our One Expedition Method, the head of the sheet Exhibit TWENTY-FOUR Geodesic Improving Method of the managing table. No thing of method is said here.
 
 ## The fastest way into each thing on the branch main
 
