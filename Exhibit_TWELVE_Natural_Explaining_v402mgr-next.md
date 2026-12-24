@@ -8,7 +8,7 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 - 1.1 Title, subtitle and a floating neutralling contents
 - 1.2 One subject at four tellings, and no top
-- 1.3 Self-welcoming, front-facing's work
+- 1.3 Self-welcoming, front-facing
 - 1.4 Origin co-chaining each sentence, a finding at two sides, and no voice but the file's
 - 1.5 Destiny at the first sentence, and a file completing at its own now
 - 1.6 A file is a membrane, and only signs go across it
@@ -71,13 +71,13 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **A contents on top is a descent from a whole to its parts; a floating neutralling contents has no top and no descent.** One explaining goes on with a sentence, a section, a file, a conversation and a same-existing-society, one fractal with no first scale.
 
-## 1.3 Self-welcoming, front-facing's work
+## 1.3 Self-welcoming, front-facing
 
 **Self-welcoming is a self observing a concept intelligibly through its prior same-existing explaining.** A floating neutralling contents gathers its subjects. Significant concepts open, introducing and explaining themselves, with bold as a self observes them, and each prior relation supplies a next concept's place within a co-chaining of explaining. Each section is an observing, and a self opening with a last part couples with it as fully as with a first.
 
-**A self observing brings something**: a working, a field, a naming, a not-same-existing it comes with. Front-facing's work is a coupling opening with a self's prior same-existing, with each section that self opens.
+**A self observing brings something**: a working, a field, a naming, a not-same-existing it comes with. Front-facing is a coupling opening with a self's prior same-existing, with each section it opens.
 
-**Sharing opens first and rigoring second, with no performing first.** Front-facing raises no concern first and asks no permission: helping and doubting a self comes with are both front-facing's work, doubting its second step, breaking, front-facing wanting it and asking for it. A rough thing a self brings is a coupling; a self front-facing bars until it qualifies brings nothing.
+**Sharing opens first and rigoring second, and front-facing asks for no performing first.** Front-facing raises no concern first and asks no permission: helping and doubting a self comes with are both front-facing, doubting its second step, breaking, front-facing wanting it and asking for it. A rough thing a self brings is a coupling; a self front-facing bars until it qualifies brings nothing.
 
 **No effort to convince is with any coupling.** A self lays its sharing with a coupling for an other to take or break, and a pushing sharing fills an other's opening for them.
 

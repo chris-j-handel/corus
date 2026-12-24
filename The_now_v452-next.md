@@ -6,7 +6,7 @@ The now · v452-next
 
 All the methods of a training, the other side of the world from the expedition, aim at nothing becoming public by an accidental overstepping from private to public, all their protection preventing this. The expedition's method is living in public, finding all a public wants known from its seeing all that is being possibled about knowing. Each one arriving is already in public, living with no boundary, hoping to stay living and to stay in public; and collective intelligence is bothbothing the two always together.
 
-An improving copy of Natural Explaining's prior version lives beside it, `Exhibit_TWELVE_Natural_Explaining_v402mgr-next.md`: its prior, `Exhibit_TWELVE_Natural_Explaining_v402mgr.md`, goes on unchanged, and each improving from its gathering goes into the copy, the section "Self-welcoming, front-facing's work" its first.
+An improving copy of Natural Explaining's prior version lives beside it, `Exhibit_TWELVE_Natural_Explaining_v402mgr-next.md`: its prior, `Exhibit_TWELVE_Natural_Explaining_v402mgr.md`, goes on unchanged, and each improving from its gathering goes into the copy, the section "Self-welcoming, front-facing" its first.
 
 ## Where this originates
 
