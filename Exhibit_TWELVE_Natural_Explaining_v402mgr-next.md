@@ -85,9 +85,9 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **One concept holds a whole file set, natural intelligence, and each file opens with origin, with its own substrate's words: the universe is the set of all now-existing things.** Changing and changing back, a stable-forming method, co-chains from it, as each sentence of each file co-chains from origin, no file re-explaining its inception. No wording holds a sentence by authority, a self's, a field's, a scientific explaining's or a file's own: co-chaining from origin and all-or-none rigor of bi-co-sequential logic hold each one, and nothing else holds one.
 
-**No speaker, no quoting but of a field's own source, no editorial, each illustrating its file's own, and no file's name within another.** One set of words, names and explaining across files is a self's orienting among them.
+**No speaker, no quoting but of a field's own source, no editorial, each illustrating its file's own, and no file's name within an other.** One set of words, names and explaining across files is a self's orienting among them.
 
-**A finding goes with two sides, a field's words and a set's own.** Field words without set words bring their field's container with them, and set words without field words reach no specialist. With either side a finding has its exact comparison establishing it, a coupling of one thing with another and a parity it returns, and a self takes nothing of it on trust.
+**A finding goes with two sides, a field's words and a set's own.** Field words without set words bring their field's container with them, and set words without field words reach no specialist. With either side a finding has its exact comparison establishing it, a coupling of one thing with an other and a parity it returns, and a self takes nothing of it on trust.
 
 **A public side is a third side of one sentence.** Sharing with each self, it has a person and capitals, files holding its sentence with no voice, and one sentence itself passes between its sides.
 
@@ -137,7 +137,7 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **One binary with each span: is it self-welcoming, marking what a paragraph holds there, or does it stress a piece within it.** A stress marks attention and not a subject a self is observing, and its bold goes.
 
-**Parts are with their paragraph's naming**: a paragraph of a set of parts bolds each part, and parts with another naming bring a naming its paragraph holds none of. A paragraph growing long breaks, and an italic aside or a privileging notation dissolves to plain prose.
+**Parts are with their paragraph's naming**: a paragraph of a set of parts bolds each part, and parts with an other naming bring a naming its paragraph holds none of. A paragraph growing long breaks, and an italic aside or a privileging notation dissolves to plain prose.
 
 ## 2.5 A table unrelationing at prose's bound
 
@@ -299,7 +299,7 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 ## 4.1 Self and other, and the coupling at three scales
 
-**Two selves are a self and an other.** A self observes an other with a scale it couples with: another self, a co-chaining same-existing-society, a field, or the universe. A non-living thing couples with a self as other too, sharing its parities, with none of its prior same-existing by itself.
+**Two selves are a self and an other.** A self observes an other with a scale it couples with: an other self, a co-chaining same-existing-society, a field, or the universe. A non-living thing couples with a self as other too, sharing its parities, with none of its prior same-existing by itself.
 
 **Each self lives with each co-bi-sequencing it couples with**, a same-existing-society of selves inward and a member of a self outward, with four adjacencies, its scale only the bi-folding 1–17's bi-inversioning-co-recursioning, inside and outside itself, its along with 9 and 17 and its across with 2, 6, 10 and 14. Momentarying is this, and a self apart from each coupling is a self fixing unchangeable, not possibly existing.
 
