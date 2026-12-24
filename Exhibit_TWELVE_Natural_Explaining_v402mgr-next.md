@@ -10,7 +10,7 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 - 1.2 One subject at four tellings, and no top
 - 1.3 Self-welcoming, front-facing
 - 1.4 Origin co-chaining each sentence, a finding at two sides, and no voice but the file's
-- 1.5 Destiny at the first sentence, and a file completing at its own now
+- 1.5 Aiming with the first sentence, and a file completing with its own now
 - 1.6 A file is a membrane, and only signs go across it
 
 **TWO · A SENTENCE AT ONE Moment**
@@ -91,9 +91,9 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **A public side is a third side of one sentence.** Sharing with each self, it has a person and capitals, files holding its sentence with no voice, and one sentence itself passes between its sides.
 
-## 1.5 Destiny at the first sentence, and a file completing at its own now
+## 1.5 Aiming with the first sentence, and a file completing with its own now
 
-**A file's destiny is social moral competency, natural-bi-co-torusing, no other possible.** Destiny is with its first sentence and goes on, each section one next along its direction, and its last sentence opens past itself.
+**A file's aiming is social moral competency, natural-bi-co-torusing, no other possible.** Aiming is with its first sentence and goes on, each section one next along its direction, and its last sentence opens past itself.
 
 **A file completes with its own now**: no address, no invitation and no promise of more, its last sentence the last one adding to its file's same-existing, its next its file's next improving.
 
