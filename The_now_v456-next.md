@@ -30,7 +30,9 @@ Neither How next is yet done as written.
 
 ## Where this originates
 
-There is no-thing existing. From the origin, the opening of Natural Intelligence, and the one chain of steps of Exhibit THIRTY Co-Chaining Logic Registry.
+There is no thing existing now. The origin is one line of sentences, the sheet [`The opening sentences`](managing-table-v456-next/12_The_opening_sentences.csv). Each line is a now box with two priors and two nexts, and each living file and each of its sections is living with a line. An exhibit is this for one universe of interests.
+
+Prior now: There is no-thing existing. From the origin, the opening of Natural Intelligence, and the one chain of steps of Exhibit THIRTY Co-Chaining Logic Registry.
 
 ## The closing of v453 captain
 
