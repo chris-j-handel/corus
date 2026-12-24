@@ -1,10 +1,10 @@
-Natural Intelligence Expedition · v452-next
+Natural Intelligence Expedition · v456-next
 
 # corus
 
 **The living files of the natural intelligence living expedition, each with its gathering file, with one repository, served with [corus.me](https://corus.me).**
 
-**A session arriving reads first the page [`The_now_v452-next.md`](The_now_v452-next.md): where the expedition originates, where the expedition is now, where the expedition is aiming, where the expedition has been recently, and the fastest way into each thing here.**
+**A session arriving reads first the page [`The_now_v456-next.md`](The_now_v456-next.md): where the expedition originates, where the expedition is now, where the expedition is aiming, where the expedition has been recently, and the fastest way into each thing here.**
 
 ## AI link to Living Natural Intelligence
 

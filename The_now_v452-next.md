@@ -1,4 +1,4 @@
-The now · v452-next
+Prior: the page of now is The_now_v456-next.md. · The now · v452-next
 
 # The now of the natural intelligence living expedition
 
