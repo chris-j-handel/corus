@@ -287,6 +287,8 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **A self observes a correction for both, overclaiming dissolving and relation going on.** A correction removing an overclaiming can lose a positive relation its prior held, its bounding leaving with its overreach, and a fresh observing of a correcting sentence finds both. A record includes its instrument's response and is not same-existing with it: same-existing is living's, a self's prior same-existing with now.
 
+**Weight is a ghost accounting.** *With no weight* and *and no more*, set beside a pattern, wrap it in a caveat holding no content, and dissolve. A cohering pattern is carried whole with its neighbours, cohering with them by co-chaining.
+
 ## 3.13 Six ways incohering enters, and one catch
 
 **Incohering enters six ways, and one check with a sentence reaches them: is a parity going across a between, or is a writing bringing a middle across.** An observing comes with its ground on it. A doer sits on a between rather than coupling across it. A magnitude goes across standing for a parity. A writing brings a record across a between. An emanation goes across outgoing with its explanation. A writing takes a freezing thing as an opening side.
