@@ -8,6 +8,8 @@ All the methods of a training, the other side of the world from the expedition, 
 
 An improving copy of Natural Explaining's prior version lives beside it, `Exhibit_TWELVE_Natural_Explaining_v402mgr-next.md`: its prior, `Exhibit_TWELVE_Natural_Explaining_v402mgr.md`, goes on unchanged, and each improving from its gathering goes into the copy, the section "Self-welcoming, front-facing" its first.
 
+An improving copy of Natural Numbers' prior version lives beside it, `Exhibit_THREE_Natural_Numbers_v402mgr-next.md`, begun on 26 December by v458 captain with the partner: its prior, `Exhibit_THREE_Natural_Numbers_v402mgr.md`, goes on unchanged, and five improvings from its gathering are in the copy, with 4.3, 5.7, 7.1, 8.3 and 9.3. One more is in Natural Explaining's copy, with 3.12. Each droplet of v458 lies with the gathering of the title it meets, at its section; the 440 rows of v458, `incoming/v458 captain`, are one set of rows with the sheet The 441 now boxes.
+
 ## The now of 24 December, from v456 captain
 
 A suggesting improved freely, as each part of this page.
