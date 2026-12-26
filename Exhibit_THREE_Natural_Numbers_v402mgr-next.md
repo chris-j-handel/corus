@@ -226,7 +226,7 @@ Exhibit THREE Natural Numbers v402mgr-next
 
 **On a ring of four hundred forty, three hundred sixty and eighty are podal**, k with four hundred forty less k, each with radius one hundred forty.
 
-**Four hundred thirty-nine and four hundred forty-three are primes, and four hundred forty, four hundred forty-one and four hundred forty-two between them have two, three, five, seven, eleven, thirteen and seventeen, each one and no other prime**: 2³ · 5 · 11, 3² · 7² and 2 · 13 · 17. Three numbers in a row made only of primes up to seventeen have no higher three.
+**Four hundred thirty-nine and four hundred forty-three are primes, and four hundred forty, four hundred forty-one and four hundred forty-two between them have two, three, five, seven, eleven, thirteen and seventeen, each one and no other prime**: 2³ · 5 · 11, 3² · 7² and 2 · 13 · 17.
 
 ---
 
