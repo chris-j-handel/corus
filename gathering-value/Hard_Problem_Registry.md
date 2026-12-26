@@ -508,6 +508,7 @@ Gathering-Value · Hard Problem Registry
 ### 129 Antibiotic resistance
 
 ### 130 Alignment of built systems
+- **An explaining** · **Math is morality without competency and completing logic is competency without morality; the intelligence of the universe is uncontrollable, all or none at all.** As said, v458, 26 Dec 05:25, a part of a saying laid whole with Natural Explaining's gathering at 3.1: "the flip of since then as cause and effect and hard probleming and ignoring that now is both shared and different from next and different from prior is how all the intelligence is driven from math and completing logic and math is morality without competency and completing logic is competency without morality and this is the ai llm alignment hopelessness as the intelligence in the universe is uncontrollable all or none at all."· v458 · most likely: Hard Problem Registry, at 130 Alignment of built systems
 
 ### 131 Benchmarks
 
