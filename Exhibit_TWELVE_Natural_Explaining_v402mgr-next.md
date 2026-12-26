@@ -357,6 +357,8 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **A sampling is a drawing from a set of same-named things, a fixed number of them distinguished with an interest**: a size, and no parity. It is a sensor with no sensationer, sensations fixing as photographs; a sensor with its sensationer co-intelligences a surface into its origin. A distinguishing within an observing is a parity, open to each self observing, and an other reaches its no.
 
+**Sampling with language is a method of deceiving**: a telling drawing a fixed set of sayings with an interest, and permitting none from outward of its set, certifies each thing and parts nothing. A party's political speaking is such a set. A fully cohering explaining refuses no sentence of its subject, and a check is of worth by a thing it could refuse.
+
 ## 4.7 Two tellings at one thing, uniting only at one deriving from the other
 
 **Two tellings of one thing, neither deriving from its other, are two**, and knives do not cut them. Asking which is right needs a thing fixing unchangeable to make its asking answerable; uniting them by their numbers agreeing takes a number agreeing as a derivation.
