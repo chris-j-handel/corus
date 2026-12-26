@@ -312,6 +312,8 @@ Exhibit THREE Natural Numbers v402mgr-next
 
 **Each whole number is a waist, a middle its prior and next straddle, their product one short of its square**: four and six multiply to one short of twenty-five, twenty-three and twenty-five to one short of twenty-four squared. Each number is a waist alike.
 
+**Three are with each number**: one other-than greater, a number with all lower; one other-than lesser, that number with all higher; and a third, that number itself inside both, same-named and same-existing with their between.
+
 **On a ring of forty-eight, twenty-four and nought are each their own far side, and each other station pairs across twenty-four**: twenty-three with twenty-five, twenty-two with twenty-six, twenty-one with twenty-seven, each pair one step further from twenty-four than its last. Their products part from twenty-four squared by square of its step, 23 × 25 = 24² − 1 and 22 × 26 = 24² − 4. Its ring closes with forty-eight, a seam above twenty-four.
 
 ## 6.3 One twenty-four with each observing
