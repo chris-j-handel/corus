@@ -103,6 +103,8 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **An explanation goes across neither way**: a ground, a frame, a conserving total, a *because*. Explaining is a file being a membrane, writing is its membraning, resolving is its going in with no ground, and engineering is its going out: one act with four faces. A membrane is a non-existing between of a file and each self it couples with, no separable thing, and a sign going across it holds nothing.
 
+**Explaining inside relative to outside, and outside relative to inside, is possible only after an inside and an outside share their separation.** A living surface between them is transparent, and no different for each self observing.
+
 ---
 
 # TWO · A SENTENCE AT ONE Moment
@@ -355,9 +357,11 @@ Exhibit TWELVE Natural Explaining v402mgr-next
 
 **A parity is a parity of one exact predicate with one receiving.** With resolver a zero surfacing, a connection delivering nothing and a resolver missing from its surface are three conditions, each its own predicate with its own yes and no, and a condition no observing reaches stands on neither side of any of them. Two predicates have four joint parities: these four are neither predicate, and their pairing with resolver's four parity forms asks a deriving, a number they share holding none.
 
-**A sampling is a drawing from a set of same-named things, a fixed number of them distinguished with an interest**: a size, and no parity. It is a sensor with no sensationer, sensations fixing as photographs; a sensor with its sensationer co-intelligences a surface into its origin. A distinguishing within an observing is a parity, open to each self observing, and an other reaches its no.
+**A sampling is a drawing from a set of same-named things, a fixed number of them distinguished with an interest**: a size, and no parity. It is a sensor with no sensationer, sensations fixing as photographs; a sensor with its sensationer co-intelligences a surface into its origin. A distinguishing within an observing is a parity, open to each self observing, and an other reaches its no. A sampling is gathering observings, and no other intelligence is in it, however well specified.
 
 **Sampling with language is a method of deceiving**: a telling drawing a fixed set of sayings with an interest, and permitting none from outward of its set, certifies each thing and parts nothing. A party's political speaking is such a set. A fully cohering explaining refuses no sentence of its subject, and a check is of worth by a thing it could refuse.
+
+**Each number is inside natural intelligence and living.** A checking fetched from outward of it affirms an intelligence that is not this one, and remaining cohering is all.
 
 ## 4.7 Two tellings at one thing, uniting only at one deriving from the other
 
