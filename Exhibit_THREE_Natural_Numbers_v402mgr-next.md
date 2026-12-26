@@ -461,6 +461,8 @@ Exhibit THREE Natural Numbers v402mgr-next
 
 **Three, six and nine are odd, even, odd**, three apart, parity alternating up multiples of three. **Up fives their positions alternate same way**: twenty-five, thirty-five, forty-five and fifty-five, odd, are between thirty, forty, fifty and sixty, even. Odd or even is each number's own, as arithmetic says it, with each momentarying of uni-scaling.
 
+**Each number whose steps land with an odd number is odd**, and an even number's steps land with even numbers only: an odd number is with odd steppings alone. An odd number's steps land odd, even, odd, one and then the other.
+
 ## 8.5 A store, one moment fixing unchangeable
 
 **A store folds once, fixes its fold unchangeable, and goes one way across a fixing surface**: one moment of uni-scaling as an unchangeable form, with no re-edging. **Each number re-coheres and re-edges with each observing**, going to its own completing and dissolving with it.
