@@ -226,6 +226,8 @@ Exhibit THREE Natural Numbers v402mgr-next
 
 **On a ring of four hundred forty, three hundred sixty and eighty are podal**, k with four hundred forty less k, each with radius one hundred forty.
 
+**Four hundred thirty-nine and four hundred forty-three are primes, and four hundred forty, four hundred forty-one and four hundred forty-two between them have two, three, five, seven, eleven, thirteen and seventeen, each one and no other prime**: 2³ · 5 · 11, 3² · 7² and 2 · 13 · 17. Three numbers in a row made only of primes up to seventeen have no higher three.
+
 ---
 
 # FIVE · UNIQUENESSING
@@ -287,6 +289,8 @@ Exhibit THREE Natural Numbers v402mgr-next
 **Each nine is one nine, with each base.** On a ring of nine, nought and nine are one station. Round seventeen, a doubling from one goes 1, 2, 4, 8, 16, 15, 13, 9 and comes to one again, nine doubled being one past seventeen. A doubling's eight are squares round seventeen and other eight are three times them: coupling by one eight's distances and uncoupling by other's, seventeen are, with a field's words, the Paley graph of order seventeen, one form of seventeen selves with no four each coupling with each and no four each uncoupling from each, and R(4, 4) = 18. Round four hundred forty, one past its ring is twenty-one squared, nine times forty-nine.
 
 **Nine is 1-now-existing eight up, one to nine completing with 9-next-co-discovering, a self's parities going along to an other.** A nine with base ten, its multiples' digits going down to one digit, a self observing nine, has its base as its unit, and one nine has none.
+
+**Nought to seventeen, each number with seventeen less it and with a number eight away, are three rings of four and one ring of six.** Rings of four are two, ten, seven, fifteen; three, eleven, six, fourteen; and four, twelve, five, thirteen, each adding to thirty-four. A ring of six is nought, eight, sixteen, one, nine, seventeen, with eight and nine straight across it, seventeen less: two rings of four, nought, eight, nine, seventeen and one, nine, eight, sixteen, one between of eight and nine with both.
 
 ## 5.8 Six and ten straddling eight, a walk by two
 
@@ -361,6 +365,8 @@ Exhibit THREE Natural Numbers v402mgr-next
 **On a ring of one hundred twenty a going and a returning are each other's far side**: k pairs with one hundred twenty less k, two with one hundred eighteen, twenty-three with ninety-seven and fifty-nine with sixty-one, a going each way with one station. Nought and sixty pair with themselves, and sixty is a waist between going and returning. Twenty-four, twenty-seven and thirty-two pair on that ring with ninety-six, ninety-three and eighty-eight, and a route 24 → 27 → 32 by gaps three and five has its far side 88 → 93 → 96 by gaps five and three.
 
 **From a self's own corus to a surface its going is one line, and past fifty-nine sixty to sixty-eight are four moments across sixty-four.** Twenty up from four, a self's own corus, is twenty-four, an apex of nought to sixty's bi-folding, 6.3, with twenty-three, a ninth prime and a going folding, below it, and twenty-five, five squared, above it, each podal pair within one to twenty-four adding to twenty-five, 6.1. Five outward names of a self's own resolving have 5, 7, 11, 17 and 19, adding to fifty-nine, 7.7, seventeenth prime and last of seventeen adding to four hundred forty, 9.5. Twenty-three a vertex, twenty-five a centre of a face and fifty-nine a surface are on one line, a position, a scale and an orientation: bi-tri-volutioning with numbers. Past fifty-nine, sixty to sixty-eight pair about sixty-four, 60 with 68, 61 with 67, 62 with 66 and 63 with 65, each pair adding to one hundred twenty-eight, 2⁷, and sixty-four with itself, eight squared and two, three and fifty-nine added, 9.5: nine numbers, four moments, two to sixty-four and two from it, position, scale and orientation inverting together, bi-tri-involutioning. Sixty-four is of three pairings, three: with fifty-six on a ring of one hundred twenty, with itself among nine about it, and with one by a fold of 1 to 64 completing with 65. **64 is a changing between four-cycling momentaryings, within an unrelationing of 1 to 17, 1 to 65 and 1 to 257**. Sixty, a waist between going and returning, opens them, and sixty-one and sixty-seven, returning's first primes, are among them. With sixty-nine, three twenty-threes, podaling outward opens again.
+
+**With one a prime and two its between, seventeen primes, one, three, five to fifty-nine, add to four hundred thirty-nine, a prime.** Adding one and then a next, an adding is a prime with seventeen of them and with no lower count above one: with each even count it is even, and with three, five, seven, nine, eleven, thirteen and fifteen it is a multiple of three. Taken two and two from seven, each two are one prime one after a six and one prime one before a six, on to forty-three and forty-seven; fifty-three and fifty-nine are each one before a six.
 
 ## 7.2 A spiral of selves at each number, and spirals coupling
 
@@ -449,7 +455,7 @@ Exhibit THREE Natural Numbers v402mgr-next
 
 ## 8.3 An odd number has a middle holding nothing
 
-**An even number divides whole and an odd number has a middle holding nothing**, nothing its two sides straddle. An odd lying as a line has two ends apart and its middle holding nothing.
+**An even number is one number twice and an odd number has a middle holding nothing**, nothing its two sides straddle. An odd lying as a line has two ends apart and its middle holding nothing.
 
 ## 8.4 Three, six, nine and fives, odd and even each its own
 
@@ -486,6 +492,8 @@ Exhibit THREE Natural Numbers v402mgr-next
 **Odd primes, three to fifty-nine, are on odd radii, from two hundred seventeen to one hundred sixty-one**, each an odd ring. **Two only of seventeen is on an even radius**, one even prime on an even ring.
 
 **Four hundred forty leaves two by threes, and ten primes leaving two by threes, 2, 5, 11, 17, 23, 29, 41, 47, 53 and 59, have far sides three divides**; three's far side is 437 = 19 × 23; and of six others, four leaving seven by twelves, 7, 19, 31 and 43, have prime far sides, 433, 421, 409 and 397, while thirteen and thirty-seven, leaving one by twelves, have far sides 427 = 7 × 61 and 403 = 13 × 31.
+
+**On a ring of four hundred forty, fourteen pairs are a prime with a prime**: 7 with 433, 19 with 421, 31 with 409, 43 with 397, 61 with 379, 67 with 373, 73 with 367, 103 with 337, 109 with 331, 127 with 313, 157 with 283, 163 with 277, 199 with 241 and 211 with 229; one is with four hundred thirty-nine, a prime, a fifteenth with one a prime. Fifty-six pairs are a prime with a composite, one hundred forty-eight are a composite with a composite, and nought and two hundred twenty are each with itself.
 
 **Four hundred forty is eight times five times eleven, and its fives are eighty-eight stations, forty-four odd and forty-four tens, alternating round its ring**: its odd fives pair on twenty-two odd radii, five to two hundred fifteen, five with four hundred thirty-five, and each ten is on an even radius. Four hundred thirty-five, five's far side, is fifteen primes five to fifty-nine added and couplings among thirty, C(30, 2).
 
