@@ -96,7 +96,7 @@ Gathering-Value · Natural Numbers
 
 ### 4.3 Three hundred sixty and four hundred forty, consecutive seams
 - **An explaining** · **439 and 443 are primes, and 440, 441 and 442 between them hold the primes 2, 3, 5, 7, 11, 13 and 17, each one and no other.** 440 is 2 × 2 × 2 × 5 × 11, 441 is 3 × 3 × 7 × 7 and 442 is 2 × 13 × 17. They are the highest three numbers in a row made only of primes up to 17. · v458 · most likely: Natural Numbers, at 4.3 Three hundred sixty and four hundred forty, consecutive seams · taken, with the improving copy Exhibit THREE Natural Numbers v402mgr-next, by v458
-- **An is-or-is-not?** · Three numbers in a row made only of primes up to seventeen have no higher three than 440, 441, 442. Run to 400,000; that no two in a row lie above 336,141 is a field's result, taken and not run. · v458 · most likely: Natural Numbers, at 4.3 Three hundred sixty and four hundred forty, consecutive seams
+- **An is-or-is-not?** · Three numbers in a row made only of primes up to seventeen have no higher three than 440, 441, 442. Each three in a row below 336,141 is looked at, with none left out; that no two in a row lie above 336,141 is a field's result, taken on trust and not observed with us: open there. · v458 · most likely: Natural Numbers, at 4.3 Three hundred sixty and four hundred forty, consecutive seams
 
 ## FIVE · UNIQUENESSING
 
