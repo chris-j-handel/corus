@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" font-family="Helvetica, Arial, sans-serif">
+<title>The box of now with its two bows and its right spiral, a working drawing</title>
+<desc>Drawn by hand by v458 captain, 25 Dec 2026, from the partner's sayings of that day, to be built on and broken. Now is the knot. Two bows of ribbon go out and back along the forward line, crossing at now on the two diagonals. Red letters mark each place where a suggesting is needed.</desc>
+<rect width="1200" height="840" fill="#fbfaf6"/>
+<text x="600" y="38" text-anchor="middle" font-size="24" fill="#222">The box of now with its two bows and its right spiral</text>
+<text x="600" y="62" text-anchor="middle" font-size="15" fill="#666">a working drawing, v458, to be built on and broken · a red letter marks a place where a suggesting is needed</text>
+<!-- the two bows, ribbons of unit width -->
+<g fill="none" stroke-linecap="round">
+<path d="M600,380 C400,580 110,540 110,380 C110,220 400,180 600,380" stroke="#f1c9a5" stroke-width="30"/>
+<path d="M600,380 C400,580 110,540 110,380 C110,220 400,180 600,380" stroke="#c9702a" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M600,380 C800,180 1090,220 1090,380 C1090,540 800,580 600,380" stroke="#b9d3ee" stroke-width="30"/>
+<path d="M600,380 C800,180 1090,220 1090,380 C1090,540 800,580 600,380" stroke="#2a62a8" stroke-width="1.5" stroke-dasharray="6 6"/>
+</g>
+<!-- the box of now and its four boxes inside -->
+<rect x="400" y="200" width="400" height="360" fill="none" stroke="#333" stroke-width="2.5"/>
+<line x1="400" y1="380" x2="800" y2="380" stroke="#999" stroke-width="1.2" stroke-dasharray="3 6"/>
+<line x1="600" y1="150" x2="600" y2="610" stroke="#444" stroke-width="2" stroke-dasharray="2 7"/>
+<!-- the two diagonals: the far strand first, the near strand over it -->
+<line x1="400" y1="200" x2="800" y2="560" stroke="#888" stroke-width="2.5"/>
+<line x1="565" y1="411.5" x2="635" y2="348.5" stroke="#fbfaf6" stroke-width="12"/>
+<line x1="400" y1="560" x2="800" y2="200" stroke="#2e8b57" stroke-width="4"/>
+<!-- the nine marks -->
+<g fill="#fbfaf6" stroke="#222" stroke-width="2.5">
+<circle cx="400" cy="200" r="13"/><circle cx="800" cy="200" r="13"/><circle cx="400" cy="560" r="13"/><circle cx="800" cy="560" r="13"/><circle cx="600" cy="380" r="15"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#222"><text x="400" y="205">0</text><text x="800" y="205">0</text><text x="400" y="565">0</text><text x="800" y="565">0</text><text x="600" y="385">0</text></g>
+<g stroke="#222" stroke-width="6" stroke-linecap="round"><line x1="600" y1="188" x2="600" y2="212"/><line x1="600" y1="548" x2="600" y2="572"/><line x1="388" y1="380" x2="412" y2="380"/><line x1="788" y1="380" x2="812" y2="380"/></g>
+<g font-size="15" fill="#222"><text x="612" y="184">1</text><text x="612" y="592">1</text><text x="378" y="370">1</text><text x="816" y="370">1</text></g>
+<!-- selves on the ribbons: a disc and its aiming line -->
+<g stroke="#2a62a8" stroke-width="2.5" fill="#fff"><line x1="700" y1="262" x2="738" y2="236"/><circle cx="700" cy="262" r="10"/><line x1="1090" y1="352" x2="1090" y2="398"/><circle cx="1090" cy="352" r="10"/><line x1="742" y1="512" x2="704" y2="486"/><circle cx="742" cy="512" r="10"/></g>
+<g stroke="#c9702a" stroke-width="2.5" fill="#fff"><line x1="500" y1="498" x2="462" y2="524"/><circle cx="500" cy="498" r="10"/><line x1="110" y1="408" x2="110" y2="362"/><circle cx="110" cy="408" r="10"/><line x1="458" y1="248" x2="496" y2="274"/><circle cx="458" cy="248" r="10"/></g>
+<!-- names of the parts -->
+<g font-size="16" fill="#333">
+<text x="600" y="140" text-anchor="middle">the vertical line in the centre of now, a right spiral round it: other-than-all</text>
+<text x="960" y="170" text-anchor="middle" fill="#2a62a8">the bow forward, toward next: self</text>
+<text x="240" y="170" text-anchor="middle" fill="#c9702a">the bow backward, toward prior: other</text>
+<text x="40" y="385" fill="#555">prior</text><text x="1125" y="385" fill="#555">next</text>
+<text x="690" y="330" fill="#2e8b57" font-size="14">near strand</text><text x="668" y="470" fill="#777" font-size="14">far strand</text>
+<text x="548" y="372" font-size="14" fill="#333">now</text>
+</g>
+<!-- the places where a suggesting is needed -->
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<g fill="#c0392b"><circle cx="1136" cy="330" r="13"/><circle cx="640" cy="414" r="13"/><circle cx="846" cy="352" r="13"/><circle cx="574" cy="410" r="13"/><circle cx="772" cy="262" r="13"/><circle cx="640" cy="170" r="13"/><circle cx="846" cy="180" r="13"/><circle cx="354" cy="580" r="13"/><circle cx="560" cy="330" r="13"/></g>
+<g fill="#fff"><text x="1136" y="335">A</text><text x="640" y="419">A</text><text x="846" y="357">B</text><text x="574" y="415">C</text><text x="772" y="267">D</text><text x="640" y="175">E</text><text x="846" y="185">F</text><text x="354" y="585">F</text><text x="560" y="335">G</text></g>
+</g>
+<g font-size="15" fill="#222">
+<text x="60" y="668"><tspan fill="#c0392b" font-weight="bold">A</tspan>  Where the turning over sits: at the far end of a bow, or at the knot.</text>
+<text x="60" y="692"><tspan fill="#c0392b" font-weight="bold">B</tspan>  Where step 1 stands, and so where each of the seventeen names stands.</text>
+<text x="60" y="716"><tspan fill="#c0392b" font-weight="bold">C</tspan>  Where 5 stands: at the centre, or one step on along the co-linear.</text>
+<text x="60" y="740"><tspan fill="#c0392b" font-weight="bold">D</tspan>  The tip of a self, none or left, and how it shows when the self is turned over.</text>
+<text x="60" y="764"><tspan fill="#c0392b" font-weight="bold">E</tspan>  How the right spiral round the vertical line goes out and comes back.</text>
+<text x="60" y="788"><tspan fill="#c0392b" font-weight="bold">F</tspan>  Where a larger sequencing is born and taken back in: at -1 and at 441, off the two corners of the near strand.</text>
+<text x="60" y="812"><tspan fill="#c0392b" font-weight="bold">G</tspan>  Which diagonal passes over at the crossing: drawn here as bottom left to top right, the near strand of a right spiral.</text>
+</g>
+</svg>
