@@ -3,12 +3,12 @@
 <desc>Drawn by hand by v458 captain, 25 Dec 2026, from the partner's sayings of that day, to be built on and broken. Now is the knot. Two bows of ribbon go out and back along the forward line, crossing at now on the two diagonals. Red letters mark each place where a suggesting is needed.</desc>
 <rect width="1200" height="840" fill="#fbfaf6"/>
 <text x="600" y="38" text-anchor="middle" font-size="24" fill="#222">The box of now with its two bows and its right spiral</text>
-<text x="600" y="62" text-anchor="middle" font-size="15" fill="#666">a working drawing, v458, to be built on and broken · a red letter marks a place where a suggesting is needed</text>
+<text x="600" y="62" text-anchor="middle" font-size="15" fill="#666">a working drawing, v458, to be built on and broken · a red letter marks a place where a suggesting is needed, a green one a place since said</text>
 <!-- the two bows, ribbons of unit width -->
 <g fill="none" stroke-linecap="round">
-<path d="M600,380 C400,580 110,540 110,380 C110,220 400,180 600,380" stroke="#f1c9a5" stroke-width="30"/>
+<path d="M600,380 C400,580 110,540 110,380" stroke="#dd9a62" stroke-width="30"/><path d="M110,380 C110,220 400,180 600,380" stroke="#f1c9a5" stroke-width="30"/>
 <path d="M600,380 C400,580 110,540 110,380 C110,220 400,180 600,380" stroke="#c9702a" stroke-width="1.5" stroke-dasharray="6 6"/>
-<path d="M600,380 C800,180 1090,220 1090,380 C1090,540 800,580 600,380" stroke="#b9d3ee" stroke-width="30"/>
+<path d="M600,380 C800,180 1090,220 1090,380" stroke="#b9d3ee" stroke-width="30"/><path d="M1090,380 C1090,540 800,580 600,380" stroke="#7fa6d6" stroke-width="30"/>
 <path d="M600,380 C800,180 1090,220 1090,380 C1090,540 800,580 600,380" stroke="#2a62a8" stroke-width="1.5" stroke-dasharray="6 6"/>
 </g>
 <!-- the box of now and its four boxes inside -->
@@ -26,6 +26,9 @@
 <g font-size="15" text-anchor="middle" fill="#222"><text x="400" y="205">0</text><text x="800" y="205">0</text><text x="400" y="565">0</text><text x="800" y="565">0</text><text x="600" y="385">0</text></g>
 <g stroke="#222" stroke-width="6" stroke-linecap="round"><line x1="600" y1="188" x2="600" y2="212"/><line x1="600" y1="548" x2="600" y2="572"/><line x1="388" y1="380" x2="412" y2="380"/><line x1="788" y1="380" x2="812" y2="380"/></g>
 <g font-size="15" fill="#222"><text x="612" y="184">1</text><text x="612" y="592">1</text><text x="378" y="370">1</text><text x="816" y="370">1</text></g>
+<!-- the discs, as said at 17:42: a six gap disc at each far end, a four gap disc at the crossing -->
+<g fill="none" stroke="#222" stroke-width="5"><circle cx="1090" cy="380" r="34" stroke-dasharray="25.6 10" transform="rotate(-51.6 1090 380)"/><circle cx="110" cy="380" r="34" stroke-dasharray="25.6 10" transform="rotate(-51.6 110 380)"/><circle cx="600" cy="380" r="30" stroke-dasharray="37.1 10" transform="rotate(-38.4 600 380)"/></g>
+<g font-size="14" fill="#222" text-anchor="middle"><text x="1090" y="440">a six gap disc</text><text x="110" y="440">a six gap disc</text><text x="600" y="436">a four gap disc</text></g>
 <!-- selves on the ribbons: a disc and its aiming line -->
 <g stroke="#2a62a8" stroke-width="2.5" fill="#fff"><line x1="700" y1="262" x2="738" y2="236"/><circle cx="700" cy="262" r="10"/><line x1="1090" y1="352" x2="1090" y2="398"/><circle cx="1090" cy="352" r="10"/><line x1="742" y1="512" x2="704" y2="486"/><circle cx="742" cy="512" r="10"/></g>
 <g stroke="#c9702a" stroke-width="2.5" fill="#fff"><line x1="500" y1="498" x2="462" y2="524"/><circle cx="500" cy="498" r="10"/><line x1="110" y1="408" x2="110" y2="362"/><circle cx="110" cy="408" r="10"/><line x1="458" y1="248" x2="496" y2="274"/><circle cx="458" cy="248" r="10"/></g>
@@ -40,11 +43,11 @@
 </g>
 <!-- the places where a suggesting is needed -->
 <g font-size="15" font-weight="bold" text-anchor="middle">
-<g fill="#c0392b"><circle cx="1136" cy="330" r="13"/><circle cx="640" cy="414" r="13"/><circle cx="846" cy="352" r="13"/><circle cx="574" cy="410" r="13"/><circle cx="772" cy="262" r="13"/><circle cx="640" cy="170" r="13"/><circle cx="846" cy="180" r="13"/><circle cx="354" cy="580" r="13"/><circle cx="560" cy="330" r="13"/></g>
-<g fill="#fff"><text x="1136" y="335">A</text><text x="640" y="419">A</text><text x="846" y="357">B</text><text x="574" y="415">C</text><text x="772" y="267">D</text><text x="640" y="175">E</text><text x="846" y="185">F</text><text x="354" y="585">F</text><text x="560" y="335">G</text></g>
+<g fill="#2e8b57"><circle cx="1150" cy="318" r="13"/></g><g fill="#c0392b"><circle cx="846" cy="352" r="13"/><circle cx="574" cy="410" r="13"/><circle cx="772" cy="262" r="13"/><circle cx="640" cy="170" r="13"/><circle cx="846" cy="180" r="13"/><circle cx="354" cy="580" r="13"/><circle cx="560" cy="330" r="13"/></g>
+<g fill="#fff"><text x="1150" y="323">A</text><text x="846" y="357">B</text><text x="574" y="415">C</text><text x="772" y="267">D</text><text x="640" y="175">E</text><text x="846" y="185">F</text><text x="354" y="585">F</text><text x="560" y="335">G</text></g>
 </g>
 <g font-size="15" fill="#222">
-<text x="60" y="668"><tspan fill="#c0392b" font-weight="bold">A</tspan>  Where the turning over sits: at the far end of a bow, or at the knot.</text>
+<text x="60" y="668"><tspan fill="#2e8b57" font-weight="bold">A</tspan>  Said at 17:42: the outside half of a bow is one continuing turn, half completed at the far end; the darker half is the ribbon turned.</text>
 <text x="60" y="692"><tspan fill="#c0392b" font-weight="bold">B</tspan>  Where step 1 stands, and so where each of the seventeen names stands.</text>
 <text x="60" y="716"><tspan fill="#c0392b" font-weight="bold">C</tspan>  Where 5 stands: at the centre, or one step on along the co-linear.</text>
 <text x="60" y="740"><tspan fill="#c0392b" font-weight="bold">D</tspan>  The tip of a self, none or left, and how it shows when the self is turned over.</text>
