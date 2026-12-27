@@ -1,0 +1,513 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="745" viewBox="0 0 1200 745" font-family="Helvetica, Arial, sans-serif">
+<title>Neighbours exchanging, each pair once</title>
+<desc>Nine numbers, 0 to 8, in a disorder. Each round two neighbours ask whether the lower of the two is on the prior side, and exchange if it is not. The exchanges are as many as the pairs out of order, and no pair exchanges twice.</desc>
+<rect width="1200" height="745" fill="white"/>
+<text x="600.0" y="38" text-anchor="middle" font-size="22">Neighbours exchanging: a disorder to order, each pair once</text>
+<text x="600.0" y="62" text-anchor="middle" font-size="13" fill="#555">nine numbers, 0 to 8 · a row a round · a shaded pair is asked · a red dot is an exchange, a red number a round's exchanges</text>
+<text x="320" y="108" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#222">Each of the thirty-six pairs out of order</text>
+<text x="98" y="130" text-anchor="start" font-size="11.5" fill="#777">the prior side</text>
+<text x="542" y="130" text-anchor="end" font-size="11.5" fill="#777">the next side</text>
+<rect x="99" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="199" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="299" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="399" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="149" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="249" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="349" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="449" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="99" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="199" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="299" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="399" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="149" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="249" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="349" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="449" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="99" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="199" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="299" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="399" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="149" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="249" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="349" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="449" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="99" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="199" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="299" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="399" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="149" y="487" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="249" y="487" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="349" y="487" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="449" y="487" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="99" y="533" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="199" y="533" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="299" y="533" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="399" y="533" width="92" height="16" rx="8" fill="#f1eee7"/>
+<path d="M 520 150 L 520 196 M 520 196 C 520 221.3, 470 216.7, 470 242 M 470 242 C 470 267.3, 420 262.7, 420 288 M 420 288 C 420 313.3, 370 308.7, 370 334 M 370 334 C 370 359.3, 320 354.7, 320 380 M 320 380 C 320 405.3, 270 400.7, 270 426 M 270 426 C 270 451.3, 220 446.7, 220 472 M 220 472 C 220 497.3, 170 492.7, 170 518 M 170 518 C 170 543.3, 120 538.7, 120 564" fill="none" stroke="#c9dcf2" stroke-width="3.2"/>
+<path d="M 470 150 C 470 175.3, 420 170.7, 420 196 M 420 196 C 420 221.3, 370 216.7, 370 242 M 370 242 C 370 267.3, 320 262.7, 320 288 M 320 288 C 320 313.3, 270 308.7, 270 334 M 270 334 C 270 359.3, 220 354.7, 220 380 M 220 380 C 220 405.3, 170 400.7, 170 426 M 170 426 C 170 451.3, 120 446.7, 120 472 M 120 472 L 120 518 M 120 518 C 120 543.3, 170 538.7, 170 564" fill="none" stroke="#b2c8e3" stroke-width="3.2"/>
+<path d="M 420 150 C 420 175.3, 470 170.7, 470 196 M 470 196 C 470 221.3, 520 216.7, 520 242 M 520 242 L 520 288 M 520 288 C 520 313.3, 470 308.7, 470 334 M 470 334 C 470 359.3, 420 354.7, 420 380 M 420 380 C 420 405.3, 370 400.7, 370 426 M 370 426 C 370 451.3, 320 446.7, 320 472 M 320 472 C 320 497.3, 270 492.7, 270 518 M 270 518 C 270 543.3, 220 538.7, 220 564" fill="none" stroke="#9bb4d4" stroke-width="3.2"/>
+<path d="M 370 150 C 370 175.3, 320 170.7, 320 196 M 320 196 C 320 221.3, 270 216.7, 270 242 M 270 242 C 270 267.3, 220 262.7, 220 288 M 220 288 C 220 313.3, 170 308.7, 170 334 M 170 334 C 170 359.3, 120 354.7, 120 380 M 120 380 L 120 426 M 120 426 C 120 451.3, 170 446.7, 170 472 M 170 472 C 170 497.3, 220 492.7, 220 518 M 220 518 C 220 543.3, 270 538.7, 270 564" fill="none" stroke="#84a0c5" stroke-width="3.2"/>
+<path d="M 320 150 C 320 175.3, 370 170.7, 370 196 M 370 196 C 370 221.3, 420 216.7, 420 242 M 420 242 C 420 267.3, 470 262.7, 470 288 M 470 288 C 470 313.3, 520 308.7, 520 334 M 520 334 L 520 380 M 520 380 C 520 405.3, 470 400.7, 470 426 M 470 426 C 470 451.3, 420 446.7, 420 472 M 420 472 C 420 497.3, 370 492.7, 370 518 M 370 518 C 370 543.3, 320 538.7, 320 564" fill="none" stroke="#6e8cb6" stroke-width="3.2"/>
+<path d="M 270 150 C 270 175.3, 220 170.7, 220 196 M 220 196 C 220 221.3, 170 216.7, 170 242 M 170 242 C 170 267.3, 120 262.7, 120 288 M 120 288 L 120 334 M 120 334 C 120 359.3, 170 354.7, 170 380 M 170 380 C 170 405.3, 220 400.7, 220 426 M 220 426 C 220 451.3, 270 446.7, 270 472 M 270 472 C 270 497.3, 320 492.7, 320 518 M 320 518 C 320 543.3, 370 538.7, 370 564" fill="none" stroke="#5777a7" stroke-width="3.2"/>
+<path d="M 220 150 C 220 175.3, 270 170.7, 270 196 M 270 196 C 270 221.3, 320 216.7, 320 242 M 320 242 C 320 267.3, 370 262.7, 370 288 M 370 288 C 370 313.3, 420 308.7, 420 334 M 420 334 C 420 359.3, 470 354.7, 470 380 M 470 380 C 470 405.3, 520 400.7, 520 426 M 520 426 L 520 472 M 520 472 C 520 497.3, 470 492.7, 470 518 M 470 518 C 470 543.3, 420 538.7, 420 564" fill="none" stroke="#406398" stroke-width="3.2"/>
+<path d="M 170 150 C 170 175.3, 120 170.7, 120 196 M 120 196 L 120 242 M 120 242 C 120 267.3, 170 262.7, 170 288 M 170 288 C 170 313.3, 220 308.7, 220 334 M 220 334 C 220 359.3, 270 354.7, 270 380 M 270 380 C 270 405.3, 320 400.7, 320 426 M 320 426 C 320 451.3, 370 446.7, 370 472 M 370 472 C 370 497.3, 420 492.7, 420 518 M 420 518 C 420 543.3, 470 538.7, 470 564" fill="none" stroke="#294f89" stroke-width="3.2"/>
+<path d="M 120 150 C 120 175.3, 170 170.7, 170 196 M 170 196 C 170 221.3, 220 216.7, 220 242 M 220 242 C 220 267.3, 270 262.7, 270 288 M 270 288 C 270 313.3, 320 308.7, 320 334 M 320 334 C 320 359.3, 370 354.7, 370 380 M 370 380 C 370 405.3, 420 400.7, 420 426 M 420 426 C 420 451.3, 470 446.7, 470 472 M 470 472 C 470 497.3, 520 492.7, 520 518 M 520 518 L 520 564" fill="none" stroke="#123b7a" stroke-width="3.2"/>
+<circle cx="145.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<circle cx="245.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<circle cx="345.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<circle cx="445.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="200" text-anchor="end" font-size="12" fill="#666">round 1</text>
+<text x="554" y="177.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="195.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<circle cx="295.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<circle cx="395.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<circle cx="495.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="246" text-anchor="end" font-size="12" fill="#666">round 2</text>
+<text x="554" y="223.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="145.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<circle cx="245.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<circle cx="345.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<circle cx="445.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="292" text-anchor="end" font-size="12" fill="#666">round 3</text>
+<text x="554" y="269.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="195.0" cy="311.0" r="3.6" fill="#c0392b"/>
+<circle cx="295.0" cy="311.0" r="3.6" fill="#c0392b"/>
+<circle cx="395.0" cy="311.0" r="3.6" fill="#c0392b"/>
+<circle cx="495.0" cy="311.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="338" text-anchor="end" font-size="12" fill="#666">round 4</text>
+<text x="554" y="315.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="145.0" cy="357.0" r="3.6" fill="#c0392b"/>
+<circle cx="245.0" cy="357.0" r="3.6" fill="#c0392b"/>
+<circle cx="345.0" cy="357.0" r="3.6" fill="#c0392b"/>
+<circle cx="445.0" cy="357.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="384" text-anchor="end" font-size="12" fill="#666">round 5</text>
+<text x="554" y="361.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="195.0" cy="403.0" r="3.6" fill="#c0392b"/>
+<circle cx="295.0" cy="403.0" r="3.6" fill="#c0392b"/>
+<circle cx="395.0" cy="403.0" r="3.6" fill="#c0392b"/>
+<circle cx="495.0" cy="403.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="430" text-anchor="end" font-size="12" fill="#666">round 6</text>
+<text x="554" y="407.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="145.0" cy="449.0" r="3.6" fill="#c0392b"/>
+<circle cx="245.0" cy="449.0" r="3.6" fill="#c0392b"/>
+<circle cx="345.0" cy="449.0" r="3.6" fill="#c0392b"/>
+<circle cx="445.0" cy="449.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="476" text-anchor="end" font-size="12" fill="#666">round 7</text>
+<text x="554" y="453.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="195.0" cy="495.0" r="3.6" fill="#c0392b"/>
+<circle cx="295.0" cy="495.0" r="3.6" fill="#c0392b"/>
+<circle cx="395.0" cy="495.0" r="3.6" fill="#c0392b"/>
+<circle cx="495.0" cy="495.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="522" text-anchor="end" font-size="12" fill="#666">round 8</text>
+<text x="554" y="499.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="145.0" cy="541.0" r="3.6" fill="#c0392b"/>
+<circle cx="245.0" cy="541.0" r="3.6" fill="#c0392b"/>
+<circle cx="345.0" cy="541.0" r="3.6" fill="#c0392b"/>
+<circle cx="445.0" cy="541.0" r="3.6" fill="#c0392b"/>
+<text x="86" y="568" text-anchor="end" font-size="12" fill="#666">round 9</text>
+<text x="554" y="545.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<text x="86" y="154" text-anchor="end" font-size="12" fill="#666">a disorder</text>
+<circle cx="120" cy="150" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="120" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="170" cy="150" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="170" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="220" cy="150" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="220" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="270" cy="150" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="270" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="320" cy="150" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="320" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="370" cy="150" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="370" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="420" cy="150" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="420" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="470" cy="150" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="470" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="520" cy="150" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="520" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="120" cy="196" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="120" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="170" cy="196" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="170" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="220" cy="196" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="220" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="270" cy="196" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="270" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="320" cy="196" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="320" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="370" cy="196" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="370" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="420" cy="196" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="420" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="470" cy="196" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="470" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="520" cy="196" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="520" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="120" cy="242" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="120" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="170" cy="242" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="170" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="220" cy="242" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="220" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="270" cy="242" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="270" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="320" cy="242" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="320" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="370" cy="242" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="370" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="420" cy="242" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="420" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="470" cy="242" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="470" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="520" cy="242" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="520" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="120" cy="288" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="120" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="170" cy="288" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="170" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="220" cy="288" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="220" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="270" cy="288" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="270" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="320" cy="288" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="320" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="370" cy="288" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="370" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="420" cy="288" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="420" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="470" cy="288" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="470" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="520" cy="288" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="520" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="120" cy="334" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="120" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="170" cy="334" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="170" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="220" cy="334" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="220" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="270" cy="334" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="270" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="320" cy="334" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="320" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="370" cy="334" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="370" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="420" cy="334" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="420" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="470" cy="334" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="470" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="520" cy="334" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="520" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="120" cy="380" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="120" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="170" cy="380" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="170" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="220" cy="380" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="220" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="270" cy="380" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="270" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="320" cy="380" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="320" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="370" cy="380" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="370" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="420" cy="380" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="420" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="470" cy="380" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="470" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="520" cy="380" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="520" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="120" cy="426" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="120" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="170" cy="426" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="170" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="220" cy="426" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="220" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="270" cy="426" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="270" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="320" cy="426" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="320" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="370" cy="426" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="370" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="420" cy="426" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="420" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="470" cy="426" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="470" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="520" cy="426" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="520" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="120" cy="472" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="120" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="170" cy="472" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="170" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="220" cy="472" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="220" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="270" cy="472" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="270" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="320" cy="472" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="320" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="370" cy="472" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="370" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="420" cy="472" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="420" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="470" cy="472" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="470" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="520" cy="472" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="520" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="120" cy="518" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="120" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="170" cy="518" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="170" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="220" cy="518" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="220" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="270" cy="518" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="270" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="320" cy="518" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="320" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="370" cy="518" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="370" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="420" cy="518" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="420" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="470" cy="518" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="470" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="520" cy="518" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="520" y="522.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="120" cy="564" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="120" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="170" cy="564" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="170" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="220" cy="564" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="220" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="270" cy="564" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="270" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="320" cy="564" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="320" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="370" cy="564" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="370" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="420" cy="564" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="420" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="470" cy="564" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="470" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="520" cy="564" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="520" y="568.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<text x="320" y="604" text-anchor="middle" font-size="13.5" fill="#222">36 pairs out of order · 36 exchanges · 9 rounds · no pair exchanges twice</text>
+<text x="890" y="108" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#222">A disorder of fewer pairs</text>
+<text x="668" y="130" text-anchor="start" font-size="11.5" fill="#777">the prior side</text>
+<text x="1112" y="130" text-anchor="end" font-size="11.5" fill="#777">the next side</text>
+<rect x="719" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="819" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="919" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="1019" y="165" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="669" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="769" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="869" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="969" y="211" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="719" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="819" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="919" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="1019" y="257" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="669" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="769" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="869" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="969" y="303" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="719" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="819" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="919" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="1019" y="349" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="669" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="769" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="869" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="969" y="395" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="719" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="819" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="919" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<rect x="1019" y="441" width="92" height="16" rx="8" fill="#f1eee7"/>
+<path d="M 790 150 C 790 175.3, 740 170.7, 740 196 M 740 196 C 740 221.3, 690 216.7, 690 242 M 690 242 L 690 288 M 690 288 L 690 334 M 690 334 L 690 380 M 690 380 L 690 426 M 690 426 L 690 472" fill="none" stroke="#c9dcf2" stroke-width="3.2"/>
+<path d="M 990 150 C 990 175.3, 940 170.7, 940 196 M 940 196 C 940 221.3, 890 216.7, 890 242 M 890 242 C 890 267.3, 840 262.7, 840 288 M 840 288 C 840 313.3, 790 308.7, 790 334 M 790 334 C 790 359.3, 740 354.7, 740 380 M 740 380 L 740 426 M 740 426 L 740 472" fill="none" stroke="#b2c8e3" stroke-width="3.2"/>
+<path d="M 890 150 C 890 175.3, 840 170.7, 840 196 M 840 196 C 840 221.3, 790 216.7, 790 242 M 790 242 C 790 267.3, 740 262.7, 740 288 M 740 288 L 740 334 M 740 334 C 740 359.3, 790 354.7, 790 380 M 790 380 L 790 426 M 790 426 L 790 472" fill="none" stroke="#9bb4d4" stroke-width="3.2"/>
+<path d="M 1090 150 C 1090 175.3, 1040 170.7, 1040 196 M 1040 196 C 1040 221.3, 990 216.7, 990 242 M 990 242 C 990 267.3, 940 262.7, 940 288 M 940 288 C 940 313.3, 890 308.7, 890 334 M 890 334 C 890 359.3, 840 354.7, 840 380 M 840 380 L 840 426 M 840 426 L 840 472" fill="none" stroke="#84a0c5" stroke-width="3.2"/>
+<path d="M 690 150 L 690 196 M 690 196 C 690 221.3, 740 216.7, 740 242 M 740 242 C 740 267.3, 790 262.7, 790 288 M 790 288 C 790 313.3, 840 308.7, 840 334 M 840 334 C 840 359.3, 890 354.7, 890 380 M 890 380 L 890 426 M 890 426 L 890 472" fill="none" stroke="#6e8cb6" stroke-width="3.2"/>
+<path d="M 840 150 C 840 175.3, 890 170.7, 890 196 M 890 196 C 890 221.3, 940 216.7, 940 242 M 940 242 C 940 267.3, 990 262.7, 990 288 M 990 288 L 990 334 M 990 334 C 990 359.3, 940 354.7, 940 380 M 940 380 L 940 426 M 940 426 L 940 472" fill="none" stroke="#5777a7" stroke-width="3.2"/>
+<path d="M 1040 150 C 1040 175.3, 1090 170.7, 1090 196 M 1090 196 L 1090 242 M 1090 242 C 1090 267.3, 1040 262.7, 1040 288 M 1040 288 L 1040 334 M 1040 334 L 1040 380 M 1040 380 C 1040 405.3, 990 400.7, 990 426 M 990 426 L 990 472" fill="none" stroke="#406398" stroke-width="3.2"/>
+<path d="M 940 150 C 940 175.3, 990 170.7, 990 196 M 990 196 C 990 221.3, 1040 216.7, 1040 242 M 1040 242 C 1040 267.3, 1090 262.7, 1090 288 M 1090 288 L 1090 334 M 1090 334 L 1090 380 M 1090 380 L 1090 426 M 1090 426 C 1090 451.3, 1040 446.7, 1040 472" fill="none" stroke="#294f89" stroke-width="3.2"/>
+<path d="M 740 150 C 740 175.3, 790 170.7, 790 196 M 790 196 C 790 221.3, 840 216.7, 840 242 M 840 242 C 840 267.3, 890 262.7, 890 288 M 890 288 C 890 313.3, 940 308.7, 940 334 M 940 334 C 940 359.3, 990 354.7, 990 380 M 990 380 C 990 405.3, 1040 400.7, 1040 426 M 1040 426 C 1040 451.3, 1090 446.7, 1090 472" fill="none" stroke="#123b7a" stroke-width="3.2"/>
+<circle cx="765.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<circle cx="865.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<circle cx="965.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<circle cx="1065.0" cy="173.0" r="3.6" fill="#c0392b"/>
+<text x="656" y="200" text-anchor="end" font-size="12" fill="#666">round 1</text>
+<text x="1124" y="177.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="715.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<circle cx="815.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<circle cx="915.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<circle cx="1015.0" cy="219.0" r="3.6" fill="#c0392b"/>
+<text x="656" y="246" text-anchor="end" font-size="12" fill="#666">round 2</text>
+<text x="1124" y="223.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="765.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<circle cx="865.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<circle cx="965.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<circle cx="1065.0" cy="265.0" r="3.6" fill="#c0392b"/>
+<text x="656" y="292" text-anchor="end" font-size="12" fill="#666">round 3</text>
+<text x="1124" y="269.0" text-anchor="start" font-size="12" fill="#c0392b">4</text>
+<circle cx="815.0" cy="311.0" r="3.6" fill="#c0392b"/>
+<circle cx="915.0" cy="311.0" r="3.6" fill="#c0392b"/>
+<text x="656" y="338" text-anchor="end" font-size="12" fill="#666">round 4</text>
+<text x="1124" y="315.0" text-anchor="start" font-size="12" fill="#c0392b">2</text>
+<circle cx="765.0" cy="357.0" r="3.6" fill="#c0392b"/>
+<circle cx="865.0" cy="357.0" r="3.6" fill="#c0392b"/>
+<circle cx="965.0" cy="357.0" r="3.6" fill="#c0392b"/>
+<text x="656" y="384" text-anchor="end" font-size="12" fill="#666">round 5</text>
+<text x="1124" y="361.0" text-anchor="start" font-size="12" fill="#c0392b">3</text>
+<circle cx="1015.0" cy="403.0" r="3.6" fill="#c0392b"/>
+<text x="656" y="430" text-anchor="end" font-size="12" fill="#666">round 6</text>
+<text x="1124" y="407.0" text-anchor="start" font-size="12" fill="#c0392b">1</text>
+<circle cx="1065.0" cy="449.0" r="3.6" fill="#c0392b"/>
+<text x="656" y="476" text-anchor="end" font-size="12" fill="#666">round 7</text>
+<text x="1124" y="453.0" text-anchor="start" font-size="12" fill="#c0392b">1</text>
+<text x="656" y="154" text-anchor="end" font-size="12" fill="#666">a disorder</text>
+<circle cx="690" cy="150" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="690" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="740" cy="150" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="740" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="790" cy="150" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="790" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="840" cy="150" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="840" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="890" cy="150" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="890" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="940" cy="150" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="940" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="990" cy="150" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="990" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="1040" cy="150" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="1090" cy="150" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="154.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="690" cy="196" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="690" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="740" cy="196" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="740" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="790" cy="196" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="790" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="840" cy="196" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="840" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="890" cy="196" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="890" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="940" cy="196" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="940" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="990" cy="196" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="990" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="1040" cy="196" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="1090" cy="196" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="200.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="690" cy="242" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="690" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="740" cy="242" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="740" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="790" cy="242" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="790" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="840" cy="242" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="840" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="890" cy="242" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="890" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="940" cy="242" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="940" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="990" cy="242" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="990" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="1040" cy="242" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="1090" cy="242" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="246.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="690" cy="288" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="690" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="740" cy="288" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="740" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="790" cy="288" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="790" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="840" cy="288" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="840" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="890" cy="288" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="890" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="940" cy="288" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="940" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="990" cy="288" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="990" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="1040" cy="288" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="1090" cy="288" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="292.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="690" cy="334" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="690" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="740" cy="334" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="740" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="790" cy="334" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="790" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="840" cy="334" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="840" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="890" cy="334" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="890" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="940" cy="334" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="940" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="990" cy="334" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="990" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="1040" cy="334" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="1090" cy="334" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="338.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="690" cy="380" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="690" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="740" cy="380" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="740" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="790" cy="380" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="790" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="840" cy="380" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="840" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="890" cy="380" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="890" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="940" cy="380" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="940" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="990" cy="380" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="990" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="1040" cy="380" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="1090" cy="380" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="384.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="690" cy="426" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="690" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="740" cy="426" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="740" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="790" cy="426" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="790" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="840" cy="426" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="840" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="890" cy="426" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="890" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="940" cy="426" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="940" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="990" cy="426" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="990" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="1040" cy="426" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<circle cx="1090" cy="426" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="430.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="690" cy="472" r="13" fill="#c9dcf2" stroke="white" stroke-width="1.5"/>
+<text x="690" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">0</text>
+<circle cx="740" cy="472" r="13" fill="#b2c8e3" stroke="white" stroke-width="1.5"/>
+<text x="740" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">1</text>
+<circle cx="790" cy="472" r="13" fill="#9bb4d4" stroke="white" stroke-width="1.5"/>
+<text x="790" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">2</text>
+<circle cx="840" cy="472" r="13" fill="#84a0c5" stroke="white" stroke-width="1.5"/>
+<text x="840" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#122b55">3</text>
+<circle cx="890" cy="472" r="13" fill="#6e8cb6" stroke="white" stroke-width="1.5"/>
+<text x="890" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">4</text>
+<circle cx="940" cy="472" r="13" fill="#5777a7" stroke="white" stroke-width="1.5"/>
+<text x="940" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">5</text>
+<circle cx="990" cy="472" r="13" fill="#406398" stroke="white" stroke-width="1.5"/>
+<text x="990" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">6</text>
+<circle cx="1040" cy="472" r="13" fill="#294f89" stroke="white" stroke-width="1.5"/>
+<text x="1040" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">7</text>
+<circle cx="1090" cy="472" r="13" fill="#123b7a" stroke="white" stroke-width="1.5"/>
+<text x="1090" y="476.5" text-anchor="middle" font-size="12.5" font-weight="bold" fill="white">8</text>
+<text x="890" y="512" text-anchor="middle" font-size="13.5" fill="#222">19 pairs out of order · 19 exchanges · 7 rounds · no pair exchanges twice</text>
+<text x="600.0" y="660" text-anchor="middle" font-size="13.5" fill="#222">Two neighbours ask one is-or-is-not: is the lower of us two on the prior side. If it is not, the two exchange.</text>
+<text x="600.0" y="683" text-anchor="middle" font-size="13.5" fill="#222">No number knows the order. An exchange changes the order of its own two numbers and of no other two, so an exchange resolves one pair.</text>
+<text x="600.0" y="706" text-anchor="middle" font-size="13.5" fill="#222">Rounds alternate the two pairings of neighbours, and each pair of a round asks at once. With each pair out of order, each number exchanges once with each other number.</text>
+</svg>

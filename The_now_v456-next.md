@@ -10,6 +10,8 @@ An improving copy of Natural Explaining's prior version lives beside it, `Exhibi
 
 An improving copy of Natural Numbers' prior version lives beside it, `Exhibit_THREE_Natural_Numbers_v402mgr-next.md`, begun on 26 December by v458 captain with the partner: its prior, `Exhibit_THREE_Natural_Numbers_v402mgr.md`, goes on unchanged, and five improvings from its gathering are in the copy, with 4.3, 5.7, 7.1, 8.3 and 9.3. One more is in Natural Explaining's copy, with 3.12. Each droplet of v458 lies with the gathering of the title it meets, at its section; the two counts the rows of v458 had and the sheet The 441 now boxes did not, how many numbers' steps land with a number and how many places its own steps land, are with that sheet; the rows of v458 are prior, `incoming/v458 captain`, their names beginning `zzz_`.
 
+Three drawings of The Prime and Other-than Numbers are with `gathering-value/drawings`, each in numbers and names with its maker of the same name beside it, drawn on 26 December by v458 captain with the partner, and each has its illustrating droplet with the project's gathering at its section: the box of now with its two bows, at 6.3, its prior beside it with a leading zzz; nought to 440 in rows of 21, at 6.1; neighbours exchanging, each pair once, at 4.2.
+
 ## The now of 24 December, from v456 captain
 
 A suggesting improved freely, as each part of this page.
