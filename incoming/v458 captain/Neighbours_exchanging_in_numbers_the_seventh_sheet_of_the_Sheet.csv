@@ -1,0 +1,20 @@
+"Neighbours exchanging: the left table and the right table of the drawing in numbers, a row a round, a column a place.",,,,,,,,,,,,,
+Table,Row,Place 0,Place 1,Place 2,Place 3,Place 4,Place 5,Place 6,Place 7,Place 8,Side-by-side pairs that are a number n with n + 1,Numbers changing sides in the round,The same cells in the tabs Each number and Either side
+Left,Top row,8,7,6,5,4,3,2,1,0,8,,"Rows 8 to 0 of the tab Either side, the column Number read from row 8: each number between its One after and its One before. The column Its far side with 440 of the tab Each number, with 8 for 440: agreeing at places 1 to 8, parting at place 0."
+Left,Round 1,7,8,5,6,3,4,1,2,0,4,7 with 8 · 5 with 6 · 3 with 4 · 1 with 2,
+Left,Round 2,7,5,8,3,6,1,4,0,2,0,5 with 8 · 3 with 6 · 1 with 4 · 0 with 2,
+Left,Round 3,5,7,3,8,1,6,0,4,2,0,5 with 7 · 3 with 8 · 1 with 6 · 0 with 4,
+Left,Round 4,5,3,7,1,8,0,6,2,4,0,3 with 7 · 1 with 8 · 0 with 6 · 2 with 4,
+Left,Round 5,3,5,1,7,0,8,2,6,4,0,3 with 5 · 1 with 7 · 0 with 8 · 2 with 6,
+Left,Round 6,3,1,5,0,7,2,8,4,6,0,1 with 5 · 0 with 7 · 2 with 8 · 4 with 6,
+Left,Round 7,1,3,0,5,2,7,4,8,6,0,1 with 3 · 0 with 5 · 2 with 7 · 4 with 8,
+Left,Round 8,1,0,3,2,5,4,7,6,8,4,0 with 3 · 2 with 5 · 4 with 7 · 6 with 8,
+Left,"Round 9, the bottom row",0,1,2,3,4,5,6,7,8,8,0 with 1 · 2 with 3 · 4 with 5 · 6 with 7,"Rows 0 to 8 of the tab Either side: the column Number, each number between its One before and its One after."
+Right,Top row,4,8,0,5,2,7,1,6,3,0,,"No side-by-side pair of the row is in a cell One before, One after, Two before or Two after of the tab Either side."
+Right,Round 1,4,0,8,2,5,1,7,3,6,0,0 with 8 · 2 with 5 · 1 with 7 · 3 with 6,
+Right,Round 2,0,4,2,8,1,5,3,7,6,1,0 with 4 · 2 with 8 · 1 with 5 · 3 with 7,
+Right,Round 3,0,2,4,1,8,3,5,6,7,2,2 with 4 · 1 with 8 · 3 with 5 · 6 with 7,
+Right,Round 4,0,2,1,4,3,8,5,6,7,4,1 with 4 · 3 with 8,
+Right,Round 5,0,1,2,3,4,5,8,6,7,6,1 with 2 · 3 with 4 · 5 with 8,
+Right,Round 6,0,1,2,3,4,5,6,8,7,7,6 with 8,
+Right,"Round 7, the bottom row",0,1,2,3,4,5,6,7,8,8,7 with 8,"Rows 0 to 8 of the tab Either side: the column Number, each number between its One before and its One after."
