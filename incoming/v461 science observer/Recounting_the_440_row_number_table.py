@@ -1,9 +1,9 @@
-"""Checking tab 16, The 441 now boxes: each column recounted from its number.
+"""Recounting the 440 row number table: each number's boxes recounted from the number.
 
-From v461 science observer. Run from the repository's root:
-    python3 "incoming/v461 science observer/Checking_tab_16_The_441_now_boxes.py"
-It reads managing-table-v456-next/16_The_441_now_boxes.csv, changes nothing,
-and prints for each column how many of the 441 rows differ from the recount.
+From session v461 science observer. Run from the top of our team github files:
+    python3 "incoming/v461 science observer/Recounting_the_440_row_number_table.py"
+The recounting reads the 440 row number table, kept as managing-table-v456-next/16_The_441_now_boxes.csv,
+changes nothing, and says for each column how many of the rows come out other-than.
 """
 import csv
 import re
