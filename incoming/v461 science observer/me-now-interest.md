@@ -14,8 +14,8 @@ Each of the 115 rows of me-now-interest is a now, with its durable prior and its
 The last row of me-now-interest has the method now.
 
 me-now-interest is here twice.
-me-now-interest_whole_28_December.xlsx is me-now-interest itself.
-me-now-interest_whole_28_December.csv is the rows of me-now-interest, to be read on the surface. Each box of me-now-interest that mirrors a neighbouring box is given as the words it shows.
+me-now-interest_whole.xlsx is me-now-interest itself.
+me-now-interest_whole.csv is the rows of me-now-interest, to be read on the surface. Each box of me-now-interest that mirrors a neighbouring box is given as the words it shows.
 
 Beside me-now-interest is the recounting of the 440 row number table, Recounting_the_440_row_number_table.py.
 Each number's boxes in the 440 row number table were recounted from the number, and none came out other-than.

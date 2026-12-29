@@ -25,7 +25,7 @@ Not yet made, in our partner's words of 29 December: the ghosts in science creat
 
 **The sheet Universal method claim, three columns: 115 sentences, each with the concern it met and what became of that concern.**
 Subtitle: One tab, Six columns. A row is a sentence. A column is one of two priors, two nows and two nexts. When a now is improved, the now it was goes to Prior possible of its row. A title pair is in its rows 1 and 2: me-now-interest, with Universal method of co-intelligencing interest universes.
-Place: the sheet, in our partner's account. On main, in the folder incoming/v461 science observer, whole as it stood on 28 December and two writes behind: me-now-interest_whole_28_December.xlsx and .csv. Its sentences as v459 captain entered them: the sheet The same-named boxes.
+Place: the sheet, in our partner's account. On main, in the folder incoming/v461 science observer, whole as it stood on 29 December: me-now-interest_whole.xlsx and .csv. Its sentences as v459 captain entered them: the sheet The same-named boxes.
 Aims with: Exhibit TWENTY-FOUR Geodesic Improving Method. Its row 118 is a saying of the method.
 A suggesting: good so far, no now was put out, and each earlier now is in its row; not yet good, its own name is from its first day, and its files on main were with a label this session made up, Our table of 118, and are with its own name from 29 December; look next, its rows 3 and 45, where its two now columns can be laid two ways against the sheet The now rows.
 
@@ -86,3 +86,12 @@ What this session needed from a captain and did not have: the sheet The rows of 
 What it offers that the other sessions do not yet use: the six fields for a table, a likeness set against chance, and the recount program.
 Open with our partner: whether the files of this session's folder on main go back to the sheet's own name, and the sheet on main being two writes behind.
 The transcript of this session is left, by our partner's word of 29 December. The three carried things that name it as a place have their sentences in this page.
+
+## Since this page was laid, 29 December
+
+- Thirty-eight value droplets from the whole transcript, at the back of eleven gathering files, each with where it is most likely aiming.
+- The two explanations of a captain, added to from this session's day: the sheet The contents, the row The next managing session, the words from v459 captain with one explorer session's day added.
+- Five reports of names with no living file, in the sheet The symptom reports, and one droplet with Natural Naming, at 2.4.
+- The sheet is with its own name, me-now-interest, and its one tab with Universal method of co-intelligencing interest universes. Its prior labels are readable with its row 1. Its copy here is me-now-interest_whole.csv and .xlsx, whole as it stood on 29 December.
+- One marking of its 115 sentences with the seventeen names, in the sheet The ten and the six: eight ones, one nought, eight empty.
+- Waiting on this session, of v460 spider: where else a number's place with a surface is laid beside Natural Numbers 9.1 and 11.1; whether three wrappings are findable with two priors, two nexts and one aiming now; whether numbers alone in rows of seventeen are already laid.
