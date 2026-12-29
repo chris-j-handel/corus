@@ -25,9 +25,9 @@ Not yet made, in our partner's words of 29 December: the ghosts in science creat
 
 **The sheet Universal method claim, three columns: 115 sentences, each with the concern it met and what became of that concern.**
 Subtitle: One tab, Six columns. A row is a sentence. A column is one of two priors, two nows and two nexts. When a now is improved, the now it was goes to Prior possible of its row. A title pair is in its rows 1 and 2: me-now-interest, with Universal method of co-intelligencing interest universes.
-Place: the sheet, in our partner's account. On main, in the folder incoming/v461 science observer, whole as it stood on 28 December and two writes behind: Our_table_of_118_whole_28_December.xlsx and .csv. Its sentences as v459 captain entered them: the sheet The same-named boxes.
+Place: the sheet, in our partner's account. On main, in the folder incoming/v461 science observer, whole as it stood on 28 December and two writes behind: me-now-interest_whole_28_December.xlsx and .csv. Its sentences as v459 captain entered them: the sheet The same-named boxes.
 Aims with: Exhibit TWENTY-FOUR Geodesic Improving Method. Its row 118 is a saying of the method.
-A suggesting: good so far, no now was put out, and each earlier now is in its row; not yet good, its own name is from its first day, and its files on main carry a name this session made up, Our table of 118; look next, its rows 3 and 45, where its two now columns can be laid two ways against the sheet The now rows.
+A suggesting: good so far, no now was put out, and each earlier now is in its row; not yet good, its own name is from its first day, and its files on main were with a label this session made up, Our table of 118, and are with its own name from 29 December; look next, its rows 3 and 45, where its two now columns can be laid two ways against the sheet The now rows.
 
 **Each table in six fields, and the tables in seven kinds by what a row is.**
 Subtitle: Its title, its subtitle, its count of sheets, their names, what a row is and what a column is. Laid for the 17 sheets of our managing table and five other tables.
@@ -74,7 +74,7 @@ A suggesting: good so far, each is said in the session's own words; not yet good
 ## Left
 
 The report of 26 rows in three columns, of 27 December: a version along the way. Its sentences are the first rows of the tab Six columns.
-On main, in the folder incoming/v461 science observer: Our_table_of_118.md, a page under the made-up name; and two pages kept as priors, each with zzz at its front.
+On main, in the folder incoming/v461 science observer: me-now-interest.md, a page that was with a label this session made up; and two pages kept as priors, each with zzz at its front.
 In this session's workspace: about twenty programs and readings, each a working.
 Three branches of pull requests 1751 to 1753.
 This session's transcript, in six parts, with our partner.
