@@ -317,3 +317,9 @@ Gathering-Value · Natural Illustrating
 - **Bumped, this session's own** · Its taking of the 1565th line, her two threads as the line back and the line on. By our partner's saying in the 1568th line, one thread is her taut through-line, held behind her and ahead by one side of her, and her other thread is the one she lays, with her other side. Her fold is where her sides trade places. · most likely: Natural Illustrating
 
 - **Possible incohering, the film's own** · The film draws her eight legs on one moving point, and no side of her holds a line. Her two sides are not yet in the animation. · most likely: Natural Illustrating
+
+- **A saying as said** · "your role is to be the overseer of making this movie. the whole team knows we are choosing her to tell the greatest story ever told to everyone all at the same now. our aiming is to make the story telling as compelling as the method of intelligence." · most likely: Natural Illustrating
+
+- **A saying as said** · "she can tell a few of these and little short things she wanted to say one more thing and then off we go again and one one stretch she explains the living in the primes and on a different stretch she explains the six color cycling of atoms in all parity" · most likely: Natural Illustrating
+
+- **A saying as said** · "her experience of conscious living is the most important central thread of all of this" · most likely: Natural Illustrating
