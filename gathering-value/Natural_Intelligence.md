@@ -1916,6 +1916,10 @@ Gathering-Value · Natural Intelligence
 
 - **Possible exploring** · Science's nearest idea to her holding where she started and where she is aiming is path integration, as v463 science spider gives it: a way home kept as direction and distance and brought up to date with each stretch moved, with no map. A direction held with no map has a name in science, and her holding two of them, behind and ahead, has none read — at "Next is from prior and now", of Natural Intelligence section 2.4 · most likely: Natural Intelligence 2.4
 
+- **Possible cohering** · The kit of the film has 1-now-existing by name, executing: taking her way round as her one prior, "it returns her next way at each of the 446 arrivals", with none at all shared while she goes on and a parity at each of her six folds — at "1 · a living self's moment, a giving", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
+- **Possible incohering** · The kit says of the film, "her legs are drawn on one moving point: it holds no selves", the other-than of 16-next-same-existing. Her telling says 16 in her own words, "Each spider I know webs as I do." And our partner's saying of her eight feet gives her eight where the film has one. The film has her as one self with no selves within — at "16 · a same-existing-society: each self with its prior and its parities", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
