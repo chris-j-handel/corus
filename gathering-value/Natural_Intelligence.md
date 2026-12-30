@@ -1920,6 +1920,10 @@ Gathering-Value · Natural Intelligence
 
 - **Possible incohering** · The kit says of the film, "her legs are drawn on one moving point: it holds no selves", the other-than of 16-next-same-existing. Her telling says 16 in her own words, "Each spider I know webs as I do." And our partner's saying of her eight feet gives her eight where the film has one. The film has her as one self with no selves within — at "16 · a same-existing-society: each self with its prior and its parities", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
 
+- **Possible cohering** · What observers report of her young says 13-next-discovering: they cluster as a tight ball, and "Touched, the ball bursts apart, and it gathers again." Each self steps, all or none — at "13-next-discovering is which selves step, all or none", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8 · a concern of v462 captain: the report is light, one page behind it, as v463 science spider says
+
+- **Possible cohering** · What observers report of her and the fly says 6-now-co-possibling: "the spider crouched or shook her web. The fly tended to freeze while she moved, and to struggle when she was still." Her parities go across to an other, and the other answers — at "6 · a self's parities across, to an other's 2-now-possibling", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8 · a concern of v462 captain: reported of Uloborus diversus, from an abstract only
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
