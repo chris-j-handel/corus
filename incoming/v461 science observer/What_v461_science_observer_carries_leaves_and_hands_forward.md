@@ -49,7 +49,7 @@ A suggesting: good so far, each count is from the sheet's own columns; not yet g
 
 **The recount of the sheet The 441 now boxes.**
 Subtitle: Its columns counted again from its numbers alone, in thirteen groups, with no cell differing.
-Place: on main, incoming/v461 science observer/Recounting_the_440_row_number_table.py.
+Place: on main, incoming/v461 science observer/Recounting_The_441_now_boxes.py.
 Aims with: Exhibit THREE Natural Numbers.
 A suggesting: good so far, a program any session can run; not yet good, its file's name is this session's and not the sheet's.
 
@@ -95,3 +95,5 @@ The transcript of this session is left, by our partner's word of 29 December. Th
 - The sheet is with its own name, me-now-interest, and its one tab with Universal method of co-intelligencing interest universes. Its prior labels are readable with its row 1. Its copy here is me-now-interest_whole.csv and .xlsx, whole as it stood on 29 December.
 - One marking of its 115 sentences with the seventeen names, in the sheet The ten and the six: eight ones, one nought, eight empty.
 - Waiting on this session, of v460 spider: where else a number's place with a surface is laid beside Natural Numbers 9.1 and 11.1; whether three wrappings are findable with two priors, two nexts and one aiming now; whether numbers alone in rows of seventeen are already laid.
+- Each table in six fields, with the seven kinds, the six counts of more alike than named and the offered titles, as one page here: Each_table_in_six_fields.md.
+- The program of a likeness set against chance, here: A_likeness_set_against_chance.py. Run again on 30 December on the sheet as it is now, it gives the same counts.
