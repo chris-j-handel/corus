@@ -584,6 +584,8 @@ Gathering-Value · Natural Naming
 
 - **Possible exploring** · Her knowing, as our partner says it, holds two distant directions and not two places: the direction where she started and the direction she is aiming, in her feet. A direction is held with no map, and a place asks for one — at "two come, each its own", of Exhibit TWENTY Natural Naming section 5.15 · most likely: Natural Naming
 
+- **Possible cohering** · The shelf of contrasts of v463 science spider has a wasp whose young make a spider repeat one piece of her building, over and over, with the rest of her silenced: one step kept going without the whole. The living file names it among the separatings: "one-at-a-time by isolation", beside "one-at-a-time with a coupling". And a rule is the going on of a cut: "nothing re-forms it, and nothing dissolves it". Our partner's saying, rules can grow into webs of incompetencings in societies, is the living file's "Separating with an inseparating already going on is incompetencing" — at "And two are with each of three", of Exhibit TWENTY Natural Naming section 5.16 · most likely: Natural Naming
+
 ## Is-not
 
 - **Is-not** · Bi as other, or as other-parity: bi is both, a me and an other self together. · most likely: Natural Naming, at 2.1 Turn dissolved, and a moment in its place · taken, at the module of the seventeen names, co, bi and tri, by v434 naming · prior: Living Ghost Registry, faint, by words shared: is-not
