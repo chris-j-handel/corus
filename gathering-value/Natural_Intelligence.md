@@ -1898,6 +1898,20 @@ Gathering-Value · Natural Intelligence
 
 - **Possible cohering** · The captain's 1564th line has her wild ideas as one idea, a second now. Each thing she is offered at an inseparator stop is such a second thing beside her going: a map beside her web, a book beside her ties, a number beside her place. · most likely: Natural Intelligence 1.1
 
+- **Possible cohering** · At the fork of her Y she says 4-now-co-same-existing in her own words: "Where they pull alike, it stays." Her hub is a sharing resolving is-or-is-not same, and nobody fixed it — at "4 · each sharing, parities and prior resolving, is-or-is-not same", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
+- **Possible cohering** · At the far end of a radius she says 7-now-observing in her own words: "the line ahead of me pulls, and the line behind me hangs slack." A pull or a slack is a parity is-or-is-not 0, and which line has it is its sign — at "7-now-observing is a parity is-or-is-not 0 and its sign, a self's own now", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
+- **Possible cohering** · At her rim she says 3-now-co-observing in her own words: "here, one tie back, and two ties back." Her ties are the priors she is observing — at "3 · priors a self is observing, each with its sharing", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
+- **Possible cohering** · When her first line snags she says 2-now-possibling in her own words: "I pulled, and it pulled back. Now there is a one, and I can reach it." A parity comes to her from an other, with its sharing — at "2 · parities a self is observing from its others, each with its sharing", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
+- **Possible cohering** · At her opening she says 16-next-same-existing in her own words: "Each spider I know webs as I do. My parents did, and my children will." — at "16 · a same-existing-society: each self with its prior and its parities", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
+- **Possible cohering** · Taking down she says 17-next-existing in her own words: "Then I web again." — at "17 · a same-existing-society's next, each self's 1-now-existing again", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
+- **Possible exploring** · Her telling has her own words for each now name it reaches, and for 16 and 17. It has none yet for 6 and for 9 to 15: what goes from her across to an other, and each next name between selves. Her others are in her telling with no going of their own said: the breeze, the far stem, the fly, her children. A stop where she says what goes between her and one of them is a place for her boldest sentence — at "Its moment is *now* with a self's span, 1 to 8, and *next* with a same-existing-society's, 9 to 16", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
