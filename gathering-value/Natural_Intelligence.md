@@ -1930,6 +1930,10 @@ Gathering-Value · Natural Intelligence
 
 - **Possible cohering** · The producer's draft of the through story gives her 6-now-co-possibling, a name her telling had no words for: "A fly strikes, and at last an other answers her. When she moves, it holds still. When she is still, it struggles." What she does goes across to an other, and the other answers — at "6 · a self's parities across, to an other's 2-now-possibling", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8 · a concern of v462 captain: the draft is written free, and the report under it is light
 
+- **Possible cohering** · The end roll of the movie formals has: "Her numbers, nought to 440, are her animator's: a naming, and no finding." The living file has the same of a size — at "A size beside method is only a naming.", of Natural Intelligence section 2.2 · most likely: Natural Intelligence 2.2
+
+- **Possible cohering** · The end roll of the movie formals has: "No clock was used in her telling. One was used in the making." The living file names what a clock is — at "A common beat is a clock over changing, a second now beside a first.", of Natural Intelligence section 1.4 · most likely: Natural Intelligence 1.4
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
