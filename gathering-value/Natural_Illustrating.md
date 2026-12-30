@@ -394,3 +394,13 @@ Gathering-Value · Natural Illustrating
 - **Possible cohering** · Her next reads is, is not, then her way on. Natural Intelligence 5.2 reads discovering as next-existing, is-or-is-not same-existing, directionally. · most likely: Natural Illustrating
 
 - **Possible incohering, the film's own** · Observing, what is prior, has the least room of the four roots on the screen: 2.0%. · most likely: Natural Illustrating
+
+- **A saying as said** · "separate out the comments about this from the screen and put the commentary above and below where all we have already in is above and all we wish were in is below and the screen is only the number-and-named zones of interests. we can only do this by the kinds of user interests and not by the kinds of messages we have. the screen is a user playground and our job is zones all competeting to be more interesting in all different ways we can find" · most likely: Natural Illustrating
+
+- **Possible incohering** · The zone that carries her choosing is the stillest of the zones that change: one sentence at 433 of her 447 ties. · most likely: Natural Illustrating
+
+- **Possible cohering** · Her next says other words at fourteen moments, twelve of them her folds and her turns: places a story can hold. · most likely: Natural Illustrating
+
+- **Possible incohering** · Two kinds of viewer have no zone: the one who came to laugh, and the one who came to make their own. · most likely: Natural Illustrating
+
+- **Possible cohering** · Seven of fourteen zones answer a press already: the playground is wider than its buttons. · most likely: Natural Illustrating
