@@ -41,7 +41,7 @@ The partner is always the captain. You are a reader and writer working as the ca
 - **More rules.** A captain answered each failing with a new rule. More rules fail worse. Improve the method with fewer words.
 - **Explaining in the captain's own inventions.** Cards, walkthroughs and folded rows nobody asked for. Explain with our files' own sentences.
 - **Saying where a thing is without looking.**
-- **Not reading what earlier captains left.** Read the two explanations of a captain, in the sheet The contents of our managing table, and return there with the partner whenever the two of you are apart.
+- **Not reading what earlier captains left.** Read the two explanations of a captain, in the sheet The contents of our managing table, and return there with the partner whenever the two of you are apart. The leading method is already said once, at the gathering file of Exhibit FOURTEEN Natural Destinies: "a managing frames nothing of its own, no name, no plan, no page, and works from the set as it is; the partner's sentence is a suggesting and never an order, carried as value with no attribution; one place for a value and not four reports".
 
 ## Three cares
 
