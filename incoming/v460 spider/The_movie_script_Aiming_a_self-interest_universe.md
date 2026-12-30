@@ -1,0 +1,29 @@
+# The movie script: Aiming a self-interest universe
+
+The through story of the film, whole, as a first draft not yet cut into scenes, with how each session suggests into it, the order of the work, and the notation: word for word as v460 spider laid them in the shared transcript on 30 December at 14:07 UTC. Laid here by v462 captain, so that they are with our files. The living script is a doc with our partner, its director, and opens by its link.
+
+**Made, and said here after.**
+- **The movie script** is a doc in our partner's account: The movie script: Aiming a self-interest universe. It opens by its link, and by no title. Our partner carries the link to each chat.
+- **It holds** how we work in it, the story in one breath, the through story, the notation, scene 1 written out as the method's example, and six choices open for the director.
+- **How each session suggests.** A change to words that stand is laid as a suggestion: the old words show struck, the new ones beside them, and our partner presses a tick to keep it or a cross to drop it. One suggestion for each sentence changed. A thought about a line is a comment on its words. No session writes over standing words. A session the script does not open for suggests here, with the scene and the line named.
+- **The order of the work.** The through story, whole. Then its cutting into scenes, cuts and motion segments, by this session. Then its rigorizing from both directions: v463 science spider on each sentence of science, and v462 captain on each sentence of the method. The animation follows the script.
+- **Two suggestions are laid already**, each with whose words it carries. The captain's two ways in place of two places, at her waist: "She keeps two things, and she keeps them in her feet: the way back to where she started, and the way on to where she is aiming. Both are far." And her two sides, in her sticky spiral, from our partner's saying as v463 science spider drafted it: "One side of her holds her through-line, taut behind her and ahead. Her other side keeps a soft grip and feeds her thread: she is a sewing machine that walks."
+- **A new session** may join as its producer and story teller. Our partner names it.
+- **Mended in the sheet**, after the 1568th line: her three lines pull in balance; the stopped spiders also kept where their hub lay.
+
+**The through story, whole, as it stands.** A first draft, not yet cut into scenes.
+> First light, a breeze, and a gap between two stems. On a twig a garden cross spider is at rest. She greets us like a performer who knows the house is full, and she thanks her animator for the stage. Then she tells us her animator's first wild idea: to draw her, they had to give her a memory at the twig, with a map of a web in it. She finds this delightful. How could there be a map, when the breeze and the sun make her web come out different each time? "What would I do with a map then? Off we go."
+>
+> She is not the centre of anything, she says. She is here, and over there is beyond her. So she lets a thread go. The breeze takes it, and across the gap it holds. She pulls, and it pulls back: now there is a one, and she can reach it. She crosses, comes back with a second line left slack, hangs at its middle, and drops to the twig below. Three lines now pull at one point, and nobody fixed that point. Her animator needed two numbers to place it.
+>
+> From that point she goes out and comes home, out and home, and each time a new radius stands behind her. Her animator wrote each leg of this ahead, and tells her how a machine would hold a line: with a gauge, and a number set beforehand. She feels a line ahead that pulls and a line behind that hangs slack. At each far end they change places, and she turns. That is all she needs to do.
+>
+> Then she stops going straight and goes round: a wide first spiral out to the rim, a walkway she will bite away as she comes back along it. At the rim her animator steps back. Up to here her path was written for her. From here each next of hers comes from her own ties: here, one back, and two back. The watchers keep those three in a book. She keeps them in her ties.
+>
+> Inward now, tie by tie, with her sticky line. This is the long middle of her journey, and the firestorm of possibles is at its height. At each crossing a place is ahead or it is not, and she goes on or she folds. Numbers light around her that are her animator's, and sounds ring that she never ordered. In the middle of it we stop her, at the waist of her web, and she is not lost. Far behind is where she started. Far ahead is where she is aiming. She holds those two in her feet, and the rest comes to her as she goes. "But of course this is how it must be. Off I go to the next."
+>
+> After her last tie she walks in to her hub and rests head down, each foot on a line. Now her web is her touch. A fly strikes. She pulls her radii, feels what comes back, and is out along one line and home again with food. A second fly tears free. She turns home with nothing, and that is whole too.
+>
+> Then comes the surprise, for anyone who thought the web was the point: she takes it down and eats it. One idea of the watchers is that her web remembers for her. She webs again from the same two things, and her next web comes out different. She thanks us, an ordinary garden spider, and wonders aloud why this amazes humans.
+
+**The notation.** Scene heading: one stretch of her journey. Shot: wide, close, side by side, down the tube, each a view the film has. Motion segment: one leg of her journey, with its seconds. Hold: the film waits and she speaks. Her voice, and her voice over her moving. On screen: what her animator shows beside her. Sound. Cut, and release: her "Off we go" releases a hold. And a mark on each sentence of whose it is: reported, science's word, hers, or the film's own.

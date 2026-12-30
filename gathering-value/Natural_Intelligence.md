@@ -1926,6 +1926,8 @@ Gathering-Value · Natural Intelligence
 
 - **Possible cohering** · What observers report of her young says 16-next-same-existing: "Spiderlings reared alone, with no other spider, built working webs." Each self of her kind has its prior and its parities with it, with no other to show her — at "16 · a same-existing-society: each self with its prior and its parities", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8 · a concern of v462 captain: the report is light, as v463 science spider says
 
+- **Possible cohering** · The through story of the movie script says 14-next-possibling at her hub: a fly strikes and she is "home again with food"; "A second fly tears free. She turns home with nothing, and that is whole too." A sharing agreeing is a one, a sharing parting is a 0, and each is an answer — at "14 · parities surfacing with each sharing, agreeing one, parting 0", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
