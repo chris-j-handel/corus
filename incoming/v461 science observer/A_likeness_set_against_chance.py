@@ -2,7 +2,8 @@
 # Reads the rows of the sheet me-now-interest: me-now-interest_whole.csv, given as the one argument.
 # Lays its 118 rows as 59 pairs three ways: side by side, row k with row 119 less k, row k with row 120 less k.
 # Each pairing is set beside 4,000 pairings drawn at random, by the rare words two sentences both have.
-# It reads the file and changes nothing. As run on the sheet of 28 December: rows side by side had
+# It reads the file and changes nothing. As first run on 29 December, and again on 30 December with
+# each number the same: rows side by side had
 # four times what random pairs have, rows two apart as much, and pairs across the ring no more than random.
 import csv, re, math, random, sys, statistics as st
 with open(sys.argv[1], encoding='utf-8', newline='') as f:
