@@ -580,6 +580,10 @@ Gathering-Value · Natural Naming
 
 - **Possible incohering, this session's draft** · Her durable prior as two ties back and her pliable prior as one tie back; her pliable next as the place ahead and her durable next as her hub; her origin as her hub. Each is this session's taking. A gathering file has the durable prior into the pliable prior into the me-now. No living file this session has read has a next as durable or pliable. · most likely: Natural Naming
 
+- **Possible cohering** · Each inseparator stop of her telling has two movings: her animator's world brings a separating, a map beside her web, a book beside her ties, and she brings an inseparating. The living file names the two together as resolving — at "Inseparating with a separating going on is resolving.", of Exhibit TWENTY Natural Naming section 5.16 · most likely: Natural Naming
+
+- **Possible exploring** · Her knowing, as our partner says it, holds two distant directions and not two places: the direction where she started and the direction she is aiming, in her feet. A direction is held with no map, and a place asks for one — at "two come, each its own", of Exhibit TWENTY Natural Naming section 5.15 · most likely: Natural Naming
+
 ## Is-not
 
 - **Is-not** · Bi as other, or as other-parity: bi is both, a me and an other self together. · most likely: Natural Naming, at 2.1 Turn dissolved, and a moment in its place · taken, at the module of the seventeen names, co, bi and tri, by v434 naming · prior: Living Ghost Registry, faint, by words shared: is-not

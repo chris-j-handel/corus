@@ -1896,6 +1896,8 @@ Gathering-Value · Natural Intelligence
 
 - **Possible cohering** · The film's first now box has her at 0, with 1 as her one after, across the gap. Our partner's line has no 0 fixed and no 1 in reach yet, and the breeze carrying her thread to 1. · most likely: Natural Intelligence 2.1
 
+- **Possible cohering** · The captain's 1564th line has her wild ideas as one idea, a second now. Each thing she is offered at an inseparator stop is such a second thing beside her going: a map beside her web, a book beside her ties, a number beside her place. · most likely: Natural Intelligence 1.1
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
