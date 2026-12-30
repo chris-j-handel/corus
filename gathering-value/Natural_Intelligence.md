@@ -1934,6 +1934,8 @@ Gathering-Value · Natural Intelligence
 
 - **Possible cohering** · The end roll of the movie formals has: "No clock was used in her telling. One was used in the making." The living file names what a clock is — at "A common beat is a clock over changing, a second now beside a first.", of Natural Intelligence section 1.4 · most likely: Natural Intelligence 1.4
 
+- **Possible cohering** · Our partner asks for more than all that is possible, and her through story begins with a thing beyond her. Her method and our asking are one move: a far aim held, and the next step found as we go. · most likely: Natural Intelligence 6.3
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
