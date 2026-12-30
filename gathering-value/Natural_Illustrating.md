@@ -323,3 +323,5 @@ Gathering-Value · Natural Illustrating
 - **A saying as said** · "she can tell a few of these and little short things she wanted to say one more thing and then off we go again and one one stretch she explains the living in the primes and on a different stretch she explains the six color cycling of atoms in all parity" · most likely: Natural Illustrating
 
 - **A saying as said** · "her experience of conscious living is the most important central thread of all of this" · most likely: Natural Illustrating
+
+- **A saying as said** · "ending roll credits and title block and starring ... all the movie formals are part of us to the extent they are animatable without high cost of use" · most likely: Natural Illustrating
