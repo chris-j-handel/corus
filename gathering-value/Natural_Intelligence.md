@@ -1912,6 +1912,10 @@ Gathering-Value · Natural Intelligence
 
 - **Possible exploring** · Her telling has her own words for each now name it reaches, and for 16 and 17. It has none yet for 6 and for 9 to 15: what goes from her across to an other, and each next name between selves. Her others are in her telling with no going of their own said: the breeze, the far stem, the fly, her children. A stop where she says what goes between her and one of them is a place for her boldest sentence — at "Its moment is *now* with a self's span, 1 to 8, and *next* with a same-existing-society's, 9 to 16", of Natural Intelligence section 4.8 · most likely: Natural Intelligence 4.8
 
+- **Possible cohering** · Our partner's saying of her two sides is a row of the sheet me-now-interest in her body. One side holds her durable prior and her durable next, the taut through-line behind her and ahead. Her other side holds her pliable prior and her pliable next, a soft grip and her thread going out. Her now is between her two sides — at "Next is from prior and now", of Natural Intelligence section 2.4 · most likely: Natural Intelligence 2.4
+
+- **Possible exploring** · Science's nearest idea to her holding where she started and where she is aiming is path integration, as v463 science spider gives it: a way home kept as direction and distance and brought up to date with each stretch moved, with no map. A direction held with no map has a name in science, and her holding two of them, behind and ahead, has none read — at "Next is from prior and now", of Natural Intelligence section 2.4 · most likely: Natural Intelligence 2.4
+
 ## Is-not
 
 - **Is-not** · A third next parity of a self, after all-parity and both-parity. · most likely: Natural Intelligence, at 4.9 Four four-cyclings and five dimensions · taken, at the module of All-parity, by Natural Intelligence's expert · prior: Living Ghost Registry, faint, by words shared: is-not
