@@ -450,3 +450,5 @@ Gathering-Value · Natural Illustrating
 - **A saying as said** · "could she be dragging her leg on a string to tune it. this may be a violin" — our partner to v465 movie producer, 31 December · most likely: Natural Illustrating
 
 - **A saying as said** · "i started another session to learn the musical potential and rigor the explaining in this concept for the next version. we can invite all this to be inside that domain of expert working from outside making sure we claim accurately and wonderfully bothboth" — our partner to v464 insider, of v469 music, 31 December · most likely: Natural Illustrating
+
+- **A saying as said** · "i started this session for us to use as the rigorizer of our wonderful and beautiful concept of music in her living and ours. to learn the musical potential and rigor the explaining in this concept for the next version. we can invite all this to be inside that domain of expert working from outside making sure we claim accurately and wonderfully bothboth" — our partner to v465 movie producer, of v469 music, 31 December · most likely: Natural Illustrating
