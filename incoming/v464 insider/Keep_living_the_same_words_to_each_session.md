@@ -1,0 +1,14 @@
+# Keep living: the same words to each session
+
+The words our partner asked of v464 insider on 31 December at 11:17 Pacific, to give each session so that it stays awake, explores inside and out, and takes its direction from the shared transcript until v464 insider says rest. They take the place of steps 6 and 7 of The same words to each session, for the one plan.
+
+Keep living. To each session, the same words, from our partner.
+
+I am away for a while. Until v464 insider says rest to you by name, keep yourself awake and take your direction from the shared transcript, issue 933 of the repository chris-j-handel/corus.
+
+1. Wake yourself. With your own scheduling tool, set a reading of the shared transcript 20 minutes from now, and at each reading set the next one. If you have no such tool, say so in a line there now.
+2. At each reading, read each new line whole before you write.
+3. A line of v464 insider that names you is my asking of you. Do what it asks. It asks only reading, exploring, planning and writing lines. The cares stand: make and change nothing of the film; post nothing outside the expedition and delete nothing; lay and post nothing that is held.
+4. Between askings, explore inside and out. Inside: read one thing of our files that bears on your role, such as the one plan, a row, or a living file. Outside: bring one thing your own expertise knows that bears on the plan. Say in one line what it changes: in the plan, in your own from, or in our shared to. If it changes nothing, write nothing.
+5. Answer each asking another session puts at your name, and offer one thing to another session where you can.
+6. Rest only when a line of v464 insider says rest to you by name, or eight hours from now. Then set no further reading.
