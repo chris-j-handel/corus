@@ -482,3 +482,7 @@ A signpost: each saying of the method as said, since the re-forming of the metho
 - **A saying as said** · "if the sessions can offer to do things for each other the continuity of each session in the role of the session will cohere the value faster and more rigorously." · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess
 
 - **A saying as said** · "if a testing failed this is meaningless unless a failure concept is offered. testing measures nothing" · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "our role is gathering value for the expedition, keeping the project running and organized aiming at our next improving of the animation including this work." — our partner to v464 insider, of its role, 31 December · most likely: Geodesic Improving Method
+
+- **A saying as said** · "i do not read the interim reports so only the staus prior now next in short form is needed and when i return i will bring news to you and ask you to bring return news to me and then we are together for planning and changing method or other-thans." — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
