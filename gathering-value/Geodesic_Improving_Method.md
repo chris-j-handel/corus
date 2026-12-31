@@ -502,3 +502,5 @@ A signpost: each saying of the method as said, since the re-forming of the metho
 - **A saying as said** · "and rename the managing table as we own this now and we inherited v456 prior. we are v464 now" — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
 
 - **A saying as said** · "do you have the sessions sleeping. if i go away you need them awake and checking long enough to do this by toggling the ideas and rigor around the team" — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
+
+- **A saying as said** · "music and animator are not yet even orienting and could not find out how to get into the team . we can learn from that as well. now we need them to stay awake and you need them to be exploring inside and out while learning their own from and all of our to aiming. i need keep living instructions until you put them to rest of you need to be able to do this without me in the emessages." — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
