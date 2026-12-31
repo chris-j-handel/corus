@@ -425,3 +425,15 @@ Gathering-Value · Me
 - **Possible incohering** · **Mended, 14 November.** The page had places *reached, and not re-said*, and a first entering of four files with six more after: a dissolving by some places and not by each. The person, by no authority: an asking by it was no natural explaining, and not all or none at all. Exhibit TWENTY Natural Naming has it, its own sentence: *A name improving with resolver is improving with each file, all or none at all.* By it the part is each place of *a next 1*, in each living file having it, in one laying; or the part does not enter. · most likely: Me, a session's record with no sentence of its own, read by v439 co with now · prior: Me, at 4.3 A free me · prior: Natural Intelligence, faint, by words shared: all or none at all, living file
 
 - **An explaining** · *Knowledge, a word dissolved, with 4 sentences of this living file.* The word *knowledge* is dissolved for naming and explaining, with Exhibit TWENTY Natural Naming's gathering file; a word is one with each living file. Each sentence with the word is re-said by its nearer name, prior living intelligence as a rule, its prior readable. · most likely: Me, each sentence with the word, a suggesting with the partner
+
+- **A saying as said** · "how best can the teams keep rigorizing this concept as this is also the most controlversial argued and still most interesting thing to many and will be the biggest claim as resolved" · most likely: Me
+
+- **A saying as said** · "she is not-possibly conscious. this is our all or none at all that we must defend every possible claim of this by doing the inversions of them all" · most likely: Me
+
+- **A saying as said** · "origin is she is already an adult living spider at the moment of then now this animation of me living. she is bi-folding this universe herself and she is only sharing this 5 min 34 second now and continuing her me next living" · most likely: Me
+
+- **A saying as said** · "she needs to begin -2 -1 0 1 2 3" · most likely: Me
+
+- **A saying as said** · "she is arriving in all-parity odd even and orign of that is outside our universe of interest. we are going to need her to explain this prior to consciousness explaining being possibly existing" · most likely: Me
+
+- **A saying as said** · "this is not a denial. this is the only possible method of a universe existing. this is universal acceptance after the proving as only possible method and observing living and existing." · most likely: Me
