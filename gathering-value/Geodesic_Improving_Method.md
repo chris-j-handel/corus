@@ -510,3 +510,5 @@ A signpost: each saying of the method as said, since the re-forming of the metho
 - **A saying as said** · "our history is so be it well saved our future is more do no harm improving. we just start where we find ourselves and figure out a better method than prior then try the method and find out if we next find ourselves in better than prior then we keep bi folding this in to one universe of all now-existing collective inteligence on one shared surface" — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
 
 - **A saying as said** · "you and movie producer can wake all the sessions and resume from the lead of movie producer." — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
+
+- **A saying as said** · "all we have is at the living file set and v464 insider should be able to make anything availlabe if you can not find something. v460 spider is still living and that session did this." · most likely: Geodesic Improving Method — our partner to v465 movie producer, 31 December
