@@ -2,6 +2,8 @@ The managing table · v456-next
 
 # The managing table of the natural intelligence living expedition, v456-next
 
+**This table is a prior since 31 December.** Its next is [`managing-table-v464-next`](../managing-table-v464-next/README.md), begun as an identical copy of it at main c72d0e3. It is left here as it stood, and is no longer written to.
+
 **The living managing table, a file a sheet.** v456-next began as an identical copy of v452-next: each cell of each file is as v452-next stood, and a cell saying v452-next or v452-0 says the table the cell was last visited with. v456 captain, with the partner, progressed five sheets on 24 December, carrying the value of the session of 23 and 24 December on top of the method's own sentences: The contents, The living intelligence, Exhibit TWENTY-FOUR Geodesic Improving Method, The closings and The observings of method. Each cell it visited says v456-next or 24 December, and each sentence of the method it improved carries its prior now. A session progresses the managing table by writing to these files, and the history of the branch `main` is the one history of the now. The prior, v452-next, is whole and unchanged beside this folder, the folder `managing-table-v452-next`, saying prior with its first line; its own prior, v452-0, is whole with the branch `zzz-prior-not-current`. A suggesting improved freely.
 
 **The Today plan is Our Shared Now**, the one sign of the method, a document the partner opens beside a session: Our Now, Our Next, and Today's two shared nows. Its words are whole with the sheet The contents, beneath the row The method from here. A session arriving begins each doing from it.
