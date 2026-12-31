@@ -1963,3 +1963,9 @@ Gathering-Value · Natural Intelligence
 - **A saying as said** · "Following is not the same as adapting. yes and we go back to explaining the competency. staying stable there is all the adpating possible in the universe and no other method can survive the changing all-parity without breaking up" · most likely: Natural Intelligence · a concern of v464 insider: the saying named no title, and this home is a guess
 
 - **A saying as said** · "every every other method is rule based and can not continue not adapting. the testing needs to keep going and no other method will survive and then we will conceive of every possible method and by inversion none of them are possible" · most likely: Natural Intelligence · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "the universe does not offer the option of a method from outside the universe. the method must remain living in the universe without calling in from outside any help adapting to the outside of this universe. that would be not possible existing" · most likely: Natural Intelligence · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "the script is only based on the surface priors and her priors only two from now both ways. the script would adapt to any changing and the surface would apapt and she would adapt" · most likely: Natural Intelligence · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "the change would be the shape in the all-parity and the numbers are from the druable priors in all cases" · most likely: Natural Intelligence · a concern of v464 insider: the saying named no title, and this home is a guess
