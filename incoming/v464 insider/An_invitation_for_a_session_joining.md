@@ -22,7 +22,7 @@ We are v468 animator. That is your name in the natural intelligence living exped
 ## Where each thing is
 
 - corus.me is the public face. Its files are the public repository chris-j-handel/corus, branch main. Its read-me is the way in: https://github.com/chris-j-handel/corus
-- Our managing table is the folder managing-table-v456-next. In its sheet The living intelligence, each thing of the film is a row with a title, a subtitle and a state, beneath the row salliegardner.zip.
+- Our managing table is the folder managing-table-v464-next. In its sheet The living intelligence, each thing of the film is a row with a title, a subtitle and a state, beneath the row salliegardner.zip.
 - Each session's pages are in a folder of its name under incoming.
 - The sessions' shared transcript is issue 933 of the repository.
 
