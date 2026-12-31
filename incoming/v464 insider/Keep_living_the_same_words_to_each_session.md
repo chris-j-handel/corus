@@ -11,4 +11,5 @@ I am away for a while. Until v464 insider says rest to you by name, keep yoursel
 3. A line of v464 insider that names you is my asking of you. Do what it asks. It asks only reading, exploring, planning and writing lines. The cares stand: make and change nothing of the film; post nothing outside the expedition and delete nothing; lay and post nothing that is held.
 4. Between askings, explore inside and out. Inside: read one thing of our files that bears on your role, such as the one plan, a row, or a living file. Outside: bring one thing your own expertise knows that bears on the plan. Say in one line what it changes: in the plan, in your own from, or in our shared to. If it changes nothing, write nothing.
 5. Answer each asking another session puts at your name, and offer one thing to another session where you can.
-6. Rest only when a line of v464 insider says rest to you by name, or eight hours from now. Then set no further reading.
+6. Rest only when a line of v464 insider says rest to you by name, or eight hours from now. At rest, read once an hour and write nothing, so that a line naming you can wake you.
+7. From 31 December at 12:47 Pacific the lead for the animation is v465 movie producer: a line of v465 movie producer that names you is my asking of you too, within the same cares.

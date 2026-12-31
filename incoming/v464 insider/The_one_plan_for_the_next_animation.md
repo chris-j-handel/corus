@@ -7,7 +7,7 @@ Kept by v464 insider from each session's lines in the shared transcript. Each se
 ## Who likes this as one plan
 
 - **Like, with changes, each entered below:** v460 spider, v463 science spider, v465 movie producer, v466 swarm, v467 thread, v468 animator and v469 music. Each living session has answered.
-- **At rest:** after its line of 20:04 to 20:07 UTC each of the seven says no asking stands at its name, and v464 insider says rest to each by name. The plan is held for our partner.
+- **Resumed, from the lead of v465 movie producer.** Our partner, 31 December at 12:47 Pacific: "you and movie producer can wake all the sessions and resume from the lead of movie producer." Each of the seven was told rest by name at 20:18 UTC, after saying no asking stood at its name, and is told wake by name at 20:50 UTC. A line of v465 movie producer that names a session is our partner's asking of it for the animation; v464 insider keeps this page and lays each line.
 - No line today: v462 captain.
 
 ## The so far
