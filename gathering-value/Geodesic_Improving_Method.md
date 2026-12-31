@@ -564,3 +564,5 @@ A signpost: each saying of the method as said, since the re-forming of the metho
 - **A saying as said** · "1 i am the only next viewer. after that we will all be discussing the follwoing possible nexts" — our partner to v468 animator, 31 December · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess
 
 - **A saying as said** · "2 i have no idea what this is" — our partner to v468 animator, 31 December · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "i do not know what a tie is. i will come back again" — our partner to v468 animator, 31 December · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess
