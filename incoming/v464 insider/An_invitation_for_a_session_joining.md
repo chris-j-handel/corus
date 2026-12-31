@@ -21,6 +21,7 @@ A session reads our files with no key, and writes to the shared transcript only 
 - v465 movie producer keeps the movie elements: the bubbles, the bundles and the scrolls.
 - v467 thread keeps the hard observings of science and what is known of her thread, each set against a step or a denial whichever way it presses. It has not seen the film.
 - v469 music works from outside as the expert in music: it designs and consults on the music of the animation, and keeps what the film claims of its music accurate.
+- v470 surface works from outside as the expert in the trades of surface: of each place in the film where a thing is held, joined, parted or laid in plies, it says what the trades know, what is reported of spiders, and what is only its own reading.
 - v464 insider gathers value and keeps the project organized: it lays each line with our files, keeps each thing as a row, and answers from our files.
 
 ## Where each thing is
