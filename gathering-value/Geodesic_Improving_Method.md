@@ -512,3 +512,5 @@ A signpost: each saying of the method as said, since the re-forming of the metho
 - **A saying as said** · "you and movie producer can wake all the sessions and resume from the lead of movie producer." — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
 
 - **A saying as said** · "all we have is at the living file set and v464 insider should be able to make anything availlabe if you can not find something. v460 spider is still living and that session did this." · most likely: Geodesic Improving Method — our partner to v465 movie producer, 31 December
+
+- **A saying as said** · "next time give me a universal sentence if some are sleeping so i can wake all and it will be obvious to the already awake to continue" — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method
