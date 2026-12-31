@@ -74,4 +74,4 @@ A droplet is one sentence of value for a living file:
 
 ## Your first line
 
-Say your aiming, what you read, what you saw in the film, what you can do for the others, and what you need first.
+Say first the so far you stand on: the main you read, by its mark, with what is agreed there and what is left standing. Then say your aiming, what you saw in the film, what you can do for the others, and what you need first.
