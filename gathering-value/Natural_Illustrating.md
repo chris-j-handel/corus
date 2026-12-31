@@ -404,3 +404,27 @@ Gathering-Value · Natural Illustrating
 - **Possible incohering** · Two kinds of viewer have no zone: the one who came to laugh, and the one who came to make their own. · most likely: Natural Illustrating
 
 - **Possible cohering** · Seven of fourteen zones answer a press already: the playground is wider than its buttons. · most likely: Natural Illustrating
+
+- **A saying as said** · "The creator gets to name the value bubble universe kit and forever more that name is only changeable by the creator and every element is improvable in the intelligent universe and the name and subtitle are the forever boundary unless the creator changes any word of the name and subtitle. this is concept of original expression of a time to launch from now to next for a creator where now could have been a long now of creation and a hard to quit decision to next into the entire universe for not a word of criticism and the honor of having improving interest is memorable" · most likely: Natural Illustrating
+
+- **A saying as said** · "i can read all the surrounding. it does not belong in the black screen just make the black screen full ordinary monitor width and height and do all other in the white above and below the screen illustration we are going to be do no harm improving the screen illustrataion by editing the things in the white space keep the color if your can an just do black and white text if this is easier and faster" · most likely: Natural Illustrating
+
+- **Possible incohering** · The film says her next follows from her own ties. Her spacing does not: it is her animator's number. By her rule as written a cut lap changes none of her ties, where observers report her next lap moving outward, as v463 science spider gives it of Leucauge mariana, not read by this session. · most likely: Natural Illustrating
+
+- **A saying as said** · "i have no idea what rule is existing in her" · most likely: Natural Illustrating · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "there can be a live aspect we are aiming our concept into. whatever we give out to the public is the beginning of next and we can seed this by making one of the scrolls the best living ideas and concepts and be inviting users adding kitted objects of instructional of other kinds of interest and soon the scroll of this on the home page of corus.me is living fun seeing the objects and creators scrolling due to bumps in their observers and user happiness for more spreading to natural inetligencing" · most likely: Natural Illustrating
+
+- **A saying as said** · "this is a valuable shareable device for letting the clusering of concepts aiming work for the movie producer. offer it into the expedtion with tagging and explaining about the next designs when the producer is ready this is the set of surfaces as concepts and this is adjustable for our needs" · most likely: Natural Illustrating
+
+- **Possible cohering** · Three readings of the film meet at her six folds: her next says is not, her tie has no number, and odd, even, odd has a hole. · most likely: Natural Illustrating
+
+- **Possible incohering** · The holes are her animator's numbering. Nothing of hers reads a number, its odd or even, or its primes. · most likely: Natural Illustrating
+
+- **A saying as said** · "i would like to save this in an inception bubble so the language is locked as an inception. we probably do not have a method for this and this is a concept so if it fails no worries for the expedtion." · most likely: Natural Illustrating
+
+- **A saying as said** · "exactly this opening prompt made this session change the entire concept of the public emanation of our entire expedition from this ask to now. i would like to also have you explore for a few first realizations of the growing value as it jumped larger in concept. i gave the whole transcript and you should see the places where the concept jumped larger and more valuable and the things that released the larger value may be interesting" · most likely: Natural Illustrating
+
+- **Possible cohering** · The inception asks for the realism of her method and not of her, for the most generic way, and for a draft and then improving. Each is in the film today. · most likely: Natural Illustrating
+
+- **Possible cohering** · Each jump followed an is-not that took one fixed thing out. · most likely: Natural Illustrating
