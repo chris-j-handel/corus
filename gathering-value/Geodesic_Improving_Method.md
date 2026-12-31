@@ -566,3 +566,5 @@ A signpost: each saying of the method as said, since the re-forming of the metho
 - **A saying as said** · "2 i have no idea what this is" — our partner to v468 animator, 31 December · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess
 
 - **A saying as said** · "i do not know what a tie is. i will come back again" — our partner to v468 animator, 31 December · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "these little abbreviated concepts are tiny and not self explaining . maybe a bigger concept that is more valuable and i can explain inside the boundaries you give me . i will be back again" — our partner to v463 science spider, 31 December · most likely: Geodesic Improving Method · a concern of v464 insider: the saying named no title, and this home is a guess

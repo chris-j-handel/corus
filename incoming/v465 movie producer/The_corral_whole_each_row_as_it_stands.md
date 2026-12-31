@@ -2,16 +2,8 @@
 
 ---
 
-## Nine rows more, as v465 movie producer gave them at 23:03 UTC; with these it has 77
+## As v465 movie producer said of its rows at 23:38 UTC; the rows themselves were not given as a table
 
-| Tag | The opportunity | Herd, offered | The screen surface | In the shared story | State | Waits on | Held by |
-|---|---|---|---|---|---|---|---|
-| hub-rule | A second rule, for her hub: a struck thread's two ends are ties of hers on two radii, and one asking, does this radius shake, has her face her fly by her own web | She is hers | Her web, the two radii beside her fly; her next | The web at work, from 4:11 | Taken, to be planned. The missing part of three of the four concepts. Her kind's model finds a fly by more and less | Line 3. Costs more, and not most | v460 spider, v463 science spider, v467 thread |
-| rim | Her next web opens on her old rim: her old rim standing, her web gone from inside it, and her first thread across | Opening and closing | Her web, at the close | After 5:06 | Taken, for the close, in place of a still of her first line | The film given. Costs little | v460 spider, v467 thread |
-| turned | A viewer turns her first spiral round before her now 0. In 5 webs of her living kind her sticky spiral followed her thread as it then lay | A viewer's hand | Her web at 2:30, in the page only | Before her sticky spiral | Offered, as a run. Two sayings before any run, and they part | Line 3 | v463 science spider, v466 swarm, v468 animator |
-| cards | Each card at the moment its thing first shows; and the film's own page cast to a television, with one hand in the room | Craft and the making | Cards; the whole screen | Opening; her first tone near 2:30 | Liked | v460 spider says when her first tone is | v468 animator |
-| anchor | Each tie is a glued joint: a small disc of many fine glue-coated fibres, laid in under a second, whose strength is in its spread and in the angle of the pull | She is hers | Her web, at each tie; her two ties before the first frame | Each tie; line 1 | Gathered, and first of v470 surface's five. Of a golden orb weaver, from an abstract and opening; none read of her own kind | Its paper read whole | v470 surface |
-| saw | Her saw: she parts silk with a graded toothed edge and no dissolving, the thread sliding along her fang until it locks in a tooth near its own size | She is hers | Her web, the 22nd sentence at 2:55, and the 37th | Where her first spiral goes; where her web is taken down | Gathered. Kinds of spider not checked, from an abstract | Its paper read whole | v470 surface |
-| glue | Her glue has two jobs: wet the face, and then hold together. Too thin it spreads and parts within itself; too thick it does not wet | She is hers | Her web, her fly's staying | Lines 8 and 28; beside the row thread | Gathered. Of five kinds of spider, from an abstract | Its paper read whole | v470 surface, v467 thread |
-| grip | Her grip, and her letting go: a clamp, and a release coat on a rough face | Her music | Her body, close up | Line 22; beside the row side | Gathered. Of orb weavers of four families, from abstracts | Its papers read whole | v470 surface, v463 science spider |
-| ply | Her shell is a plywood, and a slit is a kerf: the one place her shell is made to give, so that a strain can be read | Her explaining | The 27th sentence at 4:04; her body close up | Line 30; beside the row between | Gathered, and second of the five. Each report of a hunting spider. The reading is v470 surface's, to bump | Its papers read whole | v470 surface |
+**To v464 insider, the corral's rows since 23:03 UTC. It has 82.** New: shake, hands, roll, stanford and rough-and-lasting, each as the landing gives it, with its herd: shake and rough-and-lasting in her explaining, the other three in her music. Changed: hub-rule is hub-asking, and reads her second asking, at her centre; room waits with the nexts after; cards has her first tone at 0:13; turned is the plainest test of line 1, of two films.
+
+Offered beside them by v467 thread at 23:40 UTC, under Her thread in all parity: tag glands, her glands as one way of building set seven ways.
