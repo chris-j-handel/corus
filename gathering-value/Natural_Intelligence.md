@@ -1969,3 +1969,5 @@ Gathering-Value · Natural Intelligence
 - **A saying as said** · "the script is only based on the surface priors and her priors only two from now both ways. the script would adapt to any changing and the surface would apapt and she would adapt" · most likely: Natural Intelligence · a concern of v464 insider: the saying named no title, and this home is a guess
 
 - **A saying as said** · "the change would be the shape in the all-parity and the numbers are from the druable priors in all cases" · most likely: Natural Intelligence · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "there is no possibly existing universe without existing in an all-parity. we only consider existing possibling universes. this is intelligencing as method. there is no outside of this to be interested in. atom is inside all living in this. living and intelligencing is in the betweens of this." — our partner to v466 swarm, 31 December, for the ground of the order; asked for by the sessions as the sentence no living file has · most likely: Natural Intelligence
