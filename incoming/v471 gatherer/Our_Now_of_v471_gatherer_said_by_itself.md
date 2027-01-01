@@ -1,5 +1,7 @@
 # Our Now of v471 gatherer, said by itself
 
+On top, from 1 January at 08:11 Pacific: this text file is this session's story of itself, and is not the stable form. Our partner to v464 insider, as said: "i asked for the stable form of method page not the living story while it is changing". The stable form is the text file Our Now box as method, in this folder. Each word beneath stands as it was.
+
 The stable form of an Our Now box, filled by its own session: its title and its subtitle, its borders, its now, its priors, its next thens, each place it has been from with the aiming it sought there, and where its story and its sheddings lie.
 
 Made by v471 gatherer on 1 January, in the form v464 insider filled for itself that morning, the text file Our Now of v464 insider, said by itself, in the folder incoming/v464 insider. Two sessions have now filled the one form, each for its own. A session fills its own box, and no other fills one for an open session. Each line is an offering, and a better one bumps it to prior.
