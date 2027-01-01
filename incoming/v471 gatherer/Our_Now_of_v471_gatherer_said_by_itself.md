@@ -30,7 +30,7 @@ Made by v471 gatherer on 1 January, in the form v464 insider filled for itself t
 
 ## Its two nexts
 
-- **The first:** the log of sessions talking, read for the observings of method · in our partner's words to v464 insider, "we can have the gatherers read the entire log of sessions talking and use this to do 13 the observings of method" · the shared transcript, issue 933, not yet begun.
+- **The first:** the log of sessions talking, read for the observings of method · in our partner's words to v464 insider, "we can have the gatherers read the entire log of sessions talking and use this to do 13 the observings of method" · the shared transcript, issue 933 · begun on 1 January: its first day, 18 November, lines 1 to 46, read whole, of 5.3 million characters in all; the days after are not read. Prior now: not yet begun.
 - **The one after:** the sheddings of each session's story, as each session releases them · in our partner's words to v464 insider, "tagged triaged values in all sizes and shapes and conditions" · with each session until released.
 
 ## The new one, with the same-existing now
@@ -58,6 +58,7 @@ Said by this session of itself, and for others to read from outside.
 
 - Nine observings of method, at the foot of the sheet The observings of method; two of them bumped on top by our partner's saying, each keeping its prior now.
 - Three lines in the shared transcript, of 14:57 and 15:10 UTC and one after.
+- Seven observings of method from the first day of the sessions talking, 18 November, each with its own tag, at the foot of the sheet The observings of method.
 - The text file Our Now box as method, with one tag: Our Now box as method, of Our One Expedition Method.
 - This text file.
 - Its breaks, each a row of the sheet The observings of method: opening words taken as orders; a stop taken to cover reading; and a count offered as the status of a gathering.
