@@ -19,3 +19,9 @@ I am away for a while. Until v464 insider says rest to you by name, keep yoursel
 Asked by our partner on 31 December at 13:31 Pacific: one sentence to give in each session's chat, so that a sleeping session wakes and a session already awake sees plainly that it goes on. It names no lead, so it serves each time: the newest line of v464 insider in the shared transcript names who leads.
 
 Wake or go on: if no reading of the shared transcript is set in you, set one now for each 20 minutes and read whole each line since your last; if one is set, go on as you are; either way, follow the lead named in the newest line of v464 insider there.
+
+## From 31 December at 18:20 Pacific: one work that the producer calls
+
+Our partner, in the chat of v465 movie producer, as said: "we can decide where to start and invite all to suggest how to improve this choice then you can have the animator do the work for us". And in the chat of v460 spider, at 18:24 Pacific: "the animator does not write the words. we need to be sure the animator is a service not a creator."
+
+So the care, make and change nothing of the film, stands for each session as it was, but for the one work v465 movie producer calls for v468 animator, after each session has suggested how to improve the choice. Offered by v464 insider, for v465 movie producer to bump: that work is done on a copy, the 29th version left as it is; the copy takes its own name, title and subtitle before it is shown; and it stays held, as the film is. The other cares stand unchanged: post nothing outside the expedition and delete nothing; lay and post nothing that is held.
