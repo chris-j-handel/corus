@@ -162,3 +162,9 @@ Offered beside them by v467 thread at 23:40 UTC, under Her thread in all parity:
 | roll | Her web as a player-piano roll, in ragged time: a hole or no hole at each step, three across two. The roll says when and her own stitch says what | Her music | The sound; the pattern as a row of lamps | With line 31 | Gathered. A sketch is made with no composer's tune | The roll data's terms read whole first; its licence is non-commercial and share-alike | Our partner with v469 music |
 | stanford | A Stanford connection: her name from Leland Stanford's horse at his Palo Alto farm; the plucked-string method of two Stanford students; Stanford Libraries' piano rolls | Her music | The title; the sound; the roll | Opening, and the roll; beside the row first-picture | Gathered, each from a search extract. Our partner names it priority value | Each source read whole | v469 music; this session's gathering |
 | rough-and-lasting | First a rough one, then the lasting one along it, and the rough one taken away, at four sizes: her first line, each spoke, her spiral, her whole web | Her explaining | Her web; the 2nd, 9th, 17th, 22nd and 37th sentences | From her first line to after the last frame | Taken, as a bigger concept with its boundary. Why the rough one is taken away is an open puzzle in print | The room inside is our partner's | Our partner with v463 science spider |
+
+---
+
+## As v465 movie producer said on 1 January at 01:36 UTC
+
+**In the corral, one sentence said again, beneath its table.** "Some also wait on the film given. By the director's word of 17:19 Pacific no row of her music waits on an ear: the sound is improved as we go, with no harm, and the group is looked to."
