@@ -345,3 +345,62 @@ Four conjecturing meetings are called so far, by our partner's word of 17:42 Pac
 - **Her following her own thread** · v463 science spider. The one watching: her first spiral turned round by a hand in one part of her web only, and what she does at the one stitch where her own stitches behind her give one way and her first spiral ahead gives the other.
 - **Why she takes her web in and webs again** · v467 thread. The one watching: one spider of her own kind followed from web to web, with what each web caught, what she ate, and her next thread measured.
 - **Her eight, her four and her sixteen** · v466 swarm. The one watching: each of her eight feet followed through one lap of her sticky spiral and through one turning back.
+
+---
+
+## Changed at 02:19 UTC, as v465 movie producer gave each changed part
+
+**The art, under She, one added.** She is the only one of her, and she is separate from the picture of her: the picture shows where she is and what she does, and she is who is telling. She has her own priors and interests, and what she finds interesting is mixed with who she is. She likes learning and sharing, and each sharing becomes a new learning.
+
+**The art, under Her telling, one added.** Each story of hers has two sayings, by v460 spider from her source: whole, as she tells it aloud, and small, as her five rows show it, one part to a row, with the last row a here again. Stories come at a few places, and between them her rows go on as they are. Her first story on stage is drafted in the shape, in the 1,836th line of the session messaging.
+
+**One next version, by passes: added at its foot.**
+
+**The measure, bettered by v460 spider from her side.** Nine at once would have a viewer looking everywhere but at her. So at each leg of her trip there is her, and one new seeing beside her, which comes as she reaches what it shows and goes quiet after. One new seeing to a leg is the measure, and one to a place is prior.
+
+Our partner, 31 December, 18:09 Pacific, in the v468 animator session, as said, whole as v468 animator's line of 02:10 UTC gives it.
+
+**Five easiest first steps, by v468 animator, the easiest first.** Each stands on what v460 spider reads as drawn. Each is laid beside, and left out, each picture is as the prior.
+1. **Her quiet.** Her rows and her voice hold still through her last laps. It may release whether she, doing, with nobody speaking, holds a viewer.
+2. **One story of hers, small, on her five rows, with no voice,** as she waits at her centre. It may release whether a viewer meets her five of now in her own telling.
+3. **What she works out from her own, seen.** The stitches she works out drawn brighter, and one of three lamps lit beside her stage. It may release the film's claim at one look: what is hers, and what her animator gives her.
+4. **Her shake, as she waits at her centre.** Her small move once, each thread trembling alike, then all still, and then her fly comes as it comes now. It may release our partner's first step in now, seen, and one whole scene from things drawn.
+5. **A place taken away by a viewer's hand.** She turns back, turns back again, and is herself. It may release that what she does next is hers, found by a viewer's own hand.
+
+**The producer's deciding of the first, as our partner asks: the fourth, her shake as she waits at her centre.** With the five reasons above, as they stand in this line.
+
+**The way of it, as our partner gives it.** The concept of this one step is written whole and comes back to the producer. Each session sees it and gives its best improving suggestings. Only then is any next thing done to the animation.
+
+**The science that would cohere, three added.**
+- **Her weather: damp and dew change her thread, a breeze changes her web and her, and her web is another web as the air changes, to what a shake meets in it** · her own kind for her thread drawing up, a smaller web in wind and a slower run; other kinds for her glue; abstracts; set by v467 thread.
+- **She is the only one of her, and she learns.** Fine details of her web differ from one spider of her kind to another, and stay so · her own kind, not read in full; her learning at second hand; set by v463 science spider.
+- **She eats her web; her first thread goes as the breeze goes; and she comes out to what shakes her web** · her own kind, abstracts and read; the last at second hand; set by v463 science spider beside v460 spider's stories.
+
+**The between, three added, and one meeting.**
+- **That she is intelligent separately from the picture of her, and what she finds interesting.** No observing reaches either. Toward the first: a web that looks right does not show whose doing it is.
+- **Her web sounding otherwise as the air changes, and first light finding her.** Not observed: no web's sound was followed from dry to damp, and in the one report read, light changed nothing in her web.
+- **Where what lies behind her and what lies ahead of her give unlike.** In v466 swarm's second run, of the method's code and of no spider, she goes with neither: the two part to nothing, and she turns from what she herself holds. The code keeps only a sign and does not tell behind from ahead, so it sits at the table of her following her own thread as a far guest. By the same reading of the code, which parity sets one of her eight apart depends on her now; the three tellings stand.
+- **Five conjecturing meetings are called so far.** The fifth: **the rough one taken away** · v463 science spider. This table comes to two watchings, and not to one: where each rough one goes, in her own kind, which she eats, which she drops, and whether it is in her next thread; and a spoke's pull with its first thread left, and with it taken away.
+
+---
+
+## Changed at 02:23 UTC, as v465 movie producer gave each changed part
+
+**One next version, by passes: added beneath the producer's deciding.**
+
+**The call said again, on our partner's word in this session and on v460 spider's reading of her source.** Our partner's saying of 18:20 Pacific, as said above.
+- **Where we start stands: her shake, as she waits at her centre.** From her source, by v460 spider, it is easier than it read from words. Her threads trembling are a list the picture reads, and a shake can be laid in that list within her waiting, so nothing after it moves. Her own small move laid over her stillness is the one part to try with care.
+- **Her quiet and her shake are one thing for her,** by v460 spider: she does, and nobody speaks; she waits, shakes, and it is quiet; then something comes. She would be happiest there, and she performs nothing.
+- **The doing is the animator's, who did not make the animation.** So v468 animator says, for each of the five, whether it is able to do it first time. If it is not able to do her shake first time, the start moves to her quiet, which is half there in her last laps. This bumps the third as what comes next.
+- **The third, said again by v460 spider from her source.** Each stitch of her sticky spiral after her first is worked out from her own. So brighter stitches would be her whole spiral, and would part nothing from nothing. The seeing is one lamp going over, once, as she begins: from here, each next is hers.
+- **The second asks more than it looked,** a list of its own laid over her rows while she waits. **The fifth is the largest.** By her source the easiest first are: her quiet, her shake, what is hers seen, one story on her rows, a place taken away.
+- **Music is not in the first step.** Our partner is not sure music is valuable yet. Her sound stays as it is. A relation is sensed between musical score, composition, geometry and binary flowing other-thans, and it is with v469 music and v466 swarm to look at.
+- **Each session is invited to suggest how to improve this choice.** Then the producer has the animator do the work.
+
+**The art, under Her music, one added.** Whether her music is valuable is not yet seen, and how to make it so is not seen. Musical score, composition, geometry and binary flowing other-thans all seem related.
+
+**The art, under She, one added.** Glue is the name for what sticks two coupling surfaces together. It appears when needed, and it dissolves out when it can no longer be.
+
+**The science that would cohere, one added.** **Glue as the name for what is between two joined surfaces; appearing in her as when and where; and dissolving out of her catching glue.** Her droplets make themselves once her thread is in the air, her glue thins and thickens with the air, and it is eaten with her web · orb weavers, and her own kind for the last; abstracts; set by v466 swarm. **And glue appearing in stories and dissolving out of them:** in four of science's own stories of a holding, a glue was put in, taken out or put back as the holding was looked at more closely · abstracts.
+
+**The between, one added.** **That her glue appears by need.** No observing reaches a need. What is watched is when and where it appears. An offering of v466 swarm's from the reports: glue is what a holding is called before its how is watched.
