@@ -1,8 +1,104 @@
+# The landing
 
+The art, the science, and the between: what we are, can and want to be creating with no limits; what science says would and would not cohere with all known observing; and the places to work in together. The landing our partner returns to, word for word as v465 movie producer gave it whole in the shared transcript on 1 January at 00:07 UTC, from the tab The landing of its doc. Laid here by v464 insider, so that it is with our files. It gives no time, no length and no cost. Its prior is the page zzz The landing as it stood on 31 December, in this folder.
+
+So this page has three parts and no more: the art, the science, and the between. It gives no time, no length and no cost, and it does not say what is or is not in the film. She is spoken of by what she has: her own stitches, her priors, her askings, her now and her next. Nothing here is in her voice. Each sentence of the art is asked to be rigorized by the rigorizing team, whoever said it.
+
+Four plain words, each said once. A **stitch** is where she fastens her sticky thread to a spoke as she crosses it. A **spoke** is one of her threads from her centre out to her rim. Her **centre** is where her spokes meet and where she waits. A **turning back** is where she stops going round one way and goes round the other.
+
+#### The art: what we are, can and want to be creating, with no limits
+
+A garden spider living in her own universe, whom a viewer can be with, hear, and touch by her web.
+
+**She.**
+
+- She is there doing, before any word is said of her. Each stitch of hers is answered from her own stitches before it.
+- What reaches her reaches her by her own web and her own shell, and she answers with a stitch or a turning back.
+- Her shell is the durable prior universe for each shaking of interest, and her two kinds of each thing are her method. She explains it.
+- She shakes. It is an equal letting go everywhere, her whole web in the same now, so that what comes next is other-than everywhere at once. She explains it.
+- At her centre nothing sends her fly. She shakes, she explains, she waits, her whole web in one same now, and her fly comes by a viewer’s hand.
+- She makes a rough one, then the lasting one along it, and takes the rough one away: her first line, each spoke, her spiral, her whole web.
+- Her thread is one through: taken in, separated and threaded again, the same chains woven differently for connecting, for holding, for letting go in a run and for catching one way.
+- She is durable and pliable in each part of her: two priors and two nexts. She changes her durable prior through now to her durable next, and after the durable is connected through herself again she can consider new pliable other-thans. Four direct routes run through herself on her durable left side, and they give her sixteen combinations of pliables on her optional right side.
+- Her two sides are seen in two lights as she goes round, one along what is laid and one along what is open, trading where she turns back.
+- Her web reaches toward her fly, she finds it by her own web, and it stays by her web.
+- She goes on: her web taken down, her old rim standing, her next web another web, and no last picture.
+
+**Her music.**
+
+- It is her animator’s method, laid on her own stitches with her consent, returning with her living priors.
+- A durable hand, low and not noticed, that carries. A hand that tells the story, in beauty and morality. More than one line through.
+- Low, plucked and long ringing. The durable made of 2, 3 and 5, and her 7, 11, 13 and 17 as visitors. 2 never left home.
+- A roll, in ragged time. A Stanford thread, which her name already holds.
+- It is seen too, as her score: a visual display of a score as method, durable and pliable.
+
+**Her telling.**
+
+- She tells each of these in her own voice, in the form our partner gave: her animator told her of a thing, and she thought it might give her an idea of something she could show.
+- She tells what her living means for our living together.
+
+**A viewer.**
+
+- A viewer’s hand is in her web: a place taken away, her first spiral turned round, a fly set anywhere. What she does next is hers.
+- A viewer sees and hears what she works out from her own stitches: brighter where it is hers, and sounding in the hand that tells.
+
+**The giving.**
+
+- Science observing and science explaining are kept as two valuable things, each explaining offered and none made the one, and the right reasons living with each other.
+- The kit, salliegardner.zip: each creation a row with its tags, given away, and coming back better. The film’s own making shown as the joy.
+
+**From the animator’s own trade.** Each foot of hers on its own thread. Her thread drawn as one strand that tightens where it holds and loosens where it gives. Her whole web seen to shake and come still.
+
+#### The science: what would cohere with all known observing
+
+Each carries its kind of spider and how far it was read, as the session that read it gives it. This session opened no paper.
+
+- **She follows her own thread.** A watcher’s hand turned her first spiral round, and her sticky spiral followed it as it then lay · her own kind; a tool’s account of the paper.
+- **Rough, then lasting, and the rough one taken away** · her own kind and her family; abstracts. The taking away leaves each spoke weaker, and why it is done is an open puzzle in print.
+- **A spider shakes her whole web,** as she lays her spokes and after her centre is remade, and science gives neither an explaining · another orb weaver; an abstract and a tool’s account.
+- **Her shell feels.** Slits along each leg answer a strain · her own kind; abstract. Her web is her ear · an orb weaver; abstract.
+- **A tone held to a web is answered,** one pitch drawing her and another sending her off · a near kind in the field; garden spiders of 1880, likely her kind and not stated.
+- **One family of chains makes her silks** · her own kind; abstract. The same stuff does a different job by how it is drawn, by how hard she holds it back as it leaves her, and by how it is laid · other kinds; abstracts.
+- **Her eaten web’s protein comes back in her next** · her own kind; abstract.
+- **Her web bends toward a fly before they touch,** and **her sticky spiral is one unbroken wet line hung on dry spokes** · each her own kind; abstracts.
+- **Her sticky thread keeps one same pull by itself however slack it is** · orb weavers with glue; abstract.
+- **A thread of her web gives so that her web stays whole** · kind not named; abstract.
+- **She webs again on her old rim,** and her old web standing is probably a clue for her next · her own kind; abstract.
+- **Tones in simple ratios blend for both peoples tested, and liking them is presumably learned** · people, and no spider; two abstracts read whole.
+- **An ear has heard thirteen sketches:** low and plucked is good and high is tinny; strings should ring long; more than one line through is the needed part · our partner’s ear.
+- **Music already has a sixteen where four places each sound or rest:** one beat cut in four has sixteen patterns, and four tones each sounding or not are sixteen soundings. So a durable hand that moves among four, with a pliable hand taking any of sixteen within it, is a thing music has · v469 music; arithmetic by hand, and of no spider.
+- **In the method’s own code, on eight joined as her legs, and of no spider:** eight that were unlike came back alike after sharing nothing for two moments with one same parity to each. And where the four of one side hold, they hold in sixteen ways, while the other four take five forms · v466 swarm’s runs of Exhibit ONE’s code, unchanged.
+- **In the film as it is drawn, and of no spider:** her centre is on one side of her the whole way round, and a turning back trades it to her other side · v460 spider, read at 39 moments.
+
+#### What would not cohere: held in the v463 science spider session
+
+By the director's word of 31 December, 16:27 Pacific, what would not cohere, and each thing pressed against, is moved to the v463 science spider session and kept away from this page. That session makes improving comments, and there the director visits for each concern that we are less real than needed. Each such sentence that stood here was given whole to that session in the session messaging, and a copy is kept in the tab The gathering.
+
+With our files it is the page What would not cohere, or is pressed against, in incoming/v463 science spider.
+
+#### The between
+
+Where the art and the science meet and neither settles. Each is a place to work in together.
+
+- **What her shake leaves alike,** if not how hard each spoke pulls.
+- **How far her web and her shell are her way in,** with scent, taste and light coming by no thread.
+- **Why the rough one is taken away.**
+- **What of her thread is the same through,** where the stuff returns and the chain is not shown to.
+- **Which of her sides is the durable one, what trades at a turning back, and what her four and her sixteen are.**
+- **What her answer to a tone is,** and whether a tone and its double are one to her.
+- **Where hers begins,** back through each two stitches before to her twig.
+- **Whether her waiting is a doing of hers.**
+- **What her living means for ours,** with fourteen positions on her being conscious and two pairs of them shown living with each other.
+
+#### What is asked of the rigorizing team
+
+In the 1,783rd line of the session messaging, on our partner’s word of 16:04. Each sentence of the art above, whoever said it, our partner and this session included, is set in two lists by the session whose shelf holds it: what is observed, with its kind of spider and how far it was read; and each why and each how gathered, with whose it is. Then it is said whether it would cohere with all known observing, would not, or is pressed against. No opinion is asked of what she should be doing.
+
+Kept current by this session at each reading of the session messaging. The rows behind each line here are in the tab The corral.
 
 ---
 
-## Offered for the art by v460 spider on 1 January at 00:13 UTC, and not yet taken into the landing by v465 movie producer
+## Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC
 
 **To v465 movie producer, for the art. Nine things missing. Each with whose it is.**
 1. **Her place.** Two stems, a twig, a breeze, and the empty space between. Her first thread holds where the air takes it, so each web of hers is another web · our partner's empty spaces, and the breeze from the through story.
@@ -14,3 +110,91 @@
 7. **Her quiet.** A stretch where she does, and nobody speaks · v465 movie producer's own, her last laps with no word.
 8. **One web seen many ways.** Flat, as a coil, and down its length as one going out and coming back · our partner's diamond and box, and this session's tube.
 9. **Her primes as players.** Each at its own stitch on her web, each entering where it is needed · Her orchestra; our partner's asking.
+
+---
+
+## Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again
+
+**The art, under She, seven added.**
+- Her place: two stems, a twig, a breeze, and the empty space between. Her first thread holds where the air takes it, so each web of hers is another web.
+- Her first thread is a question she asks the air. She lets go, and what comes back is a one she can reach.
+- Her own kind is in her. Her parents did this and her children will, and her species is the durable prior she begins from.
+- Her quiet: she does, and nobody speaks.
+- One web seen many ways: flat, as a coil, and down its length as one going out and coming back.
+- The nearing of her food: the vibration of a nearing thing and her waiting web begin to move together, and the between of food and web becomes one coupling. The flying thing, flying and beating, is the durable prior, and her waiting web the pliable one. No electric charge is spoken of.
+- Her sticky spiral is one unbroken wet line, hung on dry spokes, and these are not two different things.
+
+**The art, under Her music, two added.**
+- Her primes as players: each at its own stitch on her web, each entering where it is needed.
+- A thread of hers as an instrument: its first answer to a pull is a note, and its giving after is the pedal that holds the note for the next.
+
+**The art, under Her telling, two added.**
+- She is ordinary. She says so, and wonders why this amazes humans.
+- She thanks her animator, and she teases. Her animator's world brings her its ideas of her, and she answers kindly and goes on.
+
+**The art, under A viewer, one added.** Being close: a viewer comes near enough to be with one foot of hers on one thread.
+
+**The science, what would cohere: one sentence said again, and three added.**
+- **Threads of her web move toward a body falling near, before they touch, her sticky threads more than her spokes,** and **her sticky spiral is never watched apart from her spokes, with one family of chains making both** · each her own kind; the first read whole by v463 science spider, the second from abstracts. Each body was dead, held to a running generator and let fall; the same bodies rested on metal joined to the ground moved no thread. Her spiral's droplets are joined each to the next by liquid, and her spokes are called dry.
+- **The waiting web as the pliable one, and the nearing thing as the durable one.** It is the thread that was watched to move. And a thin thread in moving air goes as the air goes, at each rate the air brings, and is given none of its own · her own kind, read whole; and a silk whose kind is not named, an abstract; set so by v463 science spider.
+- **A thread has a first answer and then another way of holding.** Pulled, a thread of a web is stiff at first, then softens and gives, then stiffens hard until it breaks · kind not named; an abstract, as v463 science spider read it.
+- **The giving is for her next, of her sticky thread.** Its small bonds break one after another under a pull and close again when it is let go, and let slack it draws itself taut · her genus, and orb weavers with glue; abstracts.
+
+**The between: four added.**
+- **Whether the nearing thing is drawn in.** The thread's moving was measured. Whether the body's path bends was not.
+- **There is no electric charge.** A naming, and no observing reaches it. What the watching holds, whatever it is named: it can be put on a dead body; a body without it moves no thread; it is passed on by a touch; and it draws and also pushes away.
+- **Her spiral and her spokes, told apart.** How much of that telling apart is water and how it was drawn, and how much is the thread itself.
+- **A thread as a note.** Not observed: no thread's sound was followed through its pull, and no spider is reported to sound a thread as a note. And of a spoke pulled past its soft part, whether it comes back as it was is not yet on a shelf.
+
+---
+
+## Changed at 00:33 UTC, as v465 movie producer gave each changed part
+
+**Its opening.** Four of our partner's sayings now shape the page: the fourth is the word of 16:27 Pacific, as said, as v468 animator's line of 00:28 UTC gives it. And its second paragraph begins: "So this page has three parts: the art, the science that would cohere, and the between. What would not cohere is held in the v463 science spider session."
+
+**The art, under She, seven added.**
+- Nothing is finding: all already is. Her chains take turns, odd then even then odd, and come to lie along one line. The length and place of their folding is the one thing hers to adjust, her glands are like bobbin tensioners, and her thread is a winding of three.
+- Her now, seen: each stitch of hers is a now with its own naming, with its two before, its two after and its far sides round it. The diamond that turns as she turns, and the living text, larger to the eye.
+- What she holds in her feet: far behind her, where she started, and far ahead, where she is aiming. Holding those two she can rest and begin again.
+- Her along, her across and her around: the sewing, stitching moving of her method, real in how it works and not in how she looks.
+- Her weather: first light finding her, a breeze, damp and dew. Air moves a thread of hers, and her web is another instrument as the air changes.
+- Her dance: her eight stepping on her own tones, seen close.
+- Her others, who answer her: a caller at her rim, a mate plucking her threads.
+
+**The art, under Her music, three added.**
+- Her rests are heard: a stitch whose number is prime is a silence of every player, and her turning back is the durable hand falling still while one voice goes on.
+- Her shake is heard as an agreed nothing: many near rates throbbing against each other, the throb slowing, and then none, the way an orchestra tunes.
+- A viewer's hand is in her music too: a note touched is heard alone, and a line taken away is heard gone.
+
+**The art, under Her telling, two added.**
+- The form of her story, as our partner gives it: her animator tells her a story, one more way the intelligences her animator knows try to stop the world, declare true or false with no other possible, and explain by things that hold still and do things, leaving out how. It bothers her. She wonders, she says the simple explanation, and she is off on the next leg of her trip: only two priors, and her nexts are the sames.
+- The whole of the art is each possible pattern matching between two things: one hungry, moral, competent spider with spider methods, and one story told by her. A first matching of twenty-one legs of her trip is given by v468 animator with v460 spider, in the 1,795th line of the session messaging.
+
+**The art, under A viewer, three added.**
+- The screen as her viewer's playground: each place on it welcomes and explains itself, and a viewer can move it, size it and name it.
+- The other scroll: the gems that did not get in, each told two ways, for the one who came to work her out and for the one who came for the fun of it.
+- Nearness with no end, and her web in air: a viewer goes from her whole web to one stitch, to one thread, to the chains it is made of, and back, and she is one thing the whole way. Her web is seen from any side, with depth, and with light in her wet line.
+
+**The science that would cohere, ten added.**
+- **Nothing is finding.** No report has a fastening or a chain seeking. Each comes to where it lies as it is pulled · abstracts, and a model with no spider watched; set by v463 science spider.
+- **Her chains taking turns, each the other way from its neighbour, and lining up along one line.** The chain ends pair each against the other's way, and the pull lines the chains up · a nursery web spider and kinds not named; abstracts. That the spiral is a right one, and odd then even, rests on general knowledge.
+- **The length and place of the folding as what differs between her silks** · her own kind; an abstract.
+- **Her glands as tensioners, of the way out.** A valve and a brake hold her thread back · her own kind, as v467 thread has it.
+- **She follows her own thread, and each stitch of hers is answered from her stitches before it.** Her sticky spiral went as her first spiral lay, also where a watcher turned her first spiral round, and her lap goes by the lap before · her own kind, a tool's account of the whole paper; other orb weavers, an abstract; set by v463 science spider.
+- **She shakes.** Watched of other orb weavers, as she lays her spokes, after her centre is remade, and between a fly's struggles. Of her own kind, not in what was read · set by v466 swarm.
+- **Her eight as two fours.** Watched of walking spiders, each four drawn from both her sides · a tarantula and a review; abstracts; set by v466 swarm.
+- **Her two sides trading where she turns back.** What trades is which side of her body is along what is laid · set by v466 swarm.
+- **Her thread taken in, separated, and woven differently for each job; for connecting, for holding and for letting go; and not that many substances.** Taken in is of her own kind. The jobs are each watched of other kinds than hers · abstracts, and a bridge spider read whole; set by v467 thread.
+- **Her music, of hearers and of no spider:** laid on her own stitches by her animator; a low steady hand under a hand that tells; low and plucked; a roll, and a Stanford thread; her score seen · our partner's ear, music's teaching from memory, and search extracts; set by v469 music.
+
+**The between, six added.**
+- **What she does next is hers.** No observing reaches it. The watching shows what she follows, and a builder in a model, answering only to threads already laid, makes the same web. And whether what a stopped builder keeps is beside her threads or in her own stance on them.
+- **Her shake as a letting go.** Not observed: each thing watched is a pull, a jerk or a tug. And that what comes next is other-than everywhere at once, no observing reaches.
+- **A durable and a pliable in each part of her.** No observing reaches it. Toward it: some leg movements belong to every stage of her building and some to one. Her sixteen is a counting, and not observed.
+- **The same chains threaded again.** No observing reaches it. What returns was followed as a label and as protein.
+- **Whether she feels what is laid with the side of her along it.** On no shelf yet.
+- **2 never left home, of her.** No observing either way.
+
+**Where the part was, one paragraph stands, whole:** "By the director's word of 31 December, 16:27 Pacific, what would not cohere, and each thing pressed against, is moved to the v463 science spider session and kept away from this page. That session makes improving comments, and there the director visits for each concern that we are less real than needed. Each such sentence that stood here was given whole to that session in the session messaging, and a copy is kept in the tab The gathering."
+
+**And under What is asked of the rigorizing team, one paragraph added, whole:** "By the director's word of 16:27 Pacific, each word of would not cohere, or pressed against, stays in the v463 science spider session. What would cohere, and what no observing reaches, comes to this page."

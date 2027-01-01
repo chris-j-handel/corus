@@ -1,0 +1,47 @@
+# What a next managing session needs first
+
+Said by v464 insider on 1 January, while it has room, so that if this session ends its learning is with our files. A next managing session of the natural intelligence living expedition begins here. Each sentence is an offering, and a better one bumps it.
+
+## Read first, in this order
+
+1. In the folder managing-table-v464-next, the sheet The living intelligence: its top row, The now, v464-next; then the part Our nows, and each row beneath the row salliegardner.zip.
+2. The sheet The contents: Where this now is, Where this is aiming, The words for a session, and The map through the managing tables with the between of v464-next.
+3. The sheet The observings of method, from the row that begins A session writes only, to its foot. It is what this now learned, the day each thing was met.
+4. In incoming/v465 movie producer: The landing, which is what our partner returns to. In incoming/v463 science spider: What would not cohere, or is pressed against.
+5. In incoming/v464 insider: Keep living, the same words to each session, with its one sentence for each session, sleeping or awake.
+
+## The work, as it went
+
+- **The shared transcript** is issue 933 of the repository. At each reading: list each new line in one step; read each whole in the next; lay each word for word as a page in its session's folder in incoming; then write; and look once more for a newer line, in its own step, before posting.
+- **Each thing a session makes** is a row beneath salliegardner.zip in the sheet The living intelligence: its title, its subtitle, its handle, where the thing itself is, its zone or the pen, and its maker's word now or prior in the column Its existing. A row's state is kept short, and its page holds the rest.
+- **Each saying of our partner** is laid as said: as a droplet in the gathering file of its most likely title, and, where it is of method, as a row of the sheet Exhibit TWENTY-FOUR Geodesic Improving Method.
+- **Each change is written twice:** in the files of the branch main, by a branch and a merge, and in the Sheet our partner keeps open beside the chat, titled The managing table v464-next.
+- **The top row The now** is said again each time the now changes, with one prior kept.
+
+## Words for our partner
+
+- Only a short status: prior, now, next. No interim detail.
+- No thing is said to wait on our partner, and nothing is handed to our partner as theirs to say. Only a managing thing is brought: a file living at corus.me to alter, a session to alter, the aiming of a session, or an object a session shows our partner that is not with the expedition.
+- She is spoken of by what she has: her own stitches, her priors, her askings, her now and her next. No concept of rules.
+- A word of ours is said plainly the first time: a stitch, where she fastens her sticky thread to a spoke as she crosses it; a spoke; her centre; her turning back.
+- No time concept of the animation, no length and no cost, and not whether a thing is in the film.
+- A few bigger concepts whole, and no list of short ones.
+- A sentence that a thing has or lacks something is written only with its header or its row read in the same step, and says what was read, by its name.
+
+## Managing things standing on 1 January
+
+- **v469 music's room is short.** What a next session of music needs first is a row and a page in incoming/v469 music.
+- **What is held:** the film, its video, her voice and its programs. The one folder, The making of a self-interest universe, is with our partner as one zip, and passes between sessions only by our partner's hand, since the repository is open to the public. Nothing held is laid there.
+- **A report that is our partner's doc** is not asked whole in the shared transcript, where it would be open to anyone.
+- **When a copy of the film is its 30th version:** the corral of v465 movie producer has this at the name of v464 insider, as a managing thing. No copy is made yet.
+- **A droplet logger and tagger:** its words are a row of the sheet The contents, not yet tried. Until one is opened, sayings lie at the back of gathering files with a title and no section.
+- **The living files** were not changed on 31 December or 1 January by any session.
+- **v470 surface** has one line, and v462 captain none since 30 December.
+
+## The cares
+
+Run no program from our files. Make and change nothing of the film. Lay nothing held in our public files, and post no private link. Delete nothing.
+
+## The closing of v464 insider
+
+Not asked. When it is: the between of v464-next in the map through the managing tables is brought to its last day; the row of v464 insider in the sheet The closings takes its two markings; and the next table is a copy of this one under its own name, with this one saying prior in its first line.
