@@ -430,10 +430,10 @@ Gathering-Value · Me
 
 - **A saying as said** · "she is not-possibly conscious. this is our all or none at all that we must defend every possible claim of this by doing the inversions of them all" · most likely: Me
 
-- **A saying as said** · "origin is she is already an adult living spider at the moment of then now this animation of me living. she is bi-folding this universe herself and she is only sharing this 5 min 34 second now and continuing her me next living" · most likely: Me
+- **A saying as said** · "origin is she is already an adult living spider at the moment of then now this animation of me living. she is bi-folding this universe herself and she is only sharing this 5 min 34 second now and continuing her me next living" · most likely: Me, at 3.1 A me, a self's universal set, uniquenessing, faint · tag: Her origin, already an adult living spider, of Aiming a self-interest universe · the section by two inside readers reading apart, by the headings, 1 January · prior: its title with no section
 
-- **A saying as said** · "she needs to begin -2 -1 0 1 2 3" · most likely: Me
+- **A saying as said** · "she needs to begin -2 -1 0 1 2 3" · most likely: Me · no section of this title welcomes it, by two inside readers reading apart, by the headings, 1 January · tag: Her beginning -2 -1 0 1 2 3, of Aiming a self-interest universe
 
 - **A saying as said** · "she is arriving in all-parity odd even and orign of that is outside our universe of interest. we are going to need her to explain this prior to consciousness explaining being possibly existing" · most likely: Me
 
-- **A saying as said** · "this is not a denial. this is the only possible method of a universe existing. this is universal acceptance after the proving as only possible method and observing living and existing." · most likely: Me
+- **A saying as said** · "this is not a denial. this is the only possible method of a universe existing. this is universal acceptance after the proving as only possible method and observing living and existing." · most likely: Me, at 1.2 Negation within all that is existing, faint · tag: The only possible method of a universe existing, of Me · the section by two inside readers reading apart, by the headings, 1 January · prior: its title with no section
