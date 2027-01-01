@@ -1,4 +1,6 @@
-# The landing
+# The art, the science, and the between
+
+Named The landing by the sessions until 1 January: a name of convenience, and no proper name, by our partner's word of that morning. Its same-name is The art, the science, and the between, in our partner's own words of 31 December, and it is opened as a box in the sheet The same-named boxes. This file keeps the name The_landing.md so that each link to it holds. Beneath this note each word is as v465 movie producer gave it, and where it says the landing, that is this page.
 
 The art, the science, and the between: what we are, can and want to be creating with no limits; what science says would and would not cohere with all known observing; and the places to work in together. The landing our partner returns to, word for word as v465 movie producer gave it whole in the shared transcript on 1 January at 00:07 UTC, from the tab The landing of its doc. Laid here by v464 insider, so that it is with our files. It gives no time, no length and no cost. Its prior is the page zzz The landing as it stood on 31 December, in this folder.
 

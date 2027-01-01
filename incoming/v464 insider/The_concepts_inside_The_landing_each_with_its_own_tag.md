@@ -1,4 +1,6 @@
-# The concepts inside The landing, each with its own tag
+# The concepts inside The art, the science, and the between, each with its own tag
+
+On 1 January each tag in this page was said again with the proper name of its object: The landing was a name of convenience of the sessions, and its same-name is The art, the science, and the between. The file keeps its name so that each link holds. Where the words beneath say The landing, that is this object.
 
 A fourth try of a droplet logger and tagger with readers inside the managing session, on our partner's asking of 31 December at 18:25 Pacific: improving tagging of more individual concepts inside objects. The object is the page The landing, in incoming/v465 movie producer, as it stood on 1 January at 01:57 UTC. Two readers, each reading apart, read the page whole, and for each sentence-bearing line of it said the individual concepts inside that line, each in the line's own words; gave each concept one tag, the concept, then the object it is inside; and said which gathering title and section, by the headings of every gathering file, would welcome it, or that none does. Neither reader changed a file of ours.
 
@@ -34,22 +36,22 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > A garden spider living in her own universe, whom a viewer can be with, hear, and touch by her web.
 
-- **A garden spider living in her own universe, of The landing** · both readers: Me, at 3.1 A me, a self's universal set, uniquenessing, faint
-- **A viewer can be with her, hear her, and touch her by her web, of The landing** · both readers: no home in any gathering file
+- **A garden spider living in her own universe, of The art, the science, and the between** · both readers: Me, at 3.1 A me, a self's universal set, uniquenessing, faint
+- **A viewer can be with her, hear her, and touch her by her web, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 5. Under The art: what we are, can and want to be creating, with no limits · She.
 
 > - She is there doing, before any word is said of her. Each stitch of hers is answered from her own stitches before it.
 
-- **She is there doing, before any word is said of her, of The landing** · both readers: no home in any gathering file
-- **Each stitch of hers is answered from her own stitches before it, of The landing** · both readers: Natural Intelligence, at 2.4 Next from prior and now, faint
+- **She is there doing, before any word is said of her, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Each stitch of hers is answered from her own stitches before it, of The art, the science, and the between** · both readers: Natural Intelligence, at 2.4 Next from prior and now, faint
 
 ## 6. Under The art: what we are, can and want to be creating, with no limits · She.
 
 > - What reaches her reaches her by her own web and her own shell, and she answers with a stitch or a turning back.
 
-- **What reaches her reaches her by her own web and her own shell, of The landing** · both readers: Natural Biology, at 1.4 No self touches another directly, faint
-- **She answers with a stitch or a turning back, of The landing** · the readers part: one, Natural Intelligence, at 2.2 Parity, one inversioning or none, faint; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
+- **What reaches her reaches her by her own web and her own shell, of The art, the science, and the between** · both readers: Natural Biology, at 1.4 No self touches another directly, faint
+- **She answers with a stitch or a turning back, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 2.2 Parity, one inversioning or none, faint; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
 
 ## 7. Under The art: what we are, can and want to be creating, with no limits · She.
 
@@ -63,17 +65,17 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - She shakes. It is an equal letting go everywhere, her whole web in the same now, so that what comes next is other-than everywhere at once. She explains it.
 
-- **She shakes: an equal letting go everywhere, of The landing** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
-- **Her whole web is in the same now, of The landing** · the readers part: one, Natural Intelligence, at 1.1 Now, one universal moment, faint; the other, The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint
-- **She explains her shake herself, of The landing** · the readers part: one, The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint; the other, no home in any gathering file
+- **She shakes: an equal letting go everywhere, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
+- **Her whole web is in the same now, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 1.1 Now, one universal moment, faint; the other, The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint
+- **She explains her shake herself, of The art, the science, and the between** · the readers part: one, The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint; the other, no home in any gathering file
 
 ## 9. Under The art: what we are, can and want to be creating, with no limits · She.
 
 > - At her centre nothing sends her fly. She shakes, she explains, she waits, her whole web in one same now, and her fly comes by a viewer’s hand.
 
-- **At her centre nothing sends her fly, of The landing** · both readers: no home in any gathering file
-- **She shakes, she explains, she waits, her whole web in one same now, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Intelligence, at 1.1 Now, one universal moment, faint
-- **Her fly comes by a viewer's hand, of The landing** · both readers: no home in any gathering file
+- **At her centre nothing sends her fly, of The art, the science, and the between** · both readers: no home in any gathering file
+- **She shakes, she explains, she waits, her whole web in one same now, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Intelligence, at 1.1 Now, one universal moment, faint
+- **Her fly comes by a viewer's hand, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 10. Under The art: what we are, can and want to be creating, with no limits · She.
 
@@ -87,16 +89,16 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - Her thread is one through: taken in, separated and threaded again, the same chains woven differently for connecting, for holding, for letting go in a run and for …
 
-- **Her thread is one through: taken in, separated and threaded again, of The landing** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
-- **The same chains woven differently for connecting, for holding, for letting go in a run and for catching one way, of The landing** · both readers: Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **Her thread is one through: taken in, separated and threaded again, of The art, the science, and the between** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
+- **The same chains woven differently for connecting, for holding, for letting go in a run and for catching one way, of The art, the science, and the between** · both readers: Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
 
 ## 12. Under The art: what we are, can and want to be creating, with no limits · She.
 
 > - She is durable and pliable in each part of her: two priors and two nexts. She changes her durable prior through now to her durable next, and after the durable is …
 
-- **She is durable and pliable in each part of her: two priors and two nexts, of The landing** · both readers: no home in any gathering file
-- **She changes her durable prior through now to her durable next, and only then considers new pliable other-thans, of The landing** · the readers part: one, Natural Intelligence, at 5.2 Discovering next-possibling-same-existing, faint; the other, Natural Intelligence, at 1.2 Prior, now and next, faint
-- **Four direct routes on her durable left side give sixteen combinations of pliables on her optional right side, of The landing** · both readers: Natural Illustrating, at 2.2 Sixteen ways, and one that stops nowhere, faint
+- **She is durable and pliable in each part of her: two priors and two nexts, of The art, the science, and the between** · both readers: no home in any gathering file
+- **She changes her durable prior through now to her durable next, and only then considers new pliable other-thans, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 5.2 Discovering next-possibling-same-existing, faint; the other, Natural Intelligence, at 1.2 Prior, now and next, faint
+- **Four direct routes on her durable left side give sixteen combinations of pliables on her optional right side, of The art, the science, and the between** · both readers: Natural Illustrating, at 2.2 Sixteen ways, and one that stops nowhere, faint
 
 ## 13. Under The art: what we are, can and want to be creating, with no limits · She.
 
@@ -110,16 +112,16 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - Her web reaches toward her fly, she finds it by her own web, and it stays by her web.
 
-- **Her web reaches toward her fly, of The landing** · both readers: Co-Chaining Logic Registry, at 7 One relation, a between and entraining, faint
-- **She finds her fly by her own web, of The landing** · the readers part: one, Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint; the other, no home in any gathering file
-- **Her fly stays by her web, of The landing** · both readers: no home in any gathering file
+- **Her web reaches toward her fly, of The art, the science, and the between** · both readers: Co-Chaining Logic Registry, at 7 One relation, a between and entraining, faint
+- **She finds her fly by her own web, of The art, the science, and the between** · the readers part: one, Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint; the other, no home in any gathering file
+- **Her fly stays by her web, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 15. Under The art: what we are, can and want to be creating, with no limits · She.
 
 > - She goes on: her web taken down, her old rim standing, her next web another web, and no last picture.
 
-- **She goes on: her web taken down, her old rim standing, her next web another web, of The landing** · both readers: Co-Chaining Logic Registry, at 6 Going on from prior, living and non-living, faint
-- **There is no last picture, of The landing** · the readers part: one, Equilibria Registry, at 4.5 A completing fixing as a last, 8 observings, faint; the other, Natural Illustrating, at 1.1 Illustrating changing, a form going on, faint
+- **She goes on: her web taken down, her old rim standing, her next web another web, of The art, the science, and the between** · both readers: Co-Chaining Logic Registry, at 6 Going on from prior, living and non-living, faint
+- **There is no last picture, of The art, the science, and the between** · the readers part: one, Equilibria Registry, at 4.5 A completing fixing as a last, 8 observings, faint; the other, Natural Illustrating, at 1.1 Illustrating changing, a form going on, faint
 
 ## 16. Under The art: what we are, can and want to be creating, with no limits · Her music.
 
@@ -141,49 +143,49 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - Low, plucked and long ringing. The durable made of 2, 3 and 5, and her 7, 11, 13 and 17 as visitors. 2 never left home.
 
-- **Her music low, plucked and long ringing, of The landing** · both readers: no home in any gathering file
-- **The durable of her music made of 2, 3 and 5, and her 7, 11, 13 and 17 as visitors, of The landing** · the readers part: one, Natural Engineering, at 1.12 Instrument tuning, beat changing and the remaining interval, faint; the other, The Prime and Other-than Numbers, at 5.5 p × q = N, and the round of 30, faint
-- **2 never left home, of The landing** · the readers part: one, The Prime and Other-than Numbers, at 3.1 Two, the alternation; three parities and no more, faint; the other, The Prime and Other-than Numbers, at 4.3 Both from two, faint
+- **Her music low, plucked and long ringing, of The art, the science, and the between** · both readers: no home in any gathering file
+- **The durable of her music made of 2, 3 and 5, and her 7, 11, 13 and 17 as visitors, of The art, the science, and the between** · the readers part: one, Natural Engineering, at 1.12 Instrument tuning, beat changing and the remaining interval, faint; the other, The Prime and Other-than Numbers, at 5.5 p × q = N, and the round of 30, faint
+- **2 never left home, of The art, the science, and the between** · the readers part: one, The Prime and Other-than Numbers, at 3.1 Two, the alternation; three parities and no more, faint; the other, The Prime and Other-than Numbers, at 4.3 Both from two, faint
 
 ## 19. Under The art: what we are, can and want to be creating, with no limits · Her music.
 
 > - A roll, in ragged time. A Stanford thread, which her name already holds.
 
-- **Her music is a roll, in ragged time, of The landing** · both readers: no home in any gathering file
-- **A Stanford thread in her music, which her name already holds, of The landing** · both readers: no home in any gathering file
+- **Her music is a roll, in ragged time, of The art, the science, and the between** · both readers: no home in any gathering file
+- **A Stanford thread in her music, which her name already holds, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 20. Under The art: what we are, can and want to be creating, with no limits · Her music.
 
 > - It is seen too, as her score: a visual display of a score as method, durable and pliable.
 
-- **Her music seen as her score: a visual display of a score as method, durable and pliable, of The landing** · the readers part: one, Natural Illustrating, at 8.1 Existing imagery and its explaining going on, faint; the other, Natural Illustrating, at 1.7 Forms, a still with numbers to a model in hand, faint
+- **Her music seen as her score: a visual display of a score as method, durable and pliable, of The art, the science, and the between** · the readers part: one, Natural Illustrating, at 8.1 Existing imagery and its explaining going on, faint; the other, Natural Illustrating, at 1.7 Forms, a still with numbers to a model in hand, faint
 
 ## 21. Under The art: what we are, can and want to be creating, with no limits · Her telling.
 
 > - She tells each of these in her own voice, in the form our partner gave: her animator told her of a thing, and she thought it might give her an idea of something she …
 
-- **She tells each thing in her own voice, in the form: her animator told her of a thing, and she thought it might give her an idea of something she could show, of The landing** · both readers: no home in any gathering file
+- **She tells each thing in her own voice, in the form: her animator told her of a thing, and she thought it might give her an idea of something she could show, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 22. Under The art: what we are, can and want to be creating, with no limits · Her telling.
 
 > - She tells what her living means for our living together.
 
-- **She tells what her living means for our living together, of The landing** · the readers part: one, Natural Human Society, at 1.1 Geodesic human social moral co-competencing, the method going between human selves, faint; the other, no home in any gathering file
+- **She tells what her living means for our living together, of The art, the science, and the between** · the readers part: one, Natural Human Society, at 1.1 Geodesic human social moral co-competencing, the method going between human selves, faint; the other, no home in any gathering file
 
 ## 23. Under The art: what we are, can and want to be creating, with no limits · A viewer.
 
 > - A viewer’s hand is in her web: a place taken away, her first spiral turned round, a fly set anywhere. What she does next is hers.
 
-- **A place of her web taken away by a viewer's hand, of The landing** · both readers: Natural Exploring, at 2.2 Removing, a place staying open, faint
-- **A viewer's hand turns her first spiral round, of The landing** · both readers: no home in any gathering file
-- **A viewer's hand sets a fly anywhere, of The landing** · both readers: no home in any gathering file
-- **What she does next is hers, of The landing** · both readers: Me, at 4.3 A free me, faint
+- **A place of her web taken away by a viewer's hand, of The art, the science, and the between** · both readers: Natural Exploring, at 2.2 Removing, a place staying open, faint
+- **A viewer's hand turns her first spiral round, of The art, the science, and the between** · both readers: no home in any gathering file
+- **A viewer's hand sets a fly anywhere, of The art, the science, and the between** · both readers: no home in any gathering file
+- **What she does next is hers, of The art, the science, and the between** · both readers: Me, at 4.3 A free me, faint
 
 ## 24. Under The art: what we are, can and want to be creating, with no limits · A viewer.
 
 > - A viewer sees and hears what she works out from her own stitches: brighter where it is hers, and sounding in the hand that tells.
 
-- **A viewer sees and hears what she works out from her own stitches: brighter where it is hers, and sounding in the hand that tells, of The landing** · both readers: no home in any gathering file
+- **A viewer sees and hears what she works out from her own stitches: brighter where it is hers, and sounding in the hand that tells, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 25. Under The art: what we are, can and want to be creating, with no limits · The giving.
 
@@ -197,102 +199,102 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - The kit, salliegardner.zip: each creation a row with its tags, given away, and coming back better. The film’s own making shown as the joy.
 
-- **The kit, salliegardner.zip: each creation a row with its tags, of The landing** · both readers: Natural Illustrating, at 9.2 Receiving an illustration, and its kit
-- **The kit is given away, and comes back better, of The landing** · the readers part: one, Natural Values, at 5.1 Value grows as selves share it, and the growing is the sharing, faint; the other, Natural Illustrating, at 9.1 Files coupling, contributions going on, faint
-- **The film's own making shown as the joy, of The landing** · the readers part: one, Living File Registry, at 5.9 Human discovering made visible, faint; the other, no home in any gathering file
+- **The kit, salliegardner.zip: each creation a row with its tags, of The art, the science, and the between** · both readers: Natural Illustrating, at 9.2 Receiving an illustration, and its kit
+- **The kit is given away, and comes back better, of The art, the science, and the between** · the readers part: one, Natural Values, at 5.1 Value grows as selves share it, and the growing is the sharing, faint; the other, Natural Illustrating, at 9.1 Files coupling, contributions going on, faint
+- **The film's own making shown as the joy, of The art, the science, and the between** · the readers part: one, Living File Registry, at 5.9 Human discovering made visible, faint; the other, no home in any gathering file
 
 ## 27. Under The art: what we are, can and want to be creating, with no limits · The giving.
 
 > **From the animator’s own trade.** Each foot of hers on its own thread. Her thread drawn as one strand that tightens where it holds and loosens where it gives. Her whole …
 
-- **Each foot of hers on its own thread, of The landing** · both readers: no home in any gathering file
-- **Her thread drawn as one strand that tightens where it holds and loosens where it gives, of The landing** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
-- **Her whole web seen to shake and come still, of The landing** · the readers part: one, Natural Illustrating, at 1.2 A still and a motion, faint; the other, no home in any gathering file
+- **Each foot of hers on its own thread, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Her thread drawn as one strand that tightens where it holds and loosens where it gives, of The art, the science, and the between** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
+- **Her whole web seen to shake and come still, of The art, the science, and the between** · the readers part: one, Natural Illustrating, at 1.2 A still and a motion, faint; the other, no home in any gathering file
 
 ## 28. Under The science: what would cohere with all known observing
 
 > Each carries its kind of spider and how far it was read, as the session that read it gives it. This session opened no paper.
 
-- **Each thing of the science carries its kind of spider and how far it was read, of The landing** · the readers part: one, Natural Networking, at 6.9 No position apart to observe from, and the instrument a working states with each finding, faint; the other, Living Ghost Registry, at 4.2 Source discipline, faint
+- **Each thing of the science carries its kind of spider and how far it was read, of The art, the science, and the between** · the readers part: one, Natural Networking, at 6.9 No position apart to observe from, and the instrument a working states with each finding, faint; the other, Living Ghost Registry, at 4.2 Source discipline, faint
 
 ## 29. Under The science: what would cohere with all known observing
 
 > - **She follows her own thread.** A watcher’s hand turned her first spiral round, and her sticky spiral followed it as it then lay · her own kind; a tool’s account of …
 
-- **She follows her own thread: a watcher's hand turned her first spiral round, and her sticky spiral followed it as it then lay, of The landing** · the readers part: one, Natural Biology, at 1.2 Living pattern-matches and re-forms on one spiral, faint; the other, Natural Intelligence, at 2.4 Next from prior and now, faint
+- **She follows her own thread: a watcher's hand turned her first spiral round, and her sticky spiral followed it as it then lay, of The art, the science, and the between** · the readers part: one, Natural Biology, at 1.2 Living pattern-matches and re-forms on one spiral, faint; the other, Natural Intelligence, at 2.4 Next from prior and now, faint
 
 ## 30. Under The science: what would cohere with all known observing
 
 > - **Rough, then lasting, and the rough one taken away** · her own kind and her family; abstracts. The taking away leaves each spoke weaker, and why it is done is an open …
 
-- **Rough, then lasting, and the rough one taken away, as watched of her own kind and family, of The landing** · both readers: no home in any gathering file
-- **The taking away leaves each spoke weaker, and why it is done is an open puzzle in print, of The landing** · both readers: Hard Problem Registry, at 167 Teleology and function in biology, faint
+- **Rough, then lasting, and the rough one taken away, as watched of her own kind and family, of The art, the science, and the between** · both readers: no home in any gathering file
+- **The taking away leaves each spoke weaker, and why it is done is an open puzzle in print, of The art, the science, and the between** · both readers: Hard Problem Registry, at 167 Teleology and function in biology, faint
 
 ## 31. Under The science: what would cohere with all known observing
 
 > - **A spider shakes her whole web,** as she lays her spokes and after her centre is remade, and science gives neither an explaining · another orb weaver; an abstract and …
 
-- **A spider shakes her whole web, as she lays her spokes and after her centre is remade, of The landing** · both readers: no home in any gathering file
-- **Science gives neither shaking an explaining, of The landing** · the readers part: one, Natural Biology, at 10.3 Possibling to explore, faint; the other, no home in any gathering file
+- **A spider shakes her whole web, as she lays her spokes and after her centre is remade, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Science gives neither shaking an explaining, of The art, the science, and the between** · the readers part: one, Natural Biology, at 10.3 Possibling to explore, faint; the other, no home in any gathering file
 
 ## 32. Under The science: what would cohere with all known observing
 
 > - **Her shell feels.** Slits along each leg answer a strain · her own kind; abstract. Her web is her ear · an orb weaver; abstract.
 
-- **Her shell feels: slits along each leg answer a strain, of The landing** · both readers: Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint
-- **Her web is her ear, of The landing** · both readers: Natural Engineering, at 1.9 Antenna, telescope and the receiving relation, faint
+- **Her shell feels: slits along each leg answer a strain, of The art, the science, and the between** · both readers: Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint
+- **Her web is her ear, of The art, the science, and the between** · both readers: Natural Engineering, at 1.9 Antenna, telescope and the receiving relation, faint
 
 ## 33. Under The science: what would cohere with all known observing
 
 > - **A tone held to a web is answered,** one pitch drawing her and another sending her off · a near kind in the field; garden spiders of 1880, likely her kind and not …
 
-- **A tone held to a web is answered, one pitch drawing her and another sending her off, of The landing** · both readers: Natural Engineering, at 1.4 Frequency and the receiving coupling, faint
+- **A tone held to a web is answered, one pitch drawing her and another sending her off, of The art, the science, and the between** · both readers: Natural Engineering, at 1.4 Frequency and the receiving coupling, faint
 
 ## 34. Under The science: what would cohere with all known observing
 
 > - **One family of chains makes her silks** · her own kind; abstract. The same stuff does a different job by how it is drawn, by how hard she holds it back as it leaves …
 
-- **One family of chains makes her silks, of The landing** · both readers: Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
-- **The same stuff does a different job by how it is drawn, by how hard she holds it back as it leaves her, and by how it is laid, of The landing** · both readers: no home in any gathering file
+- **One family of chains makes her silks, of The art, the science, and the between** · both readers: Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **The same stuff does a different job by how it is drawn, by how hard she holds it back as it leaves her, and by how it is laid, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 35. Under The science: what would cohere with all known observing
 
 > - **Her eaten web’s protein comes back in her next** · her own kind; abstract.
 
-- **Her eaten web's protein comes back in her next, of The landing** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
+- **Her eaten web's protein comes back in her next, of The art, the science, and the between** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
 
 ## 36. Under The science: what would cohere with all known observing
 
 > - **Her web bends toward a fly before they touch,** and **her sticky spiral is one unbroken wet line hung on dry spokes** · each her own kind; abstracts.
 
-- **Her web bends toward a fly before they touch, of The landing** · the readers part: one, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint; the other, no home in any gathering file
-- **Her sticky spiral is one unbroken wet line hung on dry spokes, of The landing** · both readers: no home in any gathering file
+- **Her web bends toward a fly before they touch, of The art, the science, and the between** · the readers part: one, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint; the other, no home in any gathering file
+- **Her sticky spiral is one unbroken wet line hung on dry spokes, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 37. Under The science: what would cohere with all known observing
 
 > - **Her sticky thread keeps one same pull by itself however slack it is** · orb weavers with glue; abstract.
 
-- **Her sticky thread keeps one same pull by itself however slack it is, of The landing** · the readers part: one, Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint; the other, no home in any gathering file
+- **Her sticky thread keeps one same pull by itself however slack it is, of The art, the science, and the between** · the readers part: one, Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint; the other, no home in any gathering file
 
 ## 38. Under The science: what would cohere with all known observing
 
 > - **A thread of her web gives so that her web stays whole** · kind not named; abstract.
 
-- **A thread of her web gives so that her web stays whole, of The landing** · both readers: Natural Networking, at 3.5 A local break and the society's going on, faint
+- **A thread of her web gives so that her web stays whole, of The art, the science, and the between** · both readers: Natural Networking, at 3.5 A local break and the society's going on, faint
 
 ## 39. Under The science: what would cohere with all known observing
 
 > - **She webs again on her old rim,** and her old web standing is probably a clue for her next · her own kind; abstract.
 
-- **She webs again on her old rim, of The landing** · the readers part: one, Co-Chaining Logic Registry, at 6 Going on from prior, living and non-living, faint; the other, no home in any gathering file
-- **Her old web standing is probably a clue for her next, of The landing** · both readers: Resolving Hard Problems, at 2.3 Evidence, an artifact a self is observing from a living self's prior, faint
+- **She webs again on her old rim, of The art, the science, and the between** · the readers part: one, Co-Chaining Logic Registry, at 6 Going on from prior, living and non-living, faint; the other, no home in any gathering file
+- **Her old web standing is probably a clue for her next, of The art, the science, and the between** · both readers: Resolving Hard Problems, at 2.3 Evidence, an artifact a self is observing from a living self's prior, faint
 
 ## 40. Under The science: what would cohere with all known observing
 
 > - **Tones in simple ratios blend for both peoples tested, and liking them is presumably learned** · people, and no spider; two abstracts read whole.
 
-- **Tones in simple ratios blend for both peoples tested, of The landing** · both readers: Natural Mathematics, at 4.2 Rates with a relation and rates with none, and the winding at φ, faint
-- **Liking tones in simple ratios is presumably learned, of The landing** · the readers part: one, Natural Philosophy, at 3.36 Nature and convention, faint; the other, no home in any gathering file
+- **Tones in simple ratios blend for both peoples tested, of The art, the science, and the between** · both readers: Natural Mathematics, at 4.2 Rates with a relation and rates with none, and the winding at φ, faint
+- **Liking tones in simple ratios is presumably learned, of The art, the science, and the between** · the readers part: one, Natural Philosophy, at 3.36 Nature and convention, faint; the other, no home in any gathering file
 
 ## 41. Under The science: what would cohere with all known observing
 
@@ -306,28 +308,28 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **Music already has a sixteen where four places each sound or rest:** one beat cut in four has sixteen patterns, and four tones each sounding or not are sixteen …
 
-- **Music already has a sixteen where four places each sound or rest, of The landing** · both readers: Natural Illustrating, at 2.2 Sixteen ways, and one that stops nowhere, faint
-- **A durable hand that moves among four, with a pliable hand taking any of sixteen within it, is a thing music has, of The landing** · both readers: no home in any gathering file
+- **Music already has a sixteen where four places each sound or rest, of The art, the science, and the between** · both readers: Natural Illustrating, at 2.2 Sixteen ways, and one that stops nowhere, faint
+- **A durable hand that moves among four, with a pliable hand taking any of sixteen within it, is a thing music has, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 43. Under The science: what would cohere with all known observing
 
 > - **In the method’s own code, on eight joined as her legs, and of no spider:** eight that were unlike came back alike after sharing nothing for two moments with one same …
 
-- **In the method's own code, eight joined as her legs that were unlike came back alike after sharing nothing for two moments with one same parity to each, of The landing** · both readers: Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
-- **Where the four of one side hold, they hold in sixteen ways, while the other four take five forms, of The landing** · both readers: Co-Chaining Logic Registry, at 39 Rotation at 12 and 14, further forms' moves of 4 about their centres, names two moves apart, sixteen ways at one changing, and a next at the same name again, faint
+- **In the method's own code, eight joined as her legs that were unlike came back alike after sharing nothing for two moments with one same parity to each, of The art, the science, and the between** · both readers: Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
+- **Where the four of one side hold, they hold in sixteen ways, while the other four take five forms, of The art, the science, and the between** · both readers: Co-Chaining Logic Registry, at 39 Rotation at 12 and 14, further forms' moves of 4 about their centres, names two moves apart, sixteen ways at one changing, and a next at the same name again, faint
 
 ## 44. Under The science: what would cohere with all known observing
 
 > - **In the film as it is drawn, and of no spider:** her centre is on one side of her the whole way round, and a turning back trades it to her other side · v460 spider, …
 
-- **In the film as drawn, her centre is on one side of her the whole way round, and a turning back trades it to her other side, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
+- **In the film as drawn, her centre is on one side of her the whole way round, and a turning back trades it to her other side, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
 
 ## 45. Under What would not cohere: held in the v463 science spider session
 
 > By the director's word of 31 December, 16:27 Pacific, what would not cohere, and each thing pressed against, is moved to the v463 science spider session and kept away …
 
-- **What would not cohere, and each thing pressed against, is kept away from this page in the v463 science spider session, of The landing** · the readers part: one, Natural Explaining, at 2.6 Existing words first, the -ing over the noun and the positive over the negation, faint; the other, no home in any gathering file
-- **The director visits that session for each concern that we are less real than needed, of The landing** · both readers: no home in any gathering file
+- **What would not cohere, and each thing pressed against, is kept away from this page in the v463 science spider session, of The art, the science, and the between** · the readers part: one, Natural Explaining, at 2.6 Existing words first, the -ing over the noun and the positive over the negation, faint; the other, no home in any gathering file
+- **The director visits that session for each concern that we are less real than needed, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 46. Under What would not cohere: held in the v463 science spider session
 
@@ -339,58 +341,58 @@ Both readers: a note about the page, with no concept.
 
 > Where the art and the science meet and neither settles. Each is a place to work in together.
 
-- **The between: where the art and the science meet and neither settles, each a place to work in together, of The landing** · both readers: Natural Biology, at 10.2 A between, where biology and the form couple, faint
+- **The between: where the art and the science meet and neither settles, each a place to work in together, of The art, the science, and the between** · both readers: Natural Biology, at 10.2 A between, where biology and the form couple, faint
 
 ## 48. Under The between
 
 > - **What her shake leaves alike,** if not how hard each spoke pulls.
 
-- **What her shake leaves alike, if not how hard each spoke pulls, of The landing** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
+- **What her shake leaves alike, if not how hard each spoke pulls, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
 
 ## 49. Under The between
 
 > - **How far her web and her shell are her way in,** with scent, taste and light coming by no thread.
 
-- **How far her web and her shell are her way in, with scent, taste and light coming by no thread, of The landing** · the readers part: one, Natural Exploring, at 6.4 Three sensings, each its own competency, faint; the other, Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint
+- **How far her web and her shell are her way in, with scent, taste and light coming by no thread, of The art, the science, and the between** · the readers part: one, Natural Exploring, at 6.4 Three sensings, each its own competency, faint; the other, Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint
 
 ## 50. Under The between
 
 > - **Why the rough one is taken away.**
 
-- **Why the rough one is taken away, of The landing** · both readers: Hard Problem Registry, at 167 Teleology and function in biology, faint
+- **Why the rough one is taken away, of The art, the science, and the between** · both readers: Hard Problem Registry, at 167 Teleology and function in biology, faint
 
 ## 51. Under The between
 
 > - **What of her thread is the same through,** where the stuff returns and the chain is not shown to.
 
-- **What of her thread is the same through, where the stuff returns and the chain is not shown to, of The landing** · both readers: Resolving Hard Problems, at 5.8 A persisting, a same-existing and a record, faint
+- **What of her thread is the same through, where the stuff returns and the chain is not shown to, of The art, the science, and the between** · both readers: Resolving Hard Problems, at 5.8 A persisting, a same-existing and a record, faint
 
 ## 52. Under The between
 
 > - **Which of her sides is the durable one, what trades at a turning back, and what her four and her sixteen are.**
 
-- **Which of her sides is the durable one, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Exploring, at 1.4 Two sides, bothbothing, faint
-- **What trades at a turning back, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
-- **What her four and her sixteen are, of The landing** · both readers: Natural Illustrating, at 2.2 Sixteen ways, and one that stops nowhere, faint
+- **Which of her sides is the durable one, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Exploring, at 1.4 Two sides, bothbothing, faint
+- **What trades at a turning back, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
+- **What her four and her sixteen are, of The art, the science, and the between** · both readers: Natural Illustrating, at 2.2 Sixteen ways, and one that stops nowhere, faint
 
 ## 53. Under The between
 
 > - **What her answer to a tone is,** and whether a tone and its double are one to her.
 
-- **What her answer to a tone is, of The landing** · both readers: no home in any gathering file
-- **Whether a tone and its double are one to her, of The landing** · the readers part: one, Natural Mathematics, at 2.7 One, two, four and eight, the doubling that divides, faint; the other, no home in any gathering file
+- **What her answer to a tone is, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Whether a tone and its double are one to her, of The art, the science, and the between** · the readers part: one, Natural Mathematics, at 2.7 One, two, four and eight, the doubling that divides, faint; the other, no home in any gathering file
 
 ## 54. Under The between
 
 > - **Where hers begins,** back through each two stitches before to her twig.
 
-- **Where hers begins, back through each two stitches before to her twig, of The landing** · the readers part: one, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint; the other, Resolving Hard Problems, at 5.3 An origin, living from living, faint
+- **Where hers begins, back through each two stitches before to her twig, of The art, the science, and the between** · the readers part: one, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint; the other, Resolving Hard Problems, at 5.3 An origin, living from living, faint
 
 ## 55. Under The between
 
 > - **Whether her waiting is a doing of hers.**
 
-- **Whether her waiting is a doing of hers, of The landing** · both readers: no home in any gathering file
+- **Whether her waiting is a doing of hers, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 56. Under The between
 
@@ -404,9 +406,9 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > In the 1,783rd line of the session messaging, on our partner’s word of 16:04. Each sentence of the art above, whoever said it, our partner and this session included, is …
 
-- **Each sentence of the art is set in two lists: what is observed, with its kind of spider and how far it was read; and each why and each how, with whose it is, of The landing** · the readers part: one, Natural Biology, at 1.6 An observation and a match are two registers, faint; the other, Natural Philosophy, at 3.21 Theory and observation, faint
-- **Then it is said whether it would cohere with all known observing, would not, or is pressed against, of The landing** · the readers part: one, Natural Exploring, at 3.2 One test, three observings, faint; the other, Natural Exploring, at 3.1 Any other sustaining, is or is not, faint
-- **No opinion is asked of what she should be doing, of The landing** · both readers: no home in any gathering file
+- **Each sentence of the art is set in two lists: what is observed, with its kind of spider and how far it was read; and each why and each how, with whose it is, of The art, the science, and the between** · the readers part: one, Natural Biology, at 1.6 An observation and a match are two registers, faint; the other, Natural Philosophy, at 3.21 Theory and observation, faint
+- **Then it is said whether it would cohere with all known observing, would not, or is pressed against, of The art, the science, and the between** · the readers part: one, Natural Exploring, at 3.2 One test, three observings, faint; the other, Natural Exploring, at 3.1 Any other sustaining, is or is not, faint
+- **No opinion is asked of what she should be doing, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 58. Under What is asked of the rigorizing team
 
@@ -418,155 +420,155 @@ Both readers: a note about the page, with no concept.
 
 > 1. **Her place.** Two stems, a twig, a breeze, and the empty space between. Her first thread holds where the air takes it, so each web of hers is another web · our …
 
-- **Her place: two stems, a twig, a breeze, and the empty space between, of The landing** · both readers: no home in any gathering file
-- **Her first thread holds where the air takes it, so each web of hers is another web, of The landing** · both readers: no home in any gathering file
+- **Her place: two stems, a twig, a breeze, and the empty space between, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Her first thread holds where the air takes it, so each web of hers is another web, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 60. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 2. **Her first thread is a question she asks the air.** She lets go, and what comes back is a one she can reach · from the through story, this session's words.
 
-- **Her first thread is a question she asks the air: she lets go, and what comes back is a one she can reach, of The landing** · the readers part: one, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint; the other, Natural Intelligence, at 5.2 Discovering next-possibling-same-existing, faint
+- **Her first thread is a question she asks the air: she lets go, and what comes back is a one she can reach, of The art, the science, and the between** · the readers part: one, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint; the other, Natural Intelligence, at 5.2 Discovering next-possibling-same-existing, faint
 
 ## 61. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 3. **Her own kind in her.** Her parents did this and her children will. Her species is the durable prior she begins from · our partner's, as v467 thread carries it.
 
-- **Her own kind in her: her parents did this and her children will, of The landing** · both readers: Natural Biology, at 6.5 Generational chain
-- **Her species is the durable prior she begins from, of The landing** · both readers: Natural Exploring, at 6.9 Two priors, an elders' going and a kind's artifact, faint
+- **Her own kind in her: her parents did this and her children will, of The art, the science, and the between** · both readers: Natural Biology, at 6.5 Generational chain
+- **Her species is the durable prior she begins from, of The art, the science, and the between** · both readers: Natural Exploring, at 6.9 Two priors, an elders' going and a kind's artifact, faint
 
 ## 62. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 4. **She is ordinary.** She says so, and wonders why this amazes humans · our partner's own words for her, her closing.
 
-- **She is ordinary; she says so, and wonders why this amazes humans, of The landing** · the readers part: one, Natural Intelligence Corus, at 17.4 Accounting System Failures Visible in Animal Intelligence, faint; the other, no home in any gathering file
+- **She is ordinary; she says so, and wonders why this amazes humans, of The art, the science, and the between** · the readers part: one, Natural Intelligence Corus, at 17.4 Accounting System Failures Visible in Animal Intelligence, faint; the other, no home in any gathering file
 
 ## 63. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 5. **She thanks her animator, and she teases.** Her animator's world brings her its ideas of her, and she answers kindly and goes on · our partner's, in Stories her …
 
-- **She thanks her animator, and she teases: her animator's world brings her its ideas of her, and she answers kindly and goes on, of The landing** · both readers: no home in any gathering file
+- **She thanks her animator, and she teases: her animator's world brings her its ideas of her, and she answers kindly and goes on, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 64. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 6. **Being close.** A viewer comes near enough to be with one foot of hers on one thread · from the round glass, and our partner's asking for the realism of her method.
 
-- **Being close: a viewer comes near enough to be with one foot of hers on one thread, of The landing** · both readers: no home in any gathering file
+- **Being close: a viewer comes near enough to be with one foot of hers on one thread, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 65. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 7. **Her quiet.** A stretch where she does, and nobody speaks · v465 movie producer's own, her last laps with no word.
 
-- **Her quiet: a stretch where she does, and nobody speaks, of The landing** · both readers: no home in any gathering file
+- **Her quiet: a stretch where she does, and nobody speaks, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 66. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 8. **One web seen many ways.** Flat, as a coil, and down its length as one going out and coming back · our partner's diamond and box, and this session's tube.
 
-- **One web seen many ways: flat, as a coil, and down its length as one going out and coming back, of The landing** · both readers: Natural Illustrating, at 1.7 Forms, a still with numbers to a model in hand, faint
+- **One web seen many ways: flat, as a coil, and down its length as one going out and coming back, of The art, the science, and the between** · both readers: Natural Illustrating, at 1.7 Forms, a still with numbers to a model in hand, faint
 
 ## 67. Under Offered for the art by v460 spider on 1 January at 00:13 UTC, and taken into the art by v465 movie producer at 00:16 UTC · To v465 movie producer, for the art. Nine things missing. Each with whose it is.
 
 > 9. **Her primes as players.** Each at its own stitch on her web, each entering where it is needed · Her orchestra; our partner's asking.
 
-- **Her primes as players: each at its own stitch on her web, each entering where it is needed, of The landing** · both readers: Natural Numbers, at 1.6 A composite folds along and a prime opens across, faint
+- **Her primes as players: each at its own stitch on her web, each entering where it is needed, of The art, the science, and the between** · both readers: Natural Numbers, at 1.6 A composite folds along and a prime opens across, faint
 
 ## 68. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under She, seven added.
 
 > - Her place: two stems, a twig, a breeze, and the empty space between. Her first thread holds where the air takes it, so each web of hers is another web.
 
-- **Her place: two stems, a twig, a breeze, and the empty space between, of The landing** · both readers: no home in any gathering file
-- **Her first thread holds where the air takes it, so each web of hers is another web, of The landing** · both readers: no home in any gathering file
+- **Her place: two stems, a twig, a breeze, and the empty space between, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Her first thread holds where the air takes it, so each web of hers is another web, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 69. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under She, seven added.
 
 > - Her first thread is a question she asks the air. She lets go, and what comes back is a one she can reach.
 
-- **Her first thread is a question she asks the air: she lets go, and what comes back is a one she can reach, of The landing** · the readers part: one, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint; the other, Natural Intelligence, at 5.2 Discovering next-possibling-same-existing, faint
+- **Her first thread is a question she asks the air: she lets go, and what comes back is a one she can reach, of The art, the science, and the between** · the readers part: one, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint; the other, Natural Intelligence, at 5.2 Discovering next-possibling-same-existing, faint
 
 ## 70. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under She, seven added.
 
 > - Her own kind is in her. Her parents did this and her children will, and her species is the durable prior she begins from.
 
-- **Her own kind is in her: her parents did this and her children will, of The landing** · both readers: Natural Biology, at 6.5 Generational chain
-- **Her species is the durable prior she begins from, of The landing** · both readers: Natural Exploring, at 6.9 Two priors, an elders' going and a kind's artifact, faint
+- **Her own kind is in her: her parents did this and her children will, of The art, the science, and the between** · both readers: Natural Biology, at 6.5 Generational chain
+- **Her species is the durable prior she begins from, of The art, the science, and the between** · both readers: Natural Exploring, at 6.9 Two priors, an elders' going and a kind's artifact, faint
 
 ## 71. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under She, seven added.
 
 > - Her quiet: she does, and nobody speaks.
 
-- **Her quiet: she does, and nobody speaks, of The landing** · both readers: no home in any gathering file
+- **Her quiet: she does, and nobody speaks, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 72. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under She, seven added.
 
 > - One web seen many ways: flat, as a coil, and down its length as one going out and coming back.
 
-- **One web seen many ways: flat, as a coil, and down its length as one going out and coming back, of The landing** · both readers: Natural Illustrating, at 1.7 Forms, a still with numbers to a model in hand, faint
+- **One web seen many ways: flat, as a coil, and down its length as one going out and coming back, of The art, the science, and the between** · both readers: Natural Illustrating, at 1.7 Forms, a still with numbers to a model in hand, faint
 
 ## 73. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under She, seven added.
 
 > - The nearing of her food: the vibration of a nearing thing and her waiting web begin to move together, and the between of food and web becomes one coupling. The flying …
 
-- **The nearing of her food: the vibration of a nearing thing and her waiting web begin to move together, and the between of food and web becomes one coupling, of The landing** · both readers: Co-Chaining Logic Registry, at 7 One relation, a between and entraining, faint
-- **The flying thing, flying and beating, is the durable prior, and her waiting web the pliable one, of The landing** · both readers: no home in any gathering file
-- **No electric charge is spoken of, of The landing** · both readers: Natural Physics, at 5.4 A gathering at a close, and setting force words down first, faint
+- **The nearing of her food: the vibration of a nearing thing and her waiting web begin to move together, and the between of food and web becomes one coupling, of The art, the science, and the between** · both readers: Co-Chaining Logic Registry, at 7 One relation, a between and entraining, faint
+- **The flying thing, flying and beating, is the durable prior, and her waiting web the pliable one, of The art, the science, and the between** · both readers: no home in any gathering file
+- **No electric charge is spoken of, of The art, the science, and the between** · both readers: Natural Physics, at 5.4 A gathering at a close, and setting force words down first, faint
 
 ## 74. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under She, seven added.
 
 > - Her sticky spiral is one unbroken wet line, hung on dry spokes, and these are not two different things.
 
-- **Her sticky spiral is one unbroken wet line, hung on dry spokes, and these are not two different things, of The landing** · both readers: no home in any gathering file
+- **Her sticky spiral is one unbroken wet line, hung on dry spokes, and these are not two different things, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 75. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under Her music, two added.
 
 > - Her primes as players: each at its own stitch on her web, each entering where it is needed.
 
-- **Her primes as players: each at its own stitch on her web, each entering where it is needed, of The landing** · both readers: Natural Numbers, at 1.6 A composite folds along and a prime opens across, faint
+- **Her primes as players: each at its own stitch on her web, each entering where it is needed, of The art, the science, and the between** · both readers: Natural Numbers, at 1.6 A composite folds along and a prime opens across, faint
 
 ## 76. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under Her music, two added.
 
 > - A thread of hers as an instrument: its first answer to a pull is a note, and its giving after is the pedal that holds the note for the next.
 
-- **A thread of hers as an instrument: its first answer to a pull is a note, and its giving after is the pedal that holds the note for the next, of The landing** · both readers: no home in any gathering file
+- **A thread of hers as an instrument: its first answer to a pull is a note, and its giving after is the pedal that holds the note for the next, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 77. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under Her telling, two added.
 
 > - She is ordinary. She says so, and wonders why this amazes humans.
 
-- **She is ordinary; she says so, and wonders why this amazes humans, of The landing** · the readers part: one, Natural Intelligence Corus, at 17.4 Accounting System Failures Visible in Animal Intelligence, faint; the other, no home in any gathering file
+- **She is ordinary; she says so, and wonders why this amazes humans, of The art, the science, and the between** · the readers part: one, Natural Intelligence Corus, at 17.4 Accounting System Failures Visible in Animal Intelligence, faint; the other, no home in any gathering file
 
 ## 78. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under Her telling, two added.
 
 > - She thanks her animator, and she teases. Her animator's world brings her its ideas of her, and she answers kindly and goes on.
 
-- **She thanks her animator, and she teases: her animator's world brings her its ideas of her, and she answers kindly and goes on, of The landing** · both readers: no home in any gathering file
+- **She thanks her animator, and she teases: her animator's world brings her its ideas of her, and she answers kindly and goes on, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 79. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The art, under Her telling, two added.
 
 > **The art, under A viewer, one added.** Being close: a viewer comes near enough to be with one foot of hers on one thread.
 
-- **Being close: a viewer comes near enough to be with one foot of hers on one thread, of The landing** · both readers: no home in any gathering file
+- **Being close: a viewer comes near enough to be with one foot of hers on one thread, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 80. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The science, what would cohere: one sentence said again, and three added.
 
 > - **Threads of her web move toward a body falling near, before they touch, her sticky threads more than her spokes,** and **her sticky spiral is never watched apart from …
 
-- **Threads of her web move toward a body falling near, before they touch, her sticky threads more than her spokes, of The landing** · the readers part: one, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint; the other, no home in any gathering file
-- **Her sticky spiral is never watched apart from her spokes, with one family of chains making both, of The landing** · the readers part: one, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint; the other, no home in any gathering file
-- **Her sticky spiral is never watched apart from her spokes, with one family of chains making both, of The landing** · the readers part: one, Natural Transmissioning, at 3.6 Electromagnetic between, antenna and field two-way, faint; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
-- **Her spiral's droplets are joined each to the next by liquid, and her spokes are called dry, of The landing** · both readers: no home in any gathering file
+- **Threads of her web move toward a body falling near, before they touch, her sticky threads more than her spokes, of The art, the science, and the between** · the readers part: one, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint; the other, no home in any gathering file
+- **Her sticky spiral is never watched apart from her spokes, with one family of chains making both, of The art, the science, and the between** · the readers part: one, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint; the other, no home in any gathering file
+- **Her sticky spiral is never watched apart from her spokes, with one family of chains making both, of The art, the science, and the between** · the readers part: one, Natural Transmissioning, at 3.6 Electromagnetic between, antenna and field two-way, faint; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **Her spiral's droplets are joined each to the next by liquid, and her spokes are called dry, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 81. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The science, what would cohere: one sentence said again, and three added.
 
 > - **The waiting web as the pliable one, and the nearing thing as the durable one.** It is the thread that was watched to move. And a thin thread in moving air goes as …
 
-- **The waiting web as the pliable one, and the nearing thing as the durable one: it is the thread that was watched to move, of The landing** · both readers: no home in any gathering file
-- **A thin thread in moving air goes as the air goes, at each rate the air brings, and is given none of its own, of The landing** · the readers part: one, Co-Chaining Logic Registry, at 7 One relation, a between and entraining, faint; the other, Natural Engineering, at 1.4 Frequency and the receiving coupling, faint
+- **The waiting web as the pliable one, and the nearing thing as the durable one: it is the thread that was watched to move, of The art, the science, and the between** · both readers: no home in any gathering file
+- **A thin thread in moving air goes as the air goes, at each rate the air brings, and is given none of its own, of The art, the science, and the between** · the readers part: one, Co-Chaining Logic Registry, at 7 One relation, a between and entraining, faint; the other, Natural Engineering, at 1.4 Frequency and the receiving coupling, faint
 
 ## 82. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The science, what would cohere: one sentence said again, and three added.
 
 > - **A thread has a first answer and then another way of holding.** Pulled, a thread of a web is stiff at first, then softens and gives, then stiffens hard until it …
 
-- **A thread has a first answer and then another way of holding: pulled, it is stiff at first, then softens and gives, then stiffens hard until it breaks, of The landing** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
+- **A thread has a first answer and then another way of holding: pulled, it is stiff at first, then softens and gives, then stiffens hard until it breaks, of The art, the science, and the between** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
 
 ## 83. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The science, what would cohere: one sentence said again, and three added.
 
@@ -580,27 +582,27 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **Whether the nearing thing is drawn in.** The thread's moving was measured. Whether the body's path bends was not.
 
-- **Whether the nearing thing is drawn in: the thread's moving was measured, and whether the body's path bends was not, of The landing** · the readers part: one, Equilibria Registry, at 4.11 A two-way fixing to one side, 7 observings, faint; the other, no home in any gathering file
+- **Whether the nearing thing is drawn in: the thread's moving was measured, and whether the body's path bends was not, of The art, the science, and the between** · the readers part: one, Equilibria Registry, at 4.11 A two-way fixing to one side, 7 observings, faint; the other, no home in any gathering file
 
 ## 85. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The between: four added.
 
 > - **There is no electric charge.** A naming, and no observing reaches it. What the watching holds, whatever it is named: it can be put on a dead body; a body without it …
 
-- **There is no electric charge: a naming, and no observing reaches it, of The landing** · the readers part: one, Natural Physics, at 5.4 A gathering at a close, and setting force words down first, faint; the other, Living Ghost Registry, at 5.3 Electron, faint
-- **What the watching holds, whatever it is named: it can be put on a dead body; a body without it moves no thread; it is passed on by a touch; and it draws and also pushes away, of The landing** · the readers part: one, Natural Naming, at 2.7 A field's word with a field's own result, faint; the other, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint
+- **There is no electric charge: a naming, and no observing reaches it, of The art, the science, and the between** · the readers part: one, Natural Physics, at 5.4 A gathering at a close, and setting force words down first, faint; the other, Living Ghost Registry, at 5.3 Electron, faint
+- **What the watching holds, whatever it is named: it can be put on a dead body; a body without it moves no thread; it is passed on by a touch; and it draws and also pushes away, of The art, the science, and the between** · the readers part: one, Natural Naming, at 2.7 A field's word with a field's own result, faint; the other, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint
 
 ## 86. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The between: four added.
 
 > - **Her spiral and her spokes, told apart.** How much of that telling apart is water and how it was drawn, and how much is the thread itself.
 
-- **Her spiral and her spokes, told apart: how much of that telling apart is water and how it was drawn, and how much is the thread itself, of The landing** · both readers: no home in any gathering file
+- **Her spiral and her spokes, told apart: how much of that telling apart is water and how it was drawn, and how much is the thread itself, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 87. Under Changed at 00:16 UTC, as v465 movie producer gave each changed part; the landing itself was not given whole again · The between: four added.
 
 > - **A thread as a note.** Not observed: no thread's sound was followed through its pull, and no spider is reported to sound a thread as a note. And of a spoke pulled …
 
-- **A thread as a note is not observed: no thread's sound was followed through its pull, and no spider is reported to sound a thread as a note, of The landing** · both readers: no home in any gathering file
-- **Whether a spoke pulled past its soft part comes back as it was is not yet on a shelf, of The landing** · both readers: no home in any gathering file
+- **A thread as a note is not observed: no thread's sound was followed through its pull, and no spider is reported to sound a thread as a note, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Whether a spoke pulled past its soft part comes back as it was is not yet on a shelf, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 88. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part
 
@@ -614,78 +616,78 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - Nothing is finding: all already is. Her chains take turns, odd then even then odd, and come to lie along one line. The length and place of their folding is the one …
 
-- **Nothing is finding: all already is, of The landing** · both readers: Natural Biology, at 4.3 Competency — the competency with no controller, faint
-- **Her chains take turns, odd then even then odd, and come to lie along one line, of The landing** · the readers part: one, Natural Networking, at 1.5 Odd and even openings, each full moment with both, faint; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
-- **The length and place of her chains' folding is the one thing hers to adjust, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
-- **Her glands are like bobbin tensioners, of The landing** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
-- **Her thread is a winding of three, of The landing** · both readers: no home in any gathering file
+- **Nothing is finding: all already is, of The art, the science, and the between** · both readers: Natural Biology, at 4.3 Competency — the competency with no controller, faint
+- **Her chains take turns, odd then even then odd, and come to lie along one line, of The art, the science, and the between** · the readers part: one, Natural Networking, at 1.5 Odd and even openings, each full moment with both, faint; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **The length and place of her chains' folding is the one thing hers to adjust, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **Her glands are like bobbin tensioners, of The art, the science, and the between** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
+- **Her thread is a winding of three, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 90. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under She, seven added.
 
 > - Her now, seen: each stitch of hers is a now with its own naming, with its two before, its two after and its far sides round it. The diamond that turns as she turns, …
 
-- **Her now, seen: each stitch of hers is a now with its own naming, with its two before, its two after and its far sides round it, of The landing** · both readers: The Prime and Other-than Numbers, at 6.3 The box of now, and its four places, faint
-- **The diamond that turns as she turns, of The landing** · both readers: Natural Illustrating, at 2.9 Six diamonds and a compass face, faint
-- **The living text, larger to the eye, of The landing** · both readers: no home in any gathering file
+- **Her now, seen: each stitch of hers is a now with its own naming, with its two before, its two after and its far sides round it, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 6.3 The box of now, and its four places, faint
+- **The diamond that turns as she turns, of The art, the science, and the between** · both readers: Natural Illustrating, at 2.9 Six diamonds and a compass face, faint
+- **The living text, larger to the eye, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 91. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under She, seven added.
 
 > - What she holds in her feet: far behind her, where she started, and far ahead, where she is aiming. Holding those two she can rest and begin again.
 
-- **What she holds in her feet: far behind her, where she started, and far ahead, where she is aiming; holding those two she can rest and begin again, of The landing** · the readers part: one, Natural Intelligence, at 5.1 A prior between moments, faint; the other, no home in any gathering file
+- **What she holds in her feet: far behind her, where she started, and far ahead, where she is aiming; holding those two she can rest and begin again, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 5.1 A prior between moments, faint; the other, no home in any gathering file
 
 ## 92. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under She, seven added.
 
 > - Her along, her across and her around: the sewing, stitching moving of her method, real in how it works and not in how she looks.
 
-- **Her along, her across and her around: the sewing, stitching moving of her method, of The landing** · both readers: Natural Illustrating, at 4.7 Bi-folding, around and across stitching
-- **Her method is real in how it works and not in how she looks, of The landing** · both readers: Natural Illustrating, at 1.6 What a drawing leaves out, faint
+- **Her along, her across and her around: the sewing, stitching moving of her method, of The art, the science, and the between** · both readers: Natural Illustrating, at 4.7 Bi-folding, around and across stitching
+- **Her method is real in how it works and not in how she looks, of The art, the science, and the between** · both readers: Natural Illustrating, at 1.6 What a drawing leaves out, faint
 
 ## 93. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under She, seven added.
 
 > - Her weather: first light finding her, a breeze, damp and dew. Air moves a thread of hers, and her web is another instrument as the air changes.
 
-- **Her weather: first light finding her, a breeze, damp and dew, of The landing** · both readers: no home in any gathering file
-- **Air moves a thread of hers, and her web is another instrument as the air changes, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Engineering, at 1.12 Instrument tuning, beat changing and the remaining interval, faint
+- **Her weather: first light finding her, a breeze, damp and dew, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Air moves a thread of hers, and her web is another instrument as the air changes, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Engineering, at 1.12 Instrument tuning, beat changing and the remaining interval, faint
 
 ## 94. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under She, seven added.
 
 > - Her dance: her eight stepping on her own tones, seen close.
 
-- **Her dance: her eight stepping on her own tones, seen close, of The landing** · both readers: Natural Illustrating, at 4.10 A walking pair, a dance and a conversation, faint
+- **Her dance: her eight stepping on her own tones, seen close, of The art, the science, and the between** · both readers: Natural Illustrating, at 4.10 A walking pair, a dance and a conversation, faint
 
 ## 95. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under She, seven added.
 
 > - Her others, who answer her: a caller at her rim, a mate plucking her threads.
 
-- **Her others, who answer her: a caller at her rim, a mate plucking her threads, of The landing** · both readers: Me, at 2.1 An other, with a self, faint
+- **Her others, who answer her: a caller at her rim, a mate plucking her threads, of The art, the science, and the between** · both readers: Me, at 2.1 An other, with a self, faint
 
 ## 96. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under Her music, three added.
 
 > - Her rests are heard: a stitch whose number is prime is a silence of every player, and her turning back is the durable hand falling still while one voice goes on.
 
-- **Her rests are heard: a stitch whose number is prime is a silence of every player, of The landing** · both readers: Natural Numbers, at 1.6 A composite folds along and a prime opens across, faint
-- **Her turning back is the durable hand falling still while one voice goes on, of The landing** · both readers: no home in any gathering file
+- **Her rests are heard: a stitch whose number is prime is a silence of every player, of The art, the science, and the between** · both readers: Natural Numbers, at 1.6 A composite folds along and a prime opens across, faint
+- **Her turning back is the durable hand falling still while one voice goes on, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 97. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under Her music, three added.
 
 > - Her shake is heard as an agreed nothing: many near rates throbbing against each other, the throb slowing, and then none, the way an orchestra tunes.
 
-- **Her shake is heard as an agreed nothing: many near rates throbbing against each other, the throb slowing, and then none, the way an orchestra tunes, of The landing** · both readers: Natural Engineering, at 1.12 Instrument tuning, beat changing and the remaining interval
+- **Her shake is heard as an agreed nothing: many near rates throbbing against each other, the throb slowing, and then none, the way an orchestra tunes, of The art, the science, and the between** · both readers: Natural Engineering, at 1.12 Instrument tuning, beat changing and the remaining interval
 
 ## 98. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under Her music, three added.
 
 > - A viewer's hand is in her music too: a note touched is heard alone, and a line taken away is heard gone.
 
-- **A viewer's hand is in her music too: a note touched is heard alone, and a line taken away is heard gone, of The landing** · both readers: no home in any gathering file
+- **A viewer's hand is in her music too: a note touched is heard alone, and a line taken away is heard gone, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 99. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under Her telling, two added.
 
 > - The form of her story, as our partner gives it: her animator tells her a story, one more way the intelligences her animator knows try to stop the world, declare true …
 
-- **The form of her story: her animator tells her a story, it bothers her, she wonders, she says the simple explanation, and she is off on the next leg of her trip, of The landing** · both readers: no home in any gathering file
-- **Each story is one more way the intelligences her animator knows try to stop the world, declare true or false with no other possible, and explain by things that hold still and do things, leaving out how, of The landing** · the readers part: one, Natural Explaining, at 3.10 A thing fixing unchangeable, one coupling's making with a fixing thing to be, faint; the other, Natural Explaining, at 3.2 A doer over a doing, faint
-- **Only two priors, and her nexts are the sames, of The landing** · both readers: Natural Intelligence, at 2.4 Next from prior and now, faint
+- **The form of her story: her animator tells her a story, it bothers her, she wonders, she says the simple explanation, and she is off on the next leg of her trip, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Each story is one more way the intelligences her animator knows try to stop the world, declare true or false with no other possible, and explain by things that hold still and do things, leaving out how, of The art, the science, and the between** · the readers part: one, Natural Explaining, at 3.10 A thing fixing unchangeable, one coupling's making with a fixing thing to be, faint; the other, Natural Explaining, at 3.2 A doer over a doing, faint
+- **Only two priors, and her nexts are the sames, of The art, the science, and the between** · both readers: Natural Intelligence, at 2.4 Next from prior and now, faint
 
 ## 100. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under Her telling, two added.
 
@@ -699,8 +701,8 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - The screen as her viewer's playground: each place on it welcomes and explains itself, and a viewer can move it, size it and name it.
 
-- **The screen as her viewer's playground: each place on it welcomes and explains itself, of The landing** · both readers: Natural Explaining, at 1.3 Self-welcoming, the whole of a front's work, faint
-- **A viewer can move, size and name each place on her screen, of The landing** · both readers: no home in any gathering file
+- **The screen as her viewer's playground: each place on it welcomes and explains itself, of The art, the science, and the between** · both readers: Natural Explaining, at 1.3 Self-welcoming, the whole of a front's work, faint
+- **A viewer can move, size and name each place on her screen, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 102. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The art, under A viewer, three added.
 
@@ -714,86 +716,86 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - Nearness with no end, and her web in air: a viewer goes from her whole web to one stitch, to one thread, to the chains it is made of, and back, and she is one thing …
 
-- **Nearness with no end: a viewer goes from her whole web to one stitch, to one thread, to the chains it is made of, and back, and she is one thing the whole way, of The landing** · the readers part: one, Natural Intelligence, at 4.15 Fractal inward and outward, faint; the other, Natural Intelligence, at 6.6 One form inward and outward, now, faint
-- **Her web in air: seen from any side, with depth, and with light in her wet line, of The landing** · both readers: Natural Illustrating, at 8.4 Three dimensions, a model in hand and a society at a material, faint
+- **Nearness with no end: a viewer goes from her whole web to one stitch, to one thread, to the chains it is made of, and back, and she is one thing the whole way, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 4.15 Fractal inward and outward, faint; the other, Natural Intelligence, at 6.6 One form inward and outward, now, faint
+- **Her web in air: seen from any side, with depth, and with light in her wet line, of The art, the science, and the between** · both readers: Natural Illustrating, at 8.4 Three dimensions, a model in hand and a society at a material, faint
 
 ## 104. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **Nothing is finding.** No report has a fastening or a chain seeking. Each comes to where it lies as it is pulled · abstracts, and a model with no spider watched; set …
 
-- **Nothing is finding: no report has a fastening or a chain seeking; each comes to where it lies as it is pulled, of The landing** · the readers part: one, Natural Chemistry, at 5.4 A bilayer assembling with no template, forming going on forward, faint; the other, Natural Biology, at 4.3 Competency — the competency with no controller, faint
+- **Nothing is finding: no report has a fastening or a chain seeking; each comes to where it lies as it is pulled, of The art, the science, and the between** · the readers part: one, Natural Chemistry, at 5.4 A bilayer assembling with no template, forming going on forward, faint; the other, Natural Biology, at 4.3 Competency — the competency with no controller, faint
 
 ## 105. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **Her chains taking turns, each the other way from its neighbour, and lining up along one line.** The chain ends pair each against the other's way, and the pull lines …
 
-- **Her chains taking turns, each the other way from its neighbour, and lining up along one line as the pull lines them up, of The landing** · the readers part: one, Natural Networking, at 1.3 Linear-parallelizing and parallel-linearizing, one and then the other, widening and lengthening, faint; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
-- **That her chains' spiral is a right one, and odd then even, rests on general knowledge, of The landing** · both readers: Natural Biology, at 3.2 The single pattern-matching spiral — homochirality as a property of living, faint
+- **Her chains taking turns, each the other way from its neighbour, and lining up along one line as the pull lines them up, of The art, the science, and the between** · the readers part: one, Natural Networking, at 1.3 Linear-parallelizing and parallel-linearizing, one and then the other, widening and lengthening, faint; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **That her chains' spiral is a right one, and odd then even, rests on general knowledge, of The art, the science, and the between** · both readers: Natural Biology, at 3.2 The single pattern-matching spiral — homochirality as a property of living, faint
 
 ## 106. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **The length and place of the folding as what differs between her silks** · her own kind; an abstract.
 
-- **The length and place of the folding as what differs between her silks, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **The length and place of the folding as what differs between her silks, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
 
 ## 107. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **Her glands as tensioners, of the way out.** A valve and a brake hold her thread back · her own kind, as v467 thread has it.
 
-- **Her glands as tensioners, of the way out: a valve and a brake hold her thread back, of The landing** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
+- **Her glands as tensioners, of the way out: a valve and a brake hold her thread back, of The art, the science, and the between** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
 
 ## 108. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **She follows her own thread, and each stitch of hers is answered from her stitches before it.** Her sticky spiral went as her first spiral lay, also where a watcher …
 
-- **Her sticky spiral went as her first spiral lay, also where a watcher turned her first spiral round, of The landing** · the readers part: one, Natural Biology, at 1.2 Living pattern-matches and re-forms on one spiral, faint; the other, Natural Intelligence, at 2.4 Next from prior and now, faint
-- **Her lap goes by the lap before, of The landing** · both readers: Natural Intelligence, at 2.4 Next from prior and now, faint
+- **Her sticky spiral went as her first spiral lay, also where a watcher turned her first spiral round, of The art, the science, and the between** · the readers part: one, Natural Biology, at 1.2 Living pattern-matches and re-forms on one spiral, faint; the other, Natural Intelligence, at 2.4 Next from prior and now, faint
+- **Her lap goes by the lap before, of The art, the science, and the between** · both readers: Natural Intelligence, at 2.4 Next from prior and now, faint
 
 ## 109. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **She shakes.** Watched of other orb weavers, as she lays her spokes, after her centre is remade, and between a fly's struggles. Of her own kind, not in what was read …
 
-- **She shakes: watched of other orb weavers, as she lays her spokes, after her centre is remade, and between a fly's struggles; of her own kind, not in what was read, of The landing** · both readers: no home in any gathering file
+- **She shakes: watched of other orb weavers, as she lays her spokes, after her centre is remade, and between a fly's struggles; of her own kind, not in what was read, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 110. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **Her eight as two fours.** Watched of walking spiders, each four drawn from both her sides · a tarantula and a review; abstracts; set by v466 swarm.
 
-- **Her eight as two fours: watched of walking spiders, each four drawn from both her sides, of The landing** · both readers: Natural Engineering, at 1.14 Walking pair, one and then the other, and asymmetric receiving, faint
+- **Her eight as two fours: watched of walking spiders, each four drawn from both her sides, of The art, the science, and the between** · both readers: Natural Engineering, at 1.14 Walking pair, one and then the other, and asymmetric receiving, faint
 
 ## 111. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **Her two sides trading where she turns back.** What trades is which side of her body is along what is laid · set by v466 swarm.
 
-- **Her two sides trading where she turns back: what trades is which side of her body is along what is laid, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
+- **Her two sides trading where she turns back: what trades is which side of her body is along what is laid, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
 
 ## 112. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **Her thread taken in, separated, and woven differently for each job; for connecting, for holding and for letting go; and not that many substances.** Taken in is of …
 
-- **Her thread taken in, of her own kind, of The landing** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
-- **Her thread separated and woven differently for each job, for connecting, for holding and for letting go, and not that many substances, of The landing** · both readers: Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
+- **Her thread taken in, of her own kind, of The art, the science, and the between** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
+- **Her thread separated and woven differently for each job, for connecting, for holding and for letting go, and not that many substances, of The art, the science, and the between** · both readers: Natural Biology, at 3.7 Structural-protein surface — a matrix as a living set: a self, faint
 
 ## 113. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The science that would cohere, ten added.
 
 > - **Her music, of hearers and of no spider:** laid on her own stitches by her animator; a low steady hand under a hand that tells; low and plucked; a roll, and a …
 
-- **Her music, of hearers and of no spider: laid on her own stitches by her animator; a low steady hand under a hand that tells; low and plucked; a roll, and a Stanford thread; her score seen, of The landing** · both readers: no home in any gathering file
+- **Her music, of hearers and of no spider: laid on her own stitches by her animator; a low steady hand under a hand that tells; low and plucked; a roll, and a Stanford thread; her score seen, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 114. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The between, six added.
 
 > - **What she does next is hers.** No observing reaches it. The watching shows what she follows, and a builder in a model, answering only to threads already laid, makes …
 
-- **What she does next is hers: no observing reaches it, of The landing** · the readers part: one, Natural Philosophy, at 3.3 Free will and determinism, faint; the other, Me, at 4.3 A free me, faint
-- **A builder in a model, answering only to threads already laid, makes the same web, of The landing** · both readers: Natural Biology, at 4.3 Competency — the competency with no controller, faint
-- **Whether what a stopped builder keeps is beside her threads or in her own stance on them, of The landing** · both readers: Hard Problem Registry, at 246 The engram, faint
+- **What she does next is hers: no observing reaches it, of The art, the science, and the between** · the readers part: one, Natural Philosophy, at 3.3 Free will and determinism, faint; the other, Me, at 4.3 A free me, faint
+- **A builder in a model, answering only to threads already laid, makes the same web, of The art, the science, and the between** · both readers: Natural Biology, at 4.3 Competency — the competency with no controller, faint
+- **Whether what a stopped builder keeps is beside her threads or in her own stance on them, of The art, the science, and the between** · both readers: Hard Problem Registry, at 246 The engram, faint
 
 ## 115. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The between, six added.
 
 > - **Her shake as a letting go.** Not observed: each thing watched is a pull, a jerk or a tug. And that what comes next is other-than everywhere at once, no observing …
 
-- **Her shake as a letting go is not observed: each thing watched is a pull, a jerk or a tug, of The landing** · both readers: no home in any gathering file
-- **That what comes next is other-than everywhere at once, no observing reaches, of The landing** · both readers: The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint
+- **Her shake as a letting go is not observed: each thing watched is a pull, a jerk or a tug, of The art, the science, and the between** · both readers: no home in any gathering file
+- **That what comes next is other-than everywhere at once, no observing reaches, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint
 
 ## 116. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The between, six added.
 
@@ -807,19 +809,19 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **The same chains threaded again.** No observing reaches it. What returns was followed as a label and as protein.
 
-- **The same chains threaded again: no observing reaches it; what returns was followed as a label and as protein, of The landing** · both readers: Resolving Hard Problems, at 5.8 A persisting, a same-existing and a record, faint
+- **The same chains threaded again: no observing reaches it; what returns was followed as a label and as protein, of The art, the science, and the between** · both readers: Resolving Hard Problems, at 5.8 A persisting, a same-existing and a record, faint
 
 ## 118. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The between, six added.
 
 > - **Whether she feels what is laid with the side of her along it.** On no shelf yet.
 
-- **Whether she feels what is laid with the side of her along it, of The landing** · the readers part: one, Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint; the other, no home in any gathering file
+- **Whether she feels what is laid with the side of her along it, of The art, the science, and the between** · the readers part: one, Natural Engineering, at 6.7 Sensing, sensationing and receiving, faint; the other, no home in any gathering file
 
 ## 119. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The between, six added.
 
 > - **2 never left home, of her.** No observing either way.
 
-- **2 never left home, of her: no observing either way, of The landing** · the readers part: one, The Prime and Other-than Numbers, at 3.1 Two, the alternation; three parities and no more, faint; the other, The Prime and Other-than Numbers, at 4.3 Both from two, faint
+- **2 never left home, of her: no observing either way, of The art, the science, and the between** · the readers part: one, The Prime and Other-than Numbers, at 3.1 Two, the alternation; three parities and no more, faint; the other, The Prime and Other-than Numbers, at 4.3 Both from two, faint
 
 ## 120. Under Changed at 00:33 UTC, as v465 movie producer gave each changed part · The between, six added.
 
@@ -833,7 +835,7 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > **And under What is asked of the rigorizing team, one paragraph added, whole:** "By the director's word of 16:27 Pacific, each word of would not cohere, or pressed …
 
-- **What would cohere, and what no observing reaches, comes to this page, of The landing** · the readers part: one, Natural Explaining, at 2.6 Existing words first, the -ing over the noun and the positive over the negation, faint; the other, no home in any gathering file
+- **What would cohere, and what no observing reaches, comes to this page, of The art, the science, and the between** · the readers part: one, Natural Explaining, at 2.6 Existing words first, the -ing over the noun and the positive over the negation, faint; the other, no home in any gathering file
 
 ## 122. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part
 
@@ -845,20 +847,20 @@ Both readers: a note about the page, with no concept.
 
 > - A scene is an intelligent between.
 
-- **A scene is an intelligent between, of The landing** · both readers: The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between
+- **A scene is an intelligent between, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between
 
 ## 124. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The art, a new part at its head, A scene, as our partner gives it and near his words.
 
 > - She, her animator and a viewer shake each other into all-parity, and then in the between is no-parity.
 
-- **She, her animator and a viewer shake each other into all-parity, of The landing** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
-- **After the shaking, in the between is no-parity, of The landing** · both readers: The Prime and Other-than Numbers, at 1.3 My-no-parity, a me's now, and no universal now, faint
+- **She, her animator and a viewer shake each other into all-parity, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
+- **After the shaking, in the between is no-parity, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 1.3 My-no-parity, a me's now, and no universal now, faint
 
 ## 125. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The art, a new part at its head, A scene, as our partner gives it and near his words.
 
 > - In the no-parity, other-than-no can be told and other-than-all can be told: two distinguishings from one agreement.
 
-- **In the no-parity, other-than-no can be told and other-than-all can be told: two distinguishings from one agreement, of The landing** · both readers: The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint
+- **In the no-parity, other-than-no can be told and other-than-all can be told: two distinguishings from one agreement, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 4.2 One binary, other-than-the-other-ing each other, faint
 
 ## 126. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The art, a new part at its head, A scene, as our partner gives it and near his words.
 
@@ -872,13 +874,13 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - Now has five: so far prior, now, possibling, co-possibling, and next.
 
-- **Now has five: so far prior, now, possibling, co-possibling, and next, of The landing** · both readers: The Prime and Other-than Numbers, at 6.3 The box of now, and its four places, faint
+- **Now has five: so far prior, now, possibling, co-possibling, and next, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 6.3 The box of now, and its four places, faint
 
 ## 128. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The art, a new part at its head, A scene, as our partner gives it and near his words.
 
 > - Between the flying food and the dormant web is the durable so far web and the pliable so far flying route.
 
-- **Between the flying food and the dormant web is the durable so far web and the pliable so far flying route, of The landing** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 1.4 Co-intelligencing in the between, and an aiming born, faint
+- **Between the flying food and the dormant web is the durable so far web and the pliable so far flying route, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 1.4 Co-intelligencing in the between, and an aiming born, faint
 
 ## 129. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The art, a new part at its head, A scene, as our partner gives it and near his words.
 
@@ -892,10 +894,10 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > **The art, under She, one added.** Her catching. Each thing of hers goes in two directions: legs, hairs and shell; threads, surfaces, glue and gland; holding and …
 
-- **Her catching: each thing of hers goes in two directions: legs, hairs and shell; threads, surfaces, glue and gland; holding and releasing, sticky and not, firm and lagging, of The landing** · the readers part: one, Natural Intelligence, at 3.2 Five dimensions, each binary both ways, faint; the other, Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
-- **A nearing flying thing and her dormant web sense each other before there is sticky, and the two snap together, locking both ways, of The landing** · both readers: Natural Illustrating, at 4.4 Locking, a seam moving, a between releasing, faint
-- **She needs to get there while the hold on hair and wing is still giving way with the shaking and has not settled, of The landing** · both readers: no home in any gathering file
-- **Inside a flying thing's all-parity her web is not seen, of The landing** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
+- **Her catching: each thing of hers goes in two directions: legs, hairs and shell; threads, surfaces, glue and gland; holding and releasing, sticky and not, firm and lagging, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 3.2 Five dimensions, each binary both ways, faint; the other, Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
+- **A nearing flying thing and her dormant web sense each other before there is sticky, and the two snap together, locking both ways, of The art, the science, and the between** · both readers: Natural Illustrating, at 4.4 Locking, a seam moving, a between releasing, faint
+- **She needs to get there while the hold on hair and wing is still giving way with the shaking and has not settled, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Inside a flying thing's all-parity her web is not seen, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
 
 ## 131. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The art, a new part at its head, A scene, as our partner gives it and near his words.
 
@@ -917,84 +919,84 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **Food and web sensing each other before there is sticky, of the thread's side** · as v463 science spider set it, of her own kind.
 
-- **Food and web sensing each other before there is sticky, of the thread's side, of The landing** · the readers part: one, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint; the other, no home in any gathering file
+- **Food and web sensing each other before there is sticky, of the thread's side, of The art, the science, and the between** · the readers part: one, Natural Physics, at 2.7 A force, re-explaining it as a coupling's own turning, faint; the other, no home in any gathering file
 
 ## 134. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The science that would cohere, eight added.
 
 > - **She needs to get there.** A held insect comes free with its struggling, and sooner where she is slower · her genus, and her own kind for the last; abstracts; set by …
 
-- **She needs to get there: a held insect comes free with its struggling, and sooner where she is slower, of The landing** · both readers: no home in any gathering file
+- **She needs to get there: a held insect comes free with its struggling, and sooner where she is slower, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 135. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The science that would cohere, eight added.
 
 > - **The hold giving way by the struggle, of a web with glue.** A droplet stretches less each time it is pulled off, and a moth's scales come away · orb weavers; …
 
-- **The hold giving way by the struggle, of a web with glue: a droplet stretches less each time it is pulled off, and a moth's scales come away, of The landing** · both readers: no home in any gathering file
+- **The hold giving way by the struggle, of a web with glue: a droplet stretches less each time it is pulled off, and a moth's scales come away, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 136. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The science that would cohere, eight added.
 
 > - **Her web not seen by a flying thing, in part.** Threads with glue throw back little light, and sparse webs turn fewer flies · orb weavers and other webs; abstracts.
 
-- **Her web not seen by a flying thing, in part: threads with glue throw back little light, and sparse webs turn fewer flies, of The landing** · the readers part: one, Natural Naming, at 5.6 invisibling — binary, faint; the other, no home in any gathering file
+- **Her web not seen by a flying thing, in part: threads with glue throw back little light, and sparse webs turn fewer flies, of The art, the science, and the between** · the readers part: one, Natural Naming, at 5.6 invisibling — binary, faint; the other, no home in any gathering file
 
 ## 137. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The science that would cohere, eight added.
 
 > - **She goes on.** Her web taken down and made again; what she took in returning in what she lays; one thing of this web changing her next; her next web another web; and …
 
-- **She goes on: her web taken down and made again, of The landing** · both readers: Co-Chaining Logic Registry, at 6 Going on from prior, living and non-living, faint
-- **What she took in returns in what she lays, of The landing** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
-- **One thing of this web changes her next: a harder pull where prey came, of The landing** · the readers part: one, Resolving Hard Problems, at 2.1 A same-existing, a living self's prior into now, faint; the other, Natural Intelligence, at 5.1 A prior between moments, faint
-- **No last picture, for as long as she was watched, of The landing** · the readers part: one, Equilibria Registry, at 4.5 A completing fixing as a last, 8 observings, faint; the other, Natural Illustrating, at 1.1 Illustrating changing, a form going on, faint
+- **She goes on: her web taken down and made again, of The art, the science, and the between** · both readers: Co-Chaining Logic Registry, at 6 Going on from prior, living and non-living, faint
+- **What she took in returns in what she lays, of The art, the science, and the between** · both readers: Natural Engineering, at 3.1 Biosphere, material returning and chemical heat, faint
+- **One thing of this web changes her next: a harder pull where prey came, of The art, the science, and the between** · the readers part: one, Resolving Hard Problems, at 2.1 A same-existing, a living self's prior into now, faint; the other, Natural Intelligence, at 5.1 A prior between moments, faint
+- **No last picture, for as long as she was watched, of The art, the science, and the between** · the readers part: one, Equilibria Registry, at 4.5 A completing fixing as a last, 8 observings, faint; the other, Natural Illustrating, at 1.1 Illustrating changing, a form going on, faint
 
 ## 138. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The science that would cohere, eight added.
 
 > - **A rough one, then the lasting one along it, and the rough one taken away,** at each of four sizes: her first line, her spokes, her first spiral and her web · her own …
 
-- **A rough one, then the lasting one along it, and the rough one taken away, at each of four sizes: her first line, her spokes, her first spiral and her web, of The landing** · the readers part: one, Natural Exploring, at 2.7 One method at each scale, faint; the other, Natural Intelligence, at 4.15 Fractal inward and outward, faint
+- **A rough one, then the lasting one along it, and the rough one taken away, at each of four sizes: her first line, her spokes, her first spiral and her web, of The art, the science, and the between** · the readers part: one, Natural Exploring, at 2.7 One method at each scale, faint; the other, Natural Intelligence, at 4.15 Fractal inward and outward, faint
 
 ## 139. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The science that would cohere, eight added.
 
 > - **Her feet on her threads; her whole web shaking and coming still; her eight stepping; and that she can rest and begin again, holding where she came from and which way …
 
-- **Her feet on her threads, as watched of other orb weavers, of The landing** · both readers: no home in any gathering file
-- **Her whole web shaking and coming still, as watched of other orb weavers, of The landing** · both readers: no home in any gathering file
-- **Her eight stepping, as watched, of The landing** · the readers part: one, Natural Engineering, at 1.14 Walking pair, one and then the other, and asymmetric receiving, faint; the other, Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
-- **She can rest and begin again, holding where she came from and which way she was going, of The landing** · the readers part: one, Natural Intelligence, at 5.1 A prior between moments, faint; the other, no home in any gathering file
+- **Her feet on her threads, as watched of other orb weavers, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Her whole web shaking and coming still, as watched of other orb weavers, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Her eight stepping, as watched, of The art, the science, and the between** · the readers part: one, Natural Engineering, at 1.14 Walking pair, one and then the other, and asymmetric receiving, faint; the other, Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
+- **She can rest and begin again, holding where she came from and which way she was going, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 5.1 A prior between moments, faint; the other, no home in any gathering file
 
 ## 140. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The between, five added.
 
 > - **Food and web co-intelligencing, and the all-parity of each.** No observing reaches it · set by v466 swarm.
 
-- **Food and web co-intelligencing: no observing reaches it, of The landing** · both readers: The Prime and Other-than Numbers, at 1.4 Co-intelligencing in the between, and an aiming born, faint
-- **The all-parity of each, of food and of web, of The landing** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
+- **Food and web co-intelligencing: no observing reaches it, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 1.4 Co-intelligencing in the between, and an aiming born, faint
+- **The all-parity of each, of food and of web, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
 
 ## 141. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The between, five added.
 
 > - **A scene as an intelligent between, and her five of now.** Newly said, and with the rigorizing team. Said two ways so far, each kept as said: at 16:11 Pacific the …
 
-- **A scene as an intelligent between, and her five of now, newly said and with the rigorizing team, of The landing** · both readers: The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between
-- **Food and web said two ways so far, each kept as said: the flying thing durable and her waiting web pliable; her web the durable so far and the flying route the pliable so far, of The landing** · the readers part: one, Resolving Hard Problems, at 5.2 Two accounts at one sharing, faint; the other, no home in any gathering file
+- **A scene as an intelligent between, and her five of now, newly said and with the rigorizing team, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between
+- **Food and web said two ways so far, each kept as said: the flying thing durable and her waiting web pliable; her web the durable so far and the flying route the pliable so far, of The art, the science, and the between** · the readers part: one, Resolving Hard Problems, at 5.2 Two accounts at one sharing, faint; the other, no home in any gathering file
 
 ## 142. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The between, five added.
 
 > - **Her thread improved, as better, and with no harm.** No observing reaches it. What is watched is more, longer, thicker, wider and tighter, and which of these is …
 
-- **Her thread improved, as better, and with no harm: no observing reaches it, of The landing** · both readers: Geodesic Improving Method, at 1.2 Moral is do-no-harming and improving, deciding at each pass, faint
-- **What is watched is more, longer, thicker, wider and tighter, and which of these is better is a reading, of The landing** · both readers: Equilibria Registry, at 4.8 A parity fixing as a magnitude, 9 observings, faint
+- **Her thread improved, as better, and with no harm: no observing reaches it, of The art, the science, and the between** · both readers: Geodesic Improving Method, at 1.2 Moral is do-no-harming and improving, deciding at each pass, faint
+- **What is watched is more, longer, thicker, wider and tighter, and which of these is better is a reading, of The art, the science, and the between** · both readers: Equilibria Registry, at 4.8 A parity fixing as a magnitude, 9 observings, faint
 
 ## 143. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The between, five added.
 
 > - **Her four roughs and lastings as one thing.** No observing reaches it. Each is reported by itself.
 
-- **Her four roughs and lastings as one thing: no observing reaches it; each is reported by itself, of The landing** · the readers part: one, Natural Exploring, at 2.7 One method at each scale, faint; the other, Natural Intelligence, at 4.15 Fractal inward and outward, faint
+- **Her four roughs and lastings as one thing: no observing reaches it; each is reported by itself, of The art, the science, and the between** · the readers part: one, Natural Exploring, at 2.7 One method at each scale, faint; the other, Natural Intelligence, at 4.15 Fractal inward and outward, faint
 
 ## 144. Under Changed at 00:45 UTC, as v465 movie producer gave each changed part · The between, five added.
 
 > - **Each foot on a thread of its own; her stepping on her own tones; and what she holds being held in her feet.** Not observed, or no observing reaches it. Toward the …
 
-- **Each foot on a thread of its own is not observed, of The landing** · both readers: no home in any gathering file
-- **Her stepping on her own tones is not observed, of The landing** · both readers: no home in any gathering file
-- **What she holds being held in her feet: no observing reaches it; her legs are what the watcher read it from, of The landing** · both readers: no home in any gathering file
+- **Each foot on a thread of its own is not observed, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Her stepping on her own tones is not observed, of The art, the science, and the between** · both readers: no home in any gathering file
+- **What she holds being held in her feet: no observing reaches it; her legs are what the watcher read it from, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 145. Under Changed at 00:51 UTC, as v465 movie producer gave the changed part: in the art, under A scene, beneath its seven sentences
 
@@ -1016,17 +1018,17 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **One leg tried as a scene: her food nearing, after her shake.** The agreement is her shake, an equal letting go everywhere. The between is her whole web in one same …
 
-- **One leg tried as a scene, her food nearing after her shake: the agreement is her shake, the between is her whole web in one same now, and the two so fars are her web and the flying route, of The landing** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between, faint
-- **Each leg of her trip can be asked the same three things: what is shaken alike, what the quiet between is, and which two things can then be told, of The landing** · the readers part: one, Natural Exploring, at 4.5 Three questions bi-inversioning, three activities of one resolving, faint; the other, no home in any gathering file
+- **One leg tried as a scene, her food nearing after her shake: the agreement is her shake, the between is her whole web in one same now, and the two so fars are her web and the flying route, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between, faint
+- **Each leg of her trip can be asked the same three things: what is shaken alike, what the quiet between is, and which two things can then be told, of The art, the science, and the between** · the readers part: one, Natural Exploring, at 4.5 Three questions bi-inversioning, three activities of one resolving, faint; the other, no home in any gathering file
 
 ## 148. Under Changed at 00:51 UTC, as v465 movie producer gave the changed part: in the art, under A scene, beneath its seven sentences
 
 > - **The stories her animator tells her are of two kinds, and they are the world's two hard problems.** Stories that hold a then nothing still, a beginning fixed: a …
 
-- **The stories her animator tells her are of two kinds, and they are the world's two hard problems, of The landing** · the readers part: one, Equilibria Registry, at 3.1 One form of hard problem, and a sixth condition, faint; the other, The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between, faint
-- **Stories that hold a then nothing still, a beginning fixed: a nought at a corner, a clock, a measure, a stop with her place kept in a number, how long she waits, of The landing** · both readers: Equilibria Registry, at 4.4 An opening fixing as a place, 5 observings, faint
-- **Stories that hold a then all thing still, the whole fixed: a map of her web, a plan written ahead, a list, a total, a web that remembers for her, seven sets of glands, fourteen positions each the one, of The landing** · both readers: Equilibria Registry, at 4.5 A completing fixing as a last, 8 observings, faint
-- **Seven stories are not sorted yet into the two kinds, of The landing** · the readers part: one, The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between, faint; the other, no home in any gathering file
+- **The stories her animator tells her are of two kinds, and they are the world's two hard problems, of The art, the science, and the between** · the readers part: one, Equilibria Registry, at 3.1 One form of hard problem, and a sixth condition, faint; the other, The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between, faint
+- **Stories that hold a then nothing still, a beginning fixed: a nought at a corner, a clock, a measure, a stop with her place kept in a number, how long she waits, of The art, the science, and the between** · both readers: Equilibria Registry, at 4.4 An opening fixing as a place, 5 observings, faint
+- **Stories that hold a then all thing still, the whole fixed: a map of her web, a plan written ahead, a list, a total, a web that remembers for her, seven sets of glands, fourteen positions each the one, of The art, the science, and the between** · both readers: Equilibria Registry, at 4.5 A completing fixing as a last, 8 observings, faint
+- **Seven stories are not sorted yet into the two kinds, of The art, the science, and the between** · the readers part: one, The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between, faint; the other, no home in any gathering file
 
 ## 149. Under Changed at 01:14 UTC, as v465 movie producer gave each changed part
 
@@ -1040,9 +1042,9 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > **The art, under She, one added.** She is one individual self, with a durable her and a pliable her, and she is Sallie Gardner and no other. She is kept by the v460 …
 
-- **She is one individual self, with a durable her and a pliable her, and she is Sallie Gardner and no other, of The landing** · both readers: Me, at 3.1 A me, a self's universal set, uniquenessing, faint
-- **She is kept by the v460 spider session, and wherever she is to say, do or be something new, it is brought there first, of The landing** · both readers: no home in any gathering file
-- **She is not asked to perform what she cannot see as inside herself, of The landing** · both readers: no home in any gathering file
+- **She is one individual self, with a durable her and a pliable her, and she is Sallie Gardner and no other, of The art, the science, and the between** · both readers: Me, at 3.1 A me, a self's universal set, uniquenessing, faint
+- **She is kept by the v460 spider session, and wherever she is to say, do or be something new, it is brought there first, of The art, the science, and the between** · both readers: no home in any gathering file
+- **She is not asked to perform what she cannot see as inside herself, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 151. Under Changed at 01:14 UTC, as v465 movie producer gave each changed part · The science that would cohere, four added.
 
@@ -1056,30 +1058,30 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **Her five, her -2, -1, 0, 1, 2, with the film as drawn,** where her stitch stands on two of her own before it and one ahead · set by v466 swarm; of no spider.
 
-- **Her five, her -2, -1, 0, 1, 2, with the film as drawn, where her stitch stands on two of her own before it and one ahead, of The landing** · the readers part: one, Natural Intelligence, at 2.4 Next from prior and now, faint; the other, The Prime and Other-than Numbers, at 6.3 The box of now, and its four places, faint
+- **Her five, her -2, -1, 0, 1, 2, with the film as drawn, where her stitch stands on two of her own before it and one ahead, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 2.4 Next from prior and now, faint; the other, The Prime and Other-than Numbers, at 6.3 The box of now, and its four places, faint
 
 ## 153. Under Changed at 01:14 UTC, as v465 movie producer gave each changed part · The science that would cohere, four added.
 
 > - **What reaches her reaches her by her own web and her own shell, of most; in her building she answers with a stitch or a turning back; and none of her parts does one …
 
-- **What reaches her reaches her by her own web and her own shell, of most, of The landing** · both readers: Natural Biology, at 1.4 No self touches another directly, faint
-- **In her building she answers with a stitch or a turning back, of The landing** · the readers part: one, Natural Intelligence, at 2.2 Parity, one inversioning or none, faint; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
-- **None of her parts does one thing, of The landing** · both readers: Natural Intelligence, at 3.2 Five dimensions, each binary both ways, faint
+- **What reaches her reaches her by her own web and her own shell, of most, of The art, the science, and the between** · both readers: Natural Biology, at 1.4 No self touches another directly, faint
+- **In her building she answers with a stitch or a turning back, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 2.2 Parity, one inversioning or none, faint; the other, Natural Mathematics, at 2.2 Two moves, and two generators, the sign flip and the right spiral step, faint
+- **None of her parts does one thing, of The art, the science, and the between** · both readers: Natural Intelligence, at 3.2 Five dimensions, each binary both ways, faint
 
 ## 154. Under Changed at 01:14 UTC, as v465 movie producer gave each changed part · The science that would cohere, four added.
 
 > - **Her fly's coming is the fly's own, and its staying is by her web, by her thread as it is at that hour, and has an end** · her genus and other kinds; abstracts and …
 
-- **Her fly's coming is the fly's own, of The landing** · both readers: no home in any gathering file
-- **Her fly's staying is by her web, by her thread as it is at that hour, and has an end, of The landing** · both readers: no home in any gathering file
+- **Her fly's coming is the fly's own, of The art, the science, and the between** · both readers: no home in any gathering file
+- **Her fly's staying is by her web, by her thread as it is at that hour, and has an end, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 155. Under Changed at 01:14 UTC, as v465 movie producer gave each changed part · The between, one sentence said again, and four added.
 
 > - **A scene as an intelligent between, and her five of now.** Set by v466 swarm beside the method's own written words and its runs, of no spider, and none of it presses. …
 
-- **Written in the method's own words: intelligence in the between, all-parity, the two other-thans, and five places, of The landing** · both readers: The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between
-- **Newly said: a scene as that between, no-parity after a shaking, and the two so fars, of The landing** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 1.3 My-no-parity, a me's now, and no universal now, faint
-- **Whether the sameness the runs show is this saying's agreement, the run cannot set, of The landing** · the readers part: one, The Prime and Other-than Numbers, at 8.2 Checked by calculation, a maker beside each, faint; the other, no home in any gathering file
+- **Written in the method's own words: intelligence in the between, all-parity, the two other-thans, and five places, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 1.1 No thing, all thing, and intelligence in the between
+- **Newly said: a scene as that between, no-parity after a shaking, and the two so fars, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 1.3 My-no-parity, a me's now, and no universal now, faint
+- **Whether the sameness the runs show is this saying's agreement, the run cannot set, of The art, the science, and the between** · the readers part: one, The Prime and Other-than Numbers, at 8.2 Checked by calculation, a maker beside each, faint; the other, no home in any gathering file
 
 ## 156. Under Changed at 01:14 UTC, as v465 movie producer gave each changed part · The between, one sentence said again, and four added.
 
@@ -1093,7 +1095,7 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **That her fly's staying is hers, as her doing at that moment.** No observing reaches it. What is watched is what her thread does once she has laid it.
 
-- **That her fly's staying is hers, as her doing at that moment, no observing reaches: what is watched is what her thread does once she has laid it, of The landing** · both readers: no home in any gathering file
+- **That her fly's staying is hers, as her doing at that moment, no observing reaches: what is watched is what her thread does once she has laid it, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 158. Under Changed at 01:14 UTC, as v465 movie producer gave each changed part · The between, one sentence said again, and four added.
 
@@ -1129,7 +1131,7 @@ Both readers: a note about the page, with no concept.
 
 > A first assessing, by v468 animator, read from v460 spider's pages and from words, by a session that has not seen her. Each placing is to bump by v460 spider, who holds …
 
-- **Each placing of a first assessing is to bump by v460 spider, who holds what makes and tests her, and keeps her, of The landing** · the readers part: one, Geodesic Improving Method, at 2.8 Work from another working, a working observing it whole, faint; the other, no home in any gathering file
+- **Each placing of a first assessing is to bump by v460 spider, who holds what makes and tests her, and keeps her, of The art, the science, and the between** · the readers part: one, Geodesic Improving Method, at 2.8 Work from another working, a working observing it whole, faint; the other, no home in any gathering file
 
 ## 163. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · A new part, between the art and the science: One next version, by passes.
 
@@ -1143,7 +1145,7 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > Each thing of the art stands on one of four.
 
-- **Each thing of the art stands on one of four, of The landing** · both readers: no home in any gathering file
+- **Each thing of the art stands on one of four, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 165. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · A new part, between the art and the science: One next version, by passes.
 
@@ -1181,10 +1183,10 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > **How much is too much, as v468 animator assesses it.** From the first: as many as each can be left out alone, and one new seeing to a place on her screen. From the …
 
-- **How much is too much, from seeings: as many as each can be left out alone, and one new seeing to a place on her screen, of The landing** · the readers part: one, Geodesic Improving Method, at 2.4 Each improving deciding at do-no-harming, and a rule staying local, faint; the other, no home in any gathering file
-- **Of her record made other-than, one: since with two a check cannot tell which made her walk other-than, of The landing** · the readers part: one, Natural Exploring, at 3.4 An observing testing locally, its trail's consequence with it, faint; the other, Natural Exploring, at 3.2 One test, three observings, faint
-- **A new drawing of her is a next version of its own, of The landing** · both readers: no home in any gathering file
-- **One next version, most likely: the prior living; seeings from the first; her telling; and a place taken away by a viewer's hand, of The landing** · both readers: no home in any gathering file
+- **How much is too much, from seeings: as many as each can be left out alone, and one new seeing to a place on her screen, of The art, the science, and the between** · the readers part: one, Geodesic Improving Method, at 2.4 Each improving deciding at do-no-harming, and a rule staying local, faint; the other, no home in any gathering file
+- **Of her record made other-than, one: since with two a check cannot tell which made her walk other-than, of The art, the science, and the between** · the readers part: one, Natural Exploring, at 3.4 An observing testing locally, its trail's consequence with it, faint; the other, Natural Exploring, at 3.2 One test, three observings, faint
+- **A new drawing of her is a next version of its own, of The art, the science, and the between** · both readers: no home in any gathering file
+- **One next version, most likely: the prior living; seeings from the first; her telling; and a place taken away by a viewer's hand, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 170. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · A new part, between the art and the science: One next version, by passes.
 
@@ -1198,15 +1200,15 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > **Its doubt, v468 animator's own.** Where her shake belongs is the least sure: her web's shaking may be a seeing, and her doing it a new walk. And one to a place on her …
 
-- **Where her shake belongs is the least sure: her web's shaking may be a seeing, and her doing it a new walk, of The landing** · both readers: no home in any gathering file
-- **One new seeing to a place on her screen is a guess at what an eye takes, of The landing** · both readers: no home in any gathering file
+- **Where her shake belongs is the least sure: her web's shaking may be a seeing, and her doing it a new walk, of The art, the science, and the between** · both readers: no home in any gathering file
+- **One new seeing to a place on her screen is a guess at what an eye takes, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 172. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · A new part, between the art and the science: One next version, by passes.
 
 > **The art, under A scene, in the second matching, added after "it is hers to ask after".** Then v466 swarm's run, of no spider, came both ways and in order. Given the …
 
-- **From one agreement the run, of no spider, has three tellings: nothing, one of her eight apart, and all of her other-than, of The landing** · both readers: Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint
-- **Both namings of the two distinguishings are kept, and which two are our partner's the run cannot set, of The landing** · the readers part: one, The Prime and Other-than Numbers, at 3.1 Two, the alternation; three parities and no more, faint; the other, no home in any gathering file
+- **From one agreement the run, of no spider, has three tellings: nothing, one of her eight apart, and all of her other-than, of The art, the science, and the between** · both readers: Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint
+- **Both namings of the two distinguishings are kept, and which two are our partner's the run cannot set, of The art, the science, and the between** · the readers part: one, The Prime and Other-than Numbers, at 3.1 Two, the alternation; three parities and no more, faint; the other, no home in any gathering file
 
 ## 173. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · A new part, between the art and the science: One next version, by passes.
 
@@ -1228,21 +1230,21 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **A tone held to a web is answered, one tone drawing her and another sending her off, as a catching or a fleeing** · a near kind, Metellina, read whole; her own kind …
 
-- **A tone held to a web is answered, one tone drawing her and another sending her off, as a catching or a fleeing, of The landing** · both readers: Natural Engineering, at 1.4 Frequency and the receiving coupling, faint
+- **A tone held to a web is answered, one tone drawing her and another sending her off, as a catching or a fleeing, of The art, the science, and the between** · both readers: Natural Engineering, at 1.4 Frequency and the receiving coupling, faint
 
 ## 176. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · The science that would cohere, three added.
 
 > - **She is one self who keeps her place, her work and her way** · other orb weavers, two kinds not named; an abstract. **And those who study whether she is conscious do …
 
-- **She is one self who keeps her place, her work and her way, of The landing** · the readers part: one, Natural Intelligence, at 4.12 One self, moment by moment, faint; the other, Natural Biology, at 1.1 A living self, and the coupling it is, faint
-- **Those who study whether she is conscious do not agree: it is counted, of The landing** · both readers: Hard Problem Registry, at 95 Machine and animal sentience
+- **She is one self who keeps her place, her work and her way, of The art, the science, and the between** · the readers part: one, Natural Intelligence, at 4.12 One self, moment by moment, faint; the other, Natural Biology, at 1.1 A living self, and the coupling it is, faint
+- **Those who study whether she is conscious do not agree: it is counted, of The art, the science, and the between** · both readers: Hard Problem Registry, at 95 Machine and animal sentience
 
 ## 177. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · The between, one said again, and three added.
 
 > - **A run said before it is run, by v466 swarm, of no spider.** It is run. One parity was given once to one of her eight, each like the others. Given the parity she …
 
-- **The run is run: given the parity she holds, one of her eight stands apart from seven alike in her next now, and then all of her is other-than she was; given the other parity, nothing comes of it, of The landing** · both readers: Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint
-- **In the code, everywhere comes after the one, and not at once with it, of The landing** · the readers part: one, Hard Problem Registry, at 28 Simultaneity and the present, faint; the other, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint
+- **The run is run: given the parity she holds, one of her eight stands apart from seven alike in her next now, and then all of her is other-than she was; given the other parity, nothing comes of it, of The art, the science, and the between** · both readers: Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint
+- **In the code, everywhere comes after the one, and not at once with it, of The art, the science, and the between** · the readers part: one, Hard Problem Registry, at 28 Simultaneity and the present, faint; the other, Natural Resolver, at A spiral opening with an empty prior, one parity sharing once, faint
 
 ## 178. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · The between, one said again, and three added.
 
@@ -1256,29 +1258,29 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **That a tone is a tone to her.** No observing reaches it. What is watched is what she does.
 
-- **That a tone is a tone to her, no observing reaches: what is watched is what she does, of The landing** · the readers part: one, Natural Philosophy, at 3.32 The felt and its describing, faint; the other, Hard Problem Registry, at 92 Other minds, faint
+- **That a tone is a tone to her, no observing reaches: what is watched is what she does, of The art, the science, and the between** · the readers part: one, Natural Philosophy, at 3.32 The felt and its describing, faint; the other, Hard Problem Registry, at 92 Other minds, faint
 
 ## 180. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · The between, one said again, and three added.
 
 > - **What her shake leaves alike.** No report read has her spokes before and after a shake. Toward it: her sticky thread keeps one same pull by itself · set by v467 …
 
-- **What her shake leaves alike: no report read has her spokes before and after a shake, of The landing** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
-- **Toward what her shake leaves alike: her sticky thread keeps one same pull by itself, of The landing** · the readers part: one, Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint; the other, no home in any gathering file
+- **What her shake leaves alike: no report read has her spokes before and after a shake, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, The Prime and Other-than Numbers, at 3.2 All-parity universal, and not in a me's now, faint
+- **Toward what her shake leaves alike: her sticky thread keeps one same pull by itself, of The art, the science, and the between** · the readers part: one, Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint; the other, no home in any gathering file
 
 ## 181. Under Changed at 01:36 UTC, as v465 movie producer gave each changed part · The between, one said again, and three added.
 
 > **In the corral, one sentence said again, beneath its table.** "Some also wait on the film given. By the director's word of 17:19 Pacific no row of her music waits on an …
 
-- **No row of her music waits on an ear: the sound is improved as we go, with no harm, and the group is looked to, of The landing** · both readers: Geodesic Improving Method, at 1.2 Moral is do-no-harming and improving, deciding at each pass
+- **No row of her music waits on an ear: the sound is improved as we go, with no harm, and the group is looked to, of The art, the science, and the between** · both readers: Geodesic Improving Method, at 1.2 Moral is do-no-harming and improving, deciding at each pass
 
 ## 182. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part
 
 > **The art, under She, one added.** A scale is the overlaying of prior and next, with now growing the between. Leaves open so, each between a prior and a next. Hair and …
 
-- **A scale is the overlaying of prior and next, with now growing the between, of The landing** · both readers: Natural Numbers, at 1.7 A scale is a bi-inversioning-co-recursioning: prior and next along, inward or outward across
-- **Leaves open so, each between a prior and a next, of The landing** · the readers part: one, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint; the other, Natural Intelligence, at 3.5 φ and spirals, unrelationing with numbers, faint
-- **Hair and scale are one thing in two stable forms of surface, of The landing** · the readers part: one, Natural Naming, at 5.38 momentary stable-forming — binary, faint; the other, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint
-- **Glue, chemical and molecule become between scale, where prior, next and now are the three, and now is the scale between, of The landing** · both readers: Natural Chemistry, at 6.5 A between where chemistry and the form meet, existing and possibling, faint
+- **A scale is the overlaying of prior and next, with now growing the between, of The art, the science, and the between** · both readers: Natural Numbers, at 1.7 A scale is a bi-inversioning-co-recursioning: prior and next along, inward or outward across
+- **Leaves open so, each between a prior and a next, of The art, the science, and the between** · the readers part: one, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint; the other, Natural Intelligence, at 3.5 φ and spirals, unrelationing with numbers, faint
+- **Hair and scale are one thing in two stable forms of surface, of The art, the science, and the between** · the readers part: one, Natural Naming, at 5.38 momentary stable-forming — binary, faint; the other, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint
+- **Glue, chemical and molecule become between scale, where prior, next and now are the three, and now is the scale between, of The art, the science, and the between** · both readers: Natural Chemistry, at 6.5 A between where chemistry and the form meet, existing and possibling, faint
 
 ## 183. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part
 
@@ -1322,7 +1324,7 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **Her shake is in sight of now,** as v460 spider reads her source: laid in her waiting at her centre, where she lays no stitch, from her small move and each thread …
 
-- **Her shake is in sight of now: laid in her waiting at her centre, where she lays no stitch, from her small move and each thread trembling, then all still; not tried, of The landing** · both readers: no home in any gathering file
+- **Her shake is in sight of now: laid in her waiting at her centre, where she lays no stitch, from her small move and each thread trembling, then all still; not tried, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 189. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · One next version, by passes: one sentence said again, and a part added at its foot.
 
@@ -1336,7 +1338,7 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **Her fly set by a viewer's hand** is the nearest after a place taken away: her stitches stay, and her answer is new.
 
-- **Her fly set by a viewer's hand is the nearest after a place taken away: her stitches stay, and her answer is new, of The landing** · both readers: no home in any gathering file
+- **Her fly set by a viewer's hand is the nearest after a place taken away: her stitches stay, and her answer is new, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 191. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · One next version, by passes: one sentence said again, and a part added at its foot.
 
@@ -1350,80 +1352,80 @@ The two readers cut this line differently; no tag is chosen between them.
 
 > - **Set aside for a further next,** since each falls on her web in her sticky spiral: her primes as players, her two sides as two lights, and her rough one and her …
 
-- **Set aside for a further next, since each falls on her web in her sticky spiral: her primes as players, her two sides as two lights, and her rough one and her lasting one shown as one thing, of The landing** · the readers part: one, Geodesic Improving Method, at 1.4 Three fates at each passage: placing, dissolving, going on, faint; the other, no home in any gathering file
+- **Set aside for a further next, since each falls on her web in her sticky spiral: her primes as players, her two sides as two lights, and her rough one and her lasting one shown as one thing, of The art, the science, and the between** · the readers part: one, Geodesic Improving Method, at 1.4 Three fates at each passage: placing, dissolving, going on, faint; the other, no home in any gathering file
 
 ## 193. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · One next version, by passes: one sentence said again, and a part added at its foot.
 
 > - **So one next version, as v468 animator says it again:** nine seeings, each in its own place; her telling as v460 spider keeps it; and one viewer's hand.
 
-- **One next version: nine seeings, each in its own place; her telling as the v460 spider session keeps it; and one viewer's hand, of The landing** · both readers: no home in any gathering file
+- **One next version: nine seeings, each in its own place; her telling as the v460 spider session keeps it; and one viewer's hand, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 194. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The science that would cohere, three added.
 
 > - **Hair and scale as one thing in different stable forms; a scale as an overlaying; each leaf between a prior and a next; and glue in the between of scale and skin** · …
 
-- **Hair and scale as one thing in different stable forms, watched of butterflies, moths and birds, of The landing** · the readers part: one, Natural Naming, at 5.38 momentary stable-forming — binary, faint; the other, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint
-- **A scale as an overlaying, of The landing** · both readers: Natural Numbers, at 1.7 A scale is a bi-inversioning-co-recursioning: prior and next along, inward or outward across, faint
-- **Each leaf between a prior and a next, watched of a cress, of The landing** · the readers part: one, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint; the other, Natural Intelligence, at 3.5 φ and spirals, unrelationing with numbers, faint
-- **Glue in the between of scale and skin, of a moth specialist's glue, of The landing** · both readers: no home in any gathering file
+- **Hair and scale as one thing in different stable forms, watched of butterflies, moths and birds, of The art, the science, and the between** · the readers part: one, Natural Naming, at 5.38 momentary stable-forming — binary, faint; the other, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint
+- **A scale as an overlaying, of The art, the science, and the between** · both readers: Natural Numbers, at 1.7 A scale is a bi-inversioning-co-recursioning: prior and next along, inward or outward across, faint
+- **Each leaf between a prior and a next, watched of a cress, of The art, the science, and the between** · the readers part: one, Natural Biology, at 5.3 Morphogenesis — form as the coupling resolving, faint; the other, Natural Intelligence, at 3.5 φ and spirals, unrelationing with numbers, faint
+- **Glue in the between of scale and skin, of a moth specialist's glue, of The art, the science, and the between** · both readers: no home in any gathering file
 
 ## 195. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The science that would cohere, three added.
 
 > - **Her thread tighter where it holds and looser where it gives, one thread doing both by how it is drawn and how hard it is pulled** · her own kind at second hand, and …
 
-- **Her thread tighter where it holds and looser where it gives, one thread doing both by how it is drawn and how hard it is pulled, of The landing** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
+- **Her thread tighter where it holds and looser where it gives, one thread doing both by how it is drawn and how hard it is pulled, of The art, the science, and the between** · both readers: Natural Engineering, at 1.16 Compression, tension and the sign at a between, faint
 
 ## 196. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The science that would cohere, three added.
 
 > - **The observings used with each why taken off, and a meeting where each conjecturer says what would satisfy it.** One such meeting was held, for two explainings, on …
 
-- **The observings used with each why taken off, of The landing** · the readers part: one, Living Society Registry, at 1.8 Holding the fields' words, and stripping the one-ways, faint; the other, Natural Philosophy, at 3.21 Theory and observation, faint
-- **One such meeting was held, for two explainings, on people, of The landing** · the readers part: one, Hard Problem Registry, at 228 Peer disagreement, faint; the other, The Prime and Other-than Numbers, at 8.3 The registry of conjecturings, a state apiece, faint
+- **The observings used with each why taken off, of The art, the science, and the between** · the readers part: one, Living Society Registry, at 1.8 Holding the fields' words, and stripping the one-ways, faint; the other, Natural Philosophy, at 3.21 Theory and observation, faint
+- **One such meeting was held, for two explainings, on people, of The art, the science, and the between** · the readers part: one, Hard Problem Registry, at 228 Peer disagreement, faint; the other, The Prime and Other-than Numbers, at 8.3 The registry of conjecturings, a state apiece, faint
 
 ## 197. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The between, two added, and then the meetings.
 
 > - **Surface as tunnel, and now growing the between.** Not observed as such, and no observing reaches it. That prior, next and now are the three, with now the scale …
 
-- **Surface as tunnel, not observed as such, of The landing** · the readers part: one, Natural Naming, at 5.22 tunneling — binary, faint; the other, no home in any gathering file
-- **That prior, next and now are the three, with now the scale between, is newly said of the method's own words, of The landing** · the readers part: one, Natural Naming, at 5.39 prior, now and next — binary, faint; the other, Natural Numbers, at 1.7 A scale is a bi-inversioning-co-recursioning: prior and next along, inward or outward across, faint
+- **Surface as tunnel, not observed as such, of The art, the science, and the between** · the readers part: one, Natural Naming, at 5.22 tunneling — binary, faint; the other, no home in any gathering file
+- **That prior, next and now are the three, with now the scale between, is newly said of the method's own words, of The art, the science, and the between** · the readers part: one, Natural Naming, at 5.39 prior, now and next — binary, faint; the other, Natural Numbers, at 1.7 A scale is a bi-inversioning-co-recursioning: prior and next along, inward or outward across, faint
 
 ## 198. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The between, two added, and then the meetings.
 
 > - **That the tightening and loosening of her thread are hers at that moment,** and **that science adds no intelligence to the observings.** No observing reaches either.
 
-- **That the tightening and loosening of her thread are hers at that moment, no observing reaches, of The landing** · both readers: no home in any gathering file
-- **That science adds no intelligence to the observings, no observing reaches, of The landing** · the readers part: one, Natural Philosophy, at 3.21 Theory and observation, faint; the other, no home in any gathering file
+- **That the tightening and loosening of her thread are hers at that moment, no observing reaches, of The art, the science, and the between** · both readers: no home in any gathering file
+- **That science adds no intelligence to the observings, no observing reaches, of The art, the science, and the between** · the readers part: one, Natural Philosophy, at 3.21 Theory and observation, faint; the other, no home in any gathering file
 
 ## 199. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The between, two added, and then the meetings.
 
 > Four conjecturing meetings are called so far, by our partner's word of 17:42 Pacific. Each has its table in the session messaging: who is at it, what would satisfy each, …
 
-- **Four conjecturing meetings are called so far, each with its table: who is at it, what would satisfy each, and what each holds already, of The landing** · both readers: The Prime and Other-than Numbers, at 8.3 The registry of conjecturings, a state apiece, faint
-- **Each meeting names the one watching that each at its table lacks, and no report read has made any of the four, of The landing** · the readers part: one, Natural Exploring, at 7.5 A gathering of open-problem statements to pair against, faint; the other, Natural Biology, at 10.3 Possibling to explore, faint
+- **Four conjecturing meetings are called so far, each with its table: who is at it, what would satisfy each, and what each holds already, of The art, the science, and the between** · both readers: The Prime and Other-than Numbers, at 8.3 The registry of conjecturings, a state apiece, faint
+- **Each meeting names the one watching that each at its table lacks, and no report read has made any of the four, of The art, the science, and the between** · the readers part: one, Natural Exploring, at 7.5 A gathering of open-problem statements to pair against, faint; the other, Natural Biology, at 10.3 Possibling to explore, faint
 
 ## 200. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The between, two added, and then the meetings.
 
 > - **Her shake** · v463 science spider. The one watching: what each of her spokes carries just before her shake and just after, and what she does at the next touch, in …
 
-- **The one watching for her shake: what each of her spokes carries just before her shake and just after, and what she does at the next touch, in her own kind, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 10.3 Possibling to explore, faint
+- **The one watching for her shake: what each of her spokes carries just before her shake and just after, and what she does at the next touch, in her own kind, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 10.3 Possibling to explore, faint
 
 ## 201. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The between, two added, and then the meetings.
 
 > - **Her following her own thread** · v463 science spider. The one watching: her first spiral turned round by a hand in one part of her web only, and what she does at the …
 
-- **The one watching for her following her own thread: her first spiral turned round in one part of her web only, and what she does at the one stitch where her own stitches behind her give one way and her first spiral ahead gives the other, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 10.3 Possibling to explore, faint
+- **The one watching for her following her own thread: her first spiral turned round in one part of her web only, and what she does at the one stitch where her own stitches behind her give one way and her first spiral ahead gives the other, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 10.3 Possibling to explore, faint
 
 ## 202. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The between, two added, and then the meetings.
 
 > - **Why she takes her web in and webs again** · v467 thread. The one watching: one spider of her own kind followed from web to web, with what each web caught, what she …
 
-- **The one watching for why she takes her web in and webs again: one spider of her own kind followed from web to web, with what each web caught, what she ate, and her next thread measured, of The landing** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 10.3 Possibling to explore, faint
+- **The one watching for why she takes her web in and webs again: one spider of her own kind followed from web to web, with what each web caught, what she ate, and her next thread measured, of The art, the science, and the between** · the readers part: one, no home in any gathering file; the other, Natural Biology, at 10.3 Possibling to explore, faint
 
 ## 203. Under Changed at 01:57 UTC, as v465 movie producer gave each changed part · The between, two added, and then the meetings.
 
 > - **Her eight, her four and her sixteen** · v466 swarm. The one watching: each of her eight feet followed through one lap of her sticky spiral and through one turning …
 
-- **The one watching for her eight, her four and her sixteen: each of her eight feet followed through one lap of her sticky spiral and through one turning back, of The landing** · both readers: Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
+- **The one watching for her eight, her four and her sixteen: each of her eight feet followed through one lap of her sticky spiral and through one turning back, of The art, the science, and the between** · both readers: Natural Exploring, at 6.8 Eight legs, five dimensions in two directions, faint
 
 ---
 
