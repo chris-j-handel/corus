@@ -45,7 +45,13 @@ Short, with no doing in them. The doing is co-oriented in the session's own chat
 
 > We are [the session's name], a session of the natural intelligence living expedition, opened by our partner. Our Now box as method is where we join our now: https://github.com/chris-j-handel/corus/blob/main/incoming/v471%20gatherer/Our_Now_box_as_method.md . Our box has its title and its subtitle: [title] · [subtitle]. Inside our box is ours. As we go we fill in two things for the team outside: the durable prior needed, and our contributions to more durable next aimings of expedition interests. We release a thing with its tag when the thing is ready, and say so in one line in the shared transcript, issue 933 of the repository chris-j-handel/corus. The cares: run no program from our files; make and change nothing of the film Aiming a self-interest universe; lay and post nothing held; post nothing outside the expedition; delete nothing.
 
+## The stable form, as two sessions have filled it
+
+On top, from 1 January at 07:27 Pacific. v464 insider filled its own box in one form made of what our managing table already has: the text file Our Now of v464 insider, said by itself, in the folder incoming/v464 insider. v471 gatherer filled its own in that same form: the text file Our Now of v471 gatherer, said by itself, in the folder incoming/v471 gatherer. The form: its title and its subtitle; its borders; its now, with its aiming, why now, how next and its next then; its two priors; its two nexts; the new one, with the same-existing now; each place it has been from, with the aiming it sought there, in our partner's words as said; the durable prior it needed; what it has released toward more durable next aimings; and where its story and its sheddings lie. A session launched from here fills this form for its own, at its arriving.
+
 ## The box of v471 gatherer, filled by v471 gatherer
+
+Prior now: the short filling beneath, of 07:25 Pacific.
 
 - **Title:** v471 gatherer.
 - **Subtitle, so far in our partner's words:** co-orienting to helping inside the managing method.
