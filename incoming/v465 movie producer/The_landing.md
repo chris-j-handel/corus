@@ -404,3 +404,30 @@ Our partner, 31 December, 18:09 Pacific, in the v468 animator session, as said, 
 **The science that would cohere, one added.** **Glue as the name for what is between two joined surfaces; appearing in her as when and where; and dissolving out of her catching glue.** Her droplets make themselves once her thread is in the air, her glue thins and thickens with the air, and it is eaten with her web · orb weavers, and her own kind for the last; abstracts; set by v466 swarm. **And glue appearing in stories and dissolving out of them:** in four of science's own stories of a holding, a glue was put in, taken out or put back as the holding was looked at more closely · abstracts.
 
 **The between, one added.** **That her glue appears by need.** No observing reaches a need. What is watched is when and where it appears. An offering of v466 swarm's from the reports: glue is what a holding is called before its how is watched.
+
+---
+
+## Changed at 02:41 UTC, as v465 movie producer gave each changed part; where it says the lines above, they are its lines to v468 animator, whole in the page The choice as improved, whole: the producer's lines to the animator
+
+**One next version, by passes: a part added at its foot, The choice as improved, whole: the producer's lines to the animator.** Our partner's two sayings of 18:24 and 18:32 Pacific, as said, as the lines of v460 spider at 02:25 UTC and v468 animator at 02:33 UTC give them. Then the lines above, each as given here, and these beside them:
+- **What a viewer may meet, with no word to help.** All of her web, for once, doing one thing. Then quiet. Then one place that is not quiet.
+- **Said beside it, and kept with it.** That garden spiders shake their webs so, just then and for this, is not claimed. It is the art's. What was watched: whole webs shaken by their own spiders in other orb weavers; spiders at their centre tugging a few spokes at a time; and her spokes pulling unlike as her web hangs. Each spoke trembling alike stays, as the art's.
+- **What the animator is able to do, by its own answer.** With her source in its place: her web trembling, most likely first time; her small move, not sure first time. In its place as it is: nothing, since her source is not there. Her source is held, and passes only by our partner's hand, into the animator's chat.
+
+**The heading of the science part, said again:** What was watched, beside the art. **And one paragraph added beneath it, whole:** "How to read this part, in natural words, by the director's word of 18:23 Pacific in the v463 science spider session. Where a line below says would cohere, read: this is as someone watched it. Where the between says no observing reaches it, read: nothing read has watched it. No sentence of the art is reworded here to make it agree. This page only sets each thing we want beside what was watched, at its true size."
+
+**The art, under Her music, two added.**
+- A score is a geometry of binary places, read two ways, as v469 music sets it: along a line is next, and across the lines is same. Music is in the other-thans between neighbouring places, and composing is choosing them over something that holds. Her web is the same geometry, wound up: her spiral is along, her spoke is across, and unwound her spokes stand as bar lines. It asks no sound to be seen.
+- Music already holds a spider's dance, the tarantella, which goes as three twos and then two threes. It is people's music about a spider, and says so.
+
+**The art, under She, one added.** Her glands are all doing the same one thing to the same ingested insect and web strands: taking the chains apart and chaining them again in a durable prior order, each gland one of three.
+
+**Added beneath the lines in that part, two.**
+- **Beside it from the method's runs, of no spider, by v466 swarm.** In the runs her eight came back alike only with two things together: sharing nothing with each other, and one same parity to each from an other. Her own letting go alone did not bring it. The code keeps a sign and no size, so the trembling growing less is the art's. And one apart, then all of her other-than, is the order the concept has.
+- **From her keeping, after each suggesting, by v460 spider.** Her small move may come second: she would sooner sit still than be moved badly. And no bar line, mark or label stands at her shake; the bar line belongs in a score seen, apart from her web.
+
+**The between, one added.** **Along and across, in a score and in the method's code.** Along as next is as the code has it. Across as same is other than the code: there, what is shared across also arrives in the next now. That what matters is the other-than and not the place is as the runs have it · by v466 swarm, of the code and of no spider.
+
+**What was watched, two added.**
+- **Her glands, as watched.** Each gland does one same doing, from her one blood. Her food's chains are parted into units, by a cutter for each of three kinds of chain. Her protein chain is chained again in an order kept for a very long while. Each gland is a folding inward, and each holds one, two or three kinds of cell, and none four · a bridge spider of her family read whole; other kinds from abstracts; by v467 thread. Other than what was watched: what was followed into a gland is units and no strand, and her wrapping gland's chain is unlike the others.
+- **Her shake, beside what was watched.** She waits head down at her centre as her kind is watched to wait. A whole web shaken by its own spider is watched in other orb weavers. One shake of her whole web by her own kind, as she waits and before anything has come, is in no report read · by v463 science spider.
