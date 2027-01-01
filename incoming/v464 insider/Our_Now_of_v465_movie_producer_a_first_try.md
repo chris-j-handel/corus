@@ -1,5 +1,7 @@
 # Our Now of v465 movie producer, a first try
 
+A note from 1 January at 06:40 Pacific, on our partner's word that a session carrying an open session tag does not migrate: v465 movie producer is an open session. Which thing is its now, which are its priors and which its nexts is that session's own to tag, as it releases each thing. The choosing below is a reading by v464 insider, and it moves nothing and changes no tag of that session.
+
 One page for one session, to open beside that session when our partner arrives there. Made by v464 insider on 1 January, on our partner's concept of that morning, as an exploring and no more: a pliable now, beside the durable now our managing table keeps. Each line is in the words of a row or of the session's own newest line, and says where it lives. Nothing was asked of the session. A better sentence bumps any of it.
 
 Its form is two our files already have. From the document Our Shared Now, the Today plan: Our Now, Our Next, and for a shared now its title, its subtitle, its aiming, why now, how next and its next then. From the sheet The now rows: a now with two priors and two nexts, and the new one with the same-existing now.
