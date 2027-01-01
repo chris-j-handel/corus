@@ -1,0 +1,40 @@
+Sheet,Column,What it holds,Where it comes from
+All,The film,"Webbing a universe is aiming, the animation this workbook goes with. It is a simulation built after published accounts of how the garden cross spider builds, not a recording of one spider.",The film's Sources view
+All,A scene,"One now of the sticky spiral: one stitch where the spiral crosses a radius. The nows run 0 to 440, so there are 441 scenes. The film has 854 stitches in all; the others belong to the bridge, hub, radii, first spiral and finishing, and are not scenes here.",The film's own timeline
+All,Times,"Seconds of film at 1× speed, counted from the first frame. The film opens at Auto pace, which runs the long stages faster; that clock has its own column. The whole film is 710.2 s at 1× and 318.6 s at Auto pace.",The film's own timeline
+All,Left out,"The rest of each number’s row in your sheet (two before, one before, one after, two after, closed with, open with, outside, how and why, naming cascaded) is not repeated here.","Your sheet, The 441 now boxes"
+Scenes,Scene,"The now, 0 to 440, in the order she lays them: from the rim inward.",The film's own timeline
+Scenes,"Film time, s",When this scene’s stitch is made.,The film's own timeline
+Scenes,Radius,Which of the 26 radii the crossing is on. Radius 0 points straight up and the rest are counted clockwise.,The film's own timeline
+Scenes,Lap from hub,"The crossing’s place on its radius, counted out from the hub: 1 is the innermost lap. She starts at lap 20, the widest part of the web reaches lap 21, and she winds in to lap 1.",The film's own timeline
+Scenes,Move,"What she does between the scene before and this stitch. In is in along the radius she is on; across is over to the next radius, crossing the first spiral where it still lies between; out is out along that next radius. Straight across is the same step where the radii are close enough to need no in and out.",The film's own timeline
+Scenes,Her line,"Her line of the story, on the scene where it begins. She speaks 6 times while laying the count; every line of the film is on the sheet Her story.","The film’s story box, written for the film"
+Scenes,Pitch,"Cycles a second at which this now sounds with Sound on: the number itself, doubled until it is at least 110. Nought is silent, so its cell is empty.","The film's sound rule, a choice made for the film"
+Scenes,Marks,"What else belongs to this crossing: a lesson opening, a fly, her runs out along a radius, the coil’s near return.","The film's own timeline, and arithmetic for the coil"
+Scenes,Far side with 440,"As in your sheet: 440 less the now, and nought for nought.","Your sheet, The 441 now boxes"
+Scenes,Far side's pitch,"The pitch of the far side, by the same rule as Pitch.","The film's sound rule, a choice made for the film"
+Scenes,Now to far side,"The now and its far side as a ratio in lowest terms. Empty at 0 and 440, where one of the two is nought.",Arithmetic on the scene number
+Scenes,Form,"As in your sheet, the column Its form.","Your sheet, The 441 now boxes"
+Scenes,"Odd or even, span",As in your sheet.,"Your sheet, The 441 now boxes"
+Scenes,Name by rounds of sixteen,As in your sheet.,"Your sheet, The 441 now boxes"
+Scenes,Radius from the waist,As in your sheet: how far the now is from 220.,"Your sheet, The 441 now boxes"
+Scenes,Far side with 120,As in your sheet.,"Your sheet, The 441 now boxes"
+Scenes,Sweep,"Which stretch between turn-backs the scene is in, 1 to 7. The first six are part-laps below the hub, of 6, 5, 8, 9, 10, 16 scenes; the seventh is the long spiral in, of 387 scenes.",The film's own timeline
+Scenes,Way round,"The way she travels to reach this crossing, as the film shows it. Empty for scene 0, which has no scene before it.",The film's own timeline
+Scenes,Turns back after,yes where she doubles back after this stitch.,The film's own timeline
+Scenes,From the hub,Distance of the crossing from the hub in the film’s drawing units. The outermost crossing is 427 out and the innermost 77.,The film's own timeline
+Scenes,"Radius points, °","The direction of that radius, in degrees clockwise from straight up.",The film's own timeline
+Scenes,Seconds since last,Film seconds at 1× since the scene before: her pace. A turn-back adds one extra stitch to the gap after it.,The film's own timeline
+Scenes,"At auto pace, s",When the stitch is made on the film’s Auto pace clock.,The film's own timeline
+Scenes,Coil: from the middle,"On the count’s coil in the Side by side view, the point stands the square root of the scene number from the middle.",Arithmetic on the scene number
+Scenes,Coil: turns round,"On the same coil, how many turns round the point lies, counted from point 1.",Arithmetic on the scene number
+Scenes,Sixteenth from 1,"yes at 1, 17, 33 and every sixteenth scene after, to 433.",Arithmetic on the scene number
+Scenes,Story line,The number of the line showing in the story box at this scene. See the sheet Her story.,The film's own timeline
+Her story,Line,"Every line of the story box in order, 1 to 54, through the whole film.",The film’s story box
+Her story,"Film time, s",When the line appears.,The film's own timeline
+Her story,"At auto pace, s",The same moment on the Auto pace clock.,The film's own timeline
+Her story,Stage,The stage of building the line belongs to.,The film's own timeline
+Her story,Her line,"The line in her voice, as the story box shows it.",Written for the film
+Her story,The film's caption,"The caption shown under the title at the same moment, in the third person.","Written for the film, after the reported behaviour"
+Her story,Begins on scene,"For a line that appears during the sticky spiral, the scene on which it begins.",The film's own timeline
+Her story,Lesson that opens here,A lesson whose button opens the film while this line is showing.,The film’s Lessons view

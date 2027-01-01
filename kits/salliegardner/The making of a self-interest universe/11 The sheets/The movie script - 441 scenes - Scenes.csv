@@ -1,0 +1,442 @@
+Scene,"Film time, s",Radius,Lap from hub,Move,Her line,Pitch,Marks,Far side with 440,Far side's pitch,Now to far side,Form,"Odd or even, span",Name by rounds of sixteen,Radius from the waist,Far side with 120,Sweep,Way round,Turns back after,From the hub,"Radius points, °",Seconds since last,"At auto pace, s",Coil: from the middle,Coil: turns round,Sixteenth from 1,Story line
+0,318.22,17,20,Turns around at the rim; out along the radius,At the rim I turn around. Outward becomes inward.,,"The count begins: she has turned around at the rim; Lesson 10, The same web as a tunnel, opens 5.6 s before this stitch",0,,,—,even,,220,0,1,,,422.5,227.7,,157.21,0,0,,36
+1,319.38,16,21,"In, across first spiral, out",My leg finds the last sticky lap. I fasten one reach inside.,128,"Lesson 11, The rows as chords, opens 0.2 s before this stitch; Lesson 12, Four pictures, one clock, opens 0.2 s before this stitch",439,439,1 to 439,—,"odd, now",1-now-existing,219,119,1,counter-clockwise,,423.7,215.7,1.17,158.33,1,0,yes,37
+2,320.64,15,21,"In, across first spiral, out",,128,,438,438,1 to 219,prime,"even, now",2-now-possibling,218,118,1,counter-clockwise,,426,203.9,1.26,159.42,1.414,0.125,,37
+3,321.96,14,21,"In, across first spiral, out",,192,,437,437,3 to 437,prime,"odd, now",3-now-co-observing,217,117,1,counter-clockwise,,426.5,191.5,1.31,160.57,1.732,0.223,,37
+4,323.17,13,21,"In, across first spiral, out",,128,,436,436,1 to 109,2²,"even, now",4-now-co-same-existing,216,116,1,counter-clockwise,,425.9,179.6,1.22,161.62,2,0.3063,,37
+5,324.46,12,20,"In, across first spiral, out",,160,,435,435,1 to 87,prime,"odd, now",5-now-co-existing,215,115,1,counter-clockwise,yes,425.6,167.3,1.28,162.74,2.236,0.3801,,37
+6,325.97,13,20,"Turns back; in, across first spiral, out",,192,,434,434,3 to 217,2 · 3,"even, now",6-now-co-possibling,214,114,2,clockwise,,408.4,179.6,1.52,164.06,2.449,0.447,,37
+7,326.98,14,20,"In, across first spiral, out",,112,,433,433,7 to 433,prime,"odd, now",7-now-observing,213,113,2,clockwise,,407.8,191.5,1.01,164.94,2.646,0.5087,,37
+8,328.09,15,20,"In, across first spiral, out",,128,,432,432,1 to 54,2³,"even, now",8-now-same-existing,212,112,2,clockwise,,407.8,203.9,1.11,165.9,2.828,0.5662,,37
+9,329.15,16,20,"In, across first spiral, out",,144,,431,431,9 to 431,3²,"odd, next",9-next-co-discovering,211,111,2,clockwise,,405.8,215.7,1.06,166.82,3,0.6203,,37
+10,330.11,17,19,"In, across first spiral, out",,160,,430,430,1 to 43,2 · 5,"even, next",10-next-co-possibling,210,110,2,clockwise,yes,403.5,227.7,0.97,167.66,3.162,0.6715,,37
+11,331.37,16,19,"Turns back; in, across first spiral, out","More room below my hub, so I double back with part-laps.",176,,429,429,1 to 39,prime,"odd, next",11-next-co-observing,209,109,3,counter-clockwise,,389.4,215.7,1.25,168.66,3.317,0.7203,,38
+12,332.25,15,19,"In, across first spiral, out",,192,,428,428,3 to 107,2² · 3,"even, next",12-next-co-same-existing,208,108,3,counter-clockwise,,389.2,203.9,0.88,169.25,3.464,0.7669,,38
+13,333.16,14,19,"In, across first spiral, out",,208,,427,427,13 to 427,prime,"odd, next",13-next-discovering,207,107,3,counter-clockwise,,389.4,191.5,0.91,169.86,3.606,0.8116,,38
+14,334,13,19,"In, across first spiral, out",,112,,426,426,7 to 213,2 · 7,"even, next",14-next-possibling,206,106,3,counter-clockwise,,390.3,179.6,0.85,170.4,3.742,0.8546,,38
+15,334.91,12,19,"In, across first spiral, out",,120,,425,425,3 to 85,3 · 5,"odd, next",15-next-observing,205,105,3,counter-clockwise,,388.3,167.3,0.91,170.88,3.873,0.8962,,38
+16,335.91,11,19,"In, across first spiral, out",,128,,424,424,2 to 53,2⁴,"even, next",16-next-same-existing,204,104,3,counter-clockwise,,386.8,155.3,1,171.38,4,0.9364,,38
+17,336.94,10,19,"In, across first spiral, out",,136,,423,423,17 to 423,prime,"odd, now","1-now-existing, sixteen up 1",203,103,3,counter-clockwise,,384.2,142.9,1.03,171.89,4.123,0.9754,yes,38
+18,337.9,9,18,"In, across first spiral, out",,144,,422,422,9 to 211,2 · 3²,"even, now","2-now-possibling, sixteen up 1",202,102,3,counter-clockwise,yes,381.6,131.4,0.96,172.37,4.243,1.0133,,38
+19,339.13,10,18,"Turns back; in, across first spiral, out",,152,,421,421,19 to 421,prime,"odd, now","3-now-co-observing, sixteen up 1",201,101,4,clockwise,,367,142.9,1.23,172.99,4.359,1.0501,,38
+20,339.98,11,18,"In, across first spiral, out",,160,,420,420,1 to 21,2² · 5,"even, now","4-now-co-same-existing, sixteen up 1",200,100,4,clockwise,,369.6,155.3,0.85,173.41,4.472,1.086,,38
+21,340.82,12,18,"In, across first spiral",,168,,419,419,21 to 419,3 · 7,"odd, now","5-now-co-existing, sixteen up 1",199,99,4,clockwise,,370.6,167.3,0.84,173.83,4.583,1.121,,38
+22,342.04,13,18,"In, across first spiral, out",,176,,418,418,1 to 19,2 · 11,"even, now","6-now-co-possibling, sixteen up 1",198,98,4,clockwise,,370.9,179.6,1.22,174.44,4.69,1.1552,,38
+23,343.2,14,18,"In, across first spiral, out",,184,,417,417,23 to 417,prime,"odd, now","7-now-observing, sixteen up 1",197,97,4,clockwise,,371.4,191.5,1.16,175.02,4.796,1.1887,,38
+24,343.94,15,18,Across first spiral,,192,,416,416,3 to 52,2³ · 3,"even, now","8-now-same-existing, sixteen up 1",196,96,4,clockwise,,372.5,203.9,0.75,175.39,4.899,1.2214,,38
+25,345.15,16,18,"In, across first spiral, out","Where the sticky line meets the first spiral, I bite the first away.",200,,415,415,5 to 83,5²,"odd, next","9-next-co-discovering, sixteen up 1",195,95,4,clockwise,,370.6,215.7,1.2,176,5,1.2534,,39
+26,346.27,17,18,"In, across first spiral, out",,208,,414,414,13 to 207,2 · 13,"even, next","10-next-co-possibling, sixteen up 1",194,94,4,clockwise,,368.9,227.7,1.13,176.56,5.099,1.2848,,39
+27,347.59,18,17,"In, across first spiral, out",,216,,413,413,27 to 413,3³,"odd, next","11-next-co-observing, sixteen up 1",193,93,4,clockwise,yes,365.9,240.3,1.31,177.22,5.196,1.3157,,39
+28,349.13,17,17,"Turns back; in, across first spiral, out",,112,,412,412,7 to 103,2² · 7,"even, next","12-next-co-same-existing, sixteen up 1",192,92,5,counter-clockwise,,351.9,227.7,1.55,177.99,5.292,1.3459,,39
+29,350.06,16,17,"In, across first spiral, out",,116,,411,411,29 to 411,prime,"odd, next","13-next-discovering, sixteen up 1",191,91,5,counter-clockwise,,352.2,215.7,0.93,178.45,5.385,1.3756,,39
+30,351.06,15,17,"In, across first spiral, out",,120,,410,410,3 to 41,2 · 3 · 5,"even, next","14-next-possibling, sixteen up 1",190,90,5,counter-clockwise,,354.4,203.9,1,178.95,5.477,1.4049,,39
+31,352.11,14,17,"In, across first spiral, out",,124,,409,409,31 to 409,prime,"odd, next","15-next-observing, sixteen up 1",189,89,5,counter-clockwise,,353.6,191.5,1.04,179.48,5.568,1.4336,,39
+32,353.07,13,17,"In, across first spiral, out",,128,,408,408,4 to 51,2⁵,"even, next","16-next-same-existing, sixteen up 1",188,88,5,counter-clockwise,,354.1,179.6,0.97,179.96,5.657,1.4619,,39
+33,354.1,12,17,"In, across first spiral, out",,132,,407,407,3 to 37,3 · 11,"odd, now","1-now-existing, sixteen up 2",187,87,5,counter-clockwise,,353.4,167.3,1.03,180.47,5.745,1.4897,yes,39
+34,355.24,11,17,"In, across first spiral, out",,136,,406,406,17 to 203,2 · 17,"even, now","2-now-possibling, sixteen up 2",186,86,5,counter-clockwise,,352.3,155.3,1.14,181.04,5.831,1.5172,,39
+35,356.39,10,17,"In, across first spiral, out",,140,,405,405,7 to 81,5 · 7,"odd, now","3-now-co-observing, sixteen up 2",185,85,5,counter-clockwise,,348.7,142.9,1.15,181.62,5.916,1.5442,,39
+36,357.48,9,17,"In, across first spiral, out",,144,,404,404,9 to 101,2² · 3²,"even, now","4-now-co-same-existing, sixteen up 2",184,84,5,counter-clockwise,,345.8,131.4,1.09,182.16,6,1.5709,,39
+37,358.45,8,16,"Across first spiral, out",,148,,403,403,37 to 403,prime,"odd, now","5-now-co-existing, sixteen up 2",183,83,5,counter-clockwise,yes,341.3,116.6,0.97,182.65,6.083,1.5971,,39
+38,360.11,9,16,"Turns back; in, across first spiral, out",,152,,402,402,19 to 201,2 · 19,"even, now","6-now-co-possibling, sixteen up 2",182,82,6,clockwise,,329.1,131.4,1.66,183.48,6.164,1.6231,,39
+39,361.02,10,16,"In, across first spiral, out",,156,,401,401,39 to 401,3 · 13,"odd, now","7-now-observing, sixteen up 2",181,81,6,clockwise,,331.3,142.9,0.9,183.93,6.245,1.6487,,39
+40,361.97,11,16,"In, across first spiral, out",,160,,400,400,1 to 10,2³ · 5,"even, now","8-now-same-existing, sixteen up 2",180,80,6,clockwise,,334.4,155.3,0.96,184.41,6.325,1.6739,,39
+41,362.91,12,16,"In, across first spiral, out",,164,,399,399,41 to 399,prime,"odd, next","9-next-co-discovering, sixteen up 2",179,79,6,clockwise,,335.2,167.3,0.93,184.88,6.403,1.6989,,39
+42,363.76,13,16,"In, across first spiral, out",,168,,398,398,21 to 199,2 · 3 · 7,"even, next","10-next-co-possibling, sixteen up 2",178,78,6,clockwise,,336.8,179.6,0.85,185.3,6.481,1.7236,,39
+43,364.55,14,16,"In, across first spiral, out",,172,,397,397,43 to 397,prime,"odd, next","11-next-co-observing, sixteen up 2",177,77,6,clockwise,,336.7,191.5,0.8,185.7,6.557,1.7479,,39
+44,365.41,15,16,"In, across first spiral, out",,176,,396,396,1 to 9,2² · 11,"even, next","12-next-co-same-existing, sixteen up 2",176,76,6,clockwise,,337.4,203.9,0.86,186.13,6.633,1.772,,39
+45,366.23,16,16,"In, across first spiral, out",,180,,395,395,9 to 79,3² · 5,"odd, next","13-next-discovering, sixteen up 2",175,75,6,clockwise,,335,215.7,0.82,186.54,6.708,1.7958,,39
+46,367,17,16,"In, across first spiral, out",,184,,394,394,23 to 197,2 · 23,"even, next","14-next-possibling, sixteen up 2",174,74,6,clockwise,,333.3,227.7,0.77,186.92,6.782,1.8194,,39
+47,367.95,18,16,"In, across first spiral, out",,188,,393,393,47 to 393,prime,"odd, next","15-next-observing, sixteen up 2",173,73,6,clockwise,,332.1,240.3,0.95,187.4,6.856,1.8427,,39
+48,369.2,19,16,"In, across first spiral, out",,192,,392,392,6 to 49,2⁴ · 3,"even, next","16-next-same-existing, sixteen up 2",172,72,6,clockwise,,328.9,254.9,1.25,188.02,6.928,1.8657,,39
+49,370.54,20,16,"In, across first spiral, out",,196,,391,391,49 to 391,7²,"odd, now","1-now-existing, sixteen up 3",171,71,6,clockwise,,324.5,269.3,1.34,188.69,7,1.8885,yes,39
+50,371.8,21,16,"In, across first spiral, out",,200,,390,390,5 to 39,2 · 5²,"even, now","2-now-possibling, sixteen up 3",170,70,6,clockwise,,322,282.2,1.26,189.32,7.071,1.9111,,39
+51,372.9,22,16,"In, across first spiral, out",,204,,389,389,51 to 389,3 · 17,"odd, now","3-now-co-observing, sixteen up 3",169,69,6,clockwise,,319,295.8,1.1,189.87,7.141,1.9335,,39
+52,373.77,23,16,"In, across first spiral",,208,,388,388,13 to 97,2² · 13,"even, now","4-now-co-same-existing, sixteen up 3",168,68,6,clockwise,,317.5,309.1,0.87,190.31,7.211,1.9556,,39
+53,374.63,24,15,"Across first spiral, out",,212,,387,387,53 to 387,prime,"odd, now","5-now-co-existing, sixteen up 3",167,67,6,clockwise,yes,314.6,326.2,0.86,190.74,7.28,1.9775,,39
+54,376.19,23,15,"Turns back; in, across first spiral, out",,216,,386,386,27 to 193,2 · 3³,"even, now","6-now-co-possibling, sixteen up 3",166,66,7,counter-clockwise,,300.2,309.1,1.56,191.52,7.348,1.9993,,39
+55,377.28,22,15,"In, across first spiral, out",,110,,385,385,1 to 7,5 · 11,"odd, now","7-now-observing, sixteen up 3",165,65,7,counter-clockwise,,303.6,295.8,1.1,192.06,7.416,2.0208,,39
+56,378.22,21,15,"In, across first spiral, out",,112,,384,384,7 to 48,2³ · 7,"even, now","8-now-same-existing, sixteen up 3",164,64,7,counter-clockwise,,305.9,282.2,0.93,192.53,7.483,2.0421,,39
+57,379.29,20,15,"In, across first spiral, out",,114,,383,383,57 to 383,3 · 19,"odd, next","9-next-co-discovering, sixteen up 3",163,63,7,counter-clockwise,,308.5,269.3,1.07,193.07,7.55,2.0633,,39
+58,380.45,19,15,"In, across first spiral, out",,116,,382,382,29 to 191,2 · 29,"even, next","10-next-co-possibling, sixteen up 3",162,62,7,counter-clockwise,,311.4,254.9,1.15,193.64,7.616,2.0842,,39
+59,381.5,18,15,"In, across first spiral, out",,118,,381,381,59 to 381,prime,"odd, next","11-next-co-observing, sixteen up 3",161,61,7,counter-clockwise,,314.9,240.3,1.06,194.17,7.681,2.105,,39
+60,382.72,17,15,"In, across first spiral, out",,120,,380,380,3 to 19,2² · 3 · 5,"even, next","12-next-co-same-existing, sixteen up 3",160,60,7,counter-clockwise,,315.9,227.7,1.22,194.78,7.746,2.1256,,39
+61,383.81,16,15,"In, across first spiral, out",,122,,379,379,61 to 379,prime,"odd, next","13-next-discovering, sixteen up 3",159,59,7,counter-clockwise,,319.2,215.7,1.08,195.25,7.81,2.1461,,39
+62,384.95,15,15,"In, across first spiral, out",,124,,378,378,31 to 189,2 · 31,"even, next","14-next-possibling, sixteen up 3",158,58,7,counter-clockwise,,319,203.9,1.15,195.59,7.874,2.1663,,39
+63,385.63,14,15,Across first spiral,,126,,377,377,63 to 377,3² · 7,"odd, next","15-next-observing, sixteen up 3",157,57,7,counter-clockwise,,319.5,191.5,0.68,195.78,7.937,2.1864,,39
+64,386.76,13,15,"In, across first spiral, out",,128,,376,376,8 to 47,2⁶,"even, next","16-next-same-existing, sixteen up 3",156,56,7,counter-clockwise,,318.6,179.6,1.12,196.11,8,2.2064,,39
+65,387.92,12,15,"In, across first spiral, out",,130,,375,375,13 to 75,5 · 13,"odd, now","1-now-existing, sixteen up 4",155,55,7,counter-clockwise,,317.5,167.3,1.17,196.44,8.062,2.2262,yes,39
+66,388.7,11,15,"In, across first spiral, out",,132,The thread she laid to reach this crossing is cut away with the fly at 676.3 s,374,374,3 to 17,2 · 3 · 11,"even, now","2-now-possibling, sixteen up 4",154,54,7,counter-clockwise,,317.1,155.3,0.78,196.66,8.124,2.2458,,39
+67,389.48,10,15,"In, across first spiral, out",,134,,373,373,67 to 373,prime,"odd, now","3-now-co-observing, sixteen up 4",153,53,7,counter-clockwise,,314.4,142.9,0.78,196.88,8.185,2.2653,,39
+68,390.22,9,15,"In, across first spiral, out",,136,,372,372,17 to 93,2² · 17,"even, now","4-now-co-same-existing, sixteen up 4",152,52,7,counter-clockwise,,311.5,131.4,0.74,197.09,8.246,2.2846,,39
+69,391.27,8,15,"In, across first spiral, out",,138,,371,371,69 to 371,3 · 23,"odd, now","5-now-co-existing, sixteen up 4",151,51,7,counter-clockwise,,306.8,116.6,1.05,197.4,8.307,2.3038,,39
+70,392.09,7,15,"Across first spiral, out",,140,,370,370,7 to 37,2 · 5 · 7,"even, now","6-now-co-possibling, sixteen up 4",150,50,7,counter-clockwise,,303.5,102.5,0.82,197.63,8.367,2.3229,,39
+71,393.01,6,15,"In, across first spiral, out",,142,,369,369,71 to 369,prime,"odd, now","7-now-observing, sixteen up 4",149,49,7,counter-clockwise,,299.6,89.7,0.92,197.89,8.426,2.3419,,39
+72,393.91,5,15,"In, across first spiral, out",,144,,368,368,9 to 46,2³ · 3²,"even, now","8-now-same-existing, sixteen up 4",148,48,7,counter-clockwise,,295.8,75.6,0.9,198.15,8.485,2.3607,,39
+73,395.03,4,15,"In, across first spiral, out",,146,,367,367,73 to 367,prime,"odd, next","9-next-co-discovering, sixteen up 4",147,47,7,counter-clockwise,,291.7,61,1.12,198.47,8.544,2.3793,,39
+74,395.9,3,15,"In, across first spiral",,148,,366,366,37 to 183,2 · 37,"even, next","10-next-co-possibling, sixteen up 4",146,46,7,counter-clockwise,,287.4,47.1,0.87,198.72,8.602,2.3979,,39
+75,396.65,2,15,"Across first spiral, out",,150,,365,365,15 to 73,3 · 5²,"odd, next","11-next-co-observing, sixteen up 4",145,45,7,counter-clockwise,,284.3,32.2,0.75,198.93,8.66,2.4163,,39
+76,397.72,1,15,"In, across first spiral, out",,152,,364,364,19 to 91,2² · 19,"even, next","12-next-co-same-existing, sixteen up 4",144,44,7,counter-clockwise,,281.9,15.7,1.07,199.24,8.718,2.4346,,39
+77,398.56,0,14,"In, across first spiral, out",,154,,363,363,7 to 33,7 · 11,"odd, next","13-next-discovering, sixteen up 4",143,43,7,counter-clockwise,,280.5,0,0.84,199.48,8.775,2.4528,,39
+78,399.43,25,14,"In, across first spiral, out",,156,,362,362,39 to 181,2 · 3 · 13,"even, next","14-next-possibling, sixteen up 4",142,42,7,counter-clockwise,,279.9,343.1,0.88,199.73,8.832,2.4708,,39
+79,400.28,24,14,"In, across first spiral",,158,"Fly 2 lands by this crossing at 686.6 s of film and tears free at 689.4 s, before she reaches it",361,361,79 to 361,prime,"odd, next","15-next-observing, sixteen up 4",141,41,7,counter-clockwise,,282.2,326.2,0.84,199.95,8.888,2.4888,,39
+80,401.25,23,14,"In, across first spiral, out",,160,,360,360,2 to 9,2⁴ · 5,"even, next","16-next-same-existing, sixteen up 4",140,40,7,counter-clockwise,,284.6,309.1,0.97,200.13,8.944,2.5066,,39
+81,402.17,22,14,"In, across first spiral, out",,162,,359,359,81 to 359,3⁴,"odd, now","1-now-existing, sixteen up 5",139,39,7,counter-clockwise,,287.6,295.8,0.93,200.28,9,2.5243,yes,39
+82,403.33,21,14,"In, across first spiral, out",,164,"Lesson 5, The count, opens 0.3 s before this stitch",358,358,41 to 179,2 · 41,"even, now","2-now-possibling, sixteen up 5",138,38,7,counter-clockwise,,289.7,282.2,1.16,200.47,9.055,2.5419,,39
+83,404.22,20,14,"In, across first spiral, out","Along, across, along, and a stitch at every crossing.",166,,357,357,83 to 357,prime,"odd, now","3-now-co-observing, sixteen up 5",137,37,7,counter-clockwise,,291.3,269.3,0.89,200.62,9.11,2.5594,,40
+84,405.18,19,14,"In, across first spiral, out",,168,,356,356,21 to 89,2² · 3 · 7,"even, now","4-now-co-same-existing, sixteen up 5",136,36,7,counter-clockwise,,294.4,254.9,0.96,200.78,9.165,2.5768,,40
+85,406.08,18,14,"In, across first spiral",,170,,355,355,17 to 71,5 · 17,"odd, now","5-now-co-existing, sixteen up 5",135,35,7,counter-clockwise,,298.3,240.3,0.9,200.93,9.22,2.5941,,40
+86,407.12,17,14,"In, across first spiral, out",,172,,354,354,43 to 177,2 · 43,"even, now","6-now-co-possibling, sixteen up 5",134,34,7,counter-clockwise,,300.9,227.7,1.04,201.1,9.274,2.6113,,40
+87,408.02,16,14,"In, across first spiral, out",,174,,353,353,87 to 353,3 · 29,"odd, now","7-now-observing, sixteen up 5",133,33,7,counter-clockwise,,301.1,215.7,0.9,201.25,9.327,2.6284,,40
+88,408.98,15,14,"In, across first spiral, out",,176,,352,352,1 to 4,2³ · 11,"even, now","8-now-same-existing, sixteen up 5",132,32,7,counter-clockwise,,303.1,203.9,0.96,201.41,9.381,2.6454,,40
+89,409.97,14,14,"In, across first spiral, out",,178,,351,351,89 to 351,prime,"odd, next","9-next-co-discovering, sixteen up 5",131,31,7,counter-clockwise,,302.3,191.5,0.99,201.58,9.434,2.6623,,40
+90,410.91,13,14,"In, across first spiral, out",,180,,350,350,9 to 35,2 · 3² · 5,"even, next","10-next-co-possibling, sixteen up 5",130,30,7,counter-clockwise,,302.7,179.6,0.94,201.74,9.487,2.6791,,40
+91,411.9,12,14,"In, across first spiral, out",,182,,349,349,91 to 349,7 · 13,"odd, next","11-next-co-observing, sixteen up 5",129,29,7,counter-clockwise,,301.5,167.3,0.99,201.9,9.539,2.6958,,40
+92,412.96,11,14,"In, across first spiral, out",,184,"Fly 1 lands by this crossing at 669.6 s of film; she reaches it, cuts it out at 676.3 s and carries it home; The thread she laid to reach this crossing is cut away with the fly at 676.3 s",348,348,23 to 87,2² · 23,"even, next","12-next-co-same-existing, sixteen up 5",128,28,7,counter-clockwise,,298.7,155.3,1.06,202.08,9.592,2.7125,,40
+93,414.03,10,14,"In, across first spiral, out",,186,,347,347,93 to 347,3 · 31,"odd, next","13-next-discovering, sixteen up 5",127,27,7,counter-clockwise,,296.8,142.9,1.07,202.25,9.644,2.729,,40
+94,415.06,9,14,"In, across first spiral, out",,188,,346,346,47 to 173,2 · 47,"even, next","14-next-possibling, sixteen up 5",126,26,7,counter-clockwise,,295,131.4,1.04,202.43,9.695,2.7454,,40
+95,416.36,8,14,"In, across first spiral, out",,190,,345,345,19 to 69,5 · 19,"odd, next","15-next-observing, sixteen up 5",125,25,7,counter-clockwise,,290.8,116.6,1.3,202.64,9.747,2.7618,,40
+96,417.42,7,14,"In, across first spiral, out",,192,,344,344,12 to 43,2⁵ · 3,"even, next","16-next-same-existing, sixteen up 5",124,24,7,counter-clockwise,,287.1,102.5,1.06,202.82,9.798,2.7781,,40
+97,418.17,6,14,"In, across first spiral, out",,194,,343,343,97 to 343,prime,"odd, now","1-now-existing, sixteen up 6",123,23,7,counter-clockwise,,282.4,89.7,0.75,202.95,9.849,2.7943,yes,40
+98,418.94,5,14,"In, across first spiral",,196,,342,342,49 to 171,2 · 7²,"even, now","2-now-possibling, sixteen up 6",122,22,7,counter-clockwise,,279.2,75.6,0.77,203.07,9.899,2.8104,,40
+99,419.88,4,14,"In, across first spiral, out",,198,,341,341,9 to 31,3² · 11,"odd, now","3-now-co-observing, sixteen up 6",121,21,7,counter-clockwise,,274.4,61,0.94,203.23,9.95,2.8264,,40
+100,420.99,3,14,"In, across first spiral, out",,200,,340,340,5 to 17,2² · 5²,"even, now","4-now-co-same-existing, sixteen up 6",120,20,7,counter-clockwise,,270.5,47.1,1.11,203.42,10,2.8423,,40
+101,422.06,2,14,"In, across first spiral, out",,202,,339,339,101 to 339,prime,"odd, now","5-now-co-existing, sixteen up 6",119,19,7,counter-clockwise,,268.4,32.2,1.08,203.59,10.05,2.8582,,40
+102,422.92,1,14,"Across first spiral, out",,204,,338,338,51 to 169,2 · 3 · 17,"even, now","6-now-co-possibling, sixteen up 6",118,18,7,counter-clockwise,,265.8,15.7,0.85,203.74,10.1,2.874,,40
+103,423.93,0,13,"In, across first spiral, out",,206,,337,337,103 to 337,prime,"odd, now","7-now-observing, sixteen up 6",117,17,7,counter-clockwise,,264.3,0,1.01,203.91,10.149,2.8897,,40
+104,424.66,25,13,Across first spiral,,208,,336,336,13 to 42,2³ · 13,"even, now","8-now-same-existing, sixteen up 6",116,16,7,counter-clockwise,,265.5,343.1,0.73,204.03,10.198,2.9053,,40
+105,425.63,24,13,"In, across first spiral, out",,210,,335,335,21 to 67,3 · 5 · 7,"odd, next","9-next-co-discovering, sixteen up 6",115,15,7,counter-clockwise,,266.9,326.2,0.98,204.19,10.247,2.9209,,40
+106,426.48,23,13,"In, across first spiral",,212,,334,334,53 to 167,2 · 53,"even, next","10-next-co-possibling, sixteen up 6",114,14,7,counter-clockwise,,268.8,309.1,0.85,204.33,10.296,2.9364,,40
+107,427.19,22,13,"Across first spiral, out",,214,,333,333,107 to 333,prime,"odd, next","11-next-co-observing, sixteen up 6",113,13,7,counter-clockwise,,269.6,295.8,0.71,204.45,10.344,2.9518,,40
+108,428.15,21,13,"In, across first spiral, out",,216,,332,332,27 to 83,2² · 3³,"even, next","12-next-co-same-existing, sixteen up 6",112,12,7,counter-clockwise,,273,282.2,0.97,204.61,10.392,2.9671,,40
+109,428.91,20,13,"In, across first spiral, out",,218,,331,331,109 to 331,prime,"odd, next","13-next-discovering, sixteen up 6",111,11,7,counter-clockwise,,276.4,269.3,0.75,204.73,10.44,2.9824,,40
+110,429.71,19,13,"In, across first spiral, out",,110,,330,330,1 to 3,2 · 5 · 11,"even, next","14-next-possibling, sixteen up 6",110,10,7,counter-clockwise,,278.7,254.9,0.8,204.87,10.488,2.9976,,40
+111,430.8,18,13,"In, across first spiral, out",,111,,329,329,111 to 329,3 · 37,"odd, next","15-next-observing, sixteen up 6",109,9,7,counter-clockwise,,281.7,240.3,1.1,205.05,10.536,3.0127,,40
+112,431.67,17,13,"In, across first spiral, out",,112,,328,328,14 to 41,2⁴ · 7,"even, next","16-next-same-existing, sixteen up 6",108,8,7,counter-clockwise,,283.4,227.7,0.86,205.19,10.583,3.0278,,40
+113,432.39,16,13,"In, across first spiral, out",,113,,327,327,113 to 327,prime,"odd, now","1-now-existing, sixteen up 7",107,7,7,counter-clockwise,,283.5,215.7,0.72,205.32,10.63,3.0428,yes,40
+114,433.16,15,13,"In, across first spiral, out",,114,,326,326,57 to 163,2 · 3 · 19,"even, now","2-now-possibling, sixteen up 7",106,6,7,counter-clockwise,,285.3,203.9,0.77,205.44,10.677,3.0577,,40
+115,433.96,14,13,"In, across first spiral, out",,115,,325,325,23 to 65,5 · 23,"odd, now","3-now-co-observing, sixteen up 7",105,5,7,counter-clockwise,,285.6,191.5,0.81,205.58,10.724,3.0725,,40
+116,434.72,13,13,"In, across first spiral, out",,116,,324,324,29 to 81,2² · 29,"even, now","4-now-co-same-existing, sixteen up 7",104,4,7,counter-clockwise,,284.5,179.6,0.75,205.7,10.77,3.0873,,40
+117,435.52,12,13,"In, across first spiral, out",,117,,323,323,117 to 323,3² · 13,"odd, now","5-now-co-existing, sixteen up 7",103,3,7,counter-clockwise,,284.8,167.3,0.8,205.84,10.817,3.1021,,40
+118,436.39,11,13,"In, across first spiral, out",,118,She passes this crossing on her run out toward fly 1,322,322,59 to 161,2 · 59,"even, now","6-now-co-possibling, sixteen up 7",102,2,7,counter-clockwise,,281.7,155.3,0.87,205.98,10.863,3.1167,,40
+119,437.27,10,13,"In, across first spiral, out",,119,,321,321,119 to 321,7 · 17,"odd, now","7-now-observing, sixteen up 7",101,1,7,counter-clockwise,,279.6,142.9,0.88,206.13,10.909,3.1314,,40
+120,438.12,9,13,"In, across first spiral, out",,120,,320,320,3 to 8,2³ · 3 · 5,"even, now","8-now-same-existing, sixteen up 7",100,0,7,counter-clockwise,,278.9,131.4,0.85,206.27,10.954,3.1459,,40
+121,439.24,8,13,"In, across first spiral, out",,121,,319,319,11 to 29,11²,"odd, next","9-next-co-discovering, sixteen up 7",99,119,7,counter-clockwise,,274.5,116.6,1.11,206.46,11,3.1604,,40
+122,440.12,7,13,"In, across first spiral, out",,122,,318,318,61 to 159,2 · 61,"even, next","10-next-co-possibling, sixteen up 7",98,118,7,counter-clockwise,,270.8,102.5,0.89,206.6,11.045,3.1748,,40
+123,441.05,6,13,"In, across first spiral, out",,123,,317,317,123 to 317,3 · 41,"odd, next","11-next-co-observing, sixteen up 7",97,117,7,counter-clockwise,,267.4,89.7,0.92,206.76,11.091,3.1892,,40
+124,441.96,5,13,"In, across first spiral, out",,124,,316,316,31 to 79,2² · 31,"even, next","12-next-co-same-existing, sixteen up 7",96,116,7,counter-clockwise,,263.6,75.6,0.91,206.91,11.136,3.2035,,40
+125,442.77,4,13,"In, across first spiral",,125,,315,315,25 to 63,5³,"odd, next","13-next-discovering, sixteen up 7",95,115,7,counter-clockwise,,259.8,61,0.82,207.05,11.18,3.2178,,40
+126,443.71,3,13,"In, across first spiral, out",,126,,314,314,63 to 157,2 · 3² · 7,"even, next","14-next-possibling, sixteen up 7",94,114,7,counter-clockwise,,254.7,47.1,0.94,207.2,11.225,3.232,,40
+127,444.61,2,13,"In, across first spiral, out",,127,,313,313,127 to 313,prime,"odd, next","15-next-observing, sixteen up 7",93,113,7,counter-clockwise,,252,32.2,0.9,207.35,11.269,3.2461,,40
+128,445.73,1,13,"In, across first spiral, out",,128,,312,312,16 to 39,2⁷,"even, next","16-next-same-existing, sixteen up 7",92,112,7,counter-clockwise,,250.7,15.7,1.12,207.54,11.314,3.2602,,40
+129,446.57,0,12,"In, across first spiral, out",,129,,311,311,129 to 311,3 · 43,"odd, now","1-now-existing, sixteen up 8",91,111,7,counter-clockwise,,249.2,0,0.85,207.68,11.358,3.2742,yes,40
+130,447.46,25,12,"In, across first spiral, out",,130,,310,310,13 to 31,2 · 5 · 13,"even, now","2-now-possibling, sixteen up 8",90,110,7,counter-clockwise,,249.2,343.1,0.89,207.83,11.402,3.2882,,40
+131,448.3,24,12,"In, across first spiral",,131,,309,309,131 to 309,prime,"odd, now","3-now-co-observing, sixteen up 8",89,109,7,counter-clockwise,,250.6,326.2,0.84,207.96,11.446,3.3021,,40
+132,449.35,23,12,"In, across first spiral, out",,132,,308,308,3 to 7,2² · 3 · 11,"even, now","4-now-co-same-existing, sixteen up 8",88,108,7,counter-clockwise,,251.7,309.1,1.05,208.07,11.489,3.316,,40
+133,450.36,22,12,"In, across first spiral, out",,133,,307,307,133 to 307,7 · 19,"odd, now","5-now-co-existing, sixteen up 8",87,107,7,counter-clockwise,,253.8,295.8,1.01,208.17,11.533,3.3298,,40
+134,451.18,21,12,"In, across first spiral, out",,134,,306,306,67 to 153,2 · 67,"even, now","6-now-co-possibling, sixteen up 8",86,106,7,counter-clockwise,,257,282.2,0.81,208.25,11.576,3.3436,,40
+135,452.09,20,12,"In, across first spiral, out",,135,,305,305,27 to 61,3³ · 5,"odd, now","7-now-observing, sixteen up 8",85,105,7,counter-clockwise,,259.1,269.3,0.91,208.34,11.619,3.3573,,40
+136,452.74,19,12,Across first spiral,,136,,304,304,17 to 38,2³ · 17,"even, now","8-now-same-existing, sixteen up 8",84,104,7,counter-clockwise,,262.1,254.9,0.66,208.41,11.662,3.371,,40
+137,453.66,18,12,"In, across first spiral, out",,137,,303,303,137 to 303,prime,"odd, next","9-next-co-discovering, sixteen up 8",83,103,7,counter-clockwise,,265.3,240.3,0.92,208.5,11.705,3.3846,,40
+138,454.8,17,12,"In, across first spiral, out",,138,,302,302,69 to 151,2 · 3 · 23,"even, next","10-next-co-possibling, sixteen up 8",82,102,7,counter-clockwise,,266.4,227.7,1.14,208.61,11.747,3.3981,,40
+139,455.84,16,12,"In, across first spiral, out",,139,,301,301,139 to 301,prime,"odd, next","11-next-co-observing, sixteen up 8",81,101,7,counter-clockwise,,267.5,215.7,1.04,208.72,11.79,3.4116,,40
+140,456.45,15,12,"Across first spiral, out",,140,,300,300,7 to 15,2² · 5 · 7,"even, next","12-next-co-same-existing, sixteen up 8",80,100,7,counter-clockwise,,268.7,203.9,0.6,208.78,11.832,3.4251,,40
+141,457.14,14,12,"In, across first spiral",,141,,299,299,141 to 299,3 · 47,"odd, next","13-next-discovering, sixteen up 8",79,99,7,counter-clockwise,,268.5,191.5,0.7,208.85,11.874,3.4385,,40
+142,457.75,13,12,Across first spiral,,142,,298,298,71 to 149,2 · 71,"even, next","14-next-possibling, sixteen up 8",78,98,7,counter-clockwise,,269.4,179.6,0.61,208.91,11.916,3.4519,,40
+143,458.37,12,12,"Across first spiral, out",,143,,297,297,13 to 27,11 · 13,"odd, next","15-next-observing, sixteen up 8",77,97,7,counter-clockwise,,267,167.3,0.62,208.97,11.958,3.4652,,40
+144,459.07,11,12,"In, across first spiral, out",,144,She passes this crossing on her run out toward fly 1,296,296,18 to 37,2⁴ · 3²,"even, next","16-next-same-existing, sixteen up 8",76,96,7,counter-clockwise,,265.8,155.3,0.71,209.04,12,3.4785,,40
+145,459.79,10,12,"In, across first spiral, out",,145,,295,295,29 to 59,5 · 29,"odd, now","1-now-existing, sixteen up 9",75,95,7,counter-clockwise,,263.3,142.9,0.72,209.11,12.042,3.4917,yes,40
+146,460.48,9,12,"In, across first spiral, out",,146,,294,294,73 to 147,2 · 73,"even, now","2-now-possibling, sixteen up 9",74,94,7,counter-clockwise,,261.7,131.4,0.69,209.18,12.083,3.5049,,40
+147,461.41,8,12,"In, across first spiral, out",,147,,293,293,147 to 293,3 · 7²,"odd, now","3-now-co-observing, sixteen up 9",73,93,7,counter-clockwise,,257.5,116.6,0.93,209.28,12.124,3.5181,,40
+148,462.09,7,12,"Across first spiral, out",,148,,292,292,37 to 73,2² · 37,"even, now","4-now-co-same-existing, sixteen up 9",72,92,7,counter-clockwise,,254.3,102.5,0.68,209.34,12.166,3.5312,,40
+149,462.84,6,12,"In, across first spiral, out",,149,,291,291,149 to 291,prime,"odd, now","5-now-co-existing, sixteen up 9",71,91,7,counter-clockwise,,250.9,89.7,0.75,209.42,12.207,3.5442,,40
+150,463.58,5,12,"In, across first spiral, out",,150,,290,290,15 to 29,2 · 3 · 5²,"even, now","6-now-co-possibling, sixteen up 9",70,90,7,counter-clockwise,,245.9,75.6,0.75,209.49,12.247,3.5572,,40
+151,464.55,4,12,"In, across first spiral, out",,151,,289,289,151 to 289,prime,"odd, now","7-now-observing, sixteen up 9",69,89,7,counter-clockwise,,242.4,61,0.97,209.59,12.288,3.5702,,40
+152,465.33,3,12,"In, across first spiral, out",,152,,288,288,19 to 36,2³ · 19,"even, now","8-now-same-existing, sixteen up 9",68,88,7,counter-clockwise,,239.3,47.1,0.78,209.67,12.329,3.5831,,40
+153,466.1,2,12,"In, across first spiral, out",,153,,287,287,153 to 287,3² · 17,"odd, next","9-next-co-discovering, sixteen up 9",67,87,7,counter-clockwise,,237.8,32.2,0.76,209.74,12.369,3.596,,40
+154,467.04,1,12,"In, across first spiral, out",,154,,286,286,7 to 13,2 · 7 · 11,"even, next","10-next-co-possibling, sixteen up 9",66,86,7,counter-clockwise,,234.4,15.7,0.95,209.84,12.41,3.6088,,40
+155,467.7,0,11,"Across first spiral, out",,155,,285,285,31 to 57,5 · 31,"odd, next","11-next-co-observing, sixteen up 9",65,85,7,counter-clockwise,,234.6,0,0.66,209.91,12.45,3.6216,,40
+156,468.46,25,11,"In, across first spiral, out",,156,,284,284,39 to 71,2² · 3 · 13,"even, next","12-next-co-same-existing, sixteen up 9",64,84,7,counter-clockwise,,233.4,343.1,0.76,209.98,12.49,3.6344,,40
+157,469.47,24,11,"In, across first spiral, out",,157,,283,283,157 to 283,prime,"odd, next","13-next-discovering, sixteen up 9",63,83,7,counter-clockwise,,235.3,326.2,1.01,210.08,12.53,3.6471,,40
+158,470.36,23,11,"In, across first spiral, out",,158,,282,282,79 to 141,2 · 79,"even, next","14-next-possibling, sixteen up 9",62,82,7,counter-clockwise,,237.6,309.1,0.89,210.17,12.57,3.6598,,40
+159,471.22,22,11,"In, across first spiral, out",,159,,281,281,159 to 281,3 · 53,"odd, next","15-next-observing, sixteen up 9",61,81,7,counter-clockwise,,239.4,295.8,0.85,210.26,12.61,3.6724,,40
+160,472.24,21,11,"In, across first spiral, out",,160,,280,280,4 to 7,2⁵ · 5,"even, next","16-next-same-existing, sixteen up 9",60,80,7,counter-clockwise,,241.8,282.2,1.03,210.36,12.649,3.685,,40
+161,472.99,20,11,"In, across first spiral, out",,161,,279,279,161 to 279,7 · 23,"odd, now","1-now-existing, sixteen up 10",59,79,7,counter-clockwise,,242.7,269.3,0.75,210.43,12.689,3.6976,yes,40
+162,473.78,19,11,"In, across first spiral, out",,162,,278,278,81 to 139,2 · 3⁴,"even, now","2-now-possibling, sixteen up 10",58,78,7,counter-clockwise,,245.3,254.9,0.8,210.51,12.728,3.7101,,40
+163,474.56,18,11,"In, across first spiral",,163,,277,277,163 to 277,prime,"odd, now","3-now-co-observing, sixteen up 10",57,77,7,counter-clockwise,,249,240.3,0.77,210.59,12.767,3.7226,,40
+164,475.51,17,11,"In, across first spiral, out",,164,,276,276,41 to 69,2² · 41,"even, now","4-now-co-same-existing, sixteen up 10",56,76,7,counter-clockwise,,249.5,227.7,0.95,210.69,12.806,3.735,,40
+165,476.36,16,11,"In, across first spiral, out",,165,,275,275,3 to 5,3 · 5 · 11,"odd, now","5-now-co-existing, sixteen up 10",55,75,7,counter-clockwise,,250.5,215.7,0.85,210.77,12.845,3.7474,,40
+166,477.26,15,11,"In, across first spiral, out",,166,,274,274,83 to 137,2 · 83,"even, now","6-now-co-possibling, sixteen up 10",54,74,7,counter-clockwise,,251.6,203.9,0.9,210.86,12.884,3.7598,,40
+167,478.2,14,11,"In, across first spiral, out",,167,,273,273,167 to 273,prime,"odd, now","7-now-observing, sixteen up 10",53,73,7,counter-clockwise,,251.3,191.5,0.93,210.95,12.923,3.7721,,40
+168,479.1,13,11,"In, across first spiral, out",,168,,272,272,21 to 34,2³ · 3 · 7,"even, now","8-now-same-existing, sixteen up 10",52,72,7,counter-clockwise,,252.5,179.6,0.9,211.04,12.961,3.7844,,40
+169,480.04,12,11,"In, across first spiral, out",,169,,271,271,169 to 271,13²,"odd, next","9-next-co-discovering, sixteen up 10",51,71,7,counter-clockwise,,251.1,167.3,0.95,211.14,13,3.7966,,40
+170,481.04,11,11,"In, across first spiral, out",,170,She passes this crossing on her run out toward fly 1,270,270,17 to 27,2 · 5 · 17,"even, next","10-next-co-possibling, sixteen up 10",50,70,7,counter-clockwise,,249.8,155.3,1,211.24,13.038,3.8089,,40
+171,482.06,10,11,"In, across first spiral, out",,171,,269,269,171 to 269,3² · 19,"odd, next","11-next-co-observing, sixteen up 10",49,69,7,counter-clockwise,,247.5,142.9,1.01,211.34,13.077,3.821,,40
+172,483.04,9,11,"In, across first spiral, out",,172,,268,268,43 to 67,2² · 43,"even, next","12-next-co-same-existing, sixteen up 10",48,68,7,counter-clockwise,,245.5,131.4,0.99,211.44,13.115,3.8332,,40
+173,483.77,8,11,"Across first spiral, out",,173,,267,267,173 to 267,prime,"odd, next","13-next-discovering, sixteen up 10",47,67,7,counter-clockwise,,242.1,116.6,0.73,211.51,13.153,3.8453,,40
+174,484.67,7,11,"In, across first spiral, out",,174,,266,266,87 to 133,2 · 3 · 29,"even, next","14-next-possibling, sixteen up 10",46,66,7,counter-clockwise,,237.9,102.5,0.89,211.6,13.191,3.8574,,40
+175,485.25,6,11,Across first spiral,,175,,265,265,35 to 53,5² · 7,"odd, next","15-next-observing, sixteen up 10",45,65,7,counter-clockwise,,235.3,89.7,0.59,211.66,13.229,3.8694,,40
+176,486.17,5,11,"In, across first spiral, out",,176,,264,264,2 to 3,2⁴ · 11,"even, next","16-next-same-existing, sixteen up 10",44,64,7,counter-clockwise,,230.6,75.6,0.91,211.75,13.266,3.8814,,40
+177,486.97,4,11,"In, across first spiral, out",,177,,263,263,177 to 263,3 · 59,"odd, now","1-now-existing, sixteen up 11",43,63,7,counter-clockwise,,227,61,0.8,211.83,13.304,3.8934,yes,40
+178,488.01,3,11,"In, across first spiral, out",,178,,262,262,89 to 131,2 · 89,"even, now","2-now-possibling, sixteen up 11",42,62,7,counter-clockwise,,223.8,47.1,1.04,211.94,13.342,3.9053,,40
+179,489.03,2,11,"In, across first spiral, out",,179,,261,261,179 to 261,prime,"odd, now","3-now-co-observing, sixteen up 11",41,61,7,counter-clockwise,,222.1,32.2,1.03,212.04,13.379,3.9173,,40
+180,489.77,1,11,"Across first spiral, out",,180,,260,260,9 to 13,2² · 3² · 5,"even, now","4-now-co-same-existing, sixteen up 11",40,60,7,counter-clockwise,,218.9,15.7,0.73,212.11,13.416,3.9291,,40
+181,490.63,0,10,"In, across first spiral, out",,181,,259,259,181 to 259,prime,"odd, now","5-now-co-existing, sixteen up 11",39,59,7,counter-clockwise,,218.9,0,0.87,212.2,13.454,3.941,,40
+182,491.55,25,10,"In, across first spiral, out",,182,,258,258,91 to 129,2 · 7 · 13,"even, now","6-now-co-possibling, sixteen up 11",38,58,7,counter-clockwise,,219.6,343.1,0.92,212.29,13.491,3.9528,,40
+183,492.4,24,10,"In, across first spiral, out",,183,,257,257,183 to 257,3 · 61,"odd, now","7-now-observing, sixteen up 11",37,57,7,counter-clockwise,,220.4,326.2,0.85,212.38,13.528,3.9646,,40
+184,493.16,23,10,"In, across first spiral",,184,,256,256,23 to 32,2³ · 23,"even, now","8-now-same-existing, sixteen up 11",36,56,7,counter-clockwise,,221.6,309.1,0.76,212.45,13.565,3.9763,,40
+185,493.81,22,10,"Across first spiral, out",,185,,255,255,37 to 51,5 · 37,"odd, next","9-next-co-discovering, sixteen up 11",35,55,7,counter-clockwise,,224.1,295.8,0.64,212.52,13.601,3.988,,40
+186,494.65,21,10,"In, across first spiral, out",,186,,254,254,93 to 127,2 · 3 · 31,"even, next","10-next-co-possibling, sixteen up 11",34,54,7,counter-clockwise,,224.7,282.2,0.85,212.6,13.638,3.9997,,40
+187,495.23,20,10,"Across first spiral, out",,187,,253,253,17 to 23,11 · 17,"odd, next","11-next-co-observing, sixteen up 11",33,53,7,counter-clockwise,,227.7,269.3,0.58,212.66,13.675,4.0113,,40
+188,495.92,19,10,"In, across first spiral",,188,,252,252,47 to 63,2² · 47,"even, next","12-next-co-same-existing, sixteen up 11",32,52,7,counter-clockwise,,230.6,254.9,0.69,212.73,13.711,4.023,,40
+189,496.87,18,10,"In, across first spiral, out",,189,,251,251,189 to 251,3³ · 7,"odd, next","13-next-discovering, sixteen up 11",31,51,7,counter-clockwise,,231.8,240.3,0.95,212.82,13.748,4.0345,,40
+190,497.65,17,10,"In, across first spiral, out",,190,,250,250,19 to 25,2 · 5 · 19,"even, next","14-next-possibling, sixteen up 11",30,50,7,counter-clockwise,,234.8,227.7,0.78,212.9,13.784,4.0461,,40
+191,498.34,16,10,"In, across first spiral, out",,191,,249,249,191 to 249,prime,"odd, next","15-next-observing, sixteen up 11",29,49,7,counter-clockwise,,234.2,215.7,0.69,212.97,13.82,4.0576,,40
+192,499.07,15,10,"In, across first spiral, out",,192,,248,248,24 to 31,2⁶ · 3,"even, next","16-next-same-existing, sixteen up 11",28,48,7,counter-clockwise,,236.3,203.9,0.73,213.04,13.856,4.0691,,40
+193,499.83,14,10,"In, across first spiral, out",,193,,247,247,193 to 247,prime,"odd, now","1-now-existing, sixteen up 12",27,47,7,counter-clockwise,,235.6,191.5,0.76,213.12,13.892,4.0806,yes,40
+194,500.56,13,10,"In, across first spiral, out",,194,,246,246,97 to 123,2 · 97,"even, now","2-now-possibling, sixteen up 12",26,46,7,counter-clockwise,,236.2,179.6,0.73,213.19,13.928,4.092,,40
+195,501.33,12,10,"In, across first spiral, out",,195,,245,245,39 to 49,3 · 5 · 13,"odd, now","3-now-co-observing, sixteen up 12",25,45,7,counter-clockwise,,235.4,167.3,0.77,213.27,13.964,4.1034,,40
+196,502.14,11,10,"In, across first spiral, out",,196,She passes this crossing on her run out toward fly 1,244,244,49 to 61,2² · 7²,"even, now","4-now-co-same-existing, sixteen up 12",24,44,7,counter-clockwise,,232.7,155.3,0.82,213.35,14,4.1148,,40
+197,502.97,10,10,"In, across first spiral, out",,197,,243,243,197 to 243,prime,"odd, now","5-now-co-existing, sixteen up 12",23,43,7,counter-clockwise,,230.9,142.9,0.83,213.43,14.036,4.1262,,40
+198,503.77,9,10,"In, across first spiral, out",,198,,242,242,9 to 11,2 · 3² · 11,"even, now","6-now-co-possibling, sixteen up 12",22,42,7,counter-clockwise,,228.6,131.4,0.8,213.51,14.071,4.1375,,40
+199,504.75,8,10,"In, across first spiral, out",,199,,241,241,199 to 241,prime,"odd, now","7-now-observing, sixteen up 12",21,41,7,counter-clockwise,,224.8,116.6,0.98,213.61,14.107,4.1488,,40
+200,505.48,7,10,"In, across first spiral, out",,200,,240,240,5 to 6,2³ · 5²,"even, now","8-now-same-existing, sixteen up 12",20,40,7,counter-clockwise,,221.6,102.5,0.73,213.68,14.142,4.16,,40
+201,506.22,6,10,"In, across first spiral, out",,201,,239,239,201 to 239,3 · 67,"odd, next","9-next-co-discovering, sixteen up 12",19,39,7,counter-clockwise,,218.2,89.7,0.74,213.76,14.177,4.1713,,40
+202,506.96,5,10,"In, across first spiral, out",,202,,238,238,101 to 119,2 · 101,"even, next","10-next-co-possibling, sixteen up 12",18,38,7,counter-clockwise,,214.7,75.6,0.73,213.83,14.213,4.1825,,40
+203,507.97,4,10,"In, across first spiral, out",,203,,237,237,203 to 237,7 · 29,"odd, next","11-next-co-observing, sixteen up 12",17,37,7,counter-clockwise,,213,61,1.01,213.93,14.248,4.1937,,40
+204,508.85,3,10,"In, across first spiral, out",,204,,236,236,51 to 59,2² · 3 · 17,"even, next","12-next-co-same-existing, sixteen up 12",16,36,7,counter-clockwise,,209.4,47.1,0.88,214.02,14.283,4.2048,,40
+205,509.71,2,10,"In, across first spiral, out",,205,,235,235,41 to 47,5 · 41,"odd, next","13-next-discovering, sixteen up 12",15,35,7,counter-clockwise,,206.9,32.2,0.86,214.11,14.318,4.2159,,40
+206,510.7,1,10,"In, across first spiral, out",,206,,234,234,103 to 117,2 · 103,"even, next","14-next-possibling, sixteen up 12",14,34,7,counter-clockwise,,204.3,15.7,1,214.21,14.353,4.227,,40
+207,511.43,0,9,"In, across first spiral, out",,207,,233,233,207 to 233,3² · 23,"odd, next","15-next-observing, sixteen up 12",13,33,7,counter-clockwise,,204.6,0,0.72,214.28,14.387,4.2381,,40
+208,512.18,25,9,"In, across first spiral, out",,208,,232,232,26 to 29,2⁴ · 13,"even, next","16-next-same-existing, sixteen up 12",12,32,7,counter-clockwise,,202.9,343.1,0.75,214.35,14.422,4.2491,,40
+209,512.9,24,9,"In, across first spiral",,209,,231,231,19 to 21,11 · 19,"odd, now","1-now-existing, sixteen up 13",11,31,7,counter-clockwise,,205.2,326.2,0.72,214.42,14.457,4.2602,yes,40
+210,513.88,23,9,"In, across first spiral, out",,210,,230,230,21 to 23,2 · 3 · 5 · 7,"even, now","2-now-possibling, sixteen up 13",10,30,7,counter-clockwise,,205.9,309.1,0.98,214.52,14.491,4.2712,,40
+211,514.82,22,9,"In, across first spiral, out",,211,,229,229,211 to 229,prime,"odd, now","3-now-co-observing, sixteen up 13",9,29,7,counter-clockwise,,207.2,295.8,0.94,214.62,14.526,4.2821,,40
+212,515.53,21,9,"In, across first spiral, out",,212,,228,228,53 to 57,2² · 53,"even, now","4-now-co-same-existing, sixteen up 13",8,28,7,counter-clockwise,,209.9,282.2,0.71,214.69,14.56,4.2931,,40
+213,516.29,20,9,"In, across first spiral, out",,213,,227,227,213 to 227,3 · 71,"odd, now","5-now-co-existing, sixteen up 13",7,27,7,counter-clockwise,,211.8,269.3,0.76,214.76,14.595,4.304,,40
+214,517.1,19,9,"In, across first spiral, out",,214,,226,226,107 to 113,2 · 107,"even, now","6-now-co-possibling, sixteen up 13",6,26,7,counter-clockwise,,213.5,254.9,0.81,214.85,14.629,4.3149,,40
+215,517.87,18,9,"In, across first spiral, out",,215,,225,225,43 to 45,5 · 43,"odd, now","7-now-observing, sixteen up 13",5,25,7,counter-clockwise,,216.1,240.3,0.77,214.92,14.663,4.3257,,40
+216,518.53,17,9,"In, across first spiral",,216,,224,224,27 to 28,2³ · 3³,"even, now","8-now-same-existing, sixteen up 13",4,24,7,counter-clockwise,,217,227.7,0.65,214.99,14.697,4.3366,,40
+217,519.07,16,9,Across first spiral,,217,,223,223,217 to 223,7 · 31,"odd, next","9-next-co-discovering, sixteen up 13",3,23,7,counter-clockwise,,219.5,215.7,0.55,215.04,14.731,4.3474,,40
+218,519.62,15,9,"Across first spiral, out",,218,,222,222,109 to 111,2 · 109,"even, next","10-next-co-possibling, sixteen up 13",2,22,7,counter-clockwise,,219.4,203.9,0.55,215.1,14.765,4.3582,,40
+219,520.26,14,9,"In, across first spiral",,219,,221,221,219 to 221,3 · 73,"odd, next","11-next-co-observing, sixteen up 13",1,21,7,counter-clockwise,,219.3,191.5,0.64,215.16,14.799,4.3689,,40
+220,520.8,13,9,Across first spiral,,220,The now meets its far side with 440,220,220,1 to 1,2² · 5 · 11,"even, next","12-next-co-same-existing, sixteen up 13",0,20,7,counter-clockwise,,220,179.6,0.55,215.22,14.832,4.3797,,40
+221,521.36,12,9,"Across first spiral, out",,221,,219,219,221 to 219,13 · 17,"odd, next","13-next-discovering, sixteen up 13",1,19,7,counter-clockwise,,217.8,167.3,0.56,215.27,14.866,4.3904,,40
+222,522.02,11,9,"In, across first spiral, out",,222,She passes this crossing on her run out toward fly 1,218,218,111 to 109,2 · 3 · 37,"even, next","14-next-possibling, sixteen up 13",2,18,7,counter-clockwise,,216.9,155.3,0.65,215.34,14.9,4.4011,,40
+223,522.68,10,9,"In, across first spiral, out",,223,,217,217,223 to 217,prime,"odd, next","15-next-observing, sixteen up 13",3,17,7,counter-clockwise,,215,142.9,0.66,215.4,14.933,4.4117,,40
+224,523.32,9,9,"In, across first spiral, out",,224,,216,216,28 to 27,2⁵ · 7,"even, next","16-next-same-existing, sixteen up 13",4,16,7,counter-clockwise,,212.2,131.4,0.64,215.47,14.967,4.4224,,40
+225,524.13,8,9,"In, across first spiral, out",,225,,215,215,45 to 43,3² · 5²,"odd, now","1-now-existing, sixteen up 14",5,15,7,counter-clockwise,,209.7,116.6,0.81,215.55,15,4.433,yes,40
+226,525.03,7,9,"In, across first spiral, out",,226,,214,214,113 to 107,2 · 113,"even, now","2-now-possibling, sixteen up 14",6,14,7,counter-clockwise,,207.4,102.5,0.91,215.64,15.033,4.4436,,40
+227,525.66,6,9,"In, across first spiral, out",,227,,213,213,227 to 213,prime,"odd, now","3-now-co-observing, sixteen up 14",7,13,7,counter-clockwise,,203,89.7,0.63,215.7,15.067,4.4542,,40
+228,526.31,5,9,"In, across first spiral",,228,,212,212,57 to 53,2² · 3 · 19,"even, now","4-now-co-same-existing, sixteen up 14",8,12,7,counter-clockwise,,200.1,75.6,0.65,215.77,15.1,4.4647,,40
+229,527.15,4,9,"In, across first spiral, out",,229,,211,211,229 to 211,prime,"odd, now","5-now-co-existing, sixteen up 14",9,11,7,counter-clockwise,,196.7,61,0.84,215.85,15.133,4.4752,,40
+230,527.86,3,9,"In, across first spiral, out",,230,,210,210,23 to 21,2 · 5 · 23,"even, now","6-now-co-possibling, sixteen up 14",10,10,7,counter-clockwise,,193.4,47.1,0.71,215.92,15.166,4.4857,,40
+231,528.55,2,9,"In, across first spiral, out",,231,,209,209,21 to 19,3 · 7 · 11,"odd, now","7-now-observing, sixteen up 14",11,9,7,counter-clockwise,,191.2,32.2,0.7,215.99,15.199,4.4962,,40
+232,529.39,1,9,"In, across first spiral, out",,232,,208,208,29 to 26,2³ · 29,"even, now","8-now-same-existing, sixteen up 14",12,8,7,counter-clockwise,,190.1,15.7,0.83,216.07,15.232,4.5067,,40
+233,530.28,0,8,"In, across first spiral, out",,233,,207,207,233 to 207,prime,"odd, next","9-next-co-discovering, sixteen up 14",13,7,7,counter-clockwise,,188,0,0.89,216.16,15.264,4.5171,,40
+234,530.87,25,8,Across first spiral,,234,,206,206,117 to 103,2 · 3² · 13,"even, next","10-next-co-possibling, sixteen up 14",14,6,7,counter-clockwise,,188,343.1,0.6,216.22,15.297,4.5275,,40
+235,531.75,24,8,"In, across first spiral, out",,235,,205,205,47 to 41,5 · 47,"odd, next","11-next-co-observing, sixteen up 14",15,5,7,counter-clockwise,,190.1,326.2,0.88,216.31,15.33,4.5379,,40
+236,532.57,23,8,"In, across first spiral, out",,236,,204,204,59 to 51,2² · 59,"even, next","12-next-co-same-existing, sixteen up 14",16,4,7,counter-clockwise,,190.6,309.1,0.81,216.39,15.362,4.5483,,40
+237,533.34,22,8,"In, across first spiral, out",,237,,203,203,237 to 203,3 · 79,"odd, next","13-next-discovering, sixteen up 14",17,3,7,counter-clockwise,,192.2,295.8,0.77,216.47,15.395,4.5586,,40
+238,534.23,21,8,"In, across first spiral, out",,238,,202,202,119 to 101,2 · 7 · 17,"even, next","14-next-possibling, sixteen up 14",18,2,7,counter-clockwise,,194.5,282.2,0.89,216.56,15.427,4.5689,,40
+239,534.86,20,8,"In, across first spiral, out",,239,,201,201,239 to 201,prime,"odd, next","15-next-observing, sixteen up 14",19,1,7,counter-clockwise,,197.1,269.3,0.63,216.62,15.46,4.5792,,40
+240,535.53,19,8,"In, across first spiral, out",,240,,200,200,6 to 5,2⁴ · 3 · 5,"even, next","16-next-same-existing, sixteen up 14",20,0,7,counter-clockwise,,198.8,254.9,0.67,216.69,15.492,4.5895,,40
+241,536.19,18,8,"In, across first spiral",,241,,199,199,241 to 199,prime,"odd, now","1-now-existing, sixteen up 15",21,119,7,counter-clockwise,,200.7,240.3,0.66,216.75,15.524,4.5998,yes,40
+242,537.07,17,8,"In, across first spiral, out",,242,,198,198,11 to 9,2 · 11²,"even, now","2-now-possibling, sixteen up 15",22,118,7,counter-clockwise,,202.2,227.7,0.88,216.84,15.556,4.61,,40
+243,537.89,16,8,"In, across first spiral, out",,243,,197,197,243 to 197,3⁵,"odd, now","3-now-co-observing, sixteen up 15",23,117,7,counter-clockwise,,202.5,215.7,0.83,216.92,15.588,4.6202,,40
+244,538.75,15,8,"In, across first spiral, out",,244,,196,196,61 to 49,2² · 61,"even, now","4-now-co-same-existing, sixteen up 15",24,116,7,counter-clockwise,,203.7,203.9,0.86,217.01,15.62,4.6304,,40
+245,539.64,14,8,"In, across first spiral, out",,245,,195,195,49 to 39,5 · 7²,"odd, now","5-now-co-existing, sixteen up 15",25,115,7,counter-clockwise,,204.2,191.5,0.89,217.1,15.652,4.6406,,40
+246,540.51,13,8,"In, across first spiral, out",,246,,194,194,123 to 97,2 · 3 · 41,"even, now","6-now-co-possibling, sixteen up 15",26,114,7,counter-clockwise,,202.6,179.6,0.87,217.19,15.684,4.6508,,40
+247,541.4,12,8,"In, across first spiral, out",,247,,193,193,247 to 193,13 · 19,"odd, now","7-now-observing, sixteen up 15",27,113,7,counter-clockwise,,202.5,167.3,0.89,217.28,15.716,4.6609,,40
+248,542.33,11,8,"In, across first spiral, out",,248,She passes this crossing on her run out toward fly 1,192,192,31 to 24,2³ · 31,"even, now","8-now-same-existing, sixteen up 15",28,112,7,counter-clockwise,,199.8,155.3,0.92,217.37,15.748,4.671,,40
+249,542.86,10,8,Across first spiral,,249,,191,191,249 to 191,3 · 83,"odd, next","9-next-co-discovering, sixteen up 15",29,111,7,counter-clockwise,,198.2,142.9,0.53,217.42,15.78,4.6811,,40
+250,543.37,9,8,Across first spiral,,250,,190,190,25 to 19,2 · 5³,"even, next","10-next-co-possibling, sixteen up 15",30,110,7,counter-clockwise,,196.9,131.4,0.51,217.47,15.811,4.6912,,40
+251,543.98,8,8,"Across first spiral, out",,251,,189,189,251 to 189,prime,"odd, next","11-next-co-observing, sixteen up 15",31,109,7,counter-clockwise,,194.4,116.6,0.61,217.53,15.843,4.7012,,40
+252,544.72,7,8,"In, across first spiral, out",,252,,188,188,63 to 47,2² · 3² · 7,"even, next","12-next-co-same-existing, sixteen up 15",32,108,7,counter-clockwise,,190.2,102.5,0.73,217.61,15.875,4.7113,,40
+253,545.47,6,8,"In, across first spiral, out",,253,,187,187,23 to 17,11 · 23,"odd, next","13-next-discovering, sixteen up 15",33,107,7,counter-clockwise,,188.9,89.7,0.75,217.68,15.906,4.7213,,40
+254,546.22,5,8,"In, across first spiral, out",,254,,186,186,127 to 93,2 · 127,"even, next","14-next-possibling, sixteen up 15",34,106,7,counter-clockwise,,185.7,75.6,0.75,217.76,15.937,4.7313,,40
+255,546.91,4,8,"In, across first spiral, out",,255,,185,185,51 to 37,3 · 5 · 17,"odd, next","15-next-observing, sixteen up 15",35,105,7,counter-clockwise,,181.1,61,0.69,217.83,15.969,4.7412,,40
+256,547.88,3,8,"In, across first spiral, out",,256,,184,184,32 to 23,2⁸,"even, next","16-next-same-existing, sixteen up 15",36,104,7,counter-clockwise,,180,47.1,0.97,217.92,16,4.7512,,40
+257,548.85,2,8,"In, across first spiral, out",,257,,183,183,257 to 183,prime,"odd, now","1-now-existing, sixteen up 16",37,103,7,counter-clockwise,,176.7,32.2,0.97,218.02,16.031,4.7611,yes,40
+258,549.56,1,8,"In, across first spiral, out",,258,,182,182,129 to 91,2 · 3 · 43,"even, now","2-now-possibling, sixteen up 16",38,102,7,counter-clockwise,,175.5,15.7,0.71,218.09,16.062,4.771,,40
+259,550.29,0,7,"In, across first spiral, out",,259,,181,181,259 to 181,7 · 37,"odd, now","3-now-co-observing, sixteen up 16",39,101,7,counter-clockwise,,174.3,0,0.73,218.16,16.093,4.7809,,40
+260,551.06,25,7,"In, across first spiral, out",,260,,180,180,13 to 9,2² · 5 · 13,"even, now","4-now-co-same-existing, sixteen up 16",40,100,7,counter-clockwise,,174.6,343.1,0.77,218.24,16.125,4.7908,,40
+261,551.79,24,7,"In, across first spiral, out",,261,,179,179,261 to 179,3² · 29,"odd, now","5-now-co-existing, sixteen up 16",41,99,7,counter-clockwise,,175.7,326.2,0.73,218.31,16.155,4.8007,,40
+262,552.47,23,7,"In, across first spiral, out",,262,,178,178,131 to 89,2 · 131,"even, now","6-now-co-possibling, sixteen up 16",42,98,7,counter-clockwise,,176.2,309.1,0.68,218.38,16.186,4.8105,,40
+263,553.11,22,7,"In, across first spiral, out",,263,,177,177,263 to 177,prime,"odd, now","7-now-observing, sixteen up 16",43,97,7,counter-clockwise,,177.2,295.8,0.64,218.45,16.217,4.8203,,40
+264,553.83,21,7,"In, across first spiral, out",,264,,176,176,3 to 2,2³ · 3 · 11,"even, now","8-now-same-existing, sixteen up 16",44,96,7,counter-clockwise,,179.1,282.2,0.72,218.52,16.248,4.8301,,40
+265,554.61,20,7,"In, across first spiral, out",,265,,175,175,53 to 35,5 · 53,"odd, next","9-next-co-discovering, sixteen up 16",45,95,7,counter-clockwise,,181.6,269.3,0.78,218.6,16.279,4.8399,,40
+266,555.44,19,7,"In, across first spiral, out",,266,,174,174,133 to 87,2 · 7 · 19,"even, next","10-next-co-possibling, sixteen up 16",46,94,7,counter-clockwise,,183.5,254.9,0.83,218.68,16.31,4.8497,,40
+267,556.25,18,7,"In, across first spiral, out",,267,,173,173,267 to 173,3 · 89,"odd, next","11-next-co-observing, sixteen up 16",47,93,7,counter-clockwise,,184,240.3,0.8,218.76,16.34,4.8594,,40
+268,556.95,17,7,"In, across first spiral, out",,268,,172,172,67 to 43,2² · 67,"even, next","12-next-co-same-existing, sixteen up 16",48,92,7,counter-clockwise,,186.5,227.7,0.7,218.83,16.371,4.8692,,40
+269,557.6,16,7,"In, across first spiral, out",,269,,171,171,269 to 171,prime,"odd, next","13-next-discovering, sixteen up 16",49,91,7,counter-clockwise,,186.1,215.7,0.65,218.89,16.401,4.8789,,40
+270,558.28,15,7,"In, across first spiral, out",,270,,170,170,27 to 17,2 · 3³ · 5,"even, next","14-next-possibling, sixteen up 16",50,90,7,counter-clockwise,,187.2,203.9,0.68,218.96,16.432,4.8886,,40
+271,558.99,14,7,"In, across first spiral, out",,271,,169,169,271 to 169,prime,"odd, next","15-next-observing, sixteen up 16",51,89,7,counter-clockwise,,187.9,191.5,0.71,219.03,16.462,4.8982,,40
+272,559.68,13,7,"In, across first spiral, out",,272,,168,168,34 to 21,2⁴ · 17,"even, next","16-next-same-existing, sixteen up 16",52,88,7,counter-clockwise,,186.8,179.6,0.69,219.1,16.492,4.9079,,40
+273,560.4,12,7,"In, across first spiral, out",,273,,167,167,273 to 167,3 · 7 · 13,"odd, now","1-now-existing, sixteen up 17",53,87,7,counter-clockwise,,187,167.3,0.72,219.18,16.523,4.9175,yes,40
+274,561.16,11,7,"In, across first spiral, out",,274,She passes this crossing on her run out toward fly 1,166,166,137 to 83,2 · 137,"even, now","2-now-possibling, sixteen up 17",54,86,7,counter-clockwise,,185.3,155.3,0.76,219.25,16.553,4.9271,,40
+275,561.92,10,7,"In, across first spiral, out",,275,,165,165,5 to 3,5² · 11,"odd, now","3-now-co-observing, sixteen up 17",55,85,7,counter-clockwise,,182.4,142.9,0.76,219.33,16.583,4.9367,,40
+276,562.66,9,7,"In, across first spiral, out",,276,,164,164,69 to 41,2² · 3 · 23,"even, now","4-now-co-same-existing, sixteen up 17",56,84,7,counter-clockwise,,180.4,131.4,0.74,219.4,16.613,4.9463,,40
+277,563.51,8,7,"In, across first spiral, out",,277,,163,163,277 to 163,prime,"odd, now","5-now-co-existing, sixteen up 17",57,83,7,counter-clockwise,,177.8,116.6,0.85,219.49,16.643,4.9559,,40
+278,564.05,7,7,"Across first spiral, out",,278,,162,162,139 to 81,2 · 139,"even, now","6-now-co-possibling, sixteen up 17",58,82,7,counter-clockwise,,174.6,102.5,0.54,219.54,16.673,4.9655,,40
+279,564.65,6,7,"In, across first spiral, out",,279,,161,161,279 to 161,3² · 31,"odd, now","7-now-observing, sixteen up 17",59,81,7,counter-clockwise,,173.7,89.7,0.6,219.6,16.703,4.975,,40
+280,565.27,5,7,"In, across first spiral, out",,280,,160,160,7 to 4,2³ · 5 · 7,"even, now","8-now-same-existing, sixteen up 17",60,80,7,counter-clockwise,,169.3,75.6,0.61,219.66,16.733,4.9845,,40
+281,566.14,4,7,"In, across first spiral, out",,281,,159,159,281 to 159,prime,"odd, next","9-next-co-discovering, sixteen up 17",61,79,7,counter-clockwise,,167.2,61,0.87,219.75,16.763,4.994,,40
+282,566.94,3,7,"In, across first spiral, out",,282,,158,158,141 to 79,2 · 3 · 47,"even, next","10-next-co-possibling, sixteen up 17",62,78,7,counter-clockwise,,164,47.1,0.8,219.83,16.793,5.0035,,40
+283,567.74,2,7,"In, across first spiral, out",,283,,157,157,283 to 157,prime,"odd, next","11-next-co-observing, sixteen up 17",63,77,7,counter-clockwise,,161.9,32.2,0.8,219.91,16.823,5.013,,40
+284,568.62,1,7,"In, across first spiral, out",,284,,156,156,71 to 39,2² · 71,"even, next","12-next-co-same-existing, sixteen up 17",64,76,7,counter-clockwise,,161,15.7,0.88,220,16.852,5.0224,,40
+285,569.23,0,6,"In, across first spiral, out",,285,,155,155,57 to 31,3 · 5 · 19,"odd, next","13-next-discovering, sixteen up 17",65,75,7,counter-clockwise,,160.1,0,0.62,220.06,16.882,5.0318,,40
+286,569.87,25,6,"In, across first spiral, out",,286,,154,154,13 to 7,2 · 11 · 13,"even, next","14-next-possibling, sixteen up 17",66,74,7,counter-clockwise,,159.7,343.1,0.63,220.12,16.912,5.0413,,40
+287,570.5,24,6,"In, across first spiral",,287,She passes this crossing on her run out toward fly 2,153,153,287 to 153,7 · 41,"odd, next","15-next-observing, sixteen up 17",67,73,7,counter-clockwise,,161.1,326.2,0.63,220.18,16.941,5.0507,,40
+288,571.39,23,6,"In, across first spiral, out",,288,,152,152,36 to 19,2⁵ · 3²,"even, next","16-next-same-existing, sixteen up 17",68,72,7,counter-clockwise,,161.6,309.1,0.9,220.27,16.971,5.06,,40
+289,572.27,22,6,"In, across first spiral, out",,289,,151,151,289 to 151,17²,"odd, now","1-now-existing, sixteen up 18",69,71,7,counter-clockwise,,163.4,295.8,0.87,220.36,17,5.0694,yes,40
+290,572.8,21,6,"Across first spiral, out",,290,,150,150,29 to 15,2 · 5 · 29,"even, now","2-now-possibling, sixteen up 18",70,70,7,counter-clockwise,,164.5,282.2,0.53,220.41,17.029,5.0788,,40
+291,573.42,20,6,"In, across first spiral, out",,291,,149,149,291 to 149,3 · 97,"odd, now","3-now-co-observing, sixteen up 18",71,69,7,counter-clockwise,,165.8,269.3,0.62,220.48,17.059,5.0881,,40
+292,574.08,19,6,"In, across first spiral, out",,292,,148,148,73 to 37,2² · 73,"even, now","4-now-co-same-existing, sixteen up 18",72,68,7,counter-clockwise,,167.3,254.9,0.66,220.54,17.088,5.0974,,40
+293,574.73,18,6,"In, across first spiral, out",,293,,147,147,293 to 147,prime,"odd, now","5-now-co-existing, sixteen up 18",73,67,7,counter-clockwise,,170.2,240.3,0.65,220.61,17.117,5.1067,,40
+294,575.31,17,6,"In, across first spiral",,294,,146,146,147 to 73,2 · 3 · 7²,"even, now","6-now-co-possibling, sixteen up 18",74,66,7,counter-clockwise,,169.7,227.7,0.58,220.67,17.146,5.116,,40
+295,575.8,16,6,Across first spiral,,295,,145,145,59 to 29,5 · 59,"odd, now","7-now-observing, sixteen up 18",75,65,7,counter-clockwise,,171.3,215.7,0.49,220.72,17.176,5.1253,,40
+296,576.29,15,6,"Across first spiral, out",,296,"On the coil 414 stands in line with this point, 118 steps on and one turn out",144,144,37 to 18,2³ · 37,"even, now","8-now-same-existing, sixteen up 18",76,64,7,counter-clockwise,,171.5,203.9,0.49,220.76,17.205,5.1345,,40
+297,576.87,14,6,"In, across first spiral, out",,297,,143,143,27 to 13,3³ · 11,"odd, next","9-next-co-discovering, sixteen up 18",77,63,7,counter-clockwise,,172,191.5,0.58,220.82,17.234,5.1438,,40
+298,577.44,13,6,"In, across first spiral, out",,298,,142,142,149 to 71,2 · 149,"even, next","10-next-co-possibling, sixteen up 18",78,62,7,counter-clockwise,,171.3,179.6,0.57,220.88,17.263,5.153,,40
+299,578.02,12,6,"In, across first spiral, out",,299,,141,141,299 to 141,13 · 23,"odd, next","11-next-co-observing, sixteen up 18",79,61,7,counter-clockwise,,169.7,167.3,0.58,220.94,17.292,5.1622,,40
+300,578.61,11,6,"In, across first spiral, out",,300,She passes this crossing on her run out toward fly 1,140,140,15 to 7,2² · 3 · 5²,"even, next","12-next-co-same-existing, sixteen up 18",80,60,7,counter-clockwise,,169.5,155.3,0.59,221,17.321,5.1714,,40
+301,579.22,10,6,"In, across first spiral, out",,301,,139,139,301 to 139,7 · 43,"odd, next","13-next-discovering, sixteen up 18",81,59,7,counter-clockwise,,167.1,142.9,0.6,221.06,17.349,5.1806,,40
+302,579.8,9,6,"In, across first spiral, out",,302,,138,138,151 to 69,2 · 151,"even, next","14-next-possibling, sixteen up 18",82,58,7,counter-clockwise,,165.3,131.4,0.59,221.12,17.378,5.1897,,40
+303,580.49,8,6,"In, across first spiral, out",,303,,137,137,303 to 137,3 · 101,"odd, next","15-next-observing, sixteen up 18",83,57,7,counter-clockwise,,162.3,116.6,0.69,221.18,17.407,5.1989,,40
+304,581.23,7,6,"In, across first spiral, out",,304,,136,136,38 to 17,2⁴ · 19,"even, next","16-next-same-existing, sixteen up 18",84,56,7,counter-clockwise,,161.1,102.5,0.74,221.26,17.436,5.208,,40
+305,581.97,6,6,"In, across first spiral, out",,305,,135,135,61 to 27,5 · 61,"odd, now","1-now-existing, sixteen up 19",85,55,7,counter-clockwise,,157.5,89.7,0.74,221.33,17.464,5.2171,yes,40
+306,582.71,5,6,"In, across first spiral, out",,306,,134,134,153 to 67,2 · 3² · 17,"even, now","2-now-possibling, sixteen up 19",86,54,7,counter-clockwise,,154.1,75.6,0.74,221.41,17.493,5.2262,,40
+307,583.42,4,6,"In, across first spiral, out",,307,,133,133,307 to 133,prime,"odd, now","3-now-co-observing, sixteen up 19",87,53,7,counter-clockwise,,152.3,61,0.71,221.48,17.521,5.2353,,40
+308,584.06,3,6,"In, across first spiral, out",,308,,132,132,7 to 3,2² · 7 · 11,"even, now","4-now-co-same-existing, sixteen up 19",88,52,7,counter-clockwise,,149.7,47.1,0.64,221.54,17.55,5.2444,,40
+309,584.71,2,6,"In, across first spiral, out",,309,,131,131,309 to 131,3 · 103,"odd, now","5-now-co-existing, sixteen up 19",89,51,7,counter-clockwise,,147.2,32.2,0.65,221.61,17.578,5.2535,,40
+310,585.42,1,6,"In, across first spiral, out",,310,,130,130,31 to 13,2 · 5 · 31,"even, now","6-now-co-possibling, sixteen up 19",90,50,7,counter-clockwise,,145.3,15.7,0.71,221.68,17.607,5.2625,,40
+311,586.15,0,5,"In, across first spiral, out",,311,,129,129,311 to 129,prime,"odd, now","7-now-observing, sixteen up 19",91,49,7,counter-clockwise,,144.4,0,0.74,221.75,17.635,5.2715,,40
+312,586.92,25,5,"In, across first spiral, out",,312,,128,128,39 to 16,2³ · 3 · 13,"even, now","8-now-same-existing, sixteen up 19",92,48,7,counter-clockwise,,144.9,343.1,0.76,221.83,17.664,5.2806,,40
+313,587.67,24,5,"In, across first spiral, out",,313,She passes this crossing on her run out toward fly 2,127,127,313 to 127,prime,"odd, next","9-next-co-discovering, sixteen up 19",93,47,7,counter-clockwise,,146.5,326.2,0.76,221.9,17.692,5.2896,,40
+314,588.4,23,5,"In, across first spiral, out",,314,,126,126,157 to 63,2 · 157,"even, next","10-next-co-possibling, sixteen up 19",94,46,7,counter-clockwise,,146.8,309.1,0.73,221.98,17.72,5.2985,,40
+315,589.11,22,5,"In, across first spiral, out",,315,,125,125,63 to 25,3² · 5 · 7,"odd, next","11-next-co-observing, sixteen up 19",95,45,7,counter-clockwise,,148.9,295.8,0.71,222.05,17.748,5.3075,,40
+316,589.88,21,5,"In, across first spiral, out",,316,,124,124,79 to 31,2² · 79,"even, next","12-next-co-same-existing, sixteen up 19",96,44,7,counter-clockwise,,149.3,282.2,0.76,222.12,17.776,5.3165,,40
+317,590.36,20,5,Across first spiral,,317,,123,123,317 to 123,prime,"odd, next","13-next-discovering, sixteen up 19",97,43,7,counter-clockwise,,150.7,269.3,0.48,222.17,17.804,5.3254,,40
+318,590.86,19,5,Across first spiral,,318,,122,122,159 to 61,2 · 3 · 53,"even, next","14-next-possibling, sixteen up 19",98,42,7,counter-clockwise,,152.8,254.9,0.5,222.22,17.833,5.3343,,40
+319,591.67,18,5,"In, across first spiral, out",,319,,121,121,29 to 11,11 · 29,"odd, next","15-next-observing, sixteen up 19",99,41,7,counter-clockwise,,153.1,240.3,0.82,222.3,17.861,5.3433,,40
+320,592.45,17,5,"In, across first spiral, out",,320,,120,120,8 to 3,2⁶ · 5,"even, next","16-next-same-existing, sixteen up 19",100,40,7,counter-clockwise,,154.9,227.7,0.77,222.38,17.889,5.3522,,40
+321,593.22,16,5,"In, across first spiral, out",,321,,119,119,321 to 119,3 · 107,"odd, now","1-now-existing, sixteen up 20",101,39,7,counter-clockwise,,155.9,215.7,0.77,222.46,17.916,5.361,yes,40
+322,594.02,15,5,"In, across first spiral, out",,322,,118,118,161 to 59,2 · 7 · 23,"even, now","2-now-possibling, sixteen up 20",102,38,7,counter-clockwise,,156.7,203.9,0.79,222.54,17.944,5.3699,,40
+323,594.83,14,5,"In, across first spiral, out",,323,,117,117,323 to 117,17 · 19,"odd, now","3-now-co-observing, sixteen up 20",103,37,7,counter-clockwise,,156.5,191.5,0.82,222.62,17.972,5.3788,,40
+324,595.65,13,5,"In, across first spiral, out",,324,,116,116,81 to 29,2² · 3⁴,"even, now","4-now-co-same-existing, sixteen up 20",104,36,7,counter-clockwise,,155.9,179.6,0.81,222.7,18,5.3876,,40
+325,596.48,12,5,"In, across first spiral, out",,325,,115,115,65 to 23,5² · 13,"odd, now","5-now-co-existing, sixteen up 20",105,35,7,counter-clockwise,,155.8,167.3,0.83,222.78,18.028,5.3965,,40
+326,597.32,11,5,"In, across first spiral, out",,326,She passes this crossing on her run out toward fly 1,114,114,163 to 57,2 · 163,"even, now","6-now-co-possibling, sixteen up 20",106,34,7,counter-clockwise,,153.9,155.3,0.84,222.87,18.055,5.4053,,40
+327,597.8,10,5,Across first spiral,,327,,113,113,327 to 113,3 · 109,"odd, now","7-now-observing, sixteen up 20",107,33,7,counter-clockwise,,151.4,142.9,0.48,222.91,18.083,5.4141,,40
+328,598.26,9,5,Across first spiral,,328,,112,112,41 to 14,2³ · 41,"even, now","8-now-same-existing, sixteen up 20",108,32,7,counter-clockwise,,149.5,131.4,0.46,222.96,18.111,5.4229,,40
+329,598.77,8,5,"Across first spiral, out",,329,,111,111,329 to 111,7 · 47,"odd, next","9-next-co-discovering, sixteen up 20",109,31,7,counter-clockwise,,147.1,116.6,0.51,223.01,18.138,5.4317,,40
+330,599.35,7,5,"In, across first spiral, out",,330,,110,110,3 to 1,2 · 3 · 5 · 11,"even, next","10-next-co-possibling, sixteen up 20",110,30,7,counter-clockwise,,144.8,102.5,0.59,223.07,18.166,5.4404,,40
+331,599.94,6,5,"In, across first spiral, out",,331,,109,218,331 to 109,prime,"odd, next","11-next-co-observing, sixteen up 20",111,29,7,counter-clockwise,,143.5,89.7,0.59,223.13,18.193,5.4492,,40
+332,600.53,5,5,"In, across first spiral, out",,332,,108,216,83 to 27,2² · 83,"even, next","12-next-co-same-existing, sixteen up 20",112,28,7,counter-clockwise,,139.5,75.6,0.59,223.19,18.221,5.4579,,40
+333,601.11,4,5,"In, across first spiral, out",,333,,107,214,333 to 107,3² · 37,"odd, next","13-next-discovering, sixteen up 20",113,27,7,counter-clockwise,,136.9,61,0.57,223.25,18.248,5.4666,,40
+334,601.66,3,5,"In, across first spiral",,334,,106,212,167 to 53,2 · 167,"even, next","14-next-possibling, sixteen up 20",114,26,7,counter-clockwise,,134.5,47.1,0.55,223.3,18.276,5.4754,,40
+335,602.14,2,5,"Across first spiral, out",,335,,105,210,67 to 21,5 · 67,"odd, next","15-next-observing, sixteen up 20",115,25,7,counter-clockwise,,134.1,32.2,0.48,223.35,18.303,5.4841,,40
+336,602.74,1,5,"In, across first spiral, out",,336,,104,208,42 to 13,2⁴ · 3 · 7,"even, next","16-next-same-existing, sixteen up 20",116,24,7,counter-clockwise,,132.3,15.7,0.6,223.41,18.33,5.4927,,40
+337,603.34,0,4,"In, across first spiral, out",,337,,103,206,337 to 103,prime,"odd, now","1-now-existing, sixteen up 21",117,23,7,counter-clockwise,,130.1,0,0.6,223.47,18.358,5.5014,yes,40
+338,603.95,25,4,"In, across first spiral, out",,338,,102,204,169 to 51,2 · 13²,"even, now","2-now-possibling, sixteen up 21",118,22,7,counter-clockwise,,130.6,343.1,0.61,223.53,18.385,5.5101,,40
+339,604.55,24,4,"In, across first spiral, out",,339,She passes this crossing on her run out toward fly 2,101,202,339 to 101,3 · 113,"odd, now","3-now-co-observing, sixteen up 21",119,21,7,counter-clockwise,,130.4,326.2,0.6,223.59,18.412,5.5187,,40
+340,605.14,23,4,"In, across first spiral, out",,340,,100,200,17 to 5,2² · 5 · 17,"even, now","4-now-co-same-existing, sixteen up 21",120,20,7,counter-clockwise,,132,309.1,0.59,223.65,18.439,5.5274,,40
+341,605.71,22,4,"In, across first spiral, out",,341,,99,198,31 to 9,11 · 31,"odd, now","5-now-co-existing, sixteen up 21",121,19,7,counter-clockwise,,134.1,295.8,0.57,223.71,18.466,5.536,,40
+342,606.32,21,4,"In, across first spiral, out",,342,,98,196,171 to 49,2 · 3² · 19,"even, now","6-now-co-possibling, sixteen up 21",122,18,7,counter-clockwise,,134.8,282.2,0.61,223.77,18.493,5.5446,,40
+343,606.94,20,4,"In, across first spiral, out",,343,,97,194,343 to 97,7³,"odd, now","7-now-observing, sixteen up 21",123,17,7,counter-clockwise,,135.2,269.3,0.62,223.83,18.52,5.5532,,40
+344,607.59,19,4,"In, across first spiral, out",,344,,96,192,43 to 12,2³ · 43,"even, now","8-now-same-existing, sixteen up 21",124,16,7,counter-clockwise,,136.7,254.9,0.65,223.89,18.547,5.5618,,40
+345,608.24,18,4,"In, across first spiral, out",,345,,95,190,69 to 19,3 · 5 · 23,"odd, next","9-next-co-discovering, sixteen up 21",125,15,7,counter-clockwise,,138.1,240.3,0.65,223.96,18.574,5.5703,,40
+346,608.85,17,4,"In, across first spiral, out",,346,,94,188,173 to 47,2 · 173,"even, next","10-next-co-possibling, sixteen up 21",126,14,7,counter-clockwise,,139.7,227.7,0.61,224.02,18.601,5.5789,,40
+347,609.46,16,4,"In, across first spiral, out",,347,,93,186,347 to 93,prime,"odd, next","11-next-co-observing, sixteen up 21",127,13,7,counter-clockwise,,140.5,215.7,0.61,224.08,18.628,5.5875,,40
+348,610.07,15,4,"In, across first spiral, out",,348,,92,184,87 to 23,2² · 3 · 29,"even, next","12-next-co-same-existing, sixteen up 21",128,12,7,counter-clockwise,,139.7,203.9,0.62,224.14,18.655,5.596,,40
+349,610.71,14,4,"In, across first spiral, out",,349,,91,182,349 to 91,prime,"odd, next","13-next-discovering, sixteen up 21",129,11,7,counter-clockwise,,141.4,191.5,0.64,224.21,18.682,5.6045,,40
+350,611.36,13,4,"In, across first spiral, out",,350,,90,180,35 to 9,2 · 5² · 7,"even, next","14-next-possibling, sixteen up 21",130,10,7,counter-clockwise,,141.1,179.6,0.65,224.27,18.708,5.613,,40
+351,612.02,12,4,"In, across first spiral, out",,351,,89,178,351 to 89,3³ · 13,"odd, next","15-next-observing, sixteen up 21",131,9,7,counter-clockwise,,138.9,167.3,0.66,224.34,18.735,5.6215,,40
+352,612.69,11,4,"In, across first spiral, out",,352,She passes this crossing on her run out toward fly 1,88,176,4 to 1,2⁵ · 11,"even, next","16-next-same-existing, sixteen up 21",132,8,7,counter-clockwise,,138,155.3,0.66,224.4,18.762,5.63,,40
+353,613.36,10,4,"In, across first spiral, out",,353,,87,174,353 to 87,prime,"odd, now","1-now-existing, sixteen up 22",133,7,7,counter-clockwise,,136.1,142.9,0.67,224.47,18.788,5.6385,yes,40
+354,614.03,9,4,"In, across first spiral, out",,354,,86,172,177 to 43,2 · 3 · 59,"even, now","2-now-possibling, sixteen up 22",134,6,7,counter-clockwise,,134.5,131.4,0.67,224.54,18.815,5.647,,40
+355,614.74,8,4,"In, across first spiral, out",,355,,85,170,71 to 17,5 · 71,"odd, now","3-now-co-observing, sixteen up 22",135,5,7,counter-clockwise,,131.9,116.6,0.71,224.61,18.841,5.6554,,40
+356,615.45,7,4,"In, across first spiral, out",,356,,84,168,89 to 21,2² · 89,"even, now","4-now-co-same-existing, sixteen up 22",136,4,7,counter-clockwise,,130.3,102.5,0.72,224.68,18.868,5.6638,,40
+357,615.9,6,4,Across first spiral,,357,,83,166,357 to 83,3 · 7 · 17,"odd, now","5-now-co-existing, sixteen up 22",137,3,7,counter-clockwise,,128.6,89.7,0.45,224.73,18.894,5.6723,,40
+358,616.37,5,4,Across first spiral,,358,,82,164,179 to 41,2 · 179,"even, now","6-now-co-possibling, sixteen up 22",138,2,7,counter-clockwise,,126.2,75.6,0.46,224.77,18.921,5.6807,,40
+359,617.09,4,4,"In, across first spiral, out",,359,,81,162,359 to 81,prime,"odd, now","7-now-observing, sixteen up 22",139,1,7,counter-clockwise,,123,61,0.72,224.84,18.947,5.6891,,40
+360,617.79,3,4,"In, across first spiral, out",,360,,80,160,9 to 2,2³ · 3² · 5,"even, now","8-now-same-existing, sixteen up 22",140,0,7,counter-clockwise,,121.8,47.1,0.71,224.91,18.974,5.6975,,40
+361,618.51,2,4,"In, across first spiral, out",,361,,79,158,361 to 79,19²,"odd, next","9-next-co-discovering, sixteen up 22",141,119,7,counter-clockwise,,119.2,32.2,0.72,224.99,19,5.7059,,40
+362,618.99,1,4,Straight across,In here I can step straight across.,362,,78,156,181 to 39,2 · 181,"even, next","10-next-co-possibling, sixteen up 22",142,118,7,counter-clockwise,,117.4,15.7,0.48,225.03,19.026,5.7142,,41
+363,619.46,0,3,Across first spiral,,363,,77,154,33 to 7,3 · 11²,"odd, next","11-next-co-observing, sixteen up 22",143,117,7,counter-clockwise,,117.2,0,0.47,225.08,19.053,5.7226,,41
+364,619.93,25,3,Across first spiral,,364,,76,152,91 to 19,2² · 7 · 13,"even, next","12-next-co-same-existing, sixteen up 22",144,116,7,counter-clockwise,,117.1,343.1,0.48,225.13,19.079,5.7309,,41
+365,620.41,24,3,Straight across,,365,She passes this crossing on her run out toward fly 2,75,150,73 to 15,5 · 73,"odd, next","13-next-discovering, sixteen up 22",145,115,7,counter-clockwise,,117.5,326.2,0.48,225.18,19.105,5.7393,,41
+366,620.89,23,3,Straight across,,366,,74,148,183 to 37,2 · 3 · 61,"even, next","14-next-possibling, sixteen up 22",146,114,7,counter-clockwise,,118,309.1,0.48,225.22,19.131,5.7476,,41
+367,621.34,22,3,Straight across,,367,,73,146,367 to 73,prime,"odd, next","15-next-observing, sixteen up 22",147,113,7,counter-clockwise,,119.6,295.8,0.44,225.27,19.157,5.7559,,41
+368,621.79,21,3,"Across first spiral, out",,368,,72,144,46 to 9,2⁴ · 23,"even, next","16-next-same-existing, sixteen up 22",148,112,7,counter-clockwise,,120.3,282.2,0.45,225.31,19.183,5.7642,,41
+369,622.31,20,3,"In, across first spiral, out",,369,,71,142,369 to 71,3² · 41,"odd, now","1-now-existing, sixteen up 23",149,111,7,counter-clockwise,,121.3,269.3,0.52,225.37,19.209,5.7725,yes,41
+370,622.84,19,3,"In, across first spiral, out",,370,,70,140,37 to 7,2 · 5 · 37,"even, now","2-now-possibling, sixteen up 23",150,110,7,counter-clockwise,,122.7,254.9,0.54,225.42,19.235,5.7808,,41
+371,623.39,18,3,"In, across first spiral, out",,371,,69,138,371 to 69,7 · 53,"odd, now","3-now-co-observing, sixteen up 23",151,109,7,counter-clockwise,,125,240.3,0.54,225.47,19.261,5.789,,41
+372,623.91,17,3,"In, across first spiral",,372,,68,136,93 to 17,2² · 3 · 31,"even, now","4-now-co-same-existing, sixteen up 23",152,108,7,counter-clockwise,,124.5,227.7,0.52,225.54,19.287,5.7973,,41
+373,624.34,16,3,"Across first spiral, out",,373,,67,134,373 to 67,prime,"odd, now","5-now-co-existing, sixteen up 23",153,107,7,counter-clockwise,,125.6,215.7,0.44,225.6,19.313,5.8055,,41
+374,624.86,15,3,"In, across first spiral, out",,374,,66,132,17 to 3,2 · 11 · 17,"even, now","6-now-co-possibling, sixteen up 23",154,106,7,counter-clockwise,,124.6,203.9,0.51,225.69,19.339,5.8138,,41
+375,625.38,14,3,"In, across first spiral, out",,375,,65,130,75 to 13,3 · 5³,"odd, now","7-now-observing, sixteen up 23",155,105,7,counter-clockwise,,125.7,191.5,0.52,225.78,19.365,5.822,,41
+376,625.89,13,3,"In, across first spiral, out",,376,,64,128,47 to 8,2³ · 47,"even, now","8-now-same-existing, sixteen up 23",156,104,7,counter-clockwise,,124.2,179.6,0.51,225.86,19.391,5.8302,,41
+377,626.42,12,3,"In, across first spiral, out",,377,,63,126,377 to 63,13 · 29,"odd, next","9-next-co-discovering, sixteen up 23",157,103,7,counter-clockwise,,124.5,167.3,0.52,225.95,19.416,5.8384,,41
+378,626.94,11,3,"In, across first spiral, out",,378,She passes this crossing on her run out toward fly 1,62,124,189 to 31,2 · 3³ · 7,"even, next","10-next-co-possibling, sixteen up 23",158,102,7,counter-clockwise,,122.6,155.3,0.52,226.04,19.442,5.8466,,41
+379,627.47,10,3,"In, across first spiral, out",,379,,61,122,379 to 61,prime,"odd, next","11-next-co-observing, sixteen up 23",159,101,7,counter-clockwise,,122.4,142.9,0.53,226.12,19.468,5.8548,,41
+380,628,9,3,"In, across first spiral, out",,380,,60,120,19 to 3,2² · 5 · 19,"even, next","12-next-co-same-existing, sixteen up 23",160,100,7,counter-clockwise,,120.6,131.4,0.53,226.21,19.494,5.8629,,41
+381,628.57,8,3,"In, across first spiral, out",,381,,59,118,381 to 59,3 · 127,"odd, next","13-next-discovering, sixteen up 23",161,99,7,counter-clockwise,,117.4,116.6,0.57,226.31,19.519,5.8711,,41
+382,629.14,7,3,"In, across first spiral, out",,382,,58,116,191 to 29,2 · 191,"even, next","14-next-possibling, sixteen up 23",162,98,7,counter-clockwise,,116.7,102.5,0.57,226.4,19.545,5.8792,,41
+383,629.7,6,3,"In, across first spiral, out",,383,,57,114,383 to 57,prime,"odd, next","15-next-observing, sixteen up 23",163,97,7,counter-clockwise,,113.4,89.7,0.56,226.49,19.57,5.8874,,41
+384,630.26,5,3,"In, across first spiral, out",,384,,56,112,48 to 7,2⁷ · 3,"even, next","16-next-same-existing, sixteen up 23",164,96,7,counter-clockwise,,110.9,75.6,0.56,226.59,19.596,5.8955,,41
+385,630.82,4,3,"In, across first spiral, out",,385,,55,110,7 to 1,5 · 7 · 11,"odd, now","1-now-existing, sixteen up 24",165,95,7,counter-clockwise,,108.4,61,0.56,226.68,19.621,5.9036,yes,41
+386,631.37,3,3,"In, across first spiral, out",,386,,54,216,193 to 27,2 · 193,"even, now","2-now-possibling, sixteen up 24",166,94,7,counter-clockwise,,106,47.1,0.55,226.77,19.647,5.9117,,41
+387,631.94,2,3,"In, across first spiral, out",,387,,53,212,387 to 53,3² · 43,"odd, now","3-now-co-observing, sixteen up 24",167,93,7,counter-clockwise,,106,32.2,0.57,226.87,19.672,5.9198,,41
+388,632.4,1,3,Straight across,,388,,52,208,97 to 13,2² · 97,"even, now","4-now-co-same-existing, sixteen up 24",168,92,7,counter-clockwise,,103.2,15.7,0.46,226.94,19.698,5.9279,,41
+389,632.84,0,2,Straight across,,389,,51,204,389 to 51,prime,"odd, now","5-now-co-existing, sixteen up 24",169,91,7,counter-clockwise,,103.1,0,0.44,227.02,19.723,5.936,,41
+390,633.29,25,2,Straight across,,390,,50,200,39 to 5,2 · 3 · 5 · 13,"even, now","6-now-co-possibling, sixteen up 24",170,90,7,counter-clockwise,,103.5,343.1,0.46,227.09,19.748,5.944,,41
+391,633.75,24,2,Straight across,,391,She passes this crossing on her run out toward fly 2,49,196,391 to 49,17 · 23,"odd, now","7-now-observing, sixteen up 24",171,89,7,counter-clockwise,,103.9,326.2,0.46,227.17,19.774,5.9521,,41
+392,634.21,23,2,Straight across,,392,,48,192,49 to 6,2³ · 7²,"even, now","8-now-same-existing, sixteen up 24",172,88,7,counter-clockwise,,103.4,309.1,0.46,227.25,19.799,5.9601,,41
+393,634.63,22,2,Straight across,,393,,47,188,393 to 47,3 · 131,"odd, next","9-next-co-discovering, sixteen up 24",173,87,7,counter-clockwise,,105.7,295.8,0.42,227.32,19.824,5.9682,,41
+394,635.06,21,2,Straight across,,394,,46,184,197 to 23,2 · 197,"even, next","10-next-co-possibling, sixteen up 24",174,86,7,counter-clockwise,,105.8,282.2,0.43,227.39,19.849,5.9762,,41
+395,635.48,20,2,Straight across,,395,,45,180,79 to 9,5 · 79,"odd, next","11-next-co-observing, sixteen up 24",175,85,7,counter-clockwise,,107.1,269.3,0.42,227.46,19.875,5.9842,,41
+396,635.92,19,2,Straight across,,396,,44,176,9 to 1,2² · 3² · 11,"even, next","12-next-co-same-existing, sixteen up 24",176,84,7,counter-clockwise,,107.9,254.9,0.44,227.53,19.9,5.9922,,41
+397,636.36,18,2,Straight across,,397,,43,172,397 to 43,prime,"odd, next","13-next-discovering, sixteen up 24",177,83,7,counter-clockwise,,109,240.3,0.44,227.61,19.925,6.0002,,41
+398,636.79,17,2,Straight across,,398,,42,168,199 to 21,2 · 199,"even, next","14-next-possibling, sixteen up 24",178,82,7,counter-clockwise,,109.2,227.7,0.42,227.68,19.95,6.0082,,41
+399,637.2,16,2,Straight across,,399,,41,164,399 to 41,3 · 7 · 19,"odd, next","15-next-observing, sixteen up 24",179,81,7,counter-clockwise,,109.4,215.7,0.42,227.75,19.975,6.0161,,41
+400,637.62,15,2,Straight across,,400,,40,160,10 to 1,2⁴ · 5²,"even, next","16-next-same-existing, sixteen up 24",180,80,7,counter-clockwise,,110,203.9,0.42,227.82,20,6.0241,,41
+401,638.04,14,2,Straight across,,401,,39,156,401 to 39,prime,"odd, now","1-now-existing, sixteen up 25",181,79,7,counter-clockwise,,109.5,191.5,0.42,227.89,20.025,6.0321,yes,41
+402,638.46,13,2,Straight across,,402,,38,152,201 to 19,2 · 3 · 67,"even, now","2-now-possibling, sixteen up 25",182,78,7,counter-clockwise,,109.5,179.6,0.42,227.96,20.05,6.04,,41
+403,638.88,12,2,Straight across,,403,,37,148,403 to 37,13 · 31,"odd, now","3-now-co-observing, sixteen up 25",183,77,7,counter-clockwise,,109.4,167.3,0.42,228.03,20.075,6.0479,,41
+404,639.3,11,2,Straight across,,404,She passes this crossing on her run out toward fly 1,36,144,101 to 9,2² · 101,"even, now","4-now-co-same-existing, sixteen up 25",184,76,7,counter-clockwise,,108.1,155.3,0.42,228.1,20.1,6.0558,,41
+405,639.72,10,2,Straight across,,405,,35,140,81 to 7,3⁴ · 5,"odd, now","5-now-co-existing, sixteen up 25",185,75,7,counter-clockwise,,106.3,142.9,0.42,228.17,20.125,6.0638,,41
+406,640.13,9,2,Straight across,,406,,34,136,203 to 17,2 · 7 · 29,"even, now","6-now-co-possibling, sixteen up 25",186,74,7,counter-clockwise,,105.4,131.4,0.41,228.23,20.149,6.0717,,41
+407,640.57,8,2,Across first spiral,,407,,33,132,37 to 3,11 · 37,"odd, now","7-now-observing, sixteen up 25",187,73,7,counter-clockwise,,103.6,116.6,0.44,228.31,20.174,6.0796,,41
+408,641,7,2,Across first spiral,,408,,32,128,51 to 4,2³ · 3 · 17,"even, now","8-now-same-existing, sixteen up 25",188,72,7,counter-clockwise,,101.7,102.5,0.43,228.38,20.199,6.0874,,41
+409,641.41,6,2,Across first spiral,,409,,31,124,409 to 31,prime,"odd, next","9-next-co-discovering, sixteen up 25",189,71,7,counter-clockwise,,100,89.7,0.42,228.45,20.224,6.0953,,41
+410,641.84,5,2,Across first spiral,,410,,30,120,41 to 3,2 · 5 · 41,"even, next","10-next-co-possibling, sixteen up 25",190,70,7,counter-clockwise,,96.4,75.6,0.43,228.52,20.248,6.1032,,41
+411,642.26,4,2,Across first spiral,,411,,29,116,411 to 29,3 · 137,"odd, next","11-next-co-observing, sixteen up 25",191,69,7,counter-clockwise,,94.7,61,0.42,228.59,20.273,6.111,,41
+412,642.68,3,2,Across first spiral,,412,,28,112,103 to 7,2² · 103,"even, next","12-next-co-same-existing, sixteen up 25",192,68,7,counter-clockwise,,92.3,47.1,0.42,228.67,20.298,6.1189,,41
+413,643.1,2,2,Across first spiral,,413,,27,216,413 to 27,7 · 59,"odd, next","13-next-discovering, sixteen up 25",193,67,7,counter-clockwise,,91.8,32.2,0.42,228.77,20.322,6.1267,,41
+414,643.53,1,2,Straight across,,414,"On the coil this point stands in line with 296, 118 steps back and one turn in",26,208,207 to 13,2 · 3² · 23,"even, next","14-next-possibling, sixteen up 25",194,66,7,counter-clockwise,,89.7,15.7,0.43,228.91,20.347,6.1345,,41
+415,643.96,0,1,Straight across,,415,,25,200,83 to 5,5 · 83,"odd, next","15-next-observing, sixteen up 25",195,65,7,counter-clockwise,,88.7,0,0.42,229.05,20.372,6.1423,,41
+416,644.39,25,1,Straight across,,416,,24,192,52 to 3,2⁵ · 13,"even, next","16-next-same-existing, sixteen up 25",196,64,7,counter-clockwise,,89.3,343.1,0.43,229.2,20.396,6.1502,,41
+417,644.82,24,1,Straight across,,417,She passes this crossing on her run out toward fly 2,23,184,417 to 23,3 · 139,"odd, now","1-now-existing, sixteen up 26",197,63,7,counter-clockwise,,88.9,326.2,0.43,229.34,20.421,6.1579,yes,41
+418,645.25,23,1,Straight across,,418,,22,176,19 to 1,2 · 11 · 19,"even, now","2-now-possibling, sixteen up 26",198,62,7,counter-clockwise,,89.5,309.1,0.43,229.48,20.445,6.1657,,41
+419,645.66,22,1,Straight across,,419,,21,168,419 to 21,prime,"odd, now","3-now-co-observing, sixteen up 26",199,61,7,counter-clockwise,,91.2,295.8,0.41,229.62,20.469,6.1735,,41
+420,646.07,21,1,Straight across,,420,,20,160,21 to 1,2² · 3 · 5 · 7,"even, now","4-now-co-same-existing, sixteen up 26",200,60,7,counter-clockwise,,91.2,282.2,0.41,229.76,20.494,6.1813,,41
+421,646.47,20,1,Straight across,,421,,19,152,421 to 19,prime,"odd, now","5-now-co-existing, sixteen up 26",201,59,7,counter-clockwise,,92.2,269.3,0.4,229.89,20.518,6.189,,41
+422,646.89,19,1,Straight across,,422,,18,144,211 to 9,2 · 211,"even, now","6-now-co-possibling, sixteen up 26",202,58,7,counter-clockwise,,93.2,254.9,0.42,230.03,20.543,6.1968,,41
+423,647.31,18,1,Straight across,,423,,17,136,423 to 17,3² · 47,"odd, now","7-now-observing, sixteen up 26",203,57,7,counter-clockwise,,93.7,240.3,0.42,230.17,20.567,6.2045,,41
+424,647.71,17,1,Straight across,,424,,16,128,53 to 2,2³ · 53,"even, now","8-now-same-existing, sixteen up 26",204,56,7,counter-clockwise,,94.4,227.7,0.4,230.3,20.591,6.2123,,41
+425,648.11,16,1,Straight across,,425,,15,120,85 to 3,5² · 17,"odd, next","9-next-co-discovering, sixteen up 26",205,55,7,counter-clockwise,,94.7,215.7,0.4,230.44,20.616,6.22,,41
+426,648.51,15,1,Straight across,,426,,14,112,213 to 7,2 · 3 · 71,"even, next","10-next-co-possibling, sixteen up 26",206,54,7,counter-clockwise,,95.3,203.9,0.4,230.57,20.64,6.2277,,41
+427,648.91,14,1,Straight across,,427,,13,208,427 to 13,7 · 61,"odd, next","11-next-co-observing, sixteen up 26",207,53,7,counter-clockwise,,95.6,191.5,0.4,230.71,20.664,6.2354,,41
+428,649.31,13,1,Straight across,,428,,12,192,107 to 3,2² · 107,"even, next","12-next-co-same-existing, sixteen up 26",208,52,7,counter-clockwise,,94.7,179.6,0.4,230.84,20.688,6.2431,,41
+429,649.72,12,1,Straight across,,429,,11,176,39 to 1,3 · 11 · 13,"odd, next","13-next-discovering, sixteen up 26",209,51,7,counter-clockwise,,95.3,167.3,0.4,230.97,20.712,6.2508,,41
+430,650.12,11,1,Straight across,,430,She passes this crossing on her run out toward fly 1,10,160,43 to 1,2 · 5 · 43,"even, next","14-next-possibling, sixteen up 26",210,50,7,counter-clockwise,,93.8,155.3,0.4,231.11,20.736,6.2585,,41
+431,650.52,10,1,Straight across,,431,,9,144,431 to 9,prime,"odd, next","15-next-observing, sixteen up 26",211,49,7,counter-clockwise,,92.6,142.9,0.4,231.24,20.761,6.2661,,41
+432,650.92,9,1,Straight across,,432,,8,128,54 to 1,2⁴ · 3³,"even, next","16-next-same-existing, sixteen up 26",212,48,7,counter-clockwise,,90.3,131.4,0.39,231.37,20.785,6.2738,,41
+433,651.33,8,1,Straight across,,433,,7,112,433 to 7,prime,"odd, now","1-now-existing, sixteen up 27",213,47,7,counter-clockwise,,89.2,116.6,0.42,231.51,20.809,6.2815,yes,41
+434,651.74,7,1,Straight across,,434,,6,192,217 to 3,2 · 7 · 31,"even, now","2-now-possibling, sixteen up 27",214,46,7,counter-clockwise,,86.7,102.5,0.41,231.67,20.833,6.2891,,41
+435,652.14,6,1,Straight across,,435,,5,160,87 to 1,3 · 5 · 29,"odd, now","3-now-co-observing, sixteen up 27",215,45,7,counter-clockwise,,85.7,89.7,0.4,231.86,20.857,6.2967,,41
+436,652.55,5,1,Straight across,,436,,4,128,109 to 1,2² · 109,"even, now","4-now-co-same-existing, sixteen up 27",216,44,7,counter-clockwise,,82.7,75.6,0.41,232.12,20.881,6.3044,,41
+437,652.95,4,1,Straight across,,437,,3,192,437 to 3,19 · 23,"odd, now","5-now-co-existing, sixteen up 27",217,43,7,counter-clockwise,,81.5,61,0.4,232.39,20.905,6.312,,41
+438,653.35,3,1,Straight across,,438,,2,128,219 to 1,2 · 3 · 73,"even, now","6-now-co-possibling, sixteen up 27",218,42,7,counter-clockwise,,78.6,47.1,0.4,232.65,20.928,6.3196,,41
+439,653.75,2,1,Straight across,,439,,1,128,439 to 1,prime,"odd, now","7-now-observing, sixteen up 27",219,41,7,counter-clockwise,,77.2,32.2,0.4,232.92,20.952,6.3272,,41
+440,654.16,1,1,Straight across,,440,,0,,,2³ · 5 · 11,"even, now","8-now-same-existing, sixteen up 27",220,40,7,counter-clockwise,,77.3,15.7,0.41,233.19,20.976,6.3348,,41

@@ -1,0 +1,442 @@
+tie,radius,last_lap,first_spiral,her_sharing_last_lap,her_sharing_first_spiral,way_round_on,move_on
+0,17,0,1,-1,1,25,in along the radius; across the first spiral; out along the radius
+1,16,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+2,15,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+3,14,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+4,13,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+5,12,0,1,0,0,1,folds back; in along the radius; across the first spiral; out along the radius
+6,13,1,1,1,0,1,in along the radius; across the first spiral; out along the radius
+7,14,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+8,15,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+9,16,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+10,17,1,1,0,0,25,folds back; in along the radius; across the first spiral; out along the radius
+11,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+12,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+13,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+14,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+15,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+16,11,0,1,-1,0,25,in along the radius; across the first spiral; out along the radius
+17,10,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+18,9,0,1,0,0,1,folds back; in along the radius; across the first spiral; out along the radius
+19,10,1,1,1,0,1,in along the radius; across the first spiral; out along the radius
+20,11,1,1,0,0,1,in along the radius; across the first spiral
+21,12,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+22,13,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+23,14,1,1,0,0,1,across the first spiral
+24,15,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+25,16,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+26,17,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+27,18,0,1,-1,0,25,folds back; in along the radius; across the first spiral; out along the radius
+28,17,1,1,1,0,25,in along the radius; across the first spiral; out along the radius
+29,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+30,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+31,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+32,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+33,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+34,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+35,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+36,9,1,1,0,0,25,across the first spiral; out along the radius
+37,8,0,1,-1,0,1,folds back; in along the radius; across the first spiral; out along the radius
+38,9,1,1,1,0,1,in along the radius; across the first spiral; out along the radius
+39,10,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+40,11,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+41,12,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+42,13,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+43,14,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+44,15,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+45,16,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+46,17,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+47,18,1,1,0,0,1,in along the radius; across the first spiral; out along the radius
+48,19,0,1,-1,0,1,in along the radius; across the first spiral; out along the radius
+49,20,0,1,0,0,1,in along the radius; across the first spiral; out along the radius
+50,21,0,1,0,0,1,in along the radius; across the first spiral; out along the radius
+51,22,0,1,0,0,1,in along the radius; across the first spiral
+52,23,0,1,0,0,1,across the first spiral; out along the radius
+53,24,0,1,0,0,25,folds back; in along the radius; across the first spiral; out along the radius
+54,23,1,1,1,0,25,in along the radius; across the first spiral; out along the radius
+55,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+56,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+57,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+58,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+59,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+60,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+61,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+62,15,1,1,0,0,25,across the first spiral
+63,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+64,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+65,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+66,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+67,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+68,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+69,8,1,1,0,0,25,across the first spiral; out along the radius
+70,7,0,1,-1,0,25,in along the radius; across the first spiral; out along the radius
+71,6,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+72,5,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+73,4,0,1,0,0,25,in along the radius; across the first spiral
+74,3,0,1,0,0,25,across the first spiral; out along the radius
+75,2,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+76,1,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+77,0,0,1,0,0,25,in along the radius; across the first spiral; out along the radius
+78,25,0,1,0,0,25,in along the radius; across the first spiral
+79,24,1,1,1,0,25,in along the radius; across the first spiral; out along the radius
+80,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+81,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+82,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+83,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+84,19,1,1,0,0,25,in along the radius; across the first spiral
+85,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+86,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+87,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+88,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+89,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+90,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+91,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+92,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+93,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+94,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+95,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+96,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+97,6,1,1,0,0,25,in along the radius; across the first spiral
+98,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+99,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+100,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+101,2,1,1,0,0,25,across the first spiral; out along the radius
+102,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+103,0,1,1,0,0,25,across the first spiral
+104,25,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+105,24,1,1,0,0,25,in along the radius; across the first spiral
+106,23,1,1,0,0,25,across the first spiral; out along the radius
+107,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+108,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+109,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+110,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+111,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+112,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+113,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+114,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+115,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+116,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+117,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+118,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+119,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+120,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+121,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+122,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+123,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+124,5,1,1,0,0,25,in along the radius; across the first spiral
+125,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+126,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+127,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+128,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+129,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+130,25,1,1,0,0,25,in along the radius; across the first spiral
+131,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+132,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+133,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+134,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+135,20,1,1,0,0,25,across the first spiral
+136,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+137,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+138,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+139,16,1,1,0,0,25,across the first spiral; out along the radius
+140,15,1,1,0,0,25,in along the radius; across the first spiral
+141,14,1,1,0,0,25,across the first spiral
+142,13,1,1,0,0,25,across the first spiral; out along the radius
+143,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+144,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+145,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+146,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+147,8,1,1,0,0,25,across the first spiral; out along the radius
+148,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+149,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+150,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+151,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+152,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+153,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+154,1,1,1,0,0,25,across the first spiral; out along the radius
+155,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+156,25,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+157,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+158,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+159,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+160,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+161,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+162,19,1,1,0,0,25,in along the radius; across the first spiral
+163,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+164,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+165,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+166,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+167,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+168,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+169,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+170,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+171,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+172,9,1,1,0,0,25,across the first spiral; out along the radius
+173,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+174,7,1,1,0,0,25,across the first spiral
+175,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+176,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+177,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+178,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+179,2,1,1,0,0,25,across the first spiral; out along the radius
+180,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+181,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+182,25,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+183,24,1,1,0,0,25,in along the radius; across the first spiral
+184,23,1,1,0,0,25,across the first spiral; out along the radius
+185,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+186,21,1,1,0,0,25,across the first spiral; out along the radius
+187,20,1,1,0,0,25,in along the radius; across the first spiral
+188,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+189,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+190,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+191,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+192,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+193,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+194,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+195,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+196,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+197,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+198,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+199,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+200,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+201,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+202,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+203,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+204,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+205,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+206,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+207,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+208,25,1,1,0,0,25,in along the radius; across the first spiral
+209,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+210,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+211,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+212,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+213,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+214,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+215,18,1,1,0,0,25,in along the radius; across the first spiral
+216,17,1,1,0,0,25,across the first spiral
+217,16,1,1,0,0,25,across the first spiral; out along the radius
+218,15,1,1,0,0,25,in along the radius; across the first spiral
+219,14,1,1,0,0,25,across the first spiral
+220,13,1,1,0,0,25,across the first spiral; out along the radius
+221,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+222,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+223,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+224,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+225,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+226,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+227,6,1,1,0,0,25,in along the radius; across the first spiral
+228,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+229,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+230,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+231,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+232,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+233,0,1,1,0,0,25,across the first spiral
+234,25,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+235,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+236,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+237,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+238,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+239,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+240,19,1,1,0,0,25,in along the radius; across the first spiral
+241,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+242,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+243,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+244,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+245,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+246,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+247,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+248,11,1,1,0,0,25,across the first spiral
+249,10,1,1,0,0,25,across the first spiral
+250,9,1,1,0,0,25,across the first spiral; out along the radius
+251,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+252,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+253,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+254,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+255,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+256,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+257,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+258,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+259,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+260,25,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+261,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+262,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+263,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+264,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+265,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+266,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+267,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+268,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+269,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+270,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+271,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+272,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+273,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+274,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+275,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+276,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+277,8,1,1,0,0,25,across the first spiral; out along the radius
+278,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+279,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+280,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+281,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+282,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+283,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+284,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+285,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+286,25,1,1,0,0,25,in along the radius; across the first spiral
+287,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+288,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+289,22,1,1,0,0,25,across the first spiral; out along the radius
+290,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+291,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+292,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+293,18,1,1,0,0,25,in along the radius; across the first spiral
+294,17,1,1,0,0,25,across the first spiral
+295,16,1,1,0,0,25,across the first spiral; out along the radius
+296,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+297,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+298,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+299,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+300,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+301,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+302,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+303,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+304,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+305,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+306,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+307,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+308,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+309,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+310,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+311,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+312,25,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+313,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+314,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+315,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+316,21,1,1,0,0,25,across the first spiral
+317,20,1,1,0,0,25,across the first spiral
+318,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+319,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+320,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+321,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+322,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+323,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+324,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+325,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+326,11,1,1,0,0,25,across the first spiral
+327,10,1,1,0,0,25,across the first spiral
+328,9,1,1,0,0,25,across the first spiral; out along the radius
+329,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+330,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+331,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+332,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+333,4,1,1,0,0,25,in along the radius; across the first spiral
+334,3,1,1,0,0,25,across the first spiral; out along the radius
+335,2,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+336,1,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+337,0,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+338,25,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+339,24,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+340,23,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+341,22,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+342,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+343,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+344,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+345,18,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+346,17,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+347,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+348,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+349,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+350,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+351,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+352,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+353,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+354,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+355,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+356,7,1,1,0,0,25,across the first spiral
+357,6,1,1,0,0,25,across the first spiral
+358,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+359,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+360,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+361,2,1,1,0,0,25,across
+362,1,1,1,0,0,25,across the first spiral
+363,0,1,1,0,0,25,across the first spiral
+364,25,1,1,0,0,25,across
+365,24,1,0,0,-1,25,across
+366,23,1,0,0,0,25,across
+367,22,1,1,0,1,25,across the first spiral; out along the radius
+368,21,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+369,20,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+370,19,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+371,18,1,1,0,0,25,in along the radius; across the first spiral
+372,17,1,1,0,0,25,across the first spiral; out along the radius
+373,16,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+374,15,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+375,14,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+376,13,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+377,12,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+378,11,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+379,10,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+380,9,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+381,8,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+382,7,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+383,6,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+384,5,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+385,4,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+386,3,1,1,0,0,25,in along the radius; across the first spiral; out along the radius
+387,2,1,1,0,0,25,across
+388,1,1,0,0,-1,25,across
+389,0,1,0,0,0,25,across
+390,25,1,0,0,0,25,across
+391,24,1,0,0,0,25,across
+392,23,1,0,0,0,25,across
+393,22,1,0,0,0,25,across
+394,21,1,0,0,0,25,across
+395,20,1,0,0,0,25,across
+396,19,1,0,0,0,25,across
+397,18,1,0,0,0,25,across
+398,17,1,0,0,0,25,across
+399,16,1,0,0,0,25,across
+400,15,1,0,0,0,25,across
+401,14,1,0,0,0,25,across
+402,13,1,0,0,0,25,across
+403,12,1,0,0,0,25,across
+404,11,1,0,0,0,25,across
+405,10,1,0,0,0,25,across
+406,9,1,1,0,1,25,across the first spiral
+407,8,1,1,0,0,25,across the first spiral
+408,7,1,1,0,0,25,across the first spiral
+409,6,1,1,0,0,25,across the first spiral
+410,5,1,1,0,0,25,across the first spiral
+411,4,1,1,0,0,25,across the first spiral
+412,3,1,1,0,0,25,across the first spiral
+413,2,1,1,0,0,25,across
+414,1,1,0,0,-1,25,across
+415,0,1,0,0,0,25,across
+416,25,1,0,0,0,25,across
+417,24,1,0,0,0,25,across
+418,23,1,0,0,0,25,across
+419,22,1,0,0,0,25,across
+420,21,1,0,0,0,25,across
+421,20,1,0,0,0,25,across
+422,19,1,0,0,0,25,across
+423,18,1,0,0,0,25,across
+424,17,1,0,0,0,25,across
+425,16,1,0,0,0,25,across
+426,15,1,0,0,0,25,across
+427,14,1,0,0,0,25,across
+428,13,1,0,0,0,25,across
+429,12,1,0,0,0,25,across
+430,11,1,0,0,0,25,across
+431,10,1,0,0,0,25,across
+432,9,1,0,0,0,25,across
+433,8,1,0,0,0,25,across
+434,7,1,0,0,0,25,across
+435,6,1,0,0,0,25,across
+436,5,1,0,0,0,25,across
+437,4,1,0,0,0,25,across
+438,3,1,0,0,0,25,across
+439,2,1,0,0,0,25,across
+440,1,1,0,0,0,,

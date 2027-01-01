@@ -1,0 +1,14 @@
+// the lesson, Sources and a phone, as a viewer would see them
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const U=process.env.ORB_URL,O='/home/claude/orbweb_test/shots_v29/';
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+  const open=async(w,h)=>{const p=await b.newPage({viewport:{width:w,height:h}});await p.route(/fonts\.(googleapis|gstatic)\.com/,r=>r.abort());await p.goto(U,{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__web&&window.__web.pri);await p.waitForTimeout(600);return p};
+  let p=await open(1280,860);
+  await p.evaluate(()=>{__web.setView('lessons');const li=document.querySelector('#less ol>li:last-child');li.scrollIntoView({block:'start'})});await p.waitForTimeout(500);await p.screenshot({path:O+'7_lesson19.png'});
+  await p.evaluate(()=>{__web.setView('sources');const h=[...document.querySelectorAll('#srcs h3')].find(d=>/Her next, from her two priors/.test(d.textContent));h.scrollIntoView({block:'start'})});await p.waitForTimeout(400);await p.screenshot({path:O+'8_sources_priors.png'});
+  await p.evaluate(()=>{const dt=[...document.querySelectorAll('#srcs dt')].find(d=>d.textContent==='What this film is, and is not');dt.scrollIntoView({block:'start'})});await p.waitForTimeout(300);await p.screenshot({path:O+'8b_sources_is_not.png'});
+  await p.evaluate(()=>{__web.setView('lessons');const li=document.querySelector('#less ol>li:last-child');li.querySelector('button').click()});await p.waitForTimeout(700);await p.screenshot({path:O+'9_lesson_opened.png'});
+  await p.evaluate(()=>{__web.setView('web');__web.seek(672);__web.st.playing=false;__web.draw()});await p.waitForTimeout(300);await p.screenshot({path:O+'10_after_with_crosses.png'});await p.close();
+  p=await open(390,760);await p.evaluate(()=>{__web.setView('lessons');const li=document.querySelector('#less ol>li:last-child');li.scrollIntoView({block:'start'})});await p.waitForTimeout(400);await p.screenshot({path:O+'11_phone_lesson19.png'});
+  const m=await p.evaluate(()=>{const li=document.querySelector('#less ol>li:last-child');const bt=li.querySelector('button').getBoundingClientRect();return{doc:document.documentElement.scrollWidth,w:innerWidth,btn:[Math.round(bt.width),Math.round(bt.height)],small:[...li.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()&&parseFloat(getComputedStyle(e).fontSize)<13).length}});console.log('phone lesson',JSON.stringify(m));
+  await p.evaluate(()=>{const li=document.querySelector('#less ol>li:last-child');li.querySelector('button').click()});await p.waitForTimeout(700);await p.screenshot({path:O+'12_phone_opened.png'});console.log('phone opened',JSON.stringify(await p.evaluate(()=>({seen:__web.pri.seen()&&[__web.pri.seen().k,__web.pri.seen().is],nowbox:__web.st.nowbox,view:__web.st.view,doc:document.documentElement.scrollWidth}))));
+  await p.close();await b.close()})();

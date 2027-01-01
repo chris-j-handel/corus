@@ -1,0 +1,12 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--autoplay-policy=no-user-gesture-required']});
+const p=await(await b.newContext({viewport:{width:1200,height:820}})).newPage();const er=[];p.on('pageerror',e=>er.push(String(e)));p.on('console',m=>m.type()==='error'&&er.push(m.text()));
+await p.goto('file:///home/claude/ditty/index.html');await p.waitForTimeout(400);
+await p.click('#pd');await p.waitForTimeout(3600);await p.screenshot({path:'a.png'});console.log(await p.textContent('#sd'));await p.waitForTimeout(12500);console.log(await p.textContent('#pd'),'|',await p.textContent('#sd'));
+await p.click('#ps');await p.waitForTimeout(6200);await p.locator('.band').first().screenshot({path:'b.png'});console.log(await p.textContent('#ss'));
+await p.click('#pr');await p.waitForTimeout(2600);await p.locator('body > section').screenshot({path:'c.png'});console.log(await p.textContent('#sr'));await p.click('#t3');await p.waitForTimeout(300);await p.click('#pr');
+await p.locator('#sc g[data-n="13"]').click();await p.waitForTimeout(200);console.log(await p.textContent('#ss'));
+const r=await p.evaluate(async()=>{const res={};for(const k of['ditty','rhythm']){const o=new OfflineAudioContext(2,44100*17,44100),g=o.createGain();g.connect(__d.bus(o));if(k==='ditty')res.end=__d.ditty(o,g,.1).end;else{__d.on[3]=1;for(let n=1;n<=60;n++)__d.beat(o,g,(n-1)%30+1,.1+(n-1)*.23)}
+ const B=await o.startRendering(),d=B.getChannelData(0);let pk=0,s=0,bad=0;for(const v of d){pk=Math.max(pk,Math.abs(v));s+=v*v;if(!isFinite(v))bad++}let j=0;for(let i=1;i<d.length;i++)j=Math.max(j,Math.abs(d[i]-d[i-1]));res[k]={pk,rms:Math.sqrt(s/d.length),bad,jump:j};if(k==='ditty'){let u='';const a=new Int16Array(d.length);d.forEach((v,i)=>a[i]=Math.max(-1,Math.min(1,v))*32767);const by=new Uint8Array(a.buffer);for(let i=0;i<by.length;i+=8192)u+=String.fromCharCode(...by.subarray(i,i+8192));res.pcm=btoa(u)}}return res});
+fs.writeFileSync('d.s16',Buffer.from(r.pcm,'base64'));delete r.pcm;console.log(JSON.stringify(r));
+await p.setViewportSize({width:375,height:780});await p.waitForTimeout(400);console.log('wide',await p.evaluate(()=>document.documentElement.scrollWidth));await p.screenshot({path:'m.png',fullPage:true});console.log('errors',er);await b.close()})();

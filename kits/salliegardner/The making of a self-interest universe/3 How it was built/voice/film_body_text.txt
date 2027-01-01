@@ -1,0 +1,501 @@
+header{padding:10px max(16px,3vw) 6px;display:grid;grid-template-columns:auto auto;justify-content:center;align-items:baseline;gap:6px 18px}
+#tbox{grid-column:1/-1;justify-self:center;display:grid;gap:5px;justify-items:center;text-align:center;padding:11px 28px 12px;border:1px solid rgba(233,239,233,.17);border-radius:14px;background:rgba(233,239,233,.035);max-width:100%}
+#sub{margin:0;font:500 16px/1.3 Inter,system-ui,sans-serif;color:var(--ink)}
+h1{font:600 clamp(26px,3.8vw,40px)/1.05 Spectral,Georgia,serif;margin:0}
+.nw,#src i{white-space:nowrap}
+#stg{font-size:14px;font-weight:600;color:var(--dim);display:flex;align-items:center;gap:8px;justify-self:end;justify-content:flex-end;white-space:nowrap;min-width:152px}
+#stg i{width:10px;height:10px;border-radius:50%;background:var(--ink);flex:none}
+#src{font-size:13px;color:var(--dim);justify-self:start}
+#prov{display:inline-grid;vertical-align:bottom}#prov b{grid-area:1/1;visibility:hidden;font-weight:400;white-space:nowrap}#prov b.on{visibility:visible}
+#prov .s{color:var(--stk)}#prov .o{color:var(--acc);font-weight:600}
+#cap{font:500 17px/1.32 Spectral,Georgia,serif;margin:0;min-height:2.64em;max-width:74ch;display:none;grid-column:1/-1;justify-self:center;text-align:center}header.cap #cap{display:block}
+@media(min-width:1040px){header{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);justify-content:stretch;align-items:center;gap:6px 26px}#tbox{grid-column:2}#stg{grid-column:1;grid-row:1;justify-self:start;justify-content:flex-start;min-width:0}#src{grid-column:3;grid-row:1;justify-self:end;text-align:right;max-width:40ch}}
+@media(max-width:699px){header{display:block;text-align:center;padding-top:8px;font-size:13px;line-height:1.3}#tbox{width:fit-content;margin:0 auto 4px;padding:7px 14px 8px;gap:3px}#stg{display:inline-flex;font-size:13px;min-width:142px;margin-right:12px}#src{display:inline}#prov{text-align:left}#cap{margin:4px auto 0}}
+@media(max-width:520px){#cap{min-height:3.96em;font-size:16px}#tbox{padding:7px 10px 8px}h1{font-size:clamp(20px,5.6vw,24px)}#sub{font-size:15px}}
+ Aiming a self-interest universe
+ Observing the inception of a living interest network
+ First line 
+ Cohering with all observings of garden cross spider, Araneus diadematus · reported behaviour · reported, simplified here · this film’s own assumption 
+ She lets a fine line drift on the breeze until it snags on a far stem.
+main{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr)}
+#cvw{position:relative;min-height:0}
+/* her story: five rows, the now brilliant in the middle, two priors above it and two nexts below */
+#sty{position:absolute;background:rgba(13,22,18,.9);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#sty[hidden],#styo[hidden]{display:none}
+#sty .vp{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 13%,#000 87%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 13%,#000 87%,transparent 100%)}
+#styl{position:relative;list-style:none;margin:0;padding:0 8px;display:grid;gap:5px;transition:transform .7s cubic-bezier(.34,1.45,.64,1)}
+#styl li{font:500 15px/1.3 Spectral,Georgia,serif;color:var(--ink);opacity:0;transition:opacity .7s,color .7s;padding:3px 8px;border-radius:8px;text-wrap:pretty}
+#styl.jump,#styl.jump li{transition:none}
+#styl li.p2{opacity:.42}#styl li.p1{opacity:.62}#styl li.n1{opacity:.8}#styl li.n2{opacity:.56}
+#styl li.now{opacity:1;color:#fff;text-shadow:0 0 14px rgba(255,255,255,.3);background:linear-gradient(90deg,rgba(255,111,79,.27) calc(var(--p,0)*100%),rgba(255,111,79,.13) 0)}
+#styc{position:absolute;top:0;right:0;width:36px;height:36px;padding:0;border:0;background:none;color:var(--dim);font-size:20px;line-height:1}
+#styo{position:absolute;left:12px;top:12px;height:36px;padding:0 12px;font-size:14px;background:rgba(13,22,18,.86);color:var(--dim)}
+#snd{position:absolute;right:12px;bottom:12px;padding:0 12px;font-size:14px;background:rgba(13,22,18,.86)}#snd.tl{right:auto;bottom:auto;left:12px;top:12px}
+#cvw.tg #sty,#cvw.tg #styo{display:none}#cvw.tg #snd{right:auto;bottom:auto;left:12px;top:12px}
+#tgn{position:absolute;padding:0 12px;font-size:14px;background:rgba(13,22,18,.86)}#tgn[hidden]{display:none}
+#scp{position:absolute;display:flex;flex-direction:column;background:#0d1612;border:1px solid rgba(233,239,233,.18);border-radius:10px;overflow:hidden}#scp[hidden]{display:none}
+#scp h2{font:600 13px/1.2 Inter,system-ui,sans-serif;color:var(--dim);margin:0;padding:9px 12px 7px;display:flex;justify-content:space-between;gap:10px}#scp h2 span{font-weight:400}
+#scl{list-style:none;margin:0;padding:0 4px 8px;overflow-y:auto;flex:1;min-height:0;position:relative;scrollbar-width:thin;outline-offset:-3px}
+#scl li{font-size:14px;line-height:1.3;padding:5px 8px;border-radius:7px;cursor:pointer;opacity:.86;display:grid;grid-template-columns:36px minmax(0,1fr) auto;column-gap:10px;align-items:baseline}
+#scl li.p{opacity:.72}#scl li.on{opacity:1;color:#fff;background:rgba(255,111,79,.22)}#scl li:hover{background:rgba(233,239,233,.08)}#scl li.on:hover{background:rgba(255,111,79,.28)}
+#scl li b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}#scl li.pr b{color:var(--prime)}
+#scl li .q{color:var(--dim);font-size:13px;white-space:nowrap}#scl li small{grid-column:2/-1;font-size:13px;color:var(--dim)}
+#scl li.k0{display:block;margin-top:10px;font:600 13px/1.3 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--stk)}
+#scl li.k0 small{display:block;letter-spacing:0;text-transform:none;font-weight:400}
+#scl li.k1{display:block;font:500 15px/1.3 Spectral,Georgia,serif;padding-left:54px;text-wrap:pretty}
+#scl li.k2{display:block;font-size:13px;color:var(--stk);padding-left:54px}#scl li.k3{display:block;font-size:13px;font-style:italic;color:var(--dim);padding-left:54px}
+#scp.noq li .q{display:none}#scp.nar h2 span{display:none}#scp.nar li{grid-template-columns:30px minmax(0,1fr);column-gap:8px}#scp.nar li.k1,#scp.nar li.k2,#scp.nar li.k3{padding-left:12px}
+@media (pointer:coarse){#scl li{padding-top:13px;padding-bottom:13px}}
+#snd[aria-pressed=false]{color:var(--dim);text-decoration:line-through}#snd[hidden]{display:none}
+#sgx{position:absolute;right:12px;bottom:64px;padding:0 12px;font-size:14px;background:rgba(13,22,18,.86)}#sgx[aria-pressed=false]{color:var(--dim);text-decoration:line-through}#sgx[hidden]{display:none}
+#vox{position:absolute;right:12px;bottom:116px;padding:0 12px;font-size:14px;background:rgba(13,22,18,.86)}#vox[aria-pressed=false]{color:var(--dim);text-decoration:line-through}#vox[hidden]{display:none}
+#begin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;min-height:56px;padding:0 34px;border:0;border-radius:28px;font:600 19px/1 Inter,system-ui,sans-serif;background:var(--ink);color:var(--bg);box-shadow:0 6px 28px rgba(0,0,0,.5);cursor:pointer}#begin[hidden]{display:none}
+@media(max-width:699px){#begin.st{left:max(76px,26%)}}
+#less .vx{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:8px}
+#less .vx[hidden]{display:none}
+#less .vx label{color:var(--dim)}
+#voxsel{flex:1 1 220px;min-width:0;max-width:100%}
+#less li #voxtry{margin-top:0}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* the now box: a side panel at 700px and wider, a strip under the film below that */
+#nb{width:320px;overflow:auto;border-left:1px solid var(--line);background:var(--panel);padding:8px 10px 14px;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-content:start}
+#nb[hidden]{display:none}
+#nb h2{font:600 18px/1.2 Spectral,Georgia,serif;margin:0;font-variant-numeric:tabular-nums}
+#nb p{margin:0;font-size:13px;line-height:1.35}
+.nbtop{display:grid;grid-template-columns:172px minmax(0,1fr);gap:8px;align-items:start}
+.nbside{display:grid;gap:6px;align-content:start}
+#nbnow span{display:block}
+#nbst{min-height:2.7em;color:var(--dim)}
+/* Six on the web: beside the heading, out of the flow, so no row of the box moves; its touch area reaches 44px */
+#nb{position:relative}#nbsx{position:absolute;top:9px;left:10px;right:10px;display:flex;justify-content:flex-end;pointer-events:none}
+#sxx{position:relative;pointer-events:auto;height:20px;padding:0 7px;border-radius:7px;font:500 13px/18px Inter,system-ui,sans-serif;white-space:nowrap}
+#sxx::after{content:"";position:absolute;left:-6px;right:-6px;top:-10px;bottom:-16px}
+#sxx[aria-pressed=false],#sxy[aria-pressed=false]{color:var(--dim);text-decoration:line-through}#sxy{display:none}
+#nbof{font-variant-numeric:tabular-nums}
+.nbs{display:flex;gap:6px}
+.nbs button{width:44px;padding:0}
+.nbs button:disabled{opacity:.4}
+#nbd{width:172px;height:172px;display:block}
+#nbd path{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}
+#nbd path.tip{fill:var(--acc);stroke:none}
+#nbd text{font:500 13px Inter,system-ui,sans-serif;fill:var(--ink);text-anchor:middle;dominant-baseline:central;font-variant-numeric:tabular-nums}
+#nbd text.c{font:600 17px Inter,system-ui,sans-serif}
+#nbd text.p{fill:var(--prime);font-weight:700}
+#nbfly{fill:var(--stk)}
+#nbtch{fill:none;stroke:var(--ink);stroke-width:1.6}
+#nbmsg{color:var(--dim)}#nbmsg[hidden]{display:none}
+#nbr{display:grid;gap:1px}
+:is(#nbr,#nbt) .r{display:grid;grid-template-columns:10px auto minmax(0,1fr) auto;column-gap:6px;align-items:baseline;padding:2px 5px;border-radius:6px}
+:is(#nbr,#nbt) .r.far{margin-top:6px}
+:is(#nbr,#nbt) .r.now{background:rgba(255,111,79,.14)}
+:is(#nbr,#nbt) .r.fly{background:rgba(246,231,173,.12);margin-bottom:6px}
+:is(#nbr,#nbt) .r[hidden]{display:none}
+:is(#nbr,#nbt) .l{font-size:13px;line-height:1.2;color:var(--dim);white-space:nowrap}
+:is(#nbr,#nbt) .r.now .l{color:var(--ink)}
+:is(#nbr,#nbt) .sh{display:none}
+:is(#nbr,#nbt) .f{font-size:13px;line-height:1.2;color:var(--dim);text-align:right;white-space:nowrap;overflow:hidden}
+:is(#nbr,#nbt) .f.p{color:var(--prime);font-weight:600}
+:is(#nbr,#nbt) .v{font:600 15px/1.05 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;min-width:3ch;text-align:right}
+:is(#nbr,#nbt) small{grid-column:2/5;font-size:13px;line-height:1.2;min-height:1.2em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;border:1.5px solid var(--ink);align-self:center}
+.dot.c{background:var(--ink)}.dot.n{visibility:hidden}
+.nbk{color:var(--dim)}.nbk .pk{color:var(--prime)}
+/* her eight legs as eight selves: a small picture in the now box, and a figure in the eighteenth lesson */
+#npri{border-top:1px solid var(--line);padding-top:6px}#npri h3{font:500 13px/1.3 Inter,system-ui,sans-serif;color:var(--dim);margin:0 0 3px}
+#npri .q{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0;color:var(--dim)}#npri .q b{font-weight:600;color:var(--ink);white-space:nowrap}#npo{margin:2px 0 0;min-height:1.4em;color:var(--ink)}
+#e8{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;border-top:1px solid var(--line);padding-top:6px}
+#e8v{width:96px;height:76px;display:block}#e8 h3{font:500 13px/1.3 Inter,system-ui,sans-serif;color:var(--dim);margin:0 0 2px}#e8s{min-height:2.7em}
+#e8v .bd{fill:#2a3b33;stroke:var(--dim);stroke-width:1}#e8v line{stroke:var(--dim);stroke-width:1.2}#e8v circle{stroke-width:1.5}
+#e8v .p{fill:var(--acc);stroke:var(--acc)}#e8v .m{fill:#0c1411;stroke:var(--ink)}#e8v .z{fill:none;stroke:var(--dim)}
+#e8f{margin:8px 0 4px;display:grid;gap:8px;max-width:440px}
+#e8g{display:grid;grid-template-columns:48px 72px 48px;grid-template-rows:repeat(4,48px);gap:8px 14px;justify-content:start;align-items:center}
+#less li #e8g button{width:48px;height:48px;border-radius:50%;padding:0;margin:0;font:600 20px/1 Inter,system-ui,sans-serif;display:grid;place-items:center;justify-self:center}
+#e8g button.p{background:var(--acc);border-color:var(--acc);color:#0c1411}#e8g button.m{background:#0c1411;border-color:var(--ink);color:var(--ink)}
+#e8g button.z{background:none;border-color:var(--dim);border-style:dashed;color:var(--dim)}#e8g button.q{box-shadow:0 0 0 3px var(--stk)}
+#e8g i{grid-column:2;grid-row:1/span 4;justify-self:center;width:46px;height:168px;border-radius:50%;background:#2a3b33;border:1px solid var(--dim)}
+#e8fs{min-height:3em}#e8fl{margin:0;min-height:8.7em;font:500 14px/1.45 ui-monospace,Menlo,Consolas,monospace;color:var(--dim);white-space:pre;overflow:auto}
+.e8b{display:flex;flex-wrap:wrap;gap:8px}#less li .e8b button{margin-top:0}#e8f figcaption{font-size:13px;line-height:1.4;color:var(--dim)}
+#nbw h3,#nbch h3{font:500 13px/1.3 Inter,system-ui,sans-serif;color:var(--dim);margin:6px 0 1px}
+#nbch[hidden],#nbchk[hidden]{display:none}
+#nbchn{display:flex;flex-wrap:wrap;gap:1px 7px;align-items:center;font-variant-numeric:tabular-nums}
+#nbchn span{color:var(--dim)}
+#nbchn span.p{color:var(--prime);font-weight:600}
+#nbchn span.t{color:var(--ink);font-weight:600;outline:1.5px solid var(--ink);outline-offset:1px;border-radius:3px;padding:0 3px}
+#nbchn span.t.p{color:var(--prime)}
+#nbchn i{width:9px;height:9px;background:var(--acc);transform:rotate(45deg);flex:none;margin:0 1px}
+#nbt{display:grid;gap:1px;background:rgba(246,231,173,.1);border-radius:8px;padding:3px 0 6px}
+#nbt[hidden]{display:none}
+#nbt .r.fly{background:none;margin:0}
+#nbch{padding:0 5px 0 21px}
+#nbw h3:first-child{margin-top:2px}
+/* a short, wide window: the rows stand beside the diamond, so all of them show at once */
+@media(min-width:1000px) and (max-height:780px){#nb{width:632px;grid-template-columns:300px minmax(0,1fr);column-gap:12px}
+ #nb>*{grid-column:1}#nbr{grid-column:2;grid-row:1/span 6;align-self:start}#nbsx{grid-column:auto;right:auto;width:300px}}
+@media(max-width:699px){main{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+ #nb{width:auto;border-left:0;border-top:1px solid var(--line);max-height:40vh;padding:6px max(16px,3vw) 8px;gap:4px}
+ #nbd,#nb .nbk,#nbw,#nbch,#e8,#npri{display:none}#nbt{background:none;padding:0}
+ .nbtop{grid-template-columns:minmax(0,1fr)}
+ .nbside{display:flex;align-items:center;justify-content:space-between;gap:10px}
+ #nbst{min-height:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#nbnow{min-width:0}
+ #nbsx{display:none}.nbs{flex:none}.nbs #sxy{display:block;font-size:14px}
+ #nbr{display:flex;flex-wrap:wrap;gap:2px 14px}
+ :is(#nbr,#nbt) .r,:is(#nbr,#nbt) .r.far,:is(#nbr,#nbt) .r.fly,:is(#nbr,#nbt) .r.now{display:flex;gap:5px;padding:0 4px;margin:0}:is(#nbr,#nbt) .r[hidden]{display:none}
+ :is(#nbr,#nbt) .f,:is(#nbr,#nbt) small,:is(#nbr,#nbt) .lg{display:none}:is(#nbr,#nbt) .sh{display:inline}}
+#board{position:absolute;inset:0;overflow:auto;background:var(--bg);padding:12px max(16px,3vw) 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px;align-content:start}
+#board[hidden]{display:none}
+#board button{height:auto;padding:6px 6px 8px;display:grid;gap:6px;text-align:left;align-content:start}
+#board button.on{border-color:var(--acc)}
+#board canvas{position:static;width:100%;height:auto;border-radius:5px}
+#board span{font:500 13px/1.25 Inter,system-ui,sans-serif;color:var(--ink);white-space:normal}
+#board span b{color:var(--dim);font-weight:500;margin-right:6px}
+#srcs,#less{position:absolute;inset:0;overflow:auto;background:var(--bg);padding:14px max(16px,3vw) 28px}
+#srcs[hidden],#less[hidden]{display:none}
+#srcs>div,#less>div{max-width:74ch}
+#less h2{font:600 22px/1.2 Spectral,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+#less p{font-size:15px;line-height:1.5;margin:0;color:var(--ink)}
+#less ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:l}
+#less li{counter-increment:l;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:4px}
+#less h3{font:500 18px/1.25 Spectral,Georgia,serif;color:var(--stk);margin:0}
+#less h3::before{content:counter(l) " ";color:var(--dim)}
+#less li p b{font-weight:500;color:var(--dim);margin-right:6px}
+#less li button{justify-self:start;margin-top:4px}
+#less>div>p:last-child{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);color:var(--dim)}
+#tun{margin:6px 0 4px;max-width:640px;display:grid;gap:2px}
+#tunv{display:block;width:100%;height:auto}
+#tunv path,#tunv ellipse,#tunv circle,#tunv line{fill:none;vector-effect:non-scaling-stroke}
+#tunv .ra{stroke:var(--ink);stroke-width:.8;opacity:.24}#tunv .rb{stroke:var(--ink);stroke-width:.8;opacity:.1}
+#tunv .sn{stroke:var(--stk);stroke-width:1.2;opacity:.95}#tunv .sf{stroke:var(--stk);stroke-width:.9;opacity:.3}
+#tunv .an{stroke:var(--aux);stroke-width:1.6;opacity:.95}#tunv .af{stroke:var(--aux);stroke-width:1;opacity:.34}
+#tunv .w{stroke:var(--dim);stroke-width:1.1;opacity:.8}#tunv .ax{stroke:var(--dim);stroke-width:1;stroke-dasharray:2 5;opacity:.75}
+#tunv .eye{stroke:var(--ink);stroke-width:1.8}
+#tunv .cr{stroke:var(--stk);stroke-width:5.5;stroke-linecap:round}#tunv .cf{stroke:var(--acc);stroke-width:8;stroke-linecap:round}
+.tunl{position:relative;height:20px;font-size:13px;line-height:20px;color:var(--dim)}
+.tunl span{position:absolute;top:0;white-space:nowrap}
+#tune,#tunr{transform:translateX(-50%)}#tunf{right:0}
+#tun figcaption{font-size:14px;line-height:1.45;color:var(--dim)}
+#tun figcaption i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin:0 5px 0 2px}
+#tun figcaption i.s{background:var(--stk)}#tun figcaption i.a{background:var(--aux)}#tun figcaption i.f{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+#srcs h2{font:600 22px/1.2 Spectral,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+#srcs h3{font:600 14px/1.3 Inter,system-ui,sans-serif;color:var(--dim);margin:22px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+#srcs p,#srcs dd{font-size:15px;line-height:1.5;margin:0;color:var(--ink)}
+#srcs dl{margin:0}
+#srcs dt{font:500 16px/1.3 Spectral,Georgia,serif;color:var(--stk);margin:12px 0 2px}
+#srcs dl dt:first-child{margin-top:0}
+#srcs a{color:var(--aux);text-underline-offset:2px}
+#srcs .nr{color:var(--dim);white-space:nowrap}
+.m1,.m2,.m3{font-weight:600}.m1{color:#ff6f4f}.m2{color:#b07afe}.m3{color:#d8838c}
+#srcs>div>p:last-child{margin-top:22px;padding-top:12px;border-top:1px solid var(--line);color:var(--dim)}
+ Begin
+ ×
+ Story
+ Sound
+ Strings
+ Voice
+ Next
+ The script touch a line and the film goes to it 
+ The now box of 0
+ Six on the web
+ 0 
+ Six
+ ←
+ →
+ closed
+ open
+ yellow prime
+ Her next, from here and her two priors
+ On her one prior’s radius — 
+ A place ahead, at this lap — 
+ Bringing in the sheet’s rows…
+ Out runs down the numbers and back runs up them.
+ Her eight legs, eight selves
+ How and why it is here and no other place
+ Its naming cascaded with the primes, a guess
+ Closed: the sheet lists that number as naming this one back. Open: one way. These are rows of the sheet The 441 now boxes, laid beside the film; no study of spiders reports them. How a now has its number is under Sources. Her next: the film’s script of the sticky spiral, reading her own ties, and what is given there is under Sources. Her eight legs: Exhibit ONE’s resolver, executing here, and how the film takes her legs is under Sources.
+ Touch a sticky thread on the web and its nearest crossing shows here.
+ Things to watch, in order
+ An orb web is a surface: what touches it sticks, and the touch goes along the radii to the hub. Each step below names what to watch her do, and what the numbers on the surface show. The button opens the film with that moment.
+ One line across a gap
+ Watch She lets a thread drift until it snags, pulls it tight and walks across, laying a stronger line behind her.
+ On the surface A surface opens as one line between two stems. No stitch has a number yet.
+ Show the first line
+ A centre
+ Watch In the path shown here, the one told, a second, slack line hangs as a V and is pulled into a Y. The fork of the Y becomes the hub.
+ On the surface Each line laid next goes to this point or around it, and she waits here.
+ Show the hub
+ Straight lines from the centre
+ Watch Each radius goes from the hub out to the rim, into the widest gap she feels.
+ On the surface This film’s web has 26 radii, the straight ways between hub and rim. Her runs go along them, and the tremors coming to her go along them too.
+ Show the radii
+ A first spiral
+ Watch From the hub out to the rim she lays a wide first spiral, one stitch on each radius.
+ On the surface It ties each radius to the next, and she walks across on it. Both spirals are on the web together, then the first is not: the sticky one comes in along the first, and the first is taken up stretch by stretch.
+ Show the first spiral
+ A now with each stitch
+ Watch From the rim inward she lays the sticky spiral across from radius to radius, with a stitch at each crossing.
+ On the surface Each stitch is one now, 0 to 440 in this film. Odd and even crossings alternate from one radius to the next: each prime but 2 is on one of the 13 radii of odd crossings. The yellow diamonds are the primes.
+ Show the nows
+ Resting at nought
+ Watch She is head down at the hub with her feet on the radii, waiting for one of them to tremble.
+ On the surface Now is 0. A thing touching the sticky spiral hangs between two radii, one with odd crossings and one with even, and its tremor comes in along those two.
+ Show her waiting
+ Out and back
+ Watch A fly touches the web. She faces it, tugs the radii, runs out along the radius beside it and comes back along the same one.
+ On the surface The first fly hangs by crossing 92, an other-than prime, and the second by 79, a prime. Out runs down the numbers on one radius, and back runs up them.
+ Show the first fly
+ Your own touch
+ Try Touch any sticky thread of the whole web.
+ On the surface The now box shows the nearest crossing, the two radii taking the touch to the hub light up, and the crossings along the nearer radius are listed from the hub outward.
+ Show the whole web
+ Taking down, webbing again
+ Watch Then she takes the web down, eats the silk and webs again, on old rim threads or on new. The film’s last moments fade what is eaten, and the rim threads go on.
+ On the surface The spiral and its numbers are with one web, then are not. The rim threads go on to the next web, and eaten silk is found again in later silk. Each next web is spun afresh: its crossings, and the primes among them, are with that web’s own radii and spacing.
+ Show what goes and what goes on
+ The same web as a tunnel
+ See The flat web can be seen a second way: as a look straight down a tube of one width. What lies further from the hub is then nearer the eye, and the open middle, where she waits, is the far end of the tube.
+ eye rim open middle, the hub far beyond 
+ This film’s web as that tube, seen from the side. sticky spiral, first spiral as it was laid; heavy on the near side, light on the far side. The dots are the crossings on the radius of her run to the first fly, one behind another, and is where the fly hung. 
+ On the surface Each radius becomes a straight line along the wall: the crossings on it are one behind another, 26 apart in number, lap after lap. The first spiral runs up the tube toward the eye; at the rim she folds inward, and the sticky spiral runs back down, coiling the same way. Laps evenly spaced on the web come closer together toward the eye. Both ways of seeing fit the one drawing.
+ Show the fold at the rim
+ The rows as chords
+ Hear With Sound on, each stitch sounds its row of the now box. A number n sounds as n swings to each single swing of 1, raised by octaves until it is heard: 440 is the A that orchestras tune to. Nought is silent.
+ On the surface In the low rows the five numbers of a row are a chord: 4, 5, 6 and 7 are the tones of the natural seventh. As the numbers climb the five come closer, and from 110 on they are one note, beating once with each swing of 1. Now and its far side with 440 come toward each other and are one at 220, the waist. Even numbers sound round, odd ones hollow, and a prime adds its own tone two octaves up. Each tone swells in and dies away in a hall, as a bowed or a blown tone: none is struck. Step one now at a time, or touch a thread, and its row sounds on.
+ Hear the nows open
+ Four pictures, one now
+ Watch Side by side with the web go three other pictures of the same moment. The coil of nows sets them on a spiral of square roots: each step is the same one step, set square to the line from the middle. The tube is the tenth lesson going live, with her as an open ring on its wall. The score is the eleventh written out: now across, pitch up, a line at the row that sounds. With room for fewer than three, Next brings them one at a time.
+ On the surface On the web the sticky spiral’s nows go from the rim inward; on the coil the same nows go from the middle outward, bright as far as they are laid. The diamond is the now and the ring its far side with 440, which comes in from the rim as she does; they are one at 220. The dotted line passes through 296 and 414, the nearest any two of the 440 points come to being in line with the middle: 118 steps and one winding apart, and not in line. The short ticks mark each sixteenth now from 1; no two of them are in line. With the now box open, touch a number already laid, on coil or score, and the web shows that crossing.
+ Show the four side by side
+ Ringing on until tied again
+ Hear Press Sound a second time for the ringing setting. Each radius is now a string. As she ties a number to it, that number sounds, and it rings on until she ties the next number to the same radius. Six times she folds back before a lap is whole, and with those folds a number rings on for an even number of nows other-than 26, from 2 to 32. In the whole laps it rings on for 26. As the nows pass each prime, each number still sounding steps back: to 1/2, 1/3, 1/4 of its strength.
+ See Press Strings, with sound or with none: each radius is as bright as its number rings. The radii she tied last are the brightest, and with each prime all of them dim at once.
+ On the surface Up to 26 numbers in a row ring together, and what they sound together comes round once with each swing of 1. Each number tied after the last prime rings at full strength; after a stretch with no prime the beating is thick, and the next prime thins it. The far side with 440 rings at full strength only by the waist, from 217 to 223, with no prime between it and now. On the whole web a fly’s tremor runs in along the two radii beside it and steps back at each prime crossing it passes. The first fly’s passes none. The second’s passes 131, 157 and 313 on one radius and none on the other.
+ Hear and see the strings from the first stitch
+ A now’s six, on the web
+ See In the now box, press Six on the web, by its heading (on a narrow screen: Six, by the arrows). The six numbers round the diamond are marked where they lie on the web. The two before are filled dots behind her on the thread she is laying, and the two after are small rings on the next two radii, yet to come. A larger ring is her far side with 440 and a smaller one her far side with 120, each with its number and a line from her. A mark is hollow until its crossing is laid.
+ On the surface From now 2 to 60 two of the six are laid, the two before. At 60 her far side with 120 is the now itself; from 61 it is laid, a third. At the waist, 220, her far side with 440 is the now itself; from 221 it is laid, a fourth. Four of the six are on radii of her own kind, odd or even, and the two next to her are on the other kind. At 28 nows, among them each 13th from 64 to 376 but the waist, she and her far side with 440 are on one radius, in one line with the hub, and the line is drawn heavier. Step with the arrows of the now box, or touch a thread of the whole web: its six show the same way.
+ Show the six by the waist
+ Along, across, around
+ See Under Track, choose By move. Her recent path takes three hues. Along is each step on a line toward the hub or away from it. Across is each step from one support to the next, over what is between them: stem to stem on the first line, radius to radius on the rim and in the two spirals. Around is her circling of the hub, laying its own spiral. In the two spirals the lap of line being laid is drawn in the hue of around, opening anew with each fold-back and each whole turn. By her the three words stand as the key, the present one bright. At Auto pace the single steps blur and around is the bright one; at 1× the bright word goes with each step of hers.
+ On the surface A stitch of either spiral has one step across, and 26 stitches go once around. Out on the web none of her steps is around: there around is what along and across add up to, lap after lap. In the sticky spiral all her steps are along or across. Laying the rim and radii all three are in her path. With the web at work all her steps are along and none at all is across or around: a dash out on one radius and home on it.
+ Watch the first whole lap by move
+ Two cues of a tie
+ See Under Track, choose Two cues. In the sticky spiral two lines are drawn stronger: the innermost sticky line all around, in its yellow, and the outermost lap of the first spiral still on the web, in its blue. At her last tie a stub runs out along the radius to the sticky lap before, and a stub runs in to the first spiral. By her each of the two is named while it is: last lap, first spiral.
+ On the surface At each now each of the two is or is not. The last lap is not at the first now on a radius, and is at each now after it there. The first spiral is while a lap of it stands inward of her on that radius; with its last lap there bitten away it is not, on to the hub. With both, her tie is between the two, along the radius: on one side her own line before, on the other the line that goes. The yellow line stays on the web and the blue one goes. Cues is the papers’ word for the two; what the papers report of them, and each measure taken on the film’s web, is under Sources.
+ Watch the two cues through one lap
+ Her telling, heard
+ Hear Press Voice, on the film. She tells her story in passages, and the journey goes on between them. A passage opens behind the journey. It opens on Then: what she did from the ending of her passage before. And now: what she does. Next, and then: her two next thens. The journey passes what she aimed at, and her next passage passes the journey. The film does not wait for her and she does not hurry. At the film’s first line she first says who she is, and after its end she says her closing.
+ On the surface A passage is a now box said aloud: what is before, the now, and the two after. Each sentence is made as she comes to it, from the journey as it stands then: the prior is read and the next is said. A move she makes again is told once, and then as again. The script is seen and her message is heard: her lines stand in her story box, and her voice tells them. Where her story box is hidden, the caption stands above the web. Her voice moves with her story: brisk and settled at what is done, fuller at the now, lifted at the next, and lifted more at the then. It is quiet at her first line, at its height where outward becomes inward, at rest where she waits, and quick where something flies in. Her voice is a recorded one, made for this film. The device’s own English voices are listed with it below: choose her by ear.
+ Hear her from the first line
+ Her voice on this device Hear this voice
+ Her eight legs, eight selves
+ Watch In the now box of a wide window, the small picture of her eight legs; in a narrow one, the figure below. As she walks and spins, four marks are bright and four are dark, and each changes over with each half stride. Head down at the hub they are all alike: a turn, a rest, a turn, a rest. Then a fly touches the web. One leg parts from the others, the parting goes to its partner across and to the next leg along, and the eight are two sets again.
+ What executes Exhibit ONE’s resolver, 1 to 17, is written into this page line for line, and it executes as the film plays, with nothing in store between moments but each leg’s own prior. A mark shows a leg’s sharing with that moment: +, −, or 0 at rest. Her drawn legs step in the two sets the executing holds, read from it with each half stride.
+ The film’s own The living file Natural Exploring has her eight legs as two sides across and four legs along each side. Taking them as Exhibit ONE’s torus of selves, four along and two across, is this film’s own. The film’s own too: a moment with each half stride, the beat of the moments at the hub, one parity to the leg on a radius beside the fly, and the eight opened alike where she settles head down. Her path is no executing of the resolver. How each next of hers follows from her two priors is the nineteenth lesson.
+ Found, and not found From rest, a parity parting from what a leg holds brings the eight to the same two sets: from each leg, each moment and both parities. A parity agreeing with it changes nothing. Nothing tried here brings the eight to rest together again. With the four legs of a side as a line, and with six legs, no one pattern comes.
+ Not claimed That a spider is these selves. Observers report two such sets of one kind of running spider, and no two whole sets of another: it is under Sources.
+ Watch her eight from rest
+ Open alike
+ Open as two sets
+ One moment on
+ Hold
+ Here the same three functions execute with your own openings and touches. Press a leg and one + reaches it with the next moment. Front legs are at the top. 
+ Her next, from her two priors
+ Watch In the sticky spiral three marks follow her: two prior and one prior as rings, here as a dot, joined in the order she came. One mark lies ahead of her, on the next radius at her lap: a dot in a ring where a place is, a cross where none is. At a dot she ties. At a cross she folds: this same radius, one lap in, and then the other way round. Each cross stays, small, where she asked: six by the end. In a wide window the now box has the two answers in words.
+ What executes The film’s script of the sticky spiral reads her own ties and nothing kept beside them: here, one prior, two prior, and her tie before on the radius ahead. Two is-or-is-nots. Is here on the radius of her one prior? Then she folded here, and she goes other than the way two prior to one prior went; else she goes on the way she came. Is a place ahead, at her lap? Then she ties there; else she folds. Each next of her 441 nows follows, and each of her six folds.
+ The film’s own Her first tie and her first way. Where each radius has its last place. A lap coming one spacing in with each time round. Each is given by the film. Before the sticky spiral the film’s script has lists and totals written ahead: the first line, the rim and radii, the first spiral. There her next is not yet from her own priors.
+ With Exhibit ONE Its first function keeps a prior while a parity it receives agrees with it, and inverts the prior when none does. Taking her way round as her one prior, a place ahead that is as her own way shared back to her, and a place that is not as nothing shared, it returns her next way at each arrival: none at all shared while she goes on, and a parity at each fold. The taking is this film’s own.
+ Show the first place that is not
+ What spiders are reported to do is under Sources. The numbering is this film’s own, and the rows beside it are the sheet’s. The seven before the seventeenth are observings, of the drawing, of the rows, of the nows, of the strings, of the six, of her track by move and of the two cues, and no reports. The seventeenth is a way of telling, and no report. The eighteenth is the method executing on her eight legs, with what is the film’s own said beside it. The nineteenth is her next from her two priors, executing in the sticky spiral, with what is given by the film said beside it.
+ What is reported, paper by paper
+ This film is a drawing of published observations, and no recording. Each line has what is shown, what the paper reports, and the paper. With no other species named, the spider studied was the garden cross spider, Araneus diadematus .
+ How the film tells
+ Which film this is
+ Aiming a self-interest universe, its 29th version, of 30 December 2026 (UTC). Its rows, its drawing and its 441 nows are as in each version before it. This version shows her next from her two priors: in the sticky spiral the film’s script reads her own ties and nothing kept beside them, with three marks behind her and one ahead on the web, the two answers in words in the now box, and a nineteenth lesson. What the film is and is not stands next below. Her ties are the same, tie for tie, and with ?plain in the address her drawn pictures are the same. A reader who speaks of the film says which version was read.
+ What this film is, and is not
+ Four things are in this film, and each is said for what it is. In the sticky spiral, her 441 nows, each next of hers follows from here and how she came here, two prior to one prior to here, by two is-or-is-nots: the script reads her own ties and nothing kept beside them, as the nineteenth lesson and the last group here have it. Given there by the film: her first tie and first way, where each radius has its last place, and the spacing of a lap. Before the sticky spiral the script is lists and totals this film wrote ahead, after what observers of garden cross spiders report: the living file Natural Illustrating, 8.3, has that as a field’s animation, exact with its own subject. The rows of the sheet The 441 now boxes are laid on her stitches in the order she makes them. That is a naming and no finding: whatever she does, each stitch has the row of its place in that order. Exhibit ONE’s resolver, 1 to 17, executes with her eight legs, as the eighteenth lesson and the group before the last here have it; and its first function has the form of her going on or folding, under a taking that is this film’s own. Not claimed: that Exhibit ONE’s resolver lays her path, that a stitch comes to its number by the method, or that a spider is these selves. Not yet with any living file: which of her movements in a stitch are a self’s along and its across. In Natural Intelligence, 2.1, along is a self’s own going on and across is sharing now with an other; where this film says along a radius and across to the next, those are directions on its drawing.
+ How the film opens
+ The film opens held at its first moment, with each setting on: Sound, Strings, Voice, Move names, the now box, Six on the web and her story. In a window narrower than 520 px her story and the now box open closed, for the film’s room. A browser lets sound start only with a press, so Sound and her voice wait for Begin, Play, Restart, a lesson’s button or a storyboard picture; until then their chips show them as on. A press on the Voice chip in that wait turns her voice off, and a press on the Sound chip moves it on to ringing. The caption stands above the web only where her story box is hidden. A page open through an update from an earlier version opens anew. With ?plain added to its address the film opens as before this version: running, with Sound, Strings, Voice and Six on the web off, and with her story and the now box open from 700 px.
+ The label beside the title
+ It says how far each caption goes: reported behaviour; reported, simplified here; or this film’s own assumption. The line before it, Cohering with all observings of garden cross spider, is this film’s aiming. What it coheres with so far is what is listed here, paper by paper, with each simplifying and each assumption of the film’s own marked at its caption.
+ Her story
+ The box beside the web retells each caption in her voice, with the two lines before it above and the two after it below. It is a way of telling the same sequence. It adds nothing the captions do not say, and it is not a report of what a spider thinks.
+ Her voice
+ With Voice on, she tells her story in passages, and the journey goes on between them. A passage opens with the journey past the ending of her passage before, and with a new thing to tell. It says, in this order: her prior ending, as done (Then); each thing the journey has passed after it, as done; what she does now (And now), or does again; and her two next thens (Next; And then), each a thing not yet told. Each sentence is made as she comes to it, from the journey as it stands then, so the two pass each other: the journey passes what she aimed at, and her next passage passes the journey. A thing is told once in a telling, and a jump in the film opens the telling anew. Her sentences are the lines of her story, as done, as now and as aimed at; the joining words, and again, are the telling’s. Three lines of her story tell no move of hers (one route to a first hub; her cousin Cyclosa; her web larger below): each follows the move before it, where that move is told as done. The film does not wait for her, and her words are not set to its pace. By the page’s clock an empty between of at least 7 seconds stands before a passage, a beat of 0.6 of a second after a new line comes, and a breath of 0.4 of a second between her sentences. What is told as done is at the most four sentences: where the journey has passed more, the earliest are let go. With the film held she ends her passage and holds; with the film at its end she tells what is left, with no nexts. With the film at its first line she first says her introduction; after the film’s end, her telling done, she says her closing. Her first passage after her introduction opens without Then: no passage is before it. Both her introduction and her closing are the partner’s words. Her introduction: “I am a garden cross spider with natural intelligence. Today, the Natural Intelligence Living Expedition is sharing my method of webbing an intelligent food aiming surface.” Her closing: “I hope explaining my journey today has been helpful. I am an ordinary garden spider and all of us know how to do what I showed you today. I wonder why this amazes humans?” Her voice is recorded: each sentence she can say was said once by a speech model, Kokoro (Kokoro-82M, open, under the Apache 2.0 licence), in the colour of its voices Kore and Aoede mixed half and half, and the film plays that recording. Her delivery follows a score, this film’s own reading of her story: for each thing she tells, how moved she is at it, and how much it is an arrival. What is done is said brisk and settled; the now fuller, with a held breath before an arrival; the next lifted; and the then lifted more. The score sets how much her pitch moves, how high it sits, her pace, her loudness and that breath. The movement of her pitch is set by moving the model’s voice style from its level voices toward its lively ones. Measured on the recordings, her pitch moves from 6 to 16 semitones across a sentence, and she says from 2.8 to 5.0 words a second. No person was recorded for the film. Where a recording does not come, the device’s own voice says that sentence, a sentence of more than 18 words in parts. The seventeenth lesson lists the recorded voice with the device’s own English voices, and this device keeps the one chosen; of the device’s own, British English and a woman’s comes first, and a voice made as a novelty last. The chip’s note names the voice in use. Her telling is not a report of what a spider thinks.
+ Her pace and the film’s
+ Most araneids are reported spinning one web in about an hour ( Zschokke & Vollrath 1995 ). A female ties the sticky line about every 2.7 s near the rim and every 1.3 s near the hub ( Eberhard & Hesselberg 2012 ); the film goes several times faster. The tremor in the last stage is drawn far slower than it goes: in a model of the web it went across in a few milliseconds at most ( Mortimer et al. 2019 ). The hours and seconds here are the papers’ own measures.
+ Webbing from one line is the rarer case
+ Spiders usually web again on the rim threads of the web before, the papers’ frame ( Zschokke 1996 ).
+ Her track by move
+ Under Track, By move draws her recent path in three hues, with the three words by her as their key, the present one bright. Each piece of her path is sorted by direction and place: within 45° of the hub’s direction it is along ; otherwise it is around inside one and a half times the hub’s own spiral, and across out on the web. Each named move has the family of most of its length: 19 are along, among them out and in along the radius; 8 are across, among them across the gap, along the rim and across the first spiral; one is around, around the hub. Between is no move of hers: in this film it is the word for where a thing is with one on each side, as each sticky piece is between two radii. By length, 97 parts in 100 of her path point the way of their move’s family. In the two spirals the lap of line being laid is drawn in the hue of around, and a lap opens anew with a fold-back or with a whole turn about the hub, 26 stitches in this web. Measured on the film’s own path, in parts in 100 of each stage: First line, all across; Hub, 63.5 along and 36.5 across; Rim and radii, 81.6 along, 15.3 across and 3.1 around; First spiral, 46.5, 51.7 and 1.8; Sticky spiral, 44.1 along and 55.9 across; Completing the hub and The web at work, all along; the whole film, 57.7, 41.1 and 1.2. The three hues stay apart from each other and from each thread colour: by usual sight and by protan, deutan and tritan sight as simulated ( Machado, Oliveira & Fernandes 2009 (not read in full) ) the least difference, at full strength, is 27.5 CIELAB units among the three, and 28.1 from between or around to a thread colour. Her path fades with age, and its newest tenth and the lap are at or near full strength. The sorting, the laps’ openings and the hues are this film’s own. No study of spiders reports them.
+ Webbing
+ First line
+ A line carried on the wind is described for webs outdoors; it is usually called the bridge line. In laboratory frames the spiders walked their first lines round instead, and letting a thread fly worked in almost none ( Zschokke 1996 ).
+ First hub
+ The Y drawn here is the account most often told. The recorded webs did not show it: with them a first hub of four to seven lines came by routes differing from web to web ( Zschokke 1996 ).
+ A thread and its next
+ On the way back to the hub a first thread is reeled up as the next is laid, and what is reeled up goes on as white fluff at the hub. The paper calls the first thread provisional ( Zschokke 1996 ).
+ Rim and radii
+ She leaves the hub by the radius above the gap, a new radius goes just below an existing one, and a rim thread, the papers’ frame thread, is made together with a radius. Not shown: the first hub is moved once more as the first radius proper is laid ( Zschokke 1996 ; Zschokke & Vollrath 1995 ).
+ Hub laps
+ At least one full lap of the hub followed the last radius in all 32 webs recorded ( Zschokke & Vollrath 1995 ).
+ First spiral
+ The papers call it the auxiliary or temporary spiral. It is laid from the centre outward, usually with no fold-back, the papers’ U-turn: 4 webs in 100 had one ( Zschokke 1993 ).
+ Fold at the rim
+ She turned around between the two spirals in 97 of 100 webs, and the sticky spiral then coiled as the first spiral had ( Zschokke 1993 ).
+ Sticky spiral
+ She goes from radius to radius across the first spiral. Several sticky laps are laid along each of its laps, and it is then bitten away piece by piece, leaving curled scraps on the radii ( Zschokke 1993 ; Zschokke & Vollrath 1995 ).
+ Two cues at each tie
+ Under Track, Two cues draws two lines stronger in the sticky spiral: the innermost sticky line all around, and the outermost lap of the first spiral still on the web. At her last tie a stub runs out to the sticky lap before on its radius and a stub runs in to the first spiral, as the two stood with that tie, and by her each is named while it is. The film shows the two as is or is not, and each measure is kept here. The papers call them the inner loop and the temporary spiral, and cues is the papers’ word. In two other orb weavers a leg taps along the radius until it touches the inner loop, a hind leg in one species and a front leg in the other, and the spacing goes with the distance from the temporary spiral to the inner loop: wider where that distance is larger, and wider where pieces of the temporary spiral had been taken out. That paper names at least seven cues for the spacing, among them leg length, the silk left in the glands, gravity and the distance from the hub ( Eberhard & Hesselberg 2012 ); a later chapter says at least ten ( Eberhard 2024 (not read in full) ). In one of those species the sticky line is tied between the grips of two legs on the radius, and where the hind leg grips goes with the spacing, in part ( Eberhard 2012 ). In the garden cross spider the first legs have a measuring function ( Reed, Witt & Jones 1965 (not read in full) ), and the first spiral is a guide for the sticky spiral ( Zschokke 2011 ). Measured on the film’s own web, in its own units: outward, median 15.6, with half of the ties between 14.7 and 16.7; inward, median 25.8, from 2.1 to 78.9; inward against outward as 1, median 1.6, with half of the ties between 0.9 and 2.3. On one radius, from a tie to the next tie there, the inward length is shorter by exactly her step in 250 of 367 pairs, and long again in the other 117, with that lap of the first spiral bitten away. Of the 440 ties, 25 are the first on their radius, 47 have no first spiral left inward, and at 4 a piece of the first spiral still stands outward of the tie on its radius (a point within half a unit of the tie is taken as at the tie; there is one such, at tie 36). The film’s web is its own and is no measured spider’s. In the film her step is not set by the first spiral: with the distance from the hub taken out of both, the outward step and the inward distance do not go together (rank correlation −0.01). Its step is 9 parts in 100 wider below the hub’s level than above it, a setting of the film’s own; in this species the spacing below did not differ significantly from that above ( Zschokke 2011 ). The film has 14 to 21 sticky crossings on a radius where webs of this species had 26 to 32 (see The sticky spiral, 0 to 440), so its step is wide against her drawn body, 0.69 of her length at the median, and these lengths are not set against her legs.
+ A leg’s reach
+ The spacing of the sticky spiral goes with the reach of particular legs, and with a regrown, shorter leg the spacing differs: Vollrath 1987 (not read in full) . In two other orb weavers the leg that touches the last lap differs between the species, and the distance to the first spiral is a second cue ( Eberhard & Hesselberg 2012 ).
+ Fold-backs
+ Webs of this species averaged about eleven in the sticky spiral, the papers’ U-turns, most along the outer edge ( Zschokke 1993 ), and they lie in the lower web ( ap Rhisiart & Vollrath 1994 ). The film has six, with its own geometry.
+ More web below
+ Below the hub the radii were longer (about 108 against 84 mm), more numerous, and crossed by more sticky threads ( ap Rhisiart & Vollrath 1994 ).
+ The hub, last
+ The hub is laid anew last ( Zschokke 1993 ). The tracking did not resolve the biting out of the centre ( Zschokke & Vollrath 1995 ).
+ The web at work
+ Waiting
+ She waits on the hub with all eight feet on the lines, each foot a separate sensor of vibration ( Mortimer et al. 2019 ).
+ Impact
+ Radial threads did nearly all the work of stopping a projectile, and the sticky spiral retains what is stopped. Measured in other araneids, with wooden blocks fired into the web ( Sensenig et al. 2012 ).
+ Tremor and facing
+ In a computer model of this species’ web, the direction of the source showed in the lengthwise wave in the radii ( Mortimer et al. 2019 ). In Nephila webs, lengthwise vibration lost least along a radius: Landolfa & Barth 1996 (not read in full) . A Leucauge filmed at up to 500 frames a second turned more than 90° in a tenth of a second ( Briceño & Eberhard 2011 ).
+ Tugs, dash, touch
+ This species orients, tugs the radii in bouts of two or three, then dashes; the paper’s timing ends with a leg touching the fly. Tugging is thought to locate the prey by its echo ( Mulder et al. 2020 ). Two other orb weavers found motionless objects in their webs this way: Klärner & Barth 1982 (not read in full) .
+ Bite, wrap, cut out, carry
+ Described unit by unit in Argiope argentata : wrapping and biting, cutting out, carrying in the jaws, tying on at the hub. With that species, flies were usually wrapped before they were bitten; the order varies with prey and species ( Robinson & Olazarri 1971 ).
+ Where food came before
+ Cyclosa octotuberculata fed only at the sides of the web afterwards pulled the side radii further than spiders fed above and below. Pull was taken from how far the threads were displaced, and not measured as force ( Nakata 2013 ).
+ Down and up
+ Measured in this species: about 164 mm/s running down to prey and 88 mm/s climbing ( ap Rhisiart & Vollrath 1994 ). In models, a spider waiting head down, with the larger part of its web below, comes to prey soonest ( Zschokke & Nakata 2010 ).
+ Escape
+ Insects often escape before the spider can attack. In Argiope webs with the spider taken away, 18% of insects were gone within the first second, and a spider usually needs 5 to 10 s to sense, find and reach its prey ( Blackledge & Zevenbergen 2006 ).
+ The next day
+ Of 384 webs by 30 spiders followed for six weeks, all but 5 were renewed daily, and the old web was eaten within an hour before the new one was spun; label from an eaten web reached the silk glands within half an hour ( Peakall 1971 ). How much of the old silk returns in later webs is disputed: 4 to 32% was measured in a relative, Araneus cavaticus ( Townley & Tillinghast 1988 ). The rim threads, the papers’ frame, usually go on to the next web ( Zschokke 1996 ). The film’s last moments fade the threads that are eaten, and the rim threads go on; which threads go on is simplified to the rim threads alone.
+ The now box
+ Whose rows these are
+ The diamond and the columns beside the film are rows of the sheet The 441 now boxes, in the living files of Natural Intelligence ( corus on GitHub , managing-table-v456-next, its tab 16, as it stood on 27 December 2026 at cf096b9). Of the two objects with this title, that is the one on main. The film holds 441 rows and sixteen of the tab’s columns, each cell as it is there; the tab’s three later columns are not in the film. They are that sheet’s own, laid beside the film. No study of spiders reports them, and the spider’s moving here is the same with or without them.
+ How a now has its number
+ This film’s own numbering. With each stage the first stitch is now 0 and each later stitch is one more. The six fold-back stitches of the sticky spiral have no number. With the web at work she waits at 0, and a fly has the number of the crossing beside it on the radius she runs along.
+ The sticky spiral, 0 to 440
+ In this film the sticky spiral is laid in 440 pieces, each between two radii side by side, with six fold-backs. The 440 is with the spacing the film has on its 26 radii, and is no spider’s. With other chance values the film’s geometry comes to 440 or 442 pieces on the same 26 radii. In webs measured in this species the four quarters averaged 6.8 to 10.7 radii each, about 33 in all, crossed by 26 to 32 sticky threads ( ap Rhisiart & Vollrath 1994 ). Multiplied out here, that is more than nine hundred crossings; the paper gives no total.
+ The seven directions
+ They are the sheet’s columns, shown as the sheet has them. Two before, one before, one after and two after are the numbers beside it. The far side with 440 is 440 less the number (for nought the sheet gives nought itself), the radius from the waist is its distance from 220, and the far side with 120 is what it lacks to the next 120.
+ Prime crossings
+ A small yellow diamond on the web marks each crossing whose number the sheet lists as prime. In this film each piece of sticky thread joins two radii side by side: odd and even crossings alternate from one radius to the next. The web has 26 radii, an even number: with each lap a radius of odd crossings has an odd crossing again. Each prime but 2 is on one of 13 of the 26 radii. With an odd number of radii the two kinds swap with each lap. This is arithmetic on the film’s own web. No study reports it of spiders.
+ In, across, out
+ In this film 84 of the 145 steps of the first spiral, and 317 of the 440 pieces of the sticky spiral, are laid going in along one radius, across, and out along the next. Another 73 sticky pieces go across the first spiral with one along or none, and 50 go straight across. The two radii of each move have crossings of opposite kind, one odd and one even. Of the 23 pairs of twin primes up to 440, 22 lie two radii apart with their even number on the radius between, where she goes out and comes back in; the pair 17 and 19 shares a radius across a fold-back. Between two laps of the first spiral next to each other lie one to four sticky crossings, mostly three. These numbers are of the film’s own web.
+ Where the flies touch
+ The film has the first fly below the hub and the second above it: a fast run down, and a slower climb. Their crossings, 92 and 79, are the numbers at those two spots. That one is an other-than prime and the other a prime is with the film’s geometry, and is no spider’s.
+ Your touch
+ With a touch on a sticky thread the now box shows the nearest crossing with its number, and lists the crossings along its radius from the hub outward. The spider in the film does not answer it. The dots moving in along the two radii show the path a tremor is reported going, far slower than a real one.
+ Lessons
+ The Lessons view is this film’s own order of things to watch. Its lines on what she does repeat the captions, whose papers are above. The tenth is an observing of the drawing; see The web seen as a tunnel, below. The eleventh is heard; see The rows as chords. The twelfth sets four pictures side by side; see Four pictures, one now. The thirteenth is heard with the ringing setting and seen with Strings; see Ringing on until tied again. The fourteenth marks a now’s six on the web; see The six on the web. The fifteenth sorts her moves in three hues; see Her track by move. The sixteenth draws two cues of each tie; see Two cues at each tie. The seventeenth is heard: her story, said aloud; see Her voice. The lessons, the captions and her story say what is and what is not, with then, none and all, between, along, across and around. Each measure taken on the film’s own web is kept here, at its entry, and so is each word of how often, how likely or how many, with its paper.
+ The diamond
+ Its marked tip points the way she is heading. Ahead of it are one after and two after, behind it one before and two before, on her left the far side with 440 and on her right the far side with 120. That placing is the film’s choice. These six are the other-thans the living files name around a now box; the seventh direction, the radius from the waist, is in the rows only. In the rows, a filled dot means the sheet lists that number as closed, naming this one back, and a ring means open, one way. A yellow number is a prime. While a fly is on the web, a yellow dot on the rim shows which way it lies from her; a touch of yours shows there as a ring.
+ The six on the web
+ With Six on the web pressed in the now box, the film marks where the six numbers of the diamond lie. The numbers are the sheet’s rows and the places are the film’s crossings: for the now of the sticky spiral, or for a thread that is touched. A filled mark is a crossing already laid and a hollow one a crossing to come. The larger ring is the far side with 440 and the smaller the far side with 120, each with its number and a line from the now, drawn heavier where the two are on one radius. In the close-up a far side can lie off the picture, or under her story: its number then stands where its line leaves. The radius from the waist, the seventh row of the now box, is not among the diamond’s six and is not marked. On the film’s web two of the six are laid from now 2 to 60, three from 61 to 220, and four from 221; four of the six are on radii of the now’s own kind, odd or even; and the far side with 440 shares the now’s radius at 28 nows, each 13th from 64 to 376 but 220, with 13, 35, 405 and 427. At 220 the far side with 440 is the now itself, as the far side with 120 is at 60. This is arithmetic on the film’s own web. No study of spiders reports it.
+ The web seen as a tunnel
+ Whose observing this is
+ Lesson ten follows an observing offered for this film: a flat spiral drawing seen as the view straight down a tube of one width. It was made first of the square-root spiral named after Theodorus, whose seventeenth point is 8.85° short of being in front of the first, and is laid here on the film’s web. No study of spiders reports the web as a tube.
+ What is computed
+ A point at distance r from the hub is given the depth, in inverse proportion to r, at which a tube of one radius looks r wide to an eye on its axis. Nothing else is assumed, and nothing in the film is changed. The side view in lesson ten is drawn from the film’s own threads.
+ What follows
+ The radii become straight lines along the wall. On a radius, crossings next to each other are in line; 363 of the 415 such pairs are exactly 26 apart in number, and the rest lie among the part-laps. The two spirals become one coil laid out and back, agreeing with the report that the sticky spiral coils as the first does ( Zschokke 1993 ).
+ What does not follow
+ The coil is not evenly wound: laps evenly spaced on the web come closer together toward the eye. In this film it is left-handed, as the film happens to be drawn, and 30 of the 440 sticky pieces, among the part-laps, go the other way. A flat drawing is the same for a flat web and for a tube: nothing here shows that a web is one.
+ Nothing lines up there, and here it does
+ In the square-root spiral no two points are in line with the centre, as far as it is carried on: Stouten 2024 (not read in full) , proving again a result of 1958. Carried on to 440 points, the two that come nearest are points 296 and 414, 118 steps and one full winding apart and 0.0001° from being in line. Its windings are unequal spans too: the first has 16.6 steps and each later one about 19.7 more. With the web it is the other way round: each full lap is 26 stitches, and crossings on one radius are exactly in line: she ties the spiral to the radii.
+ The rows as chords
+ Whose observing this is
+ That the rows are chords, and the pacing of nows a composing, is an observing offered for this film. The sound is a first draft of it and is off until Sound is pressed. No study of spiders reports it, and the spider’s moving here is the same with or without it.
+ How a number sounds
+ A number n sounds as n swings to each single swing of 1, as the living files take 440 for a pitch. A number below 110 is doubled, an octave at a time, until it comes to 110, and nought is silent. The tuning A is given as 440 cycles a second ( ISO 16:1975 ): with that A, the single swing of 1 lasts one second. That second is a clock’s; each interval heard is a ratio of two numbers, with no clock.
+ What follows
+ Two tones beat as many times a second as their frequencies differ, and past roughly twenty or thirty a second they are no longer heard as beats ( Physclips, University of New South Wales ). From 110 up a now and the number one apart from it beat once with each swing of 1; in the low rows the same five are a chord: 4, 5, 6 and 7 are the tones of the natural seventh chord, 4:5:6:7. In each row but nought, now and its far side with 440 differ by twice the radius from the waist. In lowest terms the two are a simple ratio only with a now sharing factors with 440, such as 1:1 at 220, 2:3 at 176 and 1:3 at 110; at 82 of the 85 primes the pair does not reduce at all. This is arithmetic on the sheet’s rows.
+ What is this film’s choice
+ The floor of 110; how loud each column is; the far side with 440 on the left and the far side with 120 on the right, as in the diamond; even overtones for even numbers, odd overtones for odd numbers and, for a prime, its own tone two octaves up, after a note on music in the living files; that each tone swells in and dies away as a bowed or a blown tone does, with none struck, in a hall the page makes itself, an echo dying away over two and a half seconds; and how much of a row sounds as the pace quickens: the whole row with stitches coming slowly, now and its far side alone in a fast run, and in the fastest runs some stitches pass unsounded. A row that is stepped to or touched sounds on for a while and fades. On her run to a fly, each crossing she passes sounds with its far side.
+ Four pictures, one now
+ Whose observing this is
+ The side-by-side view answers a wish for this film: one script of nows told in several pictures going together. The coil, the tube and the score are observings offered for the film. None is a report about spiders, and the spider’s moving here is the same with or without them.
+ What is drawn
+ All four pictures are drawn from the film’s one script with the same now, and the view adds nothing to that script. The coil is the square-root spiral of the tunnel section carried on to 440 points: point n lies √n steps from the middle, each step one unit long; 6.33 windings, out to 20.98 steps from the middle. With each stage of webbing the nows open again at nought, and the bright part of the coil opens again with them; with the web whole, all the nows are lit. The tube is lesson ten’s, and shows only the threads on the web with that moment. The score sets each number at its pitch in the sound, between 110 and 440.
+ What is computed
+ Among all pairs of the 440 points, 296 and 414 come nearest to being in line with the middle: 0.00011° apart, 13 times nearer than the next pair, 153 and 348. They are 118 steps and one winding apart, and their distances from the middle differ by 3.142 steps. Each sixteenth point from 1 is marked, 28 marks; the nearest two of them, 33 and 145, are 0.72° apart.
+ What does not follow
+ The near miss at 118 steps is arithmetic on square roots, and is with the numbers alone: among any 440 such points one pair is nearest. The living files tell 118 as an out and a back. That the coil’s nearest coming-again is also 118 steps is a match of numbers; matches were asked for, and it is shown as a match and no more. The coil does not show the web’s radii: on the web a radius has, lap after lap, each 26th now in one straight line, and on the coil such nows wander round, winding less from each to the next: from 295° down to 73° for the comb opening at 14.
+ The script
+ The Script view sets the whole film out as a script beside the web: each stage as a heading, her lines with her speaking, the 441 scenes of the nows one to a line, and with their moments the lessons, the six fold-backs and the two flies. It goes with the film, and with a touch on a line the film goes to that moment. It is worked out from the film’s own script each time the page opens: the two are one. A scene is one stitch of the sticky spiral; the lap is the crossing’s number along its radius from the hub outward; the moves are the film’s own move names in fewer words. The sheet The movie script: 441 scenes has the same scenes with more columns. It is a separate copy written out once: it does not go on with the film, and its words are an earlier version’s.
+ Ringing on until tied again
+ Whose observing this is
+ That a number rings on until its radius is tied again, and fades as primes are passed, is an observing offered for this film: with the six part-laps some notes are 2 or 4 nows long beside others of 26, and a wave going through primes fades with them. The ringing setting is a first draft of it and is off until Sound is pressed twice. No study of spiders reports it, and the spider’s moving here is the same with or without it.
+ How a number rings on
+ Each radius sounds the latest number tied to it, at that number’s pitch in the stitches setting. Its strength is one over one more than the primes the nows have passed from its tying. The far side with 440 sounds at one over one more than the primes between it and now, and the far side with 120 the same on its own ring of 120. On the whole web a fly’s number sounds for as long as the fly is on the web. Its tremor sounds each crossing it passes on the two radii beside it, and steps back at each prime crossing passed. On her run the crossing she has just passed sounds. The strings go quiet as she lays the hub anew.
+ What follows
+ Across the six fold-backs a number is tied over after 2 to 32 nows, each an even number, six numbers at each of 2, 4, 6, 8 and 10. In the whole laps it is tied over after 26, as 363 of the 441 numbers are, and the last 26 are not tied over. Ringing on for 26 nows, a number is passed by 2 to 7 primes and ends at 1/3 to 1/8 of its strength. From 113 to 126 no prime is passed, and by 126 fourteen numbers ring at full strength. Each tone is a whole number of swings to the single swing of 1: all that ring together come round once with each swing of 1, and sooner with each ringing number doubled. Each radius has numbers of one parity. Twelve of the thirteen even radii have no prime, and the thirteenth has only 2. This is arithmetic on the film’s own web.
+ Strings seen
+ The Strings switch draws what the ringing setting sounds, with sound or with none. Each radius is as bright as the number ringing on it, with a dot at that number; the other radii are drawn dimmer meanwhile. A larger ring is the far side with 440 and a smaller one the far side with 120, each drawn from 1/5 of full strength up, and open where its crossing is not yet laid. With the web at work the radii of a fly’s tremor and of her run light the same way. The now box tells how many strings are at full. These are the numbers of the sound, with nothing added. No study of spiders reports them.
+ What studies say of waves in a web
+ Real webs are reported the other way about: lengthwise vibration is the kind that loses least along a radius (Landolfa & Barth 1996, under The web at work). A fading at prime crossings is this observing’s own.
+ A pulse, not a heart
+ Resting heart rates measured in 18 species of spiders ranged from 9 to 125 beats a minute: Carrel & Heathcote 1976 (not read in full) . The pulse of the ringing web, once with each swing of 1, is the arithmetic of whole numbers. No heart is modelled.
+ What is this film’s choice
+ That the latest number on a radius is the one sounding; that strength falls as one over one more than the primes passed; that the nexts of the now box are silent until they are tied; that the tremor and her run sound one crossing at a time; that each tone comes in and goes out gently, with no click; and how loud the whole is. Before the nows, and with the hub laid anew, the ringing setting sounds as the stitches one does. A now that is stepped to or touched rings on for a while, as the strings were with that number tied.
+ Her eight legs, eight selves
+ The resolver in this page
+ Exhibit ONE’s code is three functions: 1-now-existing, 9-next-co-discovering and 17-next-existing. They are written into this page line for line in its own language, each name kept. One thing is written another way: a bi-coupling’s pair, a self with 6, 10 or 9, is one string. Held against the exhibit’s own code: 1,200 societies made by chance, of one to nine selves and one to four sharings, 14,974 moments in all, and the same with each. Exhibit ONE’s own table of a torus of selves comes again with the page’s functions: 3 along and 5 across with 12 moments, 5 and 7 with 20, 3 and 13 with 13.
+ Eight selves, and how the film takes them
+ Natural Exploring, 6.8: eight legs are two sides across and four legs along each side. Exhibit ONE: a torus of selves, each going along with 9 to the next along, the last to the first, and each sharing across with 10 to the next across. The film takes her eight legs as that torus, four along and two across, with one sharing. That taking is the film’s own: no living file says it. The eight open as Exhibit ONE opens a torus: one self with prior −, and parities inverting one to the next along and across.
+ Two sets
+ With that opening, legs alike in parity are two sets: first and third of one side with second and fourth of the other. Each leg inverts with each moment and the executing keeps the two sets. One parity reaching one leg changes nothing there: each leg, both parities, two moments. Before this version her drawn legs stepped in these same two sets, written in by hand from the reports below. From this version the film reads them from the executing with each half stride. The drawing is the same, picture for picture.
+ From rest to two sets
+ Opened alike, the eight go together: each shares a parity, then 0, then the other parity, then 0, and comes round in four moments. One parity reaching one leg once, held against each leg, four moments and both parities: 32 agree with what the leg holds and change nothing, and each of the 32 that part comes to the two sets above, with no leg at rest. The parting goes to the leg’s partner across and to the next leg along, and on from those.
+ The film’s own, with the eight
+ A moment with each half stride of hers. Where she waits head down at the hub, a moment with the film’s own beat, and no leg drawn stepping with it. The eight opened alike where she settles there, three times: nothing tried here brings them to rest together again, with one same parity reaching each leg with each moment, or one set, one side or the front pair. The fly: with each moment of a blow or a struggle drawn reaching the hub, one + to the leg whose foot lies nearest each of the two radii beside the fly. Her turning toward the fly is drawn from the reports. The executing gives which leg parts first, and no turning.
+ What does not come whole
+ With the four legs of a side as a line, the last not going along to the first: of the 32 that part, 8 come to the two sets and 24 to other patterns. With six legs, three along each side: the parting comes to one of three patterns of two sets, and to no one pattern. With each tie of her web as a self and each thread as a bi-coupling, nothing whole came, and the film does not show it.
+ What observers report of a spider’s stepping
+ In tarantulas, legs opposite each other and legs next to each other along a side tend to step in antiphase, with much variation ( Wilson 1967 (not read in full) ). Running in two sets of four, one and then the other, is reported of a vagrant wolf spider at high speed and not of a burrowing one ( Ward & Humphreys 1981 (not read in full) ), and of two fast-running funnel weavers ( Spagna, Valdivia & Mohan 2011 (not read in full) ). In the large hunting spider Cupiennius salei no two whole sets were found: partner legs of the first, third and fourth pairs stepped opposite each other, the second pair held to no pattern, and the front legs and the hind legs were loosely tied to each other ( Weihmann 2013 ). These are spiders running on the ground. Of a garden cross spider’s stepping on her own web this film has read no report.
+ What reaches her legs at the hub
+ In the golden orb weaver Nephila clavipes , with the web set trembling at one point, the vibration measured round the hub and at the spider’s feet differed in strength from side to side, and that difference told the direction of the point ( Landolfa & Barth 1996 (not read in full) ). The living file Natural Exploring, 6.8, has a Cupiennius spider turning toward the legs a vibration reaches first, or with larger amplitude. In this film one leg is given one parity and no strength: a parity has no size.
+ Her next, from her two priors
+ Two is-or-is-nots
+ In the sticky spiral the film’s script reads her own ties, and nothing kept beside them: here, one prior, two prior, and her tie before on the radius ahead. One: is here on the radius of her one prior? Then she folded here, and she goes other than the way two prior to one prior went. Else she goes on the way one prior to here went. Two: is a place ahead, on the next radius at her lap? A place is where the radius has one at that lap and her tie before on that radius is further out. Then she ties there. Else she folds: this same radius, one lap in.
+ Held against the film’s own ties
+ Executed again from her ties alone, with no heading kept and no tally: 447 ties and 446 nexts, each next the same as in the 28th version, tie for tie. A place ahead is at 440 arrivals and is not at 6, and those 6 are her folds: at each, the next radius has no place at that lap. She folds at no two arrivals in a row, and two priors are enough at each.
+ Given, and not from her priors
+ Her first tie, and her first way: the other way round from the first spiral. Where each radius has its last place: from its length as the film drew it, with the last place of one radius left off, and with that her first lap opens on six radii. The spacing of a lap, and a lap coming one spacing in with each time round. A small chance in where each tie is drawn. Each is this film’s own.
+ Her walk from tie to tie
+ Where a stretch of the first spiral still lies in the gap to the next radius, she walks in along her radius to it, across it, and out along the next radius. Where none does, she goes straight across. The stretch is her own earlier thread. The lengths it is held against are this film’s numbers.
+ Before the sticky spiral
+ There the script is not yet her own priors. The rim threads and the radii come from two lists of directions written before she moves, left and right in turn. Her laps at the hub stop at a number written ahead. Each stitch of the first spiral has its place from how far along the whole spiral it is, and the whole is set ahead; her way round there is the same going on. The two flies touch where this film put them.
+ With Exhibit ONE’s first function
+ 1-now-existing, as written, keeps a prior while a parity it receives agrees with it, and inverts the prior and shares it when none does. Taking her way round as her one prior, a place ahead that is as her own way shared back to her, and a place that is not as nothing shared, it returns her next way at each of the 446 arrivals: none at all shared while she goes on, and a parity shared at each of her six folds. Her first way, received with an empty prior, is her prior from then on. With is as + and is not as −, whatever her way: 33 of 446. The taking is this film’s own, and no living file has it. Which radius is next, and her lap, are the script’s and not that function’s.
+ Coverage: Papers without a mark were read as an automatic summary of their full text, made by a fetch tool or a paper-search connector, and not the text itself: check an exact number against the paper before reusing it. Papers marked “not read in full” were read only as abstracts. The older German accounts of this species by Peters, which several of these papers go on from, were not read.
+footer{padding:4px max(16px,3vw) 12px;display:grid;gap:6px;border-top:1px solid var(--line)}
+#bar{position:relative;height:44px;display:flex;align-items:center;cursor:pointer;touch-action:none;border-radius:6px}
+#segs,#names{display:flex;gap:3px;width:100%}
+#segs div{height:10px;border-radius:3px;background:var(--line);overflow:hidden}
+#segs b{display:block;height:100%;width:0}
+#head{position:absolute;top:7px;width:3px;height:30px;margin-left:-1.5px;border-radius:2px;background:var(--ink);pointer-events:none}
+#names{margin-top:-10px;font-size:13px;color:var(--dim)}
+#names span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#names span.on{color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--dim)}
+#play{min-width:92px;background:var(--ink);color:#0c1411;border-color:var(--ink);font-weight:600}
+#lab[aria-pressed=false],#nbx[aria-pressed=false]{color:var(--dim);text-decoration:line-through}
+#stat{margin-left:auto;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums;white-space:nowrap}
+#names span:first-child{overflow:visible}#names span:nth-child(2){text-align:center}
+@media(max-width:860px){#names{display:none}}
+@media(max-width:640px){.row label span{display:none}button,select{padding:0 10px}}
+ Pause
+ Restart
+ Pace 
+ Auto pace 0.25× 0.5× 1× 2× 4× 8× 16× 
+ View 
+ Whole web Follow spider Side by side Script Storyboard Lessons Sources 
+ Track 
+ Recent path Whole stage Hidden By move Two cues 
+ Move names
+ Now box

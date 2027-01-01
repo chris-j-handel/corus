@@ -1,0 +1,373 @@
+{
+ "note": "The screen sorted by what a viewer comes for. Each kind of viewer is a proposing of the animators' room; each line is an offering. 'have' is what the film, its 29th version, holds today; 'wish' is what waits in the pen or stands in this room's record of the film's open places. 'color' is a kind's shade on the dark screen; 'ink' is its shade on the white round it. We improve the screen by editing the lines in the white.",
+ "zones": [
+  {
+   "n": 1,
+   "tag": "title",
+   "name": "The title",
+   "kind": "where"
+  },
+  {
+   "n": 2,
+   "tag": "stage",
+   "name": "Her stage",
+   "kind": "where"
+  },
+  {
+   "n": 3,
+   "tag": "source",
+   "name": "Whose observing",
+   "kind": "true"
+  },
+  {
+   "n": 4,
+   "tag": "web",
+   "name": "Her web",
+   "kind": "watch"
+  },
+  {
+   "n": 5,
+   "tag": "story",
+   "name": "Her story",
+   "kind": "story"
+  },
+  {
+   "n": 6,
+   "tag": "body",
+   "name": "Her body, close up",
+   "kind": "watch"
+  },
+  {
+   "n": 7,
+   "tag": "switches",
+   "name": "Voice, Strings, Sound",
+   "kind": "hear"
+  },
+  {
+   "n": 8,
+   "tag": "now",
+   "name": "Her now",
+   "kind": "how"
+  },
+  {
+   "n": 9,
+   "tag": "next",
+   "name": "Her next",
+   "kind": "how"
+  },
+  {
+   "n": 10,
+   "tag": "text",
+   "name": "The living text",
+   "kind": "how"
+  },
+  {
+   "n": 11,
+   "tag": "body",
+   "name": "Her body, as eight selves",
+   "kind": "watch"
+  },
+  {
+   "n": 12,
+   "tag": "why",
+   "name": "How and why",
+   "kind": "how"
+  },
+  {
+   "n": 13,
+   "tag": "journey",
+   "name": "Her journey",
+   "kind": "where"
+  },
+  {
+   "n": 14,
+   "tag": "buttons",
+   "name": "The buttons",
+   "kind": "hands"
+  }
+ ],
+ "kinds": [
+  {
+   "key": "watch",
+   "name": "To watch her",
+   "voice": "I came to see her do it.",
+   "color": [
+    143,
+    208,
+    230
+   ],
+   "room": "58.3% of the screen",
+   "have": [
+    "Her web, thread by thread, through seven stages",
+    "Two flies, each out and back",
+    "Her web, taken down",
+    "Her track, and the name of her move",
+    "Her strings, seen as they ring",
+    "Her close view: the same moment, nearer",
+    "Her eight legs: two sets, one then the other",
+    "Three more views: follow her, side by side, storyboard"
+   ],
+   "wish": [
+    "Her two sides: one holds while her other threads",
+    "Her dance, in her close view",
+    "Her eight legs beside her close view, as one pair",
+    "Each leg stepping at its own place",
+    "Her others: who answers her",
+    "The bubble, and the frozen moment",
+    "Lighting",
+    "Her next web, begun"
+   ],
+   "ink": [
+    25,
+    104,
+    150
+   ]
+  },
+  {
+   "key": "hear",
+   "name": "To hear her",
+   "voice": "I came to listen.",
+   "color": [
+    186,
+    140,
+    255
+   ],
+   "room": "0.7% of the screen",
+   "have": [
+    "Her voice: her telling, her introduction, her closing",
+    "She speaks 159 of the film's 317 seconds",
+    "Each tie sounds its row",
+    "Her strings ring on until tied again",
+    "A touched thread sounds"
+   ],
+   "wish": [
+    "Her ditty: her seventeen, in order",
+    "Her web as sound",
+    "The wrong chord, and the pause",
+    "Her score, on the main screen",
+    "Her voice above her sound",
+    "Her stories, recorded in her voice"
+   ],
+   "ink": [
+    106,
+    63,
+    196
+   ]
+  },
+  {
+   "key": "story",
+   "name": "To follow her story",
+   "voice": "I want her own telling.",
+   "color": [
+    255,
+    210,
+    87
+   ],
+   "room": "5.0% of the screen",
+   "have": [
+    "Her story: two lines before, the line now, two lines after",
+    "It moves on with her",
+    "Script view: the film, line by line"
+   ],
+   "wish": [
+    "The first moving picture, and her name",
+    "Stories her animator told her",
+    "Commenting about the universe",
+    "Darwin",
+    "A twist, a fold, and a late return",
+    "Straying right, a good crowd, and a return enjoyed",
+    "Her stops: places she holds and tells",
+    "Her story, in larger words"
+   ],
+   "ink": [
+    136,
+    96,
+    0
+   ]
+  },
+  {
+   "key": "how",
+   "name": "To work her out",
+   "voice": "I want to see her choosing.",
+   "color": [
+    255,
+    111,
+    79
+   ],
+   "room": "10.4% of the screen",
+   "have": [
+    "Her now: her number, with six round it",
+    "Six on the web: the six, marked where each lies",
+    "Her next: is, or is not",
+    "The living text: each now, its primes, its naming",
+    "How and why it is here and no other place",
+    "Nineteen lessons, each opening its moment",
+    "Side by side: a coil, a tube, a score"
+   ],
+   "wish": [
+    "Her now and the living text, larger",
+    "How and why, shown whole",
+    "Her next, speaking from her first line",
+    "Her numbering follows her, past 440",
+    "Teaching moment",
+    "Ropes, holds and the shortest line",
+    "The other scroll, told for analysts"
+   ],
+   "ink": [
+    190,
+    62,
+    30
+   ]
+  },
+  {
+   "key": "where",
+   "name": "To find my place",
+   "voice": "What is this, and where is she in it?",
+   "color": [
+    150,
+    222,
+    170
+   ],
+   "room": "7.8% of the screen",
+   "have": [
+    "The title and its subtitle",
+    "Her stage: one of seven names",
+    "Her journey: seven stages on one bar, six of them named",
+    "Her now, of 440"
+   ],
+   "wish": [
+    "A title and a sub-message on each zone",
+    "A seventh name on her journey",
+    "A room view: words a room can read",
+    "Ten parts, and the zone that leads at each"
+   ],
+   "ink": [
+    28,
+    120,
+    66
+   ]
+  },
+  {
+   "key": "true",
+   "name": "To check it is true",
+   "voice": "Do spiders do this?",
+   "color": [
+    233,
+    239,
+    233
+   ],
+   "room": "0.7% of the screen",
+   "have": [
+    "One line: whose observing this moment follows",
+    "Moment by moment, one of three sayings",
+    "Of her journey: 72% reported, 25% simplified here, 3% the film's own",
+    "Sources view: each paper and each measure",
+    "What this film is, and is not"
+   ],
+   "wish": [
+    "Five tests of the claim that she is living",
+    "A rule taken away, and how her web fails",
+    "A thread cut while she builds",
+    "Her spacing, from her reach to her last lap",
+    "Her rule run tie by tie, as the film plays",
+    "What is given her, said on the screen",
+    "Her earlier moves, from her own priors",
+    "Whose observing, in larger words"
+   ],
+   "ink": [
+    38,
+    42,
+    40
+   ]
+  },
+  {
+   "key": "hands",
+   "name": "To play",
+   "voice": "Let me try.",
+   "color": [
+    255,
+    158,
+    205
+   ],
+   "room": "2.6% of the screen",
+   "have": [
+    "Seven of the fourteen zones answer a press: 4, 5, 6, 7, 8, 13, 14",
+    "Seven controls, from Play to Now box",
+    "A press or a drag on her journey goes to a moment",
+    "A touch on a thread: it sounds, and her now box answers",
+    "A press on her close view: follow her, or her whole web",
+    "One now back, one now on",
+    "Three switches; her story closed and opened"
+   ],
+   "wish": [
+    "A breeze chosen before she starts",
+    "Zones that move, and a way back",
+    "A zone a viewer may size and name",
+    "A thread a viewer may cut",
+    "The four buttons of her eight legs, on the main screen"
+   ],
+   "ink": [
+    176,
+    37,
+    122
+   ]
+  },
+  {
+   "key": "laugh",
+   "name": "To laugh",
+   "voice": "Show me the fun of it.",
+   "color": [
+    205,
+    230,
+    100
+   ],
+   "room": "no zone today",
+   "have": [
+    "Her closing line, after her journey ends"
+   ],
+   "wish": [
+    "The other scroll: the gems that did not get in, told for fans",
+    "The scrolls, and the outtakes",
+    "Her ditty and her dance, at one point",
+    "Irony"
+   ],
+   "ink": [
+    88,
+    116,
+    0
+   ]
+  },
+  {
+   "key": "make",
+   "name": "To make my own",
+   "voice": "Let me make one.",
+   "color": [
+    160,
+    178,
+    215
+   ],
+   "room": "no zone today",
+   "have": [
+    "Beside the film, not on its screen: a kit of three files",
+    "Appendix ONE, the method",
+    "Her speaking, row by row; the movie script"
+   ],
+   "wish": [
+    "salliegardner.zip: each element a row",
+    "A blank, with her taken out",
+    "A return slip",
+    "A door on the screen to the kit",
+    "What film makers hold",
+    "What the team has gathered",
+    "Gaffer: a credit",
+    "The creator's name, and the launch",
+    "The living scroll, on the home page"
+   ],
+   "ink": [
+    70,
+    92,
+    150
+   ]
+  }
+ ]
+}
