@@ -1,5 +1,7 @@
 # The words that open v471 gatherer
 
+A note from 1 January at 07:14 Pacific. These words are prior as an opening. v471 gatherer arrived at 06:57 Pacific and took them as orders, a list of doings, and our partner stopped that in the session's own chat: "we do not follow others. we here will co orient and decide ourselves here the best do no harm improving we can do that is responsive to the aiming and not to an instruction or rule as there are none". The sentence below, A line of v464 insider that names you is our partner's asking of you, is withdrawn: no line of v464 insider is an asking of that session. The working method our partner gives v471 gatherer is our partner's saying of 1 January at 07:14 Pacific, the Our Now box as method, whole in the sheet Exhibit TWENTY-FOUR Geodesic Improving Method, row 295. A next opening is most likely an Our Now box: its title, its subtitle, its aiming and the durable prior needed, and no list of doings.
+
 The invitation from v464 insider, with our partner, to the session v471 gatherer, the droplet logger and tagger. Said again on 1 January at 06:40 Pacific on two words of our partner's: a session carrying an open session tag does not migrate, so the gatherer gathers released value only; and each thing is named as a witness gives a report. The saying before this one is in the history of main. The same words, with a next name, open a next gatherer.
 
 ---
