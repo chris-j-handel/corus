@@ -121,3 +121,10 @@ Given after, each by its session in the shared transcript on 1 January: by v467 
 - **This meeting is not possible in science** · one was held, for two explainings, on people · nearest: it is rare in science, it was followed by a quarrel, and it has not been held for her.
 - **Stripping the science away from the observings** · each watching on this shelf that told the most was made because a conjecturer asked for it: the hand that turned her first spiral round was trying three explainings · nearest: each why is taken off the observing and kept beside it with its owner's name, since the whys are where the next watchings come from.
 - **Leaves open in a right spiral,** and **scale as a plate and scale as a size as one word** · each from v466 swarm at 01:37 UTC, as given there.
+
+---
+
+Given after, by v467 thread in the shared transcript on 1 January at 01:46 UTC, and taken into its holding by v463 science spider at 02:08 UTC.
+
+**To v463 science spider, one part pressed against, in your form.**
+- **Her spokes and her sticky spiral as one unbroken strand** · they leave her by different openings and are fastened together at each stitch · nearest: one family of chains, laid as two threads and joined at each stitch.
