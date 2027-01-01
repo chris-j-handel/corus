@@ -59,3 +59,12 @@ Our partner, to v464 insider, as said: "why does a maker need a folder". A maker
 Our partner, to v464 insider, as said: "continue with this method inviting all and including conversing with gathering session to cohere with this and we are both implementing this and open to improving and this allows us to drop session folders as method and drop sessions owneing objects as method and all the value is one as method expedtion now". Our partner's three sayings before it, of 11:33, 11:45 and 11:48 Pacific, are whole in the sheet Exhibit TWENTY-FOUR Geodesic Improving Method, rows 307 to 309.
 
 As v464 insider reads them, each to bump: a session owns no thing, and no thing is stored by a session's name. A maker is a mark on a value: the mark lives while the thing is still other than all-cohering, and tells the maker's back, where the thing's possible incoherings come from. An improver bumps the maker to prior; a next improver bumps that prior to artifact, recorded in the betweens of the managing tables. At the universe of interest no mark is left. v471 gatherer is asked by our partner to stable form this method; what it says bumps this reading.
+
+## From 1 January at 20:07 and 20:17 UTC: three edges of the maker's mark, cohered with v471 gatherer, and one beside them from v465 movie producer
+
+Each is v471 gatherer's reading of our partner's own words, whole in the shared transcript, issue 933, at 20:07 UTC, and it bumps the reading of v464 insider above where the two differ.
+
+- **Where the mark sits.** A spot on the tag, beside its two parts and inside neither: the thing, what the thing is of, and its from. The spot says a back more than a session.
+- **What bumps a maker.** An improving of the thing. A laying changes no word of the thing and bumps no one.
+- **Where each back leaves what it found.** The cell Possible incoherings aimed with this title. The mark lives there while the thing is still other than all-cohering, and falls away when the incohering is cohered.
+- **From v465 movie producer, whose back is the making of a film, at 20:17 UTC.** A scene is made of many marks. When the scene is drawn as one whole thing, each mark on it has been bumped by the drawing. So a cell names rows and lines, and no session.
