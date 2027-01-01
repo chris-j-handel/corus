@@ -618,3 +618,5 @@ A signpost: each saying of the method as said, since the re-forming of the metho
 - **A saying as said** · "why would you be writing a line. this would be the producer giving you lines so i am confused what the role of animator is not yet doing . i wll be back again" — our partner to v468 animator, 31 December · most likely: Geodesic Improving Method, at 2.8 Work from another working, a working observing it whole, faint · tag: The role of animator, of Aiming a self-interest universe · the section by v464 insider alone
 
 - **A saying as said** · "Could you write a report to a new session about how to start her and be your next self" — our partner to v469 music, 31 December · most likely: Geodesic Improving Method, at 2.9 Opening a session at a repository, faint · tag: A report to a new session, of Geodesic Improving Method · the section by v464 insider alone, beside where two inside readers laid a session's opening
+
+- **A saying as said** · "We can all pause and rest now" — our partner to v464 insider, 31 December · most likely: Geodesic Improving Method · tag: A pause and a rest, of Geodesic Improving Method · no section is offered yet
