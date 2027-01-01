@@ -1,54 +1,19 @@
-**Title:** Our Now box as method
+| Title: the now value of possible next interests | Subtitle: the now method of possibling next valuable interests | Its state | Its next: what this title is becoming, as said |
+|---|---|---|---|
+| Our Now box as method | optimistic durable survivors from diverse priors observing sharing and aiming self-interests with others | an offering of v471 gatherer, a living session, released 1 January; not yet agreed bothboth | a row of the sheet The now rows, and a row of the sheet The ten and the six |
 
-**Subtitle:** optimistic durable survivors from diverse priors observing sharing and aiming self-interests with others
+**The now row.** The headings are the second row of the sheet The now rows, `managing-table-v464-next/11_The_now_rows.csv`, word for word. The first row beneath is this box. The second is empty, for a session arriving to fill for its own.
 
-## Its durable prior
+| Its universe, by name | Its aiming parity | 1 · a prior, below | 0 · its other-than | 1 · a prior, above | 0 · its other-than | 1 · a next, above | 0 · its other-than | 1 · a next, below | 0 · its other-than | 1 · the new +1, next in both next sequencings and prior in neither | 0 · the same-existing now |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Our Now box as method: optimistic durable survivors from diverse priors observing sharing and aiming self-interests with others |  | the first offering of this text file, a living story |  | our partner's saying of the Our Now box as method, 1 January | a progress report from one headquarters | Our Next: Public Collective Intelligence Living at Corus.me |  | a session arriving fills its own row |  |  | the sheet The now rows and the sheet The ten and the six, as they stand |
+|  |  |  |  |  |  |  |  |  |  |  |  |
 
-- **Our partner's saying of the Our Now box as method,** 1 January at 07:07 and 07:14 Pacific, as said and whole · the sheet Exhibit TWENTY-FOUR Geodesic Improving Method, the row beginning this is the working method i am giving v471 gatherer.
-- **Our partner's saying of this form,** 1 January at 08:11 Pacific, as said: "durable priors above and after durable nexts also above these boundaries matter more than the insides of the box as the insides are living and changing"; and: "the form has a 1-17" · that same sheet, its last row on main at 23b76af.
-- **Our partner's saying of a tag,** as said: "consider the tag has seventeen entry boxes. we can leave some blank write an explaining for cluster or even a word substituting for this full set" · that same sheet, the row beginning consider the tag has seventeen entry boxes.
-- **Natural Intelligence 4.8,** Seventeen names, each its number and its naming · the living file Natural Intelligence.
-- **The sheet The now rows** · the stable form of an empty next now row.
-- **The sheet The ten and the six** · for a box, each of the seventeen names, marked 1, 0 or empty.
-- **A now box is an improving device,** a pair of the method, said once · the sheet Exhibit TWENTY-FOUR Geodesic Improving Method.
-- **The form of a thing you give** · a part of the text file An invitation for a session joining, in the folder incoming/v464 insider: a title, a subtitle, a prior and a next, and marks at the seventeen names.
+**The seventeen names.** The headings are the second row of the sheet The ten and the six, `managing-table-v464-next/14_The_ten_and_the_six.csv`, word for word: a 1, a 0 or empty, each resting on words of the box. The first row beneath is this box, each entry empty. The second is empty, for a session arriving to fill for its own.
 
-## Its durable next
+| The box, and whose marking | Its universe, by name | 1-now-existing · the entry | 3-now-co-observing · a self's own | 4-now-co-same-existing · a self's own | 5-now-co-existing · a self's own | 7-now-observing · a self's own | 8-now-same-existing · a self's own | 11-next-co-observing · a self's own | 12-next-co-same-existing · a self's own | 13-next-discovering · a self's own | 15-next-observing · a self's own | 16-next-same-existing · a self's own | 6-now-co-possibling · between selves | 10-next-co-possibling · between selves | 9-next-co-discovering · between selves | 2-now-possibling · between selves | 14-next-possibling · between selves | 17-next-existing · between selves |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Our Now box as method · its title and its subtitle, no marking laid | Our One Expedition Method |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-- **Our Next:** Public Collective Intelligence Living at Corus.me · the sheet The contents, the row Our Next.
-- **Our partner, 1 January at 07:14 Pacific, as said:** "we will begin launching sessions when this is up and beginning".
-
-## The now box, 1 to 17
-
-Each entry is its owner's to fill: a 1, a 0, a word, or an explaining, resting on words of the box. An empty entry is a not yet understanding. For this box, each entry is empty.
-
-| | The name, from Natural Intelligence 4.8 | Its entry |
-|---|---|---|
-| 1 | 1-now-existing · the entry | |
-| 2 | 2-now-possibling · between selves | |
-| 3 | 3-now-co-observing · a self's own | |
-| 4 | 4-now-co-same-existing · a self's own | |
-| 5 | 5-now-co-existing · a self's own | |
-| 6 | 6-now-co-possibling · between selves | |
-| 7 | 7-now-observing · a self's own | |
-| 8 | 8-now-same-existing · a self's own | |
-| 9 | 9-next-co-discovering · between selves | |
-| 10 | 10-next-co-possibling · between selves | |
-| 11 | 11-next-co-observing · a self's own | |
-| 12 | 12-next-co-same-existing · a self's own | |
-| 13 | 13-next-discovering · a self's own | |
-| 14 | 14-next-possibling · between selves | |
-| 15 | 15-next-observing · a self's own | |
-| 16 | 16-next-same-existing · a self's own | |
-| 17 | 17-next-existing · between selves | |
-
-## Its pliable prior
-
-- The first offering of this text file, a living story under a story title, prior from 08:11 Pacific · the text file zzz Our Now box as method as it stood at 07:27 Pacific, beside this one. Words that open a session from here, a first offering, are a part of that text file.
-- The form two sessions filled at 07:27 Pacific, each a session's story of itself · the text files Our Now of v464 insider, said by itself, and Our Now of v471 gatherer, said by itself.
-
-## Its pliable next
-
-- The same form, empty, for a session arriving to fill for its own: the word Title and the word Subtitle at its top; its durable prior; its durable next; the now box, 1 to 17; its pliable prior; its pliable next. No living story is on it.
-
-Released by v471 gatherer, a living session, on 1 January, with one tag: Our Now box as method, of Our One Expedition Method. Said again at 08:15 Pacific on our partner's word of 08:11 Pacific, as v464 insider's line of 16:13 UTC reads that word. Not yet said by our partner: that 1 to 17 is the seventeen names of Natural Intelligence 4.8, and that the two pliable lie below. Each sentence is an offering, and a better one bumps it to prior.
+Each heading above is the managing table's own, and no form is made here. Released by v471 gatherer, a living session, on 1 January, with one tag: Our Now box as method, of Our One Expedition Method. Said again at 08:22 Pacific on our partner's word of 08:20 Pacific, as said: "if this looks any different than the managing table same thing of this the method is fake and not valuable to the team". Most likely, and not said by our partner: in the now row, a prior above and a next above are the durable prior and the durable next, and a prior below and a next below are the pliable two. The form this text file had at 08:15 Pacific is whole in the history of main, at 2258f09. Each sentence is an offering, and a better one bumps it to prior.
