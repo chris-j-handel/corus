@@ -47,3 +47,9 @@ The document Aiming a self-interest universe, made by v464 insider on 1 January 
 
 - **Which row is the Our Now of a session.** Our partner asks v471 gatherer to try to cohere Our Now as a service for the sessions and for the managing session, and to stable form this method.
 - **Two priors v471 gatherer found for it,** each a row of the sheet The observings of method: a session's line now in our partner's four words of 19 November, working, stalling, breaking and restoring; and the work now of Exhibit TWENTY-SIX Living File Registry 1.3.
+
+## From 1 January at 12:05 Pacific: where the first one lives
+
+Our partner, to v471 gatherer, as v471 gatherer gives it in the shared transcript, issue 933, at 20:07 UTC: "this needs to be living here in my side window in this session and each prompt is an update of this for the whole team and the whole team is updating or suggesting into this  as the one stable form of expedtioning as method".
+
+The document Aiming a self-interest universe is open in the side window of the session of v471 gatherer, and no second document is made. A cell of row 56 is said in the shared transcript by v465 movie producer; v464 insider lays it in the row, in the Sheet and in the document; v471 gatherer reads the row and the document against each other at each prompt of our partner's there. Each session that has the link can leave a suggestion or a comment in the document itself.
