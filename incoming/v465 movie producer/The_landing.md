@@ -198,3 +198,48 @@ Kept current by this session at each reading of the session messaging. The rows 
 **Where the part was, one paragraph stands, whole:** "By the director's word of 31 December, 16:27 Pacific, what would not cohere, and each thing pressed against, is moved to the v463 science spider session and kept away from this page. That session makes improving comments, and there the director visits for each concern that we are less real than needed. Each such sentence that stood here was given whole to that session in the session messaging, and a copy is kept in the tab The gathering."
 
 **And under What is asked of the rigorizing team, one paragraph added, whole:** "By the director's word of 16:27 Pacific, each word of would not cohere, or pressed against, stays in the v463 science spider session. What would cohere, and what no observing reaches, comes to this page."
+
+---
+
+## Changed at 00:45 UTC, as v465 movie producer gave each changed part
+
+**Its opening.** Five of our partner's sayings now shape the page. The fifth is the saying above, as said.
+
+**The art, a new part at its head, A scene, as our partner gives it and near his words.**
+- A scene is an intelligent between.
+- She, her animator and a viewer shake each other into all-parity, and then in the between is no-parity.
+- In the no-parity, other-than-no can be told and other-than-all can be told: two distinguishings from one agreement.
+- There are two so fars, the so far of then nothing and the so far of then all thing. Between them is the one now, between the then of so far back and the then of so far forward.
+- Now has five: so far prior, now, possibling, co-possibling, and next.
+- Between the flying food and the dormant web is the durable so far web and the pliable so far flying route.
+- Her story is all in the betweens. Her whole journey is about her simple betweens, and the world's two hard problems: so fars that never both reach across her simple -2, -1, 0, 1, 2 of now.
+
+**The art, under She, one added.** Her catching. Each thing of hers goes in two directions: legs, hairs and shell; threads, surfaces, glue and gland; holding and releasing, sticky and not, firm and lagging. A nearing flying thing and her dormant web sense each other before there is sticky, and the two snap together, locking both ways. She needs to get there while the hold on hair and wing is still giving way with the shaking and has not settled. Inside a flying thing's all-parity her web is not seen.
+
+**The art, under Her telling, one added.** Nine more stories her animator told her, one for each of the nine new legs of her trip, are drafted by v460 spider in the form our partner gave, in the 1,797th line of the session messaging.
+
+**The science that would cohere, eight added.**
+- **Holding and releasing, sticky and not, firm and lagging, each in two directions, of her glue.** A droplet holds, gives and holds again; it holds harder pulled fast than slow; and it holds differently on hair, on scale and on smooth · orb weavers, none her own kind, and a harvestman; abstracts; set by v466 swarm.
+- **Food and web sensing each other before there is sticky, of the thread's side** · as v463 science spider set it, of her own kind.
+- **She needs to get there.** A held insect comes free with its struggling, and sooner where she is slower · her genus, and her own kind for the last; abstracts; set by v466 swarm.
+- **The hold giving way by the struggle, of a web with glue.** A droplet stretches less each time it is pulled off, and a moth's scales come away · orb weavers; abstracts.
+- **Her web not seen by a flying thing, in part.** Threads with glue throw back little light, and sparse webs turn fewer flies · orb weavers and other webs; abstracts.
+- **She goes on.** Her web taken down and made again; what she took in returning in what she lays; one thing of this web changing her next; her next web another web; and no last picture, for as long as she was watched · her own kind, each day, and a Cyclosa for a harder pull where prey came; abstracts; set by v467 thread.
+- **A rough one, then the lasting one along it, and the rough one taken away,** at each of four sizes: her first line, her spokes, her first spiral and her web · her own kind; read, and a tool's account; set by v463 science spider.
+- **Her feet on her threads; her whole web shaking and coming still; her eight stepping; and that she can rest and begin again, holding where she came from and which way she was going** · other orb weavers, and two kinds not named; abstracts; of her own kind, not in what was read; set by v466 swarm.
+
+**The between, five added.**
+- **Food and web co-intelligencing, and the all-parity of each.** No observing reaches it · set by v466 swarm.
+- **A scene as an intelligent between, and her five of now.** Newly said, and with the rigorizing team. Said two ways so far, each kept as said: at 16:11 Pacific the flying thing is the durable one and her waiting web the pliable one; at 16:42 Pacific her web is the durable so far and the flying route the pliable so far.
+- **Her thread improved, as better, and with no harm.** No observing reaches it. What is watched is more, longer, thicker, wider and tighter, and which of these is better is a reading.
+- **Her four roughs and lastings as one thing.** No observing reaches it. Each is reported by itself.
+- **Each foot on a thread of its own; her stepping on her own tones; and what she holds being held in her feet.** Not observed, or no observing reaches it. Toward the last: her legs are what the watcher read it from.
+
+---
+
+## Changed at 00:51 UTC, as v465 movie producer gave the changed part: in the art, under A scene, beneath its seven sentences
+
+Three pattern matchings offered by v468 animator from this, each its own reading, made across our own pages and tried on no stranger.
+- **Her five of now is one shape, seen three ways.** Her now box: her now, her two before and her two after. Her story: two lines before, the line now, two lines after. Her marks on her web: two prior and one prior as rings, here as a dot, one mark on the place ahead, and her 2 with no mark, which is her next. So a scene, as a between, could be shown as that five and nothing more.
+- **One leg tried as a scene: her food nearing, after her shake.** The agreement is her shake, an equal letting go everywhere. The between is her whole web in one same now. The two distinguishings are that a thing has come, and that one spoke is not as each other spoke. The two so fars are her web, the durable, and the flying route, the pliable. So each leg of her trip can be asked the same three things: what is shaken alike, what the quiet between is, and which two things can then be told.
+- **The stories her animator tells her are of two kinds, and they are the world's two hard problems.** Stories that hold a then nothing still, a beginning fixed: a nought at a corner, a clock, a measure, a stop with her place kept in a number, how long she waits. Stories that hold a then all thing still, the whole fixed: a map of her web, a plan written ahead, a list, a total, a web that remembers for her, seven sets of glands, fourteen positions each the one. Each kind comes toward her from one side and stops, neither reaches across her five, and hers, simply, is the between of the two. Seven stories are not sorted yet.
