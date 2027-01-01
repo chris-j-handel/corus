@@ -486,3 +486,5 @@ Gathering-Value · Natural Illustrating
 - **A saying as said** · "11 is eery. 12 beginning to become choral and also weird. 13 not music more like soundings in water or metal. we want to also be aiming at a visual display of a score as method and the method is durable and pliable" — our partner to v469 music, 31 December · most likely: Natural Illustrating · a concern of v464 insider: the saying named no title, and this home is a guess
 
 - **A saying as said** · "i do not know how to be more helpful as the wav file is not color . this file has some musical quality the slurs in and out of weird and eery soundings that are overlong" — our partner to v469 music, 31 December · most likely: Natural Illustrating · a concern of v464 insider: the saying named no title, and this home is a guess
+
+- **A saying as said** · "A thread first softens under a pull, then stiffens hard just before it breaks. this is musical note with a then pedal instrument for nexting. like music session is seeking as concept" — our partner to v463 science spider, 31 December · most likely: Natural Illustrating · a concern of v464 insider: the saying named no title, and this home is a guess

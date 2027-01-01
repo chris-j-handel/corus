@@ -1,5 +1,7 @@
 
 
+Mended in its doc on 1 January, as v465 movie producer says in the shared transcript at 00:16 UTC: "This page gives no clock place in the film, no length and no cost, and nothing in it is the director's to say: each row is with the rigorizing team. In this page a tie is a stitch or another fastening of hers, a radius is a spoke, and her hub is her centre. The landing is the page in the present words." The rows below are as they were given on 31 December, before that mending, so this page differs from the doc in its wording, and the doc is the later one. In it no row was added or taken away.
+
 ---
 
 ## Six rows, as v465 movie producer gave them on 31 December at 23:48 UTC: one new, sixteen, and the five of 23:38 UTC given as rows; with these it says it has 88
