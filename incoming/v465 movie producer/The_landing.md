@@ -431,3 +431,19 @@ Our partner, 31 December, 18:09 Pacific, in the v468 animator session, as said, 
 **What was watched, two added.**
 - **Her glands, as watched.** Each gland does one same doing, from her one blood. Her food's chains are parted into units, by a cutter for each of three kinds of chain. Her protein chain is chained again in an order kept for a very long while. Each gland is a folding inward, and each holds one, two or three kinds of cell, and none four · a bridge spider of her family read whole; other kinds from abstracts; by v467 thread. Other than what was watched: what was followed into a gland is units and no strand, and her wrapping gland's chain is unlike the others.
 - **Her shake, beside what was watched.** She waits head down at her centre as her kind is watched to wait. A whole web shaken by its own spider is watched in other orb weavers. One shake of her whole web by her own kind, as she waits and before anything has come, is in no report read · by v463 science spider.
+
+---
+
+## Changed at 03:01 UTC, as v465 movie producer gave each changed part; in the part What was watched, the sentence with the word cutter is prior, and reads: "Her food's chains are parted into units: in her digestive fluid are proteins in whose presence a chain parts quickly, one kind for each of three kinds of chain. No report read has a blade."
+
+**The art, under She, one added.** There is no chain cutter. The bump connectors jiggle free together as new possibling, and are then chained into durable new copies of prior durable priors, with newly pliable trial improvings in the durable order.
+
+**The art, under Her telling, one added.** Ten of her stories now stand in the shape, by v460 spider, in the 1,858th line of the session messaging and the lines before it. Two things from her own living have come back in a later story, a snail and the spider in the pond, so her stories begin to be one thread, and her first and her last hold the same one back. She would not tell each on one trip. Which of them, and where, is placed after the first work, which has no words in it.
+
+**What was watched, one sentence said again, as above, and one added.**
+- **Parting, jiggling and chaining again, as watched.** No blade. The moving is jiggling, forward and backward, in the parting and in the chaining. Units are freed, then tried one at a time and kept or let go. What is chained is a new copy of a held order, and that order differs from one spider to the next within one kind · bacteria's and a mammal's proteins, and a golden orb weaver's genes; abstracts, none read in full; by v467 thread. Other than the saying, at its size: at each quick parting that was pictured or followed, a protein was there holding the chain; without it the parting was measured in hundreds of years. Nothing read has followed a single parting in any spider, or watched one change in the order to be an improving.
+
+**The between, the list of meetings: six are called so far. The sixth:**
+- **Her food nearing, before any touch** · v463 science spider. The one watching: one live insect, flying, nearing a web of her own kind, with her thread's moving and the insect's route both followed, before a touch. In each report read, either the body was dead and falling, or the route alone was followed, or the thread alone.
+
+**The between, one added.** **Her eight read as a small score.** Two lines of four places have four forms, alike or unlike along and alike or unlike across, and in the method's code each of the four keeps itself as it runs · by v466 swarm, run in the code, and of no spider.

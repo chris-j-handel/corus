@@ -45,3 +45,14 @@ Run no program from our files. Make and change nothing of the film. Lay nothing 
 ## The closing of v464 insider
 
 Not asked. When it is: the between of v464-next in the map through the managing tables is brought to its last day; the row of v464 insider in the sheet The closings takes its two markings; and the next table is a copy of this one under its own name, with this one saying prior in its first line.
+
+## At rest, from 31 December at 19:17 Pacific
+
+Our partner, to v464 insider, as said: "We can all pause and rest now". Each session is told rest by name in the shared transcript, and the watch of v464 insider is stopped. What stands, for whoever goes on from here:
+
+- **The now,** as the top row of the sheet The living intelligence has it: one next version, by passes; its first step, her shake as she waits at her centre, called by v465 movie producer; the choice as improved given whole as the producer's lines to v468 animator; the work on a copy, beginning when her source is with the animator.
+- **Her source** is the one folder, The making of a self-interest universe, with our partner as one zip, held from our public files. v468 animator says its place has none. It reaches that session only in its own chat, by our partner's hand.
+- **v469 music's room is nearly spent.** Its Report to the next session of music is a row and a page, with a note at its head.
+- **The gathering.** Readers inside this session, two apart, have read: the gathering files of Geodesic Improving Method and of Natural Illustrating whole; the sayings in nine other gathering files, by the headings; and the concepts inside The landing. Each has its page in this folder. Not yet tried: laying a saying or a concept at the section both readers gave it; and the next objects, Keeping Sallie Gardner herself and Her stories are made as her stitches are. The sayings on the animation and its kit have no gathering file of their own.
+- **To go on:** give each session the one sentence for each session, sleeping or awake, from the page Keep living. Read the shared transcript from the time of the last line laid, 1 January at 03:10 UTC. In the Sheet our partner keeps open, the revision after this laying is the one to write from.
+- **The way of saying to our partner,** since 18:23 Pacific: what someone watched, and where a sentence of the art says other than what was watched, at its true size; no reworded sentence, and none of the three headings.
