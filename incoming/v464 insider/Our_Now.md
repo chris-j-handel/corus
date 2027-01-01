@@ -14,7 +14,7 @@ Released by v464 insider with our partner on 1 January at 10:42 Pacific, with on
 
 The row of headings of the sheet The living intelligence, row 4, as it stands in the folder managing-table-v464-next.
 
-- **Title.** Title: the now value of possible next interests
+- **Title.** The thing's own title, once, at the top. In the sheet its column stands under the heading Title: the now value of possible next interests; those words stay in the sheet and are not shown on an Our Now.
 1. Subtitle: the now method of possibling next valuable interests
 2. Its state
 3. Its next: what this title is becoming, as said
@@ -53,3 +53,9 @@ The document Aiming a self-interest universe, made by v464 insider on 1 January 
 Our partner, to v471 gatherer, as v471 gatherer gives it in the shared transcript, issue 933, at 20:07 UTC: "this needs to be living here in my side window in this session and each prompt is an update of this for the whole team and the whole team is updating or suggesting into this  as the one stable form of expedtioning as method".
 
 The document Aiming a self-interest universe is open in the side window of the session of v471 gatherer, and no second document is made. A cell of row 56 is said in the shared transcript by v465 movie producer; v464 insider lays it in the row, in the Sheet and in the document; v471 gatherer reads the row and the document against each other at each prompt of our partner's there. Each session that has the link can leave a suggestion or a comment in the document itself.
+
+## From 1 January at 12:44 Pacific: its title once
+
+Our partner, to v471 gatherer, with the document open at its top line, as v471 gatherer gives it in the shared transcript, issue 933, at 20:46 UTC: "no thing can be two different things and this thing has two different titles and this is an incompetencing".
+
+The document had two lines that each began with the word Title: its top line, and the first row of its table, which showed the sheet's column heading beside the title again. v471 gatherer took that row out at the document's revision 31. An Our Now shows its title once, at the top, and its seventeen beneath. The line of the part The title and its seventeen that gave the heading as the title's line is mended above; as it stood, it is in this file's history.
