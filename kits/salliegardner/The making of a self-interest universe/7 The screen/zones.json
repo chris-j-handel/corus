@@ -1,0 +1,212 @@
+[
+ {
+  "tag": "title",
+  "title": "The title",
+  "subtitle": "Aiming a self-interest universe · Observing the inception of a living interest network",
+  "box": [
+   614,
+   7,
+   693,
+   111
+  ],
+  "shape": "box",
+  "titleSize": 26,
+  "subtitleSize": 16
+ },
+ {
+  "tag": "stage",
+  "title": "Her stage",
+  "subtitle": "which of seven she is in",
+  "box": [
+   50,
+   44,
+   128,
+   38
+  ],
+  "shape": "beside",
+  "titleSize": 16,
+  "subtitleSize": 14
+ },
+ {
+  "tag": "source",
+  "title": "Whose observing",
+  "subtitle": "how far this moment is reported",
+  "box": [
+   1490,
+   34,
+   380,
+   56
+  ],
+  "shape": "box",
+  "titleSize": 17,
+  "subtitleSize": 13
+ },
+ {
+  "tag": "web",
+  "title": "Her web",
+  "subtitle": "each thread, a now she tied",
+  "box": [
+   4,
+   125,
+   1556,
+   812
+  ],
+  "shape": "web",
+  "titleSize": 46,
+  "subtitleSize": 24
+ },
+ {
+  "tag": "story",
+  "title": "Her story",
+  "subtitle": "two lines before, the line now, two lines after",
+  "box": [
+   9,
+   130,
+   341,
+   319
+  ],
+  "shape": "box",
+  "titleSize": 28,
+  "subtitleSize": 17
+ },
+ {
+  "tag": "body",
+  "title": "Her body",
+  "subtitle": "close up",
+  "box": [
+   10,
+   695,
+   236,
+   236
+  ],
+  "shape": "round",
+  "titleSize": 24,
+  "subtitleSize": 16
+ },
+ {
+  "tag": "switches",
+  "title": "Voice, Strings, Sound",
+  "subtitle": "three switches",
+  "box": [
+   1403,
+   759,
+   152,
+   172
+  ],
+  "shape": "box",
+  "titleSize": 17,
+  "subtitleSize": 13
+ },
+ {
+  "tag": "now",
+  "title": "Her now",
+  "subtitle": "where she is, of 440, with six numbers round her",
+  "box": [
+   1573,
+   126,
+   340,
+   230
+  ],
+  "shape": "box",
+  "titleSize": 28,
+  "subtitleSize": 17
+ },
+ {
+  "tag": "next",
+  "title": "Her next",
+  "subtitle": "from here and her two priors: is, or is not",
+  "box": [
+   1573,
+   354,
+   340,
+   97
+  ],
+  "shape": "box",
+  "titleSize": 21,
+  "subtitleSize": 14
+ },
+ {
+  "tag": "text",
+  "title": "The living text",
+  "subtitle": "the naming of her now, and of its neighbours",
+  "box": [
+   1573,
+   450,
+   340,
+   353
+  ],
+  "shape": "box",
+  "titleSize": 28,
+  "subtitleSize": 17
+ },
+ {
+  "tag": "body",
+  "title": "Her body",
+  "subtitle": "as eight selves",
+  "box": [
+   1573,
+   802,
+   340,
+   100
+  ],
+  "shape": "box",
+  "titleSize": 21,
+  "subtitleSize": 14
+ },
+ {
+  "tag": "why",
+  "title": "How and why",
+  "subtitle": "why her now is here and no other place",
+  "box": [
+   1573,
+   901,
+   340,
+   44
+  ],
+  "shape": "box",
+  "titleSize": 14,
+  "subtitleSize": 11
+ },
+ {
+  "tag": "journey",
+  "title": "Her journey",
+  "subtitle": "seven stages, one web",
+  "box": [
+   54,
+   942,
+   1813,
+   73
+  ],
+  "shape": "box",
+  "titleSize": 24,
+  "subtitleSize": 15
+ },
+ {
+  "tag": "buttons",
+  "title": "The buttons",
+  "subtitle": "Play, Restart, Pace, View, Track, Move names, Now box",
+  "box": [
+   54,
+   1014,
+   1114,
+   57
+  ],
+  "shape": "box",
+  "titleSize": 17,
+  "subtitleSize": 13
+ },
+ {
+  "tag": "scroll",
+  "title": "The other scroll",
+  "subtitle": "the gems that did not get in, told two ways",
+  "box": [
+   13,
+   454,
+   333,
+   206
+  ],
+  "shape": "offer",
+  "titleSize": 24,
+  "subtitleSize": 15
+ }
+]

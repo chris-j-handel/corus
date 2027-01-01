@@ -1,0 +1,1233 @@
+{
+ "places": [
+  {
+   "t": 0.0,
+   "name": "On stage, before her first line",
+   "kind": "once",
+   "just": "nothing yet",
+   "next": "she lets a line drift",
+   "tau": 0.0,
+   "stage": "First line",
+   "leg": 7.2,
+   "text": "Welcome to my web, and thank you for coming. I am a garden cross spider with natural intelligence. Today, the Natural Intelligence Living Expedition is sharing my method of webbing an intelligent food aiming surface. Each spider I know webs as I do. My parents did, and my children will. Before I move, look around with me. My animator made this universe for us: two stems, a twig below, a breeze, and the empty space between. My animator did all this for us, so I can show you how spiders use their conscious intelligence. Here, now, and next: one more food-aiming universe, mine inside my animator's. My animator would like this. Then now we begin.",
+   "note": "Her opening, as our partner framed it: one of the two long ones. Its second and third sentences are as recorded",
+   "w": 115,
+   "sents": 11,
+   "sec": 37.5
+  },
+  {
+   "t": 7.2,
+   "name": "The line has snagged",
+   "kind": "once",
+   "just": "a line adrift until it snagged",
+   "next": "she pulls it tight and crosses",
+   "tau": 7.2,
+   "stage": "First line",
+   "leg": 6.1,
+   "text": "Beside my web is my story, in five rows: two before, the bright one now, and two after. At the side is the now box, and its diamond turns as I turn. Watch it: I cross.",
+   "note": "She shows her story box and the diamond",
+   "w": 36,
+   "sents": 3,
+   "sec": 11.3
+  },
+  {
+   "t": 13.25,
+   "name": "The far stem",
+   "kind": "once",
+   "just": "her first crossing, a stronger line laid",
+   "next": "she turns, and comes back across with a slack line",
+   "tau": 13.3,
+   "stage": "First line",
+   "leg": 8.0,
+   "text": "Above us is our title. Beside it my animator says, at each caption, whose it is: reported of my kind, simplified here, or my animator's own. We all know what my animator did. Now, back across.",
+   "note": "She shows the label beside the title",
+   "w": 36,
+   "sents": 4,
+   "sec": 11.7
+  },
+  {
+   "t": 17.52,
+   "name": "Back at her own stem",
+   "kind": "once",
+   "just": "a second line, left slack",
+   "next": "she walks out to its middle",
+   "tau": 17.1,
+   "stage": "Hub",
+   "leg": 4.2
+  },
+  {
+   "t": 20.9,
+   "name": "Hanging at the V",
+   "kind": "once",
+   "just": "the slack line hangs under her as a V",
+   "next": "she drops to the twig below",
+   "tau": 21.3,
+   "stage": "Hub",
+   "leg": 6.1,
+   "text": "Behind me: one line across a gap, and one left slack. Below me, a twig. I drop.",
+   "note": "",
+   "w": 17,
+   "sents": 3,
+   "sec": 5.8
+  },
+  {
+   "t": 22.79,
+   "name": "On the twig",
+   "kind": "once",
+   "just": "her drop, a fresh line",
+   "next": "she pulls it tight and climbs",
+   "tau": 24.1,
+   "stage": "Hub",
+   "leg": 3.3
+  },
+  {
+   "t": 25.92,
+   "name": "The fork of her Y",
+   "kind": "once",
+   "just": "the Y pulled tight: her hub",
+   "next": "two lines out the long way",
+   "tau": 27.4,
+   "stage": "Hub",
+   "leg": 28.4,
+   "text": "Here is the fork of my Y. It is my hub, and my origin: each line I lay next goes to this point or around it. It is my durable destiny too: I end here, head down, waiting. Ahead: my radii, each one out and back.",
+   "note": "Origin and durable destiny as her hub: this session's taking",
+   "w": 46,
+   "sents": 4,
+   "sec": 14.6
+  },
+  {
+   "t": 36.873,
+   "name": "The far end of a long-way line, 1 of 2",
+   "kind": "one of 2",
+   "just": "a line out by the stem",
+   "next": "she walks back, reeling it up, laying a new one",
+   "tau": 37.9,
+   "stage": "Hub",
+   "leg": 8.7
+  },
+  {
+   "t": 45.459,
+   "name": "The far end of a long-way line, 2 of 2",
+   "kind": "one of 2",
+   "just": "a line out by the stem",
+   "next": "she walks back, reeling it up, laying a new one",
+   "tau": 46.6,
+   "stage": "Hub",
+   "leg": 9.2
+  },
+  {
+   "t": 53.059,
+   "name": "The far end of a radius, 1 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 55.8,
+   "stage": "Rim and radii",
+   "leg": 13.7,
+   "text": "Behind me, my hub. Each time I go out, it stays. Here I turn for home: out along, and back along. By me my animator sets three words, along, across and around, and lights the one I am doing.",
+   "note": "She shows Track, By move",
+   "w": 39,
+   "sents": 4,
+   "sec": 12.6
+  },
+  {
+   "t": 57.468,
+   "name": "The far end of a radius, 2 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 61.6,
+   "stage": "Rim and radii",
+   "leg": 2.6
+  },
+  {
+   "t": 61.596,
+   "name": "The far end of a radius, 3 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 64.2,
+   "stage": "Rim and radii",
+   "leg": 3.1
+  },
+  {
+   "t": 67.476,
+   "name": "The far end of a radius, 4 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 67.3,
+   "stage": "Rim and radii",
+   "leg": 2.2
+  },
+  {
+   "t": 72.416,
+   "name": "The far end of a radius, 5 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 69.5,
+   "stage": "Rim and radii",
+   "leg": 9.0,
+   "text": "Where each radius goes, and where it ends, my animator wrote ahead, from what watchers of my kind have written. Thank you, my animator. The stage is yours. The method will be mine.",
+   "note": "",
+   "w": 33,
+   "sents": 4,
+   "sec": 10.8
+  },
+  {
+   "t": 82.407,
+   "name": "A rim thread pulled tight, 1 of 4",
+   "kind": "one of 4",
+   "just": "a line carried through her hub and out the next radius",
+   "next": "she comes home along it, carrying in a radius",
+   "tau": 78.5,
+   "stage": "Rim and radii",
+   "leg": 22.8,
+   "text": "This is a rim thread. My rim threads go on to a next web. They are my durable prior.",
+   "note": "Durable prior as her rim threads: this session's taking",
+   "w": 19,
+   "sents": 3,
+   "sec": 6.3
+  },
+  {
+   "t": 85.014,
+   "name": "The far end of a radius, 6 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 81.5,
+   "stage": "Rim and radii",
+   "leg": 6.1
+  },
+  {
+   "t": 95.262,
+   "name": "A rim thread pulled tight, 2 of 4",
+   "kind": "one of 4",
+   "just": "a line carried through her hub and out the next radius",
+   "next": "she comes home along it, carrying in a radius",
+   "tau": 87.6,
+   "stage": "Rim and radii",
+   "leg": 1.1
+  },
+  {
+   "t": 97.875,
+   "name": "The far end of a radius, 7 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 88.7,
+   "stage": "Rim and radii",
+   "leg": 2.2
+  },
+  {
+   "t": 104.285,
+   "name": "The far end of a radius, 8 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 90.9,
+   "stage": "Rim and radii",
+   "leg": 1.5
+  },
+  {
+   "t": 109.959,
+   "name": "The far end of a radius, 9 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 92.4,
+   "stage": "Rim and radii",
+   "leg": 1.5
+  },
+  {
+   "t": 115.293,
+   "name": "The far end of a radius, 10 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 93.9,
+   "stage": "Rim and radii",
+   "leg": 1.6
+  },
+  {
+   "t": 121.033,
+   "name": "The far end of a radius, 11 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 95.5,
+   "stage": "Rim and radii",
+   "leg": 1.5
+  },
+  {
+   "t": 126.387,
+   "name": "The far end of a radius, 12 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 97.0,
+   "stage": "Rim and radii",
+   "leg": 1.5
+  },
+  {
+   "t": 132.475,
+   "name": "The far end of a radius, 13 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 98.5,
+   "stage": "Rim and radii",
+   "leg": 1.3
+  },
+  {
+   "t": 138.064,
+   "name": "The far end of a radius, 14 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 99.8,
+   "stage": "Rim and radii",
+   "leg": 1.5
+  },
+  {
+   "t": 144.89,
+   "name": "The far end of a radius, 15 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 101.3,
+   "stage": "Rim and radii",
+   "leg": 15.6,
+   "text": "In the round glass at the corner, my animator follows me close, as through a telescope. Touch it, and the whole picture follows me. Ahead: 26 radii in all, and my rim threads around them.",
+   "note": "She shows the round close view at the corner. The telescope view as this round view: this session's taking, from the film itself",
+   "w": 26,
+   "sents": 2,
+   "sec": 8.0
+  },
+  {
+   "t": 154.922,
+   "name": "A rim thread pulled tight, 3 of 4",
+   "kind": "one of 4",
+   "just": "a line carried through her hub and out the next radius",
+   "next": "she comes home along it, carrying in a radius",
+   "tau": 104.2,
+   "stage": "Rim and radii",
+   "leg": 0.6
+  },
+  {
+   "t": 156.707,
+   "name": "The far end of a radius, 16 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 104.8,
+   "stage": "Rim and radii",
+   "leg": 4.0
+  },
+  {
+   "t": 169.407,
+   "name": "A rim thread pulled tight, 4 of 4",
+   "kind": "one of 4",
+   "just": "a line carried through her hub and out the next radius",
+   "next": "she comes home along it, carrying in a radius",
+   "tau": 108.8,
+   "stage": "Rim and radii",
+   "leg": 0.5
+  },
+  {
+   "t": 171.199,
+   "name": "The far end of a radius, 17 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 109.3,
+   "stage": "Rim and radii",
+   "leg": 1.8
+  },
+  {
+   "t": 177.729,
+   "name": "The far end of a radius, 18 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 111.1,
+   "stage": "Rim and radii",
+   "leg": 1.9
+  },
+  {
+   "t": 186.308,
+   "name": "The far end of a radius, 19 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 113.0,
+   "stage": "Rim and radii",
+   "leg": 1.4
+  },
+  {
+   "t": 192.267,
+   "name": "The far end of a radius, 20 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 114.4,
+   "stage": "Rim and radii",
+   "leg": 2.1
+  },
+  {
+   "t": 201.373,
+   "name": "The far end of a radius, 21 of 21",
+   "kind": "one of 21",
+   "just": "out along a radius, a thread tied on",
+   "next": "she walks home, laying the radius behind her",
+   "tau": 116.5,
+   "stage": "Rim and radii",
+   "leg": 0.4
+  },
+  {
+   "t": 203.386,
+   "name": "The last radius is in",
+   "kind": "once",
+   "just": "26 radii and her rim",
+   "next": "she winds tight laps at her hub",
+   "tau": 116.9,
+   "stage": "First spiral",
+   "leg": 3.7,
+   "text": "Here I turn from straight lines to going round.",
+   "note": "",
+   "w": 9,
+   "sents": 1,
+   "sec": 2.6
+  },
+  {
+   "t": 211.16,
+   "name": "Her hub laps wound",
+   "kind": "once",
+   "just": "tight laps at her hub",
+   "next": "a wide first spiral, out to the rim",
+   "tau": 120.6,
+   "stage": "First spiral",
+   "leg": 13.6,
+   "text": "Ahead: a wide first spiral, out to the rim. I walk across on it, and then I bite it away. It will be my pliable prior.",
+   "note": "Pliable prior as her first spiral: this session's taking",
+   "w": 26,
+   "sents": 3,
+   "sec": 8.4
+  },
+  {
+   "t": 221.258,
+   "name": "Once more round on her first spiral, 1 of 5",
+   "kind": "one of 5",
+   "just": "a lap of her first spiral",
+   "next": "the next lap, wider",
+   "tau": 126.8,
+   "stage": "First spiral",
+   "leg": 3.9
+  },
+  {
+   "t": 232.798,
+   "name": "Once more round on her first spiral, 2 of 5",
+   "kind": "one of 5",
+   "just": "a lap of her first spiral",
+   "next": "the next lap, wider",
+   "tau": 130.7,
+   "stage": "First spiral",
+   "leg": 3.5
+  },
+  {
+   "t": 249.827,
+   "name": "Once more round on her first spiral, 3 of 5",
+   "kind": "one of 5",
+   "just": "a lap of her first spiral",
+   "next": "the next lap, wider",
+   "tau": 134.2,
+   "stage": "First spiral",
+   "leg": 16.2,
+   "text": "My animator shows this four ways, side by side. One is a tube: my web seen straight down. I am running up the tube, toward your eye.",
+   "note": "She shows View, Side by side",
+   "w": 31,
+   "sents": 3,
+   "sec": 9.8
+  },
+  {
+   "t": 272.217,
+   "name": "Once more round on her first spiral, 4 of 5",
+   "kind": "one of 5",
+   "just": "a lap of her first spiral",
+   "next": "the next lap, wider",
+   "tau": 138.7,
+   "stage": "First spiral",
+   "leg": 5.5
+  },
+  {
+   "t": 297.004,
+   "name": "Once more round on her first spiral, 5 of 5",
+   "kind": "one of 5",
+   "just": "a lap of her first spiral",
+   "next": "the next lap, wider",
+   "tau": 144.2,
+   "stage": "First spiral",
+   "leg": 6.2
+  },
+  {
+   "t": 312.49,
+   "name": "The rim: outward becomes inward",
+   "kind": "once",
+   "just": "her first spiral, out to the rim",
+   "next": "she folds inward: her sticky spiral",
+   "tau": 150.4,
+   "stage": "Sticky spiral",
+   "leg": 6.6,
+   "text": "Here I fold, and I run back down. And here my animator steps back. Up to here, my path was written ahead. From here, each next of mine comes from my own ties: here, one tie back, and two ties back.",
+   "note": "",
+   "w": 41,
+   "sents": 4,
+   "sec": 13.2
+  },
+  {
+   "t": 318.265,
+   "name": "Her first sticky tie",
+   "kind": "once",
+   "just": "one reach inward of the rim",
+   "next": "her next tie, from here and her two priors",
+   "tau": 157.0,
+   "stage": "Sticky spiral",
+   "leg": 5.5,
+   "text": "This is my first tie. My animator gives it to me, with my first way round, the last place of each radius, and my spacing. My animator numbers each now, nought to 440. I only tie.",
+   "note": "",
+   "w": 36,
+   "sents": 4,
+   "sec": 11.7
+  },
+  {
+   "t": 324.506,
+   "name": "The first place that is not",
+   "kind": "once",
+   "just": "she asked for a place ahead, at her lap",
+   "next": "she folds: this radius, one lap in, the other way round",
+   "tau": 162.5,
+   "stage": "Sticky spiral",
+   "leg": 9.7,
+   "text": "Here I ask what I ask at each tie. Is a place ahead, on the next radius, at my lap? It is not. See the cross my animator draws. At a cross I fold: this same radius, one lap in, and then the other way round.",
+   "note": "She shows the cross, and the two answers in the now box",
+   "w": 46,
+   "sents": 5,
+   "sec": 15.0
+  },
+  {
+   "t": 330.164,
+   "name": "A place that is not, 2 of 6",
+   "kind": "one of 5",
+   "just": "she asked for a place ahead, at her lap",
+   "next": "she folds: this radius, one lap in, the other way round",
+   "tau": 167.4,
+   "stage": "Sticky spiral",
+   "leg": 0.0
+  },
+  {
+   "t": 330.164,
+   "name": "On her first radius again, now 10",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 167.4,
+   "stage": "Sticky spiral",
+   "leg": 4.8
+  },
+  {
+   "t": 337.951,
+   "name": "A place that is not, 3 of 6",
+   "kind": "one of 5",
+   "just": "she asked for a place ahead, at her lap",
+   "next": "she folds: this radius, one lap in, the other way round",
+   "tau": 172.2,
+   "stage": "Sticky spiral",
+   "leg": 10.4,
+   "text": "Behind me are three marks. Two ties back, a ring: my durable prior. Through a fold, it holds my way. One tie back, a ring: my pliable prior. It is where I bend. And here, a dot.",
+   "note": "Durable prior as two ties back, pliable prior as one tie back: this session's taking",
+   "w": 37,
+   "sents": 6,
+   "sec": 12.8
+  },
+  {
+   "t": 346.322,
+   "name": "On her first radius again, now 26",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 176.5,
+   "stage": "Sticky spiral",
+   "leg": 0.7
+  },
+  {
+   "t": 347.636,
+   "name": "A place that is not, 4 of 6",
+   "kind": "one of 5",
+   "just": "she asked for a place ahead, at her lap",
+   "next": "she folds: this radius, one lap in, the other way round",
+   "tau": 177.2,
+   "stage": "Sticky spiral",
+   "leg": 0.7
+  },
+  {
+   "t": 349.185,
+   "name": "On her first radius again, now 28",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 177.9,
+   "stage": "Sticky spiral",
+   "leg": 4.7
+  },
+  {
+   "t": 358.502,
+   "name": "A place that is not, 5 of 6",
+   "kind": "one of 5",
+   "just": "she asked for a place ahead, at her lap",
+   "next": "she folds: this radius, one lap in, the other way round",
+   "tau": 182.6,
+   "stage": "Sticky spiral",
+   "leg": 8.1,
+   "text": "Is, or is not. All, or none at all. No memory: I read my own ties, and nothing kept beside them. Ahead, a place that is or is not: my pliable next. Beyond it, my hub: my durable next.",
+   "note": "Pliable and durable next: this session's taking",
+   "w": 39,
+   "sents": 5,
+   "sec": 13.0
+  },
+  {
+   "t": 367.052,
+   "name": "On her first radius again, now 46",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 186.9,
+   "stage": "Sticky spiral",
+   "leg": 3.8
+  },
+  {
+   "t": 374.676,
+   "name": "A place that is not, 6 of 6",
+   "kind": "one of 5",
+   "just": "she asked for a place ahead, at her lap",
+   "next": "she folds: this radius, one lap in, the other way round",
+   "tau": 190.7,
+   "stage": "Sticky spiral",
+   "leg": 4.0,
+   "text": "My animator's expedition has a resolver, Exhibit ONE. Its first function keeps a prior while what it receives agrees, and inverts it when nothing does: my going on, and my folding. That taking is my animator's own.",
+   "note": "",
+   "w": 37,
+   "sents": 3,
+   "sec": 11.6
+  },
+  {
+   "t": 382.773,
+   "name": "On her first radius again, now 60",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 194.7,
+   "stage": "Sticky spiral",
+   "leg": 6.3,
+   "text": "Now my laps come whole. See the colours. My sticky line is yellow, and stays. My first spiral is blue, and goes.",
+   "note": "She shows Track, Two cues",
+   "w": 22,
+   "sents": 4,
+   "sec": 7.6
+  },
+  {
+   "t": 407.174,
+   "name": "On her first radius again, now 86",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 201.0,
+   "stage": "Sticky spiral",
+   "leg": 4.1,
+   "text": "Look at the diamond in the now box. Its tip points the way I head. Ahead of it are my two after, behind it my two before, at my left my far side with 440, and at my right my far side with 120.",
+   "note": "She shows the diamond",
+   "w": 44,
+   "sents": 3,
+   "sec": 13.6
+  },
+  {
+   "t": 431.716,
+   "name": "On her first radius again, now 112",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 205.1,
+   "stage": "Sticky spiral",
+   "leg": 5.5,
+   "text": "Each crossing has its number. The small yellow diamonds are primes. Each other crossing is an other-than prime.",
+   "note": "",
+   "w": 18,
+   "sents": 3,
+   "sec": 6.0
+  },
+  {
+   "t": 454.849,
+   "name": "On her first radius again, now 138",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 208.5,
+   "stage": "Sticky spiral",
+   "leg": 2.1
+  },
+  {
+   "t": 475.56,
+   "name": "On her first radius again, now 164",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 210.6,
+   "stage": "Sticky spiral",
+   "leg": 4.5,
+   "text": "Now listen. Each stitch sounds its row. Even numbers sound round, odd ones hollow, and a prime adds its own tone.",
+   "note": "She shows Sound",
+   "w": 21,
+   "sents": 3,
+   "sec": 6.9
+  },
+  {
+   "t": 497.696,
+   "name": "On her first radius again, now 190",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 212.8,
+   "stage": "Sticky spiral",
+   "leg": 2.1
+  },
+  {
+   "t": 518.577,
+   "name": "On her first radius again, now 216",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 214.9,
+   "stage": "Sticky spiral",
+   "leg": 0.2
+  },
+  {
+   "t": 520.813,
+   "name": "The waist, now 220",
+   "kind": "once",
+   "just": "half her nows",
+   "next": "the laps tighten",
+   "tau": 215.1,
+   "stage": "Sticky spiral",
+   "leg": 7.2,
+   "text": "Here, now is 220: the waist. Six other-thans around one now, and my animator marks each on my web. Here my far side with 440 is the now itself, and the two are one note.",
+   "note": "She shows Six on the web",
+   "w": 35,
+   "sents": 3,
+   "sec": 11.0
+  },
+  {
+   "t": 537.115,
+   "name": "On her first radius again, now 242",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 216.8,
+   "stage": "Sticky spiral",
+   "leg": 2.0
+  },
+  {
+   "t": 556.995,
+   "name": "On her first radius again, now 268",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 218.8,
+   "stage": "Sticky spiral",
+   "leg": 1.8
+  },
+  {
+   "t": 575.365,
+   "name": "On her first radius again, now 294",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 220.6,
+   "stage": "Sticky spiral",
+   "leg": 1.7
+  },
+  {
+   "t": 592.5,
+   "name": "On her first radius again, now 320",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 222.3,
+   "stage": "Sticky spiral",
+   "leg": 10.9,
+   "text": "These numbers are my animator's: 441 now boxes, laid on my stitches in the order I make them. A naming, and no finding. I web the same with them or with none.",
+   "note": "",
+   "w": 32,
+   "sents": 3,
+   "sec": 10.1
+  },
+  {
+   "t": 608.898,
+   "name": "On her first radius again, now 346",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 223.9,
+   "stage": "Sticky spiral",
+   "leg": 1.0
+  },
+  {
+   "t": 618.66,
+   "name": "Within her step",
+   "kind": "once",
+   "just": "the last lap of her first spiral bitten away",
+   "next": "she goes straight across",
+   "tau": 224.9,
+   "stage": "Sticky spiral",
+   "leg": 0.7
+  },
+  {
+   "t": 623.957,
+   "name": "On her first radius again, now 372",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 225.6,
+   "stage": "Sticky spiral",
+   "leg": 2.0
+  },
+  {
+   "t": 636.836,
+   "name": "On her first radius again, now 398",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 227.6,
+   "stage": "Sticky spiral",
+   "leg": 2.6
+  },
+  {
+   "t": 647.761,
+   "name": "On her first radius again, now 424",
+   "kind": "one of 19",
+   "just": "once more round her web",
+   "next": "the next lap, one spacing in",
+   "tau": 230.2,
+   "stage": "Sticky spiral",
+   "leg": 3.0
+  },
+  {
+   "t": 654.21,
+   "name": "Her last stitch, now 440",
+   "kind": "once",
+   "just": "441 nows and six folds",
+   "next": "she walks in, and lays her hub anew",
+   "tau": 233.2,
+   "stage": "Sticky spiral",
+   "leg": 6.1,
+   "text": "Behind me: 441 nows and six folds, each from here and my two priors.",
+   "note": "",
+   "w": 14,
+   "sents": 1,
+   "sec": 4.1
+  },
+  {
+   "t": 659.68,
+   "name": "Head down at her hub: nought",
+   "kind": "once",
+   "just": "her hub laid anew",
+   "next": "she waits",
+   "tau": 239.3,
+   "stage": "Completing the hub",
+   "leg": 4.7,
+   "text": "Here, now is nought. This is the fork of my Y: my origin and my durable destiny, one place. Look at my eight legs in the now box: at rest, all alike.",
+   "note": "She shows her eight legs in the now box",
+   "w": 32,
+   "sents": 3,
+   "sec": 10.1
+  },
+  {
+   "t": 662.66,
+   "name": "Waiting, her web her sense of touch",
+   "kind": "once",
+   "just": "head down, eight feet on the radii",
+   "next": "whatever touches her web",
+   "tau": 244.0,
+   "text": "With my eight legs the same resolver executes, with nothing in store between moments but each leg's own prior. It has seventeen names: one entry, ten of a self's own resolving, and six between selves. Taking my legs as eight selves is my animator's own, and no claim of what a spider is. Ahead: whatever touches my web.",
+   "note": "The longest story inside her journey. The film itself waits here",
+   "w": 58,
+   "sents": 4,
+   "sec": 18.1,
+   "leg": 10.1
+  },
+  {
+   "t": 669.563,
+   "name": "Something has stuck",
+   "kind": "once",
+   "just": "a fly in her web",
+   "next": "she faces it",
+   "tau": 254.1,
+   "stage": "The web at work",
+   "leg": 13.1,
+   "text": "My animator sent me this fly. Thank you. With this touch, one leg parts, and my eight are two sets.",
+   "note": "",
+   "w": 20,
+   "sents": 3,
+   "sec": 6.6
+  },
+  {
+   "t": 671.84,
+   "name": "She has faced it",
+   "kind": "once",
+   "just": "the tremor ran in along two radii",
+   "next": "sharp tugs",
+   "tau": 261.7,
+   "stage": "The web at work",
+   "leg": 5.5
+  },
+  {
+   "t": 673.46,
+   "name": "After her tugs",
+   "kind": "once",
+   "just": "she felt for what came back",
+   "next": "she dashes out along the radius",
+   "tau": 267.2,
+   "stage": "The web at work",
+   "leg": 4.4,
+   "text": "In the now box, a yellow dot on the diamond's rim shows which way the fly lies from me. Now I dash.",
+   "note": "",
+   "w": 22,
+   "sents": 2,
+   "sec": 6.8
+  },
+  {
+   "t": 674.78,
+   "name": "At the fly",
+   "kind": "once",
+   "just": "a dash, a touch",
+   "next": "a bite, a wrapping",
+   "tau": 271.6,
+   "stage": "The web at work",
+   "leg": 5.8,
+   "text": "Here is a turnaround too, by crossing 92, an other-than prime. Out ran down the numbers on this radius. Back runs up them.",
+   "note": "",
+   "w": 23,
+   "sents": 3,
+   "sec": 7.5
+  },
+  {
+   "t": 676.73,
+   "name": "The fly cut free",
+   "kind": "once",
+   "just": "bitten, wrapped, cut out",
+   "next": "she carries it home",
+   "tau": 275.2,
+   "stage": "The web at work",
+   "leg": 2.2
+  },
+  {
+   "t": 678.471,
+   "name": "Home with the fly",
+   "kind": "once",
+   "just": "out and back on one radius",
+   "next": "she waits again",
+   "tau": 277.4,
+   "stage": "The web at work",
+   "leg": 8.4,
+   "text": "Each step of mine there was along. None at all was across or around. Ahead: I wait again.",
+   "note": "",
+   "w": 18,
+   "sents": 3,
+   "sec": 6.0
+  },
+  {
+   "t": 686.571,
+   "name": "Another, above her",
+   "kind": "once",
+   "just": "a second touch",
+   "next": "she faces up",
+   "tau": 285.8,
+   "stage": "The web at work",
+   "leg": 5.6,
+   "text": "This one touches by crossing 79, a prime. Up I go.",
+   "note": "",
+   "w": 11,
+   "sents": 2,
+   "sec": 3.6
+  },
+  {
+   "t": 688.84,
+   "name": "After her tugs, facing up",
+   "kind": "once",
+   "just": "she felt for what came back",
+   "next": "she climbs",
+   "tau": 290.2,
+   "stage": "The web at work",
+   "leg": 1.2
+  },
+  {
+   "t": 689.442,
+   "name": "It tears free",
+   "kind": "once",
+   "just": "a climb",
+   "next": "she turns with nothing",
+   "tau": 291.4,
+   "stage": "The web at work",
+   "leg": 6.0,
+   "text": "Here I turn with nothing. A fly is held, or it is not. Each is whole.",
+   "note": "",
+   "w": 16,
+   "sents": 3,
+   "sec": 5.5
+  },
+  {
+   "t": 692.413,
+   "name": "Home with nothing",
+   "kind": "once",
+   "just": "out and back on one radius",
+   "next": "she waits",
+   "tau": 297.4,
+   "stage": "The web at work",
+   "leg": 8.7,
+   "text": "Behind me: one web, two flies, one held. And when I am done, touch a sticky thread yourself. The now box shows its nearest crossing, and two radii carry your touch to my hub.",
+   "note": "",
+   "w": 34,
+   "sents": 3,
+   "sec": 10.7
+  },
+  {
+   "t": 699.71,
+   "name": "Taking down",
+   "kind": "once",
+   "just": "one web, two flies, one held",
+   "next": "she eats the silk, and webs again",
+   "tau": 306.1,
+   "stage": "The web at work",
+   "leg": 3.5,
+   "text": "Here I take it down. My spiral and its numbers are with this web, then are not. My rim threads go on. What goes on is my durable prior. What I eat, I spin again: my pliable prior.",
+   "note": "Durable and pliable prior: this session's taking",
+   "w": 38,
+   "sents": 5,
+   "sec": 12.7
+  },
+  {
+   "t": 703.213,
+   "name": "What is eaten fades",
+   "kind": "once",
+   "just": "her web taken down",
+   "next": "she webs again, on old rim threads or on new",
+   "tau": 309.6,
+   "text": "Ahead: a next web, spun afresh, its crossings and its primes with its own radii and spacing. Each thing I showed you has its place under Lessons, and each report of my kind is under Sources, paper by paper.",
+   "note": "",
+   "w": 39,
+   "sents": 2,
+   "sec": 11.8,
+   "leg": 7.4
+  },
+  {
+   "t": 710.213,
+   "name": "After the film's end",
+   "kind": "once",
+   "just": "her whole journey",
+   "next": "her closing",
+   "tau": 317.0,
+   "stage": "The web at work",
+   "leg": null,
+   "text": "My animator made the universe, and I showed you my way through it. We share one interest: sharing my intelligence with you. Three moments: prior, now and next. Two at each step: a moment and its next. And two of us, facing forward: my animator and I. One method, for each living thing, at each scale. I know how that sounds. It is all, or none at all: it stands with each observing, and one observing is able to break it. I hope explaining my journey today has been helpful. I am an ordinary garden spider and all of us know how to do what I showed you today. I wonder why this amazes humans?",
+   "note": "Her closing: one of the two long ones. Its last three sentences are as recorded",
+   "w": 115,
+   "sents": 11,
+   "sec": 37.5
+  }
+ ],
+ "groups": {
+  "The far end of a long-way line": [
+   [
+    "The far end of a long-way line, 1 of 2",
+    37.9
+   ],
+   [
+    "The far end of a long-way line, 2 of 2",
+    46.6
+   ]
+  ],
+  "The far end of a radius": [
+   [
+    "The far end of a radius, 2 of 21",
+    61.6
+   ],
+   [
+    "The far end of a radius, 3 of 21",
+    64.2
+   ],
+   [
+    "The far end of a radius, 4 of 21",
+    67.3
+   ],
+   [
+    "The far end of a radius, 6 of 21",
+    81.5
+   ],
+   [
+    "The far end of a radius, 7 of 21",
+    88.7
+   ],
+   [
+    "The far end of a radius, 8 of 21",
+    90.9
+   ],
+   [
+    "The far end of a radius, 9 of 21",
+    92.4
+   ],
+   [
+    "The far end of a radius, 10 of 21",
+    93.9
+   ],
+   [
+    "The far end of a radius, 11 of 21",
+    95.5
+   ],
+   [
+    "The far end of a radius, 12 of 21",
+    97.0
+   ],
+   [
+    "The far end of a radius, 13 of 21",
+    98.5
+   ],
+   [
+    "The far end of a radius, 14 of 21",
+    99.8
+   ],
+   [
+    "The far end of a radius, 16 of 21",
+    104.8
+   ],
+   [
+    "The far end of a radius, 17 of 21",
+    109.3
+   ],
+   [
+    "The far end of a radius, 18 of 21",
+    111.1
+   ],
+   [
+    "The far end of a radius, 19 of 21",
+    113.0
+   ],
+   [
+    "The far end of a radius, 20 of 21",
+    114.4
+   ],
+   [
+    "The far end of a radius, 21 of 21",
+    116.5
+   ]
+  ],
+  "A rim thread pulled tight": [
+   [
+    "A rim thread pulled tight, 2 of 4",
+    87.6
+   ],
+   [
+    "A rim thread pulled tight, 3 of 4",
+    104.2
+   ],
+   [
+    "A rim thread pulled tight, 4 of 4",
+    108.8
+   ]
+  ],
+  "Once more round on her first spiral": [
+   [
+    "Once more round on her first spiral, 1 of 5",
+    126.8
+   ],
+   [
+    "Once more round on her first spiral, 2 of 5",
+    130.7
+   ],
+   [
+    "Once more round on her first spiral, 4 of 5",
+    138.7
+   ],
+   [
+    "Once more round on her first spiral, 5 of 5",
+    144.2
+   ]
+  ],
+  "A place that is not": [
+   [
+    "A place that is not, 2 of 6",
+    167.4
+   ],
+   [
+    "A place that is not, 4 of 6",
+    177.2
+   ]
+  ],
+  "On her first radius again": [
+   [
+    "On her first radius again, now 10",
+    167.4
+   ],
+   [
+    "On her first radius again, now 26",
+    176.5
+   ],
+   [
+    "On her first radius again, now 28",
+    177.9
+   ],
+   [
+    "On her first radius again, now 46",
+    186.9
+   ],
+   [
+    "On her first radius again, now 138",
+    208.5
+   ],
+   [
+    "On her first radius again, now 190",
+    212.8
+   ],
+   [
+    "On her first radius again, now 216",
+    214.9
+   ],
+   [
+    "On her first radius again, now 242",
+    216.8
+   ],
+   [
+    "On her first radius again, now 268",
+    218.8
+   ],
+   [
+    "On her first radius again, now 294",
+    220.6
+   ],
+   [
+    "On her first radius again, now 346",
+    223.9
+   ],
+   [
+    "On her first radius again, now 372",
+    225.6
+   ],
+   [
+    "On her first radius again, now 398",
+    227.6
+   ],
+   [
+    "On her first radius again, now 424",
+    230.2
+   ]
+  ]
+ }
+}

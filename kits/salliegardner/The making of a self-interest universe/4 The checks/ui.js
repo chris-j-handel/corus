@@ -1,0 +1,37 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');
+(async()=>{
+  const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+  const pg=await b.newPage({viewport:{width:900,height:900}});
+  const errs=[];pg.on('pageerror',e=>errs.push('PAGEERROR '+e.stack));pg.on('console',m=>{if(m.type()==='error'&&!/fonts|ERR_/.test(m.text()))errs.push(m.text())});
+  await pg.route(/fonts\.(googleapis|gstatic)\.com/,r=>r.abort());
+  await pg.goto((process.env.ORB_URL||'http://127.0.0.1:8765/index.html'),{waitUntil:'domcontentloaded'});
+  const out={};
+  await pg.waitForTimeout(1500);
+  out.afterPlay=await pg.evaluate(()=>[+__web.st.t.toFixed(2),__web.st.playing,document.getElementById('play').textContent,document.getElementById('stat').textContent]);
+  const bar=await pg.locator('#bar').boundingBox();
+  await pg.mouse.click(bar.x+bar.width*0.5,bar.y+bar.height/2);
+  await pg.waitForTimeout(100);
+  out.afterSeek=await pg.evaluate(()=>[+__web.st.t.toFixed(1),document.getElementById('stgn').textContent,document.getElementById('head').style.left]);
+  await pg.selectOption('#spd','8');await pg.waitForTimeout(500);
+  out.speed8=await pg.evaluate(()=>[+__web.st.t.toFixed(1),document.getElementById('stat').textContent]);
+  await pg.click('#play');await pg.waitForTimeout(150);
+  const t1=await pg.evaluate(()=>__web.st.t);await pg.waitForTimeout(300);
+  out.paused=await pg.evaluate(t1=>[__web.st.t===t1,document.getElementById('play').textContent],t1);
+  const cvb=await pg.locator('#cv').boundingBox();
+  await pg.mouse.click(cvb.x+60,cvb.y+cvb.height-60);await pg.waitForTimeout(100);
+  out.viewAfterInsetClick=await pg.evaluate(()=>[__web.st.view,document.getElementById('view').value]);
+  await pg.selectOption('#trk','stage');await pg.keyboard.press('Tab');
+  await pg.evaluate(()=>document.activeElement.blur());
+  await pg.keyboard.press(' ');await pg.waitForTimeout(200);
+  out.space=await pg.evaluate(()=>[__web.st.playing,__web.st.track]);
+  await pg.focus('#bar');await pg.keyboard.press('ArrowRight');
+  // run to the end fast
+  await pg.selectOption('#spd','16');
+  await pg.evaluate(()=>{__web.seek(__web.sim.T-6)});await pg.waitForTimeout(1200);
+  out.end=await pg.evaluate(()=>[+(__web.sim.T-__web.st.t).toFixed(2),__web.st.playing,document.getElementById('play').textContent]);
+  await pg.click('#play');await pg.waitForTimeout(300);
+  out.replay=await pg.evaluate(()=>[__web.st.t<20,__web.st.playing]);
+  out.scrollW=await pg.evaluate(()=>[document.documentElement.scrollWidth,innerWidth,document.documentElement.scrollHeight,innerHeight]);
+  console.log(JSON.stringify(out,null,1),errs.join('\n'));
+  await b.close();
+})();

@@ -1,0 +1,98 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-30T16:32:00Z"
+  },
+  "title": "The screen, zone by zone",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1944,
+      "title": "1 · The screen as it is"
+    },
+    "Zones.dc.html": {
+      "x": 2000,
+      "y": 0,
+      "w": 1920,
+      "h": 1500,
+      "title": "2 · Each zone, speaking for itself"
+    },
+    "Free.dc.html": {
+      "x": 0,
+      "y": 2064,
+      "w": 1920,
+      "h": 1080,
+      "title": "3 · A free arrangement"
+    },
+    "Lead.dc.html": {
+      "x": 2000,
+      "y": 2064,
+      "w": 1920,
+      "h": 1080,
+      "title": "4 · One living: who leads"
+    },
+    "Empty.dc.html": {
+      "x": 0,
+      "y": 3264,
+      "w": 1920,
+      "h": 1080,
+      "title": "5 · The screen, empty"
+    },
+    "EmptyOffer.dc.html": {
+      "x": 2000,
+      "y": 3264,
+      "w": 1920,
+      "h": 1080,
+      "title": "6 · The screen, empty, with the other scroll offered"
+    },
+    "Pen.dc.html": {
+      "x": 0,
+      "y": 4464,
+      "w": 2360,
+      "h": 1080,
+      "title": "7 · The pen and the zones"
+    },
+    "Play.dc.html": {
+      "x": 0,
+      "y": 5664,
+      "w": 1920,
+      "h": 2480,
+      "title": "8 · The screen as one whole: in above, wished below"
+    },
+    "Score.dc.html": {
+      "x": 2000,
+      "y": 5664,
+      "w": 1920,
+      "h": 1240,
+      "title": "9 · The competing today, zone by zone"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Zones.dc.html",
+    "Free.dc.html",
+    "Lead.dc.html",
+    "Empty.dc.html",
+    "EmptyOffer.dc.html",
+    "Pen.dc.html",
+    "Play.dc.html",
+    "Score.dc.html"
+  ],
+  "notes": {
+    "head": {
+      "x": 0,
+      "y": -300,
+      "text": "The film's screen, zone by zone: free ideas for the producer",
+      "kind": "title1",
+      "maxW": 3920
+    }
+  },
+  "designSystems": []
+}

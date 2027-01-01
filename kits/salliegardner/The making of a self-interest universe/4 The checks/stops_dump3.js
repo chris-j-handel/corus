@@ -1,0 +1,10 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});const p=await b.newPage({viewport:{width:1280,height:860}});
+  await p.route(/fonts\.(googleapis|gstatic)\.com/,r=>r.abort());await p.goto(process.env.ORB_URL,{waitUntil:'domcontentloaded'});
+  await p.waitForFunction(()=>window.__web&&window.__web.sim&&window.__web.pri,{timeout:20000});
+  const stops=[["On stage",0],["The fork of her Y",25.92],["The far end of her first radius",53.06],["The last radius is in",203.386],["The rim: outward becomes inward",312.49],["The first place that is not",324.62],["The waist, now 220",520.803],["Head down at her hub, now nought",662.66],["At the first fly",674.776],["The second fly tears free",689.442],["Taking down",699.71],["The film's end",710.213]];
+  const out=await p.evaluate(stops=>{const W=__web,S=W.sim;const f=x=>+x.toFixed(2);
+    return stops.map(([name,t])=>{const cap=S.capAt?S.capAt(t):null;const st=S.stageAt(t);const nw=S.nowAt(t);const tu=W.vox&&W.vox.tu?W.vox.tu:null;
+      return{name,t:f(t),tau:f(S.tau(t)),stage:st&&st.name,cap:cap&&(cap.s||cap),now:nw&&nw.n}})},stops);
+  fs.writeFileSync('/home/claude/orbweb_test/stops_places.json',JSON.stringify(out));
+  for(const o of out)console.log(JSON.stringify(o).slice(0,330));await b.close()})();

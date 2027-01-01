@@ -1,0 +1,3 @@
+const { chromium } = require('/opt/npm-tools/node_modules/playwright');
+(async () => { const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] }); const p = await b.newPage(); p.on('pageerror', e => console.log('PAGE ERROR:', String(e.stack || e).slice(0, 600))); p.on('console', m => m.type() === 'error' && console.log('console:', m.text().slice(0, 200)));
+  await p.goto(process.argv[2] || 'http://127.0.0.1:8765/index.html', { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(2500); console.log('web:', await p.evaluate(() => typeof window.__web)); await b.close() })();

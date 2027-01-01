@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Her ditty</title>
+<meta name="claude:search" content="A playable music page: a garden spider dances at the hub of her web to a short tune made from the numbers 1 to 17. Press Play to hear it and see each tie and its primes light up, or let two ghost spiders join her as a trio. Below, a scale of octaves from the numbers 1 to 31, and a rhythm of the players 2, 3 and 5 over thirty steps, each playable. Dark web, yellow primes, violet sound.">
+<style>
+@font-face{font-family:Sp;src:url(data:font/woff2;base64,@@R@@)}
+@font-face{font-family:Sp;font-weight:600;src:url(data:font/woff2;base64,@@B@@)}
+@font-face{font-family:Sp;font-style:italic;src:url(data:font/woff2;base64,@@I@@)}
+:root{--bg:#0c1411;--ink:#e9efe9;--dim:#9db0a7;--gold:#ffd257;--vio:#c3a0ff;--line:#2b3b34}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:17px/1.5 Sp,Georgia,serif;overflow-x:clip}
+section,header{max-width:1160px;margin:0 auto;padding:28px 18px}
+h1{font-size:clamp(34px,6vw,50px);line-height:1.05;margin:0 0 14px;font-weight:600}
+h2{font-size:clamp(27px,4vw,36px);line-height:1.1;margin:0 0 8px;font-weight:600}
+p{margin:0 0 12px;max-width:66ch}
+button{font:600 18px Sp,Georgia,serif;min-height:46px;padding:8px 20px;border-radius:24px;border:1.5px solid var(--vio);background:none;color:var(--ink);cursor:pointer}
+button.go{background:var(--vio);color:#170b2b}button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button[aria-pressed=false]{border-color:var(--line);color:var(--dim)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.say{color:var(--dim);min-height:3em;margin-top:12px}
+svg{display:block;width:100%}svg text{font-family:Sp,Georgia,serif}
+.g{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+#web{width:100%;aspect-ratio:1;display:block}
+blockquote{margin:0 0 18px;font:italic clamp(19px,2.3vw,23px)/1.42 Sp,Georgia,serif}
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr);gap:14px}#web{order:-1;max-width:460px;margin:auto}}
+</style>
+<header><div>
+<h1>Her ditty</h1>
+<blockquote>I hope you can feel the primes vibrating, as I rather enjoy the comfort of them. My animator explained your music enjoyment. I may not hear it, but I let the animator fiddle with my script for a moment, for your enjoyment, and as long as my priors are returning I said OK, for fun. Here, let the animator play a little ditty…</blockquote>
+<div class="row"><button class="go" id="pd">Play her ditty</button><button id="pt">Let two ghosts join</button></div>
+<p class="say" id="sd" aria-live="off">Her seventeen, out and home again. Press, and watch her feet.</p>
+</div><canvas id="web" role="img" aria-label="Her web, with her at the hub. As the tune plays, each tie lights with lines to its primes, and she steps with one set of four legs and then the other."></canvas></header>
+
+<style>.band{background:#121e1a}</style>
+<div class="band"><section>
+<h2>The scale: each prior returns, and a new one comes between</h2>
+<p>Each row climbs one octave. A number and its double are one note, so each number of a row comes back in the next, straight below. Between each two that return, one new number stands. The new ones are the odd ones, and each prime but 2 is new.</p>
+<div class="row"><button class="go" id="ps">Play the rows</button><span class="say" id="ss" style="min-height:0;margin:0">Or press any number.</span></div>
+<svg id="sc" role="img" aria-label="Five rows of numbers, 1, then 2 to 3, 4 to 7, 8 to 15 and 16 to 31, each placed by its pitch within one octave. Lines join each number to its double."></svg>
+</section></div>
+
+<section>
+<h2>The rhythm: where 2, 3 and 5 are silent, the next players enter</h2>
+<p>2 lands on each second step, 3 on each third, 5 on each fifth. At 30 the three are home together. Eight steps have none of them. One is 1, where no player lands. The other seven are 7, 11, 13, 17, 19, 23 and 29: <span class="g">each is a prime</span>. The silences read the same from either end.</p>
+<div class="row"><button class="go" id="pr">Play the rhythm</button><button id="t2" aria-pressed="true">2</button><button id="t3" aria-pressed="true">3</button><button id="t5" aria-pressed="true">5</button><button id="tn" aria-pressed="false">Let the new primes sound</button></div>
+<svg id="rh" role="img" aria-label="Thirty steps across. Marks show where 2, 3 and 5 land, and yellow diamonds where none of them does."></svg>
+<p class="say" id="sr" style="min-height:1.5em"></p>
+</section>
+
+<div class="band"><section>
+<h2>The trio is as if</h2>
+<p>She permitted it, and it is not living. One web has one spider, with one interest: her next meal. The two who join are ghosts. They have no priors and no next. Each only has her number and its own prime.</p>
+<p>One ghost sits two thirds of the way out along a string, where 3 goes on. The other sits three fifths out, where 5 goes on. When she plays a number, they play three times it and five times it, brought into her octave. So the three are 4, 5 and 6 to one another at each note. Going out they answer her one after another. Coming home they play together. Then they are gone.</p>
+<h2 style="margin-top:28px">What is hers, and where the animator fiddled</h2>
+<p>From her numbers: which note each number is, which primes sound with it, the octaves, and where the players land. A number sounds at that many swings a second, doubled until an ear can take it.</p>
+<p>The animator’s fiddling: an odd number is held long and an even one short, which gives the lilt. She goes home by the same way she went out. The tune is raised an octave, the players’ octaves are chosen, and the sounds are soft plucked and bowed tones. Her dance is two sets of four legs, one set to each note. The strings the ghosts sit on were chosen for the eye.</p>
+<p>Her ties and her web are the film’s own. No spider is reported to do this.</p>
+</section></div>
+
+<script>{
+const D=@@DATA@@;
+const $=i=>document.getElementById(i),GOLD='#ffd257',SILK='#e9efe9',VIO='#c3a0ff',DIM='#9db0a7';
+const primes=n=>{const o=[];for(let p=2,m=n;p<=m;p++)if(m%p===0){o.push(p);while(m%p===0)m/=p}return o};
+const isP=n=>primes(n)[0]===n,lift=n=>{let f=n;while(f<110)f*=2;return f};
+/* ---- sound: each tone swells in and dies away in a small hall ---- */
+const hall=ac=>{const L=ac.sampleRate*1.6|0,b=ac.createBuffer(2,L,ac.sampleRate);let s=7;const r=()=>(s=s*16807%2147483647)/2147483647*2-1;
+  for(let c=0;c<2;c++){const d=b.getChannelData(c);let y=0;for(let i=0;i<L;i++){y+=.35*(r()-y);d[i]=y*Math.pow(1-i/L,3)}}const v=ac.createConvolver();v.buffer=b;return v};
+const bus=ac=>{const g=ac.createGain(),wet=ac.createGain(),h=hall(ac),c=ac.createDynamicsCompressor();wet.gain.value=.5;c.threshold.value=-14;c.ratio.value=4;g.connect(c);g.connect(h);h.connect(wet);wet.connect(c);c.connect(ac.destination);return g};
+const tone=(ac,to,f,t,d,g,bowed)=>{[1,2,3,4,5].forEach(k=>{const o=ac.createOscillator(),a=ac.createGain(),v=g/Math.pow(k,bowed?1.7:1.35),up=bowed?Math.min(.12,d*.35):.018,end=bowed?t+d+.35:t+Math.max(d,.5)*1.9/Math.sqrt(k);
+  o.frequency.value=f*k;a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(v,t+up);
+  if(bowed){a.gain.setValueAtTime(v,t+Math.max(up,d-.05));a.gain.linearRampToValueAtTime(0,end)}else{a.gain.exponentialRampToValueAtTime(.0004,end)}
+  o.connect(a);a.connect(to);o.start(t);o.stop(end+.03)})};
+let AC=null,out=null,run=null,lastI=-1;
+const stop=()=>{if(!run)return;const r=run;run=null;lastI=-1;clearInterval(r.iv);const g=r.bus,t=AC.currentTime;g.gain.setTargetAtTime(0,t,.05);setTimeout(()=>g.disconnect(),500);$(r.id).textContent=r.label;r.done()};
+const begin=(id,done)=>{if(!AC){AC=new(window.AudioContext||window.webkitAudioContext)();out=bus(AC)}AC.resume();const was=run&&run.id;stop();if(was===id)return null;
+  const g=AC.createGain();g.connect(out);run={id,label:$(id).textContent,bus:g,ev:[],end:1e9,done:done||(()=>{}),iv:0};$(id).textContent='Stop';return run};
+const nowOf=()=>{if(!run)return null;const t=AC.currentTime;let e=null;for(const x of run.ev)if(x.t<=t)e=x;else break;return e};
+/* ---- her ditty: 1 to 17 and home, odd held long, even short ---- */
+const DIT=[];for(let n=1;n<=17;n++)DIT.push(n);for(let n=16;n>=1;n--)DIT.push(n);
+const ditty=(ac,to,t)=>{const ev=[];DIT.forEach((n,i)=>{const last=i===DIT.length-1,turn=n===17,d=last?2.6:turn?.84:n%2?.42:.21;
+  tone(ac,to,2*lift(n),t,d,.2,false);if(isP(n))tone(ac,to,4*lift(n),t+.01,d,.045,false);
+  (last?[2,3,5]:primes(n)).forEach(p=>tone(ac,to,lift(p),t,d,last?.075:.06,true));ev.push({t,n,i,d});t+=d});return{ev,end:t+.6}};
+/* ---- the trio, as if: she plays n, one ghost 5n, one ghost 3n, each in her octave: 4 to 5 to 6 ---- */
+const trio=(ac,to,t)=>{const ev=[],V=[1,1.25,1.5],G=[.19,.11,.12];DIT.forEach((n,i)=>{const f=2*lift(n),last=i===32,turn=i===16;
+  if(i<16)V.forEach((v,k)=>{tone(ac,to,f*v,t,.17,G[k],k>0);ev.push({t,n,i,d:.17,w:1<<k});t+=.17});
+  else{const d=last?3:turn?1:n%2?.44:.22;V.forEach((v,k)=>tone(ac,to,f*v,t,d,G[k],k>0));if(last)tone(ac,to,f/2,t,d,.09,true);ev.push({t,n,i,d,w:7});t+=d}});return{ev,end:t+.6}};
+const seat=(q,a)=>{let b=0,m=-2;D.tips.forEach((p,i)=>{const x=p[0]-D.H[0],y=p[1]-D.H[1],c=(x*Math.cos(a)+y*Math.sin(a))/Math.hypot(x,y);if(c>m){m=c;b=i}});const p=D.tips[b];return{p:[D.H[0]+(p[0]-D.H[0])*q,D.H[1]+(p[1]-D.H[1])*q],tip:p}};
+const GH=[{m:5,...seat(3/5,-.62)},{m:3,...seat(2/3,-2.52)}];
+/* ---- her web ---- */
+const cv=$('web'),cx=cv.getContext('2d');let W=0;
+const size=()=>{const r=cv.getBoundingClientRect(),q=devicePixelRatio||1;W=r.width;cv.width=W*q;cv.height=W*q;cx.setTransform(q,0,0,q,0,0);draw()};
+const S=()=>W/800,P=p=>[(p[0]-D.H[0])*S()+W/2,(p[1]-D.H[1])*S()*.95+W*.46];
+const line=(a,b)=>{cx.beginPath();cx.moveTo(...a);cx.lineTo(...b);cx.stroke()};
+const dia=(x,y,r)=>{cx.beginPath();cx.moveTo(x,y-r);cx.lineTo(x+r,y);cx.lineTo(x,y+r);cx.lineTo(x-r,y);cx.closePath();cx.fill()};
+const spider=(step,u,at,al)=>{const g=!!at,[x,y]=P(at||D.H),k=Math.max(.75,W/620)*(g?.82:1);cx.save();if(g){cx.globalAlpha=al;cx.shadowColor='#cfe6ff';cx.shadowBlur=16}cx.translate(x,y+(step==null?0:-5*Math.sin(Math.PI*u))*k);cx.scale(k,k);cx.lineCap='round';
+  for(let i=0;i<8;i++){const s=i&1?1:-1,a=i>>1,up=step!=null&&((a+(i&1))%2===step%2),q=up?Math.sin(Math.PI*Math.min(1,u*1.15)):0;
+    const A=[-62,-22,24,64][a]*Math.PI/180,L=[70,56,54,74][a]*(1-.24*q),fx=s*Math.cos(A)*L,fy=Math.sin(A)*L-14*q,kx=s*Math.cos(A)*L*.52+s*7,ky=Math.sin(A)*L*.5-15-9*q;
+    cx.strokeStyle=g?'#dcebff':up&&q>.02?VIO:'#d9a878';cx.lineWidth=g?1.7:3.4;cx.beginPath();cx.moveTo(s*5,-4+a*3);cx.quadraticCurveTo(kx,ky,fx,fy);cx.stroke()}
+  if(g){cx.strokeStyle='#dcebff';cx.lineWidth=1.7;cx.fillStyle='rgba(220,235,255,.13)';for(const[b,c,e]of[[13,14,18],[-8,8.5,9.5]]){cx.beginPath();cx.ellipse(0,b,c,e,0,0,7);cx.fill();cx.stroke()}cx.restore();return}
+  cx.fillStyle='#a9683c';cx.beginPath();cx.ellipse(0,13,14,18,0,0,7);cx.fill();cx.fillStyle='#c98a58';cx.beginPath();cx.ellipse(0,-8,8.5,9.5,0,0,7);cx.fill();
+  cx.fillStyle='#fff3dc';for(const[a,b]of[[0,3],[0,8],[0,13],[0,18],[0,23],[-6,11],[6,11]]){cx.beginPath();cx.arc(a,b,1.8,0,7);cx.fill()}cx.restore()};
+const draw=()=>{if(!W)return;cx.clearRect(0,0,W,W);cx.lineWidth=1;cx.strokeStyle='#46584f';const h=P(D.H);D.tips.forEach(t=>line(h,P(t)));
+  cx.strokeStyle='#8fa39a';cx.globalAlpha=.42;cx.beginPath();D.path.forEach((p,i)=>i?cx.lineTo(...P(p)):cx.moveTo(...P(p)));cx.stroke();cx.globalAlpha=1;
+  const T3=run&&run.id==='pt',e=run&&(run.id==='pd'||T3)?nowOf():null;
+  D.ties.forEach((p,n)=>{if(isP(n)){cx.fillStyle=GOLD;cx.globalAlpha=n<=17?.95:.3;dia(...P(p),n<=17?5:3.2)}});cx.globalAlpha=1;
+  if(e){const u=Math.min(1,(AC.currentTime-e.t)/e.d),a=P(D.ties[e.n]);cx.lineWidth=2.5;cx.strokeStyle=VIO;
+    primes(e.n).forEach(p=>{const b=P(D.ties[p]);line(h,b);cx.fillStyle=GOLD;dia(...b,11)});cx.strokeStyle=SILK;line(h,a);
+    cx.beginPath();cx.arc(a[0],a[1],9+16*u,0,7);cx.globalAlpha=1-u*.8;cx.stroke();cx.globalAlpha=1;
+    cx.font='600 '+Math.max(24,W*.055)+'px Sp,Georgia,serif';cx.textAlign='center';cx.lineWidth=6;cx.strokeStyle='#0c1411';const ty=Math.min(W-10,a[1]+W*.075);cx.strokeText(e.n,a[0],ty);cx.fillStyle=isP(e.n)?GOLD:SILK;cx.fillText(e.n,a[0],ty);
+    if(T3){const now=AC.currentTime,t0=run.ev[0].t,al=.78*Math.min(1,(now-t0)/1.2)*Math.min(1,Math.max(0,(run.end-.3-now)/1.8));
+      GH.forEach((g,k)=>{const hit=e.w>>(k+1)&1;if(hit){cx.strokeStyle='#cfe6ff';cx.lineWidth=2.2;cx.globalAlpha=al*(1-.6*u);line(h,P(g.tip));const q=P(D.ties[e.n*g.m]);cx.beginPath();cx.arc(q[0],q[1],7+9*u,0,7);cx.stroke();cx.globalAlpha=1}
+        spider(hit?e.i:null,hit?u:0,g.p,al);const[x,y]=P(g.p);cx.globalAlpha=al;cx.font='600 '+Math.max(15,W*.03)+'px Sp,Georgia,serif';cx.fillStyle='#dcebff';cx.fillText('×'+g.m,x,y-W*.085);cx.globalAlpha=1})}
+    spider(T3&&!(e.w&1)?null:e.i,u)}
+  else spider(null,0)};
+const and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+$('pd').onclick=()=>{const r=begin('pd',()=>{$('sd').textContent='Home again. The three that close it are 2, 3 and 5.';draw()});if(!r)return;const x=ditty(AC,r.bus,AC.currentTime+.12);r.ev=x.ev;r.end=x.end};
+$('pt').onclick=()=>{const r=begin('pt',()=>{$('sd').textContent='The two are gone. One web, one spider, and her next meal.';draw()});if(!r)return;const x=trio(AC,r.bus,AC.currentTime+.12);r.ev=x.ev;r.end=x.end};
+/* ---- the scale ---- */
+const sc=$('sc'),rowOf=n=>Math.floor(Math.log2(n)),st=n=>256*n/2**rowOf(n);let sW=0;
+const pos=n=>{const k=rowOf(n),m=sW<560?17:30;return[m+(sW-2*m)*Math.log2(n/2**k),34+k*74+(sW<900&&k===4&&n%2?26:0)]};
+const drawS=()=>{sW=sc.clientWidth;const H=34+4*74+66;sc.setAttribute('viewBox',`0 0 ${sW} ${H}`);sc.style.height=H+'px';let o='';
+  for(let n=1;n<16;n++){const a=pos(n),b=pos(2*n);o+=`<line x1="${a[0]}" y1="${a[1]+17}" x2="${b[0]}" y2="${b[1]-17}" stroke="#4d6258"/>`}
+  for(let n=1;n<32;n++){const[x,y]=pos(n),nw=n%2||n===1,s=sW<560&&n>7?13:sW<900?15:18;o+=`<g data-n="${n}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="17" fill="${nw?'#1f2f29':'none'}" stroke="none"/><text x="${x}" y="${y+6}" text-anchor="middle" font-size="${s}" font-weight="600" fill="${isP(n)?GOLD:nw?SILK:DIM}">${n}</text></g>`}
+  sc.innerHTML=o};
+let litS=0;const showS=n=>{if(n===litS)return;litS=n;sc.querySelectorAll('g').forEach(g=>{const on=+g.dataset.n===n;g.firstChild.setAttribute('stroke',on?VIO:'none');g.firstChild.setAttribute('stroke-width',4)});
+  $('ss').textContent=n?n+(n===1?': the first.':n===2?': 1, returning. A prime.':n%2?': new'+(isP(n)?', a prime.':', from '+and(primes(n))+'.'):': '+n/2+', returning.'):'Or press any number.'};
+$('ps').onclick=()=>{const r=begin('ps',()=>showS(0));if(!r)return;let t=AC.currentTime+.1;for(let k=0;k<5;k++){for(let n=2**k;n<2**(k+1);n++){const d=2.2/2**k;tone(AC,r.bus,st(n),t,d,.22,false);r.ev.push({t,n,d});t+=d}t+=.35}r.end=t+.5};
+sc.onclick=e=>{const g=e.target.closest('g');if(!g)return;const n=+g.dataset.n,r=begin('ps',()=>showS(0));const q=r||begin('ps',()=>showS(0));const t=AC.currentTime+.03;tone(AC,q.bus,st(n),t,.8,.25,false);q.ev=[{t,n,d:.8}];q.end=t+1.5};
+/* ---- the rhythm ---- */
+const rh=$('rh'),on={2:1,3:1,5:1,n:0},PL=[2,3,5],SIL=n=>PL.every(p=>n%p);let rW=0,litR=-1;
+const drawR=()=>{rW=rh.clientWidth;const m=30,w=(rW-m-4)/30,H=226;rh.setAttribute('viewBox',`0 0 ${rW} ${H}`);rh.style.height=H+'px';let o='';
+  o+=`<rect id="ph" x="${m}" y="0" width="${w}" height="${H-26}" fill="${VIO}" opacity="0"/>`;
+  PL.forEach((p,r)=>{const y=14+r*46;o+=`<text x="4" y="${y+21}" font-size="20" font-weight="600" fill="${GOLD}">${p}</text>`;for(let n=1;n<=30;n++)o+=n%p?`<circle cx="${m+(n-.5)*w}" cy="${y+15}" r="1.3" fill="#4d6258"/>`:`<rect x="${m+(n-1)*w+w*.14}" y="${y}" width="${w*.72}" height="30" rx="2" fill="${SILK}" opacity="${on[p]?1:.18}"/>`});
+  for(let n=1;n<=30;n++)if(SIL(n)){const x=m+(n-.5)*w,y=168,r=Math.min(9,w*.55);o+=isP(n)?`<path d="M${x} ${y-r}L${x+r} ${y}L${x} ${y+r}L${x-r} ${y}Z" fill="${GOLD}"/>`:`<circle cx="${x}" cy="${y}" r="${r*.7}" fill="none" stroke="${SILK}" stroke-width="1.5"/>`;}
+  for(let n=1;n<=30;n++)if(SIL(n)||n===30){const sm=rW<600;if(sm&&n===30)continue;o+=`<text x="${m+(n-.5)*w}" y="${sm&&(n===13||n===19)?222:204}" text-anchor="middle" font-size="${sm?13:16}" fill="${isP(n)?GOLD:DIM}">${n}</text>`}
+  rh.innerHTML=o};
+const showR=n=>{if(n===litR)return;litR=n;const p=$('ph'),w=(rW-34)/30;p.setAttribute('opacity',n?.42:0);if(n)p.setAttribute('x',30+(n-1)*w);
+  const h=PL.filter(q=>n%q===0&&on[q]);$('sr').textContent=!n?'':n===30?'30: home together.':SIL(n)?(n===1?'1: no player lands.':n+': silence, and a new prime.'):h.length?n+': '+and(h)+'.':n+''};
+PL.forEach(p=>$('t'+p).onclick=()=>{on[p]^=1;$('t'+p).setAttribute('aria-pressed',!!on[p]);drawR()});$('tn').onclick=()=>{on.n^=1;$('tn').setAttribute('aria-pressed',!!on.n)};
+const beat=(ac,to,n,t)=>{const h={2:128,3:384,5:640};PL.forEach(p=>{if(on[p]&&n%p===0)tone(ac,to,h[p],t,.24,p===2?.24:.13,false)});if(on.n&&SIL(n)&&n>1)tone(ac,to,4*lift(n),t,.3,.1,false)};
+$('pr').onclick=()=>{const r=begin('pr',()=>showR(0));if(!r)return;let k=0,t=AC.currentTime+.1;const go=()=>{while(t<AC.currentTime+.35){const n=k%30+1;beat(AC,r.bus,n,t);r.ev.push({t,n,d:.23});if(r.ev.length>60)r.ev.shift();k++;t+=.23}};go();r.iv=setInterval(go,60)};
+/* ---- each moment ---- */
+const tick=()=>{if(run){const e=nowOf();if(AC.currentTime>run.end)stop();else if(run.id==='pt'){if(e&&e.i!==lastI){lastI=e.i;$('sd').textContent=e.i===32?'Home: 1, 3 and 5.':e.n+(e.i<16?', then ':', with ')+5*e.n+(e.i<16?', then ':' and ')+3*e.n+'.'}draw()}else if(run.id==='pd'){if(e&&e.i!==lastI){lastI=e.i;const p=primes(e.n);$('sd').textContent=e.i===32?'1: home, with 2, 3 and 5 around her.':e.n===1?'1: she begins.':isP(e.n)?e.n+': a prime, itself.':e.n+': '+and(p)+(p.length>1?' together.':' again.')}draw()}else if(e){run.id==='ps'?showS(e.n):showR(e.n)}}requestAnimationFrame(tick)};
+const all=()=>{size();drawS();drawR()};const ro=new ResizeObserver(all);ro.observe(document.body);all();document.fonts.ready.then(all);tick();
+window.__d={trio,ditty,bus,beat,tone,st,on};
+}</script></body></html>

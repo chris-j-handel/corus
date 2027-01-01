@@ -1,0 +1,9 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--autoplay-policy=no-user-gesture-required']});
+const p=await(await b.newContext({viewport:{width:1200,height:760}})).newPage();const er=[];p.on('pageerror',e=>er.push(String(e)));
+await p.goto('file:///home/claude/ditty/index.html');await p.waitForTimeout(300);
+await p.click('#pt');await p.waitForTimeout(3080);await p.screenshot({path:'t1.png'});console.log(await p.textContent('#sd'));await p.waitForTimeout(7000);await p.screenshot({path:'t2.png'});console.log(await p.textContent('#sd'));await p.waitForTimeout(10000);console.log(await p.textContent('#pt'),'|',await p.textContent('#sd'));await p.locator('#web').screenshot({path:'t3.png'});
+await p.click('#pd');await p.waitForTimeout(900);console.log(await p.textContent('#sd'));await p.click('#pd');
+const r=await p.evaluate(async()=>{const o=new OfflineAudioContext(1,44100*21,44100),g=o.createGain();g.connect(__d.bus(o));const x=__d.trio(o,g,.1);const d=(await o.startRendering()).getChannelData(0);let pk=0,bad=0;for(const v of d){pk=Math.max(pk,Math.abs(v));if(!isFinite(v))bad++}const a=new Int16Array(d.length);d.forEach((v,i)=>a[i]=Math.max(-1,Math.min(1,v))*32767);const by=new Uint8Array(a.buffer);let u='';for(let i=0;i<by.length;i+=8192)u+=String.fromCharCode(...by.subarray(i,i+8192));return{end:x.end,ev:x.ev,pk,bad,pcm:btoa(u)}});
+fs.writeFileSync('t.s16',Buffer.from(r.pcm,'base64'));fs.writeFileSync('t.json',JSON.stringify(r.ev));console.log('end',r.end,'peak',r.pk,'bad',r.bad);
+await p.setViewportSize({width:375,height:780});await p.waitForTimeout(300);await p.click('#pt');await p.waitForTimeout(3100);await p.screenshot({path:'tm.png'});console.log('wide',await p.evaluate(()=>document.documentElement.scrollWidth),'errors',er);await b.close()})();

@@ -1,0 +1,198 @@
+{
+ "papers": [
+  {
+   "t": "Blackledge & Zevenbergen 2006",
+   "href": "https://doi.org/10.1111/j.1439-0310.2006.01277.x",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Briceño & Eberhard 2011",
+   "href": "https://doi.org/10.1636/Hi10-76.1",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Carrel & Heathcote 1976",
+   "href": "https://doi.org/10.1126/science.935864",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Eberhard & Hesselberg 2012",
+   "href": "https://doi.org/10.1111/j.1439-0310.2012.02048.x",
+   "mark": false,
+   "n": 3
+  },
+  {
+   "t": "Eberhard 2012",
+   "href": "https://doi.org/10.13156/ARAC.2012.15.7.235",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Eberhard 2024",
+   "href": "https://doi.org/10.1016/bs.asb.2024.02.001",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Klärner & Barth 1982",
+   "href": "https://doi.org/10.1007/BF00619783",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Landolfa & Barth 1996",
+   "href": "https://doi.org/10.1007/BF00192316",
+   "mark": true,
+   "n": 2
+  },
+  {
+   "t": "Machado, Oliveira & Fernandes 2009",
+   "href": "https://doi.org/10.1109/TVCG.2009.113",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Mortimer et al. 2019",
+   "href": "https://doi.org/10.1098/rsif.2019.0201",
+   "mark": false,
+   "n": 3
+  },
+  {
+   "t": "Mulder et al. 2020",
+   "href": "https://doi.org/10.1242/jeb.234070",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Nakata 2013",
+   "href": "https://doi.org/10.1098/rsbl.2013.0052",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Peakall 1971",
+   "href": "https://doi.org/10.1002/jez.1401760302",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Reed, Witt & Jones 1965",
+   "href": "https://doi.org/10.1163/156853965X00129",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "ap Rhisiart & Vollrath 1994",
+   "href": "https://doi.org/10.1093/beheco/5.3.280",
+   "mark": false,
+   "n": 4
+  },
+  {
+   "t": "Robinson & Olazarri 1971",
+   "href": "https://doi.org/10.5479/si.00810282.65",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Sensenig et al. 2012",
+   "href": "https://doi.org/10.1098/rsif.2011.0851",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Spagna, Valdivia & Mohan 2011",
+   "href": "https://doi.org/10.1636/B10-45.1",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Stouten 2024",
+   "href": "https://arxiv.org/abs/2403.20207",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Townley & Tillinghast 1988",
+   "href": "https://www.americanarachnology.org/journal-joa/joa-all-articles/article/download/JoA_v16_p303.pdf/?no_cache=1",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Vollrath 1987",
+   "href": "https://doi.org/10.1038/328247a0",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Ward & Humphreys 1981",
+   "href": "https://doi.org/10.1242/jeb.92.1.305",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Weihmann 2013",
+   "href": "https://doi.org/10.1371/journal.pone.0065788",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Wilson 1967",
+   "href": "https://doi.org/10.1242/jeb.47.1.133",
+   "mark": true,
+   "n": 1
+  },
+  {
+   "t": "Zschokke & Nakata 2010",
+   "href": "https://doi.org/10.1007/s00114-009-0609-7",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Zschokke & Vollrath 1995",
+   "href": "https://www.eje.cz/artkey/eje-199503-0002_Web_construction_patterns_in_a_range_of_orb-weaving_spiders_Araneae.php",
+   "mark": false,
+   "n": 5
+  },
+  {
+   "t": "Zschokke 1993",
+   "href": "https://conservation.unibas.ch/team/zschokke/pdf/zschokke1993bas.pdf",
+   "mark": false,
+   "n": 6
+  },
+  {
+   "t": "Zschokke 1996",
+   "href": "https://conservation.unibas.ch/team/zschokke/pdf/zschokke1996rsz.pdf",
+   "mark": false,
+   "n": 6
+  },
+  {
+   "t": "Zschokke 2011",
+   "href": "https://doi.org/10.1636/CB10-61.1",
+   "mark": false,
+   "n": 2
+  }
+ ],
+ "other": [
+  {
+   "t": "corus on GitHub",
+   "href": "https://github.com/chris-j-handel/corus",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "ISO 16:1975",
+   "href": "https://www.iso.org/standard/3601.html",
+   "mark": false,
+   "n": 1
+  },
+  {
+   "t": "Physclips, University of New South Wales",
+   "href": "https://www.animations.physics.unsw.edu.au/jw/beats.htm",
+   "mark": false,
+   "n": 1
+  }
+ ]
+}

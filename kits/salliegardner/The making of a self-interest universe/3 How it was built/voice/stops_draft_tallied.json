@@ -1,0 +1,638 @@
+{
+ "pace_wps": 3.43,
+ "film_own_pace_s": 317,
+ "stops": [
+  {
+   "n": 0,
+   "name": "On stage, before she moves",
+   "t": 0,
+   "tau": 0,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Welcome to my web, and thank you for coming.",
+     "points": "Herself, on her stem",
+     "whose": "This session's draft",
+     "w": 9,
+     "sents": 1,
+     "sec": 2.6
+    },
+    {
+     "scene": "Behind me",
+     "kind": "recorded",
+     "rec_s": 10.1,
+     "text": "I am a garden cross spider with natural intelligence. Today, the Natural Intelligence Living Expedition is sharing my method of webbing an intelligent food aiming surface.",
+     "points": "The title",
+     "whose": "The partner's words, as recorded. No recording changes",
+     "w": 26,
+     "sents": 2,
+     "sec": 10.5
+    },
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Each spider I know webs as I do. My parents did, and my children will.",
+     "points": "",
+     "whose": "After the partner's words of 29 December",
+     "w": 15,
+     "sents": 2,
+     "sec": 4.8
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Before I move, look around with me. My animator made this universe for us: two stems, a twig below, a breeze, and the empty space between.",
+     "points": "The two stems, the twig, the empty space",
+     "whose": "The film's own stage",
+     "w": 26,
+     "sents": 2,
+     "sec": 8.0
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Above us is our title. Beside my web is my story, in five rows: two before, the bright one now, and two after. At the side is the now box, and its diamond turns as I turn.",
+     "points": "The title; her story box; the now box and its diamond",
+     "whose": "The film's Sources: Her story; The diamond",
+     "w": 37,
+     "sents": 3,
+     "sec": 11.6
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "My animator did all this for us, so I can show you how spiders use their conscious intelligence. Here, now, and next: one more food-aiming universe, mine inside my animator's.",
+     "points": "",
+     "whose": "The partner's words of 29 December",
+     "w": 30,
+     "sents": 2,
+     "sec": 9.1
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "My animator would like this. Then now we begin.",
+     "points": "The film begins to move",
+     "whose": "The partner's words of 29 December",
+     "w": 9,
+     "sents": 2,
+     "sec": 3.0
+    }
+   ],
+   "new_w": 126,
+   "hold_s": 55.6
+  },
+  {
+   "n": 1,
+   "name": "The fork of her Y",
+   "t": 25.92,
+   "tau": 27,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me: one line across a gap, and one left slack.",
+     "points": "The first line and the slack line, now a Y",
+     "whose": "The film's first and second lessons",
+     "w": 11,
+     "sents": 1,
+     "sec": 3.2
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here is the fork of my Y. It is my hub, and my origin: each line I lay next goes to this point or around it. It is my durable destiny too: I end here, head down, waiting.",
+     "points": "The fork of the Y",
+     "whose": "The film's second lesson. Origin and durable destiny as her hub: this session's taking",
+     "w": 38,
+     "sents": 3,
+     "sec": 11.9
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Beside our title my animator says, at each caption, whose it is: reported of my kind, simplified here, or my animator's own. We all know what my animator did.",
+     "points": "The label beside the title",
+     "whose": "The film's Sources: The label beside the title. After the partner's words of 29 December",
+     "w": 29,
+     "sents": 2,
+     "sec": 8.9
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: my radii, each one out and back.",
+     "points": "The gaps around her hub",
+     "whose": "The film's third lesson",
+     "w": 8,
+     "sents": 1,
+     "sec": 2.3
+    }
+   ],
+   "new_w": 86,
+   "hold_s": 29.3
+  },
+  {
+   "n": 2,
+   "name": "The far end of her first radius",
+   "t": 53.06,
+   "tau": 56,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me, my hub. Each time I go out, it stays.",
+     "points": "Her hub",
+     "whose": "The film's second lesson",
+     "w": 11,
+     "sents": 2,
+     "sec": 3.6
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here is my first turnaround: out along, and back along. By me my animator sets three words, along, across and around, and lights the one I am doing.",
+     "points": "Track, By move: the three words by her",
+     "whose": "The film's fifteenth lesson",
+     "w": 28,
+     "sents": 2,
+     "sec": 8.6
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Where each radius goes, and where it ends, my animator wrote ahead, from what watchers of my kind have written. Thank you, my animator. The stage is yours. The method will be mine.",
+     "points": "",
+     "whose": "The film's Sources: What this film is, and is not",
+     "w": 33,
+     "sents": 4,
+     "sec": 10.8
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: 26 radii, and my rim threads around them.",
+     "points": "The rim",
+     "whose": "The film's third lesson",
+     "w": 9,
+     "sents": 1,
+     "sec": 2.6
+    }
+   ],
+   "new_w": 81,
+   "hold_s": 28.6
+  },
+  {
+   "n": 3,
+   "name": "The last radius is in",
+   "t": 203.39,
+   "tau": 117,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me: 26 radii, and my rim threads. My rim threads go on to a next web. They are my durable prior.",
+     "points": "The rim threads",
+     "whose": "The film's ninth lesson. Durable prior as her rim threads: this session's taking, beside a gathering file's words, outside is durable and inside is pliable",
+     "w": 22,
+     "sents": 3,
+     "sec": 7.2
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here I turn from straight lines to going round. My animator gives you a close view that follows me: under View, choose Follow spider.",
+     "points": "View: Follow spider",
+     "whose": "The film's own control",
+     "w": 24,
+     "sents": 2,
+     "sec": 7.4
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: a wide first spiral, out to the rim. I walk across on it, and then I bite it away. It will be my pliable prior.",
+     "points": "The first spiral, as it opens",
+     "whose": "The film's fourth lesson. Pliable prior as her first spiral: this session's taking",
+     "w": 26,
+     "sents": 3,
+     "sec": 8.4
+    }
+   ],
+   "new_w": 72,
+   "hold_s": 25.0
+  },
+  {
+   "n": 4,
+   "name": "The rim: outward becomes inward",
+   "t": 312.49,
+   "tau": 150,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me, my first spiral, from my hub out to here. My animator shows it four ways, side by side. One is a tube: my web seen straight down, as through a telescope. I ran up the tube, toward your eye.",
+     "points": "View: Side by side, the tube",
+     "whose": "The film's tenth and twelfth lessons. The telescope view as the tube: this session's taking",
+     "w": 41,
+     "sents": 4,
+     "sec": 13.2
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here I fold, and I run back down. And here my animator steps back. Up to here, my path was written ahead. From here, each next of mine comes from my own ties: here, one tie back, and two ties back.",
+     "points": "Her turn at the rim",
+     "whose": "The film's Sources: What this film is, and is not",
+     "w": 41,
+     "sents": 4,
+     "sec": 13.2
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: my sticky spiral, 441 nows. My animator gives me my first tie, my first way round, the last place of each radius, and my spacing, and numbers each now, nought to 440. I only tie.",
+     "points": "The now box's heading",
+     "whose": "The film's nineteenth lesson: what is given by the film",
+     "w": 36,
+     "sents": 3,
+     "sec": 11.3
+    }
+   ],
+   "new_w": 118,
+   "hold_s": 39.6
+  },
+  {
+   "n": 5,
+   "name": "The first place that is not",
+   "t": 324.62,
+   "tau": 163,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me are three marks. Two ties back, a ring: my durable prior. Through a fold, it holds my way. One tie back, a ring: my pliable prior. It is where I bend. And here, a dot.",
+     "points": "The three marks behind her",
+     "whose": "The film's nineteenth lesson. Durable prior as two ties back, pliable prior as one tie back: this session's taking, beside a gathering file's words, the durable prior into the pliable prior into the me-now",
+     "w": 37,
+     "sents": 6,
+     "sec": 12.8
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here I ask what I ask at each tie. Is a place ahead, on the next radius, at my lap? It is not. See the cross my animator draws. At a cross I fold: this same radius, one lap in, and then the other way round.",
+     "points": "The cross ahead of her; the two answers in the now box",
+     "whose": "The film's nineteenth lesson",
+     "w": 46,
+     "sents": 5,
+     "sec": 15.0
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Is, or is not. All, or none at all. No memory: I read my own ties, and nothing kept beside them.",
+     "points": "",
+     "whose": "The film's nineteenth lesson; Natural Intelligence 1.5",
+     "w": 21,
+     "sents": 3,
+     "sec": 6.9
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead, a place that is or is not: my pliable next. Beyond it, my hub: my durable next.",
+     "points": "The place ahead; her hub",
+     "whose": "This session's taking",
+     "w": 18,
+     "sents": 2,
+     "sec": 5.6
+    }
+   ],
+   "new_w": 122,
+   "hold_s": 43.4
+  },
+  {
+   "n": 6,
+   "name": "The waist, now 220",
+   "t": 520.81,
+   "tau": 215,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me, lap after lap. See the colours. My sticky line is yellow, and stays. My first spiral is blue, and goes.",
+     "points": "Track, Two cues: the yellow line and the blue",
+     "whose": "The film's sixteenth lesson",
+     "w": 22,
+     "sents": 4,
+     "sec": 7.6
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here, now is 220: the waist. Look at the diamond in the now box. Its tip points the way I head. Ahead of it are my two after, behind it my two before, at my left my far side with 440, and at my right my far side with 120.",
+     "points": "The diamond",
+     "whose": "The film's Sources: The diamond",
+     "w": 50,
+     "sents": 4,
+     "sec": 15.8
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Six other-thans around one now, and my animator marks each on my web. Here my far side with 440 is the now itself.",
+     "points": "Six on the web",
+     "whose": "The film's fourteenth lesson",
+     "w": 23,
+     "sents": 2,
+     "sec": 7.1
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Now listen. Each stitch sounds its row. Even numbers sound round, odd ones hollow, and a prime adds its own tone. Here, now and its far side are one note.",
+     "points": "Sound",
+     "whose": "The film's eleventh lesson",
+     "w": 30,
+     "sents": 4,
+     "sec": 9.9
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead, each crossing has its number. The small yellow diamonds are primes. Each other crossing is an other-than prime.",
+     "points": "The yellow diamonds on the web",
+     "whose": "The film's fifth lesson",
+     "w": 19,
+     "sents": 3,
+     "sec": 6.3
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "These numbers are my animator's: 441 now boxes, laid on my stitches in the order I make them. A naming, and no finding. I web the same with them or with none.",
+     "points": "The now box's rows",
+     "whose": "The film's Sources: Whose rows these are; What this film is, and is not",
+     "w": 32,
+     "sents": 3,
+     "sec": 10.1
+    }
+   ],
+   "new_w": 176,
+   "hold_s": 61.9
+  },
+  {
+   "n": 7,
+   "name": "Head down at her hub: now is nought",
+   "t": 662.66,
+   "tau": 244,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me: 441 nows and six folds, each from here and my two priors.",
+     "points": "The whole sticky spiral, and its six small crosses",
+     "whose": "The film's nineteenth lesson",
+     "w": 14,
+     "sents": 1,
+     "sec": 4.1
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here, now is nought. This is the fork of my Y: my origin and my durable destiny, one place.",
+     "points": "Her hub; the now box of 0",
+     "whose": "The film's sixth lesson. Origin and durable destiny: this session's taking",
+     "w": 19,
+     "sents": 2,
+     "sec": 5.9
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Look at my eight legs in the now box. There my animator lets a resolver execute, line for line: Exhibit ONE, with nothing in store between moments but each leg's own prior. At rest my eight are all alike. With a touch, one parts, and the eight are two sets.",
+     "points": "Her eight legs, eight selves, in the now box",
+     "whose": "The film's eighteenth lesson",
+     "w": 50,
+     "sents": 4,
+     "sec": 15.8
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "It has seventeen names: one entry, ten of a self's own resolving, and six between selves. Its first function keeps a prior while what it receives agrees, and inverts it when nothing does: my going on, and my folding.",
+     "points": "The now box: her next, from here and her two priors",
+     "whose": "Natural Intelligence 4.8; Exhibit ONE; the film's nineteenth lesson, With Exhibit ONE",
+     "w": 39,
+     "sents": 2,
+     "sec": 11.8
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Each taking here is my animator's own. My animator does not claim that a spider is these selves.",
+     "points": "",
+     "whose": "The film's eighteenth lesson, Not claimed; Sources: What this film is, and is not",
+     "w": 18,
+     "sents": 2,
+     "sec": 5.6
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: whatever touches my web.",
+     "points": "The whole web",
+     "whose": "The film's sixth lesson",
+     "w": 5,
+     "sents": 1,
+     "sec": 1.5
+    }
+   ],
+   "new_w": 145,
+   "hold_s": 49.7
+  },
+  {
+   "n": 8,
+   "name": "At the first fly",
+   "t": 674.78,
+   "tau": 272,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me, one radius, from my hub out to here. My animator sent me this fly. Thank you.",
+     "points": "The radius she ran along",
+     "whose": "The film's own: where the flies touch",
+     "w": 18,
+     "sents": 3,
+     "sec": 6.0
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here is a turnaround too, by crossing 92, an other-than prime. Out ran down the numbers on this radius. Back runs up them.",
+     "points": "The now box's rows along her radius",
+     "whose": "The film's seventh lesson",
+     "w": 23,
+     "sents": 3,
+     "sec": 7.5
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Each step of mine here is along. None at all is across or around. In the now box, a yellow dot on the diamond's rim showed which way the fly lay from me.",
+     "points": "The yellow dot on the diamond's rim",
+     "whose": "The film's fifteenth lesson; Sources: The diamond",
+     "w": 33,
+     "sents": 3,
+     "sec": 10.4
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: home, along this same radius.",
+     "points": "",
+     "whose": "The film's seventh lesson",
+     "w": 6,
+     "sents": 1,
+     "sec": 1.7
+    }
+   ],
+   "new_w": 80,
+   "hold_s": 28.7
+  },
+  {
+   "n": 9,
+   "name": "The second fly tears free",
+   "t": 689.44,
+   "tau": 291,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me, a climb. This one touched by crossing 79, a prime.",
+     "points": "The radius she climbed",
+     "whose": "The film's seventh lesson",
+     "w": 12,
+     "sents": 2,
+     "sec": 3.9
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here I turn with nothing. A fly is held, or it is not. Each is whole.",
+     "points": "Where the fly was",
+     "whose": "Natural Intelligence 2.5: each resolving whole",
+     "w": 16,
+     "sents": 3,
+     "sec": 5.5
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: home, head down, at nought. And when I am done, touch a sticky thread yourself. The now box shows its nearest crossing, and two radii carry your touch to my hub.",
+     "points": "Your own touch",
+     "whose": "The film's eighth lesson",
+     "w": 32,
+     "sents": 3,
+     "sec": 10.1
+    }
+   ],
+   "new_w": 60,
+   "hold_s": 21.5
+  },
+  {
+   "n": 10,
+   "name": "Taking down",
+   "t": 699.71,
+   "tau": 306,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "Behind me: one web, two flies, one held.",
+     "points": "The whole web",
+     "whose": "The film's own",
+     "w": 8,
+     "sents": 1,
+     "sec": 2.3
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Here I take it down. My spiral and its numbers are with this web, then are not. My rim threads go on. What goes on is my durable prior. What I eat, I spin again: my pliable prior.",
+     "points": "What fades, and the rim threads that go on",
+     "whose": "The film's ninth lesson. Durable and pliable prior: this session's taking",
+     "w": 38,
+     "sents": 5,
+     "sec": 12.7
+    },
+    {
+     "scene": "Ahead",
+     "kind": "new",
+     "text": "Ahead: a next web, spun afresh, its crossings and its primes with its own radii and spacing. Each thing I showed you has its place under Lessons, and each report of my kind is under Sources, paper by paper.",
+     "points": "View: Lessons; View: Sources",
+     "whose": "The film's ninth lesson",
+     "w": 39,
+     "sents": 2,
+     "sec": 11.8
+    }
+   ],
+   "new_w": 85,
+   "hold_s": 28.8
+  },
+  {
+   "n": 11,
+   "name": "After the film's end: her closing",
+   "t": 710.21,
+   "tau": 317,
+   "rows": [
+    {
+     "scene": "Behind me",
+     "kind": "new",
+     "text": "My animator made the universe, and I showed you my way through it. We share one interest: sharing my intelligence with you.",
+     "points": "",
+     "whose": "After the partner's words of 29 December",
+     "w": 22,
+     "sents": 2,
+     "sec": 6.8
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "Three moments: prior, now and next. Two at each step: a moment and its next. And two of us, facing forward: my animator and I.",
+     "points": "",
+     "whose": "Natural Intelligence 1.1: tri-, bi-, co-. Said of her and her animator: this session's taking",
+     "w": 25,
+     "sents": 3,
+     "sec": 8.1
+    },
+    {
+     "scene": "Here",
+     "kind": "new",
+     "text": "One method, for each living thing, at each scale. I know how that sounds. It is all, or none at all: it stands with each observing, and one observing is able to break it.",
+     "points": "",
+     "whose": "Natural Intelligence 1.5. After the partner's words of 29 December",
+     "w": 34,
+     "sents": 3,
+     "sec": 10.7
+    },
+    {
+     "scene": "Ahead",
+     "kind": "recorded",
+     "rec_s": 10.2,
+     "text": "I hope explaining my journey today has been helpful. I am an ordinary garden spider and all of us know how to do what I showed you today. I wonder why this amazes humans?",
+     "points": "",
+     "whose": "The partner's words, as recorded. No recording changes",
+     "w": 34,
+     "sents": 3,
+     "sec": 11.0
+    }
+   ],
+   "new_w": 81,
+   "hold_s": 39.6
+  }
+ ]
+}

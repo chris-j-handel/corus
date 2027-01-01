@@ -1,0 +1,17 @@
+// look at the new version as a viewer would: the now box with the small picture at rest, parting and in two sets; the lesson's figure; the Sources' new entries; a phone
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');const U=process.env.ORB_URL,O='/home/claude/orbweb_test/shots_v28/';require('fs').mkdirSync(O,{recursive:true});
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+  const open=async(w,h)=>{const p=await b.newPage({viewport:{width:w,height:h}});await p.route(/fonts\.(googleapis|gstatic)\.com/,r=>r.abort());await p.goto(U,{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__web&&window.__web.e8&&window.__web.hld.init());await p.waitForTimeout(700);return p};
+  const at=async(p,t,v)=>{await p.evaluate(([t,v])=>{const W=__web;W.setView(v);W.seek(t);W.st.playing=false;W.draw()},[t,v||'web']);await p.waitForTimeout(250)};
+  let p=await open(1280,860);const E=await p.evaluate(()=>{const E=__web.e8;const g=E.got[0];return{rest:E.wins[0][0]+2.1,part:E.mom[g.m+3].t+.02,two:E.mom[g.m+12].t+.02}});
+  await at(p,E.rest);await p.screenshot({path:O+'1_rest_1280.png'});await p.locator('#nb').screenshot({path:O+'1b_nowbox_rest.png'});
+  await at(p,E.part);await p.locator('#e8').screenshot({path:O+'2_strip_parting.png'});await at(p,E.two);await p.locator('#e8').screenshot({path:O+'3_strip_two.png'});
+  await at(p,300);await p.locator('#nb').screenshot({path:O+'4_nowbox_building.png'});
+  await p.evaluate(()=>{__web.setView('lessons');const li=document.querySelector('#less ol>li:last-child');li.scrollIntoView({block:'start'})});await p.waitForTimeout(2600);await p.screenshot({path:O+'5_lesson18_1280.png'});
+  await p.evaluate(()=>{document.getElementById('e8f').scrollIntoView({block:'center'})});await p.waitForTimeout(400);await p.locator('#e8f').screenshot({path:O+'5b_figure.png'});
+  await p.evaluate(()=>{__web.setView('sources');const dt=[...document.querySelectorAll('#srcs dt')].find(d=>d.textContent==='What this film is, and is not');dt.scrollIntoView({block:'start'})});await p.waitForTimeout(300);await p.screenshot({path:O+'6_sources_is_not.png'});
+  await p.evaluate(()=>{const h=[...document.querySelectorAll('#srcs h3')].find(d=>/Her eight legs/.test(d.textContent));h.scrollIntoView({block:'start'})});await p.waitForTimeout(300);await p.screenshot({path:O+'7_sources_eight.png'});await p.close();
+  p=await open(1200,657);await at(p,E.rest);await p.screenshot({path:O+'8_short_wide.png'});await p.close();
+  p=await open(390,760);await at(p,E.rest);await p.screenshot({path:O+'9_phone_film.png'});await p.evaluate(()=>{__web.setView('lessons');document.getElementById('e8f').scrollIntoView({block:'center'})});await p.waitForTimeout(1200);await p.screenshot({path:O+'9b_phone_lesson.png'});
+  const m=await p.evaluate(()=>{const f=document.getElementById('e8f').getBoundingClientRect(),bs=[...document.querySelectorAll('#e8f button')].map(b=>{const r=b.getBoundingClientRect();return[Math.round(r.width),Math.round(r.height)]}),small=[...document.querySelectorAll('#less ol>li:last-child *')].filter(e=>e.children.length===0&&e.textContent.trim()&&parseFloat(getComputedStyle(e).fontSize)<13).length;
+    return{fig:[Math.round(f.left),Math.round(f.width)],doc:document.documentElement.scrollWidth,w:innerWidth,minBtn:[Math.min(...bs.map(x=>x[0])),Math.min(...bs.map(x=>x[1]))],small,e8hidden:getComputedStyle(document.getElementById('e8')).display}});console.log('phone',JSON.stringify(m));await p.close();await b.close()})();

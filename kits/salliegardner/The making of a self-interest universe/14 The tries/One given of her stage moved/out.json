@@ -1,0 +1,122 @@
+{
+ "calm": {
+  "radii": 26,
+  "ties": 447,
+  "folds": 6,
+  "crossings": 441,
+  "lastNow": 440,
+  "laps": 21,
+  "wide": 688,
+  "tall": 795,
+  "hub": [
+   511,
+   404
+  ],
+  "above": 318,
+  "below": 478,
+  "filmSeconds": 710,
+  "ownPace": 317,
+  "stages": [
+   "bridge",
+   "hub",
+   "radii",
+   "aux",
+   "sticky",
+   "finish",
+   "work"
+  ],
+  "tDone": 654.3099659056642,
+  "errors": 0,
+  "firstError": ""
+ },
+ "lower": {
+  "radii": 26,
+  "ties": 438,
+  "folds": 8,
+  "crossings": 430,
+  "lastNow": 429,
+  "laps": 21,
+  "wide": 688,
+  "tall": 757,
+  "hub": [
+   482,
+   404
+  ],
+  "above": 277,
+  "below": 481,
+  "filmSeconds": 691,
+  "ownPace": 329,
+  "stages": [
+   "bridge",
+   "hub",
+   "radii",
+   "aux",
+   "sticky",
+   "finish",
+   "work"
+  ],
+  "tDone": 635.1270988679847,
+  "errors": 0,
+  "firstError": ""
+ },
+ "higher": {
+  "radii": 25,
+  "ties": 439,
+  "folds": 8,
+  "crossings": 431,
+  "lastNow": 430,
+  "laps": 21,
+  "wide": 688,
+  "tall": 855,
+  "hub": [
+   537,
+   404
+  ],
+  "above": 381,
+  "below": 475,
+  "filmSeconds": 707,
+  "ownPace": 338,
+  "stages": [
+   "bridge",
+   "hub",
+   "radii",
+   "aux",
+   "sticky",
+   "finish",
+   "work"
+  ],
+  "tDone": 650.6068846578381,
+  "errors": 0,
+  "firstError": ""
+ },
+ "wider": {
+  "radii": 25,
+  "ties": 471,
+  "folds": 6,
+  "crossings": 465,
+  "lastNow": 464,
+  "laps": 21,
+  "wide": 762,
+  "tall": 794,
+  "hub": [
+   552,
+   404
+  ],
+  "above": 317,
+  "below": 477,
+  "filmSeconds": 754,
+  "ownPace": 339,
+  "stages": [
+   "bridge",
+   "hub",
+   "radii",
+   "aux",
+   "sticky",
+   "finish",
+   "work"
+  ],
+  "tDone": 698.0868496816505,
+  "errors": 0,
+  "firstError": ""
+ }
+}
