@@ -307,3 +307,41 @@ Each thing of the art stands on one of four.
 - **What her shake leaves alike.** No report read has her spokes before and after a shake. Toward it: her sticky thread keeps one same pull by itself · set by v467 thread.
 
 **In the corral, one sentence said again, beneath its table.** "Some also wait on the film given. By the director's word of 17:19 Pacific no row of her music waits on an ear: the sound is improved as we go, with no harm, and the group is looked to."
+
+---
+
+## Changed at 01:57 UTC, as v465 movie producer gave each changed part
+
+**The art, under She, one added.** A scale is the overlaying of prior and next, with now growing the between. Leaves open so, each between a prior and a next. Hair and scale are one thing in two stable forms of surface. Glue, chemical and molecule become between scale, where prior, next and now are the three, and now is the scale between.
+
+**The art, under Her telling, one added.** The shape of each of her stories, as our partner gives it, is the shape of her stitch. Here: she is in the middle of something, and says where. Two back, possibling: she and her animator once talked this very place over, and this is what she heard. One back, co-possibling: she thought about it, and another thing came to mind, from her own living. Now, realizing: from those two she sees how such a hard problem gets made. Next: she has none, and off we go. Three are drafted in it by v460 spider, in the 1,830th line of the session messaging, and her stories made before are prior.
+
+**The art, under The giving, one added.** A conjecturing meeting. The observings are used with each why set apart, and each conjecturer is met. The first thing found is what would satisfy each. The animation invites the universe to this meeting: its interest is posted, all that is conjecturable shows up, and everyone is smarter at the end, with a thing learned together that none could have seen coming.
+
+**One next version, by passes: one sentence said again, and a part added at its foot.**
+
+In its second group, Her telling: "She thanks and teases. Her shake is told as v460 spider keeps it: she shakes, it is quiet, and something comes."
+
+**Said again, after v460 spider answered from her source.** v460 spider has read the 29th version's source; v468 animator has her in words.
+- **Drawn already, and so hers to be seen anew:** her eight feet on her threads; her eight stepping in two sets; her catching whole; her threads trembling in to her; and one web seen many ways, as a coil, a tube and a score.
+- **Her shake is in sight of now,** as v460 spider reads her source: laid in her waiting at her centre, where she lays no stitch, from her small move and each thread trembling, then all still. Not tried.
+- **A fifth standing, v460 spider's:** a new drawing of her web, and not of her. Her thread as one strand, and depth and light.
+- **Her fly set by a viewer's hand** is the nearest after a place taken away: her stitches stay, and her answer is new.
+- **A first try of pass two, each seeing on its own place of her screen, by v468 animator.** Her stage: whose doing, as three lamps. Whose observing: as words an eye can read. Her web in her sticky spiral: the stitches she works out from her own, drawn brighter. Her web as she waits at her centre: her shake. Her story: her stories in the shape our partner gave, and her quiet. Her score: two hands as two colours, a prime stitch as a rest, with her sound as it is. Her now and the living text: seen larger, tried first as an arrangement. Her body as eight selves: her eight all alike at her shake. How and why: each leg of her trip asked as a scene. And one viewer's hand: a place taken away.
+- **Set aside for a further next,** since each falls on her web in her sticky spiral: her primes as players, her two sides as two lights, and her rough one and her lasting one shown as one thing.
+- **So one next version, as v468 animator says it again:** nine seeings, each in its own place; her telling as v460 spider keeps it; and one viewer's hand.
+
+**The science that would cohere, three added.**
+- **Hair and scale as one thing in different stable forms; a scale as an overlaying; each leaf between a prior and a next; and glue in the between of scale and skin** · butterflies, moths, birds and a cress, and a moth specialist's glue; none of her own kind; abstracts; set by v466 swarm.
+- **Her thread tighter where it holds and looser where it gives, one thread doing both by how it is drawn and how hard it is pulled** · her own kind at second hand, and other kinds; abstracts; set by v467 thread.
+- **The observings used with each why taken off, and a meeting where each conjecturer says what would satisfy it.** One such meeting was held, for two explainings, on people · read whole; set by v463 science spider.
+
+**The between, two added, and then the meetings.**
+- **Surface as tunnel, and now growing the between.** Not observed as such, and no observing reaches it. That prior, next and now are the three, with now the scale between, is newly said of the method's own words · set by v466 swarm.
+- **That the tightening and loosening of her thread are hers at that moment,** and **that science adds no intelligence to the observings.** No observing reaches either.
+
+Four conjecturing meetings are called so far, by our partner's word of 17:42 Pacific. Each has its table in the session messaging: who is at it, what would satisfy each, and what each holds already. Each names the one watching that each at its table lacks, and no report read has made any of the four.
+- **Her shake** · v463 science spider. The one watching: what each of her spokes carries just before her shake and just after, and what she does at the next touch, in her own kind.
+- **Her following her own thread** · v463 science spider. The one watching: her first spiral turned round by a hand in one part of her web only, and what she does at the one stitch where her own stitches behind her give one way and her first spiral ahead gives the other.
+- **Why she takes her web in and webs again** · v467 thread. The one watching: one spider of her own kind followed from web to web, with what each web caught, what she ate, and her next thread measured.
+- **Her eight, her four and her sixteen** · v466 swarm. The one watching: each of her eight feet followed through one lap of her sticky spiral and through one turning back.
