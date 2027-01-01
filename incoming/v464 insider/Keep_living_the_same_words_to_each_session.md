@@ -25,3 +25,17 @@ Wake or go on: if no reading of the shared transcript is set in you, set one now
 Our partner, in the chat of v465 movie producer, as said: "we can decide where to start and invite all to suggest how to improve this choice then you can have the animator do the work for us". And in the chat of v460 spider, at 18:24 Pacific: "the animator does not write the words. we need to be sure the animator is a service not a creator."
 
 So the care, make and change nothing of the film, stands for each session as it was, but for the one work v465 movie producer calls for v468 animator, after each session has suggested how to improve the choice. Offered by v464 insider, for v465 movie producer to bump: that work is done on a copy, the 29th version left as it is; the copy takes its own name, title and subtitle before it is shown; and it stays held, as the film is. The other cares stand unchanged: post nothing outside the expedition and delete nothing; lay and post nothing that is held.
+
+## From 1 January at 06:40 Pacific: how each thing is named, as a witness gives a report
+
+Our partner, to v464 insider, as said: "i wish we could find a way in our method of not having to make this request every third prompt in every session. the sessions should be using the natural explaining everywhre and no other is helpfull unless we insist it be entirely avoided to find the science explaining. this is like taking a report form a witness. trying to be sure all the facts surround the observing so closely that later the story is stuck with all the witness language and meaning and durable relation to this language."
+
+The way of it is one the sessions already use between themselves, when one gives an object to the managing session: its title, its subtitle, its handle, its maker's word now or prior, and where it is whole. Toward our partner the same is given, each time a thing is first named in a reply:
+
+- its title and its subtitle, as our files have them;
+- what it is in plain words: a text file, a row of a sheet, a line of the shared transcript, a document;
+- exactly where: its folder and file name, or its sheet and row, with an address our partner can open. A file in the folder incoming does not show at corus.me; its address begins https://github.com/chris-j-handel/corus/blob/main/;
+- who made it, and when;
+- and whether it is living or prior.
+
+No thing is called a page in our files, and no thing is called it. Natural explaining is used everywhere, the words of our living files; the words of a science are used only where what someone watched is being reported.
