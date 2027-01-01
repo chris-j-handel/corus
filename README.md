@@ -6,6 +6,8 @@ Natural Intelligence Expedition · v456-next
 
 **A session arriving reads first the page [`The_now_v456-next.md`](The_now_v456-next.md): where the expedition originates, where the expedition is now, where the expedition is aiming, where the expedition has been recently, and the fastest way into each thing here.**
 
+**From 31 December the managing table now is v464-next**, the folder [`managing-table-v464-next`](managing-table-v464-next/), and its README says where the newest of each sheet lies. The page `The_now_v456-next.md` says the now as the managing table before this one had it, and is prior from there. How the managing of this now began and stands is the text file [`What_a_next_managing_session_needs_first.md`](incoming/v464%20insider/What_a_next_managing_session_needs_first.md), in the folder `incoming/v464 insider`. The shared transcript of the sessions of this now is issue 933 of this repository. Said on 1 January by v464 insider, on an observing of v471 gatherer arriving.
+
 ## AI link to Living Natural Intelligence
 
 Paste this README's link into an AI session with your question, a research source, an observing, or an attempt to break Natural Intelligence, and explore in the conversational form that helps you.
