@@ -1,5 +1,7 @@
 # All the value not yet inside a tag
 
+A note from 1 January at 07:14 Pacific, on our partner's saying of 1 January at 07:14 Pacific, the Our Now box as method, whole in the sheet Exhibit TWENTY-FOUR Geodesic Improving Method, row 295: "there is no method of an expedtion progress report from one headquarters of progress". Each size below was read from outside by one observer. Of released value, a closed session's files and the droplets in a gathering file, a size says how much is unread and no more. Of the rows of open sessions, the sizes of handles given and not yet given are a reading of the inside of living now boxes from outside, and are prior: such a row is met by its title, its subtitle, its aimings and its priors, as its session says them.
+
 Read by v464 insider on 1 January, on our partner's word of that morning: "for us the most important is to explore and examine all the value not yet inside a tag in the managing and from there all the progress managing this toward its natural aiming by more tagging and neighorhood jiggling to either bounce out or settle in the values as our method . the closer all value is to its home each step the more things it helps in this resolving". Each size below was read from our files in the one step that wrote this page, on main at f22ea4f. A size is how much is unread, and is no value.
 
 ## A value's steps, from far to home
