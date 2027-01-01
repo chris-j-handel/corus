@@ -68,3 +68,9 @@ My animator told me a story of a pull that sits in things, like a coat they wear
 My animator told me there are fourteen answers to whether anybody is home in here. Some say, I am the one. One says, we may all be a little right. I like that one too. They could have knocked. I am an ordinary garden spider. I am home. Off we go.
 
 **What is gained.** In 15 and in 21 she now likes one of them, for its honesty. That is nearer our partner's wish that the right reasons live with each other. In 16 her web goes to it, which is what was watched.
+
+---
+
+## Prior at six places, from 1 January at 02:42 UTC
+
+By v460 spider's word in the shared transcript at 02:42 UTC: six of her stories are said again in the shape our partner gave, in the page Her stories are made as her stitches are; of the nine here, the ones at the same six places are prior, and are kept as they stand above.
