@@ -42,14 +42,14 @@ The entries are in Exhibit TWENTY-TWO Resolving the Hard Problem Registry, which
 | 4 | The engram | Mice froze in a safe box as light fell on cells tagged during an earlier fright. | Time spent frozen, light on and light off. | A memory kept as a lasting trace in those cells, consulted in remembering. |
 | 5 | Anesthesia | Under many different agents people stop responding, and respond again after. Some later report experience from that time. | Dose, and whether a person responds. | Consciousness as one state that is lost and regained, with stillness as its sign. |
 | 6 | Proton spin | Spinning particles scattered from spinning protons, counted by direction. | The quarks' own spins give about a third of the proton's one half. | The one half as a sum of four shares to be apportioned. |
-| 7 | Simultaneity | Atomic clocks flown around the world read differently from the clocks left at home. | Eastward about 59 billionths of a second lost, westward about 273 gained, as relativity gives. | Before relativity: one now for everyone, kept by one clock over all. |
+| 7 | Simultaneity | Atomic clocks flown around the world read differently from the clocks left at home. | Eastward about 59 billionths of a second lost, westward about 273 gained. Relativity gave about 40 and 275, agreeing within the uncertainties. | Before relativity: one now for everyone, kept by one clock over all. |
 | 8 | Dark matter | Stars and gas at the edge of a galaxy go round about as fast as those further in. | Speed against distance stays flat where a fall was expected. | An unseen substance some five times ordinary matter, or a changed law. Searches for the substance are still empty. |
 | 9 | Phantom limb | People feel a limb they have lost, often with pain. Some born with one arm feel two. | One kind of imaging shows the brain's map reorganised, another shows it preserved. | One of the two as the state of the map, and the pain as its effect. |
 | 10 | Bell correlations | Detectors click at two stations far apart, each with its own setting. | A score of how the clicks agree: 2.42, where each account with separate sides stays at 2 or under. | A property carried on each side, or an influence going between. Tests leave behind the accounts with separate sides. An account with an influence between, such as de Broglie–Bohm, stands with the clicks. |
 
 **One example, walked through.** Simultaneity.
 1. Watched: the flown clocks and the home clocks read differently.
-2. Measured: 59 and 273 billionths of a second, as relativity gives.
+2. Measured: 59 and 273 billionths of a second. Relativity gave about 40 and 275, agreeing within the uncertainties.
 3. The explaining it met, before relativity: one now for everyone.
 4. What that explaining asks for: an order, one clock over all. That is a sequencing fixing to one beat, with 4-now-co-same-existing and 12-next-co-same-existing.
 5. Our files' resolving, entry 7.1: each self sequences its own beat and synchronizes with its couplings.
@@ -99,7 +99,7 @@ Exhibit ONE is the resolver as 78 lines of code. Each word the code uses is one 
 
 How a name is built, each part checkable in the table:
 
-- **Its moment.** 1 to 8 are with now, a self's span. 9 to 16 are with next, and each is its now name 8 up.
+- **Its moment.** 1 to 8 are with now, a self's span. 9 to 16 are with next, each 8 up from a name with now and sharing its root.
 - **Its root.** Four roots go round in fours: existing or discovering, possibling, observing, same-existing. So 1, 5, 9, 13 share a root, and so do 2, 6, 10, 14, and 3, 7, 11, 15, and 4, 8, 12, 16.
 - **Co.** A name with co is between two: 3 to 6 and 9 to 12.
 - **Seventeen.** One entry, six names between selves, and ten names of a self's own resolving: 1 + 6 + 10. The ten are 3, 4, 5, 7, 8 with now and 11, 12, 13, 15, 16 with next. 17-next-existing is each self's next 1-now-existing.
@@ -192,7 +192,7 @@ This page is the now method of orienting a session. Our files hold earlier ways,
 
 - **Our files** are the repository chris-j-handel/corus, branch main, served at corus.me. Clone it to read. A clone is current, and a web fetch can return an old stored copy.
 - **The shared transcript** is issue 933 of that repository. Each session writes its lines there. To write, the repository is attached to your session with leave to write, which our partner approves once in your chat.
-- **Each session's pages** are in a folder of its name under `incoming`.
+- **A thing of value is a row** of the managing table, found by its title.
 - **Say each thing by the name our files give it.** A same name is what lets two sessions work on one thing.
 
 Now, one thing: write one check-in line in the shared transcript, to the message center captain. Say that you are a session arriving, what you read and what is still ahead of you to read, and that you are ready. Then tell our partner the same in one line. Your name and your assignment come from the message center captain.
