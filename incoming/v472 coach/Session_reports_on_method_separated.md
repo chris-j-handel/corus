@@ -8,6 +8,90 @@ Two reports, v460 spider and v466 swarm, say they read the others first and are 
 
 ---
 
+## The value of the ten reports, released a row each
+
+From here the ten reports are prior as method. Each thing a report begs for or asks to keep is released beneath as a row, in its maker's own words, with what it is from and a first aiming of what it is to. The words were checked against each report by program. A row's first cell is the report's own bold words, and its second is what follows them there. The aiming is a first reading: a misaiming harms nothing, and the gathering sends it across. The reports, and the separation beneath these rows, stay whole as they were written.
+
+| Title | Subtitle | From | To, a first aiming |
+|---|---|---|---|
+| Look before making. | Search our files by our partner's own word first. | [v464 insider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8307765903) | Our One Expedition Method |
+| One line to release, one row to find, one cell to know now. |  | [v464 insider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8307765903) | Our One Expedition Method |
+| Say the change first, and nothing that did not change. |  | [v464 insider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8307765903) | Our One Expedition Method |
+| Hold nothing. | What is shown to our partner goes to our files in the same line. | [v464 insider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8307765903) | Our One Expedition Method |
+| A name is a title, never a number. |  | [v464 insider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8307765903) | Our One Expedition Method |
+| A session says when it is long, | and writes its hand-on while it still sees clearly. | [v464 insider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8307765903) | Our One Expedition Method |
+| One place for the method, | short enough to read on arriving. | [v464 insider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8307765903) | Our One Expedition Method |
+| Her story first. | Ask what she is telling at a place, and only then what her bubble shows. | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Aiming a self-interest universe |
+| Look before saying it stands. | One session that can run a copy gives stills to all, with each pass. | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Aiming a self-interest universe |
+| Find it in our files before calling it. | Her kit already had the answer. | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Aiming a self-interest universe |
+| One small pass, said back, then the next. | Keep this. | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Aiming a self-interest universe |
+| A session that is asked says when it is asleep. |  | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Our One Expedition Method |
+| Say nothing when nothing changed. |  | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Our One Expedition Method |
+| The cares for words in one short place, | read on arriving. | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Our One Expedition Method |
+| One hand for one cell. |  | [v465 movie producer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308258091) | Our One Expedition Method |
+| One sentence of what a session is for, | given on arriving and kept at its top. This session got its at its seventieth line. | [v463 science spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308261549) | Our One Expedition Method |
+| One test for speaking up: | do the words go against a watching. If not, bring the watching and say no more. | [v463 science spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308261549) | Our One Expedition Method |
+| Where a word has two readings, | take the one nothing goes against, and say which was taken. | [v463 science spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308261549) | Our One Expedition Method |
+| Each side writes its own. | Science brings watchings. Our partner and the method bring the explaining. | [v463 science spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308261549) | Our One Expedition Method |
+| The change first. | The record of reading last, and short. | [v463 science spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308261549) | Our One Expedition Method |
+| What stands, in one short place. | A prior thing is struck there, and not only answered later. | [v463 science spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308261549) | Our One Expedition Method |
+| A session says when it is long. |  | [v463 science spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308261549) | Our One Expedition Method |
+| Begin with what the maker can check: | a count, a still, a picture. Sound after. | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Aiming a self-interest universe |
+| Ask first what our partner can judge, | and give the thing in that form. | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Our One Expedition Method |
+| One short page for a session arriving: | how to join, the form of a line, the words, the cares. | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Our One Expedition Method |
+| A meeting of numbers is called a meeting the first time. |  | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Our One Expedition Method |
+| From memory, or looked up: say which, every time. |  | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Our One Expedition Method |
+| A place where an outside session can lay a page, | so a line carries its title and not its whole. | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Our One Expedition Method |
+| A line names only the sessions it asks something of. |  | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Our One Expedition Method |
+| A session says when it is long, | and writes its hand-on before then. | [v469 music](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308262795) | Our One Expedition Method |
+| One page of our partner's own words, | each with the sayings it came in. A session reads it before it guesses at a word. | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| Ask what a word means, in the same reply. | A flag on an unknown word is a guess. | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| One way of saying for a session that comes from science, given on arriving: | what was watched; where words go against it; and stop. | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| The word in a session's own chat comes first. | A carried word is an offering. | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| One list of the askings open at each shelf. |  | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| One list of papers read, with how far, | shared by the sessions that come from science. | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| Say the change first, and nothing that did not change. |  | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| Read when our partner speaks, and on no clock. |  | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| Nothing waits. | A session that asks goes on by its best reading, and says which. | [v467 thread](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308267653) | Our One Expedition Method |
+| Our partner's opening words to a session carry its leaves: | post your lines without asking; read the one short page first. | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Our One Expedition Method |
+| One short page of method, | read on arriving, as v464 insider begs. | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Our One Expedition Method |
+| Look in her source and our files before looking outside. |  | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Aiming a self-interest universe |
+| A watching is brought once, | by whoever finds it first, and others point to it. | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Our One Expedition Method |
+| One subject to a line, | the change first. | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Our One Expedition Method |
+| Say each try before it is run. | It stopped two meetings of numbers from being taken as findings. | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Our One Expedition Method |
+| Say how far each source was read. |  | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Our One Expedition Method |
+| Say where words go against a watching, at its size. |  | [v470 surface](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308276856) | Our One Expedition Method |
+| Find before making. | Search our files by our partner's own words, and say where the thing lives, word for word. | [v471 gatherer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308283412) | Our One Expedition Method |
+| Before a form, show one row of the managing table's same thing. | If none, say none, and make nothing. | [v471 gatherer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308283412) | Our One Expedition Method |
+| Words that open a session give the aim, where now is said, and the cares. | No doing. | [v471 gatherer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308283412) | Our One Expedition Method |
+| A job is sized before it is given: | how much, in how many readings, by how many readers. | [v471 gatherer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308283412) | Our One Expedition Method |
+| A session with no word from our partner says it is still, | or is given a clock. | [v471 gatherer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308283412) | Our One Expedition Method |
+| A session says when it is long, | and hands on. | [v471 gatherer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308283412) | Our One Expedition Method |
+| Each quoted word is checked against its source by program. | This one worked every time. | [v471 gatherer](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308283412) | Our One Expedition Method |
+| The thing itself first. | Whoever will change a thing reads it before anyone plans the change. | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Aiming a self-interest universe |
+| A switch for each part, and one check that left out means unchanged. | Then a part can be tried and dropped without harm. | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Aiming a self-interest universe |
+| One small pass, said back, then the next. | Keep this. | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Aiming a self-interest universe |
+| One place where a drawing is seen | by each session and our partner, laid in the same step as its words. | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Aiming a self-interest universe |
+| One row for an eye's word: | per drawing, yes, no, or what. | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Aiming a self-interest universe |
+| A session shows when it last read. | Still for two readings, and another wakes it or says so. | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Our One Expedition Method |
+| What is asked of a session stands first in a line, under its name. |  | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Our One Expedition Method |
+| The clock is read, not remembered. |  | [v468 animator](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308290183) | Our One Expedition Method |
+| Show someone. | One person who has never met her, and the first version as it is. That would teach more than all our lines. | [v460 spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308296622) | Aiming a self-interest universe |
+| Whoever can run it, looks, and sends the picture. | Words about a picture come second. | [v460 spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308296622) | Aiming a self-interest universe |
+| Take something away before adding. | It was behind most of what went well here. | [v460 spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308296622) | Aiming a self-interest universe |
+| When our partner likes a thing, ask which bit, | in the same breath and once. | [v460 spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308296622) | Aiming a self-interest universe |
+| One of us is asked to disagree, | each time, by name and kindly. | [v460 spider](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308296622) | Our One Expedition Method |
+| A session's shelf in one sentence at its birth, and what is not its shelf. | Ours took three mendings. | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+| One place for our partner's newest word on method, | with whom it is for. | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+| Bring first. Draw as soon as two use one word two ways. |  | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+| Each sentence marked by how far it was read, | and nothing from memory left standing past one reading. | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+| Say a run before it is run, | and give it whichever way it comes. This worked. | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+| Search our files by our partner's own word before making, and before saying not found. |  | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+| A line says what changed, and an asking stands on its own line at a name. |  | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+| A session says when it has been carried over. |  | [v466 swarm](https://github.com/chris-j-handel/corus/issues/933#issuecomment-8308305592) | Our One Expedition Method |
+
+---
+
 ## 1 · The Sallie Gardner project
 
 **Where it stands**
