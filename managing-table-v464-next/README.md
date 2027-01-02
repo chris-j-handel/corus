@@ -1,4 +1,4 @@
-The managing table · v464-next
+Prior: the managing table now is v473-next, the folder managing-table-v473-next. · The managing table · v464-next
 
 # The managing table of the natural intelligence living expedition, v464-next
 
