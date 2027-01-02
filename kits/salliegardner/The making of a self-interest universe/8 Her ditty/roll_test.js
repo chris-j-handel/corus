@@ -1,0 +1,9 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--autoplay-policy=no-user-gesture-required']});
+const er=[];const open=async(u,w=1000,h=1040)=>{const p=await(await b.newContext({viewport:{width:w,height:h}})).newPage();p.on('pageerror',e=>er.push(String(e)));p.on('console',m=>m.type()==='error'&&er.push(m.text()));await p.goto('file://'+encodeURI(u));await p.waitForTimeout(400);return p};
+const A=await open('/home/claude/handover/The making of a self-interest universe/8 Her ditty/index.html'),R=await open('/home/claude/ditty/Her ditty on a player piano.html');
+const h=f=>f;const ren=(p,mine)=>p.evaluate(async mine=>{const o=new OfflineAudioContext(2,44100*16,44100);let e;if(mine)e=HerDitty.play(o,{at:.1}).end;else{const g=o.createGain();g.connect(__d.bus(o));e=__d.ditty(o,g,.1).end}
+ const B=await o.startRendering();window.__b=[...B.getChannelData(0)].filter((_,i)=>i%7===0);return{e,b:window.__b}},mine);
+const x=await ren(A,0),y=await ren(R,1);let d=0,pk=0;x.b.forEach((v,i)=>{d=Math.max(d,Math.abs(v-y.b[i]));pk=Math.max(pk,Math.abs(v))});console.log('end',x.e,y.e,'greatest difference',d,'peak',pk);
+await R.screenshot({path:'r0.png',fullPage:true});await R.click('#p');await R.waitForTimeout(2300);await R.screenshot({path:'r1.png'});console.log(await R.textContent('#s'));await R.waitForTimeout(3300);await R.click('#low');await R.waitForTimeout(100);await R.screenshot({path:'r2.png'});console.log(await R.textContent('#s'));await R.click('#low');await R.waitForTimeout(10500);console.log(await R.textContent('#p'),await R.textContent('#s'));
+const M=await open('/home/claude/ditty/Her ditty on a player piano.html',375,780);console.log('wide',await M.evaluate(()=>document.documentElement.scrollWidth));await M.screenshot({path:'rm.png',fullPage:true});console.log('errors',er);await b.close()})();

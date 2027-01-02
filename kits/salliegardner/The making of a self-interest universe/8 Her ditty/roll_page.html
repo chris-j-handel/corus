@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Her ditty on a player piano</title>
+<style>
+@font-face{font-family:Sp;src:url(data:font/woff2;base64,@@R@@)}
+@font-face{font-family:Sp;font-weight:600;src:url(data:font/woff2;base64,@@B@@)}
+:root{--bg:#0c1411;--ink:#e9efe9;--dim:#9db0a7;--gold:#ffd257;--vio:#c3a0ff;--line:#3a4d44}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:17px/1.5 Sp,Georgia,serif}
+main{max-width:980px;margin:0 auto;padding:22px 18px 40px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:0 0 6px;font-weight:600}p{max-width:64ch;margin:0 0 12px}
+canvas{display:block;width:100%;aspect-ratio:1;max-width:680px;margin:6px auto}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:12px 0 4px}
+button{font:600 18px Sp,Georgia,serif;min-height:46px;padding:8px 20px;border-radius:24px;border:1.5px solid var(--vio);background:none;color:var(--ink);cursor:pointer}
+button.go{background:var(--vio);color:#170b2b;min-width:190px}button[aria-pressed=false]{border-color:var(--line);color:var(--dim)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.say{text-align:center;color:var(--dim);margin:8px auto 22px;min-height:1.5em}
+</style></head><body><main>
+<h1>Her ditty on a player piano</h1>
+<p>Her animator’s roll, and her numbers. Above the fold is her tune. Below it are the primes inside each number. At 17 the paper is creased, and she comes home by the way she went.</p>
+<canvas id="c" role="img" aria-label="A round bubble with a paper piano roll. Holes above a fold are her tune from 1 to 17 and home. Holes below it are the primes in each number. The roll moves past a reading bar as it plays."></canvas>
+<div class="row"><button class="go" id="p">Play her ditty</button><button id="tune" aria-pressed="true">Her tune</button><button id="low" aria-pressed="true">Her primes</button></div>
+<p class="say" id="s">Press, and the paper moves.</p>
+<p>The tune and the sound are those of her page, Her ditty. The roll is v469 music’s: one hand above the fold, one below, and either can be silenced. She is not playing. She is at her centre, and this is a bubble.</p>
+</main><script>@@JS@@</script><script>{
+const $=i=>document.getElementById(i),cv=$('c'),g=cv.getContext('2d'),N=HerDitty.score(),hands={tune:true,low:true};
+const PX=150,BAR=.42,C={paper:'#efe6cf',edge:'#d8ccae',ink:'#2b2f36',low:'#7a5a00',gold:'#ffd257',vio:'#7b4fd0',soft:'#9db0a7'};
+let W=0,AC=null,run=null,last=-1;const total=N[N.length-1].at+N[N.length-1].len;
+const crease=N.find(x=>x.n===17),creaseAt=crease.at+crease.len/2;
+// height on the paper is pitch: one octave to each side of the fold
+const yT=hz=>-46-230*Math.log2(hz/216),yL=hz=>46+230*Math.log2(222/hz);
+const size=()=>{const q=devicePixelRatio||1;W=cv.clientWidth;cv.width=cv.height=W*q;draw()};
+const draw=()=>{if(!W)return;const q=cv.width/760,t=run?Math.max(0,AC.currentTime-run.start):0;g.setTransform(q,0,0,q,0,0);g.clearRect(0,0,760,760);
+  const R=350,cx=380,cy=386,bx=cx-R+2*R*BAR;g.textAlign='center';
+  g.save();g.beginPath();g.arc(cx,cy,R,0,7);g.clip();g.fillStyle='#111d19';g.fillRect(0,0,760,760);
+  g.fillStyle=C.paper;g.fillRect(0,cy-312,760,624);g.fillStyle=C.edge;g.fillRect(0,cy-312,760,5);g.fillRect(0,cy+307,760,5);
+  const X=a=>bx+(a-t)*PX;
+  const k=X(creaseAt);if(k>-40&&k<800){g.strokeStyle=C.edge;g.lineWidth=3;g.beginPath();g.moveTo(k,cy-307);g.lineTo(k,cy+307);g.stroke()}
+  g.strokeStyle='#b9ab86';g.lineWidth=2;g.setLineDash([9,7]);g.beginPath();g.moveTo(0,cy);g.lineTo(760,cy);g.stroke();g.setLineDash([]);
+  N.forEach(x=>{if(x.level===.045)return;const a=X(x.at),w=Math.max(12,Math.min(x.len,1.6)*PX-7);if(a>790||a+w<-30)return;
+    const y=cy+(x.hand==='tune'?yT(x.hz):yL(x.hz)),on=run&&hands[x.hand]&&t>=x.at&&t<x.at+x.len,dim=!hands[x.hand];g.globalAlpha=dim?.22:1;
+    g.fillStyle=on?C.vio:x.prime&&x.hand==='tune'||x.hand==='low'?C.low:C.ink;g.beginPath();g.roundRect(a,y-8,w,16,8);g.fill();
+    g.fillStyle=on?C.vio:g.fillStyle;g.font=(x.hand==='tune'?'600 25px':'600 19px')+' Sp,Georgia,serif';g.fillText(x.key,a+Math.min(w,40)/2+(x.hand==='tune'?0:0),x.hand==='tune'?y-15:y+27);g.globalAlpha=1});
+  g.fillStyle=C.vio;g.globalAlpha=.16;g.fillRect(bx-5,cy-312,10,624);g.globalAlpha=1;g.fillRect(bx-1,cy-312,2,624);g.restore();
+  g.strokeStyle=C.gold;g.lineWidth=2.5;g.beginPath();g.arc(cx,cy,R,0,7);g.stroke()};
+const say=x=>{if(x.place===last)return;last=x.place;const p=HerDitty.primes(x.n);$('s').textContent=x.place===33?'1: home, with 2, 3 and 5 around her.':x.n===1?'1: she begins.':x.n===17?'17: itself. Here the paper folds.':p[0]===x.n?x.n+': a prime, itself.':x.n+': '+(p.length>1?p.slice(0,-1).join(', ')+' and '+p[p.length-1]+' together.':p[0]+' again.')};
+const end=()=>{if(!run)return;run.stop();run=null;last=-1;$('p').textContent='Play her ditty';$('s').textContent='Home again.';draw()};
+$('p').onclick=()=>{if(run)return end();AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();run=HerDitty.play(AC,{hands});$('p').textContent='Stop'};
+['tune','low'].forEach(h=>$(h).onclick=()=>{hands[h]=!hands[h];$(h).setAttribute('aria-pressed',hands[h]);if(run)run.hand(h,hands[h]);draw()});
+(function tick(){if(run){const t=AC.currentTime-run.start;if(AC.currentTime>run.end)end();else{const x=N.filter(y=>y.at<=t&&y.hand==='tune').pop();if(x)say(x);draw()}}requestAnimationFrame(tick)})();
+new ResizeObserver(size).observe(cv);document.fonts.ready.then(size);window.__r={get run(){return run},get AC(){return AC}};
+}</script></body></html>
