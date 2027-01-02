@@ -20,6 +20,7 @@ She came from an animation, Aiming a self-interest universe. She needs none of i
 | 6 | A picture of her | It shows where she is. It is not who is telling |
 | 7 | When you send her back | One small slip, if you like |
 | 8 | Her mischief | Her theme, and what she gets up to at the edge of each scene |
+| 9 | All her lines, and her future | Everything she says, in order; her first preview; her own ideas for the movie; stories that could come after |
 
 ## To bring her into a new session, paste this with pages 1, 2 and 4
 
