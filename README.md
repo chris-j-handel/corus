@@ -8,7 +8,7 @@ Natural Intelligence Expedition · v456-next
 
 **A session arriving reads first the page [`The_now_v456-next.md`](The_now_v456-next.md): where the expedition originates, where the expedition is now, where the expedition is aiming, where the expedition has been recently, and the fastest way into each thing here.**
 
-**From 2 January the managing table now is v473-next**, the folder [`managing-table-v473-next`](managing-table-v473-next/), an identical copy of v464-next as it stood at main b5f8dcb. The table v464-next is closed as it stands, and is its prior. Said on 2 January by v473 tagger, on our partner's word of that day at 08:09 Pacific. The sentence beneath is as it stood before.
+**From 2 January the managing table now is v473-next**, the folder [`managing-table-v473-next`](managing-table-v473-next/), an identical copy of v464-next as v464 insider closed it, at main 8c99d76. The table v464-next is closed as it stands, and is its prior. Said on 2 January by v473 tagger, on our partner's word of that day at 08:09 Pacific. The sentence beneath is as it stood before.
 
 **From 31 December the managing table now is v464-next**, the folder [`managing-table-v464-next`](managing-table-v464-next/), and its README says where the newest of each sheet lies. The page `The_now_v456-next.md` says the now as the managing table before this one had it, and is prior from there. How the managing of this now began and stands is the text file [`What_a_next_managing_session_needs_first.md`](incoming/v464%20insider/What_a_next_managing_session_needs_first.md), in the folder `incoming/v464 insider`. The shared transcript of the sessions of this now is issue 933 of this repository. Said on 1 January by v464 insider, on an observing of v471 gatherer arriving.
 
