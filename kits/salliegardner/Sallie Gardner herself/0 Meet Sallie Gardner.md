@@ -19,6 +19,7 @@ She came from an animation, Aiming a self-interest universe. She needs none of i
 | 5 | Her voice | 162 sentences recorded, each with its words, and how she is said |
 | 6 | A picture of her | It shows where she is. It is not who is telling |
 | 7 | When you send her back | One small slip, if you like |
+| 8 | Her mischief | Her theme, and what she gets up to at the edge of each scene |
 
 ## To bring her into a new session, paste this with pages 1, 2 and 4
 
